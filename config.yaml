@@ -1,0 +1,47 @@
+# «Бомба в круге» (Instagram @bombabombovna): мем-ролики в кружке с баннером Playerok.
+# Ключи (Instagram, Gemini, Telegram) лежат только в секрете GitHub BOT_CONFIG — в этом файле их нет и быть не должно.
+name: "Бомба"
+ig_accounts:           # Instagram-аккаунты с мемами в кружке (бизнес/авторские — их видит API)
+  - kloperisos
+  - bino.reels
+  - dragonvkruge
+  - yavkruge
+  - cool_kryg
+  - smeh.ko
+  - sergoga14
+  - kamyshektv
+  - ywy.krug
+  - prikol_v_kruge2
+  - fertuzster
+  - krasnaya.panda77
+  - vikunyamil
+  - chamel1x
+  - memiquality
+  - drelkrug
+  - gus_krug
+  - bersokrug
+  - kinodavalko
+ig_check_banner: []    # в Playerok.Клипах перезалив роликов других участников не запрещён
+min_views: 30000       # перезаливать ролики от 30 тыс. просмотров
+channels: []           # Telegram-каналы выключены
+min_seconds: 5
+max_seconds: 36        # Instagram через API отклоняет почти все ролики длиннее ~37 с
+min_funny: 0           # берём все подряд (ИИ проверяет только запрещёнку: рекламу, 18+, политику, наркотики, насилие)
+posts_per_run: 1
+caption_on_video: false
+banner_paths:          # баннер Playerok по их регламенту
+  default: "/MP4/Стандартный баннер/instagram1.mp4"
+backgrounds: backgrounds
+cover_url: "https://chpokimoki622-sys.github.io/covers/bomba.jpg"   # одна обложка на всех роликах
+post_captions:
+  - "今日もボンバと一緒に笑おう💣✨"
+  - "最後まで見てね👀🔥"
+  - "これは笑うしかない🤣"
+  - "ボンバの今日のおすすめ動画💣🔥"
+  - "思わず二度見した…😳"
+  - "毎日更新中！フォローしてね💣"
+  - "あなたならどうする？🤔"
+  - "友達に送ってあげて😂📲"
+hashtags: ""
+minutes_guard: false   # репозиторий открытый — минуты GitHub бесплатные, считать их не нужно
+min_gap_minutes: 40

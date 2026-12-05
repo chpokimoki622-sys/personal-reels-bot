@@ -1,0 +1,547 @@
+"""Meme bot: popular Russian meme videos → AI check → 9:16 with the Playerok banner → Instagram Reels.
+
+  python bot.py make 2   — make 2 videos (no posting), they land in out/
+  python bot.py run      — make posts_per_run videos and publish them to Instagram (if a token is set)
+"""
+import json
+import logging
+import os
+import random
+import sys
+import time
+import traceback
+
+from memebot import banner, circle, clips, insta, judge, render, sources, youtube
+from memebot.common import BASE, OUT, WORK, State, get, load_config, log, loudness, probe, tg
+
+HASHTAGS = "#мемы #приколы #юмор #смешноевидео #мем #рилс #смешно"
+
+
+def taken_elsewhere(state):
+    """Memes and fingerprints already used by our other channels — one meme never goes to two of our pages."""
+    used, hashes, frames = set(), [], []
+    for f in BASE.glob("state*.json"):
+        if f.resolve() == state.path.resolve():
+            continue
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        used |= set(d.get("used", []))
+        used |= set(d.get("rejected", []))  # no sound, no circle, too long, unfunny… — same verdict for every channel
+        hashes += d.get("hashes", [])
+        frames += d.get("frames", [])
+    try:  # fingerprints of memes posted before the multi-frame check existed (tools/backfill_frames.py)
+        frames += json.loads((BASE / "frames_extra.json").read_text(encoding="utf-8"))
+    except Exception:
+        pass
+    return used, hashes, frames
+
+
+def make_compilation(cfg, state, want, cache_state=None):
+    """For channels that need longer videos (FunPay: from 24 s): 2–3 short memes in a row = one video.
+    Memes are taken as they are (their own caption on top), not cut into a circle."""
+    ban, info = banner.prepare(cfg)
+    log.info("Ищу мемы для подборки…")
+    cands = sources.candidates(cfg, cache_state or state)
+    other_used, other_hashes, other_frames = taken_elsewhere(state)
+    done = set(state.data["used"]) | set(state.data["rejected"]) | other_used
+    target, most = float(cfg.compile_to), int(cfg.compile_max or 3)
+    made, pieces, tries = [], [], 0
+    for c in cands:
+        if len(made) >= want or tries >= want * 20:
+            break
+        if c["post"] in done:
+            continue
+        tries += 1
+        key = c["post"].replace("/", "_")
+        work = WORK / key
+        work.mkdir(parents=True, exist_ok=True)
+        src = work / "src.mp4"
+        try:
+            src.write_bytes(get(c["video"], timeout=180))
+        except Exception as e:
+            log.warning("  %s: не скачалось (%s)", c["post"], e)
+            continue
+        dur, w, h, has_audio = probe(src)
+        if not has_audio or loudness(src) < -50:
+            log.info("  %s: без звука — пропускаю", c["post"])
+            state.data["rejected"].append(c["post"])
+            continue
+        if not (4 <= dur <= cfg.max_seconds):
+            log.info("  %s: %.0f с — не подходит по длине", c["post"], dur)
+            state.data["rejected"].append(c["post"])
+            continue
+        fp = sources.fingerprint(src, min(1.0, dur / 2))
+        if any(sources.close(fp, h2) for h2 in state.data["hashes"] + other_hashes + [p["fp"] for p in pieces]):
+            log.info("  %s: этот мем уже был", c["post"])
+            state.data["rejected"].append(c["post"])
+            continue
+        verdict = judge.check(cfg, src, dur, c["text"])
+        log.info("  %s (%d просм.): %s, про игры: %s — %s", c["post"], c["views"], "OK" if verdict.get("ok") else "НЕТ",
+                 "да" if verdict.get("games") else "нет", verdict.get("reason"))
+        if not verdict.get("ok") or (cfg.require_games and not verdict.get("games")):
+            if "ИИ не ответил" not in str(verdict.get("reason")):
+                state.data["rejected"].append(c["post"])
+            continue
+        pieces.append({"post": c["post"], "src": src, "dur": dur, "fp": fp, "caption": verdict.get("caption") or "",
+                       "views": c["views"], "work": work})
+        if sum(p["dur"] for p in pieces) < target and len(pieces) < most:
+            continue
+        if sum(p["dur"] for p in pieces) < target:  # three memes and still too short — drop the shortest, keep looking
+            pieces.sort(key=lambda p: -p["dur"])
+            pieces.pop()
+            continue
+        out = OUT / f"{pieces[0]['post'].replace('/', '_')}_mix.mp4"
+        OUT.mkdir(exist_ok=True)
+        bgs = sorted((BASE / (cfg.backgrounds or "backgrounds")).glob("*.jpg"))
+        render.render_compilation([p["src"] for p in pieces], out.resolve(), ban, info,
+                                  [random.choice(bgs) for _ in pieces], pieces[0]["work"].resolve())
+        meta = {"post": pieces[0]["post"], "posts": [p["post"] for p in pieces], "views": pieces[0]["views"],
+                "caption": next((p["caption"] for p in pieces if p["caption"]), ""),
+                "seconds": round(sum(p["dur"] for p in pieces), 1)}
+        (OUT / f"{out.stem}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+        for p in pieces:
+            state.data["used"].append(p["post"])
+            state.data["hashes"].append(p["fp"])
+        state.save()
+        made.append((out, meta))
+        log.info("Готово: %s (%d мема, %.0f с)", out.name, len(pieces), meta["seconds"])
+        pieces = []
+    if not made and pieces:
+        log.info("Набралось только %d мема (%.0f с) — подожду новых", len(pieces), sum(p["dur"] for p in pieces))
+    state.data["rejected"] = state.data["rejected"][-3000:]
+    state.save()
+    return made
+
+
+def make_clips(cfg, state, want):
+    """Streamer clips from Twitch (FunPay «Нарезки игровых стримеров»): banner, webcam, game, subtitles."""
+    ban, info = banner.prepare(cfg)
+    log.info("Ищу клипы стримеров…")
+    cands = clips.candidates(cfg, state)
+    state.save()
+    other_used, _, _ = taken_elsewhere(state)
+    done = set(state.data["used"]) | set(state.data["rejected"]) | other_used
+    made, tries = [], 0
+    for c in cands:
+        if len(made) >= want or tries >= want * 8:
+            break
+        if c["post"] in done:
+            continue
+        tries += 1
+        game, creator = clips.game_of(c["url"])
+        if not clips.is_game(game):
+            log.info("  %s: категория «%s» — не игра", c["post"], game)
+            state.data["rejected"].append(c["post"])
+            continue
+        key = c["post"].replace("/", "_")
+        work = WORK / key
+        work.mkdir(parents=True, exist_ok=True)
+        src = work / "src.mp4"
+        if not clips.download(c["url"], src):
+            log.warning("  %s: не скачался", c["post"])
+            continue
+        dur, w, h, has_audio = probe(src)
+        if not has_audio or dur < float(cfg.min_seconds or 24):
+            log.info("  %s: %.0f с, звук: %s — не подходит", c["post"], dur, has_audio)
+            state.data["rejected"].append(c["post"])
+            continue
+        words = clips.transcribe(src)
+        text = " ".join(x[2] for x in words)
+        verdict = judge.clip_check(cfg, src, dur, creator or c["channel"], game, c["title"], text)
+        log.info("  %s (%d просм., %s, %.0f с): %s — %s | %s", c["post"], c["views"], game, dur,
+                 "OK" if verdict.get("ok") else "НЕТ", verdict.get("reason"), verdict.get("title"))
+        if not verdict.get("ok") or not verdict.get("title"):
+            if "ИИ не ответил" not in str(verdict.get("reason")):
+                state.data["rejected"].append(c["post"])
+            continue
+        out = OUT / f"{key}.mp4"
+        OUT.mkdir(exist_ok=True)
+        layout = clips.render(src, out.resolve(), ban, info, work.resolve(), words)
+        meta = {"post": c["post"], "views": c["views"], "caption": verdict["title"], "seconds": round(dur, 1),
+                "game": game, "layout": layout,
+                "credit": f"Стример: https://twitch.tv/{c['channel']}\nИгра: {game}"}
+        (OUT / f"{key}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+        state.data["used"].append(c["post"])
+        state.save()
+        made.append((out, meta))
+        log.info("Готово: %s (%s)", out.name, layout)
+    state.data["rejected"] = state.data["rejected"][-3000:]
+    state.save()
+    return made
+
+
+def make(cfg, state, want, cache_state=None):
+    """Finds and renders `want` memes. Returns [(file, meta)]."""
+    if cfg.source == "twitch":
+        return make_clips(cfg, state, want)
+    if cfg.compile_to:
+        return make_compilation(cfg, state, want, cache_state)
+    ban, info = banner.prepare(cfg)
+    log.info("Ищу мемы…")
+    cands = sources.candidates(cfg, cache_state or state)
+    other_used, other_hashes, other_frames = taken_elsewhere(state)
+    done = set(state.data["used"]) | set(state.data["rejected"]) | other_used
+    made, tries = [], 0
+    for c in cands:
+        if len(made) >= want or tries >= want * 12:
+            break
+        if c["post"] in done:
+            continue
+        tries += 1
+        key = c["post"].replace("/", "_")
+        work = WORK / key
+        work.mkdir(parents=True, exist_ok=True)
+        src = work / "src.mp4"
+        try:
+            src.write_bytes(get(c["video"], timeout=180))
+        except Exception as e:
+            log.warning("  %s: не скачалось (%s)", c["post"], e)
+            continue
+        if c.get("cut") and c.get("check_banner"):
+            sdur = probe(src)[0] or 0
+            pk = judge.playerok_banner(cfg, src, sdur) if sdur else None
+            if pk is not False:  # Playerok banner (or the AI could not tell) — that author is a Playerok participant
+                log.info("  %s: в исходнике баннер Playerok — не берём", c["post"])
+                state.data["rejected"].append(c["post"])
+                continue
+        if c.get("cut"):  # their circle without their background, banner and captions
+            cut = work / "cut.mp4"
+            try:
+                found = circle.cut(src, cut)
+            except Exception as e:
+                log.warning("  %s: не получилось вырезать круг (%s)", c["post"], e)
+                found = False
+            if not found:
+                log.info("  %s: круг не найден — пропускаю", c["post"])
+                state.data["rejected"].append(c["post"])
+                continue
+            src = cut
+        dur, w, h, has_audio = probe(src)
+        if not has_audio or loudness(src) < -50:  # Instagram gives some Reels without their music — skip those
+            log.info("  %s: без звука — пропускаю", c["post"])
+            state.data["rejected"].append(c["post"])
+            continue
+        if not (cfg.min_seconds <= dur <= cfg.max_seconds):
+            log.info("  %s: %.0f с — не подходит по длине", c["post"], dur)
+            state.data["rejected"].append(c["post"])
+            continue
+        fp = sources.fingerprint(src, min(1.0, dur / 2))
+        # the same meme re-uploaded by another account (trimmed, framed differently): by picture and by sound
+        seen = state.data.get("frames", []) + other_frames
+        dense = sources.frame_hashes(src, 0.25, 240)
+        sound = sources.audio_prints(src)
+        if any(sources.close(fp, h2) for h2 in state.data["hashes"] + other_hashes) or \
+                any(sources.same_meme(dense, x.get("h")) for x in seen) or \
+                sources.audio_match(sound, [x.get("a") for x in seen]):
+            log.info("  %s: этот мем уже был", c["post"])
+            state.data["rejected"].append(c["post"])
+            continue
+        verdict = judge.check(cfg, src, dur, c["text"])
+        log.info("  %s (%d просм., ×%.1f): %s, смешно %s/10 — %s", c["post"], c["views"], c["score"],
+                 "OK" if verdict.get("ok") else "НЕТ", verdict.get("funny"), verdict.get("reason"))
+        if not verdict.get("ok") or float(verdict.get("funny") or 0) < float(cfg.min_funny if cfg.min_funny is not None else 5):
+            if "ИИ не ответил" not in str(verdict.get("reason")):
+                state.data["rejected"].append(c["post"])
+            continue
+        if cfg.require_games and not verdict.get("games"):  # FunPay pays only for videos about games
+            log.info("  %s: не про игры — не для этого канала", c["post"])
+            state.data["rejected"].append(c["post"])
+            continue
+        out = OUT / f"{key}.mp4"
+        OUT.mkdir(exist_ok=True)
+        bgs = sorted((BASE / (cfg.backgrounds or "backgrounds")).glob("*.jpg"))
+        bg = random.choice(bgs) if bgs else None
+        render.render(src, out.resolve(), ban, info, background=bg,
+                      caption=(verdict.get("caption") or "") if cfg.caption_on_video else "",
+                      round_video=c["round"], work=work.resolve())
+        meta = {"post": c["post"], "views": c["views"], "caption": verdict.get("caption") or "",
+                "funny": verdict.get("funny"), "seconds": round(dur, 1)}
+        (OUT / f"{key}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+        state.data["used"].append(c["post"])
+        state.data["hashes"].append(fp)
+        state.data["frames"] = (state.data.get("frames", []) + [{"post": c["post"], "h": sources.frame_hashes(src),
+                                                                 "a": sound[0] if sound else None}])[-200:]
+        state.save()
+        made.append((out, meta))
+        log.info("Готово: %s", out.name)
+    state.data["rejected"] = state.data["rejected"][-3000:]
+    state.save()
+    return made
+
+
+def gate(cfg, state, who):
+    """Does this channel post in this run? (pause, keys, every N-th run, no two posts too close together)"""
+    yt = cfg.platform == "youtube"
+    if cfg.paused:
+        log.info("%s: на паузе", who)
+        return False
+    if yt and not youtube.connected(cfg):
+        log.info("%s: YouTube ещё не подключён — пропускаю запуск", who)
+        return False
+    if not yt and not insta.token(cfg, state):
+        log.info("%s: Instagram ещё не подключён — пропускаю запуск", who)
+        return False
+    every = int(cfg.every or 1)  # an extra channel may post only in every N-th run (saves GitHub minutes)
+    if cfg.thrifty and SAVING:  # the month's free GitHub minutes would not last — this channel posts less for now
+        every = max(every, 2)
+    state.data["runs"] = int(state.data.get("runs", 0)) + 1
+    state.save()
+    if (state.data["runs"] - 1) % every:
+        log.info("%s: в этот запуск не публикую (раз в %d запуска)", who, every)
+        return False
+    last = next((p.get("time") for p in reversed(state.data["posted"]) if not p.get("failed")), None)
+    if last:  # two triggers close together (cron-job.org + GitHub) must not give two Reels in a row
+        mins = (time.time() - time.mktime(time.strptime(last, "%Y-%m-%d %H:%M"))) / 60
+        if mins < int(cfg.min_gap_minutes or 40):
+            log.info("%s: последний ролик был %d мин назад — пропускаю запуск", who, mins)
+            return False
+    if not yt and state.data.get("token_checked") != time.strftime("%Y-%m-%d"):  # once a day is enough
+        days = insta.token_days_left(cfg)
+        state.data["token_checked"] = time.strftime("%Y-%m-%d")
+        state.save()
+        if days is not None and days < 14:
+            tg(cfg, f"⚠️ {who}: доступ к Instagram закончится через {max(0, int(days))} дн. — попроси Claude продлить токен")
+    return True
+
+
+def _posted(cfg, state, who, post, mid, link, caption):
+    state.data["posted"].append({"post": post, "media_id": mid, "link": link, "time": time.strftime("%Y-%m-%d %H:%M")})
+    state.save()
+    log.info("%s: опубликовано в Instagram: %s", who, link or mid)
+    tg(cfg, f"😂 {who}: новый ролик в Instagram\n{caption or ''}\n{link}")
+
+
+def post_ready(cfg, state, who):
+    """Publishes the Reel uploaded in the previous run — takes seconds, so posts go out right on time."""
+    p = state.data.get("ready")
+    if not p:
+        return False
+    state.data["ready"] = None
+    state.save()
+    age_h = (time.time() - p.get("at", 0)) / 3600
+    st = insta.status(cfg, p["cid"]) if age_h < 20 else "EXPIRED"
+    if st == "IN_PROGRESS":  # uploaded without waiting last time — normally long done, but give it a moment
+        st = insta.wait_ready(cfg, p["cid"], 120)
+    if st != "FINISHED":
+        log.warning("%s: заготовленный ролик %s не годится (%s) — сделаю новый", who, p["post"], st)
+        state.data["rejected"].append(p["post"])
+        state.save()
+        return False
+    try:
+        mid, link = insta.finalize(cfg, p["cid"])
+    except Exception as e:
+        log.warning("%s: заготовленный ролик не опубликовался (%s) — сделаю новый", who, e)
+        return False
+    _posted(cfg, state, who, p["post"], mid, link, p.get("caption"))
+    return True
+
+
+def prepare(cfg, state, who, cache_state=None, publish_now=False):
+    """Makes the next Reel and uploads it to Instagram. publish_now — publish right away (nothing was ready),
+    otherwise it waits as «ready» for the next run. A video Instagram refuses is dropped and another one made."""
+    cover = insta.cover_url(cfg, state)
+    for attempt in range(2):
+        made = make(cfg, state, 1, cache_state)
+        if not made:
+            tg(cfg, f"😂 {who}: не нашёл подходящих мемов, попробую в следующий запуск")
+            return False
+        out, meta = made[0]
+        caption = (random.choice(cfg.post_captions or [meta["caption"] or ""]) + "\n\n" + (cfg.hashtags or "")).strip()
+        try:
+            cid = insta.upload(cfg, state, out, caption, cover=cover, wait=publish_now)
+        except RuntimeError as e:
+            if "ProcessingFailed" not in str(e):
+                raise
+            log.warning("%s: Instagram не принял ролик %s — беру другой", who, meta["post"])
+            state.data["rejected"].append(meta["post"])
+            state.save()
+            continue
+        if publish_now:
+            mid, link = insta.finalize(cfg, cid)
+            _posted(cfg, state, who, meta["post"], mid, link, meta["caption"])
+        else:
+            state.data["ready"] = {"cid": cid, "post": meta["post"], "caption": meta["caption"], "at": time.time()}
+            state.save()
+            log.info("%s: следующий ролик загружен и ждёт своего запуска (%s)", who, meta["post"])
+        return True
+    return False
+
+
+def run_youtube(cfg, state, who, cache_state=None):
+    made = make(cfg, state, int(cfg.posts_per_run or 1), cache_state)
+    for out, meta in made:
+        title = (meta["caption"] or random.choice(cfg.yt_titles or ["Игровой мем"])).strip()
+        title = f"{title} #shorts"
+        desc = (f"{meta['caption']}\n\n" if meta["caption"] else "") + (meta["credit"] + "\n\n" if meta.get("credit") else "") \
+            + (cfg.hashtags or "")
+        vid, link = youtube.upload(cfg, out, title, desc.strip(), cfg.yt_tags or [])
+        state.data["posted"].append({"post": meta["post"], "media_id": vid, "link": link,
+                                     "time": time.strftime("%Y-%m-%d %H:%M")})
+        state.save()
+        log.info("Опубликовано на YouTube: %s", link)
+        tg(cfg, f"🎮 {who}: новый Shorts\n{title}\n{link}")
+    if not made and state.data.get("empty_told") != time.strftime("%Y-%m-%d"):  # at most once a day
+        state.data["empty_told"] = time.strftime("%Y-%m-%d")
+        state.save()
+        tg(cfg, f"🎮 {who}: не нашёл подходящих клипов, попробую в следующий запуск")
+
+
+SAVING = False
+
+
+def _gh(path):
+    import json
+    import urllib.request
+    req = urllib.request.Request(f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/{path}",
+                                 headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
+                                          "Accept": "application/vnd.github+json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def _billed(run):
+    """Minutes GitHub counts for a finished run (one job per workflow here, rounded up to a whole minute)."""
+    import calendar
+    import math
+    ts = lambda x: calendar.timegm(time.strptime(x, "%Y-%m-%dT%H:%M:%SZ"))
+    return math.ceil(max(ts(run["updated_at"]) - ts(run["run_started_at"]), 1) / 60)
+
+
+def minute_guard(cfg, state):
+    """GitHub gives a fixed number of free Actions minutes a month (2000). Counts what this month's runs used and
+    forecasts the rest of the month; if it would not last, «thrifty» channels post only every 2nd run until it does."""
+    global SAVING
+    import calendar
+    import datetime as dt
+    if cfg.minutes_guard is False:  # a public repository: GitHub Actions minutes are free and unlimited
+        return
+    SAVING = bool(state.data.get("saving"))
+    if not os.environ.get("GITHUB_TOKEN") or not os.environ.get("GITHUB_REPOSITORY"):
+        return
+    now = dt.datetime.now(dt.timezone.utc)
+    start = now.strftime("%Y-%m-01")
+    try:
+        runs, page = [], 1
+        while True:
+            d = _gh(f"actions/runs?created=>={start}&per_page=100&page={page}")
+            runs += d.get("workflow_runs", [])
+            if len(d.get("workflow_runs", [])) < 100 or page >= 10:
+                break
+            page += 1
+    except Exception as e:
+        log.warning("Минуты GitHub: не удалось посчитать (%s) — оставляю как было", e)
+        return
+    done = [r for r in runs if r.get("status") == "completed" and r.get("run_started_at")]
+    used = sum(_billed(r) for r in done)
+    mine = [_billed(r) for r in done if r.get("path", "").endswith("/run.yml")][:20]  # newest first
+    guess, k = float(cfg.minutes_per_run_guess or 5), 10  # a few runs early in the month mustn't swing the forecast
+    avg = (sum(mine) + guess * k) / (len(mine) + k)
+    hours = [int(h) for h in (cfg.run_hours_utc or [6, 7, 9, 11, 13, 15, 16, 17, 18, 19])]
+    last_day = calendar.monthrange(now.year, now.month)[1]
+    left, t = 0, now.replace(minute=0, second=0, microsecond=0) + dt.timedelta(hours=1)
+    while t.month == now.month:
+        left += t.hour in hours
+        t += dt.timedelta(hours=1)
+    limit = int(cfg.minutes_limit or 2000) - int(cfg.minutes_reserve or 100)
+    forecast = used + avg * (left + 1)
+    extra = float(cfg.thrifty_minutes_per_run or 0.9)  # what thrifty channels add per run when posting every time
+    was = SAVING
+    if not SAVING and forecast > limit:
+        SAVING = True
+    elif SAVING and forecast + extra * left < limit - 50:
+        SAVING = False
+    log.info("Минуты GitHub: потрачено %d, прогноз до %d.%02d — %d из %d (%.1f мин за запуск, осталось запусков %d)%s",
+             used, last_day, now.month, forecast, limit, avg, left, " — экономлю" if SAVING else "")
+    if SAVING != was:
+        state.data["saving"] = SAVING
+        state.save()
+        names = ", ".join(load_config(n).name or n for n in (cfg.profiles or {}) if (cfg.profiles[n] or {}).get("thrifty"))
+        tg(cfg, (f"💸 Минут GitHub до конца месяца впритык — {names} временно выходит реже (раз в 2 запуска). "
+                 if SAVING else f"✅ Минут GitHub снова хватает — {names} опять выходит каждый запуск. ")
+           + f"Потрачено {used} из {limit + int(cfg.minutes_reserve or 100)}.")
+
+
+def run_all(cfg, state):
+    """1) every Instagram channel publishes the Reel it prepared last time (on time, seconds after the start);
+    2) then each channel prepares the next one (and YouTube channels make and upload theirs)."""
+    try:
+        minute_guard(cfg, state)
+    except Exception:
+        log.error(traceback.format_exc())
+    chans = [("main", cfg, state, None)]
+    for name in (cfg.profiles or {}):
+        chans.append((name, load_config(name), State(f"state_{name}.json"), state))
+    live = []
+    for name, c, st, cache in chans:
+        who = f"Мем-бот ({c.name})" if c.name else "Мем-бот"
+        try:
+            if gate(c, st, who):
+                live.append((name, c, st, cache, who))
+        except sources.MetaBlocked:
+            raise
+        except Exception:
+            log.error(traceback.format_exc())
+            tg(cfg, f"⚠️ {who} упал:\n" + traceback.format_exc()[-1200:])
+    done_now = {}
+    for name, c, st, cache, who in live:  # step 1 — quick publishing
+        if c.platform != "youtube":
+            try:
+                done_now[name] = post_ready(c, st, who)
+            except sources.MetaBlocked:
+                raise
+            except Exception:
+                log.error(traceback.format_exc())
+                done_now[name] = False
+    for name, c, st, cache, who in live:  # step 2 — preparing
+        try:
+            if c.platform == "youtube":
+                run_youtube(c, st, who, cache)
+            else:
+                if not done_now.get(name):  # nothing was ready — publish now, then prepare the next one
+                    prepare(c, st, who, cache, publish_now=True)
+                prepare(c, st, who, cache, publish_now=False)
+        except sources.MetaBlocked:
+            raise
+        except Exception:
+            log.error(traceback.format_exc())
+            tg(cfg, f"⚠️ {who} упал:\n" + traceback.format_exc()[-1200:])
+
+
+def main():
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S")
+    for noisy in ("httpx", "huggingface_hub", "faster_whisper", "googleapiclient"):
+        logging.getLogger(noisy).setLevel(logging.WARNING)
+    cfg = load_config()
+    state = State()
+    args = sys.argv[1:] or ["run"]
+    try:
+        if args[0] == "make":  # make N [profile] — render only, nothing is published
+            if len(args) > 2:
+                make(load_config(args[2]), State(f"state_{args[2]}.json"), int(args[1]), cache_state=state)
+            else:
+                make(cfg, state, int(args[1]) if len(args) > 1 else 1)
+        elif args[0] == "run":
+            run_all(cfg, state)
+        else:
+            print(__doc__)
+    except sources.MetaBlocked:
+        log.error("Meta закрыла приложению доступ к аккаунту")
+        tg(cfg, "⚠️ Мем-бот: Meta закрыла доступ («необычные действия в аккаунте разработчика»). Зайди на "
+                "developers.facebook.com и нажми «Подтвердить аккаунт» — код придёт на почту, "
+                "потом капча. После этого бот продолжит сам.")
+        sys.exit(1)
+    except Exception:
+        log.error(traceback.format_exc())
+        if args[0] == "make":  # test renders never alarm Telegram
+            raise
+        msg = traceback.format_exc()
+        if "Cannot call API" in msg:
+            msg = "Meta закрыла доступ — зайди на developers.facebook.com и подтверди аккаунт (код на почту, потом капча)."
+        tg(cfg, "⚠️ Мем-бот упал:\n" + msg[-1500:])
+        raise
+
+
+if __name__ == "__main__":
+    main()

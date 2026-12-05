@@ -1,0 +1,170 @@
+"""Settings, paths, state and small helpers."""
+import json
+import logging
+import os
+import re
+import subprocess
+import urllib.request
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent.parent
+WORK = BASE / "work"
+OUT = BASE / "out"
+FONTS = BASE / "fonts"
+log = logging.getLogger("meme")
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+
+DEFAULTS = {
+    "channels": ["community_memy", "video_smeshnye", "yu6_6kan", "kruglyashiki", "Fun_vidos", "degrag"],
+    # Instagram «кружок» accounts (business/creator ones — the API sees only those)
+    "ig_accounts": ["kloperisos"],
+    "ig_check_banner": [],       # accounts whose videos are skipped when the original shows a Playerok banner
+    "min_views": 50000,          # take only memes that already took off
+    "min_seconds": 5,
+    "max_seconds": 75,
+    # Playerok banners (public Yandex Disk folder from the Playerok UGC rules)
+    "banner_disk": "https://disk.yandex.ru/d/D_g2CsSWXOLs0g",
+    "banner_paths": {"default": "/MP4/Instagram/instagram1.mp4", "2026-11": "/MP4/GTA VI/gta1.mp4"},
+    "gemini_api_key": "",
+    "gemini_model": "gemini-flash-lite-latest",  # ~3 s per check instead of ~2 min
+    "telegram_token": "",
+    "telegram_chat": "",
+    "instagram_token": "",
+    "instagram_user_id": "",
+    "posts_per_run": 1,
+    "caption_on_video": False,   # white plate with a caption on the video (off: the text goes only to the post)
+}
+
+
+class Config(dict):
+    def __getattr__(self, k):
+        return self.get(k)
+
+
+SECRET_KEYS = ("instagram_token", "instagram_user_id", "gemini_api_key", "telegram_token", "telegram_chat")
+
+
+def parse_secret(text):
+    """The GitHub secret BOT_CONFIG is pasted by hand, so a long key may wrap onto a new line or get spaces:
+    known fields are read line by line — the value is everything up to the next field, without spaces and quotes."""
+    import yaml
+    out = {}
+    try:
+        d = yaml.safe_load(text)
+        if isinstance(d, dict):
+            out.update(d)
+    except yaml.YAMLError:
+        pass
+    marks = list(re.finditer(r"^[ \t]*(" + "|".join(SECRET_KEYS) + r")[ \t]*:", text, re.M))
+    for i, m in enumerate(marks):
+        end = marks[i + 1].start() if i + 1 < len(marks) else len(text)
+        val = re.sub(r"\s+", "", text[m.end():end]).strip("\"'")
+        if val:
+            out[m.group(1)] = val
+    return out
+
+
+_PAGE_TOKEN = {}
+
+
+def page_token(data):
+    """The secret may hold the long-lived user key (from «Продлить маркер доступа»): then take from it the
+    never-expiring key of the Page our Instagram is linked to. A Page key stays as it is."""
+    tok, ig = data.get("instagram_token"), str(data.get("instagram_user_id") or "")
+    if not tok or not ig:
+        return tok
+    if tok in _PAGE_TOKEN:
+        return _PAGE_TOKEN[tok]
+    import urllib.parse
+    res = tok
+    try:
+        q = urllib.parse.urlencode({"fields": "access_token,instagram_business_account", "limit": 100, "access_token": tok})
+        with urllib.request.urlopen(f"https://graph.facebook.com/v27.0/me/accounts?{q}", timeout=60) as r:
+            pages = json.load(r).get("data", [])
+        for pg in pages:
+            if str((pg.get("instagram_business_account") or {}).get("id")) == ig and pg.get("access_token"):
+                res = pg["access_token"]
+                break
+    except Exception:
+        pass  # already a Page key (or Meta did not answer — the key is used as it is)
+    if os.environ.get("GITHUB_ACTIONS"):
+        print(f"::add-mask::{res}", flush=True)  # the repository is public: keys must never reach the logs
+    _PAGE_TOKEN[tok] = res
+    return res
+
+
+def load_config(profile=None):
+    """Channel settings: config.yaml (public) + the GitHub secret BOT_CONFIG (keys)."""
+    import yaml
+    data = dict(DEFAULTS)
+    p = BASE / "config.yaml"
+    if p.exists():
+        data.update(yaml.safe_load(p.read_text(encoding="utf-8")) or {})
+    secret = os.environ.get("BOT_CONFIG") or ""
+    if secret.strip():
+        data.update({k: v for k, v in parse_secret(secret).items() if v not in (None, "")})
+        if os.environ.get("GITHUB_ACTIONS"):
+            for k in ("instagram_token", "gemini_api_key", "telegram_token"):
+                if data.get(k):
+                    print(f"::add-mask::{data[k]}", flush=True)
+    data["instagram_token"] = page_token(data)
+    if profile:
+        over = (data.get("profiles") or {}).get(profile) or {}
+        main_token = data.get("instagram_token")
+        data.update(over)
+        data["profile"] = profile
+        if data.get("instagram_token") == main_token and data.get("platform") != "youtube":
+            data["instagram_token"] = ""  # an extra Instagram channel never borrows the main channel's key
+        # (a YouTube channel only reads the meme sources through Momo's key, it never posts to Instagram)
+    return Config(data)
+
+
+class State:
+    def __init__(self, name="state.json"):
+        self.path = BASE / name
+        self.data = json.loads(self.path.read_text(encoding="utf-8")) if self.path.exists() else {}
+        self.data.setdefault("used", [])      # telegram posts already taken ("channel/123")
+        self.data.setdefault("hashes", [])    # picture fingerprints, so the same meme from another channel is skipped
+        self.data.setdefault("rejected", [])  # posts the AI filter rejected
+        self.data.setdefault("posted", [])    # what went to Instagram
+
+    def save(self):
+        self.path.write_text(json.dumps(self.data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def get(url, timeout=60, data=None, headers=None):
+    req = urllib.request.Request(url, data=data, headers={**UA, **(headers or {})})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def probe(path):
+    """(duration, width, height, has_audio)."""
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height:format=duration",
+                        "-of", "json", str(path)], capture_output=True, text=True)
+    d = json.loads(r.stdout or "{}")
+    v = next((s for s in d.get("streams", []) if s.get("codec_type") == "video"), {})
+    a = any(s.get("codec_type") == "audio" for s in d.get("streams", []))
+    return float(d.get("format", {}).get("duration") or 0), int(v.get("width") or 0), int(v.get("height") or 0), a
+
+
+def loudness(path):
+    """Mean volume in dB (-91 = silence)."""
+    import re
+    r = subprocess.run(["ffmpeg", "-v", "info", "-i", str(path), "-af", "volumedetect", "-vn", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    m = re.search(r"mean_volume:\s*(-?[\d.]+) dB", r)
+    return float(m.group(1)) if m else -91.0
+
+
+def tg(cfg, text):
+    """Message to the owner's Telegram; never breaks the bot."""
+    if not (cfg.telegram_token and cfg.telegram_chat):
+        return
+    import urllib.parse
+    try:
+        body = urllib.parse.urlencode({"chat_id": cfg.telegram_chat, "text": text[:4000],
+                                       "disable_web_page_preview": "true"}).encode()
+        get(f"https://api.telegram.org/bot{cfg.telegram_token}/sendMessage", data=body, timeout=20)
+    except Exception as e:
+        log.warning("Telegram: %s", e)

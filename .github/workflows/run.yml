@@ -1,0 +1,57 @@
+name: run
+on:
+  # 10 запусков в день (Ташкент 11:40 … 00:40). Основной вызов — cron-job.org, расписание GitHub — запасное:
+  # если сработают оба, второй ролик не выйдет (бот держит не меньше 40 минут между роликами).
+  workflow_dispatch:
+  schedule:
+    - cron: "40 6,7,9,11,13,15,16,17,18,19 * * *"
+concurrency: bomba-run
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: month
+        run: echo "m=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+      # баннер Playerok меняется не чаще раза в месяц — скачанная и подготовленная копия живёт весь месяц
+      - uses: actions/cache@v4
+        with:
+          path: work/banner
+          key: banner-${{ steps.month.outputs.m }}-${{ hashFiles('memebot/banner.py') }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/cache@v4
+        id: ff
+        with:
+          path: ~/ffmpeg
+          key: ffmpeg-static-v1
+      - name: Get ffmpeg
+        if: steps.ff.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/ffmpeg && cd ~/ffmpeg
+          curl -sL https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz \
+            | tar -xJ --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe'
+      - name: Install
+        run: |
+          echo "$HOME/ffmpeg" >> "$GITHUB_PATH"
+          pip install -q -r requirements.txt
+      - name: Bot
+        env:
+          BOT_CONFIG: ${{ secrets.BOT_CONFIG }}
+        run: |
+          if [ -z "$BOT_CONFIG" ]; then echo "Секрет BOT_CONFIG ещё не добавлен — пропускаю запуск"; exit 0; fi
+          python bot.py run
+      - name: Save state
+        if: always()
+        run: |
+          git config user.email bot@users.noreply.github.com && git config user.name bot
+          git add state.json 2>/dev/null || true
+          git commit -qm "state" || exit 0
+          git pull -q --rebase origin main && git push -q origin HEAD:main

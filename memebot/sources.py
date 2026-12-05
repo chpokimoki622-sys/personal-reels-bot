@@ -1,0 +1,252 @@
+"""Where memes come from: round-video meme accounts on Instagram (Graph API, only videos that already took off)
+and public Telegram channels (their web preview: t.me/s/<channel>)."""
+import base64
+import html
+import re
+import statistics
+import subprocess
+
+import numpy as np
+
+from .common import get, log
+
+
+def _views(s):
+    s = s.strip().replace(",", ".")
+    m = re.match(r"([\d.]+)\s*([KM]?)", s)
+    if not m:
+        return 0
+    v = float(m.group(1))
+    return int(v * {"K": 1_000, "M": 1_000_000}.get(m.group(2), 1))
+
+
+def channel_posts(ch, pages=2):
+    """Video posts of a channel: [{post, video, views, text, round}] (newest pages)."""
+    out, before = [], None
+    for _ in range(pages):
+        url = f"https://t.me/s/{ch}" + (f"?before={before}" if before else "")
+        try:
+            page = get(url, timeout=40).decode("utf-8", "ignore")
+        except Exception as e:
+            log.warning("Telegram %s: %s", ch, e)
+            break
+        posts = re.split(r'<div class="tgme_widget_message_wrap', page)[1:]
+        if not posts:
+            break
+        ids = []
+        for p in posts:
+            post = re.search(r'data-post="([^"]+)"', p)
+            vid = re.search(r'<video[^>]+src="([^"]+)"', p)
+            v = re.search(r'tgme_widget_message_views">([^<]+)<', p)
+            txt = re.search(r'tgme_widget_message_text[^>]*>(.*?)</div>', p, re.S)
+            if post:
+                ids.append(int(post.group(1).split("/")[-1]))
+            if not (post and vid):
+                continue
+            text = re.sub(r"<br\s*/?>", "\n", html.unescape(txt.group(1))) if txt else ""
+            text = re.sub(r"<[^>]+>", "", text)
+            out.append({"post": post.group(1), "video": html.unescape(vid.group(1)),
+                        "views": _views(v.group(1)) if v else 0, "text": text.strip(),
+                        "round": "roundvideo" in p, "channel": ch,
+                        "has_link": bool(re.search(r"https?://|t\.me/", p.split("tgme_widget_message_text")[-1][:3000]))})
+        before = min(ids) if ids else None
+        if not before:
+            break
+    return out
+
+
+class MetaBlocked(RuntimeError):
+    pass
+
+
+def ig_posts(cfg, username, pages=6, state=None, check_banner=False):
+    """Videos of an Instagram «кружок» account with their view counts (newest ~300: 3 channels × 10 a day use up
+    the fresh hits, so older ones that took off are taken too — still only from 50 thousand views).
+    The listing is kept for 12 hours in state, so the bot asks Meta rarely (many calls look like «unusual activity»)."""
+    import time as _t
+    from . import insta
+    cache = state.data.setdefault("ig_cache", {}) if state is not None else {}
+    got = cache.get(username)
+    if (got and _t.time() - got["t"] < 12 * 3600 and got.get("pages", 2) >= pages
+            and all("timestamp" in m for m in got["media"])):
+        media = got["media"]
+    else:
+        media, after = [], None
+        for _ in range(pages):
+            page = f".after({after})" if after else ""
+            f = (f"business_discovery.username({username}){{media.limit(50){page}"
+                 "{id,media_type,view_count,media_url,permalink,timestamp}}")
+            try:
+                d = insta.api(cfg, insta.user_id(cfg), fields=f)["business_discovery"]["media"]
+            except Exception as e:
+                if "Cannot call API" in str(e):
+                    raise MetaBlocked(str(e)) from None
+                log.warning("Instagram %s: %s", username, e)
+                break
+            media += [{k: m.get(k) for k in ("id", "view_count", "media_url", "permalink", "timestamp")}
+                      for m in d.get("data", []) if m.get("media_type") == "VIDEO" and m.get("media_url")]
+            after = d.get("paging", {}).get("cursors", {}).get("after")
+            if not after or not d.get("data"):
+                break
+        if media:
+            cache[username] = {"t": _t.time(), "media": media, "pages": pages}
+    return [{"post": f"ig/{username}/{m['id']}", "video": m["media_url"], "views": m.get("view_count") or 0,
+             "text": "", "round": True, "cut": True, "check_banner": check_banner, "channel": username,
+             "link": m.get("permalink"), "when": m.get("timestamp") or ""} for m in media]
+
+
+def candidates(cfg, state=None):
+    """Videos that already took off (≥ min_views), the newest first. Instagram «кружок» accounts go first:
+    their memes are already in a circle and their counts are real Reels views."""
+    min_views = int(cfg.min_views or 0)
+    ig = []
+    if insta_ready(cfg):
+        for u in cfg.ig_accounts or []:
+            ps = ig_posts(cfg, u, state=state, check_banner=u in (cfg.ig_check_banner or []))
+            hits = [p for p in ps if p["views"] >= min_views]
+            log.info("  @%s: %d видео, из них %d набрали от %d просмотров", u, len(ps), len(hits), min_views)
+            ig += hits
+    # fresh hits first: memes that took off in the last days are what people are watching right now
+    ig.sort(key=lambda p: p.get("when") or "", reverse=True)
+    for p in ig:
+        p["score"] = p["views"] / max(1, min_views)
+    allp = []
+    for ch in cfg.channels or []:
+        ps = channel_posts(ch)
+        if not ps:
+            continue
+        med = statistics.median([p["views"] for p in ps]) or 1
+        for p in ps:
+            p["score"] = p["views"] / med * (1.5 if p["round"] else 1.0)  # «кружки» fit the circle best
+        hits = [p for p in ps if p["views"] >= min_views]
+        log.info("  %s: %d видео, обычно %d просмотров, от %d — %d", ch, len(ps), med, min_views, len(hits))
+        allp += hits
+    allp.sort(key=lambda p: -p["score"])
+    return ig + allp
+
+
+def insta_ready(cfg):
+    from . import insta
+    return bool(insta.token(cfg))
+
+
+def fingerprint(path, at=1.0):
+    """64-bit picture hash of one frame (the same meme from another channel gives a close hash)."""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{at:.2f}", "-i", str(path), "-frames:v", "1",
+                          "-vf", "scale=9:8,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout
+    if len(raw) < 72:
+        return None
+    a = np.frombuffer(raw[:72], np.uint8).reshape(8, 9).astype(int)
+    bits = (a[:, 1:] > a[:, :-1]).flatten()
+    return "%016x" % int("".join("1" if b else "0" for b in bits), 2)
+
+
+def frame_hashes(path, step=0.5, limit=48):
+    """Picture hashes of a frame every `step` s, middle of the picture only (flat frames — black screens, fades —
+    skipped). The same meme re-uploaded by another account, trimmed or framed a bit differently, shares many."""
+    # only the middle of the picture: the corners around a cut-out circle are the uploader's own background
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-vf",
+                          f"fps=1/{step},crop=trunc(iw*0.68/2)*2:trunc(ih*0.68/2)*2,scale=9:8,format=gray",
+                          "-f", "rawvideo", "-"], capture_output=True).stdout
+    out = []
+    for i in range(0, len(raw) - 71, 72):
+        a = np.frombuffer(raw[i:i + 72], np.uint8).reshape(8, 9).astype(int)
+        if a.std() < 6:
+            continue
+        bits = (a[:, 1:] > a[:, :-1]).flatten()
+        if not 10 < bits.sum() < 54:  # a plain wall or a soft gradient — says nothing about which meme it is
+            continue
+        out.append("%016x" % int("".join("1" if b else "0" for b in bits), 2))
+    if len(out) > limit:  # long meme — keep an even spread
+        out = [out[round(k * (len(out) - 1) / (limit - 1))] for k in range(limit)]
+    return out
+
+
+def same_meme(new, old, limit=6):
+    """`new` — hashes every 0.25 s of a candidate, `old` — stored hashes of a meme we posted (every ~0.5 s).
+    The same meme when enough of the old frames reappear in the new one."""
+    if not new or not old:
+        return False
+    a = [int(x, 16) for x in new]
+    hits = sum(1 for y in (int(x, 16) for x in old) if any(bin(x ^ y).count("1") <= limit for x in a))
+    # checked on real re-uploads: the same meme from two accounts matched 38–42 of 48 frames, different memes up to 10
+    return hits >= 4 and hits >= 0.4 * min(len(old), len(new) / 2)
+
+
+def audio_print(path, seconds=30, phase=0):
+    """Coarse audio fingerprint (Haitsma–Kalker style): 16 bits every 1/8 s — signs of how the energy in 17 bands
+    from 300 Hz to 3 kHz changes. The same meme keeps its sound whatever crop, zoom or background another account
+    gave the picture. Base64 text (~640 chars for 30 s)."""
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-t", str(seconds), "-vn", "-ac", "1", "-ar", "8000",
+                          "-f", "s16le", "-"], capture_output=True).stdout
+    x = np.frombuffer(pcm[:len(pcm) // 2 * 2], np.int16).astype(np.float32)[phase:]
+    n, hop = 2048, 1000
+    if len(x) < n + hop * 24:  # under ~3 s of sound
+        return None
+    freqs = np.fft.rfftfreq(n, 1 / 8000)
+    edges = np.geomspace(300, 3000, 18)
+    bands = [np.where((freqs >= lo) & (freqs < hi))[0] for lo, hi in zip(edges[:-1], edges[1:])]
+    frames = np.lib.stride_tricks.sliding_window_view(x, n)[::hop] * np.hanning(n)
+    spec = np.abs(np.fft.rfft(frames, axis=1)) ** 2
+    e = np.log(np.stack([spec[:, b].sum(1) for b in bands], 1) + 1.0)
+    d = e[:, :-1] - e[:, 1:]
+    bits = (d[1:] - d[:-1]) > 0
+    words = (bits * (1 << np.arange(16))).sum(1).astype(np.uint16)
+    return base64.b64encode(words.tobytes()).decode()
+
+
+def audio_prints(path, seconds=30):
+    """The fingerprint taken from 4 starting points 1/32 s apart — a candidate is compared with all of them, so a
+    re-upload trimmed at any moment still lines up with what we stored."""
+    return [p for p in (audio_print(path, seconds, ph) for ph in (0, 250, 500, 750)) if p]
+
+
+_POP = np.array([bin(i).count("1") for i in range(256)], np.uint16)
+
+
+def audio_distance(p1, p2, min_overlap=40, max_shift=96):
+    """Lowest share of differing bits over all alignments (±12 s): ~0.5 for unrelated sound, low for the same."""
+    if not p1 or not p2:
+        return 1.0
+    a = np.frombuffer(base64.b64decode(p1), np.uint16)
+    b = np.frombuffer(base64.b64decode(p2), np.uint16)
+    best = 1.0
+    for k in range(-max_shift, max_shift + 1):
+        x, y = (a[k:], b) if k >= 0 else (a, b[-k:])
+        m = min(len(x), len(y))
+        if m < min_overlap:
+            continue
+        v = x[:m] ^ y[:m]
+        best = min(best, float((_POP[v & 255] + _POP[v >> 8]).sum()) / (16 * m))
+    return best
+
+
+def audio_match(cands, stored, limit=0.25, min_overlap=40, max_shift=64, length=240):
+    """Is the sound of a candidate (its prints from audio_prints) the same as of any stored meme? Unrelated sound
+    differs in ~45 % of bits, the same meme re-uploaded (trimmed, quieter, re-encoded) in under 10 %."""
+    stored = [p for p in stored if p]
+    if not cands or not stored:
+        return False
+    m = np.zeros((len(stored), length), np.uint16)
+    ok = np.zeros((len(stored), length), bool)
+    for i, p in enumerate(stored):
+        a = np.frombuffer(base64.b64decode(p), np.uint16)[:length]
+        m[i, :len(a)] = a
+        ok[i, :len(a)] = True
+    for c in cands:
+        b = np.frombuffer(base64.b64decode(c), np.uint16)[:length]
+        for k in range(-max_shift, max_shift + 1):  # stored[j + k] against candidate[j]
+            j0, j1 = max(0, -k), min(len(b), length - k)
+            if j1 - j0 < min_overlap:
+                continue
+            x = m[:, j0 + k:j1 + k] ^ b[j0:j1]
+            v = ok[:, j0 + k:j1 + k]
+            n = v.sum(1)
+            bad = ((_POP[x & 255] + _POP[x >> 8]) * v).sum(1)
+            if ((n >= min_overlap) & (bad < limit * 16 * np.maximum(n, 1))).any():
+                return True
+    return False
+
+
+def close(h1, h2, limit=8):
+    return h1 and h2 and bin(int(h1, 16) ^ int(h2, 16)).count("1") <= limit

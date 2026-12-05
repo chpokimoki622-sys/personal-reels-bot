@@ -1,0 +1,6 @@
+# What the scheduled Instagram run needs. The YouTube channel (FunPay) also needs requirements.txt —
+# run.yml installs that automatically when a YouTube profile is not paused.
+pyyaml
+numpy
+pillow
+opencv-python-headless<5
