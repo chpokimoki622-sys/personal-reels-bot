@@ -67,16 +67,17 @@ def parse_secret(text):
 _PAGE_TOKEN = {}
 
 
-def page_token(data):
+def page_token(data, strict=False):
     """The secret may hold the long-lived user key (from «Продлить маркер доступа»): then take from it the
-    never-expiring key of the Page our Instagram is linked to. A Page key stays as it is."""
+    never-expiring key of the Page our Instagram is linked to. A Page key stays as it is.
+    strict — for an extra channel: no Page linked to its Instagram yet → no key (the channel waits quietly)."""
     tok, ig = data.get("instagram_token"), str(data.get("instagram_user_id") or "")
     if not tok or not ig:
         return tok
-    if tok in _PAGE_TOKEN:
-        return _PAGE_TOKEN[tok]
+    if (tok, ig, strict) in _PAGE_TOKEN:
+        return _PAGE_TOKEN[(tok, ig, strict)]
     import urllib.parse
-    res = tok
+    res = None
     try:
         q = urllib.parse.urlencode({"fields": "access_token,instagram_business_account", "limit": 100, "access_token": tok})
         with urllib.request.urlopen(f"https://graph.facebook.com/v27.0/me/accounts?{q}", timeout=60) as r:
@@ -87,9 +88,11 @@ def page_token(data):
                 break
     except Exception:
         pass  # already a Page key (or Meta did not answer — the key is used as it is)
-    if os.environ.get("GITHUB_ACTIONS"):
+    if res is None:
+        res = "" if strict else tok
+    if res and os.environ.get("GITHUB_ACTIONS"):
         print(f"::add-mask::{res}", flush=True)  # the repository is public: keys must never reach the logs
-    _PAGE_TOKEN[tok] = res
+    _PAGE_TOKEN[(tok, ig, strict)] = res
     return res
 
 
@@ -107,6 +110,7 @@ def load_config(profile=None):
             for k in ("instagram_token", "gemini_api_key", "telegram_token"):
                 if data.get(k):
                     print(f"::add-mask::{data[k]}", flush=True)
+    data["_user_token"] = data.get("instagram_token")
     data["instagram_token"] = page_token(data)
     if profile:
         over = (data.get("profiles") or {}).get(profile) or {}
@@ -115,6 +119,10 @@ def load_config(profile=None):
         data["profile"] = profile
         if data.get("instagram_token") == main_token and data.get("platform") != "youtube":
             data["instagram_token"] = ""  # an extra Instagram channel never borrows the main channel's key
+        if not data.get("instagram_token") and data.get("_user_token") and over.get("instagram_user_id"):
+            # the same user key from the secret gives the key of the Page this channel's Instagram is linked to
+            data["instagram_token"] = page_token({"instagram_token": data["_user_token"],
+                                                  "instagram_user_id": over["instagram_user_id"]}, strict=True)
         # (a YouTube channel only reads the meme sources through Momo's key, it never posts to Instagram)
     return Config(data)
 

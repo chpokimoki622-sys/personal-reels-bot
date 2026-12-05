@@ -51,3 +51,23 @@ shared_states:
   - repo: chpokimoki622-sys/meme-reels-bot
     files: [state.json, state_dolphin.json, state_drako.json, frames_extra.json]
     token_env: MEME_STATE_TOKEN
+
+# Второй канал: «Лошадка в круге» (Instagram @horse.17818261). Источники, порог и баннер — общие с Бомбой;
+# бот не даёт двум каналам выложить один и тот же мем. Ключ берётся из того же секрета BOT_CONFIG:
+# пока Instagram канала не привязан к странице Facebook, канал тихо ждёт.
+profiles:
+  horse:
+    name: "Лошадка"
+    instagram_user_id: "17841437211465253"
+    backgrounds: backgrounds/horse
+    cover_url: "https://chpokimoki622-sys.github.io/covers/horse.jpg"
+    post_captions:
+      - "今日もウマちゃんと一緒に笑おう🐴✨"
+      - "最後まで見てね👀🔥"
+      - "これは笑うしかない🤣"
+      - "ウマちゃんの今日のおすすめ動画🐴🔥"
+      - "思わず二度見した…😳"
+      - "毎日更新中！フォローしてね🐴"
+      - "あなたならどうする？🤔"
+      - "友達に送ってあげて😂📲"
+    every: 1
