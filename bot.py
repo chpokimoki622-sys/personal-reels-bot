@@ -17,16 +17,44 @@ from memebot.common import BASE, OUT, WORK, State, get, load_config, log, loudne
 HASHTAGS = "#мемы #приколы #юмор #смешноевидео #мем #рилс #смешно"
 
 
+SHARED = []         # states of our channels that live in another repository (old meme bots <-> Bomba)
+SHARED_FAILED = []
+
+
+def load_shared(cfg):
+    """Fetches, once per run, what our channels in the other repository already took. The public repository is
+    read without a key; the private one needs a read-only key (its name is in token_env)."""
+    for src in cfg.shared_states or []:
+        tok = os.environ.get(src.get("token_env") or "") or ""
+        for name in src.get("files") or ["state.json"]:
+            if tok:
+                url = f"https://api.github.com/repos/{src['repo']}/contents/{name}?ref=main"
+                hdr = {"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github.raw"}
+            else:
+                url = f"https://raw.githubusercontent.com/{src['repo']}/main/{name}"
+                hdr = {}
+            try:
+                d = json.loads(get(url, timeout=30, headers=hdr))
+                SHARED.append(d if isinstance(d, dict) else {"frames": d})  # frames_extra.json is a bare list
+            except Exception as e:
+                log.warning("Не прочитал %s/%s: %s", src["repo"], name, e)
+                SHARED_FAILED.append(f"{src['repo']}/{name}")
+    if cfg.shared_states:
+        log.info("Сверка с каналами другого репозитория: прочитано %d, не прочитано %d", len(SHARED), len(SHARED_FAILED))
+
+
 def taken_elsewhere(state):
     """Memes and fingerprints already used by our other channels — one meme never goes to two of our pages."""
     used, hashes, frames = set(), [], []
+    datas = []
     for f in BASE.glob("state*.json"):
         if f.resolve() == state.path.resolve():
             continue
         try:
-            d = json.loads(f.read_text(encoding="utf-8"))
+            datas.append(json.loads(f.read_text(encoding="utf-8")))
         except Exception:
             continue
+    for d in datas + SHARED:
         used |= set(d.get("used", []))
         used |= set(d.get("rejected", []))  # no sound, no circle, too long, unfunny… — same verdict for every channel
         hashes += d.get("hashes", [])
@@ -516,6 +544,15 @@ def main():
     cfg = load_config()
     state = State()
     args = sys.argv[1:] or ["run"]
+    try:
+        load_shared(cfg)
+    except Exception:
+        log.error(traceback.format_exc())
+    if SHARED_FAILED and state.data.get("shared_warned") != time.strftime("%Y-%m-%d"):  # at most once a day
+        state.data["shared_warned"] = time.strftime("%Y-%m-%d")
+        state.save()
+        tg(cfg, f"⚠️ Мем-бот ({cfg.name or 'Момо'}): не смог сверить ролики с другими каналами ("
+                + ", ".join(SHARED_FAILED) + ") — пока возможны повторы. Скажи Claude.")
     try:
         if args[0] == "make":  # make N [profile] — render only, nothing is published
             if len(args) > 2:

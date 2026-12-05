@@ -45,6 +45,7 @@ jobs:
       - name: Bot
         env:
           BOT_CONFIG: ${{ secrets.BOT_CONFIG }}
+          MEME_STATE_TOKEN: ${{ secrets.MEME_STATE_TOKEN }}
         run: |
           if [ -z "$BOT_CONFIG" ]; then echo "Секрет BOT_CONFIG ещё не добавлен — пропускаю запуск"; exit 0; fi
           python bot.py run
