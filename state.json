@@ -3,13 +3,15 @@
   "ig/memiquality/18132757408861262",
   "ig/bersokrug/18131060467869737",
   "ig/bersokrug/17954287797054975",
-  "ig/bersokrug/18106785218351366"
+  "ig/bersokrug/18106785218351366",
+  "ig/bersokrug/17985185214136640"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
   "ecd2dec2cf66f4cc",
   "e0d0dac6e6c6f270",
-  "e3e3c2e2e3e6c960"
+  "e3e3c2e2e3e6c960",
+  "f0bcbe2f26b6a0c0"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -31,9 +33,15 @@
    "media_id": "18141030643644497",
    "link": "https://www.instagram.com/reel/DgkipkEuYE5/",
    "time": "2026-12-05 16:29"
+  },
+  {
+   "post": "ig/bersokrug/18106785218351366",
+   "media_id": "17998895256026014",
+   "link": "https://www.instagram.com/reel/DgktkCNy_Rv/",
+   "time": "2026-12-05 17:40"
   }
  ],
- "runs": 3,
+ "runs": 4,
  "token_checked": "2026-12-05",
  "ig_cache": {
   "kloperisos": {
@@ -13491,12 +13499,41 @@
     "72727024a8f3f0f0"
    ],
    "a": "EyOtpCFeOonVTqO9XrirBy1pVqS1mFojLQ9F3O4sk7OkSqm1VtZTpadoqTxqR1QmW5itzZRTy7Fsl41rUpKtHRWvSljSoi3HK7GUI9JObeWS1iVdOqRJEkoPtVyC8lbnpC3LWm2Ml0ZEgXumJPV2vamyW01GTj1msgBMxbSoU/lbPe00lsvoIpO5d0aq3S0sdB/K4drTBRpFvOP9ricilXWsstkWSulxmowdBmKplWIN0eKuPNgqZ8Ny5Yy1VfIRm+3i8tVITTWyitoqUhUtxpdC3cJmvYF8usBFPtS9wnltppw3leFqwNE/VKmu4pNdlJIpzkRlOrHdTUEzMvlZxrMtLfxag+huihO10KWBGp28YEYaQfPyaAb3S8aENE5KuYQUSdJmZrKVSToxycYWraMjWZamXHZzY6WFTjm9LCpf0bTs6pRLC6VMVnIto5QFV92qZVIzFbq1bImZCpbZYcaWIt4xVcuofJSNA6b4fuNRL5La0yEs5+n6Sh21LsXjSl9utSEqVdcaWeWMJB77cZJ6eX2FVGqzlGg="
+  },
+  {
+   "post": "ig/bersokrug/17985185214136640",
+   "h": [
+    "723133776624b050",
+    "ffdfdf4fee666454",
+    "9ecfcfc6cbe1e5f2",
+    "8e97131b19181818",
+    "63c9cd8c0c0e0e0e",
+    "61c4a6c6c6870707",
+    "2062c6a66343c703",
+    "63e6868647478787",
+    "c48e4ec686870707",
+    "a686064f4f8f870f",
+    "86464e0f8f8f8f0f",
+    "8c0e4e8e8e0f0f0f",
+    "8d0c0c0e9e1e1e1f",
+    "00000ace3e656ccc",
+    "70576f0dd8c82098",
+    "00466f2e855cc8c8",
+    "191d1c1c1c1c1c3e",
+    "5f8f373733333939",
+    "9c2767c38919181c",
+    "0e39d7376143c10c",
+    "d52761c3838d0c0e",
+    "dc362361c3818c0c",
+    "cc372161c3848c0e"
+   ],
+   "a": "Niiz8H6Cjd+SR1WhrNKwWBEF/NhTQ4JuU42tIfSWVus6UUUuaYqFVxJV0mqJ32kpVqbttqlLllXSpm2xrGoU2anvrTXWSlZTq6otLbL1bbFsMxLWCY3lVnJp9V8pp9agrFpbpVazrdRkXdMSqYpbaVHRyyXS3qzDLLnTJtaPJDTbsE3jsl+Nm66UVtufTSl266BWq6wVWltb26t8qaypaTAX1gJttdXaqjVU6pJf35AjbEmiAAA="
   }
  ],
  "ready": {
-  "cid": "17952676929071806",
-  "post": "ig/bersokrug/18106785218351366",
-  "caption": "Когда перепутал все поговорки",
-  "at": 1796488226.709613
+  "cid": "17952690489071806",
+  "post": "ig/bersokrug/17985185214136640",
+  "caption": "POV: первый раз выехал зимой",
+  "at": 1796492508.4525588
  }
 }
