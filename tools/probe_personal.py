@@ -1,5 +1,5 @@
 """Проверка: видит ли бот ролики личных (не бизнес) аккаунтов Instagram через вход левого аккаунта (cookie sessionid).
-Ничего не публикует и не скачивает. Значения ключей в лог не попадают."""
+Пробует несколько способов. Ничего не публикует; значения ключей в лог не попадают."""
 import os
 import re
 import sys
@@ -9,53 +9,50 @@ import requests
 
 SID = re.sub(r"\s+", "", os.environ.get("IG_SESSIONID", ""))
 APP_ID = "936619743392459"
-UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
-      "Chrome/131.0.0.0 Safari/537.36")
+WEB_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+          "Chrome/131.0.0.0 Safari/537.36")
+APP_UA = ("Instagram 361.0.0.35.82 Android (34/14; 420dpi; 1080x2340; samsung; SM-S918B; dm3q; qcom; ru_RU; "
+          "674675098)")
 users = sys.argv[1:] or ["wolf_breathe", "prikol_v_kruge2", "fertuzster"]
 
 
-def session(with_login):
+def sess(ua):
     s = requests.Session()
-    s.headers.update({"User-Agent": UA, "x-ig-app-id": APP_ID, "Accept-Language": "ru-RU,ru;q=0.9",
+    s.headers.update({"User-Agent": ua, "x-ig-app-id": APP_ID, "Accept-Language": "ru-RU,ru;q=0.9",
                       "Referer": "https://www.instagram.com/"})
-    if with_login and SID:
+    if SID:
         s.cookies.set("sessionid", SID, domain=".instagram.com")
         m = re.match(r"(\d+)", requests.utils.unquote(SID))
         if m:
             s.cookies.set("ds_user_id", m.group(1), domain=".instagram.com")
-    r = s.get("https://www.instagram.com/", timeout=30)
-    print(f"  главная: {r.status_code}, csrftoken: {'да' if s.cookies.get('csrftoken') else 'нет'}")
+    s.get("https://www.instagram.com/", timeout=30)
+    if s.cookies.get("csrftoken"):
+        s.headers["x-csrftoken"] = s.cookies.get("csrftoken")
     return s
 
 
-for mode in (["без входа", False], ["с входом", True]):
-    if mode[1] and not SID:
-        print("Секрет IG_SESSIONID пуст — проверка с входом пропущена")
-        continue
-    print(f"=== {mode[0]} ===")
-    s = session(mode[1])
-    for u in users:
-        r = s.get("https://www.instagram.com/api/v1/users/web_profile_info/", params={"username": u}, timeout=30)
-        if r.status_code != 200:
-            print(f"@{u}: профиль {r.status_code} {r.text[:120]!r}")
-            time.sleep(3)
-            continue
-        user = (r.json().get("data") or {}).get("user") or {}
-        uid = user.get("id")
-        print(f"@{u}: id={'есть' if uid else 'нет'}, закрытый={user.get('is_private')}, бизнес={user.get('is_business_account')}, "
-              f"подписчиков={((user.get('edge_followed_by') or {}).get('count'))}")
-        if not uid:
-            continue
-        time.sleep(2)
-        r = s.post("https://www.instagram.com/api/v1/clips/user/",
-                   data={"target_user_id": uid, "page_size": 12, "include_feed_video": "true"},
-                   headers={"x-csrftoken": s.cookies.get("csrftoken", ""), "X-Requested-With": "XMLHttpRequest"},
-                   timeout=30)
-        if r.status_code != 200:
-            print(f"   ролики: {r.status_code} {r.text[:120]!r}")
-        else:
-            items = [i.get("media", {}) for i in r.json().get("items", [])]
-            plays = sorted((m.get("play_count") or m.get("ig_play_count") or 0 for m in items), reverse=True)
-            urls = sum(1 for m in items if (m.get("video_versions") or [{}])[0].get("url"))
-            print(f"   ролики: {len(items)} шт., ссылки на видео: {urls}, просмотры (топ): {plays[:6]}")
-        time.sleep(4)
+def show(label, r):
+    body = r.text[:160].replace("\n", " ")
+    print(f"  {label}: {r.status_code} {body!r}")
+
+
+web, app = sess(WEB_UA), sess(APP_UA)
+print("== вход действует? ==")
+show("current_user (web)", web.get("https://www.instagram.com/api/v1/accounts/current_user/?edit=true", timeout=30))
+time.sleep(3)
+show("current_user (app)", app.get("https://i.instagram.com/api/v1/accounts/current_user/?edit=true", timeout=30))
+time.sleep(3)
+u = users[0]
+print(f"== профиль @{u} разными способами ==")
+for label, s, url in [
+    ("web_profile_info i.instagram (app)", app, f"https://i.instagram.com/api/v1/users/web_profile_info/?username={u}"),
+    ("usernameinfo (app)", app, f"https://i.instagram.com/api/v1/users/{u}/usernameinfo/"),
+    ("search (web)", web, f"https://www.instagram.com/api/v1/web/search/topsearch/?query={u}"),
+    ("profile page ?__a=1 (web)", web, f"https://www.instagram.com/{u}/?__a=1&__d=dis"),
+    ("web_profile_info www (web)", web, f"https://www.instagram.com/api/v1/users/web_profile_info/?username={u}"),
+]:
+    try:
+        show(label, s.get(url, timeout=30))
+    except requests.RequestException as e:
+        print(f"  {label}: ошибка {e}")
+    time.sleep(4)
