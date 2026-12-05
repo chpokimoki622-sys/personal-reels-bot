@@ -5,7 +5,8 @@
   "ig/bersokrug/17954287797054975",
   "ig/bersokrug/18106785218351366",
   "ig/bersokrug/17985185214136640",
-  "ig/bersokrug/18116847560208119"
+  "ig/bersokrug/18116847560208119",
+  "ig/bersokrug/18118921772182668"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
@@ -13,7 +14,8 @@
   "e0d0dac6e6c6f270",
   "e3e3c2e2e3e6c960",
   "f0bcbe2f26b6a0c0",
-  "1b86a3a586a49ccc"
+  "1b86a3a586a49ccc",
+  "e3f170706025f160"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -21,7 +23,8 @@
   "ig/cool_kryg/17983209563918958",
   "ig/bersokrug/17995263729092122",
   "ig/bersokrug/18131060467869737",
-  "ig/bersokrug/18133445575888378"
+  "ig/bersokrug/18133445575888378",
+  "ig/bersokrug/17919586878517144"
  ],
  "posted": [
   {
@@ -47,9 +50,15 @@
    "media_id": "18132794836864783",
    "link": "https://www.instagram.com/reel/Dgk1utQzML8/",
    "time": "2026-12-05 18:40"
+  },
+  {
+   "post": "ig/bersokrug/18116847560208119",
+   "media_id": "18108861581570890",
+   "link": "https://www.instagram.com/reel/Dgk8m6kzrtt/",
+   "time": "2026-12-05 19:40"
   }
  ],
- "runs": 5,
+ "runs": 6,
  "token_checked": "2026-12-05",
  "ig_cache": {
   "kloperisos": {
@@ -13578,12 +13587,66 @@
     "a5e525a5e1e5c5c3"
    ],
    "a": "lSlqsjNVZGSyumtJXE2Mvqa6QvaJBjaFplZbOCSzlsUtxpAdb2oRdtsmppmZUmZNkbJcTaK6Ro9Z4O2pWnaVjaSUSWJquRadpGJbnYnWVHLx49tEfBmspxc6p2VaXFPKrMpZ2KR3vsRZrbbiwpxJebbCW2eSHKmj1PiLJHhRWeVKuqxj04WizsxiGP4l00utrFpiJTQWBQvbQSmo1HgW2mG1IzWYahaY6USbrilZUqSZy6Y0LVtoFkhOpatTd6SdscJvPXIITmKxddqqpFpM7aMpTzY2wvshnKpj1qXkWhqk1CwpcFJbspJSTqnM6lMxlQQsbejarRWlVFupc8pS1o0p8VjO4uKspKWSUtpbLK2lVEorKeleC9YuOEM="
+  },
+  {
+   "post": "ig/bersokrug/18118921772182668",
+   "h": [
+    "f0f073f0f163b2e3",
+    "f0f1e2f0e0622ee2",
+    "c8e9e3f2e0e26ee2",
+    "e4e0f1e2e0626ee2",
+    "f1f2c2f2e0626e62",
+    "f0f1f2f0f0636662",
+    "d8f1e3f0e0626662",
+    "d8f9e1f0e0e26622",
+    "f0f1e2f2f0e26e24",
+    "f0f0e3f2e0e266a6",
+    "f8f0e1f2f0e366a6",
+    "f0f0e1f0f0e266a6",
+    "f8f1e1f0f0e266a6",
+    "d8e9e2f2e0e26ee8",
+    "c8e9e2f2e0e26e68",
+    "c8f9e2f2e0e26e68",
+    "f0f0e2f2e0e266e8",
+    "e060e2f2e0e266ec",
+    "e0f0c2f2e0e26eec",
+    "d8e9e2f2e0e26eec",
+    "d8d1e2f2e0e266ec",
+    "f0f1e2f2e0e26e6c",
+    "f8f8e1f2e0e26ee4",
+    "e8f8e1f2e0e366a4",
+    "f8f0e1f2e0e366a6",
+    "f0f0e1f2e0e36626",
+    "f0f1e3f2e0e26624",
+    "d8f8e1f2e0e26662",
+    "c8f9e1f2e0e2662c",
+    "d8f8e1f2e0e2662c",
+    "f07071f2e0636662",
+    "f0f0e1f2e0e26662",
+    "f0f0c3f2e0e26662",
+    "c8f861e2f0e26662",
+    "e0f0e1f2f0e2662c",
+    "f0f1e2f2e0e26626",
+    "d8f9e1f2e0e26666",
+    "e8e8e1f2e0e266e4",
+    "c8f8e1e2e0e266e4",
+    "f8f861f2e0e26668",
+    "e8f8e1e2e0e26660",
+    "e4f8e1e2e0e26660",
+    "e8f861e2e0e26624",
+    "d0f1e1f2f0e266a6",
+    "e0e1e2f2e0e2662c",
+    "f0f1e2f2f0e26664",
+    "f0f1e3f2f0e26e64",
+    "d1f1e2e2f2c2466c"
+   ],
+   "a": "k7dk2OlBVLEu5Mee0tE9I7VSq6jWTzy4UbelRVojlxzV4Oo9HnaviNUjYR0hxso56DEVxmWsus9VS2E+OKxfQbXTiy3SsiW92vvlLTqXWejiWNWx62JIn/OdziEEny2PUgvFcCritZQxjkZDy9jpuMJNpWo7xtRiq59yQ2We5rgfQUXGgqhbGm0lKq068OrCpbo1XlbBK0xdtuAzvWVhnUxOA5GUQqG5EiaMP6TeU8Fp4Z0k6LwCXSXbyri9cU3Fss6Kjj0lOR9VVuK8rOA609VOK7hFJiYzemSaxW8ANT/K6vac97DiDkXHOqNSYrcRT8DXIwEZpC+v2FtldbMeXq22C0wqx1lUt8M1PA226cCqI8ayVG+ymUpeua51o1qyKrCrTVWwVa5U2SiGimLHHdSoIdmackUsNIvq2DojsUsF2Gi+wlu+sUokxTO60y7NYSfaSi5Ssp3lZW3g1DuYXltNR3EmXahhEqRcUzOWiuVlmprO1Yhjt7mL+hrFNQ1O"
   }
  ],
  "ready": {
-  "cid": "17952699336071806",
-  "post": "ig/bersokrug/18116847560208119",
-  "caption": "Когда доверился мойщику фар",
-  "at": 1796496115.1171262
+  "cid": "17952704796071806",
+  "post": "ig/bersokrug/18118921772182668",
+  "caption": "POV: теория заговора зашла слишком далеко",
+  "at": 1796499726.6372201
  }
 }
