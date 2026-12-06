@@ -8,7 +8,8 @@
   "ig/bersokrug/18116847560208119",
   "ig/bersokrug/18118921772182668",
   "ig/kloperisos/17954418363057618",
-  "ig/drelkrug/18131851426893464"
+  "ig/drelkrug/18131851426893464",
+  "ig/bersokrug/18137317609803522"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
@@ -19,7 +20,8 @@
   "1b86a3a586a49ccc",
   "e3f170706025f160",
   "f0e4ca4ce2eacd63",
-  "2c26373d39797303"
+  "2c26373d39797303",
+  "f9b8b9b893938ef0"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -73,9 +75,15 @@
    "media_id": "17890913937652674",
    "link": "https://www.instagram.com/reel/DgmPDdktZtF/",
    "time": "2026-12-06 07:40"
+  },
+  {
+   "post": "ig/drelkrug/18131851426893464",
+   "media_id": "18474010585190596",
+   "link": "https://www.instagram.com/reel/DgmV6FsO7-8/",
+   "time": "2026-12-06 09:40"
   }
  ],
- "runs": 8,
+ "runs": 9,
  "token_checked": "2026-12-06",
  "ig_cache": {
   "kloperisos": {
@@ -13813,12 +13821,44 @@
     "3f3b33393cbc3df9"
    ],
    "a": "thRThkxJjDCnnsqWUznmQjHtyZJsebaPUp3rYISCVcWsMqbvltlbIkHFOd2MmpOTPawucNFrJuTRWJeiSnOivFkrXOWkkracW4KFwVJdpakqKQSyDWTml7GsrVI2Q1nds1iusyICQTyWm5bja9TFbHkjFpXsSFbVq4YsqUlHlzwpgdNAkEptv6QUhkhLMXCXU5UnK8yG1ieT2CXMOJNsc9KcqaAWYWgdznLV2U9t4GJW35t+rZkkpkuXtuVqG5U04jJVy6xB"
+  },
+  {
+   "post": "ig/bersokrug/18137317609803522",
+   "h": [
+    "f07031737373334d",
+    "747cf8793939312d",
+    "747cf4392939312d",
+    "7c74fc3939393125",
+    "78fcfc383d393925",
+    "e8f1f1793931313f",
+    "e8e9f1f37979716d",
+    "d8e9f1f37979616d",
+    "ec6871fb73636f5b",
+    "6c6c71fb73636b23",
+    "686cf9f97b736b33",
+    "e9d1f3f37363635b",
+    "e3e1e1f3f3e3eb9b",
+    "43c1c1c6e7e7cf9b",
+    "e9d1f3f27373675b",
+    "7868b9f839333f2f",
+    "707171b83b332d3f",
+    "7169f93933332d27",
+    "7870f93931312d07",
+    "79f9f1333b332f19",
+    "e9f170333b333733",
+    "f3f1f3e273637343",
+    "e3a1e1f677677f43",
+    "e879f17b73372773",
+    "e871f173733b3f6f",
+    "d1d1e17373737b31"
+   ],
+   "a": "pXHqufVmVrezkWCZhm5VQ6u8Vdm6ZzVX6ryV8DpjaZxVzjpSxTGymY90Nc5SMK2hzdp1T+RIG7QV8CoDd4rdkaams2FUtWtqUrGpnBZe09ltsbwmH9mk3FQrSc+r13qarWM2JlQOi7BV3WovldJlr8E9qjDLV505EfJhjotjTqexHlRny9iGJaumVQgotxebOMwN2VSXibE6Zthwly5NWSycUrHUZilPTuApTBGn1HK6kEGvVFi+mTUspWZasslLSu0lmtpVYya+tF+SyUo="
   }
  ],
  "ready": {
-  "cid": "17952786360071806",
-  "post": "ig/drelkrug/18131851426893464",
-  "caption": "Когда пытаешься вспомнить название блюда",
-  "at": 1796542928.9741685
+  "cid": "17952803853071806",
+  "post": "ig/bersokrug/18137317609803522",
+  "caption": "Когда не можешь выбрать еду",
+  "at": 1796550111.055012
  }
 }

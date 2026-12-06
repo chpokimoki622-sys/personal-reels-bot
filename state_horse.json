@@ -1,6 +1,102 @@
 {
- "used": [],
- "hashes": [],
- "rejected": [],
- "posted": []
+ "used": [
+  "ig/bersokrug/18441265372145367",
+  "ig/bersokrug/17914262544604722"
+ ],
+ "hashes": [
+  "ecde9a3b191a8644",
+  "e0c6861319395a70"
+ ],
+ "rejected": [
+  "ig/bersokrug/17911290003598856"
+ ],
+ "posted": [
+  {
+   "post": "ig/bersokrug/18441265372145367",
+   "media_id": "18101968250442497",
+   "link": "https://www.instagram.com/reel/Dgmjug6R2p5/",
+   "time": "2026-12-06 09:43"
+  }
+ ],
+ "runs": 1,
+ "token_checked": "2026-12-06",
+ "frames": [
+  {
+   "post": "ig/bersokrug/18441265372145367",
+   "h": [
+    "3f76763733343209",
+    "267673593a3b1686",
+    "8b9d352c1c144c4d",
+    "133b2b6929191907",
+    "1f36327a3b3b1b96",
+    "9f3636763b32160e",
+    "4d4d99390f070747",
+    "674d4d1d2d0f074f",
+    "674d4d1d2f072743",
+    "674d4d192d0f070b",
+    "674d4d1d2f272723",
+    "676f4d1d27232323",
+    "676d4d1d27232323",
+    "274d0d192f070303",
+    "27674d1d25232727",
+    "63674c1c34272323",
+    "73674c1d35272323",
+    "674d4d1d2f232303",
+    "67cc4c1c2f232323",
+    "674ccc3d2f632323",
+    "73664c8c34272121",
+    "7367664c1c373131",
+    "63e7ce8c3c6c6763",
+    "8f9a3b7bdecece0e",
+    "8f9a337bdf8e8e1e",
+    "8fba33739e8e8e0e"
+   ],
+   "a": "jJZ2edyd1iIptaZOc7FcgplYKL5WRfGcrLlTHjlnhKtpE9auDFdrPZZkudLmCVqlqbA2DVriVkmlssl2SVE0zqmuSby3IVKdpjllN5etpJrIFj5D1qVbHNOeUjKkra3JmWJSGUsx0uZztzjfw2lW2qS/qWlbI9KGQt2lSqyUWeNaW1dsO036VlS8lmEpU/NXpC5b4dKcWW2smVV3o2KpjKt2VEPSyKk3UidW7GTxpERbuclm6dKqI2vaVYyUL5TWa+OqjDpt"
+  },
+  {
+   "post": "ig/bersokrug/17914262544604722",
+   "h": [
+    "11033131333190d9",
+    "8bc711395b399893",
+    "8bc711195b39d8db",
+    "8b8b31394f399899",
+    "0383313947399899",
+    "019111126439d8d9",
+    "818111126439d8d9",
+    "018111126439d8d9",
+    "038b19126639d8d9",
+    "078311306e39d899",
+    "038311306739d899",
+    "118319126c799891",
+    "019311126479d855",
+    "118b11126479d855",
+    "018311126479d891",
+    "038311124c39d8d1",
+    "038319126c39d8d4",
+    "138319126c39d8d1",
+    "038319126c39d8d1",
+    "0183191a7479d8d1",
+    "0989191330191c51",
+    "01890d1318191c11",
+    "0389191238191c11",
+    "0381191238191c01",
+    "0383191234191c11",
+    "0783191234191c51",
+    "0783191234191851",
+    "0783191234191851",
+    "83c3191334191851",
+    "83c3191334191855",
+    "83c3191139311005",
+    "0441111838394c01",
+    "8545911818394c01"
+   ],
+   "a": "ZZ1pYmaPzjC1Rmr1DarZFL2qRvHTXJ0ja6NaWjXjqqxV0qpMWOG6ppUtZTCL3pbJWpSxSiqnWd3asiUSSlwlc5aEvcpxGdamSE6WoGdZLOlxjothTLdyXausVFOpbsp/XZVpA7S4qULKXVXNdoW6qppOtTJYlStdompSxki9TBqj9GfzzlK5LTWVs8zVMkrXvSmuTlPcrDIdnUIJmrIZL7xVMtrNKaRUU71xuixqskRRq63ClJuiPLD4mVJii07tT5mcQotGQ31CMm19sbm1SmkVYdWMosvh1io1RdkWZr2xKZnyjFp1jqFUWjVmS5CYTWPZjG6ZNFNS1W1Lra6TbopaTL0AAA=="
+  }
+ ],
+ "ready": {
+  "cid": "18096246167240383",
+  "post": "ig/bersokrug/17914262544604722",
+  "caption": "Когда снял квартиру в новостройке",
+  "at": 1796550249.1278448
+ }
 }
