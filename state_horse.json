@@ -4,14 +4,16 @@
   "ig/bersokrug/17914262544604722",
   "ig/gus_krug/18113623205247560",
   "ig/bersokrug/18150321079587880",
-  "ig/bino.reels/17915621733566676"
+  "ig/bino.reels/17915621733566676",
+  "ig/bersokrug/18176647660457285"
  ],
  "hashes": [
   "ecde9a3b191a8644",
   "e0c6861319395a70",
   "e4c6c68ec6a6c4e4",
   "f0cc96dd29bedcf8",
-  "9b8a8adad2c68ecf"
+  "9b8a8adad2c68ecf",
+  "e8e8b3f266b5cc74"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856"
@@ -40,9 +42,15 @@
    "media_id": "18038168279819499",
    "link": "https://www.instagram.com/reel/Dgm_Kc5hslP/",
    "time": "2026-12-06 15:41"
+  },
+  {
+   "post": "ig/bino.reels/17915621733566676",
+   "media_id": "18031896542698861",
+   "link": "https://www.instagram.com/reel/DgnM5Qcx9xI/",
+   "time": "2026-12-06 16:41"
   }
  ],
- "runs": 4,
+ "runs": 5,
  "token_checked": "2026-12-06",
  "frames": [
   {
@@ -204,12 +212,41 @@
     "367373676727e4d1"
    ],
    "a": "l+5pOaOXuEiNKlIZm88tV9KYmaJnLJbYbHXxxq8sErOcJFILrYRB+bhMV1q5JnHF7tiQtGgrLI+mWss0WaezWV0mrnFbz4SNlthSE3vi67gsRqV1FXZbKezGNDhqRrSOV/ZPuWm8"
+  },
+  {
+   "post": "ig/bersokrug/18176647660457285",
+   "h": [
+    "72307132222632dc",
+    "5a7069eb62e6729c",
+    "5a7069eb62e672dc",
+    "587069eb62e672dc",
+    "585069ebe2e672dc",
+    "785069abe2e672dc",
+    "785069abe2e672dc",
+    "785069abe2e672dc",
+    "785069abe2e672dc",
+    "785069abe2e672dc",
+    "785069abe2e672dc",
+    "785069abe2e672dc",
+    "785069abe2e676dc",
+    "73b0ea8c468d1f3b",
+    "e2cc86cd1b1b1f63",
+    "c4e60f1b0f2379e0",
+    "c48e1b0f0f71e1e8",
+    "ce0f0f3361e0ccf8",
+    "8e0f3361e5e8f00e",
+    "0e2f6361d9f04858",
+    "0e3763e9f0a458d9",
+    "0f3763f9f00859a5",
+    "0f3763f9e4385915"
+   ],
+   "a": "4tQorZeqI3FNu1LEuKfS2mrFc1KVqZUt6JQlu/pEkmpNta1XW63IkbuuSlJVyail23JllbpL9eRqi5cUySyyYQ7PdcWYOjZmzSSy0U2s2cg2W0q25BQl5VxISotqKpLobFdqJlJxqGih9EikFElVS0WqqjSFVy4qXNUbNgbLsZNHK3ihJpnzdrvqtclNHEIlCim3UlXTgLBFSjJlK7aF4+EsGt0hVuUal9ILaWSmWesqJg=="
   }
  ],
  "ready": {
-  "cid": "18096304787240383",
-  "post": "ig/bino.reels/17915621733566676",
-  "caption": "Когда приготовила и можешь еще",
-  "at": 1796571762.4292655
+  "cid": "18096314342240383",
+  "post": "ig/bersokrug/18176647660457285",
+  "caption": "POV: твоя девушка решила удивить тебя готовкой",
+  "at": 1796575451.55721
  }
 }

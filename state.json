@@ -12,7 +12,8 @@
   "ig/bersokrug/18137317609803522",
   "ig/gus_krug/18123842257998050",
   "ig/bersokrug/18025190366936590",
-  "ig/bersokrug/18137826310798231"
+  "ig/bersokrug/18137826310798231",
+  "ig/bersokrug/18047320964839381"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
@@ -27,7 +28,8 @@
   "f9b8b9b893938ef0",
   "ce3763e666637373",
   "d0bccec666849cf4",
-  "cc488080ca4b4c4c"
+  "cc488080ca4b4c4c",
+  "d492b0cef0a2c4e0"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -105,9 +107,15 @@
    "media_id": "18105263975412814",
    "link": "https://www.instagram.com/reel/Dgm_DolBZ9M/",
    "time": "2026-12-06 15:40"
+  },
+  {
+   "post": "ig/bersokrug/18137826310798231",
+   "media_id": "18003057189011146",
+   "link": "https://www.instagram.com/reel/DgnM0IDxg_J/",
+   "time": "2026-12-06 16:40"
   }
  ],
- "runs": 12,
+ "runs": 13,
  "token_checked": "2026-12-06",
  "ig_cache": {
   "kloperisos": {
@@ -13990,12 +13998,66 @@
     "99280b41848d98a5"
    ],
    "a": "AAAAAAAAAAAAAAAAAAAAAAAAoElKv0ddmTk13uyx6GSt1l2htsNTCaSe7RxTiZxnqdlWN1bLq6ScHuuxlUwW0Wovtlfp6loETTPV/G6iQwcaW/kY9aVkMLHdqs1XpYTEK9PDOFFlrJpQm6OgXtUpXtSh1uwSdyTI21BJr+q8tvIrTtYSYXGtqnTtSU6qEZehBVtS9rUca+m2XNM5iIIAAMuqXW2ykHxpt2pO01WtUoupVKlsprd7cVanlt5JPmThtdLUnWtdniaWTmh2lYpsMZqmQ660mUckak4lY9mkLfySklPa5gkvgfXAaHHpJ5IfZVYda+KUH2vRQTa43tbSretbLY5mJpd5T0tc1J35qiRBs8rDlY1IPdjMLT9aaLlHVl2ksyWZSSpapq0hpVQGPZxqKb4yFySPYjevnA=="
+  },
+  {
+   "post": "ig/bersokrug/18047320964839381",
+   "h": [
+    "d198393424161605",
+    "33dcdc933290c2e0",
+    "1730f297e2f0d0c1",
+    "392909393d3d3d9d",
+    "cdfa389c9fcec9c0",
+    "3e0ace464d30c3c0",
+    "7ababa9dcc78e4c8",
+    "256527236363450d",
+    "b3531b8e8c0c2521",
+    "b6739b0e081d2121",
+    "b1b931333131317a",
+    "b1b9911331313172",
+    "d1e9c1ccc9999991",
+    "4727079333276747",
+    "6617c98c01331a03",
+    "379f888c1911190b",
+    "6c6e1ededecb23e2",
+    "f381172623475b99",
+    "1b2c6d2fede4d4f8",
+    "787afa7a79f9e868",
+    "88c2c42421534525",
+    "98b0c448c0e3a79b",
+    "1c18199bcfe37f8f",
+    "061818b99bcecb1b",
+    "0c1c19181b9e871f",
+    "9cdc9ccddcfc3d9c",
+    "e4d3d3d3e9e1e1e6",
+    "cce6e3e7d381c545",
+    "343032b2a4a5a050",
+    "8707470f3706c6c6",
+    "878787c7c7c6c6c6",
+    "7b3b5f5e56168f6b",
+    "5b4b8f8786860e8c",
+    "733b0d468e860686",
+    "b8b8b0b8b0c8f2b0",
+    "b0b3b3cdd89bb2b0",
+    "6c6c6c4c54323424",
+    "f0d494c8f0dce4e5",
+    "f858388c4c34163e",
+    "9b9c9e9f9f9b9fcf",
+    "cfcf8fcfcf9b9999",
+    "cecececde5851c6c",
+    "d998b4aeaa9191c5",
+    "05053627610f0f07",
+    "0080030606c6cfcd",
+    "8e8e9eb373554d73",
+    "8f8e9e3373554573",
+    "1f0f1733f3db4b53"
+   ],
+   "a": "y7jdxjFS8JttTtdlo7F6Sda3sUSsaF67YUeSzK24VjXLRj4OedukNltJtHIQog/r6XxSxK2w2ExpEi4x18xMX6bEo9KNullGJ23SyrSsaU8+acow5YcDTVKyrWRWyVt1qRrIgqROWT1StbRibLlWmVtirdzpPrlTVmNOs9hcpYalaFoxSiVzz8paUcYcraa+lZhch5wjKHebrnRhDTXGlGlatISuWletyBmKZnVHrKjblpKLbTEDtnRMmdpWo6yVMvNbTaQMxKo3vVshNSav2ThKRYqSZ6qVRsyjstUzHAwS/W3LuJSg6Xo6bU6Sk9Viki6I6U9pLHZOO54ceadp+sZaRvS1Ai1cY6OWWp6Fee33HfNTjCukwdo2Jo2a4ktdV6KkUVup3MymokltyzGzxjj74/GWxietWqLLVGZpvayey2O0l1mdMnotSUuXWnGi7NXmLTTZ0y7eRVUSa7gpT7GZ7qiWltYKKffKED7MxuFpajrdx5KzisJzTAyZ2UnMtoQcw1RitZyTauSibBtTWTjllpaN0bqo1OcbEjXd7do6tU7htQ5psZZKWZkmzMoyFeW9Sis2UlatnVUMSoumheJmNY3ScTQuzrI="
   }
  ],
  "ready": {
-  "cid": "17952855264071806",
-  "post": "ig/bersokrug/18137826310798231",
-  "caption": "Когда скинул другу спойлеры к фильму",
-  "at": 1796571720.4093661
+  "cid": "17952865458071806",
+  "post": "ig/bersokrug/18047320964839381",
+  "caption": "POV: когда снимаешь квартиру на двоих",
+  "at": 1796575396.0010672
  }
 }
