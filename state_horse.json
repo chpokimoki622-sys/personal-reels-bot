@@ -6,7 +6,8 @@
   "ig/bersokrug/18150321079587880",
   "ig/bino.reels/17915621733566676",
   "ig/bersokrug/18176647660457285",
-  "ig/bino.reels/18363985264221993"
+  "ig/bino.reels/18363985264221993",
+  "ig/gus_krug/18152114119532591"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -15,7 +16,8 @@
   "f0cc96dd29bedcf8",
   "9b8a8adad2c68ecf",
   "e8e8b3f266b5cc74",
-  "39a68ecfcffefeff"
+  "39a68ecfcffefeff",
+  "e466e5e4f4f2dae0"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -57,9 +59,15 @@
    "media_id": "18137970148813622",
    "link": "https://www.instagram.com/reel/DgnT7oIta4c/",
    "time": "2026-12-06 17:41"
+  },
+  {
+   "post": "ig/bino.reels/18363985264221993",
+   "media_id": "18125909005988028",
+   "link": "https://www.instagram.com/reel/DgnarIxBw0u/",
+   "time": "2026-12-06 18:41"
   }
  ],
- "runs": 6,
+ "runs": 7,
  "token_checked": "2026-12-06",
  "frames": [
   {
@@ -269,12 +277,47 @@
     "04001b8f17e7ffd6"
    ],
    "a": "jCxR0Kuy6hzV4UNBtppV9JEmI5lSTi3briRp0V0wsKxWU4l805wrKaTSVTWTSCWTmlZqk1ktsrYaK5XUcSqKNTXDq2htl5A039qkLRzb05ps9atvdrVaKsrWU0qpuDRNrTQlDdpaX6faXA=="
+  },
+  {
+   "post": "ig/gus_krug/18152114119532591",
+   "h": [
+    "e5e1e2e6e2d6f6bb",
+    "e5e0e2e7e2d2b6bb",
+    "f3e3f0f4f2c0b6be",
+    "e0f3e3f191646666",
+    "cfcdcfcfe55cd899",
+    "9f8f878ef8f1b45a",
+    "2c2c1c1c62636024",
+    "309096e0d3c30800",
+    "070606e0e3010801",
+    "a62606c0c8d80004",
+    "70f0d876b30c0501",
+    "78707858b8921a0c",
+    "76ca921633398c04",
+    "78d04c63492131de",
+    "6c643c26838981fe",
+    "6c041606189c00ff",
+    "f7b10d06603090ff",
+    "f126070c8c0c08ff",
+    "dc0ff00685c1e0ff",
+    "46078cc12684ccff",
+    "405830121b4b4aff",
+    "38164d4d0dc3b3ff",
+    "1e9f3f316441197f",
+    "091e3f39d1813d3f",
+    "3c66c6861303e1cf",
+    "f0d0b0b6c34142f7",
+    "7070605f59707004",
+    "e4e0f8aa36bae070",
+    "8ce4a0b0e8fb7330"
+   ],
+   "a": "NjtzeMajrEXJrnuRVTYpKbS4ylRm48wNMXFzro00wrpczTmhcmkRlo0alkW5sUZqc4uUcIyialyTm+RmFYuugcsSGOZ3Kd72W2vlFNNWJKSiaVqTzWkpKZbVZgZKqmNFrJuRup1Wo3LIDiPVpcjWsFJPfJEpRmokhYmamkeyzOq1JlzZvJVWWnOtTlUsJbH5vFZHSUayTC611Qn1WtqVDGnjk4Yt605WjFTz+pkhbFzLk2IrlPCoCCfVGraxa1MyTKtyUZKqTXd9D/ImGZlOxbWSWrmnTFNy23HM6jHVtxlIM57YNSc="
   }
  ],
  "ready": {
-  "cid": "18096322520240383",
-  "post": "ig/bino.reels/18363985264221993",
-  "caption": "POV: капитан покидает корабль последним",
-  "at": 1796578986.258642
+  "cid": "18096328352240383",
+  "post": "ig/gus_krug/18152114119532591",
+  "caption": "Когда младшая сестра нашла твой секрет",
+  "at": 1796582589.561144
  }
 }
