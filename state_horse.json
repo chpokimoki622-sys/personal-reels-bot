@@ -7,7 +7,8 @@
   "ig/bino.reels/17915621733566676",
   "ig/bersokrug/18176647660457285",
   "ig/bino.reels/18363985264221993",
-  "ig/gus_krug/18152114119532591"
+  "ig/gus_krug/18152114119532591",
+  "ig/kloperisos/18006539138800004"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -17,11 +18,13 @@
   "9b8a8adad2c68ecf",
   "e8e8b3f266b5cc74",
   "39a68ecfcffefeff",
-  "e466e5e4f4f2dae0"
+  "e466e5e4f4f2dae0",
+  "2c36f3f3cb693b0f"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
-  "ig/drelkrug/18114502721232615"
+  "ig/drelkrug/18114502721232615",
+  "ig/cool_kryg/18389174944226678"
  ],
  "posted": [
   {
@@ -65,9 +68,15 @@
    "media_id": "18125909005988028",
    "link": "https://www.instagram.com/reel/DgnarIxBw0u/",
    "time": "2026-12-06 18:41"
+  },
+  {
+   "post": "ig/gus_krug/18152114119532591",
+   "media_id": "18077097761555578",
+   "link": "https://www.instagram.com/reel/Dgnhi-At_D1/",
+   "time": "2026-12-06 19:41"
   }
  ],
- "runs": 7,
+ "runs": 8,
  "token_checked": "2026-12-06",
  "frames": [
   {
@@ -312,12 +321,38 @@
     "8ce4a0b0e8fb7330"
    ],
    "a": "NjtzeMajrEXJrnuRVTYpKbS4ylRm48wNMXFzro00wrpczTmhcmkRlo0alkW5sUZqc4uUcIyialyTm+RmFYuugcsSGOZ3Kd72W2vlFNNWJKSiaVqTzWkpKZbVZgZKqmNFrJuRup1Wo3LIDiPVpcjWsFJPfJEpRmokhYmamkeyzOq1JlzZvJVWWnOtTlUsJbH5vFZHSUayTC611Qn1WtqVDGnjk4Yt605WjFTz+pkhbFzLk2IrlPCoCCfVGraxa1MyTKtyUZKqTXd9D/ImGZlOxbWSWrmnTFNy23HM6jHVtxlIM57YNSc="
+  },
+  {
+   "post": "ig/kloperisos/18006539138800004",
+   "h": [
+    "707878f4d9ccacdc",
+    "73f1f1b5d94c68f8",
+    "7bf1b1b5d94c68f8",
+    "38a4a66567763647",
+    "38a4ae6d65763647",
+    "38ac6e6dad8c6627",
+    "382c6e6d658c9627",
+    "286c6e6d6d8c8737",
+    "2c644e69712c2f37",
+    "684c4e4b712c2f37",
+    "686c4e6979b4a737",
+    "382c6e6d699c9627",
+    "782c6e6763343627",
+    "282c6e67e3742637",
+    "382c6e6323b49627",
+    "5fcef7dfc3ebeb75",
+    "e7d7dfc1ebed7071",
+    "dfdfc96bedf0f0db",
+    "d7dfc169e5f4f18f",
+    "f5df616df5f4b19d"
+   ],
+   "a": "lpOSl12b6mqzpG9peEynbHomhqO5tmPenSvGZTmh41yNjJpbW1ONlae3Y2xobc9aprNSbLm3aVStszKS5GxLWbe0XU7g2S23Zmw4p8alMVOOlVtrQ1qw8onrwiSPtThvxVpo5bGSZmw8tnOLn5Yofh2RlqHJrTdrrZTGlkdbPRTQamLtKTU2ks5aM49EE4upmlJjSTCmm2c0R42w"
   }
  ],
  "ready": {
-  "cid": "18096328352240383",
-  "post": "ig/gus_krug/18152114119532591",
-  "caption": "Когда младшая сестра нашла твой секрет",
-  "at": 1796582589.561144
+  "cid": "18096334478240383",
+  "post": "ig/kloperisos/18006539138800004",
+  "caption": "POV: ты доказываешь боссу, что ты незаменим",
+  "at": 1796586205.5320425
  }
 }
