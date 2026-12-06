@@ -2,12 +2,14 @@
  "used": [
   "ig/bersokrug/18441265372145367",
   "ig/bersokrug/17914262544604722",
-  "ig/gus_krug/18113623205247560"
+  "ig/gus_krug/18113623205247560",
+  "ig/bersokrug/18150321079587880"
  ],
  "hashes": [
   "ecde9a3b191a8644",
   "e0c6861319395a70",
-  "e4c6c68ec6a6c4e4"
+  "e4c6c68ec6a6c4e4",
+  "f0cc96dd29bedcf8"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856"
@@ -24,9 +26,15 @@
    "media_id": "18111029564343242",
    "link": "https://www.instagram.com/reel/Dgmj3CvRTh-/",
    "time": "2026-12-06 11:41"
+  },
+  {
+   "post": "ig/gus_krug/18113623205247560",
+   "media_id": "18478568626139155",
+   "link": "https://www.instagram.com/reel/DgmxcD0KJ7S/",
+   "time": "2026-12-06 13:40"
   }
  ],
- "runs": 2,
+ "runs": 3,
  "token_checked": "2026-12-06",
  "frames": [
   {
@@ -130,12 +138,51 @@
     "b5a3885826460e1c"
    ],
    "a": "pVdcvFLOVputJVp2qatX8SRcrEZbqVOjeNCXuk5OrAdUn6slzndrYOSZW2WtdpJRWymOOKjVV2tCq9hSaaRrkZ5KlMZWPK0qC8seReU91lgrg9NlWBslFYzK2jK0a3c0mtplJOwiGhG36Kw+Wy1IWTOU3FsjovTEGZpkRdupSa6JVGZrmpWz8nayjU14s+aYkIwjYS5V3KraRG6ds5rQtW2I0lqVpKpS1qVJqaXXXKgriqekDFkaVbCkYzrUW2ui"
+  },
+  {
+   "post": "ig/bersokrug/18150321079587880",
+   "h": [
+    "333332327135b345",
+    "1c262416694c070c",
+    "05393bb2793317b3",
+    "fefcf9e8e4748b40",
+    "8ccc9d852408c3cf",
+    "c3a28e84c64c0981",
+    "45432592321e0100",
+    "b5786913139f0200",
+    "345f19a28d9f8780",
+    "2613323805978780",
+    "4df55c65712b0f04",
+    "c94dbcf9e9c17233",
+    "a3478239e9c16233",
+    "a2e12830f1c96333",
+    "a6e63eb9f9c16333",
+    "c01707b9f9c56333",
+    "c7f63eb979e46333",
+    "c7f23fb8ddc16333",
+    "c6f23fb8d9c16633",
+    "b2b2e2d23c07c080",
+    "b2b2e2e23e078080",
+    "b2b2e2f33f03c080",
+    "b2a2e3733f038180",
+    "b2b2e3f37f218080",
+    "b2b2e3b33f038080",
+    "b2b2e3b33f038080",
+    "e9d1b3736633e1e1",
+    "61d1b3f3c673e3e3",
+    "03d991f3c772e3e3",
+    "03d991f3c766e3c3",
+    "efd79e05303f3713",
+    "091c9e05303f3513",
+    "0f1f9e0d322f3913"
+   ],
+   "a": "HUeavGxCLZum4tdJq78oSdPgrd1VWcsWVu0rQ20T1rgmQ7mcUTiM0ilD1GaUUWvIcqTV2iS81DnqyCoy20Ys89U8l6JpB7K+6XCEg1t4ObdVWlqmpCk7fFWZiWfU2KozFYMkX9voVZ6rfeux1cYqOykk1Fi0x6ywW09092sZVqcp081APa3rWla2Qjwpcy3hi5FV2CakHF9beKqtxXmacm1GqZJSaZU6mU5kJtaoa1Nq6pnVzTyWLHvbzZrXLCjXqMVbNFdTqsnUb3jKkxguNFyb8UnuxqG4UnepqWzVlkr1cbKVWmbl25aneRwu0NgrKrZdyWlLlnJ1pQpWVK3b1rVKStfhcOfKlCdkWJvSWm+kFXUqWrdqWRfC4SSWt+2oFlEpy7JWlC1vmkNmc5vUubFqR5XzWCgm6cjX6Q=="
   }
  ],
  "ready": {
-  "cid": "18096263663240383",
-  "post": "ig/gus_krug/18113623205247560",
-  "caption": "POV: впервые встал на коньки",
-  "at": 1796557369.4075265
+  "cid": "18096282722240383",
+  "post": "ig/bersokrug/18150321079587880",
+  "caption": "Когда боишься жениться",
+  "at": 1796564563.5260544
  }
 }

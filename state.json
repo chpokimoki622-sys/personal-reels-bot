@@ -10,7 +10,8 @@
   "ig/kloperisos/17954418363057618",
   "ig/drelkrug/18131851426893464",
   "ig/bersokrug/18137317609803522",
-  "ig/gus_krug/18123842257998050"
+  "ig/gus_krug/18123842257998050",
+  "ig/bersokrug/18025190366936590"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
@@ -23,7 +24,8 @@
   "f0e4ca4ce2eacd63",
   "2c26373d39797303",
   "f9b8b9b893938ef0",
-  "ce3763e666637373"
+  "ce3763e666637373",
+  "d0bccec666849cf4"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -89,9 +91,15 @@
    "media_id": "18102973886437550",
    "link": "https://www.instagram.com/reel/Dgmjm9LRpmq/",
    "time": "2026-12-06 11:40"
+  },
+  {
+   "post": "ig/gus_krug/18123842257998050",
+   "media_id": "18128953651700172",
+   "link": "https://www.instagram.com/reel/DgmxWQCKBjY/",
+   "time": "2026-12-06 13:40"
   }
  ],
- "runs": 10,
+ "runs": 11,
  "token_checked": "2026-12-06",
  "ig_cache": {
   "kloperisos": {
@@ -13901,12 +13909,39 @@
     "733f312928312626"
    ],
    "a": "PGZYM0/GNoirq612VIyouUidtwitdFKJm9ZWOakzpIhrcFWmGkOyTaW7WWRWSo7UawqkRVJT65asKbZyW7pZXa2rclGWpqk8VMJTu6wkrVJWmVJmLVnW/AlX6Q1SSsmwbbu0ZWvPpJZOU/tt07CkTmihUxitWS0HXFZ2699CZFhYy6ckNrEtiqxiUyVb27Gao6JI2aY2SWVW3VsJy2K0nobNNXOpLWmlVFJelFuJrIa3oloe23brCS37VBDWoS3PIVqdnEUz6yi9GVQT2uXjTiFXlqvb1LGpZQu8rUpxsQauYVa5WXEuxqthVRKKXEfOObGb3daoaVWjstNbnG0t1ktNVqONEdn4"
+  },
+  {
+   "post": "ig/bersokrug/18025190366936590",
+   "h": [
+    "95b331343430319a",
+    "85a3253c2418718a",
+    "5c2613cbc3a7265c",
+    "a5a325bca418718a",
+    "362458318a485d79",
+    "ce379bcbc327265c",
+    "c327265c334343dd",
+    "c327265c334343dd",
+    "c326ae3c4743c3dd",
+    "2e3c2743c3dfdfe9",
+    "ce3c4343c3dd9dc9",
+    "384743d3dd99c989",
+    "4743c3dd99c9c927",
+    "4743c3dd99c9c92f",
+    "4743c3dd99c9c92f",
+    "074383dd99c9c92f",
+    "4743c3dd99c9c92f",
+    "4743c3dd9dc9c92f",
+    "4743c3dd99c9c92f",
+    "4743c3dd9dc9cd0f",
+    "4743c3dd9dc9cd0f"
+   ],
+   "a": "KDWtnNqaF2aYx3NsWHNI3dcCtrGttJo+ZMNS8hocUmvllKqdzCY3wU0Xshgwek1LtKejJGfaSc0t2tKltCnIJr6IsXpSccvCZKnllDNmq2kca9XVUnwqoZ4WWYuzmGxh4wZpMrTPqxlV3FThuqYtVVSKAjVX/ERMqDmzG1TmjDl38zLS5SQsjWBtcSYcycoZd2Q4nJY2eMh2gru0cdWeGibi"
   }
  ],
  "ready": {
-  "cid": "17952819153071806",
-  "post": "ig/gus_krug/18123842257998050",
-  "caption": "POV: опрос на улице",
-  "at": 1796557322.1185734
+  "cid": "17952837141071806",
+  "post": "ig/bersokrug/18025190366936590",
+  "caption": "POV: выбираешь аватарку",
+  "at": 1796564507.1967916
  }
 }
