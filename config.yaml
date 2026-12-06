@@ -71,3 +71,20 @@ profiles:
       - "あなたならどうする？🤔"
       - "友達に送ってあげて😂📲"
     every: 1
+
+  # Третий канал (брат): «Капи в круге» (Instagram @gazelle.3149066). Ждёт привязки к странице Facebook.
+  kapi:
+    name: "Капи"
+    instagram_user_id: "17841462553464530"
+    backgrounds: backgrounds/kapi
+    cover_url: "https://chpokimoki622-sys.github.io/covers/kapi.jpg"
+    post_captions:
+      - "今日もカピと一緒にゆるっと笑おう🍊✨"
+      - "最後まで見てね👀🔥"
+      - "これは笑うしかない🤣"
+      - "カピの今日のおすすめ動画🍊🔥"
+      - "思わず二度見した…😳"
+      - "毎日更新中！フォローしてね🍊"
+      - "あなたならどうする？🤔"
+      - "友達に送ってあげて😂📲"
+    every: 1
