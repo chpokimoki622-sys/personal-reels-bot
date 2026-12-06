@@ -13,7 +13,8 @@
   "ig/gus_krug/18123842257998050",
   "ig/bersokrug/18025190366936590",
   "ig/bersokrug/18137826310798231",
-  "ig/bersokrug/18047320964839381"
+  "ig/bersokrug/18047320964839381",
+  "ig/drelkrug/18030429119703780"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
@@ -29,7 +30,8 @@
   "ce3763e666637373",
   "d0bccec666849cf4",
   "cc488080ca4b4c4c",
-  "d492b0cef0a2c4e0"
+  "d492b0cef0a2c4e0",
+  "26666666e361ecf8"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -39,7 +41,8 @@
   "ig/bersokrug/18131060467869737",
   "ig/bersokrug/18133445575888378",
   "ig/bersokrug/17919586878517144",
-  "ig/memiquality/18123155551979659"
+  "ig/memiquality/18123155551979659",
+  "ig/drelkrug/18062395943594357"
  ],
  "posted": [
   {
@@ -113,9 +116,15 @@
    "media_id": "18003057189011146",
    "link": "https://www.instagram.com/reel/DgnM0IDxg_J/",
    "time": "2026-12-06 16:40"
+  },
+  {
+   "post": "ig/bersokrug/18047320964839381",
+   "media_id": "18136097086839193",
+   "link": "https://www.instagram.com/reel/DgnT04Htcel/",
+   "time": "2026-12-06 17:40"
   }
  ],
- "runs": 13,
+ "runs": 14,
  "token_checked": "2026-12-06",
  "ig_cache": {
   "kloperisos": {
@@ -14052,12 +14061,66 @@
     "1f0f1733f3db4b53"
    ],
    "a": "y7jdxjFS8JttTtdlo7F6Sda3sUSsaF67YUeSzK24VjXLRj4OedukNltJtHIQog/r6XxSxK2w2ExpEi4x18xMX6bEo9KNullGJ23SyrSsaU8+acow5YcDTVKyrWRWyVt1qRrIgqROWT1StbRibLlWmVtirdzpPrlTVmNOs9hcpYalaFoxSiVzz8paUcYcraa+lZhch5wjKHebrnRhDTXGlGlatISuWletyBmKZnVHrKjblpKLbTEDtnRMmdpWo6yVMvNbTaQMxKo3vVshNSav2ThKRYqSZ6qVRsyjstUzHAwS/W3LuJSg6Xo6bU6Sk9Viki6I6U9pLHZOO54ceadp+sZaRvS1Ai1cY6OWWp6Fee33HfNTjCukwdo2Jo2a4ktdV6KkUVup3MymokltyzGzxjj74/GWxietWqLLVGZpvayey2O0l1mdMnotSUuXWnGi7NXmLTTZ0y7eRVUSa7gpT7GZ7qiWltYKKffKED7MxuFpajrdx5KzisJzTAyZ2UnMtoQcw1RitZyTauSibBtTWTjllpaN0bqo1OcbEjXd7do6tU7htQ5psZZKWZkmzMoyFeW9Sis2UlatnVUMSoumheJmNY3ScTQuzrI="
+  },
+  {
+   "post": "ig/drelkrug/18030429119703780",
+   "h": [
+    "353f131331382e27",
+    "c6c6c3c3e3e2c6c7",
+    "3637362e3e3cafe1",
+    "62636367317171d1",
+    "676767677373f3b1",
+    "272727cad9ddc383",
+    "26e6f1e0c0200605",
+    "6de1c1810c03070f",
+    "8b07270d89dc1124",
+    "0f4f0f92314b498d",
+    "0f0f2132578b0b05",
+    "0f0b5353c7890131",
+    "8f8d99c3c584844d",
+    "8f8d99c3c484844d",
+    "8f8c99c94484844c",
+    "8f8c19c94484840c",
+    "87868d8946c68684",
+    "0f0d19192c8c8c9c",
+    "8f0d1999818c8c0c",
+    "8f0f1919818c0c0c",
+    "1f1f193b338d0c0c",
+    "1e1f93333319191d",
+    "1e1f53b323490919",
+    "3e1f363667531919",
+    "3e1f1e3667531919",
+    "3e3e3f3233038909",
+    "3e3e3f3333238909",
+    "be1e1f1b3333898c",
+    "cf8f8f091b9bc5c4",
+    "cf8f8f8d198144c4",
+    "c7c78f8d89404486",
+    "faf9f1786cfcb020",
+    "f8d8d8f070643cfc",
+    "f4f4e4e663c8b070",
+    "878f0e0c8c800606",
+    "3f3f193999040c0c",
+    "3f7f3b7119191c1c",
+    "97373f3f39898c0c",
+    "9b173f3d39b9880c",
+    "cb8b1f1f1c1c9c84",
+    "830f070f0f060e8e",
+    "cd830f1f1e0c1e82",
+    "9b1f3f1d38988c0e",
+    "973f3f3f33131919",
+    "b73e3f3f33131919",
+    "1f1f0f1f939b1919",
+    "8f8f8f8f69c98c2c",
+    "878787a56564c40e"
+   ],
+   "a": "o1ZmjN7oaLHU7LFfc83Yokm35jmmri5wk7JZTJapXLOPXGNJrCJClU9MKai059LSqGxRk6uONbKjFBxZDyxW8kqnndNjLBSTZWGLJkrNslLaobY6JTVOys7isdUpldiiW3WlGopxJ4ahusNMFZlKdmQSpH5ZTbalW/S0cTSzVU2koquLCVfWsGEsqbGWQlajKq51TIvS3Ci56yNZDrTTdqSmzk6ximVNtjJJaRSekNL7gmkBRhVofpwJDvKSlW3aqn22FF4JU8eW5XaSW27WZa2dW7WtUhbrUouhdIbvXVwJo7JSWcKyMljFby22ulzT1l21rlKbYjK95HSRqqvmsdFMKD1a490wm+62UC051a8mSOlaBqMMh2PaneRSAzL/F62tSLrmUkPsmIYEKWlXv5lkpVMqg9ZHTEybslvxqTiV7uLJlYZoW0j7t4XbzaRyl5UnbUtV2Phsw7aKWyQpX1YuWoGpPqdTsyzJ9W0aqWtWpGaaknNNJZaB1n65dWOrzqolVU82w9o5JW53msopJaOlkTpYIabqWZlIeaYmtUKtyFY1UxYz20oSnEws7lo9sdInCd64a0a1pBpKy/lksvGkHE6H1WWZTHXZ0qJp3LdllbESqi3Smm21"
   }
  ],
  "ready": {
-  "cid": "17952865458071806",
-  "post": "ig/bersokrug/18047320964839381",
-  "caption": "POV: когда снимаешь квартиру на двоих",
-  "at": 1796575396.0010672
+  "cid": "17952874110071806",
+  "post": "ig/drelkrug/18030429119703780",
+  "caption": "POV: залез в холодильник ночью",
+  "at": 1796578939.3655682
  }
 }

@@ -5,7 +5,8 @@
   "ig/gus_krug/18113623205247560",
   "ig/bersokrug/18150321079587880",
   "ig/bino.reels/17915621733566676",
-  "ig/bersokrug/18176647660457285"
+  "ig/bersokrug/18176647660457285",
+  "ig/bino.reels/18363985264221993"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -13,10 +14,12 @@
   "e4c6c68ec6a6c4e4",
   "f0cc96dd29bedcf8",
   "9b8a8adad2c68ecf",
-  "e8e8b3f266b5cc74"
+  "e8e8b3f266b5cc74",
+  "39a68ecfcffefeff"
  ],
  "rejected": [
-  "ig/bersokrug/17911290003598856"
+  "ig/bersokrug/17911290003598856",
+  "ig/drelkrug/18114502721232615"
  ],
  "posted": [
   {
@@ -48,9 +51,15 @@
    "media_id": "18031896542698861",
    "link": "https://www.instagram.com/reel/DgnM5Qcx9xI/",
    "time": "2026-12-06 16:41"
+  },
+  {
+   "post": "ig/bersokrug/18176647660457285",
+   "media_id": "18137970148813622",
+   "link": "https://www.instagram.com/reel/DgnT7oIta4c/",
+   "time": "2026-12-06 17:41"
   }
  ],
- "runs": 5,
+ "runs": 6,
  "token_checked": "2026-12-06",
  "frames": [
   {
@@ -241,12 +250,31 @@
     "0f3763f9e4385915"
    ],
    "a": "4tQorZeqI3FNu1LEuKfS2mrFc1KVqZUt6JQlu/pEkmpNta1XW63IkbuuSlJVyail23JllbpL9eRqi5cUySyyYQ7PdcWYOjZmzSSy0U2s2cg2W0q25BQl5VxISotqKpLobFdqJlJxqGih9EikFElVS0WqqjSFVy4qXNUbNgbLsZNHK3ihJpnzdrvqtclNHEIlCim3UlXTgLBFSjJlK7aF4+EsGt0hVuUal9ILaWSmWesqJg=="
+  },
+  {
+   "post": "ig/bino.reels/18363985264221993",
+   "h": [
+    "c30f9f9fdbffffff",
+    "634fcfcfcfffffff",
+    "634fcfcfcfefffff",
+    "c30f8f8f8fcfffff",
+    "9b8d0f9f8f8fdfff",
+    "3d1f0f3e0e4bbf3f",
+    "2c1f0f374e4d1bf7",
+    "4d362e16179f4e0d",
+    "c018589f7f9f9f1b",
+    "c8c41e1fbf1f1fe3",
+    "088c31373f3bcefb",
+    "085864bf6fcf7fef",
+    "04001b8f17e7ffd6"
+   ],
+   "a": "jCxR0Kuy6hzV4UNBtppV9JEmI5lSTi3briRp0V0wsKxWU4l805wrKaTSVTWTSCWTmlZqk1ktsrYaK5XUcSqKNTXDq2htl5A039qkLRzb05ps9atvdrVaKsrWU0qpuDRNrTQlDdpaX6faXA=="
   }
  ],
  "ready": {
-  "cid": "18096314342240383",
-  "post": "ig/bersokrug/18176647660457285",
-  "caption": "POV: твоя девушка решила удивить тебя готовкой",
-  "at": 1796575451.55721
+  "cid": "18096322520240383",
+  "post": "ig/bino.reels/18363985264221993",
+  "caption": "POV: капитан покидает корабль последним",
+  "at": 1796578986.258642
  }
 }
