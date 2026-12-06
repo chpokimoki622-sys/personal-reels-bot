@@ -9,7 +9,8 @@
   "ig/bersokrug/18118921772182668",
   "ig/kloperisos/17954418363057618",
   "ig/drelkrug/18131851426893464",
-  "ig/bersokrug/18137317609803522"
+  "ig/bersokrug/18137317609803522",
+  "ig/gus_krug/18123842257998050"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
@@ -21,7 +22,8 @@
   "e3f170706025f160",
   "f0e4ca4ce2eacd63",
   "2c26373d39797303",
-  "f9b8b9b893938ef0"
+  "f9b8b9b893938ef0",
+  "ce3763e666637373"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -81,9 +83,15 @@
    "media_id": "18474010585190596",
    "link": "https://www.instagram.com/reel/DgmV6FsO7-8/",
    "time": "2026-12-06 09:40"
+  },
+  {
+   "post": "ig/bersokrug/18137317609803522",
+   "media_id": "18102973886437550",
+   "link": "https://www.instagram.com/reel/Dgmjm9LRpmq/",
+   "time": "2026-12-06 11:40"
   }
  ],
- "runs": 9,
+ "runs": 10,
  "token_checked": "2026-12-06",
  "ig_cache": {
   "kloperisos": {
@@ -13853,12 +13861,52 @@
     "d1d1e17373737b31"
    ],
    "a": "pXHqufVmVrezkWCZhm5VQ6u8Vdm6ZzVX6ryV8DpjaZxVzjpSxTGymY90Nc5SMK2hzdp1T+RIG7QV8CoDd4rdkaams2FUtWtqUrGpnBZe09ltsbwmH9mk3FQrSc+r13qarWM2JlQOi7BV3WovldJlr8E9qjDLV505EfJhjotjTqexHlRny9iGJaumVQgotxebOMwN2VSXibE6Zthwly5NWSycUrHUZilPTuApTBGn1HK6kEGvVFi+mTUspWZasslLSu0lmtpVYya+tF+SyUo="
+  },
+  {
+   "post": "ig/gus_krug/18123842257998050",
+   "h": [
+    "02f2e3d2f2c3e3f3",
+    "76e0c3a2f6c3c3e3",
+    "32f2c1a1f3d3e1f1",
+    "76f4d1a1f3d3e1f3",
+    "36f6d1a1f353e971",
+    "72e0f1f17b616971",
+    "3be1f1f37b616171",
+    "3bf9e1d27b636171",
+    "73e0e1f27b43e171",
+    "e6d063e2f682d3e3",
+    "e5e4a342e6e6d3e3",
+    "64e4a342e6e7d1e2",
+    "f6d0e3e2f6c3c5e2",
+    "f2c163e2f3c3d3e3",
+    "72d0e3e2f3c3c3e3",
+    "7be8b1f273616171",
+    "0d387878bd313038",
+    "0d3c78783d35303c",
+    "0b7961f1f37b6161",
+    "1c3c70f8793d7070",
+    "071970f1f97b6961",
+    "0d33f3e2f0f6c7c3",
+    "0c1c73f2ea637169",
+    "0c5cf3669ec3e1c9",
+    "54d2775dd1e16478",
+    "723e6ce170763c3c",
+    "7270f9e9383c3c38",
+    "68f4f0f938743c3c",
+    "f4d8787c6070787c",
+    "e4f0d97969607078",
+    "70f4d8796d617478",
+    "1971f1fb79617179",
+    "71b3360e4e0f2626",
+    "733f312928312626"
+   ],
+   "a": "PGZYM0/GNoirq612VIyouUidtwitdFKJm9ZWOakzpIhrcFWmGkOyTaW7WWRWSo7UawqkRVJT65asKbZyW7pZXa2rclGWpqk8VMJTu6wkrVJWmVJmLVnW/AlX6Q1SSsmwbbu0ZWvPpJZOU/tt07CkTmihUxitWS0HXFZ2699CZFhYy6ckNrEtiqxiUyVb27Gao6JI2aY2SWVW3VsJy2K0nobNNXOpLWmlVFJelFuJrIa3oloe23brCS37VBDWoS3PIVqdnEUz6yi9GVQT2uXjTiFXlqvb1LGpZQu8rUpxsQauYVa5WXEuxqthVRKKXEfOObGb3daoaVWjstNbnG0t1ktNVqONEdn4"
   }
  ],
  "ready": {
-  "cid": "17952803853071806",
-  "post": "ig/bersokrug/18137317609803522",
-  "caption": "Когда не можешь выбрать еду",
-  "at": 1796550111.055012
+  "cid": "17952819153071806",
+  "post": "ig/gus_krug/18123842257998050",
+  "caption": "POV: опрос на улице",
+  "at": 1796557322.1185734
  }
 }

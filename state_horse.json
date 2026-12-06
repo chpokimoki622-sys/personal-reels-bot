@@ -1,11 +1,13 @@
 {
  "used": [
   "ig/bersokrug/18441265372145367",
-  "ig/bersokrug/17914262544604722"
+  "ig/bersokrug/17914262544604722",
+  "ig/gus_krug/18113623205247560"
  ],
  "hashes": [
   "ecde9a3b191a8644",
-  "e0c6861319395a70"
+  "e0c6861319395a70",
+  "e4c6c68ec6a6c4e4"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856"
@@ -16,9 +18,15 @@
    "media_id": "18101968250442497",
    "link": "https://www.instagram.com/reel/Dgmjug6R2p5/",
    "time": "2026-12-06 09:43"
+  },
+  {
+   "post": "ig/bersokrug/17914262544604722",
+   "media_id": "18111029564343242",
+   "link": "https://www.instagram.com/reel/Dgmj3CvRTh-/",
+   "time": "2026-12-06 11:41"
   }
  ],
- "runs": 1,
+ "runs": 2,
  "token_checked": "2026-12-06",
  "frames": [
   {
@@ -91,12 +99,43 @@
     "8545911818394c01"
    ],
    "a": "ZZ1pYmaPzjC1Rmr1DarZFL2qRvHTXJ0ja6NaWjXjqqxV0qpMWOG6ppUtZTCL3pbJWpSxSiqnWd3asiUSSlwlc5aEvcpxGdamSE6WoGdZLOlxjothTLdyXausVFOpbsp/XZVpA7S4qULKXVXNdoW6qppOtTJYlStdompSxki9TBqj9GfzzlK5LTWVs8zVMkrXvSmuTlPcrDIdnUIJmrIZL7xVMtrNKaRUU71xuixqskRRq63ClJuiPLD4mVJii07tT5mcQotGQ31CMm19sbm1SmkVYdWMosvh1io1RdkWZr2xKZnyjFp1jqFUWjVmS5CYTWPZjG6ZNFNS1W1Lra6TbopaTL0AAA=="
+  },
+  {
+   "post": "ig/gus_krug/18113623205247560",
+   "h": [
+    "66d8989919181c98",
+    "4c4696968ecf47cc",
+    "cdc99310898fcb49",
+    "e4f0f3f3cbc2cb8b",
+    "d0e0e4f63303c68d",
+    "e466e5e4f7977872",
+    "60d0c2c4cccce0a0",
+    "f6f6ad0e4f493d0f",
+    "1b1d1d6e30a0470c",
+    "8c0e66d2e0702101",
+    "e3c286002921031d",
+    "1fbab2f0e0c1c69a",
+    "9bdadacd69e7e7a5",
+    "9393f3f29c8d0170",
+    "40ccd9584647f3e2",
+    "00a4ec4ce5272367",
+    "aa337373a3c3d3e5",
+    "3931db4c2f0fc793",
+    "311190d2b2080987",
+    "0818008838303c3c",
+    "c24641328ecc4e0f",
+    "a6c2c6120c4c8c0c",
+    "82cc8ca02026068e",
+    "9688886060e68f1d",
+    "b5a3885826460e1c"
+   ],
+   "a": "pVdcvFLOVputJVp2qatX8SRcrEZbqVOjeNCXuk5OrAdUn6slzndrYOSZW2WtdpJRWymOOKjVV2tCq9hSaaRrkZ5KlMZWPK0qC8seReU91lgrg9NlWBslFYzK2jK0a3c0mtplJOwiGhG36Kw+Wy1IWTOU3FsjovTEGZpkRdupSa6JVGZrmpWz8nayjU14s+aYkIwjYS5V3KraRG6ds5rQtW2I0lqVpKpS1qVJqaXXXKgriqekDFkaVbCkYzrUW2ui"
   }
  ],
  "ready": {
-  "cid": "18096246167240383",
-  "post": "ig/bersokrug/17914262544604722",
-  "caption": "Когда снял квартиру в новостройке",
-  "at": 1796550249.1278448
+  "cid": "18096263663240383",
+  "post": "ig/gus_krug/18113623205247560",
+  "caption": "POV: впервые встал на коньки",
+  "at": 1796557369.4075265
  }
 }
