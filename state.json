@@ -11,7 +11,8 @@
   "ig/drelkrug/18131851426893464",
   "ig/bersokrug/18137317609803522",
   "ig/gus_krug/18123842257998050",
-  "ig/bersokrug/18025190366936590"
+  "ig/bersokrug/18025190366936590",
+  "ig/bersokrug/18137826310798231"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
@@ -25,7 +26,8 @@
   "2c26373d39797303",
   "f9b8b9b893938ef0",
   "ce3763e666637373",
-  "d0bccec666849cf4"
+  "d0bccec666849cf4",
+  "cc488080ca4b4c4c"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -97,9 +99,15 @@
    "media_id": "18128953651700172",
    "link": "https://www.instagram.com/reel/DgmxWQCKBjY/",
    "time": "2026-12-06 13:40"
+  },
+  {
+   "post": "ig/bersokrug/18025190366936590",
+   "media_id": "18105263975412814",
+   "link": "https://www.instagram.com/reel/Dgm_DolBZ9M/",
+   "time": "2026-12-06 15:40"
   }
  ],
- "runs": 11,
+ "runs": 12,
  "token_checked": "2026-12-06",
  "ig_cache": {
   "kloperisos": {
@@ -13936,12 +13944,58 @@
     "4743c3dd9dc9cd0f"
    ],
    "a": "KDWtnNqaF2aYx3NsWHNI3dcCtrGttJo+ZMNS8hocUmvllKqdzCY3wU0Xshgwek1LtKejJGfaSc0t2tKltCnIJr6IsXpSccvCZKnllDNmq2kca9XVUnwqoZ4WWYuzmGxh4wZpMrTPqxlV3FThuqYtVVSKAjVX/ERMqDmzG1TmjDl38zLS5SQsjWBtcSYcycoZd2Q4nJY2eMh2gru0cdWeGibi"
+  },
+  {
+   "post": "ig/bersokrug/18137826310798231",
+   "h": [
+    "93313233339193c5",
+    "9a300b41c48d9885",
+    "9a2a0b41c48d9885",
+    "b9280b49c28d9885",
+    "b9280a49828d9895",
+    "9a200a49828d9895",
+    "9a2a0a49848d9895",
+    "9a280a49848d9895",
+    "9a280a49848d9895",
+    "9a280a49848d9895",
+    "992a0a4a848dd895",
+    "9a280a49848d9895",
+    "98280b49848dd895",
+    "98280a41848d9895",
+    "9b280a41848dd895",
+    "9a281a49848dd895",
+    "9a2a0b4b848d9895",
+    "ba380a41868cda95",
+    "ba280a49828cda95",
+    "ba280b49828cd885",
+    "b8280a49848dd885",
+    "98280a49c4a9b885",
+    "98290a49c4a9b885",
+    "98281941c6a9b885",
+    "98281a49c2acb985",
+    "98200a49c2acb885",
+    "98280b4ac3acb885",
+    "982a0a49c1acb885",
+    "98280a41c2acb885",
+    "98280a49c2adb985",
+    "98280b49c2adb985",
+    "98280b4bc2adb985",
+    "98280a41c4adba85",
+    "99280b49c2adb885",
+    "99290b49828d98a5",
+    "99200a41808d9aac",
+    "992a0b49828d99ac",
+    "99200a49828d98ad",
+    "992a0b41848d98ad",
+    "99280b41848d98a5"
+   ],
+   "a": "AAAAAAAAAAAAAAAAAAAAAAAAoElKv0ddmTk13uyx6GSt1l2htsNTCaSe7RxTiZxnqdlWN1bLq6ScHuuxlUwW0Wovtlfp6loETTPV/G6iQwcaW/kY9aVkMLHdqs1XpYTEK9PDOFFlrJpQm6OgXtUpXtSh1uwSdyTI21BJr+q8tvIrTtYSYXGtqnTtSU6qEZehBVtS9rUca+m2XNM5iIIAAMuqXW2ykHxpt2pO01WtUoupVKlsprd7cVanlt5JPmThtdLUnWtdniaWTmh2lYpsMZqmQ660mUckak4lY9mkLfySklPa5gkvgfXAaHHpJ5IfZVYda+KUH2vRQTa43tbSretbLY5mJpd5T0tc1J35qiRBs8rDlY1IPdjMLT9aaLlHVl2ksyWZSSpapq0hpVQGPZxqKb4yFySPYjevnA=="
   }
  ],
  "ready": {
-  "cid": "17952837141071806",
-  "post": "ig/bersokrug/18025190366936590",
-  "caption": "POV: выбираешь аватарку",
-  "at": 1796564507.1967916
+  "cid": "17952855264071806",
+  "post": "ig/bersokrug/18137826310798231",
+  "caption": "Когда скинул другу спойлеры к фильму",
+  "at": 1796571720.4093661
  }
 }

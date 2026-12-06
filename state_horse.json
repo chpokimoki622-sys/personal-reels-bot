@@ -3,13 +3,15 @@
   "ig/bersokrug/18441265372145367",
   "ig/bersokrug/17914262544604722",
   "ig/gus_krug/18113623205247560",
-  "ig/bersokrug/18150321079587880"
+  "ig/bersokrug/18150321079587880",
+  "ig/bino.reels/17915621733566676"
  ],
  "hashes": [
   "ecde9a3b191a8644",
   "e0c6861319395a70",
   "e4c6c68ec6a6c4e4",
-  "f0cc96dd29bedcf8"
+  "f0cc96dd29bedcf8",
+  "9b8a8adad2c68ecf"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856"
@@ -32,9 +34,15 @@
    "media_id": "18478568626139155",
    "link": "https://www.instagram.com/reel/DgmxcD0KJ7S/",
    "time": "2026-12-06 13:40"
+  },
+  {
+   "post": "ig/bersokrug/18150321079587880",
+   "media_id": "18038168279819499",
+   "link": "https://www.instagram.com/reel/Dgm_Kc5hslP/",
+   "time": "2026-12-06 15:41"
   }
  ],
- "runs": 3,
+ "runs": 4,
  "token_checked": "2026-12-06",
  "frames": [
   {
@@ -177,12 +185,31 @@
     "0f1f9e0d322f3913"
    ],
    "a": "HUeavGxCLZum4tdJq78oSdPgrd1VWcsWVu0rQ20T1rgmQ7mcUTiM0ilD1GaUUWvIcqTV2iS81DnqyCoy20Ys89U8l6JpB7K+6XCEg1t4ObdVWlqmpCk7fFWZiWfU2KozFYMkX9voVZ6rfeux1cYqOykk1Fi0x6ywW09092sZVqcp081APa3rWla2Qjwpcy3hi5FV2CakHF9beKqtxXmacm1GqZJSaZU6mU5kJtaoa1Nq6pnVzTyWLHvbzZrXLCjXqMVbNFdTqsnUb3jKkxguNFyb8UnuxqG4UnepqWzVlkr1cbKVWmbl25aneRwu0NgrKrZdyWlLlnJ1pQpWVK3b1rVKStfhcOfKlCdkWJvSWm+kFXUqWrdqWRfC4SSWt+2oFlEpy7JWlC1vmkNmc5vUubFqR5XzWCgm6cjX6Q=="
+  },
+  {
+   "post": "ig/bino.reels/17915621733566676",
+   "h": [
+    "b6b8b8994f462543",
+    "099b92b19987054f",
+    "1b1b99999b838703",
+    "13133333331b074f",
+    "33531333331b074f",
+    "19737333331b074f",
+    "d3f36767676727a7",
+    "5373676766e7c7c5",
+    "d373776766e7c3c0",
+    "d3d1737767c7d363",
+    "d3f17373a7e6c743",
+    "737333372733a7d0",
+    "367373676727e4d1"
+   ],
+   "a": "l+5pOaOXuEiNKlIZm88tV9KYmaJnLJbYbHXxxq8sErOcJFILrYRB+bhMV1q5JnHF7tiQtGgrLI+mWss0WaezWV0mrnFbz4SNlthSE3vi67gsRqV1FXZbKezGNDhqRrSOV/ZPuWm8"
   }
  ],
  "ready": {
-  "cid": "18096282722240383",
-  "post": "ig/bersokrug/18150321079587880",
-  "caption": "Когда боишься жениться",
-  "at": 1796564563.5260544
+  "cid": "18096304787240383",
+  "post": "ig/bino.reels/17915621733566676",
+  "caption": "Когда приготовила и можешь еще",
+  "at": 1796571762.4292655
  }
 }
