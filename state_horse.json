@@ -15,7 +15,8 @@
   "ig/bersokrug/18124125677603283",
   "ig/bersokrug/18123477277755805",
   "ig/drelkrug/18108594035633382",
-  "ig/bersokrug/18404396935204538"
+  "ig/bersokrug/18404396935204538",
+  "ig/kinodavalko/18117507263114840"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -33,7 +34,8 @@
   "e0d8f2733373fa6e",
   "f086889212bbbc38",
   "d195e9e9f5c4cc50",
-  "6ee0367b7333f660"
+  "6ee0367b7333f660",
+  "f8fccccc1929e0e0"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -133,9 +135,15 @@
    "media_id": "18129209035923591",
    "link": "https://www.instagram.com/reel/DgpxxXRoNZI/",
    "time": "2026-12-07 16:40"
+  },
+  {
+   "post": "ig/bersokrug/18404396935204538",
+   "media_id": "17966688231079774",
+   "link": "https://www.instagram.com/reel/Dgp4s6uO_vg/",
+   "time": "2026-12-07 17:41"
   }
  ],
- "runs": 15,
+ "runs": 16,
  "token_checked": "2026-12-07",
  "frames": [
   {
@@ -654,12 +662,38 @@
     "7cd9d8d2d2d9d0d2"
    ],
    "a": "RkU60gcxZOrxlTGmsjhMqapUyy4y1QhzRkkrNt2KJFUL6XwdM4pfVygtR2qWlVfYsGzp8ksPHunOZLGaT13sal3tplVLsrhaZGYbkcquZt2hqs81EqpcJ2ZsC5p1t3lNxp2OVmKqsZ1jM1LbqaRGSFPToaz2NI+o6FMbiTUmiJVq441clpg4V5XJoQhOu032M1lvr+1GVxkyZUek4ko="
+  },
+  {
+   "post": "ig/kinodavalko/18117507263114840",
+   "h": [
+    "4332f2bd16733317",
+    "f8f79c5e9428ece4",
+    "f3d6ce9e5c68e4e0",
+    "f78c1c99b8c9c1c5",
+    "ffad9cb9b0d8c8c9",
+    "ffac9c9939e9c7c3",
+    "ffd6cecc586cf3e5",
+    "ffebe7668c3a7933",
+    "fdf3f3869eb66065",
+    "fab9dbc7cb3810ca",
+    "f3d78e9370a59d1d",
+    "e6ae1c2cc14a3a31",
+    "ce0c3c4dc9483573",
+    "e6ae1c24e14a3031",
+    "ee0c2c4dc8487173",
+    "9c79599394a1e3f2",
+    "dc5959939485f3f2",
+    "cc5979db94917cb9",
+    "cc5979d9909eff94",
+    "cc9c59599694a464"
+   ],
+   "a": "qqbVa2aUeZutQ8S0Wssmd5ktyZYmKnXJtk3LvapWXatIWaajFXxu07GOq2WUmWlqq1DMKnqb3Wm9TcoaZGUnk/FkpOubk1FtriLZqLJYpUZZs2sNkhZVuWuv1UYqsaq01cS0lsZOKylVMyvUymocWXG1tGp6nY3SRqWPW3kqtjRLddXSZiqadExTqyhEr7MY6sbJORTlT9rk1qlSS+k="
   }
  ],
  "ready": {
-  "cid": "18096498428240383",
-  "post": "ig/bersokrug/18404396935204538",
-  "caption": "POV: когда зашел не в ту дверь",
-  "at": 1796661835.323056
+  "cid": "18096509975240383",
+  "post": "ig/kinodavalko/18117507263114840",
+  "caption": "Когда готовишь завтрак в 3 часа ночи",
+  "at": 1796665380.9165964
  }
 }
