@@ -21,7 +21,8 @@
   "ig/kloperisos/18121667228597545",
   "ig/bersokrug/18098330279663045",
   "ig/bersokrug/18149582179606503",
-  "ig/bersokrug/18049188449834338"
+  "ig/bersokrug/18049188449834338",
+  "ig/cool_kryg/18160059172517175"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
@@ -45,7 +46,8 @@
   "27237a9a1b662f1f",
   "8cbca05c9c3c1c5c",
   "e0e2b31333b198f0",
-  "d0dcc4ce8aa7c660"
+  "d0dcc4ce8aa7c660",
+  "ccf83e3af8f0f0f8"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -180,9 +182,15 @@
    "media_id": "18140610436736620",
    "link": "https://www.instagram.com/reel/DgpWKbDpkJ5/",
    "time": "2026-12-07 13:40"
+  },
+  {
+   "post": "ig/bersokrug/18049188449834338",
+   "media_id": "18122172761063959",
+   "link": "https://www.instagram.com/reel/Dgpj5U0qrll/",
+   "time": "2026-12-07 15:40"
   }
  ],
- "runs": 21,
+ "runs": 22,
  "token_checked": "2026-12-07",
  "ig_cache": {
   "kloperisos": {
@@ -14663,12 +14671,66 @@
     "8342462d594ba3e3"
    ],
    "a": "SlS7tG1SdupSrUs1Oatq7dXRpzSWWtrktFpZKZRGd4WISq1xdV5O3aZqsTatlUlJqqgVVWprWdaabSUTtkHh0gw0082s1FnTxSpybZ22cim6WMUqOAtps9+mbJS01olEZpK5lbFGViVKqjrVjaeUWli8Jy/WWtKybMkiPUTlrJplhdtJlXcp7WI4NW3elppq1y23Wq0qXd8yl0QrlnRCRaq69PRYdZSyb8U4V0apLMmmtldae10d5ulSqbVpRpupZVW1TA62s6UZmsZa1zS9RcjKLLWTLKVTUtJTq2mrFWm7NnmPrJTUSk2Vstu1JEmafLJ6tcpqY5RddLlSUK3uSlJpNNVhqau2EefUaq2VNlFKbrW5rYbSlCtxM43akko1lUO1Ek3JlszVI8rDMpe1qtp0bbOuyVknds3Pvg=="
+  },
+  {
+   "post": "ig/cool_kryg/18160059172517175",
+   "h": [
+    "f8796f6df8f97961",
+    "f8796f6cf8f86870",
+    "f8797ff8f879e165",
+    "fd7ff9f8d979656c",
+    "fbfafef0f0f2c2ca",
+    "fe7ffcbce1e1e5a5",
+    "fffffdf9c1c3cbc9",
+    "fdfdfdf9c9c7c2cb",
+    "fffffdf9e9c3cbca",
+    "fefefdfce1e3e1c5",
+    "fffffefeb0e1f1e0",
+    "fffb7ffef0f0f0d1",
+    "fdfd7ffdf878f971",
+    "ffff7fdcf8f9f871",
+    "7f7fffd8f8f878b6",
+    "7f7f7c6cecfc30b7",
+    "bf7fdcf8fcf8b0b6",
+    "fefef0b0f2f2ca5c",
+    "f5fce0e3e1e5c5f9",
+    "f6fefcf4e1e12437",
+    "f37f7ffefaf0f1b1",
+    "3bff7ffefef2f0b0",
+    "bbff7ffefef2f0b2",
+    "ffff7ffffaf0f0d0",
+    "fbff7fffd9f8f858",
+    "fb7ffffff8f8f8d9",
+    "fb7ffff9f8f8d819",
+    "fb7ffef8f0f8d01a",
+    "fbfefef0f2f0901a",
+    "fb7e7eb0b2f0d01a",
+    "7b7efeb0b1f3901a",
+    "7f7efeb2b1f0909a",
+    "7b7e7ef2b1f0d01a",
+    "7b7ebef2f1f0909a",
+    "fb7fbefaf1f0d09a",
+    "df3ffefaf1f0d09a",
+    "df3fbebaf1f0d09a",
+    "ddbfbfb8f0f8d89a",
+    "7fffbff9f8f8484d",
+    "7fbfbff8f9f8484d",
+    "77ffbff8f8784c0c",
+    "77bfbffcfc6c6ccd",
+    "f7bfbefcdc6c6ccf",
+    "f7fffcfcfc6c6cc7",
+    "f7fffcfcfc6c2ccf",
+    "f7fef071f0909a9c",
+    "f9f9c3c3c24f6293",
+    "f2f28284c7cfc2e2"
+   ],
+   "a": "rZBbZbPKpxrM4qy4PlVR0hNNpjlJo1EOxT6kwJKhdMVNOVKZU96rNq31VpltaUuWtpqkxWlupD3WiFnTFr1bo+lC0TCmdSxqWVuXTt6hKRrVe6xUWc+WrStLVfQTqEZtxEaL21YMIRWEqpJIWdtSyqPqPRJEZCbbuU3KMBHlbRVcCruak8Gt6dC2CXNYSarKsjYUNXNILalYG9Ot75ZzVpYk7sFJF2xI28w1mapm0txsyVpTnVUrsskoN8Up25QmkKgjtY1u3LJN4fpaOYlmUszGW7E7LLKl5VZU9Zi9Mi3dQmasU9K+LcSKY3WaYdQemhpWqqbT04QZxKTDTTXWvAh2rClbqUrNtSKEVuaUc5vOyrFHGbdjWGg0upqVTdS0bTRrQVAppvR16mg5topxio5UZ3NYeVsj58aiNg3LaLXnSr0MpGd5Ct40e81ZL6yoihTm2pTOeWMm5UvqmKp1misphFWhdB4zxVFY5TeambZrS1nLsrCl3GIuxc4="
   }
  ],
  "ready": {
-  "cid": "17953024854071806",
-  "post": "ig/bersokrug/18049188449834338",
-  "caption": "POV: готовишь суп по рецепту мамы",
-  "at": 1796650932.4478652
+  "cid": "17953045128071806",
+  "post": "ig/cool_kryg/18160059172517175",
+  "caption": "Когда понял логику жизни",
+  "at": 1796658138.2764997
  }
 }
