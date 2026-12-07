@@ -17,7 +17,8 @@
   "ig/drelkrug/18108594035633382",
   "ig/bersokrug/18404396935204538",
   "ig/kinodavalko/18117507263114840",
-  "ig/bersokrug/17920897251472379"
+  "ig/bersokrug/17920897251472379",
+  "ig/kloperisos/18026649257947742"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -37,7 +38,8 @@
   "d195e9e9f5c4cc50",
   "6ee0367b7333f660",
   "f8fccccc1929e0e0",
-  "f0cc9e491b33bad8"
+  "f0cc9e491b33bad8",
+  "193e1a81a1d96f0f"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -45,7 +47,8 @@
   "ig/cool_kryg/18389174944226678",
   "ig/kloperisos/18035545178857320",
   "ig/kloperisos/18091122890328470",
-  "ig/drelkrug/18137901901707954"
+  "ig/drelkrug/18137901901707954",
+  "ig/kloperisos/18084284780382779"
  ],
  "posted": [
   {
@@ -149,9 +152,15 @@
    "media_id": "18134471149882798",
    "link": "https://www.instagram.com/reel/Dgp_dPNxfu2/",
    "time": "2026-12-07 18:41"
+  },
+  {
+   "post": "ig/bersokrug/17920897251472379",
+   "media_id": "18087124985378449",
+   "link": "https://www.instagram.com/reel/DgqGa0RRI2u/",
+   "time": "2026-12-07 19:40"
   }
  ],
- "runs": 17,
+ "runs": 18,
  "token_checked": "2026-12-07",
  "frames": [
   {
@@ -724,12 +733,66 @@
     "c923838616062124"
    ],
    "a": "2rZJqWyat2bSiSiJU7Sl0GYioI7eilphrTFnXZWcSkutZrZamVZqbOWNk3uY1GWhmE1rXtsOYuUI/9kabGVbXaeWLHqlo7asmtNnTG0MkvYtq8l1W422cqUokaVq2k1OTuOVtGMLaeza5pTOaRmznCl1llZLmUgptZbkrkpsysPVcSU4tYpSda2mrQqS0Vbbai6tlFlrtZyqZ1VY2rJSV+koLMfSuittyETcQg=="
+  },
+  {
+   "post": "ig/kloperisos/18026649257947742",
+   "h": [
+    "f1787030018181c8",
+    "8786c0e064e7594f",
+    "f6f36b018040799d",
+    "b0b999e983030307",
+    "dccccce4050123c3",
+    "f7b679090080e039",
+    "62e1e060f633494c",
+    "1543436247603001",
+    "c6e6cec4cd7b7377",
+    "8ccd886ceecff3b6",
+    "787267beb99997e6",
+    "5f5f6faea6e7f173",
+    "0d9fbbf7cbf37c39",
+    "0f1dbffdd9f3f839",
+    "fe377feeb69ed5f3",
+    "bc7e7edefeacdff3",
+    "d8707cfdbc59bfe7",
+    "79e1f9f9b9b975c6",
+    "f1e1f979b9b956c6",
+    "f1e1f9f9b93956c6",
+    "f3e1fbf3393b3c8c",
+    "73e3f3f373336d8d",
+    "f373e3f3f373332c",
+    "e333e3fbf37b333d",
+    "ecb871e1ef7939bd",
+    "e8f8f0e365733986",
+    "bcf3f8f1bb39b9c6",
+    "0c3d7e7c9c99dcc7",
+    "e68ccf3e6d8d8ccb",
+    "ec3d3c38fc1a5913",
+    "98dbe3c1fc1c39e3",
+    "e2c78781b8b9f1cd",
+    "bcf0f1e3e05c5e78",
+    "ff7c3c3c3898d7d7",
+    "33e99f9f9e1ccee5",
+    "69ed9e9e9c1ccee1",
+    "67d33e3c3c389ccb",
+    "cfb77c7c78303c97",
+    "67f39a3e3c3818cb",
+    "9333eddf9fce8c6e",
+    "5b5b79eccf4f0e8e",
+    "737379cd1f0e8cc7",
+    "e7e7f3bebe1c189e",
+    "7e3cb2f0f0e4e05e",
+    "fcfc3c3060e4e15d",
+    "263f3b66e41898d2",
+    "57d3e7071f19e2e4",
+    "70787071b38f8cda"
+   ],
+   "a": "1yJbg6hzRS3+wkwbsdzNdF6by6Y1foVoM6OOS2368rRZH6KJkWPOQcVSGNylItxKI5VKabUc2ocyCs+0JVjVJHqjbW2VslNT1jSKjmXr4gmX81huOqYmYaXUUbJOZUzOm224GFVGS/zjmS6nkUyTE6/OQpFZcZTSpS5qrYdSFInrXDYmmVRoy6amFUXyuFRbC2Ma82WdZE42llkdlD2vk5Awa8WUzqpe7SEmk9nOaykmstLJncYqJdSdk2NrkpQ5l+XJ0l1Z4jR2Kx2c14+vpo3dEJIjg3k2wk/NbKrDMje8GSq+SU41q1JMwUCkjZoyJLzjZSWznHlq1BXaqeWE7Rbba62lWjtT0hOp0NodmOWpk1KCaVgOjnVR3WtybCsTqkwVYqv0XE3RoyebHET7smZtJlelbEiylWxRnqqjfVFWnpXVqhjqYh3bFVZrJaqQxO1ic5vK1VI4ndMUrUtt5TIllmrWqopSaamVltIsK9KlLl2LiPlylqXhWnu1WjOs7FNLRrUuytRXk1Ut6obCw2o6UX+tJVS6NdmmJUu2rdtqgNVsKtJjLXQMGZGOQyRO6qnVw4RUOy7VvC7xL7W1Og=="
   }
  ],
  "ready": {
-  "cid": "18096516605240383",
-  "post": "ig/bersokrug/17920897251472379",
-  "caption": "POV: ты лучший друг",
-  "at": 1796669029.250987
+  "cid": "18096523004240383",
+  "post": "ig/kloperisos/18026649257947742",
+  "caption": "Когда растопил камин",
+  "at": 1796672627.6497183
  }
 }

@@ -25,7 +25,8 @@
   "ig/cool_kryg/18160059172517175",
   "ig/kloperisos/18222522277344809",
   "ig/kloperisos/17944434546384324",
-  "ig/bersokrug/17970153558213352"
+  "ig/bersokrug/17970153558213352",
+  "ig/bersokrug/18022049141954408"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
@@ -53,7 +54,8 @@
   "ccf83e3af8f0f0f8",
   "73531e1683814347",
   "9e9ecc3080cc4e8e",
-  "f0c4820110b8dcf0"
+  "f0c4820110b8dcf0",
+  "f1e0e0c2868c98e8"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -212,9 +214,15 @@
    "media_id": "17995560731860816",
    "link": "https://www.instagram.com/reel/Dgp_WSMRUsd/",
    "time": "2026-12-07 18:40"
+  },
+  {
+   "post": "ig/bersokrug/17970153558213352",
+   "media_id": "18021737771973837",
+   "link": "https://www.instagram.com/reel/DgqGTWFRjs3/",
+   "time": "2026-12-07 19:40"
   }
  ],
- "runs": 25,
+ "runs": 26,
  "token_checked": "2026-12-07",
  "ig_cache": {
   "kloperisos": {
@@ -14937,12 +14945,42 @@
     "180a24fd24ff2c00"
    ],
    "a": "/9hLIzQWw+38mFWgKwvW3KBG2bFVROUBqbmq9lZc1eoqMyvE5O/64AtPFDkpz8RicK3pUKqIZtfKuGyTtGZbUtiZ025lYUyym+lqAjSPWdkIOXVnu8rLELLdNbtKTS0ilfxn75xa26iWTatU0bb6zLSZlabNTnSzozAqT9jUJONTOeVTG25UVPlEkrKvDE1XJv1ZI7KSTkxVoZpuGpsrL8VcqPHFHBib6PS3mDR2TW+q3HOh6nUVyi4j6FixvhVPZHJRkdJ4LyZG5bUZ6tiiTBWzR0/ZpObyLY3hExTMYTOW2OlEareSZXajA83tOINc1RPh/hptjq5jmWZvmKBaJqXRG97sEbkkFpYrY9TcqswGK2QG8Uwr+Qz2OoWZYEVmJgnoUjOv2WYCrUwyLyPeyCqyxY3aztwVdS/j6A=="
+  },
+  {
+   "post": "ig/bersokrug/18022049141954408",
+   "h": [
+    "f1f07133272c11b1",
+    "d160c903062e4ab0",
+    "7060c90b07264eda",
+    "e4e1e41c0e2c58b8",
+    "6131e0dc2c1c38dc",
+    "34b4f0c62e2c785c",
+    "b03470c62c2c7a4a",
+    "c4c0c8bc2c5838cd",
+    "e0e2e4dc262c586c",
+    "343078e293372c56",
+    "dad878c34b4f4e0e",
+    "dada78d35bcbcf0f",
+    "d8da78815bcb5f0a",
+    "b230ecc367a76747",
+    "b230ecc367a76547",
+    "b232ecc167a76547",
+    "34b8e1e58d272587",
+    "34b4e9e38d270587",
+    "323cecc3ad250587",
+    "b23cecc1ad250587",
+    "b2bcecc3ad250587",
+    "32bcecc1ad250587",
+    "3a92e4e18d252587",
+    "329ae4e38d252587"
+   ],
+   "a": "pLhZT0y1pxY2w0ist1ETnqmdzqM1MZbYo05prVrE0vk0M+1guqrs1lXkq5rVIS0lZkraXPGhJm6FryQmakEtMdaZE21bwKuyVhIrranKo7pUUZpupqNapGlcqtRdozdVyr7QmSVPiipy77RwzQnKnArqVZa1PrUROMyoqUNmzHI3k50cu3FUpTZOrCZWtpsLbT22sGlCqy1U3FBW7ihvNa1sQ/ZRYqq0ZMW0glvObbmr49TOijaVDU3rKrXwWA=="
   }
  ],
  "ready": {
-  "cid": "17953076502071806",
-  "post": "ig/bersokrug/17970153558213352",
-  "caption": "Когда присмотрелся к деталям новой тачки",
-  "at": 1796668968.780412
+  "cid": "17953082961071806",
+  "post": "ig/bersokrug/18022049141954408",
+  "caption": "POV: решил поговорить с Беном",
+  "at": 1796672510.8301
  }
 }
