@@ -10,7 +10,8 @@
   "ig/gus_krug/18152114119532591",
   "ig/kloperisos/18006539138800004",
   "ig/bersokrug/18132250153860174",
-  "ig/kloperisos/18098427629170153"
+  "ig/kloperisos/18098427629170153",
+  "ig/bersokrug/17906158644372675"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -23,7 +24,8 @@
   "e466e5e4f4f2dae0",
   "2c36f3f3cb693b0f",
   "c8c45c051193b260",
-  "074786b63e9c9d5d"
+  "074786b63e9c9d5d",
+  "d996dfcf7fbef6f8"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -92,9 +94,15 @@
    "media_id": "18227689546353427",
    "link": "https://www.instagram.com/reel/Dgoz-w7NiXV/",
    "time": "2026-12-07 07:41"
+  },
+  {
+   "post": "ig/kloperisos/18098427629170153",
+   "media_id": "18127980817927246",
+   "link": "https://www.instagram.com/reel/Dgo65WQtWP2/",
+   "time": "2026-12-07 09:41"
   }
  ],
- "runs": 10,
+ "runs": 11,
  "token_checked": "2026-12-07",
  "frames": [
   {
@@ -446,12 +454,40 @@
     "707878588bc33717"
    ],
    "a": "S3QLuqOtWzlVZaJaVsXdLquq2RxUwm95+OQ0WpxhE3dqahVO8p3poVSaVa0380yEsuvbWARV3iqJxqY5s/l+aaG2ldFt6KodQXMsHtNsWrPrdp5L1UJmXyO+k5xscyuth+RyVUkOZsiTsw7eW5GuCKsBVe4YNW2OMmfcCkwqs5gn89itBsxls6pcm+ZuaZW6StXrbhTTNqRqVtWpOdWaGWVt8kZ5ZuexjjtLbFSZvKhbV4muMmrZ1dPKuKNJas6dpbesaHNyjRlSZSbUyeoSpqNVVN26KXzEjJpWIa1sNu6yVsGdfGKzc81cM5NcOLr5RaQTRm7DnToi1mmJ1nIud5P8aqtFNJJ3bYzeS7ZbSuLNIiIdSJpTdzXV48hqPBdHjTrWxiVJR9WS4imjRh11+avlylp2pA5TuERDa8aYWfeOqWocMfXKCnPrNZPapMeYGlHhpgsJ"
+  },
+  {
+   "post": "ig/bersokrug/17906158644372675",
+   "h": [
+    "f23132323233b04f",
+    "be74cc9ffffcf973",
+    "39dde7494e37e737",
+    "114848d198bcd6a7",
+    "8980c4c22232b121",
+    "6560713108084858",
+    "b09c9ce0d3cbdbf3",
+    "cecfc3f8ecf6f67c",
+    "949c84e1d9ededf9",
+    "389c0ce3dbc9e9eb",
+    "28bc0ce3bbd9cbeb",
+    "381c0ce3dbc9e9eb",
+    "e83838c2b3c9dbeb",
+    "68382842b3c9dbeb",
+    "d06838d6b69292d2",
+    "d0683846b6b2dbf3",
+    "c1703854a69292d2",
+    "e2f13810c696d2d6",
+    "c2713010a49696d6",
+    "e1703850a696d6d6",
+    "c17038c4a496d6c4",
+    "e25171886ca4a4ec"
+   ],
+   "a": "KnsrPUq4qUoVtiSHStuVad247bE1T5ru5SFk2JJkZcNFY6lYVL3eszYqVd2rVsXcOas6osp6qqVVXOqiSFI1n9Jq4pw9aa9BWuEqKxWY3fU6Kq3cSWfOWZKYRFP+rK3GC5vKcXFMVqZWU6ko6bQTb8bDhR7Sb3C4Sse1Ty3Ey5AyS6S5ymFxboeVrNLo6jP1I1PPiFJl+jONTdfeqdGtbEfGSzpVTY7SOy0="
   }
  ],
  "ready": {
-  "cid": "18096415061240383",
-  "post": "ig/kloperisos/18098427629170153",
-  "caption": "POV: ты зашел в магазин с пацанами",
-  "at": 1796629434.9462461
+  "cid": "18096434054240383",
+  "post": "ig/bersokrug/17906158644372675",
+  "caption": "POV: ты готовишь странный перекус в три часа ночи",
+  "at": 1796636686.305172
  }
 }
