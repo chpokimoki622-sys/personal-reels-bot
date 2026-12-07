@@ -21,6 +21,12 @@ ig_accounts:           # Instagram-аккаунты с мемами в круж�
   - gus_krug
   - bersokrug
   - kinodavalko
+  - smeshnyavki.01
+  - glavstroy.official
+  - krugly.prikol
+  - gazelle.krug
+  - rachelfuzavi92
+  - candacekekoci48
 ig_check_banner: []    # в Playerok.Клипах перезалив роликов других участников не запрещён
 min_views: 30000       # перезаливать ролики от 30 тыс. просмотров
 channels: []           # Telegram-каналы выключены
