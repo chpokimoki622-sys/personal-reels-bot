@@ -20,7 +20,8 @@
   "ig/bersokrug/18180378724457317",
   "ig/kloperisos/18121667228597545",
   "ig/bersokrug/18098330279663045",
-  "ig/bersokrug/18149582179606503"
+  "ig/bersokrug/18149582179606503",
+  "ig/bersokrug/18049188449834338"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
@@ -43,7 +44,8 @@
   "e0cc9a1b0c8ecc70",
   "27237a9a1b662f1f",
   "8cbca05c9c3c1c5c",
-  "e0e2b31333b198f0"
+  "e0e2b31333b198f0",
+  "d0dcc4ce8aa7c660"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -172,9 +174,15 @@
    "media_id": "17958968007039813",
    "link": "https://www.instagram.com/reel/DgpIcXLzGio/",
    "time": "2026-12-07 11:40"
+  },
+  {
+   "post": "ig/bersokrug/18149582179606503",
+   "media_id": "18140610436736620",
+   "link": "https://www.instagram.com/reel/DgpWKbDpkJ5/",
+   "time": "2026-12-07 13:40"
   }
  ],
- "runs": 20,
+ "runs": 21,
  "token_checked": "2026-12-07",
  "ig_cache": {
   "kloperisos": {
@@ -14609,12 +14617,58 @@
     "c9999939292d5943"
    ],
    "a": "S3QvC7S0ypiVKi1mQyK6s3RtKZPJXNZMlIwNs+hKMm0q1s86WrOrx5VkldCKHo3rcreNTEdMuy1UZyi2St+LrTWSvX6JabJqEZPDZdSZeIV1PbVNSpJi1a2htrpyfFmzrUzNITZObrPDfNUyVM2KbDe15uK8sGvaWxVTqUrWrUycoiYjlkMpmcXoSoK2rV1VqkpqJRUZtcZqLqwr1fSZmadhpZnb2CKmWlWpSwI3esq0O2mlilWmj9BUlysO02aHqbmVNk1Z5rRGnB9KqW2Rmm0yttxVZKrTSdiTL6tnWLBLWlWutFFuaw=="
+  },
+  {
+   "post": "ig/bersokrug/18049188449834338",
+   "h": [
+    "b236363529247242",
+    "9a26264d096c62c2",
+    "9a36264d096c62c2",
+    "9a36264d307f62c2",
+    "9a36264d09887743",
+    "9a968615713a63e2",
+    "9a16264d096de7e5",
+    "9a17264d096ce2e2",
+    "9a97264c6c6ce2e2",
+    "9a93b63c6c44e2e2",
+    "9a0b22c60cc4cce3",
+    "9a8bb2c68d076d61",
+    "8683a8e30c444667",
+    "8787a5c14c848461",
+    "8f8f83250c8486c3",
+    "9ba7a66c0cc4c4c2",
+    "8b0b066c0cccc6c2",
+    "ab0b464c0ccc86c2",
+    "bb0b268ccccc8682",
+    "9b0b268c48ccc682",
+    "ba0b278d49cc8583",
+    "aa0e67c9c9cf8783",
+    "1a9e8fc94bced583",
+    "ca0e8f99dbd890a5",
+    "dace8c19bbccd885",
+    "cace8c899bae4481",
+    "ca86c489c90fd611",
+    "ca86c499c98fc721",
+    "ca86c49bce8cf061",
+    "ca868489c99bf081",
+    "ca86c689c9989881",
+    "ca86c689c988d0c1",
+    "ca86c689f1a7e5c1",
+    "ca86c68dc898d891",
+    "c28686d9d81ce4e5",
+    "8a8e864d59cfc6a3",
+    "884c444d5b6ee663",
+    "90484c4c5a6bc3c3",
+    "8c44444cdb4ac3c3",
+    "8342462d594ba3e3"
+   ],
+   "a": "SlS7tG1SdupSrUs1Oatq7dXRpzSWWtrktFpZKZRGd4WISq1xdV5O3aZqsTatlUlJqqgVVWprWdaabSUTtkHh0gw0082s1FnTxSpybZ22cim6WMUqOAtps9+mbJS01olEZpK5lbFGViVKqjrVjaeUWli8Jy/WWtKybMkiPUTlrJplhdtJlXcp7WI4NW3elppq1y23Wq0qXd8yl0QrlnRCRaq69PRYdZSyb8U4V0apLMmmtldae10d5ulSqbVpRpupZVW1TA62s6UZmsZa1zS9RcjKLLWTLKVTUtJTq2mrFWm7NnmPrJTUSk2Vstu1JEmafLJ6tcpqY5RddLlSUK3uSlJpNNVhqau2EefUaq2VNlFKbrW5rYbSlCtxM43akko1lUO1Ek3JlszVI8rDMpe1qtp0bbOuyVknds3Pvg=="
   }
  ],
  "ready": {
-  "cid": "17953006686071806",
-  "post": "ig/bersokrug/18149582179606503",
-  "caption": "Когда спешишь с заказом",
-  "at": 1796643730.4559357
+  "cid": "17953024854071806",
+  "post": "ig/bersokrug/18049188449834338",
+  "caption": "POV: готовишь суп по рецепту мамы",
+  "at": 1796650932.4478652
  }
 }

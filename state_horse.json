@@ -12,7 +12,8 @@
   "ig/bersokrug/18132250153860174",
   "ig/kloperisos/18098427629170153",
   "ig/bersokrug/17906158644372675",
-  "ig/bersokrug/18124125677603283"
+  "ig/bersokrug/18124125677603283",
+  "ig/bersokrug/18123477277755805"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -27,14 +28,16 @@
   "c8c45c051193b260",
   "074786b63e9c9d5d",
   "d996dfcf7fbef6f8",
-  "e0d8f2733373fa6e"
+  "e0d8f2733373fa6e",
+  "f086889212bbbc38"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
   "ig/drelkrug/18114502721232615",
   "ig/cool_kryg/18389174944226678",
   "ig/kloperisos/18035545178857320",
-  "ig/kloperisos/18091122890328470"
+  "ig/kloperisos/18091122890328470",
+  "ig/drelkrug/18137901901707954"
  ],
  "posted": [
   {
@@ -108,9 +111,15 @@
    "media_id": "17924296272525151",
    "link": "https://www.instagram.com/reel/DgpIuiLzKrW/",
    "time": "2026-12-07 11:41"
+  },
+  {
+   "post": "ig/bersokrug/18124125677603283",
+   "media_id": "17983670886137353",
+   "link": "https://www.instagram.com/reel/DgpWRHZzpKK/",
+   "time": "2026-12-07 13:41"
   }
  ],
- "runs": 12,
+ "runs": 13,
  "token_checked": "2026-12-07",
  "frames": [
   {
@@ -526,12 +535,48 @@
     "4bcbdcc0a0745840"
    ],
    "a": "ZU22EzizzU2T5WXaGq8lJJIYak2k6fviimZ1XFq79QqqS22xlVxqjExvNYlpN6/WzzglxFox4duS5l1kq84l2xVl3suzhjVZzzHqnpXre6B1JLrJzdtlJZPbbeKtHdDYZqwqT2MZ1XCl7a6GWpEm9+FsUU4aqaTmyzGu7stGdTmy2gtlxmwWAivH1bjG4SScqifbRiUxS6KxW1re4xAUppWuqqFRzmFdObPdWDJ1yM/LKscxVc1p3roqKWUWN8ia6NEXpmkZtlxSs2U5ikKfJLyFY0rGaj2VUo1LaqWpyVOWlhyrwlQtkw=="
+  },
+  {
+   "post": "ig/bersokrug/18123477277755805",
+   "h": [
+    "303366143738908c",
+    "03c698214e31393f",
+    "869c3083c99b3636",
+    "8e1c4083ab376676",
+    "870c189093986766",
+    "e30c185112927f6c",
+    "c30c189901525c6e",
+    "c30e588951515866",
+    "830e185983d118ec",
+    "83cf38d903c318cc",
+    "83cf38d913d318cc",
+    "83cf38d993c318dc",
+    "83cf38d993c318dc",
+    "83cf38d993c318dc",
+    "83cf385993c318dc",
+    "83c7185993c319cc",
+    "83c7185993c318cc",
+    "83cf185993c118cc",
+    "83cf18d993d1086c",
+    "838e18c99351086c",
+    "830e18d99351086c",
+    "c30e18d99151186e",
+    "e3861c7991521866",
+    "f1478c18309398e3",
+    "71638e18329198eb",
+    "79630618399198e9",
+    "79630618399098e9",
+    "7963263819b0b9e9",
+    "3973262c19909879",
+    "d973061c38909859"
+   ],
+   "a": "2tW1QmqtJJRSjC1zpCPL3lBNq03dEmqb+omnZtuNNlLMQDNfpDAqOVmulJZi7SbL2qHpXlQYq8a5bha7KQnG5mWUOEuekAZ82NQrqaRKT02Ss3Zl2ExjMmprxdyypGrJMTpV9HvT4AxFmRvyOtRVHE5muvJ13J3JNnW7si1t0rklVvJNzToryjK4Y9Kdqaa1knBOS629UkbVpGSVvasq1aqwueNFzWNY2LImVqnxupR1RcVDyok8tF1eqq1UbspVFUozs0muq50qRlXjpTQmo9pNmZJqIFVcit49w5axqc5VZ7I7TVWVzu5yWSk="
   }
  ],
  "ready": {
-  "cid": "18096452246240383",
-  "post": "ig/bersokrug/18124125677603283",
-  "caption": "POV: идеальная жизнь",
-  "at": 1796643785.4021304
+  "cid": "18096474380240383",
+  "post": "ig/bersokrug/18123477277755805",
+  "caption": "POV: когда взял рассрочку",
+  "at": 1796650989.2925825
  }
 }
