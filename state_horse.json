@@ -14,7 +14,8 @@
   "ig/bersokrug/17906158644372675",
   "ig/bersokrug/18124125677603283",
   "ig/bersokrug/18123477277755805",
-  "ig/drelkrug/18108594035633382"
+  "ig/drelkrug/18108594035633382",
+  "ig/bersokrug/18404396935204538"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -31,7 +32,8 @@
   "d996dfcf7fbef6f8",
   "e0d8f2733373fa6e",
   "f086889212bbbc38",
-  "d195e9e9f5c4cc50"
+  "d195e9e9f5c4cc50",
+  "6ee0367b7333f660"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -125,9 +127,15 @@
    "media_id": "18131014303848395",
    "link": "https://www.instagram.com/reel/DgpkALwKOOD/",
    "time": "2026-12-07 15:40"
+  },
+  {
+   "post": "ig/drelkrug/18108594035633382",
+   "media_id": "18129209035923591",
+   "link": "https://www.instagram.com/reel/DgpxxXRoNZI/",
+   "time": "2026-12-07 16:40"
   }
  ],
- "runs": 14,
+ "runs": 15,
  "token_checked": "2026-12-07",
  "frames": [
   {
@@ -620,12 +628,38 @@
     "60d999c3b296848c"
    ],
    "a": "qj5xaVnnTPW2GE3DpLZTSVt1tYqkEqN6WVekOK7GTbxWM1qLLfdIqZOddsil8mIcReGMdrYDWmGln1laRq1bN6baZLGt5qYYJU1T4Vmds+Ksa+qMWzmkxqV6W3SsI5XPUpGVrFs9SsWnqkh1JCq9zKa8qXalwlLBUj1p2tF7s4J2GUjVtyhIZnunTFmszqS4S1OyPJWKpIiGY1vNrMI2HFszkzbc1mppRXFK72xwtqKYnKT2dw1bIiqdby1WWrHt2cRscqQsk1OdTHE9SsFM47eirJ0sf1jvrCC33qsFpDpXldHhqf4soUqtk3qmoGxFrJqkfFuhWaZYWafKphRZYqTxphxby60kVnOL6syYE8U="
+  },
+  {
+   "post": "ig/bersokrug/18404396935204538",
+   "h": [
+    "e573b3b4a4b1b0a7",
+    "e473b3a4a4b1b0a5",
+    "e473b3a4a4b1b0a5",
+    "7c33b1b4a4b1b0a4",
+    "b4f4b3a4a4b1b0a4",
+    "e47cb3a4a4b1b0a4",
+    "e47db3a4a4b1b0a4",
+    "e47db3a4a4b1b0a5",
+    "e47db3b4a4b1b1a5",
+    "e47cb3b4a4b1b1a5",
+    "e47cb3b4b4b1b1a5",
+    "e478b3b4b4b1b1b5",
+    "64b1b9b4b4b1b1b5",
+    "3cb2b8b4b4b1b0b4",
+    "3cb2b8b4b4b1b0b4",
+    "fcb2b8b4b4b1b0b4",
+    "fab3b8b4b4b1b0b4",
+    "ecbbb8b4b4b9b1b4",
+    "7cbb9896b699b0b2",
+    "7cd9d8d2d2d9d0d2"
+   ],
+   "a": "RkU60gcxZOrxlTGmsjhMqapUyy4y1QhzRkkrNt2KJFUL6XwdM4pfVygtR2qWlVfYsGzp8ksPHunOZLGaT13sal3tplVLsrhaZGYbkcquZt2hqs81EqpcJ2ZsC5p1t3lNxp2OVmKqsZ1jM1LbqaRGSFPToaz2NI+o6FMbiTUmiJVq441clpg4V5XJoQhOu032M1lvr+1GVxkyZUek4ko="
   }
  ],
  "ready": {
-  "cid": "18096489881240383",
-  "post": "ig/drelkrug/18108594035633382",
-  "caption": "Когда помнишь детские обиды",
-  "at": 1796658207.2762587
+  "cid": "18096498428240383",
+  "post": "ig/bersokrug/18404396935204538",
+  "caption": "POV: когда зашел не в ту дверь",
+  "at": 1796661835.323056
  }
 }

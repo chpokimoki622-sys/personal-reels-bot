@@ -22,7 +22,8 @@
   "ig/bersokrug/18098330279663045",
   "ig/bersokrug/18149582179606503",
   "ig/bersokrug/18049188449834338",
-  "ig/cool_kryg/18160059172517175"
+  "ig/cool_kryg/18160059172517175",
+  "ig/kloperisos/18222522277344809"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
@@ -47,7 +48,8 @@
   "8cbca05c9c3c1c5c",
   "e0e2b31333b198f0",
   "d0dcc4ce8aa7c660",
-  "ccf83e3af8f0f0f8"
+  "ccf83e3af8f0f0f8",
+  "73531e1683814347"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -188,9 +190,15 @@
    "media_id": "18122172761063959",
    "link": "https://www.instagram.com/reel/Dgpj5U0qrll/",
    "time": "2026-12-07 15:40"
+  },
+  {
+   "post": "ig/cool_kryg/18160059172517175",
+   "media_id": "18097363391659919",
+   "link": "https://www.instagram.com/reel/Dgpxo9bInnb/",
+   "time": "2026-12-07 16:40"
   }
  ],
- "runs": 22,
+ "runs": 23,
  "token_checked": "2026-12-07",
  "ig_cache": {
   "kloperisos": {
@@ -14725,12 +14733,51 @@
     "f2f28284c7cfc2e2"
    ],
    "a": "rZBbZbPKpxrM4qy4PlVR0hNNpjlJo1EOxT6kwJKhdMVNOVKZU96rNq31VpltaUuWtpqkxWlupD3WiFnTFr1bo+lC0TCmdSxqWVuXTt6hKRrVe6xUWc+WrStLVfQTqEZtxEaL21YMIRWEqpJIWdtSyqPqPRJEZCbbuU3KMBHlbRVcCruak8Gt6dC2CXNYSarKsjYUNXNILalYG9Ot75ZzVpYk7sFJF2xI28w1mapm0txsyVpTnVUrsskoN8Up25QmkKgjtY1u3LJN4fpaOYlmUszGW7E7LLKl5VZU9Zi9Mi3dQmasU9K+LcSKY3WaYdQemhpWqqbT04QZxKTDTTXWvAh2rClbqUrNtSKEVuaUc5vOyrFHGbdjWGg0upqVTdS0bTRrQVAppvR16mg5topxio5UZ3NYeVsj58aiNg3LaLXnSr0MpGd5Ct40e81ZL6yoihTm2pTOeWMm5UvqmKp1misphFWhdB4zxVFY5TeambZrS1nLsrCl3GIuxc4="
+  },
+  {
+   "post": "ig/kloperisos/18222522277344809",
+   "h": [
+    "707e7e72008084d0",
+    "19360e33060420d0",
+    "132f0e32060400d0",
+    "223f0c3a070000d0",
+    "18370f3306048040",
+    "1c3d1d190120a040",
+    "9c2c1f190420a0e0",
+    "9c2c19190400a000",
+    "1c2c191904206070",
+    "1c2c1919241010c0",
+    "5c2c1d1984a0b080",
+    "dc2c1d1984e0a0c0",
+    "f40d1f1920203060",
+    "1c2b2f6bc1909080",
+    "1826272bc6809090",
+    "19272e2bc2800080",
+    "1227ac2a02500040",
+    "664f4c4a43000084",
+    "624f4c4a43002084",
+    "3f73737305018783",
+    "3e66664703838783",
+    "434163721a4b4504",
+    "434363721a4b4544",
+    "434363721a4b4504",
+    "c3c3c3d21a030544",
+    "c3c3c3d29a8305c4",
+    "c383c3929a8385c4",
+    "c383c3929a8385c4",
+    "c383c3929a8b85c4",
+    "c381c3929a8385c4",
+    "c3c1c3d29a0b0564",
+    "4341c3d29a0b0564",
+    "7078787038818c8e"
+   ],
+   "a": "FFJNUk+1N0W5StucxGpLZ4wisplG6rSaqaSqTrCNJHFIQtcYb7U11YjqkpVFSjKN1ntnpGZbqe2YtHZGpLUvS9MybDUntYnLKWrWSkk1rhVUiUb6V6vpVbJCsKXHFJVIi8pNVrzVCitbWq0menGOydGVTHmtgqKh0h2lU8WtKtJNq8NWsHnlUFKjQuYtDQ1H1soGKamVlG7xlKSSXUvQiGXB60wputdK1lpzhmnfsS2zk7Yqa7VM26xONSVaXK+jypFVLq1YWm7Dp2FVFnG3rFPSnSljsNxqMVeYNa7idGuLiNdXbXMyiEmzpuZlnZNhxpYbLefaOdbcpEaW6Xs="
   }
  ],
  "ready": {
-  "cid": "17953045128071806",
-  "post": "ig/cool_kryg/18160059172517175",
-  "caption": "Когда понял логику жизни",
-  "at": 1796658138.2764997
+  "cid": "17953057704071806",
+  "post": "ig/kloperisos/18222522277344809",
+  "caption": "POV: решил помочь с уборкой",
+  "at": 1796661769.697836
  }
 }
