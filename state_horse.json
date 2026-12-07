@@ -8,7 +8,8 @@
   "ig/bersokrug/18176647660457285",
   "ig/bino.reels/18363985264221993",
   "ig/gus_krug/18152114119532591",
-  "ig/kloperisos/18006539138800004"
+  "ig/kloperisos/18006539138800004",
+  "ig/bersokrug/18132250153860174"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -19,7 +20,8 @@
   "e8e8b3f266b5cc74",
   "39a68ecfcffefeff",
   "e466e5e4f4f2dae0",
-  "2c36f3f3cb693b0f"
+  "2c36f3f3cb693b0f",
+  "c8c45c051193b260"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -74,10 +76,16 @@
    "media_id": "18077097761555578",
    "link": "https://www.instagram.com/reel/Dgnhi-At_D1/",
    "time": "2026-12-06 19:41"
+  },
+  {
+   "post": "ig/kloperisos/18006539138800004",
+   "media_id": "17959457502290342",
+   "link": "https://www.instagram.com/reel/DgnocW8seRX/",
+   "time": "2026-12-07 06:41"
   }
  ],
- "runs": 8,
- "token_checked": "2026-12-06",
+ "runs": 9,
+ "token_checked": "2026-12-07",
  "frames": [
   {
    "post": "ig/bersokrug/18441265372145367",
@@ -347,12 +355,44 @@
     "f5df616df5f4b19d"
    ],
    "a": "lpOSl12b6mqzpG9peEynbHomhqO5tmPenSvGZTmh41yNjJpbW1ONlae3Y2xobc9aprNSbLm3aVStszKS5GxLWbe0XU7g2S23Zmw4p8alMVOOlVtrQ1qw8onrwiSPtThvxVpo5bGSZmw8tnOLn5Yofh2RlqHJrTdrrZTGlkdbPRTQamLtKTU2ks5aM49EE4upmlJjSTCmm2c0R42w"
+  },
+  {
+   "post": "ig/bersokrug/18132250153860174",
+   "h": [
+    "31b3b7e7a7139389",
+    "1c2c0c70613342c2",
+    "0547a69692079c10",
+    "0c0a93c563139f13",
+    "0c12154703277f3f",
+    "11094703033b333f",
+    "3637ef0f6b410325",
+    "600301c101730712",
+    "32b2a4ce96a6cc51",
+    "85871e91acb23131",
+    "9cccc8c1d4f0d081",
+    "835160c4bcd8a0a0",
+    "c6c772e0f8f8e0a1",
+    "c64666f1e8f8f0a0",
+    "71e00c06e0d08125",
+    "4133b08c82d0c185",
+    "5333328184d0c181",
+    "066732a181c4c082",
+    "45c1d1b1b8287162",
+    "614162302d694999",
+    "983a381233327266",
+    "9c3ea41c0a313931",
+    "6ccc1c30146571f0",
+    "2c661c1814317173",
+    "2c4c181835317173",
+    "6c4e1c1a24317170"
+   ],
+   "a": "y1ZTtYwRR00qyvMyljFWZanUrLlSJ8TYlVK5pkawM9nIZC2Kl3BZY0jdLUayFq1kpbxWCZOFTbpMXLY1kktJiqqcFXetM1Sm+tWJMi3EFuWsmlh5M1WmLVuGqNlRQ66MUnSpUMmkals7JdaktFISuVLdqSyxByyu9nCJJ1NLU72kTFkbSKW2gktkL5mUujRHJa/euOtA2Uc2C2VxPLGcHsustClZfmmZq2O2Amc5ykxpzrYzZgIZ6aTyWwythg3S0klTRqSxKW6mjFsHTVs="
   }
  ],
  "ready": {
-  "cid": "18096334478240383",
-  "post": "ig/kloperisos/18006539138800004",
-  "caption": "POV: ты доказываешь боссу, что ты незаменим",
-  "at": 1796586205.5320425
+  "cid": "18096407894240383",
+  "post": "ig/bersokrug/18132250153860174",
+  "caption": "Когда увидел те самые чипсы с мемом",
+  "at": 1796625808.624776
  }
 }
