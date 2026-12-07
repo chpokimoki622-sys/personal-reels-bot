@@ -9,7 +9,8 @@
   "ig/bino.reels/18363985264221993",
   "ig/gus_krug/18152114119532591",
   "ig/kloperisos/18006539138800004",
-  "ig/bersokrug/18132250153860174"
+  "ig/bersokrug/18132250153860174",
+  "ig/kloperisos/18098427629170153"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -21,12 +22,15 @@
   "39a68ecfcffefeff",
   "e466e5e4f4f2dae0",
   "2c36f3f3cb693b0f",
-  "c8c45c051193b260"
+  "c8c45c051193b260",
+  "074786b63e9c9d5d"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
   "ig/drelkrug/18114502721232615",
-  "ig/cool_kryg/18389174944226678"
+  "ig/cool_kryg/18389174944226678",
+  "ig/kloperisos/18035545178857320",
+  "ig/kloperisos/18091122890328470"
  ],
  "posted": [
   {
@@ -82,9 +86,15 @@
    "media_id": "17959457502290342",
    "link": "https://www.instagram.com/reel/DgnocW8seRX/",
    "time": "2026-12-07 06:41"
+  },
+  {
+   "post": "ig/bersokrug/18132250153860174",
+   "media_id": "18227689546353427",
+   "link": "https://www.instagram.com/reel/Dgoz-w7NiXV/",
+   "time": "2026-12-07 07:41"
   }
  ],
- "runs": 9,
+ "runs": 10,
  "token_checked": "2026-12-07",
  "frames": [
   {
@@ -387,12 +397,61 @@
     "6c4e1c1a24317170"
    ],
    "a": "y1ZTtYwRR00qyvMyljFWZanUrLlSJ8TYlVK5pkawM9nIZC2Kl3BZY0jdLUayFq1kpbxWCZOFTbpMXLY1kktJiqqcFXetM1Sm+tWJMi3EFuWsmlh5M1WmLVuGqNlRQ66MUnSpUMmkals7JdaktFISuVLdqSyxByyu9nCJJ1NLU72kTFkbSKW2gktkL5mUujRHJa/euOtA2Uc2C2VxPLGcHsustClZfmmZq2O2Amc5ykxpzrYzZgIZ6aTyWwythg3S0klTRqSxKW6mjFsHTVs="
+  },
+  {
+   "post": "ig/kloperisos/18098427629170153",
+   "h": [
+    "f8787c70b9e8dcda",
+    "c6868e7eb6bebc9c",
+    "c393b33719191b1b",
+    "3989c16343cd4bef",
+    "3985e16152466fe7",
+    "99c56161566567e7",
+    "89e47161466567c7",
+    "cce07121662577c7",
+    "8ce061616665e7c7",
+    "84e16141466de7c7",
+    "84e16152666fe787",
+    "85e16156466fe787",
+    "85e16156646fe787",
+    "c5616146656fe783",
+    "c56161466567e783",
+    "83f1c146e6960783",
+    "3886e187c6ce9b0f",
+    "3c84e12116cecf8f",
+    "1c84e0f116466fcf",
+    "1c9ce0f103466fcf",
+    "1c9ce1f116466fcf",
+    "1c9cc3e106c64ecf",
+    "1c1cc2e106c6cecf",
+    "9cbce0e126c6cecf",
+    "9c9ce2e313ce4ecf",
+    "9cbce0c386cece8f",
+    "dc9c05052c2e4e0e",
+    "1c1c145d4d6e2630",
+    "64c4a4b52d2e363e",
+    "6060a8992d2e3637",
+    "82a1d0e4733f3e36",
+    "b06438747d672713",
+    "98b27270fcc74333",
+    "39706c6cf8cbc327",
+    "30606c68f0d3cf27",
+    "30606c68f0d34727",
+    "b0606868f4d34717",
+    "b0686868f1d36717",
+    "b0686870d1cb6317",
+    "18d8d878cfc34737",
+    "d8d0f879cbc76737",
+    "665878fccbc32717",
+    "707878588bc33717"
+   ],
+   "a": "S3QLuqOtWzlVZaJaVsXdLquq2RxUwm95+OQ0WpxhE3dqahVO8p3poVSaVa0380yEsuvbWARV3iqJxqY5s/l+aaG2ldFt6KodQXMsHtNsWrPrdp5L1UJmXyO+k5xscyuth+RyVUkOZsiTsw7eW5GuCKsBVe4YNW2OMmfcCkwqs5gn89itBsxls6pcm+ZuaZW6StXrbhTTNqRqVtWpOdWaGWVt8kZ5ZuexjjtLbFSZvKhbV4muMmrZ1dPKuKNJas6dpbesaHNyjRlSZSbUyeoSpqNVVN26KXzEjJpWIa1sNu6yVsGdfGKzc81cM5NcOLr5RaQTRm7DnToi1mmJ1nIud5P8aqtFNJJ3bYzeS7ZbSuLNIiIdSJpTdzXV48hqPBdHjTrWxiVJR9WS4imjRh11+avlylp2pA5TuERDa8aYWfeOqWocMfXKCnPrNZPapMeYGlHhpgsJ"
   }
  ],
  "ready": {
-  "cid": "18096407894240383",
-  "post": "ig/bersokrug/18132250153860174",
-  "caption": "Когда увидел те самые чипсы с мемом",
-  "at": 1796625808.624776
+  "cid": "18096415061240383",
+  "post": "ig/kloperisos/18098427629170153",
+  "caption": "POV: ты зашел в магазин с пацанами",
+  "at": 1796629434.9462461
  }
 }
