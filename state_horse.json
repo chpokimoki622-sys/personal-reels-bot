@@ -11,7 +11,8 @@
   "ig/kloperisos/18006539138800004",
   "ig/bersokrug/18132250153860174",
   "ig/kloperisos/18098427629170153",
-  "ig/bersokrug/17906158644372675"
+  "ig/bersokrug/17906158644372675",
+  "ig/bersokrug/18124125677603283"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -25,7 +26,8 @@
   "2c36f3f3cb693b0f",
   "c8c45c051193b260",
   "074786b63e9c9d5d",
-  "d996dfcf7fbef6f8"
+  "d996dfcf7fbef6f8",
+  "e0d8f2733373fa6e"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -100,9 +102,15 @@
    "media_id": "18127980817927246",
    "link": "https://www.instagram.com/reel/Dgo65WQtWP2/",
    "time": "2026-12-07 09:41"
+  },
+  {
+   "post": "ig/bersokrug/17906158644372675",
+   "media_id": "17924296272525151",
+   "link": "https://www.instagram.com/reel/DgpIuiLzKrW/",
+   "time": "2026-12-07 11:41"
   }
  ],
- "runs": 11,
+ "runs": 12,
  "token_checked": "2026-12-07",
  "frames": [
   {
@@ -482,12 +490,48 @@
     "e25171886ca4a4ec"
    ],
    "a": "KnsrPUq4qUoVtiSHStuVad247bE1T5ru5SFk2JJkZcNFY6lYVL3eszYqVd2rVsXcOas6osp6qqVVXOqiSFI1n9Jq4pw9aa9BWuEqKxWY3fU6Kq3cSWfOWZKYRFP+rK3GC5vKcXFMVqZWU6ko6bQTb8bDhR7Sb3C4Sse1Ty3Ey5AyS6S5ymFxboeVrNLo6jP1I1PPiFJl+jONTdfeqdGtbEfGSzpVTY7SOy0="
+  },
+  {
+   "post": "ig/bersokrug/18124125677603283",
+   "h": [
+    "333132312533b2c8",
+    "d9f993d363f3b1dd",
+    "31316a3539110bc8",
+    "313131688e171185",
+    "31317a34113921e0",
+    "3c2cb070303334f1",
+    "09a1711c1e031985",
+    "99197c3519111b8c",
+    "795a9a187c6f91b2",
+    "31337b371b192385",
+    "31307a3531393088",
+    "31317a3e0c0c0589",
+    "d8b1b9b16979b1f4",
+    "adf7e2667460b1ba",
+    "333932644d0c1f8e",
+    "9331273613138c8d",
+    "9313363623838c8c",
+    "f3e7e7c32267a5c3",
+    "9bd3d2e36089d773",
+    "31784e4f2b93864e",
+    "0e233392c5662fab",
+    "317168e5f4786c3c",
+    "646969b19c8543e7",
+    "e37b0d5131190ea3",
+    "4c3c2c74b99e8681",
+    "5a2e26969e3a7c8d",
+    "c19039246df2340c",
+    "d0e264ece060d0b0",
+    "c8eb6ee0b8785c40",
+    "4bcbdcc0a0745840"
+   ],
+   "a": "ZU22EzizzU2T5WXaGq8lJJIYak2k6fviimZ1XFq79QqqS22xlVxqjExvNYlpN6/WzzglxFox4duS5l1kq84l2xVl3suzhjVZzzHqnpXre6B1JLrJzdtlJZPbbeKtHdDYZqwqT2MZ1XCl7a6GWpEm9+FsUU4aqaTmyzGu7stGdTmy2gtlxmwWAivH1bjG4SScqifbRiUxS6KxW1re4xAUppWuqqFRzmFdObPdWDJ1yM/LKscxVc1p3roqKWUWN8ia6NEXpmkZtlxSs2U5ikKfJLyFY0rGaj2VUo1LaqWpyVOWlhyrwlQtkw=="
   }
  ],
  "ready": {
-  "cid": "18096434054240383",
-  "post": "ig/bersokrug/17906158644372675",
-  "caption": "POV: ты готовишь странный перекус в три часа ночи",
-  "at": 1796636686.305172
+  "cid": "18096452246240383",
+  "post": "ig/bersokrug/18124125677603283",
+  "caption": "POV: идеальная жизнь",
+  "at": 1796643785.4021304
  }
 }
