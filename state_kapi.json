@@ -1,11 +1,13 @@
 {
  "used": [
   "ig/krugly.prikol/18128039548903219",
-  "ig/smeshnyavki.01/18502384297110050"
+  "ig/smeshnyavki.01/18502384297110050",
+  "ig/smeshnyavki.01/18200148934396189"
  ],
  "hashes": [
   "074bade9c8617536",
-  "a6ac06434f4fe6f0"
+  "a6ac06434f4fe6f0",
+  "eceee27373e7e349"
  ],
  "rejected": [],
  "posted": [
@@ -14,9 +16,15 @@
    "media_id": "18139133642506831",
    "link": "https://www.instagram.com/reel/DgsMemPiWJZ/",
    "time": "2026-12-08 14:15"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18502384297110050",
+   "media_id": "17996166501096586",
+   "link": "https://www.instagram.com/reel/DgsMnu6C9-C/",
+   "time": "2026-12-08 15:40"
   }
  ],
- "runs": 1,
+ "runs": 2,
  "token_checked": "2026-12-08",
  "frames": [
   {
@@ -110,12 +118,66 @@
     "e1fd9b9eb21d1cbc"
    ],
    "a": "2LZjlKbOjSLSMWLLdceOL2uyPk1XYiO0gJuu2nk2dcsapeM/mNy9SdYji1pkph3/8knBpC3+tpNR0NoOLmPPqbpeFfH1NjYxDXoWL+PJ3cXVlip6aYOjbBY7+s2dR2G5ncy/Ic5VI885qjaKinDgUhmvi5XURME5bWPJq8qmNC07XOullDFWXJs7ZJ5IYbW8dpnbZfUjZkve2bK+hnlJRta7rSUpToof7cVSPDGZ6yxmX57xUPqRTiphbxEEp5qDKQmka4NFqiTcWHehSP7YaKeT08ZcMaE6BT9mZ2AmvA7l5JsduepX6+bbSK63aZc2pKOTHAH7JyU="
+  },
+  {
+   "post": "ig/smeshnyavki.01/18200148934396189",
+   "h": [
+    "af87a7b33d0e2438",
+    "8682c6a3e3e7e683",
+    "a6a6c2a2e6e766c1",
+    "ef6381d165d1e3e1",
+    "c7091a86c68cdc92",
+    "5486a2e1c38f0fd5",
+    "b54c8e4e4b830333",
+    "e30d4d543caae0b8",
+    "fcc1d3d55fdab069",
+    "13393316979cd9da",
+    "2cab9888ad8497b6",
+    "80d6c7cec44663f3",
+    "a04174616beb264a",
+    "d3cad3cc6acceca5",
+    "935f58d8e6f43d6c",
+    "4dea2c6877f29aae",
+    "1bd7d8d8d3e6f454",
+    "deb8a7c6b9593222",
+    "67630f80f87f1730",
+    "adeeaea99f9e5e69",
+    "52e7f6d6f4e4fce8",
+    "268a3a1c0c341391",
+    "0e99321a04361399",
+    "1d1b321e342a33b7",
+    "23a434182456b369",
+    "14376c18bc1f93b1",
+    "1367583c9c1fb3b1",
+    "376c386c0f3f33e4",
+    "2edc306c0d3e2069",
+    "2bdb371e1a2eaa68",
+    "a667cf7d6cacacb1",
+    "4cde1df8d85859b9",
+    "d3f369e1e1dbd151",
+    "f9faecede0e2fac6",
+    "e79b1e14d47ffb31",
+    "cd8d6e7b31f8caef",
+    "d9783c78c8e9a931",
+    "ee6e37336cecedad",
+    "cb5e7677cacac9fb",
+    "263c3dde4eceb460",
+    "33171236cd26e792",
+    "27a2b7d69d46d66c",
+    "36b1b5f38ea8c6e0",
+    "6c2526f34a5a4a9b",
+    "26ac283db9f686d0",
+    "384e2921999256d6",
+    "5b13b177644c5d69",
+    "b486a4b83c1c3868"
+   ],
+   "a": "aVgcJ6uuVFnSLOp4VGMZllrtppotX7I2TiPZ9paZOeF6TmW1VolKlZXx28haHa2iVElCXmpixZm116U5S0/sopNExNwuSVY2u/AkXiSvU62rVm1DEtWrjlSRw6iu4kwN46KQ/EpPrhqwore5sUyOUE1iX89SG7W+pU1YdEzOQTuuYtniRtarDhllVuOkqctci9ivMzajSRp64G1eFA2mnJVKrc5acRYlhZerTGlzovRNHqoq0tElKtXkKT2UwnYhHdRqLdTjKxyVB+ruaVy2u1Pho4elDi150vCJHuiMPUkpt9V5HkKy8xsoyRRMpbKSt0opratxVEa0nttha3XSuDNDLSdcopIaNMWDMi6tWEes9miKl7pGjalx25pEo2tNrUKx2EwnXCeT5W2m1PYKGeFEKLPWWqtOzNRFubZlrlCrqlDR2A5FeutlVlmpflSxaesSpVJdqVaMb+qlLV3WqkkbNcwrNZak4nJthW3aKVnSr7ZmaWeysaxdRFRB086ls2o="
   }
  ],
  "ready": {
-  "cid": "17954989107085116",
-  "post": "ig/smeshnyavki.01/18502384297110050",
-  "caption": "POV: ты зашел в гости к деду",
-  "at": 1796739393.6364417
+  "cid": "17955009540085116",
+  "post": "ig/smeshnyavki.01/18200148934396189",
+  "caption": "POV: зашел в китайский ресторан",
+  "at": 1796744785.6154761
  }
 }
