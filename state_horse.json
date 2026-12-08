@@ -18,7 +18,8 @@
   "ig/bersokrug/18404396935204538",
   "ig/kinodavalko/18117507263114840",
   "ig/bersokrug/17920897251472379",
-  "ig/kloperisos/18026649257947742"
+  "ig/kloperisos/18026649257947742",
+  "ig/kloperisos/18405134653203104"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -39,7 +40,8 @@
   "6ee0367b7333f660",
   "f8fccccc1929e0e0",
   "f0cc9e491b33bad8",
-  "193e1a81a1d96f0f"
+  "193e1a81a1d96f0f",
+  "133179b03061651f"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -158,10 +160,16 @@
    "media_id": "18087124985378449",
    "link": "https://www.instagram.com/reel/DgqGa0RRI2u/",
    "time": "2026-12-07 19:40"
+  },
+  {
+   "post": "ig/kloperisos/18026649257947742",
+   "media_id": "18039401699666477",
+   "link": "https://www.instagram.com/reel/DgqNR0XB592/",
+   "time": "2026-12-08 06:41"
   }
  ],
- "runs": 18,
- "token_checked": "2026-12-07",
+ "runs": 19,
+ "token_checked": "2026-12-08",
  "frames": [
   {
    "post": "ig/bersokrug/18441265372145367",
@@ -787,12 +795,57 @@
     "70787071b38f8cda"
    ],
    "a": "1yJbg6hzRS3+wkwbsdzNdF6by6Y1foVoM6OOS2368rRZH6KJkWPOQcVSGNylItxKI5VKabUc2ocyCs+0JVjVJHqjbW2VslNT1jSKjmXr4gmX81huOqYmYaXUUbJOZUzOm224GFVGS/zjmS6nkUyTE6/OQpFZcZTSpS5qrYdSFInrXDYmmVRoy6amFUXyuFRbC2Ma82WdZE42llkdlD2vk5Awa8WUzqpe7SEmk9nOaykmstLJncYqJdSdk2NrkpQ5l+XJ0l1Z4jR2Kx2c14+vpo3dEJIjg3k2wk/NbKrDMje8GSq+SU41q1JMwUCkjZoyJLzjZSWznHlq1BXaqeWE7Rbba62lWjtT0hOp0NodmOWpk1KCaVgOjnVR3WtybCsTqkwVYqv0XE3RoyebHET7smZtJlelbEiylWxRnqqjfVFWnpXVqhjqYh3bFVZrJaqQxO1ic5vK1VI4ndMUrUtt5TIllmrWqopSaamVltIsK9KlLl2LiPlylqXhWnu1WjOs7FNLRrUuytRXk1Ut6obCw2o6UX+tJVS6NdmmJUu2rdtqgNVsKtJjLXQMGZGOQyRO6qnVw4RUOy7VvC7xL7W1Og=="
+  },
+  {
+   "post": "ig/kloperisos/18405134653203104",
+   "h": [
+    "f078787470b8c9ca",
+    "b86868727078c1f2",
+    "70587c646479da86",
+    "b868707470d8c1f2",
+    "f86876767478c1e0",
+    "f8f876767438c9e3",
+    "fcacb2b2323c64e1",
+    "f8f0b2e4ceee6c74",
+    "7c58f0f4cfe6f6b2",
+    "7c5870f4c7f6b6ea",
+    "787850f4e7f6b6f8",
+    "786858f2e7f6b6f0",
+    "7c6c5cdae7f6b6e0",
+    "7c785cf2e3f6b6b2",
+    "d8d8b9a4c6ec6d7d",
+    "6e7a5cdd9c3670f1",
+    "dcf4b0bab23c64f1",
+    "f8e864747059c0f6",
+    "f8f86464647962e6",
+    "b86868727078c8e2",
+    "f85a64646478cae6",
+    "b8e87232307ce2f2",
+    "705864647479c2f6",
+    "f85864647479c2e2",
+    "f8e876b634bc63f3",
+    "f0d8b2e4ceed6471",
+    "b0b0e0e09ccee870",
+    "929399b9b999bcb1",
+    "9299cccecec9e1e0",
+    "686232393bb797b3",
+    "6565e5a747c7e64e",
+    "32b2e2d2636373a6",
+    "99d97169d1311933",
+    "4c4c387458989c39",
+    "2666bcb4acccde9c",
+    "d0e1e1d151613595",
+    "f0e0f1d878301ad1",
+    "797074e8a8b09968",
+    "347838f4d4d8cda5"
+   ],
+   "a": "pjkkjdsyUtvbJa1imd4jv4y0a0kxjdpSLL1Sn6V36chjNSs9lGpqx5opTZ3NSra2rTw2L1LBSdQ2H1ui2UoyZeRfpEBauD1PrLImdVaaJqFbTrGUVstTaqkEU7ssdKlGVtu6IO1yWp2XWpN2b+U16ZgaytJThfwGsj/qOSlN1fKtOqSs1sZbrVbZcimZLqv+ZEOSvELO64J0CTb5i5Yk76PBXAVauqViCZm1jtJhrtxVW6Ykqp1WHalyq8l0J6r6VNZ7T20TpJzW6m3FvrNaozkL1V1tHDpDpOKTvUhdWj21ok4HqkzWIa2e7DhWw1NTyhpl2p7kraxpLqWLSr3t8ZZyUhflScykNsUSy0taqZVT9taZJCVSZuvWVAyxPKnqVsettSkz1GAWH2vxVW6Ujypw/ao="
   }
  ],
  "ready": {
-  "cid": "18096523004240383",
-  "post": "ig/kloperisos/18026649257947742",
-  "caption": "Когда растопил камин",
-  "at": 1796672627.6497183
+  "cid": "18096597317240383",
+  "post": "ig/kloperisos/18405134653203104",
+  "caption": "Когда доверилась прогнозам врачей",
+  "at": 1796712179.7240038
  }
 }
