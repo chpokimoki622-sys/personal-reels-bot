@@ -19,7 +19,8 @@
   "ig/kinodavalko/18117507263114840",
   "ig/bersokrug/17920897251472379",
   "ig/kloperisos/18026649257947742",
-  "ig/kloperisos/18405134653203104"
+  "ig/kloperisos/18405134653203104",
+  "ig/smeshnyavki.01/18355295974252289"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -41,7 +42,8 @@
   "f8fccccc1929e0e0",
   "f0cc9e491b33bad8",
   "193e1a81a1d96f0f",
-  "133179b03061651f"
+  "133179b03061651f",
+  "e8e8e0336160f8f8"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -166,9 +168,15 @@
    "media_id": "18039401699666477",
    "link": "https://www.instagram.com/reel/DgqNR0XB592/",
    "time": "2026-12-08 06:41"
+  },
+  {
+   "post": "ig/kloperisos/18405134653203104",
+   "media_id": "18353185081255819",
+   "link": "https://www.instagram.com/reel/DgrYuDbsxje/",
+   "time": "2026-12-08 07:41"
   }
  ],
- "runs": 19,
+ "runs": 20,
  "token_checked": "2026-12-08",
  "frames": [
   {
@@ -840,12 +848,50 @@
     "347838f4d4d8cda5"
    ],
    "a": "pjkkjdsyUtvbJa1imd4jv4y0a0kxjdpSLL1Sn6V36chjNSs9lGpqx5opTZ3NSra2rTw2L1LBSdQ2H1ui2UoyZeRfpEBauD1PrLImdVaaJqFbTrGUVstTaqkEU7ssdKlGVtu6IO1yWp2XWpN2b+U16ZgaytJThfwGsj/qOSlN1fKtOqSs1sZbrVbZcimZLqv+ZEOSvELO64J0CTb5i5Yk76PBXAVauqViCZm1jtJhrtxVW6Ykqp1WHalyq8l0J6r6VNZ7T20TpJzW6m3FvrNaozkL1V1tHDpDpOKTvUhdWj21ok4HqkzWIa2e7DhWw1NTyhpl2p7kraxpLqWLSr3t8ZZyUhflScykNsUSy0taqZVT9taZJCVSZuvWVAyxPKnqVsettSkz1GAWH2vxVW6Ujypw/ao="
+  },
+  {
+   "post": "ig/smeshnyavki.01/18355295974252289",
+   "h": [
+    "613130ae78787c5c",
+    "e1e1613860e0606c",
+    "d9c84261c0c0c0d0",
+    "32b3d3ddd3b1a8a0",
+    "373392d0f0b0f8e8",
+    "2632129cd2b0f8e0",
+    "36b29214d68894c4",
+    "8c8c0d224e404072",
+    "0c0c0c8f0b0f0564",
+    "9c1c0c1c1e5b87a4",
+    "16353d2818b8f0f8",
+    "8d2c2c8c8e0f6323",
+    "0e6c6d2d9897686a",
+    "0f2c2c1c14767ce4",
+    "2c4c787931b9d064",
+    "6e6c5d59757cc6da",
+    "0e8c04050687b3d3",
+    "9e9c8c8e83234d45",
+    "6c68581a5222a3a3",
+    "2c6d889fd3a3a3e3",
+    "2c2c2ccf81c1d371",
+    "9a8a8a47d0d4d4d0",
+    "c9cd84c678dcd2d8",
+    "c9cd8566f4d2f8f8",
+    "5a9a42c3c1c4d898",
+    "929634ffc381c0d1",
+    "5bca4a676640c0c1",
+    "89cd8a8363e1c1c1",
+    "9634bc8e0fa3c143",
+    "9696168ecfa181f1",
+    "969a9ac6c6c2c2b8",
+    "1d34b4a6bab83c9e"
+   ],
+   "a": "0FYnqdZlichskVSmqtmrrDR9k8oN9Z5Z0fJOq7X1SpLJbHPSp5RImVVoC1YyEsutUWpNCwql11azdW6rG5XUUOnOWqsrI/Sa01RVq04rG1G1rJlTCmtDnb1m5VpOtRPR+kitjFRzCz32ltWIK2tulBIJrcRGChijQZGmTNNdbOcTm9VQZdYaqwvp9db9IHpTDq1SkaXKmxsqp0t1/FzRy3KqCzq0aPnUTKMLSfTaq2SV104rq0D9nJXaCmdDnbRUybFuK4uU9Gj5xjKjCqm02rtU5bJKa1K2tU1OxworT9300MkWLmMTtbTI5SRy4wsx1sr9dBorxpk="
   }
  ],
  "ready": {
-  "cid": "18096597317240383",
-  "post": "ig/kloperisos/18405134653203104",
-  "caption": "Когда доверилась прогнозам врачей",
-  "at": 1796712179.7240038
+  "cid": "18096605396240383",
+  "post": "ig/smeshnyavki.01/18355295974252289",
+  "caption": "POV: увидел ценники в магазине",
+  "at": 1796715835.5937781
  }
 }
