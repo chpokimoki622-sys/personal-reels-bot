@@ -20,7 +20,8 @@
   "ig/bersokrug/17920897251472379",
   "ig/kloperisos/18026649257947742",
   "ig/kloperisos/18405134653203104",
-  "ig/smeshnyavki.01/18355295974252289"
+  "ig/smeshnyavki.01/18355295974252289",
+  "ig/krugly.prikol/18400335880163971"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -43,7 +44,8 @@
   "f0cc9e491b33bad8",
   "193e1a81a1d96f0f",
   "133179b03061651f",
-  "e8e8e0336160f8f8"
+  "e8e8e0336160f8f8",
+  "0f31119193838600"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -174,9 +176,15 @@
    "media_id": "18353185081255819",
    "link": "https://www.instagram.com/reel/DgrYuDbsxje/",
    "time": "2026-12-08 07:41"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18355295974252289",
+   "media_id": "18144697399617552",
+   "link": "https://www.instagram.com/reel/DgrfsKOPaAT/",
+   "time": "2026-12-08 09:41"
   }
  ],
- "runs": 20,
+ "runs": 21,
  "token_checked": "2026-12-08",
  "frames": [
   {
@@ -886,12 +894,64 @@
     "1d34b4a6bab83c9e"
    ],
    "a": "0FYnqdZlichskVSmqtmrrDR9k8oN9Z5Z0fJOq7X1SpLJbHPSp5RImVVoC1YyEsutUWpNCwql11azdW6rG5XUUOnOWqsrI/Sa01RVq04rG1G1rJlTCmtDnb1m5VpOtRPR+kitjFRzCz32ltWIK2tulBIJrcRGChijQZGmTNNdbOcTm9VQZdYaqwvp9db9IHpTDq1SkaXKmxsqp0t1/FzRy3KqCzq0aPnUTKMLSfTaq2SV104rq0D9nJXaCmdDnbRUybFuK4uU9Gj5xjKjCqm02rtU5bJKa1K2tU1OxworT9300MkWLmMTtbTI5SRy4wsx1sr9dBorxpk="
+  },
+  {
+   "post": "ig/krugly.prikol/18400335880163971",
+   "h": [
+    "cacac2829243d3cb",
+    "99c9898903039323",
+    "3634204060626272",
+    "91e9a98999830909",
+    "01130121210109c9",
+    "170f070101212501",
+    "6713595c5cee3f27",
+    "0b0707e53f1b2f47",
+    "c9f3e3cf1f3f7f7c",
+    "decfc7d3e3d3c3e7",
+    "7737beac193d66e6",
+    "cbdb4d300803c0ec",
+    "e87833b3b91f87c8",
+    "99e061395d4e367e",
+    "182cc5308c24e3eb",
+    "1c6e6ce7b8efb1cd",
+    "9b13d0eced7c7bfc",
+    "926446393d0fcfbf",
+    "f031d4c40753732f",
+    "7c8c3060001cdac1",
+    "3e224898819766b0",
+    "ddb486d8c2295848",
+    "4ed282e861bc4825",
+    "6ad3e4f0b2ecb6b4",
+    "e5e4836f1c1d7527",
+    "f4e4035f1c1c75b7",
+    "da921dbc7574b695",
+    "c3c33624fbd8ccd2",
+    "bb2af079dce7dbbb",
+    "c35bc4f8b8dcf7b3",
+    "84c3603537cfec84",
+    "cd66de9209074643",
+    "ace060262656b970",
+    "bb7375d9c984848d",
+    "f8e268ccccc48581",
+    "cfe92d79d062425a",
+    "73f664e23464f0d1",
+    "bdb073e4cdd6c7c9",
+    "1e26651c983870f2",
+    "9ffffe9c9af2f4c9",
+    "96743fd732b6ae87",
+    "520f163772703d1f",
+    "9afd7dba349d9911",
+    "3f1c18f8dc793b34",
+    "daf9f5ec7af6e646",
+    "477bdefc1970f6b6"
+   ],
+   "a": "OkBVulXtK5zHL1RAshGqTF2aVJyULDrQat6KuXIJDcyydlVmAqO4NTvC5H2Vqy4OwfXaAT1iVuJn6LiURB/3w+L2I1gOIrilWtabD2U+nfEaSd5w7Ygy5tMhbmHBHmTsPZ57sYxEylk0GFIroaSStG1ZTOo2HlZGqbjcwXOhQlLSWKzya7dbKK8hFB0CZmtmlJjUZ2pcsLObmjZJO3VMKq8M1JJqryU1vaey5VXKumPtUAOvkhLvCznGq0PWffD5qyoWpIrW1Zn6KYrX1SIuzFKutWHl1j3Ywt+0VOghxaeLpCFR2bSsZVTDU4+tUPaIXZyylws93NMUH2sq7WG05EzUM9mUZqQTWrzUs6M/iTSJW2xvS7VMULGq4xQY6j1FwhhU6j8fgqMwVMILaeSWByxpK1SYsndmP5f3AdzONbYYXkY4ncPKxeM4kCql97wYTi0qmv2XE0Mzse1IH53MN6ROKkr5tNK5"
   }
  ],
  "ready": {
-  "cid": "18096605396240383",
-  "post": "ig/smeshnyavki.01/18355295974252289",
-  "caption": "POV: увидел ценники в магазине",
-  "at": 1796715835.5937781
+  "cid": "18096620048240383",
+  "post": "ig/krugly.prikol/18400335880163971",
+  "caption": "POV: идешь по лужам после дождя",
+  "at": 1796722992.9818811
  }
 }
