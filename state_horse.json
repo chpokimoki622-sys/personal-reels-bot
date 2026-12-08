@@ -25,7 +25,8 @@
   "ig/krugly.prikol/17956790739302863",
   "ig/krugly.prikol/18342888682276843",
   "ig/nu.eto.mem/17875509843644865",
-  "ig/smeshnyavki.01/18122796853779839"
+  "ig/smeshnyavki.01/18122796853779839",
+  "ig/smeshnyavki.01/17915406366487510"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -53,7 +54,8 @@
   "ccc8800088818170",
   "0f05473881410420",
   "e052c7c72696d6e4",
-  "dccecc333d9086e0"
+  "dccecc333d9086e0",
+  "f1d8e86c6c7cecf8"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -64,7 +66,9 @@
   "ig/drelkrug/18137901901707954",
   "ig/kloperisos/18084284780382779",
   "ig/smeshnyavki.01/17911774533334566",
-  "ig/krugly.prikol/18342888682276843"
+  "ig/krugly.prikol/18342888682276843",
+  "ig/smeshnyavki.01/18133360660889142",
+  "ig/smeshnyavki.01/18123702269066414"
  ],
  "posted": [
   {
@@ -210,9 +214,15 @@
    "media_id": "18092255147651475",
    "link": "https://www.instagram.com/reel/DgsWmgXTLYd/",
    "time": "2026-12-08 15:43"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18122796853779839",
+   "media_id": "18160720924527275",
+   "link": "https://www.instagram.com/reel/DgsWxkmzkBn/",
+   "time": "2026-12-08 18:40"
   }
  ],
- "runs": 27,
+ "runs": 28,
  "token_checked": "2026-12-08",
  "frames": [
   {
@@ -1110,12 +1120,50 @@
     "3036a2aaccc6e2a8"
    ],
    "a": "FBM6DcWMO/NM9bNLJ53YVm4TsSlXpl5NyZGTfGeLdCKabrp3Sz02zUhLlwxblLVulNeu8duiSS8WnaVPm4RUG7YqaGGW2yNfzWh2kNbWqiIFDy/01HQrifRUIcurmdYiUoGkXEiGSV23K9uzVFqpZT1nVbC6gCsdo1RE6n3dUieo7qncWju2gVZWrTHJZlPbl903IFmmrdxKW1Ylkea63mxtprhWs+lMktJlpO1MHHtfSbLEbTMz0WdFnDrAmBZSquRGnbSu3FIPJWKu5Fo="
+  },
+  {
+   "post": "ig/smeshnyavki.01/17915406366487510",
+   "h": [
+    "b8c9cc8eec3cbece",
+    "98c8ecececadbfcc",
+    "98486cecececefac",
+    "32d2d8d8dafade7a",
+    "6060b2b0f0b4fc75",
+    "cac2e060f0fcfd61",
+    "d46071786069bbb3",
+    "d361617961727266",
+    "d5c1597971323266",
+    "db4b737131313426",
+    "d1f1717038383236",
+    "d3636363637564a6",
+    "d1c3c1d3f3f5e464",
+    "c3c3c3c3d3f3e54c",
+    "c767636363f56666",
+    "d14060686062e2fc",
+    "b1753783270f5333",
+    "0e06461f6f072707",
+    "363368cc1c1c0000",
+    "8e0e02408480c030",
+    "65119898d8daff71",
+    "b288484cccff4fc8",
+    "b2884cccfcdfcfc8",
+    "b08848ccccbf6f68",
+    "349898d8d8dfcfd0",
+    "693130b0b0febfa1",
+    "28caa081820282f0",
+    "5d034308cb030303",
+    "df0943038b870707",
+    "c606060e5d4e4f4f",
+    "34b09098f8ff3fb0",
+    "72f3f3332f7e792b"
+   ],
+   "a": "tjVRWsLPODRMMWjJtqatN9vdpM9JtppcVmeIrGyzp0J4EVOTnWcKdWyQt5q0DAG+zQkKN31K57RR1dRqmlGzNrVCSW2msNJaqc3ZsJNWZpls5U0yWN2jcjeSFiekZE2ZUmLpJSWPl9TziKWstGVbwm0bWZiQZ0uoslULGd3jTgFW17vurNiRbFLTb6kkM5vOU7iJdR1bYidSoqlcc9Rtq4pUqLmTpNYmKM0pT5J12no0xW0waGq21aUYWxGa4bcWbO1E3mkhSd23oKwWoU1bt0hPt1asqFR3WWm1UqbqWOWnS2m13NpCmideKE3bpW25qsjVNnWp5uiqZJSZ"
   }
  ],
  "ready": {
-  "cid": "18096675521240383",
-  "post": "ig/smeshnyavki.01/18122796853779839",
-  "caption": "Когда перепутал обувь с машиной",
-  "at": 1796744716.1024644
+  "cid": "18096704012240383",
+  "post": "ig/smeshnyavki.01/17915406366487510",
+  "caption": "POV: ты насмотрелся туториалов по самообороне",
+  "at": 1796755345.5514112
  }
 }

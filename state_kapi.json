@@ -4,17 +4,24 @@
   "ig/smeshnyavki.01/18502384297110050",
   "ig/smeshnyavki.01/18200148934396189",
   "ig/candacekekoci48/17991287721089329",
-  "ig/smeshnyavki.01/17961395526330018"
+  "ig/smeshnyavki.01/17961395526330018",
+  "ig/smeshnyavki.01/17895251952454076"
  ],
  "hashes": [
   "074bade9c8617536",
   "a6ac06434f4fe6f0",
   "eceee27373e7e349",
   "969233cbd8b0e3e1",
-  "73b3910028988cfc"
+  "73b3910028988cfc",
+  "d4800e2564e4c6f8"
  ],
  "rejected": [
-  "ig/smeshnyavki.01/18121319834082871"
+  "ig/smeshnyavki.01/18121319834082871",
+  "ig/smeshnyavki.01/18241188676321162",
+  "ig/nu.eto.mem/18579925093078739",
+  "ig/nu.eto.mem/18135071281688648",
+  "ig/nu.eto.mem/17914203828307046",
+  "ig/smeshnyavki.01/18155308267544861"
  ],
  "posted": [
   {
@@ -40,9 +47,15 @@
    "media_id": "18027657662943525",
    "link": "https://www.instagram.com/reel/DgsdsBgRz-F/",
    "time": "2026-12-08 17:40"
+  },
+  {
+   "post": "ig/smeshnyavki.01/17961395526330018",
+   "media_id": "18352793254250761",
+   "link": "https://www.instagram.com/reel/DgskOuiiVvA/",
+   "time": "2026-12-08 18:41"
   }
  ],
- "runs": 4,
+ "runs": 5,
  "token_checked": "2026-12-08",
  "frames": [
   {
@@ -288,12 +301,48 @@
     "3ca1b8181c862638"
    ],
    "a": "SN60L8vspVM1sMZP9YzMazowwpQtydE+HrIp7acSFROr5NSBS1VwaVlUAqMkyTQU42itc9YHaOJkHKnWVsurtMneNHJWQW/jytIzbfkda5WVVtyKJkle6rXNK1vUpNsTVl250pKuVlmtsI+n9ndDz6VrUtZdshJlLXPC4pSyI529TdyMuldSbKnQ1CsWXGmWlAydYWubwuojlTYpXVWuJlKN29CrI5QfavjKoK26RV80D91kaltlaJIavOV/rqqQFA1jSlGCpz3Yo1heM3hcRaeLFfhOlKkjglxZG46Hcivs8In/ScWyfDeaVoesnLFcUqGp4k3VUi8snt/gu3iUkmEtijk72lXYqqUUd1FO7JJTxtVxkk6px5FaTqFLJ7bSxfokjVmZOmI="
+  },
+  {
+   "post": "ig/smeshnyavki.01/17895251952454076",
+   "h": [
+    "291515a6a6261636",
+    "000d05c6c6a60786",
+    "000d05c6c6a407a6",
+    "080d05c6c6a60786",
+    "041525c686a61696",
+    "0c0d678686e65686",
+    "041563c7c6e61392",
+    "2d07c6c6066696e6",
+    "2e2fc7c6a66696a6",
+    "2e2fc58c4e6c26a6",
+    "2f27c68686668667",
+    "2d17868626668667",
+    "2a2bcc8c8c462664",
+    "443737c4864cc6a6",
+    "243313e687a74696",
+    "223363e2a6e616a6",
+    "0b27c68e464626e7",
+    "0515c6cec7668626",
+    "2737c6e706a62666",
+    "269e1f0c8c0c0dcc",
+    "260e5b3918181899",
+    "90150c2c0e9e8cce",
+    "8e8e2c0e8e8ecf4a",
+    "0c0e2c469696cc4e",
+    "231a0b4b83c78527",
+    "ca0a761616c6870f",
+    "9a8697178ececf26",
+    "246627130d8d1c5c",
+    "5858582c267379b4",
+    "99dd86a4b83c1c38"
+   ],
+   "a": "TkXG6nG1mkpxFbg1pRTWemer2MUZ0ys16hyUaq2VcpVtZ62VmNZCKtTKqZXUamE1tBVOToy1c3/aytIKLbUkdSKLMZWcamLSngqMNDP1hKXCWlOqtCUxW2MLuYZOxK7kYjSwfkHZjgOR0aGkTWimHSSns/bsrRNWnRvnMUSImmsx1uek21tPW3WlsKZSUghLz6nnFi0Z1n1n4spq1kppFS2lWrKYmnZWzm0pq+VUnk3HlnahrtTxgc4qY3oQzeWM2swc+6mv5A0OduPAVLHSPmgJ0cIqmxgv5nDfWSWm0o1jermtXOG3Eg=="
   }
  ],
  "ready": {
-  "cid": "17955035358085116",
-  "post": "ig/smeshnyavki.01/17961395526330018",
-  "caption": "Когда пошел на прогулку с Борей",
-  "at": 1796751772.4005194
+  "cid": "17955046920085116",
+  "post": "ig/smeshnyavki.01/17895251952454076",
+  "caption": "Когда велосипедист медленно проезжает",
+  "at": 1796755436.771355
  }
 }
