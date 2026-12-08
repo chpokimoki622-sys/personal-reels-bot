@@ -59,7 +59,8 @@
   "ig/kloperisos/18091122890328470",
   "ig/drelkrug/18137901901707954",
   "ig/kloperisos/18084284780382779",
-  "ig/smeshnyavki.01/17911774533334566"
+  "ig/smeshnyavki.01/17911774533334566",
+  "ig/krugly.prikol/18342888682276843"
  ],
  "posted": [
   {
@@ -1038,10 +1039,5 @@
    "a": "NVHZpWkrkkCssW0dUruzxjQi3NxjGiaymYnpFFRGyqrWLDkn2LOIsTdNbmLMthJpuSE3Xc4SoeVT2Wsl3kpOkrUdaef6pmQ5pqfJ/FMXqrjVZzpZjEkZWvSpKl2Rm21kysa00lE9L5tndlxE+IsFNZmqlmasyTlTXLQNRWM6napWlSYXsTLTSlshbtW16liZbTu2JGVL2PZImaZyE4W76EyrFltJxCnX3ahjW9svntRjMqltlt5REw=="
   }
  ],
- "ready": {
-  "cid": "18096655559240383",
-  "post": "ig/krugly.prikol/18342888682276843",
-  "caption": "Когда пес не в настроении",
-  "at": 1796737396.4239957
- }
+ "ready": null
 }
