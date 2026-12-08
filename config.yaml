@@ -26,6 +26,8 @@ ig_accounts:           # Instagram-аккаунты с мемами в круж�
   - gazelle.krug
   - rachelfuzavi92
   - candacekekoci48
+  - krugok234
+  - nu.eto.mem
 ig_check_banner: []    # в Playerok.Клипах перезалив роликов других участников не запрещён
 min_views: 30000       # перезаливать ролики от 30 тыс. просмотров
 channels: []           # Telegram-каналы выключены
