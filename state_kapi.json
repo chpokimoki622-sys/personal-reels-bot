@@ -5,7 +5,8 @@
   "ig/smeshnyavki.01/18200148934396189",
   "ig/candacekekoci48/17991287721089329",
   "ig/smeshnyavki.01/17961395526330018",
-  "ig/smeshnyavki.01/17895251952454076"
+  "ig/smeshnyavki.01/17895251952454076",
+  "ig/bersokrug/18122087000047626"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -13,7 +14,8 @@
   "eceee27373e7e349",
   "969233cbd8b0e3e1",
   "73b3910028988cfc",
-  "d4800e2564e4c6f8"
+  "d4800e2564e4c6f8",
+  "f1e1b090f0a9c978"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -53,9 +55,15 @@
    "media_id": "18352793254250761",
    "link": "https://www.instagram.com/reel/DgskOuiiVvA/",
    "time": "2026-12-08 18:41"
+  },
+  {
+   "post": "ig/smeshnyavki.01/17895251952454076",
+   "media_id": "18291527011290071",
+   "link": "https://www.instagram.com/reel/DgsrOe3pg25/",
+   "time": "2026-12-08 19:41"
   }
  ],
- "runs": 5,
+ "runs": 6,
  "token_checked": "2026-12-08",
  "frames": [
   {
@@ -337,12 +345,48 @@
     "99dd86a4b83c1c38"
    ],
    "a": "TkXG6nG1mkpxFbg1pRTWemer2MUZ0ys16hyUaq2VcpVtZ62VmNZCKtTKqZXUamE1tBVOToy1c3/aytIKLbUkdSKLMZWcamLSngqMNDP1hKXCWlOqtCUxW2MLuYZOxK7kYjSwfkHZjgOR0aGkTWimHSSns/bsrRNWnRvnMUSImmsx1uek21tPW3WlsKZSUghLz6nnFi0Z1n1n4spq1kppFS2lWrKYmnZWzm0pq+VUnk3HlnahrtTxgc4qY3oQzeWM2swc+6mv5A0OduPAVLHSPmgJ0cIqmxgv5nDfWSWm0o1jermtXOG3Eg=="
+  },
+  {
+   "post": "ig/bersokrug/18122087000047626",
+   "h": [
+    "323232b2723292b0",
+    "e434b47cb0c8586e",
+    "f1711131a9f96939",
+    "6727e727e3732292",
+    "89a0c7d0c0c3c87e",
+    "26a29cb8e20652c0",
+    "3016929c60821691",
+    "109292929cc096d3",
+    "20342692bce00652",
+    "70e829cb4b4eb105",
+    "e1b01293d69ce18a",
+    "2781302622ac7082",
+    "37d1f01b93da9cf1",
+    "eb0bf8c4c4e4254a",
+    "690d1cfcc6e63297",
+    "6d051cfec2721ac3",
+    "7a4b78f0856465a7",
+    "3517e1d09adb531e",
+    "2fe7c01c92929c51",
+    "20373fc0149bd316",
+    "9a1fe088c8e90b06",
+    "694ff1c0c5642c8f",
+    "e3e08ecc69cf3061",
+    "c01c99e91e78918b",
+    "c01c92d39668836a",
+    "c13826a62cf00634",
+    "3606183c7df9bb1a",
+    "0e2005042183654c",
+    "3c11032281632444",
+    "27044011c3cc4831"
+   ],
+   "a": "rdRTZvRUj51YKeXGozTG1k6bMGvDpA7TmjLFrLP8XskwRuKcXfMkrMlblrMYkVt2JW2mp7KYtTaJ0F7bKU3X6ky0N0VqOdy2hXQYqXOLcVbOrcdxUkkuPzmrc9KsCEOpnNTS1Bmvp+Rk0xkp1NK0FLfmRy2oKEuVh8qay2Hkh5qdppomNSVuTjVj65g6WQnLq85VMmqlclLtqhaR2V0ZqnghqmUl3hJL4L3HyasZsrPdlkyUMXUMjcVWHLvPZLZSCUlilIf+wzkatTluaak2bjlrq7ZrTZK2aS1Vzu69ElPsjDRj25wtvXZd"
   }
  ],
  "ready": {
-  "cid": "17955046920085116",
-  "post": "ig/smeshnyavki.01/17895251952454076",
-  "caption": "Когда велосипедист медленно проезжает",
-  "at": 1796755436.771355
+  "cid": "17955058695085116",
+  "post": "ig/bersokrug/18122087000047626",
+  "caption": "Когда не в ту сторону пишешь",
+  "at": 1796759063.6221902
  }
 }
