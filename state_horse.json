@@ -21,7 +21,8 @@
   "ig/kloperisos/18026649257947742",
   "ig/kloperisos/18405134653203104",
   "ig/smeshnyavki.01/18355295974252289",
-  "ig/krugly.prikol/18400335880163971"
+  "ig/krugly.prikol/18400335880163971",
+  "ig/krugly.prikol/17956790739302863"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -45,7 +46,8 @@
   "193e1a81a1d96f0f",
   "133179b03061651f",
   "e8e8e0336160f8f8",
-  "0f31119193838600"
+  "0f31119193838600",
+  "ccc8800088818170"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -54,7 +56,8 @@
   "ig/kloperisos/18035545178857320",
   "ig/kloperisos/18091122890328470",
   "ig/drelkrug/18137901901707954",
-  "ig/kloperisos/18084284780382779"
+  "ig/kloperisos/18084284780382779",
+  "ig/smeshnyavki.01/17911774533334566"
  ],
  "posted": [
   {
@@ -182,9 +185,15 @@
    "media_id": "18144697399617552",
    "link": "https://www.instagram.com/reel/DgrfsKOPaAT/",
    "time": "2026-12-08 09:41"
+  },
+  {
+   "post": "ig/krugly.prikol/18400335880163971",
+   "media_id": "18081082829731050",
+   "link": "https://www.instagram.com/reel/DgrtWCWhcFz/",
+   "time": "2026-12-08 11:41"
   }
  ],
- "runs": 21,
+ "runs": 22,
  "token_checked": "2026-12-08",
  "frames": [
   {
@@ -946,12 +955,66 @@
     "477bdefc1970f6b6"
    ],
    "a": "OkBVulXtK5zHL1RAshGqTF2aVJyULDrQat6KuXIJDcyydlVmAqO4NTvC5H2Vqy4OwfXaAT1iVuJn6LiURB/3w+L2I1gOIrilWtabD2U+nfEaSd5w7Ygy5tMhbmHBHmTsPZ57sYxEylk0GFIroaSStG1ZTOo2HlZGqbjcwXOhQlLSWKzya7dbKK8hFB0CZmtmlJjUZ2pcsLObmjZJO3VMKq8M1JJqryU1vaey5VXKumPtUAOvkhLvCznGq0PWffD5qyoWpIrW1Zn6KYrX1SIuzFKutWHl1j3Ywt+0VOghxaeLpCFR2bSsZVTDU4+tUPaIXZyylws93NMUH2sq7WG05EzUM9mUZqQTWrzUs6M/iTSJW2xvS7VMULGq4xQY6j1FwhhU6j8fgqMwVMILaeSWByxpK1SYsndmP5f3AdzONbYYXkY4ncPKxeM4kCql97wYTi0qmv2XE0Mzse1IH53MN6ROKkr5tNK5"
+  },
+  {
+   "post": "ig/krugly.prikol/17956790739302863",
+   "h": [
+    "1f7e1e36360e0e0f",
+    "f470b2b5be767e79",
+    "a0a018382c100000",
+    "ecfefcb83cc35913",
+    "9f1f2f1f2f2f1f1d",
+    "339d47c7878f878f",
+    "0b038b8b87870727",
+    "cd41c54583c30313",
+    "cd41c54583c30313",
+    "c4e488c284103220",
+    "4c069ed89808c088",
+    "622c868fccc80c0c",
+    "9c9843c5e6e6c684",
+    "97c38dcc868c0ccc",
+    "98cb60c6c6cb838b",
+    "38878b4dce92230b",
+    "3883834cce9b332b",
+    "68069a9c8c366656",
+    "5e061e182c4c8eb6",
+    "2a238b0c8e36262b",
+    "12c586868b931105",
+    "8a60e7c3c7d99185",
+    "13c1a687c5919585",
+    "128ecc8e320b2b87",
+    "9614a0e4ae3ac0f2",
+    "7363a9cccc8c1147",
+    "3287636080c14060",
+    "12c1c9b3f3e44583",
+    "878367c6d2930347",
+    "288a9364c6868606",
+    "1d2ecc8c060e4ccc",
+    "680c06cecc8c0c0c",
+    "18393c8643cccf96",
+    "1839848363e68782",
+    "71348343e6c38b03",
+    "96c581f3e3c5838b",
+    "948113e3e38d2d66",
+    "1806c6ce8616164c",
+    "1914cecd9606268c",
+    "19244ccc9606240c",
+    "ccce960616cccc4e",
+    "5f980c0c1e989898",
+    "4e9a182c0c2c980c",
+    "2e5e988c1c0c4c8c",
+    "c6e0e7c703270d19",
+    "d38b8f9f9e3e0e5a",
+    "c4023c0683e1a098",
+    "6c44246cccc4c0c9"
+   ],
+   "a": "RbuuRl1avalrplbVpCtL0ClX0i8EkanGOdenJE2gld0qU9U9NDspTZaba+XSAqR1e94pn1ZL0vgtmdSyEo/UOKpjo/jKZbWKK9bMc1JgNJOLzsoMUeiFlXqmjTMqTWuEtvPYC7Uh6coXtVJbq7bW8CxLVN2b+iknVknppmWVmOJNLU4trtSW0nGkC1tpq8Y0kSlcxKNeoaprfeqYVmEdBuz054wcY1Ofo/BZc06Upk6s5TTGcztMSa1WlqRx0iekWq0KK9Tap1Y5WzFWjanurOc2sKyqBUxTue3W4iw86VrJY7CpTxXn3Do2DxlxZo6L4rQZC+K2GEmitee0GWvmlN6bZ13UJKyOW9ukDLY0repSR61iVilZ0RTYDwZIPUzVpsK2UNbOe02kMQszdWlZnKqqTVaY4xDWU6lKrZdUYdInpfE0W1vELYZWGKtx1q0pTonGVqcm0nhlVXC5MXF9jIo1ZaxycsTJOaVW2ha2DFsai0u/ldbnFDnrYlXdBdP6pRVYpe1iumq11VO4uGItbceWnpQ="
   }
  ],
  "ready": {
-  "cid": "18096620048240383",
-  "post": "ig/krugly.prikol/18400335880163971",
-  "caption": "POV: идешь по лужам после дождя",
-  "at": 1796722992.9818811
+  "cid": "18096637463240383",
+  "post": "ig/krugly.prikol/17956790739302863",
+  "caption": "POV: Увидел квадроберов в реальной жизни",
+  "at": 1796730210.3267517
  }
 }
