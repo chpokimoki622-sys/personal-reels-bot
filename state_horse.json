@@ -22,7 +22,8 @@
   "ig/kloperisos/18405134653203104",
   "ig/smeshnyavki.01/18355295974252289",
   "ig/krugly.prikol/18400335880163971",
-  "ig/krugly.prikol/17956790739302863"
+  "ig/krugly.prikol/17956790739302863",
+  "ig/krugly.prikol/18342888682276843"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -47,7 +48,8 @@
   "133179b03061651f",
   "e8e8e0336160f8f8",
   "0f31119193838600",
-  "ccc8800088818170"
+  "ccc8800088818170",
+  "0f05473881410420"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -191,9 +193,15 @@
    "media_id": "18081082829731050",
    "link": "https://www.instagram.com/reel/DgrtWCWhcFz/",
    "time": "2026-12-08 11:41"
+  },
+  {
+   "post": "ig/krugly.prikol/17956790739302863",
+   "media_id": "18289916971295043",
+   "link": "https://www.instagram.com/reel/Dgr7HEdMCwb/",
+   "time": "2026-12-08 13:41"
   }
  ],
- "runs": 22,
+ "runs": 23,
  "token_checked": "2026-12-08",
  "frames": [
   {
@@ -1009,12 +1017,31 @@
     "6c44246cccc4c0c9"
    ],
    "a": "RbuuRl1avalrplbVpCtL0ClX0i8EkanGOdenJE2gld0qU9U9NDspTZaba+XSAqR1e94pn1ZL0vgtmdSyEo/UOKpjo/jKZbWKK9bMc1JgNJOLzsoMUeiFlXqmjTMqTWuEtvPYC7Uh6coXtVJbq7bW8CxLVN2b+iknVknppmWVmOJNLU4trtSW0nGkC1tpq8Y0kSlcxKNeoaprfeqYVmEdBuz054wcY1Ofo/BZc06Upk6s5TTGcztMSa1WlqRx0iekWq0KK9Tap1Y5WzFWjanurOc2sKyqBUxTue3W4iw86VrJY7CpTxXn3Do2DxlxZo6L4rQZC+K2GEmitee0GWvmlN6bZ13UJKyOW9ukDLY0repSR61iVilZ0RTYDwZIPUzVpsK2UNbOe02kMQszdWlZnKqqTVaY4xDWU6lKrZdUYdInpfE0W1vELYZWGKtx1q0pTonGVqcm0nhlVXC5MXF9jIo1ZaxycsTJOaVW2ha2DFsai0u/ldbnFDnrYlXdBdP6pRVYpe1iumq11VO4uGItbceWnpQ="
+  },
+  {
+   "post": "ig/krugly.prikol/18342888682276843",
+   "h": [
+    "089efcd86080480e",
+    "e9383ff91736400c",
+    "21639f1c0000000e",
+    "c4b90d0700000000",
+    "0313030300010301",
+    "01060f03030080c0",
+    "3418f8fefc7c7e3f",
+    "b7b7f39fdef77d6f",
+    "b9b775bd2f396fdf",
+    "878bd15038989c58",
+    "efbc9cfefedffb4f",
+    "343478bcf5f1f3cc",
+    "2412124888042703"
+   ],
+   "a": "NVHZpWkrkkCssW0dUruzxjQi3NxjGiaymYnpFFRGyqrWLDkn2LOIsTdNbmLMthJpuSE3Xc4SoeVT2Wsl3kpOkrUdaef6pmQ5pqfJ/FMXqrjVZzpZjEkZWvSpKl2Rm21kysa00lE9L5tndlxE+IsFNZmqlmasyTlTXLQNRWM6napWlSYXsTLTSlshbtW16liZbTu2JGVL2PZImaZyE4W76EyrFltJxCnX3ahjW9svntRjMqltlt5REw=="
   }
  ],
  "ready": {
-  "cid": "18096637463240383",
-  "post": "ig/krugly.prikol/17956790739302863",
-  "caption": "POV: Увидел квадроберов в реальной жизни",
-  "at": 1796730210.3267517
+  "cid": "18096655559240383",
+  "post": "ig/krugly.prikol/18342888682276843",
+  "caption": "Когда пес не в настроении",
+  "at": 1796737396.4239957
  }
 }

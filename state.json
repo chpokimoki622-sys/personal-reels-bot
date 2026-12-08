@@ -30,7 +30,8 @@
   "ig/kloperisos/18124986878075129",
   "ig/smeshnyavki.01/18117035360173402",
   "ig/smeshnyavki.01/18439296700148432",
-  "ig/krugly.prikol/18659744893043786"
+  "ig/krugly.prikol/18659744893043786",
+  "ig/krugly.prikol/18094805069226709"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
@@ -63,7 +64,8 @@
   "2586ae3616970307",
   "f0f0986c63a3877c",
   "989c98d8cc0c1c2c",
-  "0f393c30b0757726"
+  "0f393c30b0757726",
+  "0761313c30614650"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -253,9 +255,15 @@
    "media_id": "18097984976181690",
    "link": "https://www.instagram.com/reel/DgrtOClh8TC/",
    "time": "2026-12-08 11:41"
+  },
+  {
+   "post": "ig/krugly.prikol/18659744893043786",
+   "media_id": "17966072508223611",
+   "link": "https://www.instagram.com/reel/Dgr6-SAAMLi/",
+   "time": "2026-12-08 13:40"
   }
  ],
- "runs": 30,
+ "runs": 31,
  "token_checked": "2026-12-08",
  "ig_cache": {
   "kloperisos": {
@@ -19245,12 +19253,41 @@
     "fdfffffff3f1e0c0"
    ],
    "a": "cpr57HOibW6UFoqP1dqtXKozYcxqowlOVWVqoorbNNXN26IqFdZopWbVmaprQdC4aB6WQusSLY0o7dbCXVBkqYpm0pSpsCnPrYSpcVbKVjGpGdTqKZ2dblSVqUpqq1FW3PSV80olL8qTk1XOZAerIam5uGqpnFWyqlpjk2glU87pca8eVqHJnCs7BpZRTY5ClvGtFCkr16n6WJb6LFdMIZKna9jFuZVyN2ea6lwULhPyVakiZe0m0zV7nz+qqgyFUnowiWlHcshVsVcc8olF/oxmItV0sU6C1BRp78qSliwr6xUNaf5XyaaSVUQqo4e1enGCTmzq1UyaM2vEMauFVW6ZWkoWTqWrUxZZiaZ3NV5L8za9rjtapjtNlJFlBSmoy9q0UhytFNRpcw=="
+  },
+  {
+   "post": "ig/krugly.prikol/18094805069226709",
+   "h": [
+    "c7b2b441031d9d4d",
+    "c1716d6d5040c5a7",
+    "02c1612c775041c6",
+    "03002891167c3c31",
+    "001036c8093e1878",
+    "9d29eb82862b311a",
+    "b26cd99dfaa94dce",
+    "491d0e0e85430110",
+    "8a9ad9707dad0d66",
+    "4ab03f278ecd686e",
+    "ecf0f0f21b926c6c",
+    "8c85a53130646260",
+    "8282201e159594fb",
+    "80b1252c70c4a6b6",
+    "9a90c00315dcd94d",
+    "926ef7f99c643c19",
+    "137239396464ecac",
+    "ace0681626161d28",
+    "5fbf7f7f3bfb0ccc",
+    "664f2f270f9f0324",
+    "2eae277379acded6",
+    "3a28e8d25359c949",
+    "4f165ad9cf4d6c6c"
+   ],
+   "a": "aeuUhmcxmo49VcurZyrcwtJqLfUjFdHglvVt2tpiMaUwbZw6YpfK2mZSoSWWNZ0Obkpas4wVe/pY47EM4tTGSTG2WIuMLed2YxGaKklCkpSMHDUpc7JmXZxGQ7s7xC1jmD1xWrNWSpoNrcwt91aYXTq6U9KtLaZFKWmfVdaWGMtpSceWnBVnKmuKJfWSKrUN2uZtVd4q5pqxpdxUVRKilLSlO0lmp0iurapXs71Uyl5OLnVH5bbKmWVV"
   }
  ],
  "ready": {
-  "cid": "17953201377071806",
-  "post": "ig/krugly.prikol/18659744893043786",
-  "caption": "Когда забыл про яйца на плитка",
-  "at": 1796730139.5886195
+  "cid": "17953220448071806",
+  "post": "ig/krugly.prikol/18094805069226709",
+  "caption": "Когда абсолютно летнее настроение",
+  "at": 1796737338.888959
  }
 }
