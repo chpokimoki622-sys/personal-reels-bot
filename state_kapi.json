@@ -11,7 +11,8 @@
   "ig/smeshnyavki.01/18124074637764116",
   "ig/bersokrug/18024715994731680",
   "ig/gus_krug/17924822550452411",
-  "ig/smeshnyavki.01/18144051298615974"
+  "ig/smeshnyavki.01/18144051298615974",
+  "ig/kloperisos/18114484979076008"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -25,7 +26,8 @@
   "e4ca886565a18a98",
   "81e8ea07a4f01580",
   "e0e4e6ebcc86d6f2",
-  "e0c0f2f975b2ccc8"
+  "e0c0f2f975b2ccc8",
+  "dc9eae270e163296"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -36,7 +38,8 @@
   "ig/smeshnyavki.01/18155308267544861",
   "ig/kloperisos/18200433031402251",
   "ig/smeshnyavki.01/17997162792062280",
-  "ig/smeshnyavki.01/18134422046496558"
+  "ig/smeshnyavki.01/18134422046496558",
+  "ig/gus_krug/17957808690339130"
  ],
  "posted": [
   {
@@ -104,9 +107,15 @@
    "media_id": "17955065919357673",
    "link": "https://www.instagram.com/reel/DgufvR-R6Ta/",
    "time": "2026-12-09 13:41"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18144051298615974",
+   "media_id": "18126681091906338",
+   "link": "https://www.instagram.com/reel/Dgut1iOo6TG/",
+   "time": "2026-12-09 15:40"
   }
  ],
- "runs": 11,
+ "runs": 12,
  "token_checked": "2026-12-09",
  "frames": [
   {
@@ -629,12 +638,66 @@
     "ff40704147677f7f"
    ],
    "a": "Y6M1VYrJkq6NkXVM9VSTuoiJmrVtbuJoStukLPs2FRLN5QzJtLVyMlXTT+2ijGklm5o96Wdm2sXKWz4u6uW1sWQu9SQaUoyytMwkh7OyVnGrqIVVp7nORmVdkmJKi5qGdSVlyqtlW52hqpVTWVRoibSUD2tTo7p1Sd5hKdYSZZXJxbLKm2QuGnLLzJW1LGkmekvaaJSXpAWlXFMjSlKOiaa2WaVVSrQUW6uUmCupU01p5VpYpaVyHlVTi22d3CVN0jNaGo6JY2ytJVubYymGRlvdxss7PmmzlrRip9VqWpJsMZ1MpKXTslNTKa2a1aWSSmd1VVIqS4uctHNnYemiZSm0xGORUWW2SomlNEppc+da3YpMNaHaUmWRysQ1atNtrrtWdElakzqn6EuFKi2UetyUoWVlq8rJMuKYFs+lxELVNDnNqJVKK3EjjVRS7q09Tgo19aqWjFQ761Fr7V6KtA=="
+  },
+  {
+   "post": "ig/kloperisos/18114484979076008",
+   "h": [
+    "ddf038b889595998",
+    "3cdcde9c2cadcdf7",
+    "1e1b0b2f65651f1b",
+    "fc6c98989e6a6c4e",
+    "3e7c59ce5e3e2ce6",
+    "2f26252f1f16f36b",
+    "e0e0e36575737e34",
+    "c9c6ca42663c1848",
+    "1676563069c24165",
+    "606b6f4b49c1e349",
+    "2031d3e94dc3131b",
+    "6043c22eae964e4b",
+    "c6c2c3c5cde0627b",
+    "19141027c3b13206",
+    "989c980361d09a0f",
+    "989c991010ec6d07",
+    "9098103106c43c0c",
+    "83858113594a06c5",
+    "3a7cdc7a396f66ae",
+    "232109014c6e0353",
+    "988c8686a62b2b2f",
+    "07e5e76464733bb3",
+    "4ac1831f3b17931b",
+    "f2f2c3879d8f4b69",
+    "72f3c14263210141",
+    "b2f26063231100a3",
+    "c0c0c8a383a2b091",
+    "e0c0cdc0c084c088",
+    "c02d11172e0e0d09",
+    "c0003f0c0c961213",
+    "c0413e16181e3e27",
+    "a080031a06078b89",
+    "20c0030818260709",
+    "c3c0021e12204e16",
+    "4160e0860b933234",
+    "003070e00ce30206",
+    "ccccf821304d8c8e",
+    "e6c4d080f499dce6",
+    "c7d490b6c6cbe2f3",
+    "ece0c0c4c6cb63e2",
+    "b97fff790bd3f7e7",
+    "3f3f7f1cc6655963",
+    "9e98030f6c3c3939",
+    "29419f8e04dc9c9c",
+    "933b343c3e73723d",
+    "0e363a4cee9373cd",
+    "090c061321240ac6",
+    "d5f001a0013d1818"
+   ],
+   "a": "LHWTnKQqUV2qMkmc0ijrdGZnGcu2NGXQMW+OUtKRrE4bs1VpidI2LE5XsbdMh7NaTSWzykwVbLGbvVJKp61JabaSqi0US+rclTlLk1GMC2fYKaoqtVJJlWZI1LJNTSU1kMrOA8usjFoVVSmzYUIWc6v8NAbW0knZsqZWa0tSy7M1GcrMWTWniljPliCtiCTt21JLs5VojqZSTa1faiTVeUmWioPKZGtYrSs0hjp31UQnuca0OUmYvcMmJKWVU+aWOU1eqXlrSjI2bcq2xdWz2p20aivG0htFakYkSze2SvStWbOMpq5XDJYZazO2pqRNiThZRluH5tJZYSVNks5MfSEjbLmrkbT6CUlQRsqphqatVRqRc3sI61Kkthrp1dtU1bIvTZHabDROSTMmrNvSbPOwSwdJi7Z0U1hJB65zct2WIElZrM6W0Fm4tvJZTRYxaSynyjQ2jVPmjJZjVbBIUbKBFV6KJTlaayXUmxO2qXWoI3KMCWucq+eUmfFyklzT4oyNMXMOk9k="
   }
  ],
  "ready": {
-  "cid": "17955230661085116",
-  "post": "ig/smeshnyavki.01/18144051298615974",
-  "caption": "POV: ты разозлил дворовую собаку",
-  "at": 1796823916.3992054
+  "cid": "17955256872085116",
+  "post": "ig/kloperisos/18114484979076008",
+  "caption": "POV: заказал кепку на маркетплейсе",
+  "at": 1796830977.9502454
  }
 }
