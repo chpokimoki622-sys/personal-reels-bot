@@ -10,7 +10,8 @@
   "ig/bersokrug/18454477468130221",
   "ig/smeshnyavki.01/18124074637764116",
   "ig/bersokrug/18024715994731680",
-  "ig/gus_krug/17924822550452411"
+  "ig/gus_krug/17924822550452411",
+  "ig/smeshnyavki.01/18144051298615974"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -23,7 +24,8 @@
   "e0f6caf0c9858c60",
   "e4ca886565a18a98",
   "81e8ea07a4f01580",
-  "e0e4e6ebcc86d6f2"
+  "e0e4e6ebcc86d6f2",
+  "e0c0f2f975b2ccc8"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -33,7 +35,8 @@
   "ig/nu.eto.mem/17914203828307046",
   "ig/smeshnyavki.01/18155308267544861",
   "ig/kloperisos/18200433031402251",
-  "ig/smeshnyavki.01/17997162792062280"
+  "ig/smeshnyavki.01/17997162792062280",
+  "ig/smeshnyavki.01/18134422046496558"
  ],
  "posted": [
   {
@@ -95,9 +98,15 @@
    "media_id": "17888037660526360",
    "link": "https://www.instagram.com/reel/DguSSIlx-je/",
    "time": "2026-12-09 11:41"
+  },
+  {
+   "post": "ig/gus_krug/17924822550452411",
+   "media_id": "17955065919357673",
+   "link": "https://www.instagram.com/reel/DgufvR-R6Ta/",
+   "time": "2026-12-09 13:41"
   }
  ],
- "runs": 10,
+ "runs": 11,
  "token_checked": "2026-12-09",
  "frames": [
   {
@@ -570,12 +579,62 @@
     "8dcb9c9d1b0c8f8f"
    ],
    "a": "u46ta6RMaDe2G1b8qfC5x9OoKrdVUt3VJ6XiVlVjLOrbnEqZPU6k0GunFyfQ6muUTQ+qYGye1eG9WBWf1IqquANVquLRuJULSueilVVDWh6l3qphVUx6vqz5wofVRmD5LiML2OFxJSNKTlRtl7ppFrJITZtWxpS5TmfpHpYjTaWhW67hSUYyHaZBurJb7ZVfqZ9WRjVp6qFHmS1M9jRtVLddWYJTRbPtSLukn1a1q2BJvpNLJKXR0mQjafmWFeyOtUwrUdbbuadylsppV3ySsK3GZVVaM0VOacuWULKn6ThkRBrWZRmP0uXlmllljupwRY2dBor9NSby8VpGCc2kvisX9WhWsm06So225FZGu1SbO2bpqdRSoudVWATaWU2qtWHa2ExZ0o4sBBhfxbBy5oWOepRN+GmblYmabip3JcUuw6kyyY5Ueak9qlZU4eWYgiNcRGk1RvIqx5WeaHmEh2lCdj2bww=="
+  },
+  {
+   "post": "ig/smeshnyavki.01/18144051298615974",
+   "h": [
+    "5a74be7ef87c7c78",
+    "f8f9e4d8d8bcdec9",
+    "a2a2ccf8f4fc5e2f",
+    "3636cfbdf6bdf949",
+    "3f1d3d3f1e9e1e3e",
+    "ffff6f7f3ab79693",
+    "ff5f3c948ec7d1c4",
+    "df5f7c2e1f9f8781",
+    "b7d3d353517170a6",
+    "1f3f362405410303",
+    "fff679bd67030909",
+    "e4f67ff973271f1e",
+    "9f8f07065727b594",
+    "a98ca4bb8b9cb1c6",
+    "26370d0b23874f0f",
+    "c7d47ed8d1c7ce5e",
+    "1fdecb2373078f8e",
+    "f1ecac0f5d9db454",
+    "fdfd3f99c9a52d7c",
+    "2b3fcfe530f8891f",
+    "684fe3f8fcfc7a1f",
+    "c979bcbff3f3f3c1",
+    "b99c9effbf7ef068",
+    "5c9c0501f0fedf4f",
+    "7f2f90d2c26363e3",
+    "733581391f0f372f",
+    "6979bcbff73f0ee0",
+    "48cbe3f9dc7c7416",
+    "d7f07cfeffbc9898",
+    "e979bebfffeedcdc",
+    "4fcbf0fcbcaa8b91",
+    "f1fdfcfaf2c307a6",
+    "c3c1932361f39290",
+    "38370cd8f098588e",
+    "99dbcfce4f46474f",
+    "b7903e9fe772f8fc",
+    "7bf9f9650781fcbf",
+    "f07c7fe7f77cbc6e",
+    "ef6d8f9e9ddcf8f2",
+    "eeb5f975747a7a3c",
+    "0eb6fcc0e1a1c1e7",
+    "10109c9cb9ddd7c6",
+    "2721c0f8e3739bbb",
+    "ff40704147677f7f"
+   ],
+   "a": "Y6M1VYrJkq6NkXVM9VSTuoiJmrVtbuJoStukLPs2FRLN5QzJtLVyMlXTT+2ijGklm5o96Wdm2sXKWz4u6uW1sWQu9SQaUoyytMwkh7OyVnGrqIVVp7nORmVdkmJKi5qGdSVlyqtlW52hqpVTWVRoibSUD2tTo7p1Sd5hKdYSZZXJxbLKm2QuGnLLzJW1LGkmekvaaJSXpAWlXFMjSlKOiaa2WaVVSrQUW6uUmCupU01p5VpYpaVyHlVTi22d3CVN0jNaGo6JY2ytJVubYymGRlvdxss7PmmzlrRip9VqWpJsMZ1MpKXTslNTKa2a1aWSSmd1VVIqS4uctHNnYemiZSm0xGORUWW2SomlNEppc+da3YpMNaHaUmWRysQ1atNtrrtWdElakzqn6EuFKi2UetyUoWVlq8rJMuKYFs+lxELVNDnNqJVKK3EjjVRS7q09Tgo19aqWjFQ761Fr7V6KtA=="
   }
  ],
  "ready": {
-  "cid": "17955204729085116",
-  "post": "ig/gus_krug/17924822550452411",
-  "caption": "Когда тебя пытаются сдать в детдом",
-  "at": 1796816522.8727524
+  "cid": "17955230661085116",
+  "post": "ig/smeshnyavki.01/18144051298615974",
+  "caption": "POV: ты разозлил дворовую собаку",
+  "at": 1796823916.3992054
  }
 }
