@@ -8,7 +8,8 @@
   "ig/smeshnyavki.01/17895251952454076",
   "ig/bersokrug/18122087000047626",
   "ig/bersokrug/18454477468130221",
-  "ig/smeshnyavki.01/18124074637764116"
+  "ig/smeshnyavki.01/18124074637764116",
+  "ig/bersokrug/18024715994731680"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -19,7 +20,8 @@
   "d4800e2564e4c6f8",
   "f1e1b090f0a9c978",
   "e0f6caf0c9858c60",
-  "e4ca886565a18a98"
+  "e4ca886565a18a98",
+  "81e8ea07a4f01580"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -79,9 +81,15 @@
    "media_id": "18093343061274218",
    "link": "https://www.instagram.com/reel/Dgt9aD_PTjY/",
    "time": "2026-12-09 07:41"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18124074637764116",
+   "media_id": "18069482654519965",
+   "link": "https://www.instagram.com/reel/DguEl1RT4dP/",
+   "time": "2026-12-09 09:41"
   }
  ],
- "runs": 8,
+ "runs": 9,
  "token_checked": "2026-12-09",
  "frames": [
   {
@@ -469,12 +477,46 @@
     "c4868cb8381cac78"
    ],
    "a": "jJCydTXUdmpRkpRUajFW0k+Z0Yq6ak1bKs2qsVRLlYrTM+Ss4johrWK1JPQnJqWFjaXdW1UqYltSWVWrl6raVFRSM7WX0lJ1lyasrZrVFEktIqVW0VZaOqt2Wl1Lqa5WH62vKKu1rnRVkZRJs6qTomVVaR3KQs7K1BkROalcKTU6qxrrNKnTVlFWtlLVVq21p21saSytWspaWuKxSZOULLHWRQnFS6uqtSZMmVWbZ2UqtSu0o2Qs6baqtZRQNjRTC8k6a5CWdtTtbKedpGVuklLd8VJHqq8pi6UZaVtqTJKq1IRUtrQUrSMF1FSt1murYqrlbcmg6aRmpBIJkdpUFUm1Kam9XBi0"
+  },
+  {
+   "post": "ig/bersokrug/18024715994731680",
+   "h": [
+    "f0f1b13333223033",
+    "ecc989424ac2f033",
+    "ecc9894246c6f033",
+    "ecc989444cccf033",
+    "ec89a92c3c3cf033",
+    "ecc9893636a2f023",
+    "ecc9896949e9f033",
+    "ecc989c5cdc5f033",
+    "ecc989a5cdc1f033",
+    "ecc989accce0f033",
+    "ecc9896cccc0f023",
+    "ecc989ae2c60f023",
+    "ecc989de9c90f023",
+    "ecc989ce8c98f023",
+    "ecc989e7c7d4f033",
+    "ecc98862f3e3f023",
+    "ecc98829d1e0f033",
+    "ecc98971c8e1f023",
+    "ecc9892acae0f023",
+    "ecc989325ce1f023",
+    "ecc98926dce0f023",
+    "ecc989a6dce2f023",
+    "ecc98986fce1f023",
+    "f8c989c67ce0f023",
+    "eccd89677de0f023",
+    "eccc8827fde0f033",
+    "eccc8927dee0f033",
+    "fccc89a6d8e3f033"
+   ],
+   "a": "VhEpllJtwVptpDVJam2WmmVWKjOU1WlCSGqLvVe2ZEM3tLJS2S5u0zJNTb2GWnM0j6qcTEYzqVpxpUyWgs1ys7RKXJQpaxSVYqzbTKSyI1WsqtJTqC1NkriSTmnXTkwVtSoq3VVjq5pTZaTqydzyphVTCFexurdGb4Uxcd+Kzs5OSiW1kHpRpaySW22nFmelq6S8uoUmJdnW3nLFVkuQaq1xV0agqmp1ddiWks4uKZyTTCqq0FFVqattadSWIlopq8I1tVpJ5UqutNn2YkkcMdcorrdqUhWZKjTXS3SP"
   }
  ],
  "ready": {
-  "cid": "17955160935085116",
-  "post": "ig/smeshnyavki.01/18124074637764116",
-  "caption": "Когда сам готовишь себе перекус",
-  "at": 1796802291.2840934
+  "cid": "17955180612085116",
+  "post": "ig/bersokrug/18024715994731680",
+  "caption": "Когда переходишь дорогу не в том месте",
+  "at": 1796809469.0049186
  }
 }
