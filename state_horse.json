@@ -28,7 +28,8 @@
   "ig/smeshnyavki.01/18122796853779839",
   "ig/smeshnyavki.01/17915406366487510",
   "ig/smeshnyavki.01/18104986748391054",
-  "ig/cool_kryg/18121969754062844"
+  "ig/cool_kryg/18121969754062844",
+  "ig/cool_kryg/17922755550241759"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -59,7 +60,8 @@
   "dccecc333d9086e0",
   "f1d8e86c6c7cecf8",
   "b392eadd9cded8f8",
-  "f4be924fcf99f9f1"
+  "f4be924fcf99f9f1",
+  "f6f2424e2e0e8fc4"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -238,9 +240,15 @@
    "media_id": "18041353478899409",
    "link": "https://www.instagram.com/reel/DguEYulzfy5/",
    "time": "2026-12-09 13:40"
+  },
+  {
+   "post": "ig/cool_kryg/18121969754062844",
+   "media_id": "18392423278227796",
+   "link": "https://www.instagram.com/reel/DgutjQ8Iyff/",
+   "time": "2026-12-09 17:40"
   }
  ],
- "runs": 36,
+ "runs": 37,
  "token_checked": "2026-12-09",
  "frames": [
   {
@@ -1251,12 +1259,52 @@
     "0f071fcec6cc3c7c"
    ],
    "a": "RMhWTMoyaiRnSym90lTWSm0llkorvac1pLZKamV2eW01l8xMu7ZESS63Na5W8hmVKGqUmUP0nrZzTsmhapikBFaIWyfJ0atarmJW0omrI7VJ195SYZuWZawlStu3nFampERbSyNRpLVaa4xUU5u0MKaoUoqpN2RF05LpWJNEdWLOhFPVHno2I9uc82SlRlu5KJEYS4xk98ZjtMp6zLRT3dJ7KDGtytJp6naEi56lXmoqV6LU5UpbkVSt2cpPyqxTvVW3lULKUpc5JbmSZ822VdwyvGHRCFO2lFZlLZuNm6ptZ0qa0tZEca0STcYzb7myViVJy6W0ttiOfCnpVrabcmpKOZW2aITkW0oh1ZYyLZVDKo1U1iITXS25lepbRmutMkvllFTFmKJ2OA=="
+  },
+  {
+   "post": "ig/cool_kryg/17922755550241759",
+   "h": [
+    "e2e3666725272707",
+    "f383c7676d6d6767",
+    "a3978c8c9c994d4f",
+    "a3b3538f8f9b9b4f",
+    "b1b5838bcb4d4d47",
+    "b3b7b787c7672767",
+    "a3a3a3a383876727",
+    "a3b7a1a3838f2f6f",
+    "b5b5a1a3d30f0f07",
+    "f5b5d5f161631313",
+    "b5b5b5a5c1633373",
+    "a3a7a38f8fc767a7",
+    "b5b5a98d8b896fa7",
+    "d0d088878dcd6767",
+    "b18da5898797cfc7",
+    "b1b5b195858347c7",
+    "dadada9ad3c07571",
+    "d8d8dbc945503959",
+    "dadadac240555959",
+    "d8c6c2c643432753",
+    "c8ccc4c643432363",
+    "e9eac8c263632323",
+    "e8e8cac84b693133",
+    "e8c8c9cbc860b0d8",
+    "dadadadac0e1b1e1",
+    "dadad2c8c9d1a3e3",
+    "dadad8d0d349694b",
+    "dadadad8c5434363",
+    "e9ed6d4d67263626",
+    "7474642633313129",
+    "6b4b9f1b3b3313c7",
+    "2c2d2d2da7a6bd3c",
+    "998cb1b91f2f2f39",
+    "dedcfedef6f3f3f2"
+   ],
+   "a": "s+8sL7Ta6axZkcLgKGtdgmKZkSK2tmxZXUumzEnRxTpoZVOxtGqyk8lcS8mkMLbOrQ62R1KsSBl7ca3WtoxbMy1L1pyLiTXnWr1KESeqlVbZaHqRbevSXErHtEqlMuagWo0l0lpaUyWsWiXmrGi2NMmWt6HaRDZJs6UU20gVm8mUkqQkbDFISzMd0lBJO6xGpXnyhJnRS7OkpbdMWvesltaprbBSZmuSZZmaay1tkc7DNVp5pdZrpWuQVE6FXakxWUerplZdlcpaiiyV1k0twlR0q7Q6WYxX0YrTc1Itpzss65dNjZZRWhRUKzQqa9OWrSKSG6xmsiqaJlnVpsulVUmN2OI2s+Rq"
   }
  ],
  "ready": {
-  "cid": "18096851294240383",
-  "post": "ig/cool_kryg/18121969754062844",
-  "caption": "Салам алейкум, денег нет",
-  "at": 1796823766.909178
+  "cid": "18096897032240383",
+  "post": "ig/cool_kryg/17922755550241759",
+  "caption": "POV: когда оказался не в том месте",
+  "at": 1796838127.896294
  }
 }

@@ -13,7 +13,8 @@
   "ig/gus_krug/17924822550452411",
   "ig/smeshnyavki.01/18144051298615974",
   "ig/kloperisos/18114484979076008",
-  "ig/smeshnyavki.01/18106411580648325"
+  "ig/smeshnyavki.01/18106411580648325",
+  "ig/kinodavalko/17916868350280187"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -29,7 +30,8 @@
   "e0e4e6ebcc86d6f2",
   "e0c0f2f975b2ccc8",
   "dc9eae270e163296",
-  "e6d9d036b4b4c4e8"
+  "e6d9d036b4b4c4e8",
+  "e4faaca7353c28a2"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -42,7 +44,8 @@
   "ig/smeshnyavki.01/17997162792062280",
   "ig/smeshnyavki.01/18134422046496558",
   "ig/gus_krug/17957808690339130",
-  "ig/smeshnyavki.01/18128819747315380"
+  "ig/smeshnyavki.01/18128819747315380",
+  "ig/kinodavalko/18385007158241103"
  ],
  "posted": [
   {
@@ -122,9 +125,15 @@
    "media_id": "17920198107494772",
    "link": "https://www.instagram.com/reel/Dgu7T2RRZgJ/",
    "time": "2026-12-09 16:40"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18106411580648325",
+   "media_id": "18180571309485342",
+   "link": "https://www.instagram.com/reel/DgvCGtNCmcU/",
+   "time": "2026-12-09 17:40"
   }
  ],
- "runs": 13,
+ "runs": 14,
  "token_checked": "2026-12-09",
  "frames": [
   {
@@ -739,12 +748,37 @@
     "9dfcb4e5c2c060e1"
    ],
    "a": "6bkSLBVXal7RsR2laupps54+6cEWpzVSwUgOTzN17YhUMzebaajqU5WMc6rNKRRT4pUZTqRT+mRXGqZr05Uyrk1AMist0kpF0IIvNRfWqMl7aMUXwpWsOlu0WyPlXzUvGnBqI5nEJlSv3tArmIR3Vp8syMmwLQ7ah8fLeTElDKB0m4veaWp0sfJsFk8NC+72EsgpUq03WcFTWNNXtDRbiyrSqStBCpT1uk4pS15WIojBMKUlTa1SWrOVpCxdw0rS3SNpNVbJlp4pR0o6tsw5IKQ1SclSyvnWsizU5S6SqyN5NwLr2u5NcbiEouxFIuV7tcRbyk5ZV3a9RmrrtrE="
+  },
+  {
+   "post": "ig/kinodavalko/17916868350280187",
+   "h": [
+    "f172666d37468c4e",
+    "7d566e63b7665cc8",
+    "fd564ee7b7647cc8",
+    "79564e67b3665c4c",
+    "79564eebb376e6c7",
+    "f95646e3a377f6a7",
+    "795e4ee7b7746464",
+    "fb544ee7a6fedc57",
+    "fb5c4e67a6a41c1e",
+    "fb5c66edec1d91c7",
+    "7358eded6c95c1c3",
+    "7378ede5ece5d1e1",
+    "77b86d65cce5a1e1",
+    "7778eded6c1581d3",
+    "735c4ce7e4e4f547",
+    "3d3ddbba3a9ee666",
+    "d7d9f9fbde4ccd4b",
+    "f1f3fb9971f1db46",
+    "b432720d1645ac2d"
+   ],
+   "a": "kZZJradUSmqUNFfLnKWNlCdVa22zi4xiJ7RTW86OkY8GYDiV5kpXainRRgq7tdnFpiJvF4YqdhFrU7OtvdpIbd7MmCk4Q5aU52pzLbG1mJhjVdjqzjuc1FLqYxW9pXjeKdsGO5VtnKRpa+bUY7WQ85pcJp2xiF9HTiow9clht56dUIqrJ5WclFM6GGuMHXfW"
   }
  ],
  "ready": {
-  "cid": "17955269844085116",
-  "post": "ig/smeshnyavki.01/18106411580648325",
-  "caption": "POV: вы с братом ждете маму из магазина",
-  "at": 1796834541.7913268
+  "cid": "17955283155085116",
+  "post": "ig/kinodavalko/17916868350280187",
+  "caption": "POV: ты едешь в машине с дедом",
+  "at": 1796838186.8426397
  }
 }
