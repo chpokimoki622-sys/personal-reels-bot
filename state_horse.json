@@ -26,7 +26,8 @@
   "ig/krugly.prikol/18342888682276843",
   "ig/nu.eto.mem/17875509843644865",
   "ig/smeshnyavki.01/18122796853779839",
-  "ig/smeshnyavki.01/17915406366487510"
+  "ig/smeshnyavki.01/17915406366487510",
+  "ig/smeshnyavki.01/18104986748391054"
  ],
  "hashes": [
   "ecde9a3b191a8644",
@@ -55,7 +56,8 @@
   "0f05473881410420",
   "e052c7c72696d6e4",
   "dccecc333d9086e0",
-  "f1d8e86c6c7cecf8"
+  "f1d8e86c6c7cecf8",
+  "b392eadd9cded8f8"
  ],
  "rejected": [
   "ig/bersokrug/17911290003598856",
@@ -220,10 +222,16 @@
    "media_id": "18160720924527275",
    "link": "https://www.instagram.com/reel/DgsWxkmzkBn/",
    "time": "2026-12-08 18:40"
+  },
+  {
+   "post": "ig/smeshnyavki.01/17915406366487510",
+   "media_id": "18121905805816383",
+   "link": "https://www.instagram.com/reel/DgsrD2EpFpB/",
+   "time": "2026-12-09 07:40"
   }
  ],
- "runs": 30,
- "token_checked": "2026-12-08",
+ "runs": 31,
+ "token_checked": "2026-12-09",
  "frames": [
   {
    "post": "ig/bersokrug/18441265372145367",
@@ -1158,12 +1166,43 @@
     "72f3f3332f7e792b"
    ],
    "a": "tjVRWsLPODRMMWjJtqatN9vdpM9JtppcVmeIrGyzp0J4EVOTnWcKdWyQt5q0DAG+zQkKN31K57RR1dRqmlGzNrVCSW2msNJaqc3ZsJNWZpls5U0yWN2jcjeSFiekZE2ZUmLpJSWPl9TziKWstGVbwm0bWZiQZ0uoslULGd3jTgFW17vurNiRbFLTb6kkM5vOU7iJdR1bYidSoqlcc9Rtq4pUqLmTpNYmKM0pT5J12no0xW0waGq21aUYWxGa4bcWbO1E3mkhSd23oKwWoU1bt0hPt1asqFR3WWm1UqbqWOWnS2m13NpCmideKE3bpW25qsjVNnWp5uiqZJSZ"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18104986748391054",
+   "h": [
+    "98da949e3e383c1e",
+    "336b9d9e1f9f9b05",
+    "3149cd2e1f9f991d",
+    "3960da949e98181c",
+    "7252f434242f2e0f",
+    "736343617626666e",
+    "c13c19d456726666",
+    "e5b8f69449496969",
+    "45d13ab6a7283293",
+    "e7e7e2e6b63c13b3",
+    "5c2cc8bcb4346763",
+    "5e6c696c6d67e3b3",
+    "2eede9cd8432498c",
+    "de1aea6d655189c9",
+    "3b2beee7d5c1e1a3",
+    "f1534ba999480c8c",
+    "f05a4cac9e9d4d0d",
+    "7013ccec9e9d8d0d",
+    "681196cc3e3d9d8c",
+    "e82d96da6e3d1d8c",
+    "5a4bcec66637179e",
+    "ec2e67e46ce5e7c7",
+    "c9d867c76d666666",
+    "c3a989d4d78f8d97",
+    "8d529d96b6ab2f0f"
+   ],
+   "a": "SqWRMjk5To0lTdKSrGCkfNmmJ018/dgY0mSmwiapI1QsrZBa2Da2kkhN5/VIiDa3yXCzmGVt2hanm1jlszyG6mzFZzLLnI3KtzRYzbeCmrUv08wKhnNahasqZe70s4UdWHm2zuQcWzvR5ksZlC6qgqTJU0vLtFUSs1MZI/aiJc3asiWF2Dpr85R1Sho9razcUlHZkm1xsspNNWrJSRs2j6ydViixZan54xZnh9hYinwl0HsllnLkxmw7n4q01lVJ"
   }
  ],
  "ready": {
-  "cid": "18096704012240383",
-  "post": "ig/smeshnyavki.01/17915406366487510",
-  "caption": "POV: ты насмотрелся туториалов по самообороне",
-  "at": 1796755345.5514112
+  "cid": "18096800750240383",
+  "post": "ig/smeshnyavki.01/18104986748391054",
+  "caption": "POV: встретил Галустяна в Китае",
+  "at": 1796802182.3630712
  }
 }

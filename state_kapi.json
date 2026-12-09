@@ -7,7 +7,8 @@
   "ig/smeshnyavki.01/17961395526330018",
   "ig/smeshnyavki.01/17895251952454076",
   "ig/bersokrug/18122087000047626",
-  "ig/bersokrug/18454477468130221"
+  "ig/bersokrug/18454477468130221",
+  "ig/smeshnyavki.01/18124074637764116"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -17,7 +18,8 @@
   "73b3910028988cfc",
   "d4800e2564e4c6f8",
   "f1e1b090f0a9c978",
-  "e0f6caf0c9858c60"
+  "e0f6caf0c9858c60",
+  "e4ca886565a18a98"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -25,7 +27,9 @@
   "ig/nu.eto.mem/18579925093078739",
   "ig/nu.eto.mem/18135071281688648",
   "ig/nu.eto.mem/17914203828307046",
-  "ig/smeshnyavki.01/18155308267544861"
+  "ig/smeshnyavki.01/18155308267544861",
+  "ig/kloperisos/18200433031402251",
+  "ig/smeshnyavki.01/17997162792062280"
  ],
  "posted": [
   {
@@ -69,9 +73,15 @@
    "media_id": "18460626859132794",
    "link": "https://www.instagram.com/reel/DgsyI9mKyD6/",
    "time": "2026-12-09 06:40"
+  },
+  {
+   "post": "ig/bersokrug/18454477468130221",
+   "media_id": "18093343061274218",
+   "link": "https://www.instagram.com/reel/Dgt9aD_PTjY/",
+   "time": "2026-12-09 07:41"
   }
  ],
- "runs": 7,
+ "runs": 8,
  "token_checked": "2026-12-09",
  "frames": [
   {
@@ -419,12 +429,52 @@
     "73ecccfca98c8713"
    ],
    "a": "Sa43Tau2VTtswkototLaJadULpOj7VR7qeSmvWvSnatUS3Nctmpak4mmpJ27o0tbNKXVaKcVbVJSrc2pF7RpSpOsLJdqYjON1HrDs5Zp6JkttdJCjq2aUpytM9RrS2h0vZhGQymoGlXEJDIb3SRCndkrV5O6aKvStHSUqlemqppPSZKsKY1oVeYuS0ItVdiMM21WZmrNnaJSUtauqSEhV56po8pUFSup1ZKtra1RVtKpbcw0KVsmrVI6hJVr4g=="
+  },
+  {
+   "post": "ig/smeshnyavki.01/18124074637764116",
+   "h": [
+    "5c9c8cb8381c3878",
+    "08088d053218cc46",
+    "080ca466f3f07270",
+    "0a0dcc6467e4623c",
+    "480c8cc5e5e76438",
+    "480c8cc5e3e06838",
+    "0c0d440687510c3c",
+    "0404461283c1d238",
+    "0404463283c55238",
+    "04044612c3d11838",
+    "0404268ac353b83c",
+    "04040682c7513a38",
+    "040d4612c7559638",
+    "0404461483c51638",
+    "040d441283c51638",
+    "040d44328be53638",
+    "040d44329349263a",
+    "040406124bc98c22",
+    "04041682cb49cc82",
+    "04041682cbc9cc62",
+    "8484c6c24bc94c72",
+    "c404c6e223c9cc52",
+    "4404c6e2a34dcc96",
+    "440486ca6b498c16",
+    "040486c2ca498c72",
+    "040486c2cac98c72",
+    "04041692cac98c66",
+    "04040682cac98ce6",
+    "04040692cac98c86",
+    "04040682cac9cca2",
+    "440486c2cac9cc72",
+    "450486c2e2c9c670",
+    "440604c8eae1c270",
+    "c4868cb8381cac78"
+   ],
+   "a": "jJCydTXUdmpRkpRUajFW0k+Z0Yq6ak1bKs2qsVRLlYrTM+Ss4johrWK1JPQnJqWFjaXdW1UqYltSWVWrl6raVFRSM7WX0lJ1lyasrZrVFEktIqVW0VZaOqt2Wl1Lqa5WH62vKKu1rnRVkZRJs6qTomVVaR3KQs7K1BkROalcKTU6qxrrNKnTVlFWtlLVVq21p21saSytWspaWuKxSZOULLHWRQnFS6uqtSZMmVWbZ2UqtSu0o2Qs6baqtZRQNjRTC8k6a5CWdtTtbKedpGVuklLd8VJHqq8pi6UZaVtqTJKq1IRUtrQUrSMF1FSt1murYqrlbcmg6aRmpBIJkdpUFUm1Kam9XBi0"
   }
  ],
  "ready": {
-  "cid": "17955153000085116",
-  "post": "ig/bersokrug/18454477468130221",
-  "caption": "Когда проверяешь стиралку после стирки",
-  "at": 1796798519.2796412
+  "cid": "17955160935085116",
+  "post": "ig/smeshnyavki.01/18124074637764116",
+  "caption": "Когда сам готовишь себе перекус",
+  "at": 1796802291.2840934
  }
 }
