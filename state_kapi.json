@@ -12,7 +12,8 @@
   "ig/bersokrug/18024715994731680",
   "ig/gus_krug/17924822550452411",
   "ig/smeshnyavki.01/18144051298615974",
-  "ig/kloperisos/18114484979076008"
+  "ig/kloperisos/18114484979076008",
+  "ig/smeshnyavki.01/18106411580648325"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -27,7 +28,8 @@
   "81e8ea07a4f01580",
   "e0e4e6ebcc86d6f2",
   "e0c0f2f975b2ccc8",
-  "dc9eae270e163296"
+  "dc9eae270e163296",
+  "e6d9d036b4b4c4e8"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -39,7 +41,8 @@
   "ig/kloperisos/18200433031402251",
   "ig/smeshnyavki.01/17997162792062280",
   "ig/smeshnyavki.01/18134422046496558",
-  "ig/gus_krug/17957808690339130"
+  "ig/gus_krug/17957808690339130",
+  "ig/smeshnyavki.01/18128819747315380"
  ],
  "posted": [
   {
@@ -113,9 +116,15 @@
    "media_id": "18126681091906338",
    "link": "https://www.instagram.com/reel/Dgut1iOo6TG/",
    "time": "2026-12-09 15:40"
+  },
+  {
+   "post": "ig/kloperisos/18114484979076008",
+   "media_id": "17920198107494772",
+   "link": "https://www.instagram.com/reel/Dgu7T2RRZgJ/",
+   "time": "2026-12-09 16:40"
   }
  ],
- "runs": 12,
+ "runs": 13,
  "token_checked": "2026-12-09",
  "frames": [
   {
@@ -692,12 +701,50 @@
     "d5f001a0013d1818"
    ],
    "a": "LHWTnKQqUV2qMkmc0ijrdGZnGcu2NGXQMW+OUtKRrE4bs1VpidI2LE5XsbdMh7NaTSWzykwVbLGbvVJKp61JabaSqi0US+rclTlLk1GMC2fYKaoqtVJJlWZI1LJNTSU1kMrOA8usjFoVVSmzYUIWc6v8NAbW0knZsqZWa0tSy7M1GcrMWTWniljPliCtiCTt21JLs5VojqZSTa1faiTVeUmWioPKZGtYrSs0hjp31UQnuca0OUmYvcMmJKWVU+aWOU1eqXlrSjI2bcq2xdWz2p20aivG0htFakYkSze2SvStWbOMpq5XDJYZazO2pqRNiThZRluH5tJZYSVNks5MfSEjbLmrkbT6CUlQRsqphqatVRqRc3sI61Kkthrp1dtU1bIvTZHabDROSTMmrNvSbPOwSwdJi7Z0U1hJB65zct2WIElZrM6W0Fm4tvJZTRYxaSynyjQ2jVPmjJZjVbBIUbKBFV6KJTlaayXUmxO2qXWoI3KMCWucq+eUmfFyklzT4oyNMXMOk9k="
+  },
+  {
+   "post": "ig/smeshnyavki.01/18106411580648325",
+   "h": [
+    "8bd87464303c1cbc",
+    "885064656466648c",
+    "ca983627323232d2",
+    "96c83026223232c6",
+    "94883a32323333c2",
+    "c8b8362732325296",
+    "d6883836323232c6",
+    "5be4dc3333933923",
+    "93c8b83233323342",
+    "5b85ac3a33333313",
+    "8a749c19999919a3",
+    "93c8383233323352",
+    "b62a787263626373",
+    "cad49c3931993821",
+    "a56b6e9c1998988c",
+    "8ada9c1818999938",
+    "8b58dc1919989929",
+    "8a3e9c3818585958",
+    "895a9c1939292968",
+    "c9b29d18385a5858",
+    "8dcadc9c181a2d2d",
+    "8db3b81919294948",
+    "9993b42c3150496d",
+    "4da2b43c39505159",
+    "b511dc991918b9b9",
+    "993949d919193939",
+    "3553d99939305959",
+    "585cc89c18185959",
+    "b1d5980c397151d9",
+    "61b93a393131b1b1",
+    "edb59998f8e1f161",
+    "9dfcb4e5c2c060e1"
+   ],
+   "a": "6bkSLBVXal7RsR2laupps54+6cEWpzVSwUgOTzN17YhUMzebaajqU5WMc6rNKRRT4pUZTqRT+mRXGqZr05Uyrk1AMist0kpF0IIvNRfWqMl7aMUXwpWsOlu0WyPlXzUvGnBqI5nEJlSv3tArmIR3Vp8syMmwLQ7ah8fLeTElDKB0m4veaWp0sfJsFk8NC+72EsgpUq03WcFTWNNXtDRbiyrSqStBCpT1uk4pS15WIojBMKUlTa1SWrOVpCxdw0rS3SNpNVbJlp4pR0o6tsw5IKQ1SclSyvnWsizU5S6SqyN5NwLr2u5NcbiEouxFIuV7tcRbyk5ZV3a9RmrrtrE="
   }
  ],
  "ready": {
-  "cid": "17955256872085116",
-  "post": "ig/kloperisos/18114484979076008",
-  "caption": "POV: заказал кепку на маркетплейсе",
-  "at": 1796830977.9502454
+  "cid": "17955269844085116",
+  "post": "ig/smeshnyavki.01/18106411580648325",
+  "caption": "POV: вы с братом ждете маму из магазина",
+  "at": 1796834541.7913268
  }
 }
