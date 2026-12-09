@@ -36,7 +36,8 @@
   "ig/smeshnyavki.01/18144064579628048",
   "ig/bersokrug/17916071253657214",
   "ig/kloperisos/18083903114436084",
-  "ig/gus_krug/18116037016875393"
+  "ig/gus_krug/18116037016875393",
+  "ig/smeshnyavki.01/18104791055387217"
  ],
  "hashes": [
   "e8ccb110d2c0f2f8",
@@ -75,7 +76,8 @@
   "f8bcceb9b9b8e0e0",
   "f0cca26766a5c0e0",
   "395e3f99d9696927",
-  "f0cc8494849999d3"
+  "f0cc8494849999d3",
+  "f4f0e26393b9b8f0"
  ],
  "rejected": [
   "ig/cool_kryg/18124284145985618",
@@ -297,9 +299,15 @@
    "media_id": "18103385810542673",
    "link": "https://www.instagram.com/reel/DguSLSRhl1i/",
    "time": "2026-12-09 15:40"
+  },
+  {
+   "post": "ig/gus_krug/18116037016875393",
+   "media_id": "18027072719941789",
+   "link": "https://www.instagram.com/reel/Dgu7L7oxvCB/",
+   "time": "2026-12-09 18:40"
   }
  ],
- "runs": 45,
+ "runs": 46,
  "token_checked": "2026-12-09",
  "ig_cache": {
   "kloperisos": {
@@ -19992,12 +20000,50 @@
     "fc4c9c96b692961c"
    ],
    "a": "UmXfcaxMW/qTlKRmSRslLdr8ppO1TFMqROOZl0y5W02yMk3tphrTwlktTLG1SrNDrbJGqlq3bK+2SliVs4BmbblrhrpJr1NQrC62RdvSSacpaaWkltnVrmpTplx4HrNho9NcmG1WsqhTUa1BWqpNN6E6tiRWiSttSZOl42y7WrOxDbbGthKoCvNht1JYvm0pttFepVSOKU9586kIVi2m1FaOGbWti+khlNxinKhhNO+tGFNCJj1SnolAJOUpKy9arLraJVq5Sfq0lklxE1Om6FrWKjnJptRaLC2z0MnWSmkl6ZUda6uXwCyexmFRYxNNtKpiVMtyUj0y31uprdBQZZtalovtcC1KsqRLWQ=="
+  },
+  {
+   "post": "ig/smeshnyavki.01/18104791055387217",
+   "h": [
+    "509e8e3c381c2c38",
+    "3c3cbcbcb81c9c98",
+    "fae9e9e191386861",
+    "8fcd9d8f1f1e8d96",
+    "de9e9a923a3a3b1d",
+    "d8ffefc5554d9f0d",
+    "7f77626a624f8e87",
+    "5f77e36b674f8fc7",
+    "7c7ff7626b67cf87",
+    "7c7e6d65564e8f8f",
+    "3c7e7e4d15968f8f",
+    "3e7f6d05168e8e8e",
+    "3f3f2c060a4bcf07",
+    "0e8e9e8ececcdf9f",
+    "e1706040605078f2",
+    "016164c60682a2d3",
+    "1252733323219891",
+    "0d4d6d6627033132",
+    "1e3e1a4a4a4e4e07",
+    "1c1b0b2b0f0f0707",
+    "782eaeae3e3c3dfe",
+    "a367939bb6cbeccf",
+    "3e9ede1e9c197ee2",
+    "e0b030f0f4e8ecf4",
+    "25060a2707033166",
+    "35064a4b4e076341",
+    "3f264a4b4f0747e3",
+    "ff7325a5a7c7e3c1",
+    "7d7dfcfba6ef4d9c",
+    "f2fafbf9f3ccb2e2",
+    "3c8e930a04000000",
+    "09a8b43e16080201"
+   ],
+   "a": "pX1KYjY9KbPWlruV0048o0UlOY6C3Eg8Zau2wkpc6tk78xVnpWzCnlWYOlUrLmax07LV2qktOqVJKsLENt08NWVarZhJU1YmpUxqCF2ZmrOFTzEHyq5XZadwCZUyWdWmJbWeimJmsW1aD2XbeqTrGJSG1nFrl1ZjrU0+o9m0UpmGk41iMozpOTVS6fPOpRVP5rjSOUlXSqYjdZdZmixtZGqGbVGSOienHYdzqmUUjVg4q+LUtaLKOZVhapN1jhVW6fDgqaJGX6GuSo7VWE5jlIUiUF45rW7k1V7iapKtpHlYRWvmvZ1S2XEmztJTEoStvYQk1s1pspGdaQ=="
   }
  ],
  "ready": {
-  "cid": "17953439472071806",
-  "post": "ig/gus_krug/18116037016875393",
-  "caption": "Когда товар не выдают",
-  "at": 1796830913.3348305
+  "cid": "17953466058071806",
+  "post": "ig/smeshnyavki.01/18104791055387217",
+  "caption": "POV: спросил мнение бати",
+  "at": 1796841731.1047487
  }
 }

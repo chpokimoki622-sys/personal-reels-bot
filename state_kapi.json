@@ -14,7 +14,8 @@
   "ig/smeshnyavki.01/18144051298615974",
   "ig/kloperisos/18114484979076008",
   "ig/smeshnyavki.01/18106411580648325",
-  "ig/kinodavalko/17916868350280187"
+  "ig/kinodavalko/17916868350280187",
+  "ig/smeshnyavki.01/17934161886165156"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -31,7 +32,8 @@
   "e0c0f2f975b2ccc8",
   "dc9eae270e163296",
   "e6d9d036b4b4c4e8",
-  "e4faaca7353c28a2"
+  "e4faaca7353c28a2",
+  "e3caccc4d48e82e0"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -131,9 +133,15 @@
    "media_id": "18180571309485342",
    "link": "https://www.instagram.com/reel/DgvCGtNCmcU/",
    "time": "2026-12-09 17:40"
+  },
+  {
+   "post": "ig/kinodavalko/17916868350280187",
+   "media_id": "17867722878694726",
+   "link": "https://www.instagram.com/reel/DgvJDymN2j6/",
+   "time": "2026-12-09 18:41"
   }
  ],
- "runs": 14,
+ "runs": 15,
  "token_checked": "2026-12-09",
  "frames": [
   {
@@ -773,12 +781,41 @@
     "b432720d1645ac2d"
    ],
    "a": "kZZJradUSmqUNFfLnKWNlCdVa22zi4xiJ7RTW86OkY8GYDiV5kpXainRRgq7tdnFpiJvF4YqdhFrU7OtvdpIbd7MmCk4Q5aU52pzLbG1mJhjVdjqzjuc1FLqYxW9pXjeKdsGO5VtnKRpa+bUY7WQ85pcJp2xiF9HTiow9clht56dUIqrJ5WclFM6GGuMHXfW"
+  },
+  {
+   "post": "ig/smeshnyavki.01/17934161886165156",
+   "h": [
+    "43679a0c1a3c1e0f",
+    "662f991b494e1f03",
+    "130d94349dc90b43",
+    "72ebd04523074746",
+    "2d6cfcde1b1a6305",
+    "0edcf1f115154343",
+    "8da438e825240786",
+    "1b68a998c14b6416",
+    "14b4b890e6604307",
+    "061a72e6e4714b06",
+    "430525a2a6253133",
+    "80021b3564c5c1c6",
+    "0812903130901a67",
+    "8000c69d9dc9882b",
+    "a0004e9d99e02039",
+    "a8008cb93c8c0e0c",
+    "80021b357034b31a",
+    "0105366ad8302171",
+    "410525aaa24b42c9",
+    "010565eab323066d",
+    "01166aebd3828606",
+    "023273774fc1b21e",
+    "0b1937993933361e"
+   ],
+   "a": "xSZ6a83Kt23qnd1SLnOVVaqKVbeeenINxbaK3E2xriwWzjlJcgaVmcs0a2qqjyRt0+rokIyRWGy1dUpNtTKmrVISkdpmTaUuWZmOolhrivZl0UKItZJwyZq1Z0tNKinWYq6VMXKFnXMm7JkT05FsOrVIMqnNl2LMlTJnMRj315BuT5VyKo3SqmZSys2VMmrN8y5czZ1WKjN0TY2yUkrVNW7tmpajqkRKOXNmBeUsUtKLMmIVWsU="
   }
  ],
  "ready": {
-  "cid": "17955283155085116",
-  "post": "ig/kinodavalko/17916868350280187",
-  "caption": "POV: ты едешь в машине с дедом",
-  "at": 1796838186.8426397
+  "cid": "17955292386085116",
+  "post": "ig/smeshnyavki.01/17934161886165156",
+  "caption": "POV: ты лучше всех на танцах",
+  "at": 1796841784.3487926
  }
 }
