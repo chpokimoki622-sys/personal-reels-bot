@@ -15,7 +15,8 @@
   "ig/kloperisos/18114484979076008",
   "ig/smeshnyavki.01/18106411580648325",
   "ig/kinodavalko/17916868350280187",
-  "ig/smeshnyavki.01/17934161886165156"
+  "ig/smeshnyavki.01/17934161886165156",
+  "ig/smeshnyavki.01/18419795239087987"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -33,7 +34,8 @@
   "dc9eae270e163296",
   "e6d9d036b4b4c4e8",
   "e4faaca7353c28a2",
-  "e3caccc4d48e82e0"
+  "e3caccc4d48e82e0",
+  "c7c687e3fbcfdedc"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -139,9 +141,15 @@
    "media_id": "17867722878694726",
    "link": "https://www.instagram.com/reel/DgvJDymN2j6/",
    "time": "2026-12-09 18:41"
+  },
+  {
+   "post": "ig/smeshnyavki.01/17934161886165156",
+   "media_id": "18487133221113940",
+   "link": "https://www.instagram.com/reel/DgvP7IMgo_V/",
+   "time": "2026-12-09 19:40"
   }
  ],
- "runs": 15,
+ "runs": 16,
  "token_checked": "2026-12-09",
  "frames": [
   {
@@ -810,12 +818,37 @@
     "0b1937993933361e"
    ],
    "a": "xSZ6a83Kt23qnd1SLnOVVaqKVbeeenINxbaK3E2xriwWzjlJcgaVmcs0a2qqjyRt0+rokIyRWGy1dUpNtTKmrVISkdpmTaUuWZmOolhrivZl0UKItZJwyZq1Z0tNKinWYq6VMXKFnXMm7JkT05FsOrVIMqnNl2LMlTJnMRj315BuT5VyKo3SqmZSys2VMmrN8y5czZ1WKjN0TY2yUkrVNW7tmpajqkRKOXNmBeUsUtKLMmIVWsU="
+  },
+  {
+   "post": "ig/smeshnyavki.01/18419795239087987",
+   "h": [
+    "a7a386e6c69c981c",
+    "072786e9f9dd9697",
+    "03078ee359d99293",
+    "43038be663f3c606",
+    "4303938e6373c606",
+    "530787a6e3f1d816",
+    "87071286c7872c0c",
+    "870f27a6e7d7c54d",
+    "390b195dd5f9e104",
+    "3b1b595dd2f2e809",
+    "391b191d9f97b797",
+    "3113531dc3f3cbcf",
+    "331f595dd2b8f0a1",
+    "371b1917b3f8e000",
+    "7b77733335a58e16",
+    "1951d5f9e7733636",
+    "31311b59514de4e1",
+    "1d19390b080ecaf0",
+    "1c8c8c0e8ec74747"
+   ],
+   "a": "Yiud0rVdIqtbauxS1YVWTSm11pqjRbd2Vlppp6FwRmpGXayV295UCr2VdmOmmoS2i/J2qzFtjsRTKimprBSVa1q5rEpa5mPLrTWU1OatKYtTtugWaWkEySRT06ZTazM7Tuq0xVspgVZO2jUjUkEm3rm0FelMm8im0dJWVm8taUuqta2tcmvXVtSla9qNQvqmBKtSmQ=="
   }
  ],
  "ready": {
-  "cid": "17955292386085116",
-  "post": "ig/smeshnyavki.01/17934161886165156",
-  "caption": "POV: ты лучше всех на танцах",
-  "at": 1796841784.3487926
+  "cid": "17955301728085116",
+  "post": "ig/smeshnyavki.01/18419795239087987",
+  "caption": "POV: ты на тусе в три часа ночи",
+  "at": 1796845341.2021112
  }
 }
