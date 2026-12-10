@@ -22,7 +22,8 @@
   "ig/bersokrug/18134056954698059",
   "ig/bersokrug/18122712205993703",
   "ig/funasta02/18680752024016259",
-  "ig/vikushii66/18083576849724462"
+  "ig/vikushii66/18083576849724462",
+  "ig/goosegooseduck331/18003507953824420"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -47,7 +48,8 @@
   "f0f0d1494962e260",
   "e8b2b97b2be2f870",
   "06217cfdcdcd4de6",
-  "e0e1c0c8989190dc"
+  "e0e1c0c8989190dc",
+  "726cdeb634392908"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -198,9 +200,15 @@
    "media_id": "18114496145227220",
    "link": "https://www.instagram.com/reel/DgxEg6gg-FO/",
    "time": "2026-12-10 11:42"
+  },
+  {
+   "post": "ig/vikushii66/18083576849724462",
+   "media_id": "18218604079367895",
+   "link": "https://www.instagram.com/reel/DgxEsbtx2KC/",
+   "time": "2026-12-10 13:41"
   }
  ],
- "runs": 20,
+ "runs": 21,
  "token_checked": "2026-12-10",
  "frames": [
   {
@@ -1098,12 +1106,46 @@
     "7238b8f0707870c7"
    ],
    "a": "NLbaKqRO2+5O1a2gIosVNjp2U01tTKq21alsN5Mhd1Zj1ZasmOrUsiduc5O4iUCddVGvYjlxTrpi6kK0tSRrWSmZlJIkZcts8csndc6WbjTJ6zaWVm37SLhyF6fF1WYuLZpjTtZKrZkrtd6q1YwrddzqsYwjVdSqqYUjVZqa5aSw7Mlq15QmUVRjreyM+HSX0mPpG5OFLBMLS0VJaaKIFFZVoavKJDXbsqwtWdKqqszU0Cd2FZHMpjJa16jrlbJ1rZJKK812lLXSqg=="
+  },
+  {
+   "post": "ig/goosegooseduck331/18003507953824420",
+   "h": [
+    "99fb7bdbfae8e9e0",
+    "e97e3fe7ce5859d8",
+    "73dbcfad393e3636",
+    "b73d1e7b737c6c6c",
+    "9ff672dc8cf333b0",
+    "f676b6f4f0d3f3f1",
+    "f6feec3831273630",
+    "7f6f7f3f9c989191",
+    "ecefcfcfcfc7a3b3",
+    "9dbdbd3d1f0cccc8",
+    "b9bdbdbf1f1f8cc8",
+    "59da989d9f0fcccd",
+    "595a9e979f0f4c4d",
+    "5d9a9c9f1f8fcdc9",
+    "73b9bdbd3e1f998a",
+    "7b59b99d9f1f99c9",
+    "7359b9bd3e1f9b8b",
+    "de1f9f9f1e6c6477",
+    "bc3c3e3d3c3c6e66",
+    "d8ecbc7c7c7d7e7a",
+    "ec733c78e96f6e6a",
+    "7ebef363e7bdfcd4",
+    "7e6fbf71e3cf6c3c",
+    "f4b7a93d37cdcce4",
+    "b4bb9539379dcce4",
+    "1e3e3f3f7dfbf179",
+    "c4f63e9ffdfb561c",
+    "b57ecebdbd9f771d"
+   ],
+   "a": "tiRyecluW1O0mrahS2TUnKR1WSaWUqyZVnFJQ1cpspRpn1F8rmq8ZHP1tZqWdqu2VFoBhbJiZkGMpFa6aay1NdnKasod5cW0NVnKRnNqvVn7jJ1hjD17ytQWxtY8bXFrc1KNrMZqeZXiGGtllJQ8lSvhMS5nEoW8Tnup5hgt514xJZzp2o7YFLSSqaVCbLyaP0VSnquZdGOrpdUN0vKL7STOFFPTsytA2ZDEjKxUWiptNUMzKfoyU5Sl2qqEajFVapeR8GmNtphqSCQr2hS1gpvfbCxbN7W2s8o="
   }
  ],
  "ready": {
-  "cid": "17955446379085116",
-  "post": "ig/vikushii66/18083576849724462",
-  "caption": "Когда разбудил батю",
-  "at": 1796903007.2872052
+  "cid": "17955474009085116",
+  "post": "ig/goosegooseduck331/18003507953824420",
+  "caption": "POV: зашел не в ту дверь",
+  "at": 1796910191.7754023
  }
 }
