@@ -27,7 +27,8 @@
   "ig/black_stasik/17876336148643069",
   "ig/black_stasik/18086178671566723",
   "ig/vikushii66/18445372888178947",
-  "ig/vikushii66/18086090300341893"
+  "ig/vikushii66/18086090300341893",
+  "ig/vikushii66/18128628988931174"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -57,7 +58,8 @@
   "0627316521c3cad9",
   "8e13135a1b4d2307",
   "71716cec696161f0",
-  "f0faf2f93810e096"
+  "f0faf2f93810e096",
+  "e6f6a6a7e7e3b3a6"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -92,7 +94,11 @@
   "ig/funasta02/17958001041344233",
   "ig/funasta02/18181055884478012",
   "ig/vikushii66/18430696831156473",
-  "ig/vikushii66/18106834781544530"
+  "ig/vikushii66/18106834781544530",
+  "ig/vikushii66/18179318545399578",
+  "ig/vikushii66/18025883618726304",
+  "ig/vikushii66/17924674950244931",
+  "ig/vikushii66/17992777062115813"
  ],
  "posted": [
   {
@@ -238,9 +244,15 @@
    "media_id": "18166628809498419",
    "link": "https://www.instagram.com/reel/Dgxm5MIBcfp/",
    "time": "2026-12-10 17:40"
+  },
+  {
+   "post": "ig/vikushii66/18086090300341893",
+   "media_id": "18100647362659132",
+   "link": "https://www.instagram.com/reel/Dgxtx5LRUK_/",
+   "time": "2026-12-10 18:40"
   }
  ],
- "runs": 24,
+ "runs": 25,
  "token_checked": "2026-12-10",
  "frames": [
   {
@@ -1312,12 +1324,62 @@
     "dcefc74bd3d7d8c9"
    ],
    "a": "EjpWrelilZ5I5y01S52u20tSqY0eSdEmS7Pll6tVlE6mqk6ls11VKSvTMj7P5KmhlTqgHk5h3bRrw7MqqXRWalgqtjTVV1qKpSoqVcWmKh2VwFiyLm2WsaVqUtqqy5OlSXGurmUXqKrGhlWJrGVaxdG6tbBvlZxKa5wlbdtCxrnkXtOSaW1yGd1FtpLlrBoXcglsTJGyjhKZzGWLrGVFO5pUoaRNq+RZusbNW+G0ErtZTs5aIyVzpppWtSuasuWZWJM="
+  },
+  {
+   "post": "ig/vikushii66/18128628988931174",
+   "h": [
+    "b3a3676b6344d931",
+    "30a0606060c0d030",
+    "2327636b67ccd931",
+    "b327676b67ccd931",
+    "a36767e3e0c97131",
+    "2367676b6949c131",
+    "101098f2c0848466",
+    "5c1c587830304408",
+    "4fa23331a9a02028",
+    "79195dcdd1d15536",
+    "becfcfcb4ba2a2a1",
+    "3a1f1c0e050c0e06",
+    "0626261a3a4e6b7b",
+    "a3134b2a1e1e1e67",
+    "1931311305547686",
+    "1d1e1e0e0c0c0c0a",
+    "0e07161f1e1c1449",
+    "4e07838181098101",
+    "80040400c3832232",
+    "949098c0000d8dcd",
+    "01211484989d7dff",
+    "cff3bfc7e0ce03d6",
+    "fb7bffff7eb7ae2d",
+    "040d0c8c88999999",
+    "8c8e8e8f17373727",
+    "3ed7f37b01e1f2f4",
+    "fb793300f0727e1a",
+    "fe3fde72620860f2",
+    "ff3fdffb7a0c60f0",
+    "7d7425041c3f1f5f",
+    "0fc17c7eb69e96f6",
+    "03e07e0eceee9e4e",
+    "fe0f0787c3e76767",
+    "0c687cb8b87878cc",
+    "607f3d3737373753",
+    "626f343337273321",
+    "c87f303626262763",
+    "7c7f484f4f4f2b2b",
+    "787fc2c6c6c627ce",
+    "c2fecacdcfcb4386",
+    "c27ecacec6ce4e82",
+    "c2fedacecece4ea2",
+    "c6fecacec6ce4e82",
+    "3c3ee8cec6cece92"
+   ],
+   "a": "tlVda2tTtJ2UCDb0iaOXRIZbVaYOc6mVOlnXsmytsSym2lJSWyUvRdStKtHLq62OBNVraJyyWcS0IcvKOxNc5aGqG0du8sycVQtj1l1ZiC+ns1uvsExuWk23HRGyRFiYFbfaqqxtVeZlXaqwcW1r5c6exiqxpRuT3G6HLVnWrrCxy5AObelsn5dhEm8lWdqmKZFraj6M0lqlIU3SWA+Tda6OWFXJSbWyGs/1GGtll9M15Cld0J4nxsM50jxsx5VsstpN6VZHWzaplGlstHDmpi5p2XSak7U+yslKRyQ6RXkomnLF3ReuprNYS4lkZ7oDtLTN1toaeS0r65BUZkrqprH5mUm2tm9nW72lSClCrXq2ZFuDjI2UdVroqcpS1ma6WVq6pbRiSh3OWqW5WiN4YZeOqlXFsjFfzKiqlB3rUUiuLeSaWVUizUiqpTRiShVxSpa0UtGNoynNcQ=="
   }
  ],
  "ready": {
-  "cid": "17955524205085116",
-  "post": "ig/vikushii66/18086090300341893",
-  "caption": "POV: бежишь за машиной быстрее её самой",
-  "at": 1796924547.702513
+  "cid": "17955535614085116",
+  "post": "ig/vikushii66/18128628988931174",
+  "caption": "Когда думал, что успеешь на электричку",
+  "at": 1796928148.14357
  }
 }
