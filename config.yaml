@@ -27,6 +27,10 @@ ig_accounts:           # Instagram-аккаунты с мемами в круж�
   - candacekekoci48
   - krugok234
   - nu.eto.mem
+  - funasta02
+  - vikushii66
+  - goosegooseduck331
+  - black_stasik
 ig_check_banner: []    # в Playerok.Клипах перезалив роликов других участников не запрещён
 min_views: 30000       # перезаливать ролики от 30 тыс. просмотров
 channels: []           # Telegram-каналы выключены
