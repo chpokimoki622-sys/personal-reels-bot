@@ -28,7 +28,8 @@
   "ig/black_stasik/18086178671566723",
   "ig/vikushii66/18445372888178947",
   "ig/vikushii66/18086090300341893",
-  "ig/vikushii66/18128628988931174"
+  "ig/vikushii66/18128628988931174",
+  "ig/vikushii66/18108544010022343"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -59,7 +60,8 @@
   "8e13135a1b4d2307",
   "71716cec696161f0",
   "f0faf2f93810e096",
-  "e6f6a6a7e7e3b3a6"
+  "e6f6a6a7e7e3b3a6",
+  "f8d9e4560c0c9c9c"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -98,7 +100,8 @@
   "ig/vikushii66/18179318545399578",
   "ig/vikushii66/18025883618726304",
   "ig/vikushii66/17924674950244931",
-  "ig/vikushii66/17992777062115813"
+  "ig/vikushii66/17992777062115813",
+  "ig/vikushii66/18656463001054722"
  ],
  "posted": [
   {
@@ -250,9 +253,15 @@
    "media_id": "18100647362659132",
    "link": "https://www.instagram.com/reel/Dgxtx5LRUK_/",
    "time": "2026-12-10 18:40"
+  },
+  {
+   "post": "ig/vikushii66/18128628988931174",
+   "media_id": "18475522141184502",
+   "link": "https://www.instagram.com/reel/Dgx0pWdzXS2/",
+   "time": "2026-12-10 19:40"
   }
  ],
- "runs": 25,
+ "runs": 26,
  "token_checked": "2026-12-10",
  "frames": [
   {
@@ -1374,12 +1383,42 @@
     "3c3ee8cec6cece92"
    ],
    "a": "tlVda2tTtJ2UCDb0iaOXRIZbVaYOc6mVOlnXsmytsSym2lJSWyUvRdStKtHLq62OBNVraJyyWcS0IcvKOxNc5aGqG0du8sycVQtj1l1ZiC+ns1uvsExuWk23HRGyRFiYFbfaqqxtVeZlXaqwcW1r5c6exiqxpRuT3G6HLVnWrrCxy5AObelsn5dhEm8lWdqmKZFraj6M0lqlIU3SWA+Tda6OWFXJSbWyGs/1GGtll9M15Cld0J4nxsM50jxsx5VsstpN6VZHWzaplGlstHDmpi5p2XSak7U+yslKRyQ6RXkomnLF3ReuprNYS4lkZ7oDtLTN1toaeS0r65BUZkrqprH5mUm2tm9nW72lSClCrXq2ZFuDjI2UdVroqcpS1ma6WVq6pbRiSh3OWqW5WiN4YZeOqlXFsjFfzKiqlB3rUUiuLeSaWVUizUiqpTRiShVxSpa0UtGNoynNcQ=="
+  },
+  {
+   "post": "ig/vikushii66/18108544010022343",
+   "h": [
+    "a2ae2387ae8ecc3e",
+    "b8a621174e8e8d1c",
+    "67e6d4130f4e8b1c",
+    "09c6d2170f4e8b9c",
+    "ececd6161e4e8e9c",
+    "6ce4d0901a6e8e1c",
+    "a6e6f38b2b2f474c",
+    "b6f6eb8b333b474e",
+    "b6f6eb8b0333474c",
+    "bef6f38b8323474c",
+    "9c91d39a8f6ecf4d",
+    "9cd3f29aa76fcf5c",
+    "b3e1f88be7674f5c",
+    "9ce3f39ae7674f4c",
+    "b2e3f18be7674f4c",
+    "dcc3f39ac6674f4d",
+    "a5e5f4ab8367474d",
+    "cccc69e8c3676745",
+    "a4e4f66b49437767",
+    "130dccee4d433327",
+    "9e9e3c7964653323",
+    "99d9f9f271652333",
+    "87e6e6c605454737",
+    "86cecc98190b4f1f"
+   ],
+   "a": "apOVq+pVVDQ1VDRWpahJ0RqltVrqlhVpWpO1ekqWlWuqpFVdxcyprGheSadVaarO1RHKlvVpSnV1mop2JompqiurSzJLhrt7UqWqW02kqqpRhbKoUVWqito6XptQHJRimNKUTG6V9TacVOdUlFSSLseFXLelapI1dVNleTWbZiKbje5WnUaLlGqrXVSiKqmbUead2WVJqlVWpWtWkTa6ts6oMVbVd6qNSnKzh2uqpSlrqSulylStTlJV"
   }
  ],
  "ready": {
-  "cid": "17955535614085116",
-  "post": "ig/vikushii66/18128628988931174",
-  "caption": "Когда думал, что успеешь на электричку",
-  "at": 1796928148.14357
+  "cid": "17955545910085116",
+  "post": "ig/vikushii66/18108544010022343",
+  "caption": "Когда решил разбить копилку ради мечты",
+  "at": 1796931735.6669443
  }
 }
