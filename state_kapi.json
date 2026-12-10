@@ -17,7 +17,8 @@
   "ig/kinodavalko/17916868350280187",
   "ig/smeshnyavki.01/17934161886165156",
   "ig/smeshnyavki.01/18419795239087987",
-  "ig/kloperisos/17914714128666207"
+  "ig/kloperisos/17914714128666207",
+  "ig/bersokrug/18149666473598332"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -37,7 +38,8 @@
   "e4faaca7353c28a2",
   "e3caccc4d48e82e0",
   "c7c687e3fbcfdedc",
-  "899db31767e76307"
+  "899db31767e76307",
+  "f0ec3c3d5d5d9900"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -155,9 +157,15 @@
    "media_id": "18184362436446835",
    "link": "https://www.instagram.com/reel/DgvWtBKz8mn/",
    "time": "2026-12-10 06:41"
+  },
+  {
+   "post": "ig/kloperisos/17914714128666207",
+   "media_id": "17917385889475912",
+   "link": "https://www.instagram.com/reel/DgwiRVaBoyV/",
+   "time": "2026-12-10 07:41"
   }
  ],
- "runs": 17,
+ "runs": 18,
  "token_checked": "2026-12-10",
  "frames": [
   {
@@ -876,12 +884,57 @@
     "1158ecbc988a5938"
    ],
    "a": "NRdMDPJyqupR01U8mmQVlWo1qilRRbatXzHcrhsqpZpWTqRxS0LDpdqNhZ1ZljKzpWiKyeo0dVuzK2hltKrOVDHbpI3PjEbiR00Yq3PSzI3nZLFYo+MevJw2F6tzS66UWI8QG67ti1fNwvSoWg1R5q8YFWvqFMCNJe+SYWu22k0VU7pQioo/akXlMq+SWTn6y0A="
+  },
+  {
+   "post": "ig/bersokrug/18149666473598332",
+   "h": [
+    "f03637333b1b9909",
+    "e0fefcddbc9d9c1c",
+    "ccfefc94b4bd9c1c",
+    "39781a5a9a9acc16",
+    "3138da9a9a9bcc56",
+    "3918da9a9a9bcc56",
+    "cefefcdcbebc1e1c",
+    "eefecebabe9c9e1e",
+    "ceffea9e9e9e9e1e",
+    "cefefecaba9e9e1e",
+    "cefffcdebebc1e1c",
+    "39185cda9a9acc56",
+    "39585cda9a9acc46",
+    "39585cda9a9acc56",
+    "3918fc9a9a9acc46",
+    "3918bc9a9a9acc46",
+    "effeae9d9e8e8e1e",
+    "def9f994b49e0e1e",
+    "cff66a9a9e8e0e1e",
+    "e7f3b59f8f8f0f0f",
+    "e7f3ad9f8f8f0f0f",
+    "7af3191a9b1b9e34",
+    "78f73319121a9e3d",
+    "6371b131303c1e3f",
+    "69381cae4e1b9b8f",
+    "69385a5a333b1c96",
+    "79389c5e139b9c86",
+    "e7fc858e8e8f1e1c",
+    "e2ffb68e8e8e0e0e",
+    "e3ffb68d8f8e0606",
+    "e7ffbe8e8f8e0e1e",
+    "e3ffb68d8f8f0f06",
+    "e3ffb78d8f8f0706",
+    "399ccc9a939b9cce",
+    "7138da1a13998e5b",
+    "6970b23233321c8e",
+    "7978da9a9b9cc653",
+    "89687232b23e460e",
+    "291892d2f3686430"
+   ],
+   "a": "Vq6qtEtDzRAlR9L+0xwlZ72+WkO6AbdMoaFKKlpRtNw9Y9Kcaie1SqVd6DDXoFpniq1lmhXHWkRus5WO0H6vscmjMl3SoFvtpRxKU1W/rUKi6a4Wy6N5QLWsUrelWLxHGofKonV56lclvMlzHctVoek1qlqsbFSyGp3SripXWcSm8U1ak0kAAAAAAAAAADjrWqvVVE4rORVUqYdUzOandLXV6ZpSaau0WUvKmV5q9V7WUKqkpVRtq9KoQ0o5pVY7ysSpqBZTOatUepRU9S5KyqQmSs0ZU6KkP1OonNSWlLV1S6pSRJ2ErFv1ZGiX0q6ELS1TKkspptQMaUors0TuzM02FpNYSqe0ldLnpJRXamgcSUqpqbfVVMquZ4q1ZfOUqmUrplEpUlqlpSozGkvVlpRUtYtaZQ=="
   }
  ],
  "ready": {
-  "cid": "17955399051085116",
-  "post": "ig/kloperisos/17914714128666207",
-  "caption": "POV: ты зажег факел",
-  "at": 1796884959.625459
+  "cid": "17955407262085116",
+  "post": "ig/bersokrug/18149666473598332",
+  "caption": "POV: включил не ту песню",
+  "at": 1796888658.4904518
  }
 }
