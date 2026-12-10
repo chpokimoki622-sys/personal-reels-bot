@@ -20,7 +20,9 @@
   "ig/kloperisos/17914714128666207",
   "ig/bersokrug/18149666473598332",
   "ig/bersokrug/18134056954698059",
-  "ig/bersokrug/18122712205993703"
+  "ig/bersokrug/18122712205993703",
+  "ig/funasta02/18680752024016259",
+  "ig/vikushii66/18083576849724462"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -43,7 +45,9 @@
   "899db31767e76307",
   "f0ec3c3d5d5d9900",
   "f0f0d1494962e260",
-  "e8b2b97b2be2f870"
+  "e8b2b97b2be2f870",
+  "06217cfdcdcd4de6",
+  "e0e1c0c8989190dc"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -65,7 +69,14 @@
   "ig/cool_kryg/18113046413120216",
   "ig/kloperisos/18140076802678339",
   "ig/kloperisos/18112597292223148",
-  "ig/bersokrug/18122712205993703"
+  "ig/bersokrug/18122712205993703",
+  "ig/black_stasik/18162562726445218",
+  "ig/vikushii66/18061014440576421",
+  "ig/goosegooseduck331/17874090543660604",
+  "ig/funasta02/17958517362294748",
+  "ig/goosegooseduck331/17918455965484104",
+  "ig/goosegooseduck331/18102188522658755",
+  "ig/vikushii66/18196895449404292"
  ],
  "posted": [
   {
@@ -181,9 +192,15 @@
    "media_id": "18490229776117829",
    "link": "https://www.instagram.com/reel/Dgw2veYgj0b/",
    "time": "2026-12-10 09:42"
+  },
+  {
+   "post": "ig/funasta02/18680752024016259",
+   "media_id": "18114496145227220",
+   "link": "https://www.instagram.com/reel/DgxEg6gg-FO/",
+   "time": "2026-12-10 11:42"
   }
  ],
- "runs": 19,
+ "runs": 20,
  "token_checked": "2026-12-10",
  "frames": [
   {
@@ -1015,7 +1032,78 @@
     "70554dcde9c9cdd5"
    ],
    "a": "SheY7XFzp1bintxkMOrDFaxNS6ulqe1UMwV2g8m0uk20KksFtY1t73Ya05Ab6sREnWVMvbGRjkl5KdbWKOmNldMqQk+w1G9juWZqmZS2Rkr3WkMapKXJuRlJsqaWUG1Om2WEFZ1aa4tLx3Y6CDmK4JJHvcTGMqnNS7Lk5rBSGOkz609WpaRT4m3b8hbkKaq05s0dW/MkR0kfg7Y20p7JUyGkJiluzZlSpatPrRxKI5XU4FpKIz3ekjkf5PGaHRZ549g="
+  },
+  {
+   "post": "ig/funasta02/18680752024016259",
+   "h": [
+    "e1c3cb49e9e149ec",
+    "4442dd9d75094c48",
+    "6dddc0d3d3d3e3b3",
+    "b7373f66f4e8eab3",
+    "879bd9e3a591d99b",
+    "150c3c7471da985c",
+    "178e1eef6ad0c0d0",
+    "7a763478c8c1e1c0",
+    "9c1c7c6c6c6a787c",
+    "8b8f87070d9f1e1b",
+    "08809b1fb53919c9",
+    "801000820f2e0c1e",
+    "017ef6ccce8e063b",
+    "2fa79b11f9b393d3",
+    "00031cf8781c50e4",
+    "9e6c4c9ce4e06078",
+    "7373f9f8fe6e6c1c",
+    "20a87434e060e2d0",
+    "71e3e6e4700040e0",
+    "f8cd89181b1a3939",
+    "80282d99b87962e1",
+    "83973879d8d8ed79",
+    "4634e1010c9b9a5a",
+    "48c393246464e971",
+    "48ca92a4c903278e",
+    "0080419324646864",
+    "0120872363d8099c",
+    "08232d5cc5a5a4e1"
+   ],
+   "a": "06W5YiweaS6UsKtZVkZU4+mpVpmeRWkWtrFIn7biU6IhXS5aU93rqi1Vq6NWmaSlaZyqWF92UStJqafmpBqupFvUTBtSUZYkaJZZYabSrDxbKaZThD5JV6yR0+JKmbXWmlRsaaYNCaMWva1i2egnRtY8Kr2TGmmlVnOhGlmlZkWUtckajmyltpPSMU1Ok9mk01SmUk6FGzaseLeMWc2y8yw60q1JBaZqrVTDWLWuS5HUui3V1KqjBllTlJRraUrbrbVSai5dtFhIZluxt+IN3Mg9p1WYlU5qtzxjy1zquJWUFA=="
+  },
+  {
+   "post": "ig/vikushii66/18083576849724462",
+   "h": [
+    "e0b0b8f8303870a7",
+    "c0c84a0c38383450",
+    "c0c048422c383010",
+    "c0c4c20838382c10",
+    "80809008183028f0",
+    "80909048183028a0",
+    "8080908058505870",
+    "c08080c898b87860",
+    "e0c0c848cc987c20",
+    "e0c0c0002c783c90",
+    "e0c04880ac983c70",
+    "c0c048088c983870",
+    "60305008bcf8fcf0",
+    "507070082cf8fcf0",
+    "d060701808f8fcf0",
+    "b060601048f8fce0",
+    "90a0604058f8f8e0",
+    "c090904058b0f8e0",
+    "06dad98b193931b9",
+    "04c2c9cb0d981919",
+    "06c0c9cb0d981999",
+    "062404a9f7130216",
+    "1d9c2ce8170f0f1f",
+    "1fbc2ca01e0f0f0f",
+    "1ffcec68370f0f1f",
+    "7238b8f0707870c7"
+   ],
+   "a": "NLbaKqRO2+5O1a2gIosVNjp2U01tTKq21alsN5Mhd1Zj1ZasmOrUsiduc5O4iUCddVGvYjlxTrpi6kK0tSRrWSmZlJIkZcts8csndc6WbjTJ6zaWVm37SLhyF6fF1WYuLZpjTtZKrZkrtd6q1YwrddzqsYwjVdSqqYUjVZqa5aSw7Mlq15QmUVRjreyM+HSX0mPpG5OFLBMLS0VJaaKIFFZVoavKJDXbsqwtWdKqqszU0Cd2FZHMpjJa16jrlbJ1rZJKK812lLXSqg=="
   }
  ],
- "ready": null
+ "ready": {
+  "cid": "17955446379085116",
+  "post": "ig/vikushii66/18083576849724462",
+  "caption": "Когда разбудил батю",
+  "at": 1796903007.2872052
+ }
 }
