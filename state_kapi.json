@@ -16,7 +16,8 @@
   "ig/smeshnyavki.01/18106411580648325",
   "ig/kinodavalko/17916868350280187",
   "ig/smeshnyavki.01/17934161886165156",
-  "ig/smeshnyavki.01/18419795239087987"
+  "ig/smeshnyavki.01/18419795239087987",
+  "ig/kloperisos/17914714128666207"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -35,7 +36,8 @@
   "e6d9d036b4b4c4e8",
   "e4faaca7353c28a2",
   "e3caccc4d48e82e0",
-  "c7c687e3fbcfdedc"
+  "c7c687e3fbcfdedc",
+  "899db31767e76307"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -147,10 +149,16 @@
    "media_id": "18487133221113940",
    "link": "https://www.instagram.com/reel/DgvP7IMgo_V/",
    "time": "2026-12-09 19:40"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18419795239087987",
+   "media_id": "18184362436446835",
+   "link": "https://www.instagram.com/reel/DgvWtBKz8mn/",
+   "time": "2026-12-10 06:41"
   }
  ],
- "runs": 16,
- "token_checked": "2026-12-09",
+ "runs": 17,
+ "token_checked": "2026-12-10",
  "frames": [
   {
    "post": "ig/krugly.prikol/18128039548903219",
@@ -843,12 +851,37 @@
     "1c8c8c0e8ec74747"
    ],
    "a": "Yiud0rVdIqtbauxS1YVWTSm11pqjRbd2Vlppp6FwRmpGXayV295UCr2VdmOmmoS2i/J2qzFtjsRTKimprBSVa1q5rEpa5mPLrTWU1OatKYtTtugWaWkEySRT06ZTazM7Tuq0xVspgVZO2jUjUkEm3rm0FelMm8im0dJWVm8taUuqta2tcmvXVtSla9qNQvqmBKtSmQ=="
+  },
+  {
+   "post": "ig/kloperisos/17914714128666207",
+   "h": [
+    "78787835e7c1c2cb",
+    "31232725e7c1c2cb",
+    "37273625e7c1c2c9",
+    "2c2f2e2de7c1c2c9",
+    "3e263d37e7c1c24b",
+    "3c3c3c37c7c1c24b",
+    "387c7871e5c0c2c3",
+    "626343472440c24b",
+    "32637177f6c8c08a",
+    "323331717064cc4c",
+    "0f3373717560e0c5",
+    "3673737175e4e2c6",
+    "3233737150e4c266",
+    "2673737161cdcc49",
+    "1e1c9f0d4c4e1f78",
+    "8f1b2f47cf9f3b38",
+    "8c344ece48c83339",
+    "16164f8d98c6c6fc",
+    "1158ecbc988a5938"
+   ],
+   "a": "NRdMDPJyqupR01U8mmQVlWo1qilRRbatXzHcrhsqpZpWTqRxS0LDpdqNhZ1ZljKzpWiKyeo0dVuzK2hltKrOVDHbpI3PjEbiR00Yq3PSzI3nZLFYo+MevJw2F6tzS66UWI8QG67ti1fNwvSoWg1R5q8YFWvqFMCNJe+SYWu22k0VU7pQioo/akXlMq+SWTn6y0A="
   }
  ],
  "ready": {
-  "cid": "17955301728085116",
-  "post": "ig/smeshnyavki.01/18419795239087987",
-  "caption": "POV: ты на тусе в три часа ночи",
-  "at": 1796845341.2021112
+  "cid": "17955399051085116",
+  "post": "ig/kloperisos/17914714128666207",
+  "caption": "POV: ты зажег факел",
+  "at": 1796884959.625459
  }
 }
