@@ -18,7 +18,9 @@
   "ig/smeshnyavki.01/17934161886165156",
   "ig/smeshnyavki.01/18419795239087987",
   "ig/kloperisos/17914714128666207",
-  "ig/bersokrug/18149666473598332"
+  "ig/bersokrug/18149666473598332",
+  "ig/bersokrug/18134056954698059",
+  "ig/bersokrug/18122712205993703"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -39,7 +41,9 @@
   "e3caccc4d48e82e0",
   "c7c687e3fbcfdedc",
   "899db31767e76307",
-  "f0ec3c3d5d5d9900"
+  "f0ec3c3d5d5d9900",
+  "f0f0d1494962e260",
+  "e8b2b97b2be2f870"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -53,7 +57,14 @@
   "ig/smeshnyavki.01/18134422046496558",
   "ig/gus_krug/17957808690339130",
   "ig/smeshnyavki.01/18128819747315380",
-  "ig/kinodavalko/18385007158241103"
+  "ig/kinodavalko/18385007158241103",
+  "ig/cool_kryg/17950935723361121",
+  "ig/cool_kryg/18174989887471451",
+  "ig/cool_kryg/18348300940286085",
+  "ig/cool_kryg/17923372665534673",
+  "ig/cool_kryg/18113046413120216",
+  "ig/kloperisos/18140076802678339",
+  "ig/kloperisos/18112597292223148"
  ],
  "posted": [
   {
@@ -163,9 +174,15 @@
    "media_id": "17917385889475912",
    "link": "https://www.instagram.com/reel/DgwiRVaBoyV/",
    "time": "2026-12-10 07:41"
+  },
+  {
+   "post": "ig/bersokrug/18134056954698059",
+   "media_id": "18490229776117829",
+   "link": "https://www.instagram.com/reel/Dgw2veYgj0b/",
+   "time": "2026-12-10 09:42"
   }
  ],
- "runs": 18,
+ "runs": 19,
  "token_checked": "2026-12-10",
  "frames": [
   {
@@ -929,7 +946,80 @@
     "291892d2f3686430"
    ],
    "a": "Vq6qtEtDzRAlR9L+0xwlZ72+WkO6AbdMoaFKKlpRtNw9Y9Kcaie1SqVd6DDXoFpniq1lmhXHWkRus5WO0H6vscmjMl3SoFvtpRxKU1W/rUKi6a4Wy6N5QLWsUrelWLxHGofKonV56lclvMlzHctVoek1qlqsbFSyGp3SripXWcSm8U1ak0kAAAAAAAAAADjrWqvVVE4rORVUqYdUzOandLXV6ZpSaau0WUvKmV5q9V7WUKqkpVRtq9KoQ0o5pVY7ysSpqBZTOatUepRU9S5KyqQmSs0ZU6KkP1OonNSWlLV1S6pSRJ2ErFv1ZGiX0q6ELS1TKkspptQMaUors0TuzM02FpNYSqe0ldLnpJRXamgcSUqpqbfVVMquZ4q1ZfOUqmUrplEpUlqlpSozGkvVlpRUtYtaZQ=="
+  },
+  {
+   "post": "ig/bersokrug/18134056954698059",
+   "h": [
+    "b0b2b4b4b4d5b1c1",
+    "f0b484d4cccde1e1",
+    "f0b48cc4ccc9e1e1",
+    "b0b484d4ccc9e1c1",
+    "e0f0d4c4d4ccc9e1",
+    "e0f0d0c4c4cce9f1",
+    "e0f0d2c4c4c4cdf1",
+    "e0f8d2c6c4ccc5f1",
+    "f0d0d6c6c4ccedf1",
+    "e8dc98b9b8e1c5d9",
+    "f0d8d2c6e6646cf0",
+    "f0d8d2c2e26664f0",
+    "e8d890b0b0e1c5d1",
+    "f0f0c6c4c4cce1f1",
+    "f0d8d2c6c4c4c4f1",
+    "f0d8d2c6c4ccccf1",
+    "e0f8d2c6c4c4ccf1",
+    "73f367b3f171d8cc",
+    "cbc2f8b4ea7dcdc7",
+    "c9e0e2e8c9c0ecf6",
+    "d1c1c4c4d1d1c1d9",
+    "d5d0d4d4d471d3c9",
+    "f0c4c4d4d471d3c1",
+    "f0b4cc84a4e1e3b1",
+    "f0f0c4c4b4e4e3b1",
+    "d0e0acc9ace5e3e1",
+    "f8e0e4d988ede9e1",
+    "f8f0e4dcc8ec69e1",
+    "78f0e0f4c8cc6d69",
+    "78f0e0f4cccc6d69",
+    "78f0e0f4cccc6461"
+   ],
+   "a": "5NYey0+9objaU00OpkzTc8voJZOVTMpnJXs9zmp5wbcw3NY5C6RMh/VauuhNU6WjUg4tSbYw3/LG5ACf1Q2rSxaUtKrJceqEVVsqvdDcrd4OatYmpptpXXCwj3BFJXWOMePSU2mp9jaPyTWYymR1mhVzgo/scImOlqtx3NpWLqOZXvrcrWmCu4WTzXa2xguDU0euPJGRJGLK5U1WupImat1lJq1Z1tYqqeo6lRYqZWCIUFampNlPt5lOd5XMUkk1NKtTS9CtqhZEi7FG25wqWdaGLYt6taVKSq7zGJ+pIDcWs8tcJEoe5/TaNzvK9K15"
+  },
+  {
+   "post": "ig/bersokrug/18122712205993703",
+   "h": [
+    "733133b76734d1e3",
+    "5f595ad169736fc0",
+    "12c053b3cb8be9a9",
+    "34c8c9a1f58590bc",
+    "671491c0d0f8e8e2",
+    "a525a7d1dcf8f09c",
+    "269491c0ccb8b496",
+    "e5a5a1c3a4a8acbc",
+    "93caf8e4a49e9bf4",
+    "6993eaf8e4e6967a",
+    "f5d8787cf4e45534",
+    "4c7d3161f2d37471",
+    "261261f1e37a6969",
+    "1797a92b0ea97b46",
+    "1b260e8a9aaea58f",
+    "34642c1d1c1b6c0b",
+    "68d9393b79adbf79",
+    "4c13171c4c1e3c36",
+    "212d732564646c68",
+    "302f736d6c656c61",
+    "3432362622363c24",
+    "1737133331961013",
+    "1b35343637b23630",
+    "1b163434b732b234",
+    "70554dcde9c9cdd5"
+   ],
+   "a": "SheY7XFzp1bintxkMOrDFaxNS6ulqe1UMwV2g8m0uk20KksFtY1t73Ya05Ab6sREnWVMvbGRjkl5KdbWKOmNldMqQk+w1G9juWZqmZS2Rkr3WkMapKXJuRlJsqaWUG1Om2WEFZ1aa4tLx3Y6CDmK4JJHvcTGMqnNS7Lk5rBSGOkz609WpaRT4m3b8hbkKaq05s0dW/MkR0kfg7Y20p7JUyGkJiluzZlSpatPrRxKI5XU4FpKIz3ekjkf5PGaHRZ549g="
   }
  ],
- "ready": null
+ "ready": {
+  "cid": "17955424677085116",
+  "post": "ig/bersokrug/18122712205993703",
+  "caption": "Когда мама показала, как делают чипсы",
+  "at": 1796895846.1746325
+ }
 }
