@@ -25,7 +25,8 @@
   "ig/vikushii66/18083576849724462",
   "ig/goosegooseduck331/18003507953824420",
   "ig/black_stasik/17876336148643069",
-  "ig/black_stasik/18086178671566723"
+  "ig/black_stasik/18086178671566723",
+  "ig/vikushii66/18445372888178947"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -53,7 +54,8 @@
   "e0e1c0c8989190dc",
   "726cdeb634392908",
   "0627316521c3cad9",
-  "8e13135a1b4d2307"
+  "8e13135a1b4d2307",
+  "71716cec696161f0"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -86,7 +88,9 @@
   "ig/goosegooseduck331/18003507953824420",
   "ig/funasta02/18205209568382514",
   "ig/funasta02/17958001041344233",
-  "ig/funasta02/18181055884478012"
+  "ig/funasta02/18181055884478012",
+  "ig/vikushii66/18430696831156473",
+  "ig/vikushii66/18106834781544530"
  ],
  "posted": [
   {
@@ -220,9 +224,15 @@
    "media_id": "18128075911934978",
    "link": "https://www.instagram.com/reel/Dgxf-RjBIJp/",
    "time": "2026-12-10 15:41"
+  },
+  {
+   "post": "ig/black_stasik/18086178671566723",
+   "media_id": "18124724513077278",
+   "link": "https://www.instagram.com/reel/DgxgK1whHy1/",
+   "time": "2026-12-10 16:40"
   }
  ],
- "runs": 22,
+ "runs": 23,
  "token_checked": "2026-12-10",
  "frames": [
   {
@@ -1232,12 +1242,43 @@
     "330b192327206474"
    ],
    "a": "TqXUCkdauFVDK4gdmKn1lLNyS6tJX2YLmeVztntpTIlLuUkjxlJNHZeGuXK6cLGtJ/XY4pZUCgkQrMfG5TJzI7vVzo5iSyM9sdROrW85nk7hMTbHCLnFdGOLvUizwtQ+TuVlG1KrjKzxFXHrKauqMV0vq9Rk1NCxsc5KX6eQl3kq42SWmIuecaO0T0MFmAot9tKYjC1rp1J7QYW+M3XNtlPIri5n1Zx8VmZzmYTSa+E4LbeaNfHGJoqWNd3iRimlkvLaslYPlP2tylslWNKmQaMujduWuUxHZre93NVoRypkijN1uaJHHU6CuWUlzZlf3CbVccrnKnpby9Y6srYlTZqmm17k1EMqzIq41Wcq88PecGGrZ1qcpXvraEtzmE5TsLUYK886dy+scTGbTEcPyDIwaso="
+  },
+  {
+   "post": "ig/vikushii66/18445372888178947",
+   "h": [
+    "f0c4ccc4c4e0e0e4",
+    "f0c4c4c4c6e4f0e4",
+    "f1e4c6c4c6c4e0e0",
+    "f1e4c6c4c6c4e0e0",
+    "f0e0c4c484c4e0e0",
+    "f0e4c4ccc4cce0c4",
+    "f0e4c6c4c4c4e0e0",
+    "e2cc8c8c848ce0e0",
+    "e0e2cc8cc4d4cc60",
+    "f0f0c6c6d2c2e060",
+    "f0f0c6c486c6e060",
+    "2898b030f0f0f0e4",
+    "20989030b0f0f0e4",
+    "2898f030b0f0f0c4",
+    "1898f030f8f8f0e4",
+    "e2e29898a89cd0e0",
+    "f2f1c6c6c6c6c4f0",
+    "f0f0e4c6c4d6c4e0",
+    "e4e2e88c88c2108c",
+    "f0b0e0c68ce09204",
+    "e0e2e08c90e0a410",
+    "f0f1f0c68484c4c0",
+    "3250d8965476d4f8",
+    "903134c68682c6e4",
+    "f020608c06462684"
+   ],
+   "a": "VpK0QixEEqNbw93cNhfJeieHPE/SQOa4qSaR3kjFtqtSu6Q1rcJZP7SESkhTO6WcEkI2O9l1I9FcaqRnW5NuU5OMlX47ziMxbhnIynTEUOGbMm+d0rrFTxStvayXWlslaWpuQ4VKUrMys6fkI5LcZs48IS1JbF2iUZFIcbaCpMR7e1jFJzdOArEsWMmmZExKuZ05N+/sU2NXM8S6dcyKc5lqZlKsFHOrkcVOWvLCkaxsMSvdjDmzxueelNRza1gPoR2mRA=="
   }
  ],
  "ready": {
-  "cid": "17955497505085116",
-  "post": "ig/black_stasik/18086178671566723",
-  "caption": "Когда муж захотел вернуться в семью",
-  "at": 1796917408.471963
+  "cid": "17955509190085116",
+  "post": "ig/vikushii66/18445372888178947",
+  "caption": "POV: Думаешь над фамилией",
+  "at": 1796920930.9397542
  }
 }
