@@ -85,7 +85,7 @@ def render(src, out, banner_mov, banner_info, caption="", round_video=None, work
     vf += (f"[0:v]{crop},scale={d}:{d},setsar=1,format=rgba[sq];[{mk}:v]format=gray[mk];[sq][mk]alphamerge[fg];"
            f"[bg][{sh}:v]overlay=(W-w)/2:{cy - 30}[bs];[bs][fg]overlay=(W-w)/2:{cy}:shortest=1[v1];")
     last = "v1"
-    by = BANNER_CENTER_Y - banner_info["center_y"]
+    by = banner_info.get("screen_cy", BANNER_CENTER_Y) - banner_info["center_y"]
     vf += (f"[1:v]setpts=PTS-STARTPTS[ban];[{last}][ban]overlay={banner_info['x']}:{by}:shortest=1,"
            f"fps=30,format=yuv420p[v]")
     if has_audio:
@@ -174,7 +174,7 @@ def render_compilation(srcs, out, banner_mov, banner_info, backgrounds, work):
         segs.append(seg)
     lst = work / "segs.txt"
     lst.write_text("".join(f"file '{s}'\n" for s in segs))
-    by = BANNER_CENTER_Y - banner_info["center_y"]
+    by = banner_info.get("screen_cy", BANNER_CENTER_Y) - banner_info["center_y"]
     vf = (f"[1:v]setpts=PTS-STARTPTS[ban];[0:v][ban]overlay={banner_info['x']}:{by}:shortest=1,fps=30,format=yuv420p[v]")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst),
                     "-stream_loop", "-1", "-i", str(banner_mov), "-filter_complex", vf, "-map", "[v]", "-map", "0:a",
