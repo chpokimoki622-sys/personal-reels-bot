@@ -26,7 +26,8 @@
   "ig/goosegooseduck331/18003507953824420",
   "ig/black_stasik/17876336148643069",
   "ig/black_stasik/18086178671566723",
-  "ig/vikushii66/18445372888178947"
+  "ig/vikushii66/18445372888178947",
+  "ig/vikushii66/18086090300341893"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -55,7 +56,8 @@
   "726cdeb634392908",
   "0627316521c3cad9",
   "8e13135a1b4d2307",
-  "71716cec696161f0"
+  "71716cec696161f0",
+  "f0faf2f93810e096"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -230,9 +232,15 @@
    "media_id": "18124724513077278",
    "link": "https://www.instagram.com/reel/DgxgK1whHy1/",
    "time": "2026-12-10 16:40"
+  },
+  {
+   "post": "ig/vikushii66/18445372888178947",
+   "media_id": "18166628809498419",
+   "link": "https://www.instagram.com/reel/Dgxm5MIBcfp/",
+   "time": "2026-12-10 17:40"
   }
  ],
- "runs": 23,
+ "runs": 24,
  "token_checked": "2026-12-10",
  "frames": [
   {
@@ -1273,12 +1281,43 @@
     "f020608c06462684"
    ],
    "a": "VpK0QixEEqNbw93cNhfJeieHPE/SQOa4qSaR3kjFtqtSu6Q1rcJZP7SESkhTO6WcEkI2O9l1I9FcaqRnW5NuU5OMlX47ziMxbhnIynTEUOGbMm+d0rrFTxStvayXWlslaWpuQ4VKUrMys6fkI5LcZs48IS1JbF2iUZFIcbaCpMR7e1jFJzdOArEsWMmmZExKuZ05N+/sU2NXM8S6dcyKc5lqZlKsFHOrkcVOWvLCkaxsMSvdjDmzxueelNRza1gPoR2mRA=="
+  },
+  {
+   "post": "ig/vikushii66/18086090300341893",
+   "h": [
+    "a74f032016cde150",
+    "773f7f2702705006",
+    "9ccdcea6a6677353",
+    "5c5d3b1e9c0e4e8c",
+    "c4ff30b0b0b4aea6",
+    "ff7fb78f73309ccd",
+    "1f187864e4263c98",
+    "fb7313c7ee68cccc",
+    "f7e3636ffce8cccc",
+    "cc8ececfcce8f0d8",
+    "387c7e7bf0a0b018",
+    "0c0c3e3930919098",
+    "cc8ececf6cf0f8dc",
+    "983c3c3ff4b09018",
+    "988c9c9fb9f0d098",
+    "3039383f38a0a038",
+    "7130bedbd0416830",
+    "8130383e6b48e030",
+    "b0b83ebf36a6a49c",
+    "f97c7f7667c5ccc9",
+    "7c7c7e67676707c7",
+    "9c3e3f3b1793b686",
+    "3c7e7f7726a7a5ed",
+    "3c3f3b372727a4b8",
+    "dcefc74bd3d7d8c9"
+   ],
+   "a": "EjpWrelilZ5I5y01S52u20tSqY0eSdEmS7Pll6tVlE6mqk6ls11VKSvTMj7P5KmhlTqgHk5h3bRrw7MqqXRWalgqtjTVV1qKpSoqVcWmKh2VwFiyLm2WsaVqUtqqy5OlSXGurmUXqKrGhlWJrGVaxdG6tbBvlZxKa5wlbdtCxrnkXtOSaW1yGd1FtpLlrBoXcglsTJGyjhKZzGWLrGVFO5pUoaRNq+RZusbNW+G0ErtZTs5aIyVzpppWtSuasuWZWJM="
   }
  ],
  "ready": {
-  "cid": "17955509190085116",
-  "post": "ig/vikushii66/18445372888178947",
-  "caption": "POV: Думаешь над фамилией",
-  "at": 1796920930.9397542
+  "cid": "17955524205085116",
+  "post": "ig/vikushii66/18086090300341893",
+  "caption": "POV: бежишь за машиной быстрее её самой",
+  "at": 1796924547.702513
  }
 }
