@@ -23,7 +23,9 @@
   "ig/bersokrug/18122712205993703",
   "ig/funasta02/18680752024016259",
   "ig/vikushii66/18083576849724462",
-  "ig/goosegooseduck331/18003507953824420"
+  "ig/goosegooseduck331/18003507953824420",
+  "ig/black_stasik/17876336148643069",
+  "ig/black_stasik/18086178671566723"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -49,7 +51,9 @@
   "e8b2b97b2be2f870",
   "06217cfdcdcd4de6",
   "e0e1c0c8989190dc",
-  "726cdeb634392908"
+  "726cdeb634392908",
+  "0627316521c3cad9",
+  "8e13135a1b4d2307"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -79,7 +83,10 @@
   "ig/goosegooseduck331/17918455965484104",
   "ig/goosegooseduck331/18102188522658755",
   "ig/vikushii66/18196895449404292",
-  "ig/goosegooseduck331/18003507953824420"
+  "ig/goosegooseduck331/18003507953824420",
+  "ig/funasta02/18205209568382514",
+  "ig/funasta02/17958001041344233",
+  "ig/funasta02/18181055884478012"
  ],
  "posted": [
   {
@@ -207,9 +214,15 @@
    "media_id": "18218604079367895",
    "link": "https://www.instagram.com/reel/DgxEsbtx2KC/",
    "time": "2026-12-10 13:41"
+  },
+  {
+   "post": "ig/black_stasik/17876336148643069",
+   "media_id": "18128075911934978",
+   "link": "https://www.instagram.com/reel/Dgxf-RjBIJp/",
+   "time": "2026-12-10 15:41"
   }
  ],
- "runs": 21,
+ "runs": 22,
  "token_checked": "2026-12-10",
  "frames": [
   {
@@ -1141,7 +1154,90 @@
     "b57ecebdbd9f771d"
    ],
    "a": "tiRyecluW1O0mrahS2TUnKR1WSaWUqyZVnFJQ1cpspRpn1F8rmq8ZHP1tZqWdqu2VFoBhbJiZkGMpFa6aay1NdnKasod5cW0NVnKRnNqvVn7jJ1hjD17ytQWxtY8bXFrc1KNrMZqeZXiGGtllJQ8lSvhMS5nEoW8Tnup5hgt514xJZzp2o7YFLSSqaVCbLyaP0VSnquZdGOrpdUN0vKL7STOFFPTsytA2ZDEjKxUWiptNUMzKfoyU5Sl2qqEajFVapeR8GmNtphqSCQr2hS1gpvfbCxbN7W2s8o="
+  },
+  {
+   "post": "ig/black_stasik/17876336148643069",
+   "h": [
+    "c3e7c9c98d43928b",
+    "63716466c064c995",
+    "636364c444418b9d",
+    "737164c66459899d",
+    "6360ccc461db89cd",
+    "6164cc64498b8d79",
+    "6364cae6698b8d79",
+    "62666ae261cb8d4d",
+    "393235a360c9956d",
+    "5c3832b220848e66",
+    "4c1c30b263848666",
+    "581830b462c8966c",
+    "583830a2624a864c",
+    "73e0c3c74d113598",
+    "c5c1c3cfc9c7479e",
+    "63e3c349e4e2679e",
+    "7361e34cc963679e",
+    "6362e0c5cb6367ca",
+    "63c5c3cf4863c7eb",
+    "43c3a2313171cea3",
+    "9393939b9a304fa1",
+    "e3e1f1c9093ba2c3",
+    "f13c3870ec040489",
+    "0f8790900f371f9e",
+    "3130343231706061",
+    "f04000000243009c",
+    "7169010c5c184616"
+   ],
+   "a": "NQ6RKSo1WeamUcSMdauKk9ZM6xIWr22VC0uUnenCS+ykyVuyxktyyY+WakWlqlNMZVeKpm2rGZnGzZkir13SohslVdqqVEorrcZ4MZaVemqFpW9ZkVRK0y2l0mSVLXWTWlml0lrlK+lUPgnXAP8dLXvVdIlkstlR4qi10tVEdrLJVTW86ipZzaVWsrJFRlqdlSrbGAB3Xw08HaWiwLj6QuVAmKQrWQT/KwU60ZUeLuXpJqJotOrqAFVKZpK7JUXRtC5qaayWQikR/zeFSV62OanJxPQ="
+  },
+  {
+   "post": "ig/black_stasik/18086178671566723",
+   "h": [
+    "3949c95938244ccc",
+    "3939c9d9188444cc",
+    "24263693318c8cc9",
+    "19c9cc4e6761999d",
+    "19d9d94e6769119d",
+    "3999ddc66721999d",
+    "37068e8d8d8d2f0e",
+    "27068e8d8d8d2f0e",
+    "27068e8d8d8d2f0e",
+    "27068e8d8d8d2f0e",
+    "27068e8d8d8d2f0e",
+    "818788343019c1e0",
+    "a69eb0706069c4e0",
+    "325b606c6c386c68",
+    "725b686866386c68",
+    "325b686866387c6c",
+    "f3d2b236b23293c3",
+    "f3933131b13191c3",
+    "e193313131213181",
+    "e522636163616929",
+    "c74747e7e7c1d1d1",
+    "c346c6e743c7d5d5",
+    "e92163e32169e96d",
+    "c92173e37b6be96d",
+    "ea254e8e4ecccc4d",
+    "b3ca8e4e0e4ea82c",
+    "22666dcc1c1e0e1c",
+    "d6064d4f5d5d1d5d",
+    "8d737273748666b6",
+    "d66c99e33933b359",
+    "343414b4343c3434",
+    "246c6b6ffb73bb93",
+    "18062524241456c3",
+    "2c30326332386470",
+    "a4b4b12332386670",
+    "72536c5444707c6c",
+    "ce939abcb81e6470",
+    "e4ece6cdced7f818",
+    "330b192327206474"
+   ],
+   "a": "TqXUCkdauFVDK4gdmKn1lLNyS6tJX2YLmeVztntpTIlLuUkjxlJNHZeGuXK6cLGtJ/XY4pZUCgkQrMfG5TJzI7vVzo5iSyM9sdROrW85nk7hMTbHCLnFdGOLvUizwtQ+TuVlG1KrjKzxFXHrKauqMV0vq9Rk1NCxsc5KX6eQl3kq42SWmIuecaO0T0MFmAot9tKYjC1rp1J7QYW+M3XNtlPIri5n1Zx8VmZzmYTSa+E4LbeaNfHGJoqWNd3iRimlkvLaslYPlP2tylslWNKmQaMujduWuUxHZre93NVoRypkijN1uaJHHU6CuWUlzZlf3CbVccrnKnpby9Y6srYlTZqmm17k1EMqzIq41Wcq88PecGGrZ1qcpXvraEtzmE5TsLUYK886dy+scTGbTEcPyDIwaso="
   }
  ],
- "ready": null
+ "ready": {
+  "cid": "17955497505085116",
+  "post": "ig/black_stasik/18086178671566723",
+  "caption": "Когда муж захотел вернуться в семью",
+  "at": 1796917408.471963
+ }
 }
