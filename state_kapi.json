@@ -31,7 +31,8 @@
   "ig/vikushii66/18128628988931174",
   "ig/vikushii66/18108544010022343",
   "ig/cool_kryg/18133535803858082",
-  "ig/kloperisos/18105547262692237"
+  "ig/kloperisos/18105547262692237",
+  "ig/bersokrug/18404530414161331"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -65,7 +66,8 @@
   "e6f6a6a7e7e3b3a6",
   "f8d9e4560c0c9c9c",
   "e0e189c8c494d1e0",
-  "2b25e4c4cd153532"
+  "2b25e4c4cd153532",
+  "d8d81b0b2f3dba68"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -106,7 +108,8 @@
   "ig/vikushii66/17924674950244931",
   "ig/vikushii66/17992777062115813",
   "ig/vikushii66/18656463001054722",
-  "ig/cool_kryg/17917980663486493"
+  "ig/cool_kryg/17917980663486493",
+  "ig/kloperisos/18123128644976842"
  ],
  "posted": [
   {
@@ -276,9 +279,15 @@
    "media_id": "18103421312672323",
    "link": "https://www.instagram.com/reel/DgzHEOnCvy7/",
    "time": "2026-12-11 07:40"
+  },
+  {
+   "post": "ig/kloperisos/18105547262692237",
+   "media_id": "18146908210611762",
+   "link": "https://www.instagram.com/reel/DgzOAwQh0ea/",
+   "time": "2026-12-11 09:40"
   }
  ],
- "runs": 28,
+ "runs": 29,
  "token_checked": "2026-12-11",
  "frames": [
   {
@@ -1534,12 +1543,66 @@
     "d2f07a7a7a6b5b73"
    ],
    "a": "lVlMimnZlqKjNkldUg6LfaW6ekHNhqaGWrrZ2RYMShfl8Sc2DmXVKio1peTWm9txpo4qmvVh1NeBuB4vrbCmVFpLo44ZNbGl5ea5ElP2hAlrdeqKtWBJWYe2pNFRLqfC2Ba1Ck41b4t5Zrua1KzyYYTak71ItW1it0rGuYuOMUbMqftFtt6cI0vUpMsdJLdjCZaurlNR7GHQurOczKKzDp1ZR0VapUxpL8aRFG77lztpzLpWzbhgpjcbEjWvaXX8y6uUmigdlgJbrdLCPN8maqVUa2XU0h8NIJny4wihPRPKjePiTa5XTJoToyPfkl1VsrpkzQAAAAAAAAAAh3EehjBvycp8Mcads7LYZm1VWxlapWycN2fsxre6yVoWPevkeuZkBovTbGaxOlPObBmXS206punSlZfCrbgy5c5auOVzFoSlsnpKoY45IeLPgjPsqG5UKDmdzvSRZfqKBrVciGN32wCkXr2LbqnURrbaKSPL3CRrGxWsqdpGtpycI0vUZGsd5COz0hox5N2JYlZSj60zrWBTmtmmJlmMtGkTpcpSx6yoWkW2nJ4za5Qgb72QTq3U3hZqabXq2nWs"
+  },
+  {
+   "post": "ig/bersokrug/18404530414161331",
+   "h": [
+    "f171717165313171",
+    "e96d795959694d3d",
+    "b5959c84666e6f34",
+    "95959c8466666e34",
+    "95959d8c74666e35",
+    "95959c8c64666e34",
+    "3630181313070f36",
+    "2424291819331736",
+    "2c2421110c383736",
+    "2c24261c581a1f36",
+    "24240911060e2f66",
+    "24240911060e2f66",
+    "24240911060e2f66",
+    "24240911060e2f66",
+    "6666666676535171",
+    "5c5c4446464d4945",
+    "7c1c4446d691b935",
+    "7c5c4ccc96b16975",
+    "7c5c4ccc96a56971",
+    "7a1a4646d2912975",
+    "745a4246d2b22e76",
+    "741a4b42d2933376",
+    "c3e3a40131414292",
+    "e7e7e54903674395",
+    "e7e7e56163474395",
+    "e7e76563434743b5",
+    "e7e36561634743b5",
+    "e7e76541434547a7",
+    "e7e76541434547a7",
+    "c7c5c9c1034545a3",
+    "cd8a8ac5c74741a6",
+    "49959486e7474b86",
+    "3172323232404492",
+    "0e26260616162636",
+    "1743233333333333",
+    "0b23333313131333",
+    "1b23333333335333",
+    "1b2b233333337333",
+    "b9b939124b692d25",
+    "b9b93151ec735b33",
+    "39b131116c585d17",
+    "31b131116d595d15",
+    "73313131cdf41736",
+    "73313111cdf49d37",
+    "61696929d9b15d97",
+    "e16149699159a937",
+    "b3b33331b492ca84",
+    "b1b131b1b1b1f1f0"
+   ],
+   "a": "4yM/qrUdjgRQeWPZs+JlLpFsOrFU0qsjKaHSUl4/rE62tBta6iEtiNrrLeUlhykc1uEViY8cyVIWiRq6UmzNzNpRhaOSWHKWOiVFTp3XrmhVE8H2eFinZk4JtefdWJq0ZUspnSsx145U/KtBVrIMzzRcTqNTVabCoajaDKrwEytcVKypZTbbTjapx1C5qkpXnawsF9TKhXdT4XKOTSm2Cko0JYyQsFFbaxuUypYk6fBSJbVMauclPlrYbO1Kk5N09WFIvFE1t54l632otyMq3draRayU9pjHJmtrXIUX1M7rYUm3hhQqz9ORFXU/ondbGMdzjj0w8E6Nj3HYCvOkqllXk62zuJVSJrFKYVtvpZZOwW4tTW1aPadaTCUj0t6qlMtr0KgtdZ6S1cll1Oo72YRqU5XJa66Sa73UTJuoJJdlKWtmVpslyhokjZVVcrKmSpQzLk3qpVVSNZOq3DInzWo21WiZ20uqpq0So0lGxaRz2erfnS4VRNLLqiVTkakOFnnS4m1dKaekj1M8U8tSWMSs67Or4y0XlG7K34NZKpwxUFbK0pqtJy3PFF7qMdvODU9Jspso9FgmpsNMtfark1YYpLBZ06wsvbJVTQeqqnObnRJtt6Zq1dVq"
   }
  ],
  "ready": {
-  "cid": "17955651069085116",
-  "post": "ig/kloperisos/18105547262692237",
-  "caption": "POV: решил пошутить над пассажирами автобуса",
-  "at": 1796975002.0008118
+  "cid": "17955671628085116",
+  "post": "ig/bersokrug/18404530414161331",
+  "caption": "Когда решил сломать логику мамы",
+  "at": 1796982171.2533164
  }
 }
