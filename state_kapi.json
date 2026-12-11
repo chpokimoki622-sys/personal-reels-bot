@@ -32,7 +32,8 @@
   "ig/vikushii66/18108544010022343",
   "ig/cool_kryg/18133535803858082",
   "ig/kloperisos/18105547262692237",
-  "ig/bersokrug/18404530414161331"
+  "ig/bersokrug/18404530414161331",
+  "ig/kloperisos/18117832625141025"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -67,7 +68,8 @@
   "f8d9e4560c0c9c9c",
   "e0e189c8c494d1e0",
   "2b25e4c4cd153532",
-  "d8d81b0b2f3dba68"
+  "d8d81b0b2f3dba68",
+  "69ccccd4c1616107"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -285,9 +287,15 @@
    "media_id": "18146908210611762",
    "link": "https://www.instagram.com/reel/DgzOAwQh0ea/",
    "time": "2026-12-11 09:40"
+  },
+  {
+   "post": "ig/bersokrug/18404530414161331",
+   "media_id": "17969784705254994",
+   "link": "https://www.instagram.com/reel/Dgzbr_-tFPP/",
+   "time": "2026-12-11 11:40"
   }
  ],
- "runs": 29,
+ "runs": 30,
  "token_checked": "2026-12-11",
  "frames": [
   {
@@ -1597,12 +1605,44 @@
     "b1b131b1b1b1f1f0"
    ],
    "a": "4yM/qrUdjgRQeWPZs+JlLpFsOrFU0qsjKaHSUl4/rE62tBta6iEtiNrrLeUlhykc1uEViY8cyVIWiRq6UmzNzNpRhaOSWHKWOiVFTp3XrmhVE8H2eFinZk4JtefdWJq0ZUspnSsx145U/KtBVrIMzzRcTqNTVabCoajaDKrwEytcVKypZTbbTjapx1C5qkpXnawsF9TKhXdT4XKOTSm2Cko0JYyQsFFbaxuUypYk6fBSJbVMauclPlrYbO1Kk5N09WFIvFE1t54l632otyMq3draRayU9pjHJmtrXIUX1M7rYUm3hhQqz9ORFXU/ondbGMdzjj0w8E6Nj3HYCvOkqllXk62zuJVSJrFKYVtvpZZOwW4tTW1aPadaTCUj0t6qlMtr0KgtdZ6S1cll1Oo72YRqU5XJa66Sa73UTJuoJJdlKWtmVpslyhokjZVVcrKmSpQzLk3qpVVSNZOq3DInzWo21WiZ20uqpq0So0lGxaRz2erfnS4VRNLLqiVTkakOFnnS4m1dKaekj1M8U8tSWMSs67Or4y0XlG7K34NZKpwxUFbK0pqtJy3PFF7qMdvODU9Jspso9FgmpsNMtfark1YYpLBZ06wsvbJVTQeqqnObnRJtt6Zq1dVq"
+  },
+  {
+   "post": "ig/kloperisos/18117832625141025",
+   "h": [
+    "f4d870fcf0d0e88c",
+    "242c14720ee4c8c1",
+    "26a68c540ae0c8d1",
+    "93d3c78d85f1e064",
+    "9393938f99c1d264",
+    "939286b38fe2c468",
+    "b6a6a68e328ae0c8",
+    "b6a68eb2a2e2c8e1",
+    "cccc3c6cacccb8e1",
+    "94f0f0f0f0c0c1c3",
+    "fcf8f8f0e0c0c31e",
+    "e9e3c5c96360b430",
+    "d6c6dad2f26868e0",
+    "a68496a2e0e861e0",
+    "e0e86c4c8c98c4c1",
+    "e82c6c4c4c56e4e0",
+    "8c9c24a4c0d0c2c4",
+    "a4a48c96cee06860",
+    "a48496b6e4c8e0c1",
+    "a4a48c94b6e4c8e0",
+    "7496d6c68adae260",
+    "7496d6c68af2f268",
+    "e2d3e2ea6870f0b4",
+    "d6d2c6cad3f268f0",
+    "e0c4a48494b2f4e8",
+    "f0f8f4f4f8d2e69c"
+   ],
+   "a": "FlerrYWoR1k7xqWrKXRusExN0iGpm63eVicpWNmiOu3HXzHUSyo0HUmK1c6qsXSa1tGrtm1alkxKsw1utItZvWsxtLaKzoGdtNfqY1ZApK1botQaUs0tbz8lxXFqmSmumCl1MB6qLE7ToXlclrMry6wuWVhTsarkXEq2sGublCwKR9O4tJOJT2s83cNSlNpwLbtVrZZkGg/LzrDUFavOMOXZW6Qyq45WK9krTskxBd10R1ZiqBmTF3XWy3GWJCvtRpxCb7HKasw="
   }
  ],
  "ready": {
-  "cid": "17955671628085116",
-  "post": "ig/bersokrug/18404530414161331",
-  "caption": "Когда решил сломать логику мамы",
-  "at": 1796982171.2533164
+  "cid": "17955693597085116",
+  "post": "ig/kloperisos/18117832625141025",
+  "caption": "Когда работал в свой выходной",
+  "at": 1796989361.6708622
  }
 }
