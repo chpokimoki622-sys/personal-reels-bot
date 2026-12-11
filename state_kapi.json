@@ -38,7 +38,8 @@
   "ig/bersokrug/18104278529417483",
   "ig/cool_kryg/17915118162481676",
   "ig/cool_kryg/18135033325860353",
-  "ig/kinodavalko/17963852118253646"
+  "ig/kinodavalko/17963852118253646",
+  "ig/kloperisos/18431094736148785"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -79,7 +80,8 @@
   "f0c0d8c8f1f0f478",
   "e4c849707464b133",
   "8ece42538c18d8f8",
-  "f8d2b2e2e2a30ebc"
+  "f8d2b2e2e2a30ebc",
+  "dbd9a5363727d9d9"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -133,7 +135,8 @@
   "ig/gus_krug/18183983860448088",
   "ig/dragonvkruge/18404235367163283",
   "ig/dragonvkruge/18122553124989120",
-  "ig/kinodavalko/18232763836327470"
+  "ig/kinodavalko/18232763836327470",
+  "ig/kloperisos/17926926624449972"
  ],
  "posted": [
   {
@@ -345,9 +348,15 @@
    "media_id": "18396157303226734",
    "link": "https://www.instagram.com/reel/Dg0SqjMuBiP/",
    "time": "2026-12-11 18:40"
+  },
+  {
+   "post": "ig/kinodavalko/17963852118253646",
+   "media_id": "18005684153816453",
+   "link": "https://www.instagram.com/reel/Dg0ZdlABizV/",
+   "time": "2026-12-11 19:40"
   }
  ],
- "runs": 35,
+ "runs": 36,
  "token_checked": "2026-12-11",
  "frames": [
   {
@@ -1899,12 +1908,53 @@
     "c0f073721d36478f"
    ],
    "a": "rKtAtFNb2+mulWVq056RUmxsWmtTXMi65a4fla4Rayte/bpcZEOHqq9NWHpKHpLx+SXV0Grdpy5VF5ZqokoVK+lW1aqWGeKymmnJKGyWlSU6alkLqqtJqXSpRVcmTJcWnUFT/CQTk85G/portOm91rKRmd3LrG1bc5KkZmu2dcmpVj7SlGUrlVxySaqVLqa5WkmBvSaWjTN3tctYlPWZOkqNxLFZblZtNG1ParNOsrjYRQ6a0bUqzW3rU5JGx+osOmtVkDVtxpY0eSpSVHeS0o2YOlWFs1ZopdW7quxESJWWLmmpsV7dLA=="
+  },
+  {
+   "post": "ig/kloperisos/18431094736148785",
+   "h": [
+    "7d3c756fbf9ffdac",
+    "2c246727a7a3a3ac",
+    "2ca42727a3b1d114",
+    "2ca4272725a3a1a3",
+    "0c9c25a53373f233",
+    "1c2d7373b1b2b333",
+    "0ca63737379c9c53",
+    "5cb2131312529295",
+    "5eb81c1219599a8e",
+    "74b213151353978e",
+    "34b233331150341e",
+    "3ca4273737b52c3e",
+    "3ca4263737b13c0e",
+    "3ca4363737b19c1e",
+    "1ca4363737b59c1e",
+    "04a4373737949c93",
+    "e4921313948eaa21",
+    "d899090949cf8754",
+    "c88c0c0c4dc3c7d0",
+    "ec8484e4654358d4",
+    "eccc8484c5c746c6",
+    "eccc8c94e4c54340",
+    "c8cc8c8c24cdc7d2",
+    "d8c90909294bcbdb",
+    "d293131b585c9990",
+    "b4b63733135692b3",
+    "bca4373733149c99",
+    "9c9c273733b39c99",
+    "9c1b3363a1a4a666",
+    "181a47c743e1ce6e",
+    "184a666f6968e2ef",
+    "c89c9f97818d8e9a",
+    "e7677332cef8f0e4",
+    "d8c8cc58b16cbcf9",
+    "e5bbdddfdf9fedfc"
+   ],
+   "a": "WOummKe0dmOpMluJ0iZS7a1ZrZPWblLHLZi0FFalJdjZlMHKKq1oZclptppylaxIUjOpqljJlNatXrYh3eiwqidXW+GGVCmPrqjUc2GfynEVxTkrKZTUWCqNKabVnZYgTGWyWEuiLk1V8iuJyZeWbsI5RXEsQiqt02SLlbSOWbzqWFBmc9FabaWrt1JMnYksEv01Ramj1UPWnNoiZYylWhtxd2pi1Z2qS7mLVXWGOi7dWSYvDiVYkMoapYRI3dZyqQ/W7I1Vc6ok5dGajiRZWWVjgpCeyd0EPp/Ssmw7pbolhbP6W9vWKUuMtWK2YVonVvIpHRWjajC2ZKZSqdiK8kq3UeTjS5QuOOSkFFofFU8="
   }
  ],
  "ready": {
-  "cid": "17955784857085116",
-  "post": "ig/kinodavalko/17963852118253646",
-  "caption": "POV: ты Питер Паркер после тяжелого дня",
-  "at": 1797014558.6380086
+  "cid": "17955793515085116",
+  "post": "ig/kloperisos/18431094736148785",
+  "caption": "POV: зашёл в магазин и пытаешься сэкономить",
+  "at": 1797018150.6352062
  }
 }
