@@ -36,7 +36,8 @@
   "ig/kloperisos/18117832625141025",
   "ig/bersokrug/18112521449339960",
   "ig/bersokrug/18104278529417483",
-  "ig/cool_kryg/17915118162481676"
+  "ig/cool_kryg/17915118162481676",
+  "ig/cool_kryg/18135033325860353"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -75,7 +76,8 @@
   "69ccccd4c1616107",
   "f0a6a62625e2da58",
   "f0c0d8c8f1f0f478",
-  "e4c849707464b133"
+  "e4c849707464b133",
+  "8ece42538c18d8f8"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -125,7 +127,10 @@
   "ig/kloperisos/18122401423807139",
   "ig/cool_kryg/17981991963157733",
   "ig/cool_kryg/18160301032513970",
-  "ig/cool_kryg/18413644870091364"
+  "ig/cool_kryg/18413644870091364",
+  "ig/gus_krug/18183983860448088",
+  "ig/dragonvkruge/18404235367163283",
+  "ig/dragonvkruge/18122553124989120"
  ],
  "posted": [
   {
@@ -325,9 +330,15 @@
    "media_id": "18018174180003010",
    "link": "https://www.instagram.com/reel/Dg0FFAPh3KE/",
    "time": "2026-12-11 16:40"
+  },
+  {
+   "post": "ig/cool_kryg/17915118162481676",
+   "media_id": "18124775618616092",
+   "link": "https://www.instagram.com/reel/Dg0L1HfBJ3l/",
+   "time": "2026-12-11 17:40"
   }
  ],
- "runs": 33,
+ "runs": 34,
  "token_checked": "2026-12-11",
  "frames": [
   {
@@ -1798,12 +1809,57 @@
     "b8d0a22624208820"
    ],
    "a": "XiO4csGdk9pqJUzNRhosabW12mH6JGifzVJG6rsEwTYtS1ZbqI23nqR7W7Wzyk8lb3Xact4KIdWYvBwBY+SsUmMrsdLQNrLFbaxXXgjp95hmZ9JKbZWOazOVpWrDnhFaI2FY0GedOb2Zmt4Af1ZYqZAiJkVN3UqGpn0xvHtTZTUySrWMG+unjdZWqXlYpI7j2hZlyqrY0CVZxbM6WJXGxK0qc0tFuWSOm0dJMKK9V5w5Jq1pIJNZaa9JlqCwVsiNTqVZwnYbTOmn2hsUCWDg29QmJinZ0q+4FEbaw7Y9g5J9q1pLuLctkqZI"
+  },
+  {
+   "post": "ig/cool_kryg/18135033325860353",
+   "h": [
+    "8c8c9c244fcfdf9d",
+    "c989d9342edcdc9c",
+    "cb93d13d2cdcdc9c",
+    "cb99d9140e6efe9e",
+    "cd89c896ae6eff9d",
+    "cd8ccc97a72fff9f",
+    "cd8ccc97a72fff9e",
+    "cfcccc95a72f7e5e",
+    "cdcccc55a7af7f5e",
+    "4fc4cc55a7af3f5e",
+    "4fc4ce56a7a73f5e",
+    "4dc6ce56a7a77f5e",
+    "ce86cf53a7af4fce",
+    "ce8ece53a78f4fce",
+    "4dc6ce53b7a777da",
+    "4ec6ce4fb7a76fce",
+    "2535b94b5f5f5d5f",
+    "2575794f5f5f5f9f",
+    "2737b94f5f5f5b9f",
+    "a436ba4f5e5f5b96",
+    "b4b6ba6f0e4f7dde",
+    "b4b6b82f8f6f3fdf",
+    "94d6bc2faf6f2fdf",
+    "94d63c2eae2f2fdb",
+    "d4d6582fae2f2fdb",
+    "d6d6592dae2eaf9b",
+    "d6d75d2dab6f2f9b",
+    "96d75d2daf6f2f9b",
+    "96d7192daf2f2fdb",
+    "d6d7192daf6f6fdb",
+    "96d6392dae2f2fdb",
+    "96d6b92f2f6f2fdb",
+    "96d6b82e2e6c2dde",
+    "96d4b82eae6e2ede",
+    "96d21c2eae2e2cde",
+    "96923d2daf2bafdd",
+    "d6d33d2faf6faedf",
+    "d7d7bd2eae2f2f1b",
+    "d453532daea7af8b"
+   ],
+   "a": "qObUT4q0lTnSVL2pRpPHOrzNS0NjhzqxhSBc1auO1ltNJUZbuNYVqWtark5SlSXN1Kab1uUpki5BWybFVi2pHzyzmUTUWmvNLbr2lPVkVsmrmRx305KmViHpyhYVk1t1Va3qyq9QEa2jUmrl1m1n2qy4UxWzamUxXfamjafLXBajVFaqZ3HSmC1nktqJlmpM0lvyMyndKh0xUsWy4ayOtLUZm1Rt6FezwjKtTVtrYsed/5MwTt32ji06kuXBVsZaPcVC2KktG6KUcraN6eI1VauS10IoK3OWjXFyhupyFI2dmqnotmJZ3IxVKqvHFjmri5v01Bhtw7Y2m3GjjVOKqGK63TYqzVqkVWuskrm0V5u0NV/Ki9il0lgWQmeVuI3VIqplVdJqlVRVqzalal2Rrl5JoTKeyg=="
   }
  ],
  "ready": {
-  "cid": "17955759132085116",
-  "post": "ig/cool_kryg/17915118162481676",
-  "caption": "Когда Москва говно",
-  "at": 1797007411.8214543
+  "cid": "17955772755085116",
+  "post": "ig/cool_kryg/18135033325860353",
+  "caption": "Когда работается забись",
+  "at": 1797010994.836585
  }
 }
