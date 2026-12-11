@@ -33,7 +33,8 @@
   "ig/cool_kryg/18133535803858082",
   "ig/kloperisos/18105547262692237",
   "ig/bersokrug/18404530414161331",
-  "ig/kloperisos/18117832625141025"
+  "ig/kloperisos/18117832625141025",
+  "ig/bersokrug/18112521449339960"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -69,7 +70,8 @@
   "e0e189c8c494d1e0",
   "2b25e4c4cd153532",
   "d8d81b0b2f3dba68",
-  "69ccccd4c1616107"
+  "69ccccd4c1616107",
+  "f0a6a62625e2da58"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -111,7 +113,8 @@
   "ig/vikushii66/17992777062115813",
   "ig/vikushii66/18656463001054722",
   "ig/cool_kryg/17917980663486493",
-  "ig/kloperisos/18123128644976842"
+  "ig/kloperisos/18123128644976842",
+  "ig/black_stasik/18106089104467297"
  ],
  "posted": [
   {
@@ -293,9 +296,15 @@
    "media_id": "17969784705254994",
    "link": "https://www.instagram.com/reel/Dgzbr_-tFPP/",
    "time": "2026-12-11 11:40"
+  },
+  {
+   "post": "ig/kloperisos/18117832625141025",
+   "media_id": "18079438499619176",
+   "link": "https://www.instagram.com/reel/DgzpZgBiFmM/",
+   "time": "2026-12-11 13:40"
   }
  ],
- "runs": 30,
+ "runs": 31,
  "token_checked": "2026-12-11",
  "frames": [
   {
@@ -1637,12 +1646,51 @@
     "f0f8f4f4f8d2e69c"
    ],
    "a": "FlerrYWoR1k7xqWrKXRusExN0iGpm63eVicpWNmiOu3HXzHUSyo0HUmK1c6qsXSa1tGrtm1alkxKsw1utItZvWsxtLaKzoGdtNfqY1ZApK1botQaUs0tbz8lxXFqmSmumCl1MB6qLE7ToXlclrMry6wuWVhTsarkXEq2sGublCwKR9O4tJOJT2s83cNSlNpwLbtVrZZkGg/LzrDUFavOMOXZW6Qyq45WK9krTskxBd10R1ZiqBmTF3XWy3GWJCvtRpxCb7HKasw="
+  },
+  {
+   "post": "ig/bersokrug/18112521449339960",
+   "h": [
+    "7321257776c0d195",
+    "6321656766c4c1d5",
+    "6329656766ccc1d1",
+    "6329656766ccc191",
+    "6325657364c8c391",
+    "6325676742c6c687",
+    "7325677353cfc6cd",
+    "732567735387859c",
+    "73256773734b089d",
+    "73256773634deddd",
+    "732563f3f397cc9d",
+    "732763d3d3d5cd9c",
+    "73256353c3c3cd9c",
+    "732567535385ce89",
+    "73256772309b8a9d",
+    "7325e1f3635f4dd9",
+    "73256113335e4e5d",
+    "732561736366662f",
+    "73256173636e4e1d",
+    "73256373636e5e1d",
+    "732763737346ce3f",
+    "732763f3e344461b",
+    "732763f1c1eb6637",
+    "722363f3c1e9f53d",
+    "72236373c0c9dd7d",
+    "72236363c1c8cded",
+    "72236361c96c2c8c",
+    "732361e5c5e3668e",
+    "722363f1e363e086",
+    "72236377c3e4e48c",
+    "73256363cbc84c95",
+    "73276743d3d1d4b5",
+    "7b276767b3b0aaaf"
+   ],
+   "a": "xjTHlsMiPMm9mSxVk1bGumPLuRWOzkspkcZc2C4hh5ppLXJpztYbqVUx6mxN1rpNdWkJllZJqxDQiqN13ZwSa+WWbU3Uv6ps0rpWg1RFyW5kObdGlZonqcpMkNNNDSuxtGbdwrazKi1M2a4iZG1RmloZW6qtmvlSiXRWsa1tVoYrMbK6TUSUumdb6o0VEpEvKtKsIkmP0nSVVsQpKpMz5FjRux4MrcZSxw45+ZxRnARnyjOzOIOaiOdUtBIYrwbhx1QYmx2xhs3wJDhbr9mXq14rrBl54Eb+k6ssUtNVQ7pqc7XEVImqMmSp01Irs7RYSqplpbrSZD0qebGKcneJCnhZhbMahg=="
   }
  ],
  "ready": {
-  "cid": "17955693597085116",
-  "post": "ig/kloperisos/18117832625141025",
-  "caption": "Когда работал в свой выходной",
-  "at": 1796989361.6708622
+  "cid": "17955718977085116",
+  "post": "ig/bersokrug/18112521449339960",
+  "caption": "Когда открываешь мороженое",
+  "at": 1796996587.0340934
  }
 }
