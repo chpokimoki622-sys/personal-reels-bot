@@ -29,7 +29,8 @@
   "ig/vikushii66/18445372888178947",
   "ig/vikushii66/18086090300341893",
   "ig/vikushii66/18128628988931174",
-  "ig/vikushii66/18108544010022343"
+  "ig/vikushii66/18108544010022343",
+  "ig/cool_kryg/18133535803858082"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -61,7 +62,8 @@
   "71716cec696161f0",
   "f0faf2f93810e096",
   "e6f6a6a7e7e3b3a6",
-  "f8d9e4560c0c9c9c"
+  "f8d9e4560c0c9c9c",
+  "e0e189c8c494d1e0"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -259,10 +261,16 @@
    "media_id": "18475522141184502",
    "link": "https://www.instagram.com/reel/Dgx0pWdzXS2/",
    "time": "2026-12-10 19:40"
+  },
+  {
+   "post": "ig/vikushii66/18108544010022343",
+   "media_id": "18129671990297341",
+   "link": "https://www.instagram.com/reel/Dgx7fZmvgDT/",
+   "time": "2026-12-11 06:40"
   }
  ],
- "runs": 26,
- "token_checked": "2026-12-10",
+ "runs": 27,
+ "token_checked": "2026-12-11",
  "frames": [
   {
    "post": "ig/krugly.prikol/18128039548903219",
@@ -1413,12 +1421,62 @@
     "86cecc98190b4f1f"
    ],
    "a": "apOVq+pVVDQ1VDRWpahJ0RqltVrqlhVpWpO1ekqWlWuqpFVdxcyprGheSadVaarO1RHKlvVpSnV1mop2JompqiurSzJLhrt7UqWqW02kqqpRhbKoUVWqito6XptQHJRimNKUTG6V9TacVOdUlFSSLseFXLelapI1dVNleTWbZiKbje5WnUaLlGqrXVSiKqmbUead2WVJqlVWpWtWkTa6ts6oMVbVd6qNSnKzh2uqpSlrqSulylStTlJV"
+  },
+  {
+   "post": "ig/cool_kryg/18133535803858082",
+   "h": [
+    "d0717020e0d019d9",
+    "5258584c66e66664",
+    "a43050584c4c6c69",
+    "84b010584864e464",
+    "0918406030b888c8",
+    "18300c2420b09884",
+    "c3c3010100e26262",
+    "062420b098c8c662",
+    "58c8c060302c8c8c",
+    "c3613119109193a3",
+    "b199cccc68d1c0c4",
+    "e4064adbc1889c8c",
+    "c9616030988ccccc",
+    "f613c9dcd4c48896",
+    "ccf0e7e2e2e7e7e3",
+    "a80c949293301a90",
+    "928ac9c1cc9c8cc1",
+    "ac24929189988c8a",
+    "cb81e4e4c0ccc6c4",
+    "60b0908c44e66664",
+    "c14159584c4e6363",
+    "50586c6422665232",
+    "5343a1b199d95082",
+    "014161a090908282",
+    "e06084d4c2ca9a98",
+    "315151296d2951e1",
+    "014961a1b199c9d9",
+    "6884d4d2c2988880",
+    "2b1292939c9f130a",
+    "1d0989c94d498c1a",
+    "070c08080c0ec8c6",
+    "0e0c0c0c8fc8c404",
+    "d6507ceeb3b3bbde",
+    "b79999988ccbfc78",
+    "3131e0e4c48cb8e9",
+    "ff7bbd587ae86233",
+    "e0f2dae8e0f0c090",
+    "f4e4e0f2dae8e8b0",
+    "fe7abeb4d4c0c136",
+    "c8c0e4a49090a10c",
+    "0610831f3ef4d089",
+    "23cfbe74e3e0e6a1",
+    "fffffefffffb4951",
+    "e8ececf8dbf9f8dc"
+   ],
+   "a": "Q7JlVNyqFmSrmy2XGk/h3Och6irUrd3SZMM5qcrbUjWx9M4odGEcQd0uqx5aXq6SSk1Xduz9eSCPsKYPGc7sQcpStSFLMjLYbKXSRj0MpL+o81tuwUx0I7gh4ylMR1VYLyO2mLtuVPlsG5sWqvWmqnVF4lJcNLbaE6fqwRdPGh+kFFWP6rLNAqSfOZ5WJMRr6fgWS6VAkqJqnU3bLiW+1bVyiaFrkgzctHu5uEZmw95m8jvNtO1PEh2ZxnUpy50CMp7jMNSxpCYLLL0JVoJaXa7mCaqiVUNyGamu1hJjVT2qqkbclXIKqayVYXQXgzx0a+uSXaROkxoptpMxwShmy8mwNgI6Va261G3UY9WQKltbvObuSiU04z5dmJr1ls1CkjBlWeH43JdSLi5NpbI1karQVQoojaGJVLOeZstKR+U0VXpKjV9O8DW+wjE7tGMuRU0d9ZYMahM1OcvumIA6Nkfb5UyYqxCX5WhFU4lputXqKhbUFkNdhqm5VrwqQzXmMWPCvg156rCS1w=="
   }
  ],
  "ready": {
-  "cid": "17955545910085116",
-  "post": "ig/vikushii66/18108544010022343",
-  "caption": "Когда решил разбить копилку ради мечты",
-  "at": 1796931735.6669443
+  "cid": "17955640851085116",
+  "post": "ig/cool_kryg/18133535803858082",
+  "caption": "POV: идешь домой после вечеринки",
+  "at": 1796971361.9921973
  }
 }
