@@ -30,7 +30,8 @@
   "ig/vikushii66/18086090300341893",
   "ig/vikushii66/18128628988931174",
   "ig/vikushii66/18108544010022343",
-  "ig/cool_kryg/18133535803858082"
+  "ig/cool_kryg/18133535803858082",
+  "ig/kloperisos/18105547262692237"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -63,7 +64,8 @@
   "f0faf2f93810e096",
   "e6f6a6a7e7e3b3a6",
   "f8d9e4560c0c9c9c",
-  "e0e189c8c494d1e0"
+  "e0e189c8c494d1e0",
+  "2b25e4c4cd153532"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -103,7 +105,8 @@
   "ig/vikushii66/18025883618726304",
   "ig/vikushii66/17924674950244931",
   "ig/vikushii66/17992777062115813",
-  "ig/vikushii66/18656463001054722"
+  "ig/vikushii66/18656463001054722",
+  "ig/cool_kryg/17917980663486493"
  ],
  "posted": [
   {
@@ -267,9 +270,15 @@
    "media_id": "18129671990297341",
    "link": "https://www.instagram.com/reel/Dgx7fZmvgDT/",
    "time": "2026-12-11 06:40"
+  },
+  {
+   "post": "ig/cool_kryg/18133535803858082",
+   "media_id": "18103421312672323",
+   "link": "https://www.instagram.com/reel/DgzHEOnCvy7/",
+   "time": "2026-12-11 07:40"
   }
  ],
- "runs": 27,
+ "runs": 28,
  "token_checked": "2026-12-11",
  "frames": [
   {
@@ -1471,12 +1480,66 @@
     "e8ececf8dbf9f8dc"
    ],
    "a": "Q7JlVNyqFmSrmy2XGk/h3Och6irUrd3SZMM5qcrbUjWx9M4odGEcQd0uqx5aXq6SSk1Xduz9eSCPsKYPGc7sQcpStSFLMjLYbKXSRj0MpL+o81tuwUx0I7gh4ylMR1VYLyO2mLtuVPlsG5sWqvWmqnVF4lJcNLbaE6fqwRdPGh+kFFWP6rLNAqSfOZ5WJMRr6fgWS6VAkqJqnU3bLiW+1bVyiaFrkgzctHu5uEZmw95m8jvNtO1PEh2ZxnUpy50CMp7jMNSxpCYLLL0JVoJaXa7mCaqiVUNyGamu1hJjVT2qqkbclXIKqayVYXQXgzx0a+uSXaROkxoptpMxwShmy8mwNgI6Va261G3UY9WQKltbvObuSiU04z5dmJr1ls1CkjBlWeH43JdSLi5NpbI1karQVQoojaGJVLOeZstKR+U0VXpKjV9O8DW+wjE7tGMuRU0d9ZYMahM1OcvumIA6Nkfb5UyYqxCX5WhFU4lputXqKhbUFkNdhqm5VrwqQzXmMWPCvg156rCS1w=="
+  },
+  {
+   "post": "ig/kloperisos/18105547262692237",
+   "h": [
+    "c8f48ca409195959",
+    "b363c3cb4e36162e",
+    "252426242d3c0a72",
+    "f3f3f1a6262cb9d9",
+    "b2f3f0d6b71e4d6d",
+    "f9f9d852171e4c7d",
+    "bbb9d2b7364e585c",
+    "bcbc7c7c242d0d92",
+    "98b0b1adad9c9c9c",
+    "d85dcda831737338",
+    "cd22703456868d4d",
+    "8c9d9c998ec7e567",
+    "20a4c1c8d65b2c64",
+    "a68e06a2aaacb85c",
+    "726233363237321c",
+    "8e969682aebc581c",
+    "a577f2b373f2a3f2",
+    "b4b89d63e36dede1",
+    "66f0399905c6c9db",
+    "57d0b7a3480c8c8d",
+    "65a9998b9ba3911b",
+    "c8803476f5f17551",
+    "60c0843373797968",
+    "c98bb39cc465d0c0",
+    "b7b7535839b1b998",
+    "5a5a395b72f3ab2a",
+    "f3f0726337333336",
+    "496927a38f97932b",
+    "e9dcdc4d31e3d353",
+    "8a68f1e46c8e17cb",
+    "dc5656cf26343437",
+    "37b399c9cbcb4b94",
+    "80846ce4f3f3f1d1",
+    "66c0843676797979",
+    "0199dacbdbd8db97",
+    "2626a5e3e925286f",
+    "3626b4b7a52e3697",
+    "2031929797947023",
+    "6173959696946222",
+    "6859696b33737165",
+    "113834080e26260c",
+    "113834080e26260c",
+    "d570133716152a2b",
+    "3099dadbcb301111",
+    "91d2d3d696aa2319",
+    "9991566e6ebcc187",
+    "d2f07a5a7a6b5b73",
+    "d2f07a7a7a6b5b73"
+   ],
+   "a": "lVlMimnZlqKjNkldUg6LfaW6ekHNhqaGWrrZ2RYMShfl8Sc2DmXVKio1peTWm9txpo4qmvVh1NeBuB4vrbCmVFpLo44ZNbGl5ea5ElP2hAlrdeqKtWBJWYe2pNFRLqfC2Ba1Ck41b4t5Zrua1KzyYYTak71ItW1it0rGuYuOMUbMqftFtt6cI0vUpMsdJLdjCZaurlNR7GHQurOczKKzDp1ZR0VapUxpL8aRFG77lztpzLpWzbhgpjcbEjWvaXX8y6uUmigdlgJbrdLCPN8maqVUa2XU0h8NIJny4wihPRPKjePiTa5XTJoToyPfkl1VsrpkzQAAAAAAAAAAh3EehjBvycp8Mcads7LYZm1VWxlapWycN2fsxre6yVoWPevkeuZkBovTbGaxOlPObBmXS206punSlZfCrbgy5c5auOVzFoSlsnpKoY45IeLPgjPsqG5UKDmdzvSRZfqKBrVciGN32wCkXr2LbqnURrbaKSPL3CRrGxWsqdpGtpycI0vUZGsd5COz0hox5N2JYlZSj60zrWBTmtmmJlmMtGkTpcpSx6yoWkW2nJ4za5Qgb72QTq3U3hZqabXq2nWs"
   }
  ],
  "ready": {
-  "cid": "17955640851085116",
-  "post": "ig/cool_kryg/18133535803858082",
-  "caption": "POV: идешь домой после вечеринки",
-  "at": 1796971361.9921973
+  "cid": "17955651069085116",
+  "post": "ig/kloperisos/18105547262692237",
+  "caption": "POV: решил пошутить над пассажирами автобуса",
+  "at": 1796975002.0008118
  }
 }
