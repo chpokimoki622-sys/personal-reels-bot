@@ -67,6 +67,38 @@ def parse_secret(text):
 _PAGE_TOKEN = {}
 
 
+_PAGES = {}
+
+
+def _pages(tok):
+    """Our Facebook Pages with their keys — asked once per run for all channels (fewer calls to Meta).
+    Meta sometimes does not answer or says «too many calls»: then ask again a little later.
+    None when it still fails (the next call tries again)."""
+    if tok in _PAGES:
+        return _PAGES[tok]
+    import time as _time
+    import urllib.error
+    import urllib.parse
+    q = urllib.parse.urlencode({"fields": "access_token,instagram_business_account", "limit": 100, "access_token": tok})
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(f"https://graph.facebook.com/v27.0/me/accounts?{q}", timeout=60) as r:
+                _PAGES[tok] = json.load(r).get("data", [])
+                return _PAGES[tok]
+        except urllib.error.HTTPError as e:
+            why = f"HTTP {e.code}: {e.read()[:200].decode('utf-8', 'replace')}"
+            if e.code in (400, 401, 403) and b"#4" not in why.encode() and "limit" not in why.lower():
+                print(f"Страницы Facebook не получены ({why}) — ключ, видимо, страницы, а не пользователя", flush=True)
+                _PAGES[tok] = None
+                return None
+        except Exception as e:
+            why = type(e).__name__
+        print(f"Facebook не ответил про страницы ({why}), попытка {attempt + 1} из 4", flush=True)
+        if attempt < 3:
+            _time.sleep(10 * (attempt + 1))
+    return None
+
+
 def page_token(data, strict=False):
     """The secret may hold the long-lived user key (from «Продлить маркер доступа»): then take from it the
     never-expiring key of the Page our Instagram is linked to. A Page key stays as it is.
@@ -76,23 +108,18 @@ def page_token(data, strict=False):
         return tok
     if (tok, ig, strict) in _PAGE_TOKEN:
         return _PAGE_TOKEN[(tok, ig, strict)]
-    import urllib.parse
     res = None
-    try:
-        q = urllib.parse.urlencode({"fields": "access_token,instagram_business_account", "limit": 100, "access_token": tok})
-        with urllib.request.urlopen(f"https://graph.facebook.com/v27.0/me/accounts?{q}", timeout=60) as r:
-            pages = json.load(r).get("data", [])
-        for pg in pages:
-            if str((pg.get("instagram_business_account") or {}).get("id")) == ig and pg.get("access_token"):
-                res = pg["access_token"]
-                break
-    except Exception:
-        pass  # already a Page key (or Meta did not answer — the key is used as it is)
+    pages = _pages(tok)
+    for pg in pages or []:
+        if str((pg.get("instagram_business_account") or {}).get("id")) == ig and pg.get("access_token"):
+            res = pg["access_token"]
+            break
     if res is None:
         res = "" if strict else tok
     if res and os.environ.get("GITHUB_ACTIONS"):
         print(f"::add-mask::{res}", flush=True)  # the repository is public: keys must never reach the logs
-    _PAGE_TOKEN[(tok, ig, strict)] = res
+    if pages is not None or res:
+        _PAGE_TOKEN[(tok, ig, strict)] = res
     return res
 
 
