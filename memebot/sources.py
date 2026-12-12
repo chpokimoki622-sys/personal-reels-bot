@@ -59,37 +59,68 @@ class MetaBlocked(RuntimeError):
     pass
 
 
-def ig_posts(cfg, username, pages=6, state=None, check_banner=False):
-    """Videos of an Instagram «кружок» account with their view counts (newest ~300: 3 channels × 10 a day use up
-    the fresh hits, so older ones that took off are taken too — still only from 50 thousand views).
-    The listing is kept for 12 hours in state, so the bot asks Meta rarely (many calls look like «unusual activity»)."""
-    import time as _t
+def _ig_page(cfg, username, after=None):
+    """One page (50 newest after the cursor) of an account's videos: (media, next_cursor). Raises on API errors."""
     from . import insta
+    page = f".after({after})" if after else ""
+    f = (f"business_discovery.username({username}){{media.limit(50){page}"
+         "{id,media_type,view_count,media_url,permalink,timestamp}}")
+    d = insta.api(cfg, insta.user_id(cfg), fields=f)["business_discovery"]["media"]
+    media = [{k: m.get(k) for k in ("id", "view_count", "media_url", "permalink", "timestamp")}
+             for m in d.get("data", []) if m.get("media_type") == "VIDEO" and m.get("media_url")]
+    nxt = d.get("paging", {}).get("cursors", {}).get("after")
+    return media, (nxt if d.get("data") else None)
+
+
+def ig_posts(cfg, username, pages=6, state=None, check_banner=False):
+    """Videos of an Instagram «кружок» account with their view counts (newest ~300: our channels use up
+    the fresh hits, so older ones that took off are taken too — still only from min_views).
+    Meta allows the app ~200 calls an hour for all our bots together, so the listing is kept in state:
+    a full listing (up to 6 pages) at most every 3 days per account (spread over the day), in between only the
+    newest page every 12 hours, merged into what is known. An account Instagram does not show is remembered
+    as empty for 12 hours too. When Meta refuses for a while, the last known listing is used."""
+    import time as _t
+    import zlib
     cache = state.data.setdefault("ig_cache", {}) if state is not None else {}
     got = cache.get(username)
-    if (got and _t.time() - got["t"] < 12 * 3600 and got.get("pages", 2) >= pages
+    now = _t.time()
+    if (got and now - got["t"] < 12 * 3600 and got.get("pages", 2) >= pages
             and all("timestamp" in m for m in got["media"])):
         media = got["media"]
     else:
-        media, after = [], None
-        for _ in range(pages):
-            page = f".after({after})" if after else ""
-            f = (f"business_discovery.username({username}){{media.limit(50){page}"
-                 "{id,media_type,view_count,media_url,permalink,timestamp}}")
+        full_t = (got or {}).get("full_t", (got or {}).get("t", 0))
+        spread = zlib.crc32(username.encode()) % (24 * 3600)
+        full = (not got or got.get("pages", 2) < pages or not all("timestamp" in m for m in got["media"])
+                or now - full_t > 72 * 3600 - spread)
+        fresh, after, err = [], None, None
+        for _ in range(pages if full else 1):
             try:
-                d = insta.api(cfg, insta.user_id(cfg), fields=f)["business_discovery"]["media"]
+                m, after = _ig_page(cfg, username, after)
             except Exception as e:
                 if "Cannot call API" in str(e):
                     raise MetaBlocked(str(e)) from None
-                log.warning("Instagram %s: %s", username, e)
+                log.warning("Instagram %s: %s", username, str(e)[:160])
+                err = e
                 break
-            media += [{k: m.get(k) for k in ("id", "view_count", "media_url", "permalink", "timestamp")}
-                      for m in d.get("data", []) if m.get("media_type") == "VIDEO" and m.get("media_url")]
-            after = d.get("paging", {}).get("cursors", {}).get("after")
-            if not after or not d.get("data"):
+            fresh += m
+            if not after:
                 break
-        if media:
-            cache[username] = {"t": _t.time(), "media": media, "pages": pages}
+        transient = err is not None and ("(#4)" in str(err) or "limit" in str(err).lower()
+                                         or "is_transient\":true" in str(err))
+        if transient:
+            media = (got or {}).get("media", [])  # Meta is busy — the last known listing will do
+        elif err is not None and not fresh:  # Instagram does not show the account: remember that for 12 hours
+            media = (got or {}).get("media", [])
+            cache[username] = {"t": now, "media": media, "pages": max(pages, (got or {}).get("pages", 0)),
+                               "full_t": full_t}
+        else:
+            if full:
+                media = fresh
+            else:  # newest page merged into the known listing: new videos added, view counts refreshed
+                ids = {m["id"] for m in fresh}
+                media = fresh + [m for m in got["media"] if m["id"] not in ids]
+            cache[username] = {"t": now, "media": media, "pages": max(pages, (got or {}).get("pages", 0)),
+                               "full_t": now if full else full_t}
     return [{"post": f"ig/{username}/{m['id']}", "video": m["media_url"], "views": m.get("view_count") or 0,
              "text": "", "round": True, "cut": True, "check_banner": check_banner, "channel": username,
              "link": m.get("permalink"), "when": m.get("timestamp") or ""} for m in media]

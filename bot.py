@@ -43,6 +43,20 @@ def load_shared(cfg):
         log.info("Сверка с каналами другого репозитория: прочитано %d, не прочитано %d", len(SHARED), len(SHARED_FAILED))
 
 
+def seed_ig_cache(state):
+    """Source listings the other bot already fetched are taken from its state instead of asking Meta again
+    (Meta allows the app ~200 calls an hour for all our bots together)."""
+    own = state.data.setdefault("ig_cache", {})
+    n = 0
+    for d in SHARED:
+        for u, c in (d.get("ig_cache") or {}).items():
+            if isinstance(c, dict) and c.get("t", 0) > (own.get(u) or {}).get("t", 0):
+                own[u] = c
+                n += 1
+    if n:
+        log.info("Взял у соседнего бота свежие списки роликов: %d источников", n)
+
+
 def taken_elsewhere(state):
     """Memes and fingerprints already used by our other channels — one meme never goes to two of our pages."""
     used, hashes, frames = set(), [], []
@@ -546,6 +560,7 @@ def main():
     args = sys.argv[1:] or ["run"]
     try:
         load_shared(cfg)
+        seed_ig_cache(state)
     except Exception:
         log.error(traceback.format_exc())
     if SHARED_FAILED and state.data.get("shared_warned") != time.strftime("%Y-%m-%d"):  # at most once a day
