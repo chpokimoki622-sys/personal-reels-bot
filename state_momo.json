@@ -175,7 +175,9 @@
   "ig/kinodavalko/18128549129291818",
   "ig/playr.ok/18115479083525313",
   "ig/playr.ok/18082600844756802",
-  "ig/krugooc/17933131083182187"
+  "ig/krugooc/17933131083182187",
+  "ig/kloperisos/17944640724408659",
+  "ig/bersokrug/18120446758840562"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -354,7 +356,9 @@
   "ccfcf8d8d0e1c9a0",
   "22b2929797c3c4e4",
   "c28e1e1e9ecd45da",
-  "f8898999036f1bcd"
+  "f8898999036f1bcd",
+  "1dcf8fcfcfcd070f",
+  "e08264607436c242"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -459,7 +463,10 @@
   "ig/vikushii66/18135446581841095",
   "ig/vikushii66/18142540762729399",
   "ig/playr.ok/18079707284756085",
-  "ig/playr.ok/17948692002371596"
+  "ig/playr.ok/17948692002371596",
+  "ig/kloperisos/18150666466584343",
+  "ig/kloperisos/18189892273423262",
+  "ig/cool_kryg/18131360926894952"
  ],
  "posted": [
   {
@@ -1444,11 +1451,22 @@
    "media_id": "17915509641591660",
    "link": "https://www.instagram.com/reel/Dg2wvFSBVGj/",
    "time": "2026-12-12 17:40"
+  },
+  {
+   "post": "ig/kloperisos/17944640724408659",
+   "media_id": "18109843715204772",
+   "link": "https://www.instagram.com/reel/Dg2-RbIzImV/",
+   "time": "2026-12-12 18:42"
   }
  ],
  "token_checked": "2026-12-12",
- "runs": 151,
- "ready": null,
+ "runs": 152,
+ "ready": {
+  "cid": "17957943912055818",
+  "post": "ig/bersokrug/18120446758840562",
+  "caption": "Когда друг решает помочь на свидании",
+  "at": 1797101055.7845638
+ },
  "frames": [
   {
    "post": "ig/bino.reels/18081542981425596",
@@ -6231,6 +6249,71 @@
     "40c80494363360e3"
    ],
    "a": "VgNVJalMp8pOt6msVU4x4ZoVrCpJHUtaGaazbdZKV7NclGtxqUaknEWupJZbI63Ztm1bRePVmCocWWyQJdbJsaa2U26bbRvT3eKkmuU6Wg2s25dlYsyU+0k11rFnzntsuZNGTiflIbVaSpRytNbKacqpLBmppuYcMk1WttvKqemSU8Gsqx8k4/d2TIGXYGTc03mtuEpH+Gmnn1NEk+hsNTZ5aa6VV7YYpcU2NVtD67A2jYxV5i5j7I9R3MnvKm1sYIwWdqVGWjlah672SWoSemvLlT6ktVmZ4B3a4iQd6Grfk1OOKePWDMCxUrekTVMnq1CpqFTlVN+eaTJqbcG0FZuWpkNUtVvOTDbr6amaVEdTHqM9kMpdWlg15Eim8lOqbFVSDVsi7Y5K46a48tSSqSRG0jXTmnkqWkUWoa1IKZ6kqdZFaVaSOVaYrbFWTzNmqdg0brbGPXf1kKpsSpuKNdVsM9FYCzVtcXU="
+  },
+  {
+   "post": "ig/kloperisos/17944640724408659",
+   "h": [
+    "7478f4ccac9cdcdc",
+    "86078fce9fd6ce0b",
+    "0f4f0fce8f8ece0b",
+    "8d2507cf8fc78e0b",
+    "0e8bcb999d8ddf17",
+    "8e4e0d4d9d1f970f",
+    "0f4f8dcd8cc6cfcf",
+    "c79397e6c6e38607",
+    "c79787e6cece4707",
+    "1152888c9c8ec61e",
+    "8868262ecec6c74d",
+    "c69292e6e6e3e707",
+    "33359ebb9b1f3c1d",
+    "b132bc8fbb1b1e1d",
+    "913a9ec6db5b1cbd",
+    "90ba9ec67b371f9d",
+    "d0b094465b2d0f8d",
+    "b8b296d69b1f3e3d",
+    "b120b49ebb3f3e3d",
+    "7131bf8fbb3f3c3d",
+    "7365afb7333f3c5d",
+    "7365adb7333e3e7f",
+    "712dadb5333e7e7f",
+    "71652d37333e3c3a",
+    "63759db5535e7e3a",
+    "3333871f1b9f9c9d",
+    "3138654c0f9f9c9f"
+   ],
+   "a": "WKJu3SU7psFSpq1aUqVyX63y2Q2s9NIpJHl7xtJyHHGOymMCWP9keqbhUx3LWbEySq17xpn4tjJMLayeUbG2A29NQ7SQLqxTU+k6HKz8UvNTs0jJtIYlaUrHrNq2TUlJEzKqMekN07RMyjUlYV3Cmpw0a0tq6hRNjhaxpXOSbyl1VcZqnLXMydo2jMU1lMI6Y8pxpZisdwqZFaG9QmLKsjVVnsycNWNJa46eynNinDVnmms13oojVbkpphat1cY6lrIYtS3JwWImC0P1xmq5tWxJlpo="
+  },
+  {
+   "post": "ig/bersokrug/18120446758840562",
+   "h": [
+    "7333b4b4f472b3c9",
+    "03c7c4d4d472e38d",
+    "02c5c5d4d4f2e389",
+    "0387a6c4d4626389",
+    "1387e7c4d4e2e389",
+    "1347e6e4d4e2e3c9",
+    "3387c6c4d462e3c9",
+    "23c7e4e4d4e2a3c9",
+    "0387c4c4d4e2e3c9",
+    "03c7c4c4d4e2a389",
+    "0387c4c4d4e2a3c9",
+    "02c7c5e4d4e2a3c9",
+    "6366a4e4f4f2e389",
+    "63e3e5e4c4e2a389",
+    "e3e3e6e4e4e26389",
+    "e3e3e4f4d4f263c9",
+    "63f3d0dcf4f263c9",
+    "6363707c747223c9",
+    "4ae6f3f4f47263c9",
+    "63f3f8ccd4f263cd",
+    "63f3f2f6f57263cd",
+    "63f3f2fcf472634d",
+    "33f3f2d4d4f2634d",
+    "3353f2e4f472a38d",
+    "03c3c2d4d4f2e3cd",
+    "03c3c2c4c4f2a3cd"
+   ],
+   "a": "opPVSDulNCWjnsySWmxpRZbbSSk4qhqrx9bVdOYkZSW20oaktiRaUnlbrSW5ksZoSqoxVXJSCanUVq2tM1O6UkYpsWNd3rWoblWMZhnNcpi50tIyLc1nVrjSSamTVqekSaXGKaXcmrKGtdOaJG1lSjWmpa0cW9qSX1LsaRKXoGibtTSniplJbFPq9KQ4VZVS2pjPUmVpmLblKNyXDbdnPSttWkpNW66kdqYZi6p7lZSvtDRKpU7VVHNWTqliVCqtmXusiBnbZ0o="
   }
  ],
  "short": []

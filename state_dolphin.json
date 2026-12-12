@@ -158,7 +158,9 @@
   "ig/kinodavalko/17915029479475422",
   "ig/krugooc/18124507084961734",
   "ig/playr.ok/18006434102808670",
-  "ig/krugooc/18099535823689504"
+  "ig/krugooc/18099535823689504",
+  "ig/bersokrug/18082321913440002",
+  "ig/bersokrug/17949575121363470"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -319,7 +321,9 @@
   "e4c64249dbce4c22",
   "9e735b49282cdef8",
   "c49696454e4ccd68",
-  "8e871c1c35694ac8"
+  "8e871c1c35694ac8",
+  "f290b94b5a35e270",
+  "ecb0886c63f39c64"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1315,15 +1319,26 @@
    "media_id": "18129446233912267",
    "link": "https://www.instagram.com/reel/Dg2w2UOBN-L/",
    "time": "2026-12-12 17:41"
+  },
+  {
+   "post": "ig/bersokrug/18082321913440002",
+   "media_id": "17970415406984561",
+   "link": "https://www.instagram.com/reel/Dg2-mE_TO0B/",
+   "time": "2026-12-12 18:45"
   }
  ],
- "runs": 150,
+ "runs": 151,
  "token_checked": "2026-12-12",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
- "ready": null,
+ "ready": {
+  "cid": "18117007930946617",
+  "post": "ig/bersokrug/17949575121363470",
+  "caption": "POV: ты снова забыл покормить кота",
+  "at": 1797101225.25592
+ },
  "frames": [
   {
    "post": "ig/cool_kryg/18121088491823089",
@@ -6088,6 +6103,73 @@
     "f0d8de9d991c1043"
    ],
    "a": "rJpbwVlVtI6zZVhKryVZWzZUtytv0dhm5ixS0yV92pYknZtSVSerrJtQLSP6lKmLVXJMV7Ns2pIfj7Aq2pRMU6apD1+0ZFGqKlWdGauWxA0jp2XR0mpIZUhFVLS2Sxsj5HaRnKkfaaWmsl0rsEyaulxlsqI6jUpSVH0iqbTqR9m1GmU1T1RO4tLKqT1tMpOhxMo5NbFdTFneenOdnbUjTZY4bx+y6rXVK1WSspTKWyZNmbaSUSM7XCD7x1RNKjJejLZjrZxzddarWVIWLa3WUrlVDqtzlqytU9KNaTpu57QYaefW0pT7B0npspYteHSjmdR2CqrsC3dVk81ZhNR86nMan22j80piLVWcjpaWAWkYJKfTajJY4aRGNo7JbEIzlBk="
+  },
+  {
+   "post": "ig/bersokrug/18082321913440002",
+   "h": [
+    "723435913535b641",
+    "3e7435cddd34e643",
+    "3e7c35dddc34e6e3",
+    "3e7c34cddd35e661",
+    "3e7636ccdc34e661",
+    "3e3416dc9434a621",
+    "3e34549c1434e621",
+    "3e34149c34346621",
+    "3e34169c34346621",
+    "3e34169c3434e621",
+    "3e14149c34b4e621",
+    "3e34969c7424e621",
+    "3e34b69c7424e621",
+    "3636b69c5434e661",
+    "3736b69e5c34e6e2",
+    "793eb496bd2524e4",
+    "6f7bd76773fce666",
+    "7836676d65cd9a9a",
+    "cccccecece8e1e5e",
+    "cfcdcfc78f174b71",
+    "cecfcdcfce1f2e5e",
+    "8c9c9f9a9e9e1e4e",
+    "9c981e3e1e1c1e3c",
+    "9e333b333b393959",
+    "f3cbdddfd3e64e86",
+    "b4eccd6c784d8d8d",
+    "fdeded796849c888"
+   ],
+   "a": "sFcnzXIm21ptZbKSzCrZtLW3ai1TkkYtqrWS0Fkqrpk67yVn2dIlrbbXlJhNWLKWK6lSUtEiTPWTnKxUqbgYK2JtWdp2JalRmZKkVFoKVeMi5dlaVImKHqbXwW21Klit6lxVhiuliVpmpI5REatVTKqSba2xPorJVdZNM6QdNSMkYZOWTEzizmoqVXGxMxmltMqJ2klJasaNKZQWudZtpZIey8pm3buOrpjEoyo3YfWXct1Y5aoyFaWdylKU81VLbLWtVFOptFbI+dpKtJRKaWsVMa1ltw=="
+  },
+  {
+   "post": "ig/bersokrug/17949575121363470",
+   "h": [
+    "e12121a1c753d0e0",
+    "cd6579199c97474f",
+    "9f1616775ecf1930",
+    "8e96362e0ef9c47b",
+    "67330a8e8f9b1d1b",
+    "d6e3330a8f8d9b1c",
+    "b4e2630a8f8f9b9f",
+    "32e6e32b8e8a9a9f",
+    "30aee2620e9a9a13",
+    "726cc6461e9e1a37",
+    "766cc646169e1a3b",
+    "757cce439a8e0e1d",
+    "65e5f20203111d3c",
+    "e5a62491c1800606",
+    "e969252786031a1c",
+    "c34d4d0d07373038",
+    "d34f4d0d07753038",
+    "9ada190d2f64603f",
+    "9a9b394fcf60753f",
+    "9a9d0d0d65603f3c",
+    "ba3a1b4acae17f78",
+    "363b1b4acae17f79",
+    "36331b9ac8c37f79",
+    "3a3b4bcae17f7c79",
+    "3b3b4fc8e17f7c79",
+    "6be735b491dff8f3",
+    "62379786c5eff8db",
+    "72179682c4effcf9"
+   ],
+   "a": "jH5zZ/WgoxUIazFBZpaHlMo+vE1I++fEM2ZMmbGUboysO1Y5U8StYruQ66i9LWPzM56MbRltZ6KzihxB2cRuWUh6k5+ndGvKSDWmehN2GKVxko5lLSr+yCRGorhtWYJm7Gaii+04Wl1tOraC0dRsYbcLU3RrYKmYW0od14VMbJoTruclb5XeiiNtuXQhyZgz2LbOS9MsbLu2I9tdKrofsFXNMSqq4XYR2KMrRFSV7ZaOKXmGpE62jZPyrLVtbJPjspZNGabq02WrmMwIE+G3yFqNbOK2UVO7"
   }
  ],
  "short": []

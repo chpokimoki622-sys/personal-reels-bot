@@ -102,7 +102,9 @@
   "ig/playr.ok/18104106482393235",
   "ig/krugooc/18647744842025875",
   "ig/playr.ok/18136944040687052",
-  "ig/krugooc/18138528658823335"
+  "ig/krugooc/18138528658823335",
+  "ig/bersokrug/18116817632591149",
+  "ig/bersokrug/17959783065273548"
  ],
  "hashes": [
   "181c181818183c30",
@@ -207,7 +209,9 @@
   "e4e59119248482c6",
   "f8e4f2e0cd7ebcb8",
   "e6e6e33f0e83d0f0",
-  "e48d0966260f178f"
+  "e48d0966260f178f",
+  "f0debeeccccc933e",
+  "e4e626381c2ea70e"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -293,7 +297,9 @@
   "ig/playr.ok/17983922847007889",
   "ig/playr.ok/18110189300200579",
   "ig/playr.ok/17994076985906113",
-  "ig/playr.ok/17937197094418170"
+  "ig/playr.ok/17937197094418170",
+  "ig/cool_kryg/18104687324535833",
+  "ig/bersokrug/18104147849649277"
  ],
  "posted": [
   {
@@ -865,11 +871,22 @@
    "media_id": "18097987652188066",
    "link": "https://www.instagram.com/reel/Dg2w8A5BXRI/",
    "time": "2026-12-12 17:41"
+  },
+  {
+   "post": "ig/bersokrug/18116817632591149",
+   "media_id": "18080598008726933",
+   "link": "https://www.instagram.com/reel/Dg2-64lTBKu/",
+   "time": "2026-12-12 18:48"
   }
  ],
- "runs": 124,
+ "runs": 125,
  "token_checked": "2026-12-12",
- "ready": null,
+ "ready": {
+  "cid": "18004197065840354",
+  "post": "ig/bersokrug/17959783065273548",
+  "caption": "Когда у мамы выходной",
+  "at": 1797101456.7504742
+ },
  "frames": [
   {
    "post": "ig/cool_kryg/18608242795070420",
@@ -4582,6 +4599,70 @@
     "9d9d9c3a397c5c3c"
    ],
    "a": "xg4UQ2m0Khxib51T1KybuGpxwA5ZzFJJhKN6aCHeYVVSm00xurhlTZqmXdyXVEWjOHJNTbqepltlXMqxF6MwTvGYjqdakbVapo2pSnqkVVvBmLqhIl/VpKZTaa9VlcqqqaN2SStqzYRaVadRxatLE7is7REqZhTGz7HTYeouGV/tILVmWpayuEtDLafSmMeUWBua7TBszzEzm330rBRQqdZSSsxCr6tTrJTUTgohZCuVtOqQym4r3ZQRCuPVnvJyZW7lxKq51Ua1meriCV01Z9rbqqW9WA=="
+  },
+  {
+   "post": "ig/bersokrug/18116817632591149",
+   "h": [
+    "7773731f3f0e9493",
+    "5f6f7fdf9f8fbcb0",
+    "1f4f6f4fd7c76470",
+    "5f6f6f4fd7472430",
+    "5f4f7f4ddf472430",
+    "5f4f7e4ddf472430",
+    "5f4f7e4dd7472430",
+    "5f4f7ecfdfd70c30",
+    "5f4f7ecf9ddf8cb0",
+    "7f4f7ecf9ddf8cb0",
+    "7f4f7ecfdf570630",
+    "f4fbdfbbdbfb7b7b",
+    "747fdf5bbbfd6f7d",
+    "747fdf5bbbfd6f7d",
+    "747fdf5fbbfd6f7d",
+    "74ff9fffbbff666f",
+    "f4ff9fffbbbd666b",
+    "f4ff9f7fbbb9ef6f",
+    "f4ffdfbfdbdbb673",
+    "f4ff9fbfbbbbff5b",
+    "f4ff9fffbbbbcf6d",
+    "f4ff9f5fbbb9e77b",
+    "f4ffdfbbdbdbba73",
+    "f4ffdf9bdbdbbe73",
+    "f4ffbfbffbb9ed7b",
+    "f4ffbfbffbbbf673"
+   ],
+   "a": "FGwYdLPGVg+klxqPVLSrKnV2y/l0CJqxNEvSoyXd7aQTJyNe1V6WkzKdKUbbgsreNLHHOjtGjSF1nyqKvdcrfNK4VGKFZ05K5fiCm1ljdkSrHGmr1lWoEn8tqd8UcEi/WWm21qcCrfRS2XrIhy899HMFTAeSTWmcNSFSvV5am7Apz82HHAfWMJQkSV6XVSKqFGVJkkXBq7sU3kqtVLprb6THazqvIx3D8mgMtYPWh0usMWXOFqvbFG7B2zwsf3mm0OkuVbe02dogb5Zvcyw="
+  },
+  {
+   "post": "ig/bersokrug/17959783065273548",
+   "h": [
+    "f3337c383c343547",
+    "f3736d5c1ccc6567",
+    "f3736c5c1ccce547",
+    "96d56c2c9fd35366",
+    "a7a46e6e17d34366",
+    "a7e46c6e17d34366",
+    "f3664c3e57d34366",
+    "f3646c3e57d36366",
+    "f3672e3f7b736366",
+    "2c36336346c33b3f",
+    "681c3e7b7476b7b6",
+    "dcd44e4ecb9a9a9a",
+    "f3c14773534b8dcd",
+    "d89c564e8fe6ce9e",
+    "d030264a8e2e0e9e",
+    "d4c64e666f038bcb",
+    "e4cc4e4e169f9f9e",
+    "d0c345454b4f8bcd",
+    "f0c24b66161b87cb",
+    "f03006163e4eaa2e",
+    "f03026161e4e0eba",
+    "e4c64e4ece179b93",
+    "e4ce4e463697979e",
+    "f1c14773736f8dce",
+    "d1c1476367738bce",
+    "94dcce963b2f9716"
+   ],
+   "a": "KSbaeBH2WWlsjbLW5ayeU+6tEWty5HRW76k669Ykzkkh9qWplFJrKlqltNVjVmMUpa2PW5zRUXrjUvNWFK1rre3lntLaeXFS5S1qrQzxq6vTRhjbzPTTnpcXIq1PE85aNKfGWDmnxVh2tItDqLRnbZRnuZKSknBW720KsyYj1Vg2pttZM7bNSTylw1gztvfW7C0Rkwrr5cy1KxuVGifCWjmnxVgytshKOqXFWCin7dwV1BsTDG2d6WMWutqMtWNtnZViah2zam2dkmds"
   }
  ],
  "short": []
