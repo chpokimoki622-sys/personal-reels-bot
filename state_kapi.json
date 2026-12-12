@@ -40,7 +40,8 @@
   "ig/cool_kryg/18135033325860353",
   "ig/kinodavalko/17963852118253646",
   "ig/kloperisos/18431094736148785",
-  "ig/cool_kryg/18016560795004152"
+  "ig/cool_kryg/18016560795004152",
+  "ig/kloperisos/17972455664961834"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -83,7 +84,8 @@
   "8ece42538c18d8f8",
   "f8d2b2e2e2a30ebc",
   "dbd9a5363727d9d9",
-  "c0c4854646a696f4"
+  "c0c4854646a696f4",
+  "87a5b487e725392f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -362,9 +364,15 @@
    "media_id": "17972095284037336",
    "link": "https://www.instagram.com/reel/Dg0gT5rhKsz/",
    "time": "2026-12-12 06:41"
+  },
+  {
+   "post": "ig/cool_kryg/18016560795004152",
+   "media_id": "18123496397003572",
+   "link": "https://www.instagram.com/reel/Dg1r6tJyick/",
+   "time": "2026-12-12 07:40"
   }
  ],
- "runs": 37,
+ "runs": 38,
  "token_checked": "2026-12-12",
  "frames": [
   {
@@ -2005,12 +2013,58 @@
     "dbdcecedf7f379b5"
    ],
    "a": "U50dI6acuZJTLkLyqqk8XdJiFXVviaxUlmor1bVIVbelSlQtvFzTohpzLY3acifL9TSJc1rON3UjlVxqrRWri3Si2tQieVxWqSi1sKiEU9slbaObmGlKXqs9bMuVqeXWophJ55ZkbnEPZqmcRK12U70Ls4AOVs7SY7UdSzO1nDo1RU5qs9VM1zF1tQ1KKtzKqZVSIrXkzGZrWdbqLdVjNZSK1sDOmzHtSFPqUhWlM3kxjbksznJrTc4are3YevKKE2NWoC1VsRXcwlfLSyW8POBIxkmZdye0bqy1DBO3cnJVUhzbz6n43IdpGOtxlKrpakmVthJSGWuurUuNZZuZ7KJ1Qppl27GluGicmlirFlZsKaVUh5TXzuJokrLpgWZJI3eU5KtJy6pMy+WsBlO3ILjwSh+sK2ng1oYYf3Y4jo/mlil91K4M4ZMU"
+  },
+  {
+   "post": "ig/kloperisos/17972455664961834",
+   "h": [
+    "bc7c3dcccedef7fc",
+    "323939bb7b7b2307",
+    "6263a39b07243279",
+    "2333328bc7f6d9fd",
+    "6666078fe4b0f8e4",
+    "c5e42f16cce470c8",
+    "6666260f8be4b0f8",
+    "2333338bc5c2f2f0",
+    "2133331b8586f3f0",
+    "6b6366134b8ce689",
+    "56c6c627170b25b0",
+    "4ae36636130b24b2",
+    "4be3e7330b8e66b0",
+    "4b6367330b0da2f1",
+    "4ae366370b0a64e9",
+    "96c6c427938d25b1",
+    "2c8c8c896f171952",
+    "2d8c99cb2f365860",
+    "2d8c89cb2f175a52",
+    "298d988b2f3718c0",
+    "db7b1812de2e1290",
+    "16b6e7736d9d5030",
+    "4b9b733b294d6890",
+    "c95b1919566e2a80",
+    "2d2d9c082f170944",
+    "96968cad171b0572",
+    "9686cea4171ba5b2",
+    "96c6cee41713cd61",
+    "6266631b87c2f3cd",
+    "92f1445323a70706",
+    "4c181915a7277761",
+    "e971349e4d66361e",
+    "65755c7871703f3f",
+    "cc8ecc646400ff0f",
+    "878fa626a3fff880",
+    "c99747470ff8003d",
+    "1b0f4f46fd001ff5",
+    "1393cf8aff007f72",
+    "bb9b1711ef007b7d",
+    "c9d91f1bf7c3fd3d"
+   ],
+   "a": "LKoYtZVMb+vnLplVRlIKWsosYa0ssZTklOg6HYnbSpGybp30Zq0zI11a6abSjnxQ0+U9I85UxouxLZEWTGumeGXNTtI252gakydoy2kctMYZZEq5p05OSbWS2Mankm9tY2Wc2m+V3DqYdEzZbGO2ZFbpig5JO5TSQq5nFZlN7JesTFZaq33JGmMxTY7gLCM2HFYta5bzw4wTNzZjbZfeTbTySotHaphVK5VZJxxNpLpnVJJlklotmEuzbZqUFJr1y0chnnEOr6g8sVpFTO6FtwhT2mwczWE446ROWRpSN7Hky5msVlqqHRPRbKZJS1YYsmJcD7UZDcuhZFKd60plo1lTu6y5VbS4SZbWTS3RtjZa6mQWVW1Sk7bIkibNW1mVrePcnucuFVhSs3WGknJlbdsJXLOm4mVdky7qnQ=="
   }
  ],
  "ready": {
-  "cid": "17955889437085116",
-  "post": "ig/cool_kryg/18016560795004152",
-  "caption": "POV: ты едешь в парке",
-  "at": 1797057790.1466398
+  "cid": "17955898791085116",
+  "post": "ig/kloperisos/17972455664961834",
+  "caption": "POV: решила подставить водителя, но забыла про одну деталь",
+  "at": 1797061357.743837
  }
 }
