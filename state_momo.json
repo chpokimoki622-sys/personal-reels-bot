@@ -172,7 +172,9 @@
   "ig/bersokrug/18361438318168677",
   "ig/bersokrug/18090359078709575",
   "ig/vikushii66/18080375453722385",
-  "ig/kinodavalko/18128549129291818"
+  "ig/kinodavalko/18128549129291818",
+  "ig/playr.ok/18115479083525313",
+  "ig/playr.ok/18082600844756802"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -348,7 +350,9 @@
   "f0cccc81f09eeef0",
   "ec7ee2c8e4c4c102",
   "f8b33f3c76969ab0",
-  "ccfcf8d8d0e1c9a0"
+  "ccfcf8d8d0e1c9a0",
+  "22b2929797c3c4e4",
+  "c28e1e1e9ecd45da"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1418,11 +1422,22 @@
    "media_id": "17921417784259853",
    "link": "https://www.instagram.com/reel/Dg2K1XshhuE/",
    "time": "2026-12-12 13:10"
+  },
+  {
+   "post": "ig/playr.ok/18115479083525313",
+   "media_id": "18219756307360163",
+   "link": "https://www.instagram.com/reel/Dg2p40GTZpy/",
+   "time": "2026-12-12 15:44"
   }
  ],
  "token_checked": "2026-12-12",
- "runs": 148,
- "ready": null,
+ "runs": 149,
+ "ready": {
+  "cid": "17957905884055818",
+  "post": "ig/playr.ok/18082600844756802",
+  "caption": "POV: ты единственный серьезный пацан на утреннике",
+  "at": 1797090381.5176392
+ },
  "frames": [
   {
    "post": "ig/bino.reels/18081542981425596",
@@ -6072,6 +6087,91 @@
     "fcecf090b2fadd06"
    ],
    "a": "yu7UExlNrCSmmlPbu1vOaWwGWrdarbaTrpvKXl1KUMWnSlm1pUKmPbWkrDDYpFN71Oq2VjhVW2mm1VbqVlVZs9n4QfBVbqg5MfZuChdnac2sksGSdjokRZtSWq0lNMhIseJEsxJVpIvrLVq9p8JpWdQOssnLajU5ypUI8hFLinXuZNXaqg5pJVS1Wnurc9O2yWFb6rwdzmdjspVWaYg2Qoq1ipZmJARzearpFKZVWluoKpSe2+I31W4sZbVWGZtYuypVG0qWnWqZsraoVtKxSy7qkSRKUlE1zI1apU1JZhE="
+  },
+  {
+   "post": "ig/playr.ok/18115479083525313",
+   "h": [
+    "1cb5111f1b92b8fc",
+    "75b1911b13321a93",
+    "65251b1333124aa2",
+    "b19d1913333a1a93",
+    "25b313b333331993",
+    "2591139333323a93",
+    "3535119393931a1b",
+    "712b33333333121b",
+    "c6e6462727371713",
+    "8ec6d74726361613",
+    "c6c64f4f6e6c2d35",
+    "66c6062767672535",
+    "694b430787c7b7e7",
+    "4e8686460f0f0ecb",
+    "83cbbae7ce0f60f8",
+    "37b1353b7b7c5e0e",
+    "19c3d27270b2f271",
+    "3ac2b2727064e6e6",
+    "2333230303838795",
+    "6363737b4343c2b2",
+    "0c3e0ea7a79696b6",
+    "8ed6d6878786a6a6",
+    "3333233787c686f4",
+    "73736627078785e5",
+    "df87270707872624",
+    "63632b2303e3d2b2",
+    "431336070707a525",
+    "634a56070707a7a5",
+    "352b3393c3e3b333",
+    "909ab3958343a3b3",
+    "298191918393b393",
+    "2541038383a3b3b3",
+    "2343430303c3b3b1",
+    "1301211101a1a999",
+    "0321219101a1e1d1",
+    "0321a1910161e1d9",
+    "0321218103a3e3f1",
+    "312b232793037373",
+    "636b535323034363",
+    "0301210303436332",
+    "0713212303436332",
+    "2321690b030323f3",
+    "b4b0589fbd9ccc74"
+   ],
+   "a": "cinZBFoquVnJKDa37Oq0Vas9tc1aXtbKGV2k36SVW0jJckOzHSwOsTnXtN1SO2SOuUiOkpmObS2SOmPnmkq0rBa1a1KchDkLCenGtvGCrjp0xaEyWrVNXeNClGFTjuqknNZ3O2trtZaRZrGJWCdq1aQq2dwjxUY72EpM95L5pY6O50lbUcakVVKlE5vMxnYQtUK8KkbdKcN7LEZSyKsZJ1Zt5hg9CJrk6xqt0PdPpS5bEbNcpa2n9lopOVnWlpLHLT2Ulo0pdHfqehaNSzCZ04xCtQxTnuRFT7uchbkUKa3TwmeKxmq4FYkUMUnH9nMLSrq05ZhKahVYssZFjwmlNBmJTSmk1mfFmjmj4VZfORlKetbWU0MtrbqN1tKtLC25Y8KWdjQr37RrVbGuuZJmabi2lRohZWlr0pLsqCfnSuVv1fEanjpBypi1J15Ym9XGay2zaw=="
+  },
+  {
+   "post": "ig/playr.ok/18082600844756802",
+   "h": [
+    "0d4f3a3e3f1c6ce5",
+    "2f6f2e2d2f0c2ce5",
+    "2f2f2f2f2f8c2ce5",
+    "2f2f2f2e0e8c2ce5",
+    "2f2faeaf8c8c2ce5",
+    "378e8c9a948d6ce5",
+    "47c7c3c7cd8ccce5",
+    "278f9e1e1d8c2ce5",
+    "2e1d3f3e3cac28e5",
+    "2e0d9e9e988831e5",
+    "0e8d9e9c8cb431e5",
+    "069d1e9c9cd470a5",
+    "361f1e9e8cd454e5",
+    "17171e1e8c9454e5",
+    "17171e9f8c94d6e5",
+    "139797d7c6d659a5",
+    "3797964f8eac78e5",
+    "3737969fcfcc64e5",
+    "2696cecfeffc7ce5",
+    "2e8ecfeffeec6de5",
+    "8e8e9f4e4cac78e5",
+    "ae2c1f9e18a8a8e5",
+    "9e3c1e9e1888e8e5",
+    "cdcc8ece188bebe5",
+    "6e4ece468c8eeae5",
+    "2e6ece658d8fefe5",
+    "246c64258fe763e5",
+    "352c242cbee663e5",
+    "91e9f0b6b6ba69e5"
+   ],
+   "a": "0w154lkdtGKjulpX1iyv4FXL0IKrXS03eX2GsJzCorIDXVpK6lWtqnIGs4lae1EWrrmUUsmN0uItlXJWmkrOqcVYLaXaSjOF2+VkN2sptsKSXi4hLF1bk6V981JJuSU9tEpLjVmxpk41Mku9Ca/LUjDSqaUmfJlLWlJkZ7SY12YpqeVatg5Kqd1UbLWyW4kte+LMgqG7v+RmjAo1a+I1vdSa50QZuSTsy1GUsjqnix0yXm+j0kittNwKo/0ji1hjtXBLq+VI0lg1ttZKe5qytrVaScWyTc6zNVasqcMyWsQ="
   }
- ]
+ ],
+ "short": []
 }

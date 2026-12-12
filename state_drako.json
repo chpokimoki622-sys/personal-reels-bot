@@ -100,7 +100,8 @@
   "ig/smeshnyavki.01/17899959597411116",
   "ig/kinodavalko/17907416679671873",
   "ig/playr.ok/18104106482393235",
-  "ig/krugooc/18647744842025875"
+  "ig/krugooc/18647744842025875",
+  "ig/playr.ok/18136944040687052"
  ],
  "hashes": [
   "181c181818183c30",
@@ -203,7 +204,8 @@
   "97b8e8e0f8f0e0f4",
   "9cbcf0e8688080e2",
   "e4e59119248482c6",
-  "f8e4f2e0cd7ebcb8"
+  "f8e4f2e0cd7ebcb8",
+  "e6e6e33f0e83d0f0"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -278,7 +280,11 @@
   "ig/playr.ok/18093564392703226",
   "ig/playr.ok/18084864458384721",
   "ig/playr.ok/18102438620222672",
-  "ig/krugooc/18140743076507331"
+  "ig/krugooc/18140743076507331",
+  "ig/playr.ok/17921990802542526",
+  "ig/playr.ok/17915541024580457",
+  "ig/krugooc/18120068615332781",
+  "ig/krugooc/17974595409187280"
  ],
  "posted": [
   {
@@ -832,15 +838,21 @@
    "media_id": "17994928392120478",
    "link": "https://www.instagram.com/reel/Dg2cGULs8-k/",
    "time": "2026-12-12 13:44"
+  },
+  {
+   "post": "ig/krugooc/18647744842025875",
+   "media_id": "18108597764335031",
+   "link": "https://www.instagram.com/reel/Dg2cgDVMR0z/",
+   "time": "2026-12-12 15:41"
   }
  ],
- "runs": 121,
+ "runs": 122,
  "token_checked": "2026-12-12",
  "ready": {
-  "cid": "18004129019840354",
-  "post": "ig/krugooc/18647744842025875",
-  "caption": "POV: Угадываешь дорожные знаки",
-  "at": 1797083260.545724
+  "cid": "18004158566840354",
+  "post": "ig/playr.ok/18136944040687052",
+  "caption": "Когда не досчитался пельменей",
+  "at": 1797090767.1263292
  },
  "frames": [
   {
@@ -4467,6 +4479,61 @@
     "91db86a458dc9cbe"
    ],
    "a": "qqZTX1t5pNbTlT1sWmqWTG2jLdQoC6Ywkw6pDbTnV7QpL8pKtYVNtGc5jNJzpU7euXVtY6zaSgHT1WHZzriFJmtpeHPE60uSf02ypuZklB6SWlyRbw1jZVLWmaXWWqxPVfHQzAquMxdaK7Wy203Vsi5FdxuujUtKmbQjLVVn2JSSkiYNTZ/OeZOxo3JYRUhcr5Vth7ZCU2qNjOBSeXm+kV1mMpnqFlPfpnVTUq3Lmiqy0cXNWXUUMrKWXaGsKVGnN0ys0IZsWy9GpTXaLifS2bFMFzZKwyWz1phBdSmr8nRFo5SGKqGq4VVfl529OpVKao1VICSzCdpbTU2zsuw2PmILqgatwkk5kzRsKZGGLMmm3FMpWWdGX+jwoM3C1jszRqqxUHWtXiaoolJdb/pNoZCYoE4rm091nBGxIm/9mLK3qmjFqEeWGlKwqd8tLKdhtdSpuupZ1U5O4TIMbVtp+1lYGi6qa7GUUsf9YkuvpL5S6VtjfVupWlK5xJVbaSd1t6/y4thK3LItL9NcJ6Fu16axWWpaLqSMVlNbMgytWfI="
+  },
+  {
+   "post": "ig/playr.ok/18136944040687052",
+   "h": [
+    "e2228282c2d0f0f1",
+    "13036161b1b4f4e6",
+    "78e0f2761bdb1b8f",
+    "2186f0f1f2ccc8c4",
+    "0407070d08000706",
+    "03191806071e9cdc",
+    "d4dc9c2cccd45a96",
+    "28722e0e9666666a",
+    "8541794c180c6ccc",
+    "2c3c8ca4e4646664",
+    "9c2c0c8ce4e4e624",
+    "160e4672727b3132",
+    "2c1e8e6646322262",
+    "0c3e0e6666723227",
+    "0e1e0626e6322332",
+    "161e46527232b332",
+    "1b87a339b119d999",
+    "0e1606666272b332",
+    "b9793999998989c9",
+    "d9d9d8d8c8ccce4e",
+    "ecf8f8f0f0f0f8e8",
+    "89e97bfbfbfa7a7a",
+    "417939f97d793939",
+    "221a1e3e2e3e9e8e",
+    "e63a1a3e3e1e1ece",
+    "73998d9f1f178fc7",
+    "e6b21a3e3e1e1ece",
+    "b49aae3f1f1fcfcf",
+    "3a1a3e2e0e1ecece",
+    "64345c7c3d3c9c9c",
+    "1a2e3e0f1e8fcec6",
+    "0301030301031e24",
+    "060a08181231030e",
+    "0f0f010100204040",
+    "0727310100080207",
+    "0f0f034100013979",
+    "b8b0e0e0e2e32020",
+    "60c1c080808086c2",
+    "00022c060f031313",
+    "f4c0870702070700",
+    "9cf4c1830104040e",
+    "fce1c18080018580",
+    "0f0723323213b2f2",
+    "8412460401452521",
+    "3c1cf8f070301cec",
+    "3e3d192f303b0311",
+    "3332a6cdd19cfcc0",
+    "f0d8a0a6e0f0f070"
+   ],
+   "a": "421nD6yqkeQYi4tl53I9jdLi8yKqlDhJtdHPNwwpOfJaiq9thJTWXJqh0iZGymQVOZWnM5xUyqRxWyfFgz6ccmfrOZO9BZQV4uR5a2N7nKXTWgTtOa1CemNTva29JW7tY5WampUlY5XESpzqMxUjqMpgTQaxlaFKTCWOxNLKeTU5XSTlbJzTM9k4h2GmDKjVqupWimdLY7ezlbk62HbIzXtRJAK2ip0zIyZipBlSztvhfDjnHtOeSTFWA8vrraiatmSl1ljbQ62MKadUc8aaS2uE1IubGkZPLsmxrl12+CwglGekGltYa1uSYDKE1M+th30QUmLlqakwmsJS1VYdqYwthlX0qqGVRmox09wt0szsxG3sVzuILaC2S6QyVrtWzonMKdFKMreey3FSzlQRkrctx01qtGWkK1aYa86tIVnhVh7bjq3nlBoruWR4MySegVtd46dMcIQb4nZtK6XxNhhb5aYciwZl4UxupMCtINWP2jOtllLLWkxGK3mOr+uCTEWXGGFTeK8blk7qjm01jYtWZ/Z7qp1ZmGToqsBZTVtypqalZUzZO5WXZq44V2f4ja4="
   }
- ]
+ ],
+ "short": []
 }

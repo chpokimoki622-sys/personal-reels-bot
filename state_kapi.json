@@ -44,7 +44,8 @@
   "ig/kloperisos/17972455664961834",
   "ig/bersokrug/18152600653536422",
   "ig/cool_kryg/17893912755468863",
-  "ig/krugooc/18097826834688323"
+  "ig/krugooc/18097826834688323",
+  "ig/playr.ok/18356921683267969"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -91,7 +92,8 @@
   "87a5b487e725392f",
   "d990102677b7c4f0",
   "9b39d99191883138",
-  "aca64645191b9ab0"
+  "aca64645191b9ab0",
+  "77b7bc6070a280f8"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -394,9 +396,15 @@
    "media_id": "18151155352600892",
    "link": "https://www.instagram.com/reel/Dg2OYhnxoIq/",
    "time": "2026-12-12 13:40"
+  },
+  {
+   "post": "ig/krugooc/18097826834688323",
+   "media_id": "17921565411260052",
+   "link": "https://www.instagram.com/reel/Dg2b57PMp5t/",
+   "time": "2026-12-12 15:41"
   }
  ],
- "runs": 41,
+ "runs": 42,
  "token_checked": "2026-12-12",
  "frames": [
   {
@@ -2190,12 +2198,44 @@
     "3b2d20290909b593"
    ],
    "a": "svJWJZMKSSLl1A1L8tZBK3ot0mgt00XG0rISXa1t06psY5qSiywVS2uYEmeRvSQeyp3qLT1jVpJQ+BvVLarjOAxnt6ZtWVSmtsopXVFc0ruPdli11Wasz3upnNSltvaUsB7HWkqrOUdiNc1isnVtzba2TZukmkRUk81Wd6y60qylYVswJNlrZ6uu1kGUtJtKJaPpuI+HTbs0l6ltVhyzmav7CmflfFbVy40iV7VbacgqlVRzlmJHLX6qKZnU1nEnj2Q="
+  },
+  {
+   "post": "ig/playr.ok/18356921683267969",
+   "h": [
+    "f0507081e0e0f070",
+    "d27624b1f1e15942",
+    "303032a6c68f1e14",
+    "fabade1c298d7d3c",
+    "ebb8d80e294d3d3c",
+    "fbb8da0e098d3d7c",
+    "c8303133868f0e18",
+    "303033a7c6cf1e10",
+    "f8bada0c090d6d6d",
+    "f8bada0c090d3dbc",
+    "c8303033c6872e19",
+    "312032a68e8f1d11",
+    "c9d99999793141c9",
+    "89d99999793161c0",
+    "f6fedc19098d6d6d",
+    "b8fada0c098d2c0c",
+    "893031b3060f1d31",
+    "30301133868f2d31",
+    "3030313386cf1d19",
+    "d818b91ba6cf0e19",
+    "c838985bb6872e19",
+    "6bc484121a191436",
+    "538c8c2e121a3426",
+    "ac1d1b9b59191d8c",
+    "f0185080e0f0f073"
+   ],
+   "a": "Fj9pUKbOxSG4V6MmXNlPh/pCaNmV4ah4DofSrIxLMFNmJMrJbfWxFVxKlaWr19bN6qxZalSbxjacVGXNczFOKrKVZeXaCp6uIVGR8kxGFT3mjvyyo2qUZo0VmspTqryVqUlHMmPpntIh1ZSKyXhIpU5Zt8pkccNGy7oSp750Jb2cVGmpvQbGymO7TVEzpS9z+snSSrDkPaUp1fF6lGy2m1jsqhpeVWfrmJDOyTB3uWPSPimLzJUxbcdLJpYkaZ4C"
   }
  ],
  "ready": {
-  "cid": "17955969840085116",
-  "post": "ig/krugooc/18097826834688323",
-  "caption": "Коротко о моем юморе",
-  "at": 1797082948.13218
- }
+  "cid": "17956010496085116",
+  "post": "ig/playr.ok/18356921683267969",
+  "caption": "Когда объяснил жизнь по фактам",
+  "at": 1797090179.517333
+ },
+ "short": []
 }
