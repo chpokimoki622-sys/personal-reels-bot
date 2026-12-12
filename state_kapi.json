@@ -42,7 +42,8 @@
   "ig/kloperisos/18431094736148785",
   "ig/cool_kryg/18016560795004152",
   "ig/kloperisos/17972455664961834",
-  "ig/bersokrug/18152600653536422"
+  "ig/bersokrug/18152600653536422",
+  "ig/cool_kryg/17893912755468863"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -87,7 +88,8 @@
   "dbd9a5363727d9d9",
   "c0c4854646a696f4",
   "87a5b487e725392f",
-  "d990102677b7c4f0"
+  "d990102677b7c4f0",
+  "9b39d99191883138"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -378,9 +380,15 @@
    "media_id": "17922583962496869",
    "link": "https://www.instagram.com/reel/Dg1yuXmhh_3/",
    "time": "2026-12-12 09:40"
+  },
+  {
+   "post": "ig/bersokrug/18152600653536422",
+   "media_id": "17909693970349937",
+   "link": "https://www.instagram.com/reel/Dg2AfnYSPuP/",
+   "time": "2026-12-12 11:40"
   }
  ],
- "runs": 39,
+ "runs": 40,
  "token_checked": "2026-12-12",
  "frames": [
   {
@@ -2112,12 +2120,43 @@
     "f1f17979590921a5"
    ],
    "a": "ZK2a4ktFZb3MqjP1mOhJWa4yI51Mc0yKyI2nZ2yrm1XTPDrypGjlJDadW+GtkJJluo6sMFOfUkvtZgWrKV4Y20IvtVSGtHmp6paV1qlSnSpjTZMRZiXZxtjReqpWqrZ9O5nEWVKihZ3JkU5kJqmnQrWUWsdAS95YEa6pV5SKMaXjSjjSyVyHqYctJilwJbPybevTzq4kqZQytFr9TXo1Q9lCZ73MqTH1mOJJWpgzI91MM44P+ohGZjG2uRJpyiN1EznsaaQ9UkO27lkLptQGy1Ol1mqpIk6/Y9S9ixnpg/bmONyPxtlUSqu2NVal97TMWpulNpXSJS1bkZtRmty1o1BzlplOSiu1tZU5fGijxEe1uK4kUjOt7ZVFWtrUSjmlTHWleqQ82+VqaSQa4+2kOlVFSzc2i4K4ST5Whw=="
+  },
+  {
+   "post": "ig/cool_kryg/17893912755468863",
+   "h": [
+    "e092f0e8c9634e73",
+    "e0d8b02420180639",
+    "e098302474180669",
+    "f0f0e8c8e1b30f5a",
+    "f3f0e8ece8730d31",
+    "e1e4e5f8fc701439",
+    "c49c3d64e4a4b6e6",
+    "9e36e673f3d2d661",
+    "9e36e672f1d3e789",
+    "9e36f672b3e3cd8a",
+    "9e36f672f3c28d82",
+    "9e36f672f3c28d82",
+    "9e36f672f3c28d81",
+    "9a36f272f3c28d82",
+    "96b6f072e2c689c2",
+    "9636f072e2c688c2",
+    "b0c0b0e8c9e1329f",
+    "3210160c19171cbd",
+    "38f8b2861c1800f8",
+    "39f8b2960c1800f8",
+    "79f8b2a61c3900e0",
+    "3cbcda920c1800e0",
+    "a73717a7a7a79bc3",
+    "a73737a7e7a79bc3",
+    "a737afa7e7ab93c3"
+   ],
+   "a": "ErhWuamEK+3FZDLp1pKtRtSM4jpVRr1UWxUry42h2qSmbhWri05QVa20U1PLaU0Z5JLTMlrsJc0sslljSlNWTrQqrbVqWS23kxnppl7b6eq0HZJgbVZnrdxiyyyVi7d2Wl1ExbEq7TlOQ7OktDos0Vtn0p4yZWhN5Zi7J4ZWdYHZRjaGS5piNczJIy8tTcKyFDHNtUtptDa2GsVsrJJXpSFeurhaJXne6qxpSdLRNaJqC6KbLltWJMmyJZmpsQ=="
   }
  ],
  "ready": {
-  "cid": "17955917055085116",
-  "post": "ig/bersokrug/18152600653536422",
-  "caption": "Когда спросил маму про уроки",
-  "at": 1797068577.16452
+  "cid": "17955938001085116",
+  "post": "ig/cool_kryg/17893912755468863",
+  "caption": "POV: услышал знакомую фамилию",
+  "at": 1797075859.1195965
  }
 }
