@@ -2,16 +2,21 @@
  "used": [
   "ig/krugooc/18449918470177653",
   "ig/krugooc/18117511937174183",
-  "ig/playr.ok/18344239504261126"
+  "ig/playr.ok/18344239504261126",
+  "ig/playr.ok/18054664307626071"
  ],
  "hashes": [
   "f96879787946e0f0",
   "ccc6563667635397",
-  "d2dac16113d696f8"
+  "d2dac16113d696f8",
+  "e682c581e17edee8"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
-  "ig/playr.ok/18034070627916561"
+  "ig/playr.ok/18034070627916561",
+  "ig/playr.ok/17981493380929571",
+  "ig/playr.ok/17946033567101252",
+  "ig/playr.ok/18137442196664339"
  ],
  "posted": [
   {
@@ -25,9 +30,15 @@
    "media_id": "18420129523088241",
    "link": "https://www.instagram.com/reel/Dg2rQC-TJWc/",
    "time": "2026-12-12 16:41"
+  },
+  {
+   "post": "ig/playr.ok/18344239504261126",
+   "media_id": "18118710569178727",
+   "link": "https://www.instagram.com/reel/Dg2xDGgBDiX/",
+   "time": "2026-12-12 17:41"
   }
  ],
- "runs": 2,
+ "runs": 3,
  "token_checked": "2026-12-12",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -35,7 +46,9 @@
   "ig/playr.ok/18110526407575471",
   "ig/playr.ok/18079707284756085",
   "ig/playr.ok/18112856354206792",
-  "ig/playr.ok/18119654816167716"
+  "ig/playr.ok/18119654816167716",
+  "ig/playr.ok/18035616779685260",
+  "ig/playr.ok/17872772919662736"
  ],
  "frames": [
   {
@@ -194,12 +207,66 @@
     "f0d09203c0c0f0f2"
    ],
    "a": "JbOZzNalbrlSQ2lU2CA2+ouMbUputLRnSAtjMUNKmHRmjasM1W7GmAohOd3O3FMqejWds7JOs5okJV1FjLG1lmMrsd28ZP/NRHiZMm5Pkb3VVmatGuOrnrpUUWktl5EWa2nGhrjWs7pYcVtNbMW042VctyybOmRW07ioU0qikQwm98kVWSo2rfN4Z5dyccxCmi5plZuztYlUaKvVR7GaS5WoVWWumqp1Wz3h0jVmIuRJCupiT5W1atiQSBGmslJsqeMdDcpEp7pS1W0ysQyNdFaLM3KsGSg/12BZ5hLpRkmqNJXQVc6rtcUxL8XToqrqWSVaSVC+pT+mQFOrpLdbiFlZUHWviqQ2WUNTKeQ0trzbRSSFjLRiayFZk1LYjUXPe3PNbKaMrLNK2m3KtuBTLUnFpjOX5Am71UlbMZzWOXrnlc+iJWTdyW1qspZ6XsyreFqtsmLlspRkbhaPYVrdrQ=="
+  },
+  {
+   "post": "ig/playr.ok/18054664307626071",
+   "h": [
+    "b012a2c0e0f07078",
+    "0b87fff8f9703131",
+    "687030b0b0b8b038",
+    "84a48484a0c5a372",
+    "0e060606270328a0",
+    "3d39393f1ebda922",
+    "664f4f4767cf3b27",
+    "7e7f7e6d7f7b7d3c",
+    "3f3f2f7f1f0d3313",
+    "c34cc6e7c78b0303",
+    "df433c9fcfc70418",
+    "1b1f0f67e3e2dcf8",
+    "80cbc1c1c466643f",
+    "27c5e0f381642032",
+    "f1f6f4d4c4851393",
+    "dacedcf0940c282e",
+    "adacad9ce0c11905",
+    "2e2c68316367d14b",
+    "8dac2d9b6bf9c189",
+    "8cacbd9bebc1e1e1",
+    "fdfcf9f9fdfcfcfc",
+    "f9f1e9e9f9f1f1f3",
+    "f66e6e6e6c5f727b",
+    "c18ed0f0e8e8f1e4",
+    "1d2ee6b66c6c71f1",
+    "9afc6c6c77766def",
+    "70f1b4bdebdf6b6d",
+    "b8f8fef5f57d7f7f",
+    "f8b8beb6c7e57ded",
+    "f8bab6a5e7fdb1f5",
+    "f8bea6e5e67de9fb",
+    "bab6e4e67ccde9fb",
+    "b2c272fcecf77bf3",
+    "6373fcf6f67ff1ff",
+    "395ff37b3fcff93a",
+    "5e3f7d1f1f6d3133",
+    "b3050f07079e0d07",
+    "f366a19120409301",
+    "4e46fcf2c4d8f0c0",
+    "626e64786264f8e0",
+    "e3a89991e180b0c1",
+    "e781f367c78761c5",
+    "69697877f5f7c38d",
+    "3e3e1a1e9e8b81c1",
+    "222141c684083060",
+    "06234bdc84c0c686",
+    "7871c1b19bc6c64f",
+    "665e367efcb4f6fa"
+   ],
+   "a": "wKSXjkqmpmNaQrW5KUVjhQp5nLpcju4OUzfSbK0CI9lLt4xqFq5oVLL520JnJdiOIXVm0piociFLWqUqHdl19KdNmuNKr7RYyixJ2y2G9rVKdazKVDXi9Nr6ZBUtIpF0a7Qxc9asrUucsFI12xh23lROq6FtVzSumrzVlU65qeRaM6Zsp5zVolLdqT4tYawSWtvnuGOtlqbcG4yMY9oxrVo2b1XV69K6vSWxTdJSa41LTpQy2sisalOXSy+xkpSwVUlrSSWV2OrSyqVkzJ5SOb00Y0mh0zNNs7LcFE6jy250vb1OpawcU7OqcleM7MZMc4uxuk5lzoopNal1l0NqqmcVnMqMpDnVs3pCKj2FztQza4Y0lFTrgWuLtFWUNGtLOYuzuWSHlLSNGUsrdiu4VGalnqpH2bhlYVmHDphBWAdLTbKzx7LISLdWIfaviWQ1kqoYX7SQmdhSZ8hFbTKXyISeGkxLU96s5auUbLHarlZao07ZZ/q17zGtS9YvHY+Sq6WUTg=="
   }
  ],
  "ready": {
-  "cid": "17896904076512471",
-  "post": "ig/playr.ok/18344239504261126",
-  "caption": "POV: ты пришел домой без шапки",
-  "at": 1797094034.382204
+  "cid": "17896923294512471",
+  "post": "ig/playr.ok/18054664307626071",
+  "caption": "Когда попросил помыть посуду",
+  "at": 1797097844.0528543
  }
 }

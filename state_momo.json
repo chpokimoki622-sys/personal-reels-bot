@@ -175,7 +175,8 @@
   "ig/kinodavalko/18128549129291818",
   "ig/playr.ok/18115479083525313",
   "ig/playr.ok/18082600844756802",
-  "ig/krugooc/17933131083182187"
+  "ig/krugooc/17933131083182187",
+  "ig/playr.ok/18170493388494031"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -354,7 +355,8 @@
   "ccfcf8d8d0e1c9a0",
   "22b2929797c3c4e4",
   "c28e1e1e9ecd45da",
-  "f8898999036f1bcd"
+  "f8898999036f1bcd",
+  "f0d8801a1f1d4d62"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -458,7 +460,8 @@
   "ig/black_stasik/18042986189895859",
   "ig/vikushii66/18135446581841095",
   "ig/vikushii66/18142540762729399",
-  "ig/playr.ok/18079707284756085"
+  "ig/playr.ok/18079707284756085",
+  "ig/playr.ok/17948692002371596"
  ],
  "posted": [
   {
@@ -1437,15 +1440,21 @@
    "media_id": "18079791716583315",
    "link": "https://www.instagram.com/reel/Dg2qFSBTfuA/",
    "time": "2026-12-12 16:40"
+  },
+  {
+   "post": "ig/krugooc/17933131083182187",
+   "media_id": "17915509641591660",
+   "link": "https://www.instagram.com/reel/Dg2wvFSBVGj/",
+   "time": "2026-12-12 17:40"
   }
  ],
  "token_checked": "2026-12-12",
- "runs": 150,
+ "runs": 151,
  "ready": {
-  "cid": "17957919063055818",
-  "post": "ig/krugooc/17933131083182187",
-  "caption": "Когда нашла хорошего мужчину",
-  "at": 1797093869.647536
+  "cid": "17957932722055818",
+  "post": "ig/playr.ok/18170493388494031",
+  "caption": "POV: опаздываешь везде и всюду",
+  "at": 1797097519.6466346
  },
  "frames": [
   {
@@ -6229,6 +6238,60 @@
     "40c80494363360e3"
    ],
    "a": "VgNVJalMp8pOt6msVU4x4ZoVrCpJHUtaGaazbdZKV7NclGtxqUaknEWupJZbI63Ztm1bRePVmCocWWyQJdbJsaa2U26bbRvT3eKkmuU6Wg2s25dlYsyU+0k11rFnzntsuZNGTiflIbVaSpRytNbKacqpLBmppuYcMk1WttvKqemSU8Gsqx8k4/d2TIGXYGTc03mtuEpH+Gmnn1NEk+hsNTZ5aa6VV7YYpcU2NVtD67A2jYxV5i5j7I9R3MnvKm1sYIwWdqVGWjlah672SWoSemvLlT6ktVmZ4B3a4iQd6Grfk1OOKePWDMCxUrekTVMnq1CpqFTlVN+eaTJqbcG0FZuWpkNUtVvOTDbr6amaVEdTHqM9kMpdWlg15Eim8lOqbFVSDVsi7Y5K46a48tSSqSRG0jXTmnkqWkUWoa1IKZ6kqdZFaVaSOVaYrbFWTzNmqdg0brbGPXf1kKpsSpuKNdVsM9FYCzVtcXU="
+  },
+  {
+   "post": "ig/playr.ok/18170493388494031",
+   "h": [
+    "f0e090132bf0f8f4",
+    "f9a9113b1d7c1c1e",
+    "b4848b1d3abe86cd",
+    "96a7397d7c6689ed",
+    "922239f55c2689ed",
+    "37207b1df45c168b",
+    "36234a39557c0c8a",
+    "3320103d747cae8a",
+    "3066731df44c1a89",
+    "3362623dd47c0c1a",
+    "3728403d14f81c16",
+    "7368084b6d3ce83b",
+    "e0d09a0b3d248839",
+    "88a4260319046013",
+    "e21090035b6c18e3",
+    "0113e309741ce839",
+    "bc7c501e073f4e89",
+    "f0f29e3f3f5346e4",
+    "f8f17bddf45c144a",
+    "f8f0397e7ca68da4",
+    "f8e2391f7ca689a5",
+    "f0f4391f7ea68dc4",
+    "f0f0311d78ae8b8d",
+    "f1e2390d7ca68d8c",
+    "f4373d3ea68dc432",
+    "f63b3dbea384c4b2",
+    "b7333d7ea6a58cf6",
+    "b3e4393d7e638d8c",
+    "b56501033f54780c",
+    "266662041b3ddc78",
+    "22e2c3037b1cf879",
+    "65f1017b3dd4f80c",
+    "72d9733d8af81e3b",
+    "e198633d94f81c26",
+    "c131e33dd4781d06",
+    "c0731df49c061bcd",
+    "c1f1797c7c6689ac",
+    "c1f07b557c461bad",
+    "c5f81f3ea7a484f6",
+    "93e0f31df49c061b",
+    "d1e0e83b1d781c0a",
+    "d1d168cb3d0e7c8e",
+    "d9d3eceb1d4e7c86",
+    "da5801733ff4782c",
+    "949004d679e9f218",
+    "6362e37ba8f81c16",
+    "cc4cc7db2888f119",
+    "f0f0f13c04f0fcf6"
+   ],
+   "a": "WcfW/auItHGkBu3KViZKSyue1LkqRwse1eDhTpu5VVbYMWuvoklW+jW2023KDqWnadyWsY0vaqqdTWE3tZpVQ3yxqtpV7qVPylDjqMYGWpO0TE1TLS9QzJc5KiNF3LkeRaM7sJLYZSeNbGLdsl4cU+UQ2LRmezWlmaK2BklPMlg4J63q1dWqKWYS8dJKLrVQVGmxlkpGoO5uEartk0/lsfCojkQsp6keVtKi/U1HmriGF2J434ZSnq1pwuGV1ldJuy5U1YiONaXaWC1XSWAWHzXh6pFYyoUuak+ZUNqgJUdSHZ9uLTFMS9rY1aGsxlKti16t3FSzpmc7Z0qxxdqKadLGpNFT3VI8Szup0a9nVWJKp6WaZWYSa+rcopMZrlVhEhw1lusx06ZWua1GrYweLBGhuUpOXWigtLtpThTe8pi6MStv1RglRxbtqljRdsygaSnWZixNc7+k+NuiVU2uIiqz09xSjq1F0rOp2VxsppkSV6SZltI7T9KTbalKRKwgNbXL2qcOwrgpyFbT32S5kmppDVYWl6rZyrAHBYt3VCtSq+nq"
   }
  ],
  "short": []

@@ -46,7 +46,8 @@
   "ig/cool_kryg/17893912755468863",
   "ig/krugooc/18097826834688323",
   "ig/playr.ok/18356921683267969",
-  "ig/playr.ok/18110526407575471"
+  "ig/playr.ok/18110526407575471",
+  "ig/playr.ok/18152829769485432"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -95,7 +96,8 @@
   "9b39d99191883138",
   "aca64645191b9ab0",
   "77b7bc6070a280f8",
-  "e1c8888cd486d4f0"
+  "e1c8888cd486d4f0",
+  "f0b8cd830ba0dcf0"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -152,7 +154,10 @@
   "ig/kinodavalko/18232763836327470",
   "ig/kloperisos/17926926624449972",
   "ig/playr.ok/18024622013733364",
-  "ig/playr.ok/18651366847055505"
+  "ig/playr.ok/18651366847055505",
+  "ig/playr.ok/18112856354206792",
+  "ig/playr.ok/18119654816167716",
+  "ig/playr.ok/18076365914759979"
  ],
  "posted": [
   {
@@ -412,9 +417,15 @@
    "media_id": "18106892759380326",
    "link": "https://www.instagram.com/reel/Dg2pslyzSyy/",
    "time": "2026-12-12 16:40"
+  },
+  {
+   "post": "ig/playr.ok/18110526407575471",
+   "media_id": "18109824259998470",
+   "link": "https://www.instagram.com/reel/Dg2whxIB57I/",
+   "time": "2026-12-12 17:40"
   }
  ],
- "runs": 43,
+ "runs": 44,
  "token_checked": "2026-12-12",
  "frames": [
   {
@@ -2284,13 +2295,60 @@
     "71d39fec7ed8eef7"
    ],
    "a": "WTmNwnxtWo2qYqK8NBZILJHSci2XsqfRyrpKkUk2It417VSlq1beqC3FmtKjylMvVbWxRmwlElaVpIqNVjup4KS7JBVSzolpqYad9OxJVi+knX1GUrSpY9eTq6fEXmPLnHhTJy3oylqFtTqjRVWvL4rUFspbtUkFthxWTQk2z3ip6JgJMzxnpdh6kpan8VipbJ+rZVRIVsiKNGEVY6/VYbWqplcRoZzuRp2pYi0xJT1bWFfaTN2spryRS32kJlJNVuStQ1a+W2Gpa6SWkepnZWs7IcWwq9i6zpydXut9lIyqslRfSLmhtEgKJ0M3/aMVScKQyl1laimdLk2YxVG1LcpASLemULFts35G0UoKnGXZcpq+Snls0VpHk4asPFE9teKmllbKpWFZTVaeUyusRSmw7Rg="
+  },
+  {
+   "post": "ig/playr.ok/18152829769485432",
+   "h": [
+    "61e81306c8e2f677",
+    "2ea687150d06e027",
+    "985903250501d1cf",
+    "703733118120fc3f",
+    "cdd143c0009cb7fc",
+    "5c313004006c63cf",
+    "e043c10172df3ef8",
+    "069070001f7ff7c5",
+    "1c5b3c000ffefe97",
+    "b839fde608fffb7b",
+    "e3e2e29f206bf7e7",
+    "f5f0f8b1e4cf9bac",
+    "e2e6e1efc61c77cd",
+    "638acc4c8ca41385",
+    "188b8a622562c297",
+    "040b4bc324e99184",
+    "3433159694922207",
+    "311a1a8bc6d99906",
+    "101a3f9787e60081",
+    "6078cc6c297984cd",
+    "494b42d2921c0002",
+    "7072e2a143d00012",
+    "a52519391c1e0000",
+    "6e62c50f0303c002",
+    "f6c64c2400647c20",
+    "0a0ac88e00292e82",
+    "5556545780111bd1",
+    "5515e45480033bd1",
+    "2f0ca5b30309b7a2",
+    "aaabaa8f0f67a5a2",
+    "2a2bcc263f4c2682",
+    "0a0a48ccf77a0682",
+    "0a0a488cc7ca2682",
+    "c0c189aba4802725",
+    "808105a281806625",
+    "c4cebe3cc0802292",
+    "c8cdbd29c7a12434",
+    "91a1e6be3a484d69",
+    "13939cb8e3034a49",
+    "32623870a3831a4b",
+    "6078c1864472f274"
+   ],
+   "a": "uKoGM9+S6NoHSV1coJECp3WkmLUzU9JansU/l6UkQleNrc6otlW3NumkKVtb6sfielmXhlhJZdEpp5pdpqwipVqpjVMWUhpaxSUgUopYra1c2dtkrpQoq51Uc9NbqqRtNqfLWgm1tK1VWiGlJqWqJFVSFFKe+2O5FFbqSo2tnPVaypRVbiqx1WuqTy6VatO0TFl1JI2aRlkwpTOl3VQ1UppSdEZbMWVUi+msqcq0SvW92a82XkpSqqi7F2vNNGFJCbHV0qJdNaWutpWzWVpSUqxWO4VVqGnXjazGVVNOaCuHYqW1WkqKcmQw22rFWiu11VxqWqGmJqU2zVlTlFJ168uu1lFpsq2tlNWrRFQ50KRr2kLKoWxG09uo1Fs1tVROo0ompSkm1tqdUZNXbFI2qTpUzKqNrahV161We6lyV6pLm+1s"
   }
  ],
  "ready": {
-  "cid": "17956030806085116",
-  "post": "ig/playr.ok/18110526407575471",
-  "caption": "POV: подарил бабушке робот-пылесос",
-  "at": 1797093761.3648865
+  "cid": "17956043292085116",
+  "post": "ig/playr.ok/18152829769485432",
+  "caption": "POV: собрались с пацанами на парковке",
+  "at": 1797097398.1419456
  },
  "short": []
 }
