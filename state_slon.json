@@ -1,14 +1,17 @@
 {
  "used": [
   "ig/krugooc/18449918470177653",
-  "ig/krugooc/18117511937174183"
+  "ig/krugooc/18117511937174183",
+  "ig/playr.ok/18344239504261126"
  ],
  "hashes": [
   "f96879787946e0f0",
-  "ccc6563667635397"
+  "ccc6563667635397",
+  "d2dac16113d696f8"
  ],
  "rejected": [
-  "ig/playr.ok/18158581018539829"
+  "ig/playr.ok/18158581018539829",
+  "ig/playr.ok/18034070627916561"
  ],
  "posted": [
   {
@@ -16,15 +19,23 @@
    "media_id": "18039184121891264",
    "link": "https://www.instagram.com/reel/Dg2rCgBTG8K/",
    "time": "2026-12-12 15:54"
+  },
+  {
+   "post": "ig/krugooc/18117511937174183",
+   "media_id": "18420129523088241",
+   "link": "https://www.instagram.com/reel/Dg2rQC-TJWc/",
+   "time": "2026-12-12 16:41"
   }
  ],
- "runs": 1,
+ "runs": 2,
  "token_checked": "2026-12-12",
  "short": [
   "ig/playr.ok/18024622013733364",
   "ig/playr.ok/18651366847055505",
   "ig/playr.ok/18110526407575471",
-  "ig/playr.ok/18079707284756085"
+  "ig/playr.ok/18079707284756085",
+  "ig/playr.ok/18112856354206792",
+  "ig/playr.ok/18119654816167716"
  ],
  "frames": [
   {
@@ -132,12 +143,63 @@
     "bf1f1bf9f97b3b37"
    ],
    "a": "KnRZh4s7Xq7RkqpVVWtLc4+XpCxWqa3zM83UN6nqViGokTpYU5pMZfOKOfZ2Upkpp0QUqXPZq7tNqhTNay3cMtnGtDHDrXcaGEXhujsHbnCMvNWLatYd6Ew9p5NbobBE7ppFqx0VskZdoIeTWmqsa3XmZ1nqtDFjT6XKXlYuse0fk8xuM6dcXqaRkW63CkzlTJOTbJBrq11YrlvzPI6SXIYiJbNcWpodZ7geT0jV9SoWx9aqaTHSRBWTqe3Ynhds55PYPGyHzW6illapdFFb1qm0aUywGOamCuvV5JqSNR7qyVinJFrFTTi68GFNV66ms5hLSSQ3kgulNM/EUlNxiU/rkJB2RCu60WmZjSbWSy1JjaVyLUqkOLLhUgOdyXYmSijJwmK2xZpYRbFltqNOTK9+oZ1aY5CtOdvkpVOjnFxsVlLxnUqiLEWS4tTbTSaybNHiThNxGrYs9vBKga3PITV6hjFJlpyj"
+  },
+  {
+   "post": "ig/playr.ok/18344239504261126",
+   "h": [
+    "f034100573e6d636",
+    "939ac0e832356b33",
+    "9892c2683a9aa31b",
+    "9899e0693d99a315",
+    "1c9cd1e93c1dd8b1",
+    "5c9cd1e9391c5ddb",
+    "3c5cdaf3cf56f0f0",
+    "1c1e5ae9af26f8f8",
+    "393d3cf1e95e60f0",
+    "4e4e8e2d7c27a3f8",
+    "cfcb83836b7fa3d1",
+    "676dd9d97163839e",
+    "ce4a5a9b9b878e8c",
+    "76565676371e1e1c",
+    "a3011183870f2726",
+    "1c1c1e0e1e1c181b",
+    "39383c3c3833311f",
+    "0c2c39d3073e68e2",
+    "0c0c040002060c0c",
+    "80c00042c40c0684",
+    "b746c68a83838383",
+    "a25cd868e0e0e0d0",
+    "1c19e2c12d59d9e8",
+    "ecad231439fbb09f",
+    "5d5dc563262d0d71",
+    "ede161a3b33716be",
+    "b2a7878dc4f0d959",
+    "18092eaf6726e6c3",
+    "9818ae2f37364663",
+    "9889be3533336363",
+    "9c099e3533337361",
+    "181b2ee963636343",
+    "0c0d2737b4717151",
+    "3c080e2737b53131",
+    "c7dcc04b7423a987",
+    "08c3c6ccc1002824",
+    "7f9f1e060ae07038",
+    "a79774fcf8fca90b",
+    "3b1ae3e9c9f1092d",
+    "3a3283ebc9e1890d",
+    "773507d7d3c3d39b",
+    "ce6b229a9b800931",
+    "9c9c4632521111d9",
+    "7d28cce1a5236333",
+    "f0d09203c0c0f0f2"
+   ],
+   "a": "JbOZzNalbrlSQ2lU2CA2+ouMbUputLRnSAtjMUNKmHRmjasM1W7GmAohOd3O3FMqejWds7JOs5okJV1FjLG1lmMrsd28ZP/NRHiZMm5Pkb3VVmatGuOrnrpUUWktl5EWa2nGhrjWs7pYcVtNbMW042VctyybOmRW07ioU0qikQwm98kVWSo2rfN4Z5dyccxCmi5plZuztYlUaKvVR7GaS5WoVWWumqp1Wz3h0jVmIuRJCupiT5W1atiQSBGmslJsqeMdDcpEp7pS1W0ysQyNdFaLM3KsGSg/12BZ5hLpRkmqNJXQVc6rtcUxL8XToqrqWSVaSVC+pT+mQFOrpLdbiFlZUHWviqQ2WUNTKeQ0trzbRSSFjLRiayFZk1LYjUXPe3PNbKaMrLNK2m3KtuBTLUnFpjOX5Am71UlbMZzWOXrnlc+iJWTdyW1qspZ6XsyreFqtsmLlspRkbhaPYVrdrQ=="
   }
  ],
  "ready": {
-  "cid": "17896890363512471",
-  "post": "ig/krugooc/18117511937174183",
-  "caption": "Когда дверь в вагоне метро закрылась прямо перед носом",
-  "at": 1797090994.7465475
+  "cid": "17896904076512471",
+  "post": "ig/playr.ok/18344239504261126",
+  "caption": "POV: ты пришел домой без шапки",
+  "at": 1797094034.382204
  }
 }

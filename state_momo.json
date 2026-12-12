@@ -174,7 +174,8 @@
   "ig/vikushii66/18080375453722385",
   "ig/kinodavalko/18128549129291818",
   "ig/playr.ok/18115479083525313",
-  "ig/playr.ok/18082600844756802"
+  "ig/playr.ok/18082600844756802",
+  "ig/krugooc/17933131083182187"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -352,7 +353,8 @@
   "f8b33f3c76969ab0",
   "ccfcf8d8d0e1c9a0",
   "22b2929797c3c4e4",
-  "c28e1e1e9ecd45da"
+  "c28e1e1e9ecd45da",
+  "f8898999036f1bcd"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -455,7 +457,8 @@
   "ig/bersokrug/17917936110483019",
   "ig/black_stasik/18042986189895859",
   "ig/vikushii66/18135446581841095",
-  "ig/vikushii66/18142540762729399"
+  "ig/vikushii66/18142540762729399",
+  "ig/playr.ok/18079707284756085"
  ],
  "posted": [
   {
@@ -1428,15 +1431,21 @@
    "media_id": "18219756307360163",
    "link": "https://www.instagram.com/reel/Dg2p40GTZpy/",
    "time": "2026-12-12 15:44"
+  },
+  {
+   "post": "ig/playr.ok/18082600844756802",
+   "media_id": "18079791716583315",
+   "link": "https://www.instagram.com/reel/Dg2qFSBTfuA/",
+   "time": "2026-12-12 16:40"
   }
  ],
  "token_checked": "2026-12-12",
- "runs": 149,
+ "runs": 150,
  "ready": {
-  "cid": "17957905884055818",
-  "post": "ig/playr.ok/18082600844756802",
-  "caption": "POV: ты единственный серьезный пацан на утреннике",
-  "at": 1797090381.5176392
+  "cid": "17957919063055818",
+  "post": "ig/krugooc/17933131083182187",
+  "caption": "Когда нашла хорошего мужчину",
+  "at": 1797093869.647536
  },
  "frames": [
   {
@@ -6171,6 +6180,55 @@
     "91e9f0b6b6ba69e5"
    ],
    "a": "0w154lkdtGKjulpX1iyv4FXL0IKrXS03eX2GsJzCorIDXVpK6lWtqnIGs4lae1EWrrmUUsmN0uItlXJWmkrOqcVYLaXaSjOF2+VkN2sptsKSXi4hLF1bk6V981JJuSU9tEpLjVmxpk41Mku9Ca/LUjDSqaUmfJlLWlJkZ7SY12YpqeVatg5Kqd1UbLWyW4kte+LMgqG7v+RmjAo1a+I1vdSa50QZuSTsy1GUsjqnix0yXm+j0kittNwKo/0ji1hjtXBLq+VI0lg1ttZKe5qytrVaScWyTc6zNVasqcMyWsQ="
+  },
+  {
+   "post": "ig/krugooc/17933131083182187",
+   "h": [
+    "7edcf170b8b5754c",
+    "0c2c2c1852c32519",
+    "4c2c2c1842c72e24",
+    "161c1c18e0c29388",
+    "4a0c0c4cf8614462",
+    "2a0e8c0c6872a623",
+    "0a0e8c2c6872262c",
+    "0a0c840c68722622",
+    "0486863234b92ab3",
+    "0467e38b1e184b93",
+    "662e0e197141938b",
+    "c9333e8ddbf6ed64",
+    "f0381a1e0f1d392b",
+    "49f9dfff7f1f8f8d",
+    "9cdccf3f9f1f1f1f",
+    "3b3e4e8e36362bb3",
+    "9d9b8e2e4f67670d",
+    "8c0e0e160e0f2d27",
+    "8e9e9c9727270525",
+    "f2e4e4c1c1c7ca8b",
+    "a18b8b8f8d2d345e",
+    "0c0c190d27133432",
+    "33322636de4e497f",
+    "3313371a4e2e2c7e",
+    "3133373e4e2e3526",
+    "3373765e4e373373",
+    "3377765e2e363e78",
+    "266635dc6c2f3ce1",
+    "474ecd3d99dbc8cb",
+    "cf4fce6dbddbcacc",
+    "ab676eedbd9d5bc8",
+    "b36327ee3d9d5d6f",
+    "55f1b366755c2d2f",
+    "71e5e766bc5e7ce7",
+    "cfce4e6d38bba433",
+    "cfcc4c7d38a3a433",
+    "cfcc6d3519a7b619",
+    "b3a6b69cdd530a65",
+    "b9b25ecca4e14378",
+    "9c990b16169a5a61",
+    "6746561a5b4d1a19",
+    "2021250d2d0d1a9a",
+    "40c80494363360e3"
+   ],
+   "a": "VgNVJalMp8pOt6msVU4x4ZoVrCpJHUtaGaazbdZKV7NclGtxqUaknEWupJZbI63Ztm1bRePVmCocWWyQJdbJsaa2U26bbRvT3eKkmuU6Wg2s25dlYsyU+0k11rFnzntsuZNGTiflIbVaSpRytNbKacqpLBmppuYcMk1WttvKqemSU8Gsqx8k4/d2TIGXYGTc03mtuEpH+Gmnn1NEk+hsNTZ5aa6VV7YYpcU2NVtD67A2jYxV5i5j7I9R3MnvKm1sYIwWdqVGWjlah672SWoSemvLlT6ktVmZ4B3a4iQd6Grfk1OOKePWDMCxUrekTVMnq1CpqFTlVN+eaTJqbcG0FZuWpkNUtVvOTDbr6amaVEdTHqM9kMpdWlg15Eim8lOqbFVSDVsi7Y5K46a48tSSqSRG0jXTmnkqWkUWoa1IKZ6kqdZFaVaSOVaYrbFWTzNmqdg0brbGPXf1kKpsSpuKNdVsM9FYCzVtcXU="
   }
  ],
  "short": []

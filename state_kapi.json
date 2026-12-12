@@ -45,7 +45,8 @@
   "ig/bersokrug/18152600653536422",
   "ig/cool_kryg/17893912755468863",
   "ig/krugooc/18097826834688323",
-  "ig/playr.ok/18356921683267969"
+  "ig/playr.ok/18356921683267969",
+  "ig/playr.ok/18110526407575471"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -93,7 +94,8 @@
   "d990102677b7c4f0",
   "9b39d99191883138",
   "aca64645191b9ab0",
-  "77b7bc6070a280f8"
+  "77b7bc6070a280f8",
+  "e1c8888cd486d4f0"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -148,7 +150,9 @@
   "ig/dragonvkruge/18404235367163283",
   "ig/dragonvkruge/18122553124989120",
   "ig/kinodavalko/18232763836327470",
-  "ig/kloperisos/17926926624449972"
+  "ig/kloperisos/17926926624449972",
+  "ig/playr.ok/18024622013733364",
+  "ig/playr.ok/18651366847055505"
  ],
  "posted": [
   {
@@ -402,9 +406,15 @@
    "media_id": "17921565411260052",
    "link": "https://www.instagram.com/reel/Dg2b57PMp5t/",
    "time": "2026-12-12 15:41"
+  },
+  {
+   "post": "ig/playr.ok/18356921683267969",
+   "media_id": "18106892759380326",
+   "link": "https://www.instagram.com/reel/Dg2pslyzSyy/",
+   "time": "2026-12-12 16:40"
   }
  ],
- "runs": 42,
+ "runs": 43,
  "token_checked": "2026-12-12",
  "frames": [
   {
@@ -2229,13 +2239,58 @@
     "f0185080e0f0f073"
    ],
    "a": "Fj9pUKbOxSG4V6MmXNlPh/pCaNmV4ah4DofSrIxLMFNmJMrJbfWxFVxKlaWr19bN6qxZalSbxjacVGXNczFOKrKVZeXaCp6uIVGR8kxGFT3mjvyyo2qUZo0VmspTqryVqUlHMmPpntIh1ZSKyXhIpU5Zt8pkccNGy7oSp750Jb2cVGmpvQbGymO7TVEzpS9z+snSSrDkPaUp1fF6lGy2m1jsqhpeVWfrmJDOyTB3uWPSPimLzJUxbcdLJpYkaZ4C"
+  },
+  {
+   "post": "ig/playr.ok/18110526407575471",
+   "h": [
+    "70d0941a9a8bcbb0",
+    "5c980c1692131212",
+    "0c980c16921b1b3d",
+    "0c181c06921a0b09",
+    "0c98180c92121296",
+    "1c18160a09090914",
+    "0c180e1a9a1b1b25",
+    "e1278fccef45ce06",
+    "f1d3e6f70346864c",
+    "d1d3e4f7038cce0e",
+    "d153f6f38fcccacf",
+    "e86973fbc5c6e50d",
+    "d86372cbcceceb16",
+    "f07166778bccea16",
+    "c2c68cdd2f30a896",
+    "e3e6ceee17985486",
+    "f8b93b69c5f4450f",
+    "f07376d38be8ca4e",
+    "1232643cbf80b08c",
+    "73e9a6a720b387cc",
+    "723334b31a7773e3",
+    "72e2d616f6f0e6cc",
+    "4ac266c27afc588e",
+    "3231313333c2e685",
+    "0d8e86878f8d8d8d",
+    "4d2e2e2f2e3b3b3b",
+    "dbdb1c1dcfdcd6fa",
+    "f50c4cce4e07cb6b",
+    "8e7f258d9909b801",
+    "84f8832124d0e060",
+    "f97a2fe74c19196a",
+    "db7a7e5639727a67",
+    "edfccdee19387b6b",
+    "f96d777b899dbd69",
+    "ed66f37b197cfde9",
+    "f73b797f0c3f7fb6",
+    "cd4fefd7edfcf677",
+    "db9bcfd69678ede5",
+    "71d39fec7ed8eef7"
+   ],
+   "a": "WTmNwnxtWo2qYqK8NBZILJHSci2XsqfRyrpKkUk2It417VSlq1beqC3FmtKjylMvVbWxRmwlElaVpIqNVjup4KS7JBVSzolpqYad9OxJVi+knX1GUrSpY9eTq6fEXmPLnHhTJy3oylqFtTqjRVWvL4rUFspbtUkFthxWTQk2z3ip6JgJMzxnpdh6kpan8VipbJ+rZVRIVsiKNGEVY6/VYbWqplcRoZzuRp2pYi0xJT1bWFfaTN2spryRS32kJlJNVuStQ1a+W2Gpa6SWkepnZWs7IcWwq9i6zpydXut9lIyqslRfSLmhtEgKJ0M3/aMVScKQyl1laimdLk2YxVG1LcpASLemULFts35G0UoKnGXZcpq+Snls0VpHk4asPFE9teKmllbKpWFZTVaeUyusRSmw7Rg="
   }
  ],
  "ready": {
-  "cid": "17956010496085116",
-  "post": "ig/playr.ok/18356921683267969",
-  "caption": "Когда объяснил жизнь по фактам",
-  "at": 1797090179.517333
+  "cid": "17956030806085116",
+  "post": "ig/playr.ok/18110526407575471",
+  "caption": "POV: подарил бабушке робот-пылесос",
+  "at": 1797093761.3648865
  },
  "short": []
 }

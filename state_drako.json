@@ -101,7 +101,8 @@
   "ig/kinodavalko/17907416679671873",
   "ig/playr.ok/18104106482393235",
   "ig/krugooc/18647744842025875",
-  "ig/playr.ok/18136944040687052"
+  "ig/playr.ok/18136944040687052",
+  "ig/krugooc/18138528658823335"
  ],
  "hashes": [
   "181c181818183c30",
@@ -205,7 +206,8 @@
   "9cbcf0e8688080e2",
   "e4e59119248482c6",
   "f8e4f2e0cd7ebcb8",
-  "e6e6e33f0e83d0f0"
+  "e6e6e33f0e83d0f0",
+  "e48d0966260f178f"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -284,7 +286,9 @@
   "ig/playr.ok/17921990802542526",
   "ig/playr.ok/17915541024580457",
   "ig/krugooc/18120068615332781",
-  "ig/krugooc/17974595409187280"
+  "ig/krugooc/17974595409187280",
+  "ig/playr.ok/18000633753111606",
+  "ig/playr.ok/17969975220210254"
  ],
  "posted": [
   {
@@ -844,15 +848,21 @@
    "media_id": "18108597764335031",
    "link": "https://www.instagram.com/reel/Dg2cgDVMR0z/",
    "time": "2026-12-12 15:41"
+  },
+  {
+   "post": "ig/playr.ok/18136944040687052",
+   "media_id": "18151266451572440",
+   "link": "https://www.instagram.com/reel/Dg2q0RfTfKq/",
+   "time": "2026-12-12 16:41"
   }
  ],
- "runs": 122,
+ "runs": 123,
  "token_checked": "2026-12-12",
  "ready": {
-  "cid": "18004158566840354",
-  "post": "ig/playr.ok/18136944040687052",
-  "caption": "Когда не досчитался пельменей",
-  "at": 1797090767.1263292
+  "cid": "18004172297840354",
+  "post": "ig/krugooc/18138528658823335",
+  "caption": "Когда прикинулся простачком",
+  "at": 1797093975.6720734
  },
  "frames": [
   {
@@ -4533,6 +4543,39 @@
     "f0d8a0a6e0f0f070"
    ],
    "a": "421nD6yqkeQYi4tl53I9jdLi8yKqlDhJtdHPNwwpOfJaiq9thJTWXJqh0iZGymQVOZWnM5xUyqRxWyfFgz6ccmfrOZO9BZQV4uR5a2N7nKXTWgTtOa1CemNTva29JW7tY5WampUlY5XESpzqMxUjqMpgTQaxlaFKTCWOxNLKeTU5XSTlbJzTM9k4h2GmDKjVqupWimdLY7ezlbk62HbIzXtRJAK2ip0zIyZipBlSztvhfDjnHtOeSTFWA8vrraiatmSl1ljbQ62MKadUc8aaS2uE1IubGkZPLsmxrl12+CwglGekGltYa1uSYDKE1M+th30QUmLlqakwmsJS1VYdqYwthlX0qqGVRmox09wt0szsxG3sVzuILaC2S6QyVrtWzonMKdFKMreey3FSzlQRkrctx01qtGWkK1aYa86tIVnhVh7bjq3nlBoruWR4MySegVtd46dMcIQb4nZtK6XxNhhb5aYciwZl4UxupMCtINWP2jOtllLLWkxGK3mOr+uCTEWXGGFTeK8blk7qjm01jYtWZ/Z7qp1ZmGToqsBZTVtypqalZUzZO5WXZq44V2f4ja4="
+  },
+  {
+   "post": "ig/krugooc/18138528658823335",
+   "h": [
+    "76dcf1733cb52564",
+    "060c6b626fbb1d37",
+    "460c4b464fab3b37",
+    "460c49464fab3b37",
+    "460c59464fab3b27",
+    "060c5d424e673b27",
+    "264c5c6a4667b93f",
+    "27460c6b67279d17",
+    "07460e2167339d15",
+    "23062c2167739d13",
+    "630e352333dd8d1b",
+    "1f1161182d9b8724",
+    "1f11611a2d9b8324",
+    "0731611a259b9324",
+    "6487830183860666",
+    "64870b0183862666",
+    "4487090183862666",
+    "706c12124c1b9346",
+    "686c12924c1b1346",
+    "784c12924e1b1346",
+    "7c4e93924e1b3346",
+    "7cde93924e1b3346",
+    "9d9dddb2397c5c3c",
+    "9d9d9d32397c5c3c",
+    "9d9d9d32397c5c3c",
+    "9d9d9c32397c5c3c",
+    "9d9d9c3a397c5c3c"
+   ],
+   "a": "xg4UQ2m0Khxib51T1KybuGpxwA5ZzFJJhKN6aCHeYVVSm00xurhlTZqmXdyXVEWjOHJNTbqepltlXMqxF6MwTvGYjqdakbVapo2pSnqkVVvBmLqhIl/VpKZTaa9VlcqqqaN2SStqzYRaVadRxatLE7is7REqZhTGz7HTYeouGV/tILVmWpayuEtDLafSmMeUWBua7TBszzEzm330rBRQqdZSSsxCr6tTrJTUTgohZCuVtOqQym4r3ZQRCuPVnvJyZW7lxKq51Ua1meriCV01Z9rbqqW9WA=="
   }
  ],
  "short": []

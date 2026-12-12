@@ -157,7 +157,8 @@
   "ig/smeshnyavki.01/18127484248928685",
   "ig/kinodavalko/17915029479475422",
   "ig/krugooc/18124507084961734",
-  "ig/playr.ok/18006434102808670"
+  "ig/playr.ok/18006434102808670",
+  "ig/krugooc/18099535823689504"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -317,7 +318,8 @@
   "e2c0835fa5ecc8d8",
   "e4c64249dbce4c22",
   "9e735b49282cdef8",
-  "c49696454e4ccd68"
+  "c49696454e4ccd68",
+  "8e871c1c35694ac8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -431,7 +433,10 @@
   "ig/black_stasik/18135328405770091",
   "ig/black_stasik/18138219814769678",
   "ig/kinodavalko/18103006406557012",
-  "ig/krugooc/17909214342354494"
+  "ig/krugooc/17909214342354494",
+  "ig/playr.ok/18063759935803988",
+  "ig/playr.ok/18102056438544724",
+  "ig/playr.ok/17994698265088766"
  ],
  "posted": [
   {
@@ -1297,19 +1302,25 @@
    "media_id": "18101602571409634",
    "link": "https://www.instagram.com/reel/Dg2qVX0zRk0/",
    "time": "2026-12-12 15:48"
+  },
+  {
+   "post": "ig/playr.ok/18006434102808670",
+   "media_id": "18143009719650798",
+   "link": "https://www.instagram.com/reel/Dg2qgXpTjSi/",
+   "time": "2026-12-12 16:41"
   }
  ],
- "runs": 148,
+ "runs": 149,
  "token_checked": "2026-12-12",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18116967364946617",
-  "post": "ig/playr.ok/18006434102808670",
-  "caption": "Когда скидываешься с пацанами на подарок",
-  "at": 1797090603.796247
+  "cid": "18116982562946617",
+  "post": "ig/krugooc/18099535823689504",
+  "caption": "Когда свадьба идет не по плану",
+  "at": 1797093929.44667
  },
  "frames": [
   {
@@ -6032,6 +6043,49 @@
     "76369cb022c0c4f0"
    ],
    "a": "1Xoyg6tkVZkUbaokvN7V2lSXiiFzmkpHdVSNnAS1SqPVSkeVrM4nfappuZLkIqQSWY2XcpWyJl5JpUialqWuyLYReV4ps5SUam1S3qvkpAlWdFvJqjZVrGfWC83UM5lWNs7NOFE5q/Xmk2vLxWIetdNqmrdtWUeKtHW5xpoRMGxt78W2vqMcWpexykxkrUuLp3VWrk5SGWo1q88VXs3HlZlKOnL3raOFZ0XUik42ycG2eZGbZyQjpsxNUrmldnCWxa0vydIyVpp7LK2nrXDNqdXGnsYru9Usroc="
+  },
+  {
+   "post": "ig/krugooc/18099535823689504",
+   "h": [
+    "76dcf1f03875654d",
+    "766e7cbc6ce8e1c2",
+    "1f37cececeaeec4d",
+    "ca0f8f879fbbb63b",
+    "8e020583879bba7e",
+    "919193170e37f69f",
+    "4c4d8383878fb7c5",
+    "9ba9e767e7e5e5e8",
+    "629e8d8d85c60f13",
+    "4b3c1c150383a368",
+    "3331140183c3772d",
+    "6667071f1d8fc769",
+    "0422160fa32b9b92",
+    "020028034b114b43",
+    "c28184c18b89cc4c",
+    "1c1818b8f0f03935",
+    "0306060e3cfc8e88",
+    "e26363239b939b93",
+    "decece6425064252",
+    "4d4dc9c8002090c4",
+    "36d692c68080e832",
+    "ed2d250c0000c464",
+    "e0c25383c3e03089",
+    "f050602cecb8d671",
+    "8383e262d8d93a7f",
+    "83813010ec6d1a3f",
+    "e168c05817c54e1a",
+    "e168e8f81ec56c1e",
+    "f0f094f0b5567636",
+    "e0695f372c476643",
+    "f0d0f49d1b166723",
+    "f1d0fcbc1f176e67",
+    "f0dcd6c30c4e1c4c",
+    "d4d7d3214e4ece6e",
+    "d3c30c4e0c4c6921",
+    "dcd6c30c4c1c5c48",
+    "f0d8de9d991c1043"
+   ],
+   "a": "rJpbwVlVtI6zZVhKryVZWzZUtytv0dhm5ixS0yV92pYknZtSVSerrJtQLSP6lKmLVXJMV7Ns2pIfj7Aq2pRMU6apD1+0ZFGqKlWdGauWxA0jp2XR0mpIZUhFVLS2Sxsj5HaRnKkfaaWmsl0rsEyaulxlsqI6jUpSVH0iqbTqR9m1GmU1T1RO4tLKqT1tMpOhxMo5NbFdTFneenOdnbUjTZY4bx+y6rXVK1WSspTKWyZNmbaSUSM7XCD7x1RNKjJejLZjrZxzddarWVIWLa3WUrlVDqtzlqytU9KNaTpu57QYaefW0pT7B0npspYteHSjmdR2CqrsC3dVk81ZhNR86nMan22j80piLVWcjpaWAWkYJKfTajJY4aRGNo7JbEIzlBk="
   }
  ],
  "short": []
