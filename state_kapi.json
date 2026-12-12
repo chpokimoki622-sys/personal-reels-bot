@@ -39,7 +39,8 @@
   "ig/cool_kryg/17915118162481676",
   "ig/cool_kryg/18135033325860353",
   "ig/kinodavalko/17963852118253646",
-  "ig/kloperisos/18431094736148785"
+  "ig/kloperisos/18431094736148785",
+  "ig/cool_kryg/18016560795004152"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -81,7 +82,8 @@
   "e4c849707464b133",
   "8ece42538c18d8f8",
   "f8d2b2e2e2a30ebc",
-  "dbd9a5363727d9d9"
+  "dbd9a5363727d9d9",
+  "c0c4854646a696f4"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -354,10 +356,16 @@
    "media_id": "18005684153816453",
    "link": "https://www.instagram.com/reel/Dg0ZdlABizV/",
    "time": "2026-12-11 19:40"
+  },
+  {
+   "post": "ig/kloperisos/18431094736148785",
+   "media_id": "17972095284037336",
+   "link": "https://www.instagram.com/reel/Dg0gT5rhKsz/",
+   "time": "2026-12-12 06:41"
   }
  ],
- "runs": 36,
- "token_checked": "2026-12-11",
+ "runs": 37,
+ "token_checked": "2026-12-12",
  "frames": [
   {
    "post": "ig/krugly.prikol/18128039548903219",
@@ -1949,12 +1957,60 @@
     "e5bbdddfdf9fedfc"
    ],
    "a": "WOummKe0dmOpMluJ0iZS7a1ZrZPWblLHLZi0FFalJdjZlMHKKq1oZclptppylaxIUjOpqljJlNatXrYh3eiwqidXW+GGVCmPrqjUc2GfynEVxTkrKZTUWCqNKabVnZYgTGWyWEuiLk1V8iuJyZeWbsI5RXEsQiqt02SLlbSOWbzqWFBmc9FabaWrt1JMnYksEv01Ramj1UPWnNoiZYylWhtxd2pi1Z2qS7mLVXWGOi7dWSYvDiVYkMoapYRI3dZyqQ/W7I1Vc6ok5dGajiRZWWVjgpCeyd0EPp/Ssmw7pbolhbP6W9vWKUuMtWK2YVonVvIpHRWjajC2ZKZSqdiK8kq3UeTjS5QuOOSkFFofFU8="
+  },
+  {
+   "post": "ig/cool_kryg/18016560795004152",
+   "h": [
+    "000b8b6145e393b3",
+    "14160acbc5c7a333",
+    "1a8b236141933313",
+    "121a838143833303",
+    "921ae3e3a7a77313",
+    "1b0b4de3c3b33343",
+    "1b0b63e743a33343",
+    "1b0963c34333230b",
+    "1a0c65d54529230b",
+    "1a0e60f0c029290b",
+    "1a1e65f0c0092909",
+    "b51449e3c3b36353",
+    "b319cde1e3b36313",
+    "361263c3c3266613",
+    "b616666343276213",
+    "2416d68f87a66682",
+    "961642838ba36213",
+    "2c24c68686a66612",
+    "1636e6c783a373d3",
+    "2c13c30f27e77393",
+    "2612e3cb93876393",
+    "25e2c74707669613",
+    "25a6c6c327469713",
+    "259786864746e613",
+    "25c3c79723669333",
+    "25c707864666a727",
+    "cb6b2d0c0c8c8c4e",
+    "6333a6c6876646a6",
+    "2139f2e383674383",
+    "67869e8fc6a62766",
+    "26c6c3cd0f4b8723",
+    "33e3c5a547539313",
+    "271d1e0e8e4e0e96",
+    "17cdfc7c3c3c3a3c",
+    "3a360c6f2e0f968e",
+    "0e4e4c0e0c0f1e1c",
+    "8333c3cb8b8f47cb",
+    "59398f8b03474386",
+    "8f4c8c8797174d93",
+    "16331313878fc327",
+    "ccececfc3918defc",
+    "dbdcecedf7f379b5"
+   ],
+   "a": "U50dI6acuZJTLkLyqqk8XdJiFXVviaxUlmor1bVIVbelSlQtvFzTohpzLY3acifL9TSJc1rON3UjlVxqrRWri3Si2tQieVxWqSi1sKiEU9slbaObmGlKXqs9bMuVqeXWophJ55ZkbnEPZqmcRK12U70Ls4AOVs7SY7UdSzO1nDo1RU5qs9VM1zF1tQ1KKtzKqZVSIrXkzGZrWdbqLdVjNZSK1sDOmzHtSFPqUhWlM3kxjbksznJrTc4are3YevKKE2NWoC1VsRXcwlfLSyW8POBIxkmZdye0bqy1DBO3cnJVUhzbz6n43IdpGOtxlKrpakmVthJSGWuurUuNZZuZ7KJ1Qppl27GluGicmlirFlZsKaVUh5TXzuJokrLpgWZJI3eU5KtJy6pMy+WsBlO3ILjwSh+sK2ng1oYYf3Y4jo/mlil91K4M4ZMU"
   }
  ],
  "ready": {
-  "cid": "17955793515085116",
-  "post": "ig/kloperisos/18431094736148785",
-  "caption": "POV: зашёл в магазин и пытаешься сэкономить",
-  "at": 1797018150.6352062
+  "cid": "17955889437085116",
+  "post": "ig/cool_kryg/18016560795004152",
+  "caption": "POV: ты едешь в парке",
+  "at": 1797057790.1466398
  }
 }
