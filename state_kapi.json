@@ -41,7 +41,8 @@
   "ig/kinodavalko/17963852118253646",
   "ig/kloperisos/18431094736148785",
   "ig/cool_kryg/18016560795004152",
-  "ig/kloperisos/17972455664961834"
+  "ig/kloperisos/17972455664961834",
+  "ig/bersokrug/18152600653536422"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -85,7 +86,8 @@
   "f8d2b2e2e2a30ebc",
   "dbd9a5363727d9d9",
   "c0c4854646a696f4",
-  "87a5b487e725392f"
+  "87a5b487e725392f",
+  "d990102677b7c4f0"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -370,9 +372,15 @@
    "media_id": "18123496397003572",
    "link": "https://www.instagram.com/reel/Dg1r6tJyick/",
    "time": "2026-12-12 07:40"
+  },
+  {
+   "post": "ig/kloperisos/17972455664961834",
+   "media_id": "17922583962496869",
+   "link": "https://www.instagram.com/reel/Dg1yuXmhh_3/",
+   "time": "2026-12-12 09:40"
   }
  ],
- "runs": 38,
+ "runs": 39,
  "token_checked": "2026-12-12",
  "frames": [
   {
@@ -2059,12 +2067,57 @@
     "c9d91f1bf7c3fd3d"
    ],
    "a": "LKoYtZVMb+vnLplVRlIKWsosYa0ssZTklOg6HYnbSpGybp30Zq0zI11a6abSjnxQ0+U9I85UxouxLZEWTGumeGXNTtI252gakydoy2kctMYZZEq5p05OSbWS2Mankm9tY2Wc2m+V3DqYdEzZbGO2ZFbpig5JO5TSQq5nFZlN7JesTFZaq33JGmMxTY7gLCM2HFYta5bzw4wTNzZjbZfeTbTySotHaphVK5VZJxxNpLpnVJJlklotmEuzbZqUFJr1y0chnnEOr6g8sVpFTO6FtwhT2mwczWE446ROWRpSN7Hky5msVlqqHRPRbKZJS1YYsmJcD7UZDcuhZFKd60plo1lTu6y5VbS4SZbWTS3RtjZa6mQWVW1Sk7bIkibNW1mVrePcnucuFVhSs3WGknJlbdsJXLOm4mVdky7qnQ=="
+  },
+  {
+   "post": "ig/bersokrug/18152600653536422",
+   "h": [
+    "303031638719924b",
+    "909071e3f323e347",
+    "989859e3f369e367",
+    "989090e3d771e267",
+    "383c1c1910d2d5d3",
+    "383c1c1910d2d1d3",
+    "383c1c195052d1d3",
+    "383c1c195052d1d3",
+    "58585a6163bbeccc",
+    "58587261633bcccd",
+    "3c0e1c1850d1c15b",
+    "3c0e1c185091d15b",
+    "0a01a1a3020451e8",
+    "0a11acad100073cc",
+    "0400a5a51000518e",
+    "060225a5c000f10f",
+    "4b7360aebc002e0e",
+    "1c8c8d981474335b",
+    "1c9c8d981474315b",
+    "1c9c8d981474335b",
+    "1c9c8d981474335b",
+    "1c1c8d981474715b",
+    "1c8c8d981474335b",
+    "3278283c1c2aa4b5",
+    "70782c3c1c2aa4b5",
+    "7058783c1c28a6b5",
+    "7058781c1c28a2b5",
+    "7078581c1c28a4b5",
+    "7078581c1c2aa4b5",
+    "7058781c1c28a4b5",
+    "9898f0e1337b7777",
+    "9898f8f139663631",
+    "9898987169dd9630",
+    "989888b9696d4d36",
+    "69791e1ca9adb3bb",
+    "b1f17872724b768e",
+    "b1f178796929618d",
+    "b1f1787979296181",
+    "f1f17979590921a5"
+   ],
+   "a": "ZK2a4ktFZb3MqjP1mOhJWa4yI51Mc0yKyI2nZ2yrm1XTPDrypGjlJDadW+GtkJJluo6sMFOfUkvtZgWrKV4Y20IvtVSGtHmp6paV1qlSnSpjTZMRZiXZxtjReqpWqrZ9O5nEWVKihZ3JkU5kJqmnQrWUWsdAS95YEa6pV5SKMaXjSjjSyVyHqYctJilwJbPybevTzq4kqZQytFr9TXo1Q9lCZ73MqTH1mOJJWpgzI91MM44P+ohGZjG2uRJpyiN1EznsaaQ9UkO27lkLptQGy1Ol1mqpIk6/Y9S9ixnpg/bmONyPxtlUSqu2NVal97TMWpulNpXSJS1bkZtRmty1o1BzlplOSiu1tZU5fGijxEe1uK4kUjOt7ZVFWtrUSjmlTHWleqQ82+VqaSQa4+2kOlVFSzc2i4K4ST5Whw=="
   }
  ],
  "ready": {
-  "cid": "17955898791085116",
-  "post": "ig/kloperisos/17972455664961834",
-  "caption": "POV: решила подставить водителя, но забыла про одну деталь",
-  "at": 1797061357.743837
+  "cid": "17955917055085116",
+  "post": "ig/bersokrug/18152600653536422",
+  "caption": "Когда спросил маму про уроки",
+  "at": 1797068577.16452
  }
 }
