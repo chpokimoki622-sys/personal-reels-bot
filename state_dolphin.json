@@ -158,8 +158,7 @@
   "ig/kinodavalko/17915029479475422",
   "ig/krugooc/18124507084961734",
   "ig/playr.ok/18006434102808670",
-  "ig/krugooc/18099535823689504",
-  "ig/playr.ok/18084733385589935"
+  "ig/krugooc/18099535823689504"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -320,8 +319,7 @@
   "e4c64249dbce4c22",
   "9e735b49282cdef8",
   "c49696454e4ccd68",
-  "8e871c1c35694ac8",
-  "e7c3a63113e3c2e6"
+  "8e871c1c35694ac8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1325,12 +1323,7 @@
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
- "ready": {
-  "cid": "18116996773946617",
-  "post": "ig/playr.ok/18084733385589935",
-  "caption": "Когда услышал свой любимый трек",
-  "at": 1797097612.9509027
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/cool_kryg/18121088491823089",
@@ -6095,36 +6088,6 @@
     "f0d8de9d991c1043"
    ],
    "a": "rJpbwVlVtI6zZVhKryVZWzZUtytv0dhm5ixS0yV92pYknZtSVSerrJtQLSP6lKmLVXJMV7Ns2pIfj7Aq2pRMU6apD1+0ZFGqKlWdGauWxA0jp2XR0mpIZUhFVLS2Sxsj5HaRnKkfaaWmsl0rsEyaulxlsqI6jUpSVH0iqbTqR9m1GmU1T1RO4tLKqT1tMpOhxMo5NbFdTFneenOdnbUjTZY4bx+y6rXVK1WSspTKWyZNmbaSUSM7XCD7x1RNKjJejLZjrZxzddarWVIWLa3WUrlVDqtzlqytU9KNaTpu57QYaefW0pT7B0npspYteHSjmdR2CqrsC3dVk81ZhNR86nMan22j80piLVWcjpaWAWkYJKfTajJY4aRGNo7JbEIzlBk="
-  },
-  {
-   "post": "ig/playr.ok/18084733385589935",
-   "h": [
-    "f1d1e2c000c0e0f4",
-    "6a3b11c0c0fae3f6",
-    "270f67603870f0c9",
-    "664d1dc5e0f8f0c4",
-    "c00004e0c316d263",
-    "9d0478a6f87c7fff",
-    "a6831ec3e0de5ffd",
-    "00c000080fb079fe",
-    "7202e3f086f02092",
-    "040467c71e74ce9c",
-    "a0448601f04cdbf0",
-    "7612f11c38f0fc8f",
-    "b6e3c10ff0ecafbd",
-    "7191fc09d100f0ce",
-    "134c0e46c6c6464e",
-    "0180307808f86849",
-    "60cc0c04e4bc34c0",
-    "c88c1c04fcb424c1",
-    "090161611191d393",
-    "b01893e380bc07ed",
-    "9b8060880804f434",
-    "11c3131313d37353",
-    "0fc626a706c666c6",
-    "8ec4064606e64657"
-   ],
-   "a": "DUGuPTjbUFbkbEutJ+XIM+bqIdU1PNjSXVMu6cz0pi5b5K1D51V3iqyUQnpHKnuFxbK5yGc1sXjpiJi2p2hOlZT2uGvnjNh8mCpP9dN2I8OYmifbXi1tjeOzniom09Vsc9XE7CSp05JJZGzJldaaam43hcx4JdaqnFWpkVAnKFW3yU5CqCmx3to6LCVpzbFQqq5KPZWXNxWaSiup7FZaqY30tE7ZQ22epXJSlZx1a4pjm84qKIs1VZG4vTZSUQ=="
   }
  ],
  "short": []

@@ -102,8 +102,7 @@
   "ig/playr.ok/18104106482393235",
   "ig/krugooc/18647744842025875",
   "ig/playr.ok/18136944040687052",
-  "ig/krugooc/18138528658823335",
-  "ig/playr.ok/18099098636484889"
+  "ig/krugooc/18138528658823335"
  ],
  "hashes": [
   "181c181818183c30",
@@ -208,8 +207,7 @@
   "e4e59119248482c6",
   "f8e4f2e0cd7ebcb8",
   "e6e6e33f0e83d0f0",
-  "e48d0966260f178f",
-  "e0a28b963231a9e0"
+  "e48d0966260f178f"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -871,12 +869,7 @@
  ],
  "runs": 124,
  "token_checked": "2026-12-12",
- "ready": {
-  "cid": "18004186091840354",
-  "post": "ig/playr.ok/18099098636484889",
-  "caption": "POV: зашел в автобус час пик",
-  "at": 1797097724.007727
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/cool_kryg/18608242795070420",
@@ -4589,49 +4582,6 @@
     "9d9d9c3a397c5c3c"
    ],
    "a": "xg4UQ2m0Khxib51T1KybuGpxwA5ZzFJJhKN6aCHeYVVSm00xurhlTZqmXdyXVEWjOHJNTbqepltlXMqxF6MwTvGYjqdakbVapo2pSnqkVVvBmLqhIl/VpKZTaa9VlcqqqaN2SStqzYRaVadRxatLE7is7REqZhTGz7HTYeouGV/tILVmWpayuEtDLafSmMeUWBua7TBszzEzm330rBRQqdZSSsxCr6tTrJTUTgohZCuVtOqQym4r3ZQRCuPVnvJyZW7lxKq51Ua1meriCV01Z9rbqqW9WA=="
-  },
-  {
-   "post": "ig/playr.ok/18099098636484889",
-   "h": [
-    "52cce0f1f0b1746c",
-    "516dad33a1e0b064",
-    "514d2d23a9e0b0e4",
-    "515b2627e9f0b1ec",
-    "25450b69f9f3b761",
-    "9935b4b5f3e7a564",
-    "99a9b9a5e5e7a564",
-    "19159cd1f3f7b574",
-    "5955de53f3d3554c",
-    "0d19d359f3f3356c",
-    "0d19d95bf1f1b564",
-    "0d19d95bf1f1b564",
-    "0d19935bf1f1b564",
-    "0d19535bf3f1b56c",
-    "0d19935bf3f1a56c",
-    "0d1991d3f3f1a56c",
-    "0d1995d3f3e3a56c",
-    "152cb5b5e7a7a554",
-    "b16dcdcf8f47596c",
-    "f3a5cdcfcd876c6c",
-    "3b7b3393dbcc2e78",
-    "f3cdcd6fada3c3e5",
-    "6bcfce4727276767",
-    "34b19b9f9d1d1f4f",
-    "3c3c39396a2a2a18",
-    "0d1b376e66e2e2d1",
-    "b3a0e5cb1d383c1a",
-    "b363e30739713436",
-    "57038b19c9c5e2f2",
-    "6b0b3c2cac9592c8",
-    "c75372d4d41c2514",
-    "d4b3b4a4b4361c15",
-    "82a4a469ac9c1c0b",
-    "a6aa282ca48c99c3",
-    "4c55554d44c48c8c",
-    "98b4a6b2b2b6e7e3",
-    "5083c0c0f0f2f2ec"
-   ],
-   "a": "tcqj0lVoel2V8mVDmqlYpU1lKNpUrW1znZOmbVNPpXmUsmdRqKaw1G2tU+PXUKPUJW3aU7isRiPLsGNVtdpqqqumlFnM5lhqt7ijEVitbKymR9/Qs7NZr+JCuNltVBzlZEI7rVFIp7MrjdhaXEwzNlEqbHm2kZNT26VITaz1U5uybFlOosyl6quFxlCSmfyqI5Ux2NxqzkVxZ5aKSWu2lUrKpjtrtdREQhojzaWqUxdicqmV1KpdMVLSLaohl0dpq0q6rFXzq7U8UmUZRlew7dzhn2pIphWWqhxiSr22lrbNobNJGJrJ8EN1Vqq1jIqlLS7YEWXYkdIppNVa9sopWdajxxZa5olVajjZYjaXaXumOQ3murSjUpC5T4dkI4lu"
   }
  ],
  "short": []

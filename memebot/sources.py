@@ -143,6 +143,8 @@ def candidates(cfg, state=None):
     if insta_ready(cfg):
         for u in cfg.ig_accounts or []:
             ps = ig_posts(cfg, u, state=state, check_banner=u in (cfg.ig_check_banner or []))
+            for p in ps:
+                p["trim_top"] = float((cfg.ig_trim_top or {}).get(u, 0))
             hits = [p for p in ps if p["views"] >= min_views]
             log.info("  @%s: %d видео, из них %d набрали от %d просмотров", u, len(ps), len(hits), min_views)
             ig += hits

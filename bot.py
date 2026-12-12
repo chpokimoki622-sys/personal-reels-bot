@@ -261,7 +261,7 @@ def make(cfg, state, want, cache_state=None):
         if c.get("cut"):  # their circle without their background, banner and captions
             cut = work / "cut.mp4"
             try:
-                found = circle.cut(src, cut)
+                found = circle.cut(src, cut, c.get("trim_top") or 0.0)
             except Exception as e:
                 log.warning("  %s: не получилось вырезать круг (%s)", c["post"], e)
                 found = False
