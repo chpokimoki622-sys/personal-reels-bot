@@ -65,10 +65,7 @@ paused: true          # 10.12 по просьбе владельца: Бомба
 every: 3              # 08.12 по просьбе владельца: Бомба набирает ~300 просмотров — выкладывает раз в 3 запуска (3–4 ролика в день)
 # Сверка со старыми мем-ботами (Момо, Дельфи, Дракоша — закрытый репозиторий), чтобы не выкладывать одни и те же мемы.
 # Читается ключом только для чтения из секрета MEME_STATE_TOKEN. Старые боты в свою очередь читают state.json отсюда.
-shared_states:
-  - repo: chpokimoki622-sys/meme-reels-bot
-    files: [state.json, state_dolphin.json, state_drako.json, frames_extra.json]
-    token_env: MEME_STATE_TOKEN
+shared_states: []      # 12.12: Момо, Дельфи и Дракоша теперь в этом же репозитории — сверка повторов идёт по своим state_*.json
 
 # Второй канал: «Лошадка в круге» (Instagram @horse.17818261). Источники, порог и баннер — общие с Бомбой;
 # бот не даёт двум каналам выложить один и тот же мем. Ключ берётся из того же секрета BOT_CONFIG:
@@ -107,4 +104,56 @@ profiles:
       - "あなたならどうする？🤔"
       - "友達に送ってあげて😂📲"
     paused: false     # Капи работает (Бомба и Лошадка выключены)
+    every: 1
+  # 12.12 перенесены из закрытого репозитория meme-reels-bot (там кончались минуты GitHub; здесь они бесплатные)
+  momo:
+    name: "Момо"
+    instagram_user_id: "17841461674513363"     # momo.vkruge (страница «Momo в круге»)
+    backgrounds: backgrounds/momo
+    cover_file: brand/momo_cover.jpg
+    cover_url: "https://chpokimoki622-sys.github.io/covers/momo.jpg"
+    post_captions:
+      - "今日もモモと一緒に笑おう😂✨"
+      - "最後まで見てね👀🔥"
+      - "これは笑うしかない🤣"
+      - "モモの今日のおすすめ動画🐱✨"
+      - "思わず二度見した…😳"
+      - "毎日更新中！フォローしてね🐾"
+      - "あなたならどうする？🤔"
+      - "友達に送ってあげて😂📲"
+    paused: false
+    every: 1                                 # 10 роликов в день
+  dolphin:
+    name: "Дельфи"
+    instagram_user_id: "17841428398489236"     # delfi.vkruge (страница «Dolphin.35527393»)
+    backgrounds: backgrounds/delfi           # свои морские фоны
+    cover_file: brand/delfi_cover.jpg
+    cover_url: "https://chpokimoki622-sys.github.io/covers/delfi.jpg"
+    post_captions:                           # те же подписи, что у Момо (так было и в закрытом репозитории)
+      - "今日もモモと一緒に笑おう😂✨"
+      - "最後まで見てね👀🔥"
+      - "これは笑うしかない🤣"
+      - "モモの今日のおすすめ動画🐱✨"
+      - "思わず二度見した…😳"
+      - "毎日更新中！フォローしてね🐾"
+      - "あなたならどうする？🤔"
+      - "友達に送ってあげて😂📲"
+    paused: false
+    every: 1
+  drako:
+    name: "Дракоша"
+    instagram_user_id: "17841455210601991"     # drakosha.vkruge (страница «Дракоша в круге»)
+    backgrounds: backgrounds/drako           # свои фэнтези-фоны
+    cover_file: brand/drako_cover.jpg
+    cover_url: "https://chpokimoki622-sys.github.io/covers/drako.jpg"
+    post_captions:
+      - "今日もドラコーシャと一緒に笑おう🐉✨"
+      - "最後まで見てね👀🔥"
+      - "これは笑うしかない🤣"
+      - "ドラコーシャの今日のおすすめ動画🐲🔥"
+      - "思わず二度見した…😳"
+      - "毎日更新中！フォローしてね🐉"
+      - "あなたならどうする？🤔"
+      - "友達に送ってあげて😂📲"
+    paused: false
     every: 1

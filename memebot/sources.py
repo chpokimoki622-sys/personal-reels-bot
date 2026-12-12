@@ -59,6 +59,13 @@ class MetaBlocked(RuntimeError):
     pass
 
 
+def _link_alive(url, now, margin=1800):
+    """Instagram's CDN links carry their expiry (oe=, hex Unix time); an expired link gives 403."""
+    import re
+    m = re.search(r"[?&]oe=([0-9A-Fa-f]+)", url or "")
+    return not m or int(m.group(1), 16) > now + margin
+
+
 def _ig_page(cfg, username, after=None):
     """One page (50 newest after the cursor) of an account's videos: (media, next_cursor). Raises on API errors."""
     from . import insta
@@ -76,8 +83,8 @@ def ig_posts(cfg, username, pages=6, state=None, check_banner=False):
     """Videos of an Instagram «кружок» account with their view counts (newest ~300: our channels use up
     the fresh hits, so older ones that took off are taken too — still only from min_views).
     Meta allows the app ~200 calls an hour for all our bots together, so the listing is kept in state:
-    a full listing (up to 6 pages) at most every 3 days per account (spread over the day), in between only the
-    newest page every 12 hours, merged into what is known. An account Instagram does not show is remembered
+    a full listing (up to 6 pages) about once a day per account (spread over 6 hours), in between only the
+    newest page every 12 hours, merged into what is known; videos whose download link has expired are skipped. An account Instagram does not show is remembered
     as empty for 12 hours too. When Meta refuses for a while, the last known listing is used."""
     import time as _t
     import zlib
@@ -90,8 +97,9 @@ def ig_posts(cfg, username, pages=6, state=None, check_banner=False):
     else:
         full_t = (got or {}).get("full_t", (got or {}).get("t", 0))
         spread = zlib.crc32(username.encode()) % (24 * 3600)
+        # Instagram's video links live ~1.5 days, so the whole listing is re-read about daily (spread over 6 hours)
         full = (not got or got.get("pages", 2) < pages or not all("timestamp" in m for m in got["media"])
-                or now - full_t > 72 * 3600 - spread)
+                or now - full_t > 30 * 3600 - spread % (6 * 3600))
         fresh, after, err = [], None, None
         for _ in range(pages if full else 1):
             try:
@@ -109,9 +117,9 @@ def ig_posts(cfg, username, pages=6, state=None, check_banner=False):
                                          or "is_transient\":true" in str(err))
         if transient:
             media = (got or {}).get("media", [])  # Meta is busy — the last known listing will do
-        elif err is not None and not fresh:  # Instagram does not show the account: remember that for 12 hours
-            media = (got or {}).get("media", [])
-            cache[username] = {"t": now, "media": media, "pages": max(pages, (got or {}).get("pages", 0)),
+        elif err is not None and not fresh:  # Instagram does not show the account (any more): empty for 12 hours
+            media = []
+            cache[username] = {"t": now, "media": [], "pages": max(pages, (got or {}).get("pages", 0)),
                                "full_t": full_t}
         else:
             if full:
@@ -121,6 +129,7 @@ def ig_posts(cfg, username, pages=6, state=None, check_banner=False):
                 media = fresh + [m for m in got["media"] if m["id"] not in ids]
             cache[username] = {"t": now, "media": media, "pages": max(pages, (got or {}).get("pages", 0)),
                                "full_t": now if full else full_t}
+    media = [m for m in media if _link_alive(m.get("media_url"), now)]
     return [{"post": f"ig/{username}/{m['id']}", "video": m["media_url"], "views": m.get("view_count") or 0,
              "text": "", "round": True, "cut": True, "check_banner": check_banner, "channel": username,
              "link": m.get("permalink"), "when": m.get("timestamp") or ""} for m in media]

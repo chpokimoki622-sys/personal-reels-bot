@@ -50,7 +50,8 @@ def seed_ig_cache(state):
     n = 0
     for d in SHARED:
         for u, c in (d.get("ig_cache") or {}).items():
-            if isinstance(c, dict) and c.get("t", 0) > (own.get(u) or {}).get("t", 0):
+            if (isinstance(c, dict) and c.get("t", 0) > (own.get(u) or {}).get("t", 0)
+                    and time.time() - c.get("t", 0) < 12 * 3600):  # only listings that are still fresh
                 own[u] = c
                 n += 1
     if n:
