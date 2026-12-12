@@ -160,7 +160,8 @@
   "ig/playr.ok/18006434102808670",
   "ig/krugooc/18099535823689504",
   "ig/bersokrug/18082321913440002",
-  "ig/bersokrug/17949575121363470"
+  "ig/bersokrug/17949575121363470",
+  "ig/playr.ok/18099098636484889"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -323,7 +324,8 @@
   "c49696454e4ccd68",
   "8e871c1c35694ac8",
   "f290b94b5a35e270",
-  "ecb0886c63f39c64"
+  "ecb0886c63f39c64",
+  "b2abab323131a1d0"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1325,19 +1327,25 @@
    "media_id": "17970415406984561",
    "link": "https://www.instagram.com/reel/Dg2-mE_TO0B/",
    "time": "2026-12-12 18:45"
+  },
+  {
+   "post": "ig/bersokrug/17949575121363470",
+   "media_id": "17935720884672105",
+   "link": "https://www.instagram.com/reel/Dg2-w6jTdFm/",
+   "time": "2026-12-12 19:40"
   }
  ],
- "runs": 151,
+ "runs": 152,
  "token_checked": "2026-12-12",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117007930946617",
-  "post": "ig/bersokrug/17949575121363470",
-  "caption": "POV: ты снова забыл покормить кота",
-  "at": 1797101225.25592
+  "cid": "18117017092946617",
+  "post": "ig/playr.ok/18099098636484889",
+  "caption": "POV: уступил место",
+  "at": 1797104684.4295144
  },
  "frames": [
   {
@@ -6170,6 +6178,49 @@
     "72179682c4effcf9"
    ],
    "a": "jH5zZ/WgoxUIazFBZpaHlMo+vE1I++fEM2ZMmbGUboysO1Y5U8StYruQ66i9LWPzM56MbRltZ6KzihxB2cRuWUh6k5+ndGvKSDWmehN2GKVxko5lLSr+yCRGorhtWYJm7Gaii+04Wl1tOraC0dRsYbcLU3RrYKmYW0od14VMbJoTruclb5XeiiNtuXQhyZgz2LbOS9MsbLu2I9tdKrofsFXNMSqq4XYR2KMrRFSV7ZaOKXmGpE62jZPyrLVtbJPjspZNGabq02WrmMwIE+G3yFqNbOK2UVO7"
+  },
+  {
+   "post": "ig/playr.ok/18099098636484889",
+   "h": [
+    "4ee0f1f9f4717c4e",
+    "4d2d21216c70b4e4",
+    "4d6d21616d70b0e4",
+    "5b4223696071b5e4",
+    "055949797931b5e4",
+    "3524b5b5c5a5a4ac",
+    "2d3925e5e5a524b6",
+    "b51c91f1f1b5b4ae",
+    "145e51717195f42c",
+    "195159f1f3b5b42c",
+    "1d5959d9f1b5b4ae",
+    "995959d9f9b5b4ae",
+    "991159d9f1b5a4ae",
+    "19515971f1b5a4ae",
+    "191159d1e1b1a4ae",
+    "191559f1f1a1a4ae",
+    "193591f1e161e4ae",
+    "263cb5e5e525a4dc",
+    "4d85858d05d5dce6",
+    "e5cdcdcd8d476cc6",
+    "7935119bcc666eda",
+    "cdcdc56d2d5345c4",
+    "cdce4667a7a6a667",
+    "32b99f9d9d9f1fcf",
+    "7a3939eb6b2a2818",
+    "1b33676ee6e2c2d1",
+    "a2e4cb8d383d1e3a",
+    "62e3073970783432",
+    "098b1909c5c5a3e9",
+    "4b3a2e64ac128ac9",
+    "9333d6d49e5c2616",
+    "b1b5a6a4363e3415",
+    "a42469eeaebe3e29",
+    "2c68696e862c8ac3",
+    "52d44c46c69c8c24",
+    "b4223333b3e7e3e3",
+    "8180c2c0f073fcfe"
+   ],
+   "a": "tcqj0lVoel2V8mVDmqlYpU1lKNpUrW1znZOmbVNPpXmUsmdRqKaw1G2tU+PXUKPUJW3aU7isRiPLsGNVtdpqqqumlFnM5lhqt7ijEVitbKymR9/Qs7NZr+JCuNltVBzlZEI7rVFIp7MrjdhaXEwzNlEqbHm2kZNT26VITaz1U5uybFlOosyl6quFxlCSmfyqI5Ux2NxqzkVxZ5aKSWu2lUrKpjtrtdREQhojzaWqUxdicqmV1KpdMVLSLaohl0dpq0q6rFXzq7U8UmUZRlew7dzhn2pIphWWqhxiSr22lrbNobNJGJrJ8EN1Vqq1jIqlLS7YEWXYkdIppNVa9sopWdajxxZa5olVajjZYjaXaXumOQ3murSjUpC5T4dkI4lu"
   }
  ],
  "short": []

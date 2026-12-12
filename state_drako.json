@@ -104,7 +104,8 @@
   "ig/playr.ok/18136944040687052",
   "ig/krugooc/18138528658823335",
   "ig/bersokrug/18116817632591149",
-  "ig/bersokrug/17959783065273548"
+  "ig/bersokrug/17959783065273548",
+  "ig/playr.ok/18054664307626071"
  ],
  "hashes": [
   "181c181818183c30",
@@ -211,7 +212,8 @@
   "e6e6e33f0e83d0f0",
   "e48d0966260f178f",
   "f0debeeccccc933e",
-  "e4e626381c2ea70e"
+  "e4e626381c2ea70e",
+  "820283c1c9ffdee8"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -299,7 +301,9 @@
   "ig/playr.ok/17994076985906113",
   "ig/playr.ok/17937197094418170",
   "ig/cool_kryg/18104687324535833",
-  "ig/bersokrug/18104147849649277"
+  "ig/bersokrug/18104147849649277",
+  "ig/playr.ok/18035616779685260",
+  "ig/playr.ok/17872772919662736"
  ],
  "posted": [
   {
@@ -877,15 +881,21 @@
    "media_id": "18080598008726933",
    "link": "https://www.instagram.com/reel/Dg2-64lTBKu/",
    "time": "2026-12-12 18:48"
+  },
+  {
+   "post": "ig/bersokrug/17959783065273548",
+   "media_id": "18214914946367806",
+   "link": "https://www.instagram.com/reel/Dg2_NJtTqnD/",
+   "time": "2026-12-12 19:41"
   }
  ],
- "runs": 125,
+ "runs": 126,
  "token_checked": "2026-12-12",
  "ready": {
-  "cid": "18004197065840354",
-  "post": "ig/bersokrug/17959783065273548",
-  "caption": "Когда у мамы выходной",
-  "at": 1797101456.7504742
+  "cid": "18004205912840354",
+  "post": "ig/playr.ok/18054664307626071",
+  "caption": "POV: заставили мыть посуду",
+  "at": 1797104773.7069187
  },
  "frames": [
   {
@@ -4663,6 +4673,60 @@
     "94dcce963b2f9716"
    ],
    "a": "KSbaeBH2WWlsjbLW5ayeU+6tEWty5HRW76k669Ykzkkh9qWplFJrKlqltNVjVmMUpa2PW5zRUXrjUvNWFK1rre3lntLaeXFS5S1qrQzxq6vTRhjbzPTTnpcXIq1PE85aNKfGWDmnxVh2tItDqLRnbZRnuZKSknBW720KsyYj1Vg2pttZM7bNSTylw1gztvfW7C0Rkwrr5cy1KxuVGifCWjmnxVgytshKOqXFWCin7dwV1BsTDG2d6WMWutqMtWNtnZViah2zam2dkmds"
+  },
+  {
+   "post": "ig/playr.ok/18054664307626071",
+   "h": [
+    "9233c0e0f0f07068",
+    "8357fcdcf8703979",
+    "607830b0b0b8b098",
+    "62c4c0a0e2c1217a",
+    "0606072647012820",
+    "38383f3f9d2d2923",
+    "c74fcf07af8f734f",
+    "f6fe6f6d7a7e7d3c",
+    "3f2f2f9f1f1f310f",
+    "cb85c7c585130301",
+    "837c3f9fc3420418",
+    "9d4f47c363e2bcf8",
+    "8bc1c1a4c466741f",
+    "c5c4f1c16464702a",
+    "f5f6f4d004813393",
+    "8acef0a09604681e",
+    "2d2d3d3840011824",
+    "6e6838b1c779d1c9",
+    "2d2d3d715ac0c149",
+    "2d2d9debe8c0e8a1",
+    "fdf9f9fdfcfce8fc",
+    "f5ede9f9f0f1f1f3",
+    "6e6e6ee66ede704f",
+    "8ec8f0d8ccf1fce4",
+    "ae6676666c6e717c",
+    "bc6e6c7ff766edef",
+    "71f4b5e5fdfd697d",
+    "e8faf6f4ff7f6fdf",
+    "a81a36a6c670ecee",
+    "b81aa6a6e678b0ff",
+    "1ab6a6c6f6ece8ff",
+    "b2a2c6f6fcece9ff",
+    "e2e2feece6ff71e7",
+    "71bee6f7fffff1ff",
+    "7ef3fb7f7ffb793e",
+    "3f7d3e1f1f78314f",
+    "070f0f07079e0603",
+    "da60912070c39100",
+    "cef4d8c2c6d8f0c8",
+    "6e64fcf2c4ccf0e0",
+    "a0bd90e1881061c1",
+    "a5816347870744c7",
+    "6979fef6d6a3958d",
+    "bf191e1e8b8c80c0",
+    "61c182860c183060",
+    "334b9e9484c1c787",
+    "7d41b2b98686c74d",
+    "1e727a4e76f6f6fa"
+   ],
+   "a": "wKSXjkqmpmNaQrW5KUVjhQp5nLpcju4OUzfSbK0CI9lLt4xqFq5oVLL520JnJdiOIXVm0piociFLWqUqHdl19KdNmuNKr7RYyixJ2y2G9rVKdazKVDXi9Nr6ZBUtIpF0a7Qxc9asrUucsFI12xh23lROq6FtVzSumrzVlU65qeRaM6Zsp5zVolLdqT4tYawSWtvnuGOtlqbcG4yMY9oxrVo2b1XV69K6vSWxTdJSa41LTpQy2sisalOXSy+xkpSwVUlrSSWV2OrSyqVkzJ5SOb00Y0mh0zNNs7LcFE6jy250vb1OpawcU7OqcleM7MZMc4uxuk5lzoopNal1l0NqqmcVnMqMpDnVs3pCKj2FztQza4Y0lFTrgWuLtFWUNGtLOYuzuWSHlLSNGUsrdiu4VGalnqpH2bhlYVmHDphBWAdLTbKzx7LISLdWIfaviWQ1kqoYX7SQmdhSZ8hFbTKXyISeGkxLU96s5auUbLHarlZao07ZZ/q17zGtS9YvHY+Sq6WUTg=="
   }
  ],
  "short": []

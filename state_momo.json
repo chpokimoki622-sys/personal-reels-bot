@@ -177,7 +177,8 @@
   "ig/playr.ok/18082600844756802",
   "ig/krugooc/17933131083182187",
   "ig/kloperisos/17944640724408659",
-  "ig/bersokrug/18120446758840562"
+  "ig/bersokrug/18120446758840562",
+  "ig/playr.ok/18084733385589935"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -358,7 +359,8 @@
   "c28e1e1e9ecd45da",
   "f8898999036f1bcd",
   "1dcf8fcfcfcd070f",
-  "e08264607436c242"
+  "e08264607436c242",
+  "8386203133e382e2"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -466,7 +468,8 @@
   "ig/playr.ok/17948692002371596",
   "ig/kloperisos/18150666466584343",
   "ig/kloperisos/18189892273423262",
-  "ig/cool_kryg/18131360926894952"
+  "ig/cool_kryg/18131360926894952",
+  "ig/bersokrug/17959987782292407"
  ],
  "posted": [
   {
@@ -1457,15 +1460,21 @@
    "media_id": "18109843715204772",
    "link": "https://www.instagram.com/reel/Dg2-RbIzImV/",
    "time": "2026-12-12 18:42"
+  },
+  {
+   "post": "ig/bersokrug/18120446758840562",
+   "media_id": "17930435937201725",
+   "link": "https://www.instagram.com/reel/Dg2-co5z5ix/",
+   "time": "2026-12-12 19:40"
   }
  ],
  "token_checked": "2026-12-12",
- "runs": 152,
+ "runs": 153,
  "ready": {
-  "cid": "17957943912055818",
-  "post": "ig/bersokrug/18120446758840562",
-  "caption": "Когда друг решает помочь на свидании",
-  "at": 1797101055.7845638
+  "cid": "17957951523055818",
+  "post": "ig/playr.ok/18084733385589935",
+  "caption": "POV: ты включил любимый трек",
+  "at": 1797104580.678443
  },
  "frames": [
   {
@@ -6314,6 +6323,36 @@
     "03c3c2c4c4f2a3cd"
    ],
    "a": "opPVSDulNCWjnsySWmxpRZbbSSk4qhqrx9bVdOYkZSW20oaktiRaUnlbrSW5ksZoSqoxVXJSCanUVq2tM1O6UkYpsWNd3rWoblWMZhnNcpi50tIyLc1nVrjSSamTVqekSaXGKaXcmrKGtdOaJG1lSjWmpa0cW9qSX1LsaRKXoGibtTSniplJbFPq9KQ4VZVS2pjPUmVpmLblKNyXDbdnPSttWkpNW66kdqYZi6p7lZSvtDRKpU7VVHNWTqliVCqtmXusiBnbZ0o="
+  },
+  {
+   "post": "ig/playr.ok/18084733385589935",
+   "h": [
+    "d1eb8260c0c0e0f4",
+    "7b15c086f0c7e1f4",
+    "0f67e03878f8c949",
+    "4f188ec0f8fae2d6",
+    "0006e0e29616f1e6",
+    "04784fb8717e576d",
+    "871e93e0fadfffd8",
+    "c000081d02f2f5fe",
+    "0243f282f770a092",
+    "46c2e23f3ce68d99",
+    "468680e07c489bf0",
+    "52f0bc109ef09eaf",
+    "a2c00fb8f1efafa8",
+    "11f8cc015180ee86",
+    "4c4e46c6c646464b",
+    "90303008c87868c8",
+    "8c0c3c84fc3c24c0",
+    "0c4c04e4bc344440",
+    "016161f111f19135",
+    "5813e103f037c6e9",
+    "80c088080cc0bc64",
+    "8301117101f173d3",
+    "862727270746c687",
+    "c606c606c6664787"
+   ],
+   "a": "DUGuPTjbUFbkbEutJ+XIM+bqIdU1PNjSXVMu6cz0pi5b5K1D51V3iqyUQnpHKnuFxbK5yGc1sXjpiJi2p2hOlZT2uGvnjNh8mCpP9dN2I8OYmifbXi1tjeOzniom09Vsc9XE7CSp05JJZGzJldaaam43hcx4JdaqnFWpkVAnKFW3yU5CqCmx3to6LCVpzbFQqq5KPZWXNxWaSiup7FZaqY30tE7ZQ22epXJSlZx1a4pjm84qKIs1VZG4vTZSUQ=="
   }
  ],
  "short": []
