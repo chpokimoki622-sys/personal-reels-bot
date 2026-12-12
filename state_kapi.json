@@ -43,7 +43,8 @@
   "ig/cool_kryg/18016560795004152",
   "ig/kloperisos/17972455664961834",
   "ig/bersokrug/18152600653536422",
-  "ig/cool_kryg/17893912755468863"
+  "ig/cool_kryg/17893912755468863",
+  "ig/krugooc/18097826834688323"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -89,7 +90,8 @@
   "c0c4854646a696f4",
   "87a5b487e725392f",
   "d990102677b7c4f0",
-  "9b39d99191883138"
+  "9b39d99191883138",
+  "aca64645191b9ab0"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -386,9 +388,15 @@
    "media_id": "17909693970349937",
    "link": "https://www.instagram.com/reel/Dg2AfnYSPuP/",
    "time": "2026-12-12 11:40"
+  },
+  {
+   "post": "ig/cool_kryg/17893912755468863",
+   "media_id": "18151155352600892",
+   "link": "https://www.instagram.com/reel/Dg2OYhnxoIq/",
+   "time": "2026-12-12 13:40"
   }
  ],
- "runs": 40,
+ "runs": 41,
  "token_checked": "2026-12-12",
  "frames": [
   {
@@ -2151,12 +2159,43 @@
     "a737afa7e7ab93c3"
    ],
    "a": "ErhWuamEK+3FZDLp1pKtRtSM4jpVRr1UWxUry42h2qSmbhWri05QVa20U1PLaU0Z5JLTMlrsJc0sslljSlNWTrQqrbVqWS23kxnppl7b6eq0HZJgbVZnrdxiyyyVi7d2Wl1ExbEq7TlOQ7OktDos0Vtn0p4yZWhN5Zi7J4ZWdYHZRjaGS5piNczJIy8tTcKyFDHNtUtptDa2GsVsrJJXpSFeurhaJXne6qxpSdLRNaJqC6KbLltWJMmyJZmpsQ=="
+  },
+  {
+   "post": "ig/krugooc/18097826834688323",
+   "h": [
+    "369cf0b23835646d",
+    "83919216149d253c",
+    "6761c2ce6434bc2c",
+    "c7e1e1e33232ac9c",
+    "e7e7e1f3a23aac8c",
+    "e7b7b1f15228ac0c",
+    "66b7b171429c244c",
+    "ce66a3e28414a989",
+    "6ea7b3e3723a2c4c",
+    "66a3a16573326c4e",
+    "e3a1e5e57332eece",
+    "6be1e4e53333eece",
+    "c1e1e4e4131bae1e",
+    "a3a0e4c08b0f3557",
+    "534364610f27a726",
+    "2a232125191967e7",
+    "2b6161259199e5e7",
+    "096920615999a5a7",
+    "69604841991965a7",
+    "3f6f416d0d8de7c7",
+    "1e6b6929190fe7c6",
+    "2b6b29253533e7c7",
+    "5b4949453333a58b",
+    "6068011139ade7a7",
+    "3b2d20290909b593"
+   ],
+   "a": "svJWJZMKSSLl1A1L8tZBK3ot0mgt00XG0rISXa1t06psY5qSiywVS2uYEmeRvSQeyp3qLT1jVpJQ+BvVLarjOAxnt6ZtWVSmtsopXVFc0ruPdli11Wasz3upnNSltvaUsB7HWkqrOUdiNc1isnVtzba2TZukmkRUk81Wd6y60qylYVswJNlrZ6uu1kGUtJtKJaPpuI+HTbs0l6ltVhyzmav7CmflfFbVy40iV7VbacgqlVRzlmJHLX6qKZnU1nEnj2Q="
   }
  ],
  "ready": {
-  "cid": "17955938001085116",
-  "post": "ig/cool_kryg/17893912755468863",
-  "caption": "POV: услышал знакомую фамилию",
-  "at": 1797075859.1195965
+  "cid": "17955969840085116",
+  "post": "ig/krugooc/18097826834688323",
+  "caption": "Коротко о моем юморе",
+  "at": 1797082948.13218
  }
 }
