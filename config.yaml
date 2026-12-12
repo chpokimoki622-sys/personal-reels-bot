@@ -159,3 +159,32 @@ profiles:
       - "友達に送ってあげて😂📲"
     paused: false
     every: 1
+  # 12.12: пятый канал «Слон в круге» (Instagram @iceandfire998, страница «Slon v kruge») — рекламирует баннер 2koda.
+  # Регламент 2koda: ролик от 20 с, баннер с первого кадра до конца (10-секундная анимация по кругу),
+  # не меньше 10 % кадра, не затемнять и не обрезать, хэштег #2koda, качество от 720p.
+  slon:
+    name: "Слон"
+    instagram_user_id: "17841475374126500"     # iceandfire998 (страница «Slon v kruge»)
+    backgrounds: backgrounds/slon            # свои фоны: саванна, джунгли, водопой
+    cover_file: brand/slon_cover.jpg
+    cover_url: "https://chpokimoki622-sys.github.io/covers/slon.jpg"
+    post_captions:
+      - "今日もゾウさんと一緒に笑おう🐘✨"
+      - "最後まで見てね👀🔥"
+      - "これは笑うしかない🤣"
+      - "ゾウさんの今日のおすすめ動画🐘🔥"
+      - "思わず二度見した…😳"
+      - "毎日更新中！フォローしてね🐘"
+      - "あなたならどうする？🤔"
+      - "友達に送ってあげて😂📲"
+    hashtags: "#2koda"
+    min_seconds: 20.5                        # регламент 2koda: ролик от 20 с (с запасом на округление)
+    ad_banner:
+      file: brand/2koda.webm                 # 2koda-banner.mov (ProRes 4444 с прозрачностью) → VP9 с альфой, 1002×600, 30 к/с
+      alpha: true
+      scale: 0.8                             # ≈675×330 на кадре 1080×1920 — больше их примера 638×326 (10 % кадра)
+      speed: 1.0                             # анимацию не ускоряем
+      anchor_y: 299                          # середина баннера внутри файла
+      screen_cy: 412                         # под шапкой Instagram, над кружком — интерфейс его не перекрывает
+    paused: false
+    every: 1

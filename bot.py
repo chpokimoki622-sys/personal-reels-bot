@@ -225,14 +225,16 @@ def make(cfg, state, want, cache_state=None):
     log.info("Ищу мемы…")
     cands = sources.candidates(cfg, cache_state or state)
     other_used, other_hashes, other_frames = taken_elsewhere(state)
-    done = set(state.data["used"]) | set(state.data["rejected"]) | other_used
-    made, tries = [], 0
+    short = state.data.setdefault("short", [])  # shorter than THIS channel's min_seconds: still fine for the others
+    done = set(state.data["used"]) | set(state.data["rejected"]) | set(short) | other_used
+    made, tries, loads = [], 0, 0
     for c in cands:
-        if len(made) >= want or tries >= want * 12:
+        if len(made) >= want or tries >= want * 12 or loads >= want * 40:
             break
         if c["post"] in done:
             continue
         tries += 1
+        loads += 1
         key = c["post"].replace("/", "_")
         work = WORK / key
         work.mkdir(parents=True, exist_ok=True)
@@ -241,6 +243,13 @@ def make(cfg, state, want, cache_state=None):
             src.write_bytes(get(c["video"], timeout=180))
         except Exception as e:
             log.warning("  %s: не скачалось (%s)", c["post"], e)
+            continue
+        sdur0 = probe(src)[0] or 0
+        if 0 < sdur0 < cfg.min_seconds and cfg.min_seconds > 12:
+            # a channel with a higher bar (2koda: from 20 s) — skip it only for itself, the meme stays for the others
+            log.info("  %s: %.0f с — коротковат для этого канала", c["post"], sdur0)
+            short.append(c["post"])
+            tries -= 1  # cheap skip (no AI, no cut) — does not use up the attempts
             continue
         if c.get("cut") and c.get("check_banner"):
             sdur = probe(src)[0] or 0
@@ -310,6 +319,7 @@ def make(cfg, state, want, cache_state=None):
         made.append((out, meta))
         log.info("Готово: %s", out.name)
     state.data["rejected"] = state.data["rejected"][-3000:]
+    state.data["short"] = state.data["short"][-3000:]
     state.save()
     return made
 
