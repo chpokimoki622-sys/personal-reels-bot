@@ -159,12 +159,12 @@ profiles:
       - "友達に送ってあげて😂📲"
     paused: false
     every: 1
-  # 12.12: пятый канал «Слон в круге» (Instagram @iceandfire998, страница «Slon v kruge») — рекламирует баннер 2koda.
+  # 12.12: пятый канал «Слон в круге» (Instagram @slonikvkruge, бывший iceandfire998, страница «Slon v kruge») — рекламирует баннер 2koda.
   # Регламент 2koda: ролик от 20 с, баннер с первого кадра до конца (10-секундная анимация по кругу),
   # не меньше 10 % кадра, не затемнять и не обрезать, хэштег #2koda, качество от 720p.
   slon:
     name: "Слон"
-    instagram_user_id: "17841475374126500"     # iceandfire998 (страница «Slon v kruge»)
+    instagram_user_id: "17841475374126500"     # slonikvkruge (страница «Slon v kruge»)
     backgrounds: backgrounds/slon            # свои фоны: саванна, джунгли, водопой
     cover_file: brand/slon_cover.jpg
     cover_url: "https://chpokimoki622-sys.github.io/covers/slon.jpg"
