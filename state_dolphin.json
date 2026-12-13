@@ -163,7 +163,8 @@
   "ig/bersokrug/17949575121363470",
   "ig/playr.ok/18099098636484889",
   "ig/kloperisos/18123559049019831",
-  "ig/wedmydblya/18196076179408352"
+  "ig/wedmydblya/18196076179408352",
+  "ig/wedmydblya/18215362279364796"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -329,7 +330,8 @@
   "ecb0886c63f39c64",
   "b2abab323131a1d0",
   "3159d8c9dafa3b17",
-  "2d5dd8f898d02107"
+  "2d5dd8f898d02107",
+  "2323256deb71311b"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1351,19 +1353,25 @@
    "media_id": "18151503127572255",
    "link": "https://www.instagram.com/reel/Dg4Q4wloBSH/",
    "time": "2026-12-13 07:40"
+  },
+  {
+   "post": "ig/wedmydblya/18196076179408352",
+   "media_id": "18132281965859648",
+   "link": "https://www.instagram.com/reel/Dg4X2lyASYQ/",
+   "time": "2026-12-13 09:41"
   }
  ],
- "runs": 155,
+ "runs": 156,
  "token_checked": "2026-12-13",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117129865946617",
-  "post": "ig/wedmydblya/18196076179408352",
-  "caption": "Когда нашел того самого гада",
-  "at": 1797147929.8764331
+  "cid": "18117149989946617",
+  "post": "ig/wedmydblya/18215362279364796",
+  "caption": "Когда встретил слайдера",
+  "at": 1797155112.6066709
  },
  "frames": [
   {
@@ -6329,6 +6337,56 @@
     "040c3838f0c28282"
    ],
    "a": "tuKzVBahYrOMvqbCUmtf3+kiUHiVtakZe8Jq3FUuWZihTDZjyqQdGkKcttIVb6ga43ZSJ6uBTU+0uJHMsqhMFauO9XAdJ4a/qUFWMBWa+nGTGtbEKDwDs61JXaJKyWROyzgymxf1nkUpuqQY0sUs4iY21k5lamk6rjU30dks9o5PiSVDOXXCs9XorB3DrDlSU0ckpYNZr6wsXulxUp17VqxlEl91k6vEhnt7ewWo8lBhmBzncZxJK6r65FVJs7aqOyWG2mfMy1RVi6Q0csLUcTOv7HC+CqC8W3N2zrW0a16SpyydbTqepmfTyS1CPj3SriGFM3RN+2IVv/5Q46mLLRZG67OZBlwrZk5zw8vUaxeUs5buKZ2V2ltwLYazTdSiSptnYA=="
+  },
+  {
+   "post": "ig/wedmydblya/18215362279364796",
+   "h": [
+    "5a68282c22e4e183",
+    "216a6eedebe27071",
+    "616a6eefe9ea6870",
+    "616a6eefeae06d79",
+    "61666eefcbe06370",
+    "616a6eedeae26274",
+    "4154cc4bcbc1e474",
+    "86333b2f27069bc9",
+    "e32320f4c4403191",
+    "8e8d83911331c565",
+    "c74fc8c980894933",
+    "38c958be3e1c0c66",
+    "8bb9b7bf83a9c9dc",
+    "626ee9e9e1e86634",
+    "226eefefe3e06434",
+    "544e4adec4d0e874",
+    "6e6c4cc8caec6870",
+    "a626ece1e9793038",
+    "76b4a4e0e4743018",
+    "2626a6e4e47c3438",
+    "26a5afe668743c3c",
+    "67a5aee268743c3a",
+    "ee6feeeae86c3434",
+    "4e4e4ecec4f46474",
+    "5e4e4edcc4d0e870",
+    "4e4e4e4cc4f06c74",
+    "4e4e4e4ec4dcec74",
+    "6aee6ecce4fc6430",
+    "2767a6de726c743c",
+    "91b373efba369a9e",
+    "49593b7f9e1d4f4e",
+    "ea367e7e9e39172f",
+    "71f1d1f17b339d8e",
+    "0d0c0c8dd99cd8cc",
+    "00b86b7095b9e0a0",
+    "3509938951737373",
+    "782d11911b71f3f3",
+    "74b484c4cc78fcfc",
+    "913878099737ee5f",
+    "98191bf20c193b79",
+    "70f0f8d8dc3dd8cc",
+    "185c7ce43e4e4d7a",
+    "70f0d8d86c1e1cae",
+    "8606868666ee1e1e"
+   ],
+   "a": "W1DzgSogd5uEbjVtmZSWsyNNh6XYEmxNJzmQlm59kcKckkh/bLW30KpyDlqYpW1L1ia0VWu7YRe40e/tUuuvHENxsWvIklaOLh12qC1LUjQpg4xH1VDCpxxoKsuUxLU0wsp7yzg5j11nNrNdZo6RakrVbKm9ptZZW84po8hc9ZqaZSu7FCehXCqhVduWlpKmTAybmmaxiUrr+rklVt+9KUsi5ZSa42VNVlaJqbMtbRXWypkqSHF+yqXupLRaQ3eNtqqJxfOy11hpTdeylhaqsX3CSm49FdLtKanHNOVWHhM5HwErhtW1lGvKkNkudlkr75SWlqTVMWXOlHO6CF3HPMbKcysxtZjyMaqNVZQU5rJKajmdeSmm1MemazmW+jXNZjW6jFx6JUkI65gZxlRxijhJ5/YoKcbmcnu5lWol2Mpuyi2VmHpmfUOhndRkXjuN1uDLiTF1RmqV5ryVSkY="
   }
  ],
  "short": []

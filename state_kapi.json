@@ -49,7 +49,8 @@
   "ig/playr.ok/18110526407575471",
   "ig/bersokrug/18109697156160714",
   "ig/bersokrug/17924333040464224",
-  "ig/kloperisos/18075781052782398"
+  "ig/kloperisos/18075781052782398",
+  "ig/bersokrug/18157525588527080"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -101,7 +102,8 @@
   "e1c8888cd486d4f0",
   "7ce3e1da7e76b6e8",
   "f0bcac2c2ca6c0e4",
-  "87a9626bc9913797"
+  "87a9626bc9913797",
+  "e8aea9391f12a666"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -436,9 +438,15 @@
    "media_id": "18045180551852128",
    "link": "https://www.instagram.com/reel/Dg4Zi3Jijd_/",
    "time": "2026-12-13 08:09"
+  },
+  {
+   "post": "ig/kloperisos/18075781052782398",
+   "media_id": "17967470655248864",
+   "link": "https://www.instagram.com/reel/Dg4apTDibvn/",
+   "time": "2026-12-13 09:40"
   }
  ],
- "runs": 46,
+ "runs": 47,
  "token_checked": "2026-12-13",
  "frames": [
   {
@@ -2449,13 +2457,52 @@
     "f0b1b1c1a19c98d0"
    ],
    "a": "W62kpNyVG+prU4gPpcRag0PjaZ6Zca5iV42xVRzOQyrn7FqVmEpMNdhbuSgs8qqmdy2FXqRWUjlT862PkyrZVGyyFqNTTCnJXZM0jDbtUrTUVhWudmmqVAqcY6mMolaTtBloQs3Ns7Znid5UmkJksRv9mErGpma6zV24pJ7ZNebLOaQCyPPOnLRLKmalXVuyBH+TXrmobDrTcavqdrVUTrE1rJWrTmSjmVl27cozNY3aWnQyaF2WYqWVc5pTyW5KnPRVumMrqfUxJZaNrGlZlmtU/C2ZCaZqAmX1jIqGUdkn6io23CeJY2idqUpQW1i15HKzi6NqXjVsYqVsiZlSpHumJMfm2l3qqilNVdmiZC2a0tWIxiYqR3Sd6YxpYx6bZjW3S0UlmuLMeqNeJdVrZZli3iJmqdUV6Zg8Wzmr1uVt0FEz1gq0HaniJLVSWskdlQ5uQK2LUuUbm6lS1ixUqalSEi1lm4IKVTVM06loMpLJTTaTaakmaMgW"
+  },
+  {
+   "post": "ig/bersokrug/18157525588527080",
+   "h": [
+    "d4163630280c3059",
+    "31373d2d0d6b682f",
+    "c7ddf13177abab9f",
+    "0f3363435756563f",
+    "39391199d952726a",
+    "6c6b6a3687055560",
+    "3c343535573534ad",
+    "a99959d38ba3e9fb",
+    "b15414757fe02157",
+    "79083f9181b3fef0",
+    "51736b8a14537bf8",
+    "f85abaf4acaa62d8",
+    "fac6264e7d5bd334",
+    "dfeac4c9ced9dbca",
+    "ffcac4c8cfda9993",
+    "bfface96dbae9a99",
+    "3f7ed49c94b30db4",
+    "7e7efc940934572d",
+    "f87ef02919297b29",
+    "f87ef08119375f3d",
+    "7e7cf0991cb72db3",
+    "fcf8a133796f1b66",
+    "fcf8a33363fe7864",
+    "f00c4cfefbb796a5",
+    "0354c6b5665c524f",
+    "9f3d6eee658e2c74",
+    "5d1e2f77314f977e",
+    "236ad6b7aceb27b6",
+    "da9ae0285a569059",
+    "ce0cfa53256e8a69",
+    "f8b3b3ef229bae26",
+    "5873b2d6cb7bd8c9",
+    "7a39c963a1a9ccc5"
+   ],
+   "a": "pSM72rYSnahL7Y5sldjTtsxkGVspa6aSq3Y5hEp5rc5Uo4raOry1U1WtKsZ6WNo6ZZmza1DmrJJKZbPNpBXkhgtrTYj0AW1aW62p0VRV88iuYlbXq7ytqlKRVJasaqVSvZhbLWmXXLFJvaRgJLAbS5JT5k5qmZ12aiYd4cq6Uomt5bZidq1qUpm9aWfWMmScmkPWpulwLZm1R1ZGKgvJsJvSZJVp/dSsWqWu3nc1m6NtzGZbpuJbssUN4pFL7ixrpyacWKWt2iYrUVTnQauWlDggxWNFjnI/usGphdXsdvSLTh2Za3l1k5qoK3fUMFLspk1VqKu3K5tVxOpbNkbEaEmptBQ="
   }
  ],
  "ready": {
-  "cid": "17956175889085116",
-  "post": "ig/kloperisos/18075781052782398",
-  "caption": "POV: учишь сольный стих на литературу",
-  "at": 1797149398.9238439
+  "cid": "17956190964085116",
+  "post": "ig/bersokrug/18157525588527080",
+  "caption": "Когда зашел за новогодними наклейками",
+  "at": 1797155018.4732604
  },
  "short": []
 }

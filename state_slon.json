@@ -7,7 +7,8 @@
   "ig/playr.ok/18170493388494031",
   "ig/playr.ok/18112831475192608",
   "ig/bersokrug/18118689307858918",
-  "ig/wedmydblya/17895683727456537"
+  "ig/wedmydblya/17895683727456537",
+  "ig/wedmydblya/17981411562160782"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -17,7 +18,8 @@
   "d8c9001b3d5d4ae2",
   "c9ccf6d3011094c7",
   "dbe1200080c16102",
-  "336120000000590f"
+  "336120000000590f",
+  "0b54f69292e67317"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -70,9 +72,15 @@
    "media_id": "18458819551120568",
    "link": "https://www.instagram.com/reel/Dg4RIJ2I0sW/",
    "time": "2026-12-13 07:41"
+  },
+  {
+   "post": "ig/wedmydblya/17895683727456537",
+   "media_id": "18132918008314101",
+   "link": "https://www.instagram.com/reel/Dg4YE81gbIz/",
+   "time": "2026-12-13 09:41"
   }
  ],
- "runs": 8,
+ "runs": 9,
  "token_checked": "2026-12-13",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -508,12 +516,66 @@
     "c0123018010d0996"
    ],
    "a": "tVPKuYUmNG1stloKqrRV1CkNhktZctbhy0EVX/aYabWpoaanhGw0WMtiCrVV0lKZhC41oEhbrYdTS/WkYtuPmSu11Eqt5PQ8pqUs1AulMSutU9amaNlbedZFkdJrlm0tw4ySMq8lpFpWn/kgJNfHWrr4bGZVLWoZZ2qwpF5clatqJCunkdlik61lXG1xourYHk1qcp2zJe30rStclmLZEu4pVfciS5mdamD1oipbTNGzipIs8eyD01YuqfGyJtHCakiBReUiEdPFTuqkDJ9aZrX4M55wES2vhlhTu7zFGg7EWyy0qUgyu8201EiqmdXiTjJGd9WpWkKp2qytcZbi6DpjG5YkWXtRwz2tshaJpWZnLprRzFoyaNMyKY2UdHla5qEV3j5N07PleEo0+KbCTKTTWoWRKG5dpxOsoFFW8pwsqRi2c2ndMmqNqhKVtQ=="
+  },
+  {
+   "post": "ig/wedmydblya/17981411562160782",
+   "h": [
+    "5868280a0ee4c183",
+    "8426231130e7d393",
+    "6c66e3f13472f39b",
+    "94d4b63199f2d3fa",
+    "6cdcded9f9d6d3fc",
+    "accccec9f9d6f3fc",
+    "e47672e5b4f6d2ec",
+    "f67672e5f67373ec",
+    "f23232f2f2d2c3ec",
+    "f2323af2f6d3d3ec",
+    "f23238f2f2d2d3ec",
+    "d33238f2e252dbec",
+    "d5ece4e9f85263fc",
+    "b4ccc8c9f8727bfc",
+    "bcccccc4e657dbcc",
+    "2dfc9ccecee7d3cc",
+    "59f99c9e9ee7d7dd",
+    "f53332e4f476f3f0",
+    "af667664e4f4f7f0",
+    "a7667664a4f7d3f8",
+    "ab667664e4f7f3e4",
+    "eb969ed8fdf5f6f8",
+    "ebd6dceedb57d4fc",
+    "6bd69abceef7d5f8",
+    "cab69898dcf7f0f0",
+    "cb3638b8dce6f0f8",
+    "27a6767466c773fc",
+    "6b66e6e4c4a6f7fc",
+    "6fe6e6e4c6a6f6e8",
+    "6fe7f6e4c6a6f7fc",
+    "6fe7e6e4c6a6f7fc",
+    "6fe7f6e4c6f6f6fc",
+    "6fe3e6e4c6e6f6ec",
+    "e593cad8fcd6f7fc",
+    "45939ad8fcf6f3fc",
+    "e5e39adcdce2f7fc",
+    "edb3daccccfaf37c",
+    "47f39a9cd4f2d1fc",
+    "efe3e6c486f6d6fc",
+    "6fe3e6c486f6d6f8",
+    "6fe3e6c486f6d6fc",
+    "a7637664a6f6f6fc",
+    "5c1c1c51696969f0",
+    "7379e1a353d3d2f0",
+    "999999d3d3d3d2f0",
+    "cfcd697343cbd8e8",
+    "dbbb99bbf37379f8",
+    "cfdc9eafbc9dccfe"
+   ],
+   "a": "N7UzLYlyxNLEtSjNWW1m40g2tdpIRoallHq5bki5pYJS50duuUvYlKo5SfOnLJQiN8WRenwxp3pSpVpMLR6JsqbwpPpJjVNrXFSpkrKkLHORrE1OTZeWZDnoZhGb1i0peELdHdKSbeykFyuzWkiTlKz7dnRui5FKGnWTTWU6lJXZUsqq5WYaQeWsNtrKZlkaRGWitEta7NmTpk2NvmI1xdM2TJ1Kca1is7xZiSYluV7GWkY1PKva3spwKZS1MXKuSUtStaPvtE7bSlutGv+lEqfmDPHmCtlmUrGy2iwzqSdSXZOYaNPnlE5subpZhaQ2c+uOlMWqNlmTLWrDyPRlVaQ6F7oqRU2t0lFZR+6iF5KJakPhx5Kx1ErJsRVJrKbSRlqyLUwquZVJw6xORj1b1bcya1lkeTtCo7RUL1qTtaVrSlGVssKMTWOjGR3LvFQ2pm3Zso4N0to3o/CVlmtJY1m9Jj7WxuxDvNW7azMWTtVt66G10r57STrz7OvQMaTCHY0zPZg6bfsuhdJBpqcdWeWwFo1SRKlaLSW0Jdf6OSZJtVqrlE6lobbmU9+oElMvqdw1o5jES720UiSq1yFbWZj6ba2x7UzixhlaXjXm2zRUrS0VsunZUqqN"
   }
  ],
  "ready": {
-  "cid": "17897083347512471",
-  "post": "ig/wedmydblya/17895683727456537",
-  "caption": "POV: когда папа пришел со школы",
-  "at": 1797148050.9708967
+  "cid": "17897108493512471",
+  "post": "ig/wedmydblya/17981411562160782",
+  "caption": "POV: заблокировали выезд",
+  "at": 1797155236.0275993
  }
 }

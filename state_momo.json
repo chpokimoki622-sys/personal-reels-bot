@@ -180,7 +180,8 @@
   "ig/bersokrug/18120446758840562",
   "ig/playr.ok/18084733385589935",
   "ig/bersokrug/18019879361966453",
-  "ig/wedmydblya/18135660241748511"
+  "ig/wedmydblya/18135660241748511",
+  "ig/lampkrug/18028503470947472"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -364,7 +365,8 @@
   "e08264607436c242",
   "8386203133e382e2",
   "f8e6e6d76507c6e4",
-  "3f6f9f939074138f"
+  "3f6f9f939074138f",
+  "f096b8d232a2c0c9"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -473,7 +475,8 @@
   "ig/kloperisos/18150666466584343",
   "ig/kloperisos/18189892273423262",
   "ig/cool_kryg/18131360926894952",
-  "ig/bersokrug/17959987782292407"
+  "ig/bersokrug/17959987782292407",
+  "ig/lampkrug/18120580226015994"
  ],
  "posted": [
   {
@@ -1482,15 +1485,21 @@
    "media_id": "18130994089910827",
    "link": "https://www.instagram.com/reel/Dg4QyCGIZrb/",
    "time": "2026-12-13 07:40"
+  },
+  {
+   "post": "ig/wedmydblya/18135660241748511",
+   "media_id": "18136006987750259",
+   "link": "https://www.instagram.com/reel/Dg4XxHGgVK4/",
+   "time": "2026-12-13 09:40"
   }
  ],
  "token_checked": "2026-12-13",
- "runs": 156,
+ "runs": 157,
  "ready": {
-  "cid": "17958045507055818",
-  "post": "ig/wedmydblya/18135660241748511",
-  "caption": "POV: когда решил помочь бабушке",
-  "at": 1797147888.1146033
+  "cid": "17958067479055818",
+  "post": "ig/lampkrug/18028503470947472",
+  "caption": "Когда мешают пить колу",
+  "at": 1797155065.2361364
  },
  "frames": [
   {
@@ -6466,6 +6475,43 @@
     "795973b2121025e4"
    ],
    "a": "WMUzEuvyRF3xlCrhlJvbdnasl1Vnpkl7kx5u4eS8x50ZsU0nXkGzOmQPu+ArBkT5lUPUBmqxqTaqOFesLXPVna0HU5h6bcvCJnS9ufLG6iEGJkjrvWyRlq3hUmU1WQMyrNbsjElrUtCVGqZ1U9VT05umLN1hFbfGFk7dw0M4JgySw7uqZlU7lozKs/LeuWxFD6mTXC+zWQuEvnJUrMJJcai+xg9x0K5nUkezmo7tzSZiohZZGp3UplsqraZFX9gUJ6LJX6qcRpWlaphEGzlmnTVjyk6zvb3g0rlmTh1jmkBpvTWxls5Ni0sdt0aJ7CS8WkEqPkf5K/Slh8uwHOBiXpUWC2HsjlM1pWUynUpmrJpaSZ0Crb1T9yckR8GZyryapj0zVVrjJTGcjKUcEutShVJaqaGp3KMDVbScGXbmU6KoUVaun9IeZVY50pFo1pWtlWsKT1HYx2mVFCwlxrDoislFZ9Tue7METZHrZ8NUNKe2a1rwhS2pkhzVkjln4uZGD6moWMImx8TcuzqzZ0S1EshIZrc5T4CqWU1HdKypk2IpWaS81UJaZik4ZbuE9DNjWdUmKynE1pxpsphfjk1y8N2wZJubTCbiVB1KZa6K6rWduClH1LuLPXnF"
+  },
+  {
+   "post": "ig/lampkrug/18028503470947472",
+   "h": [
+    "cd59654171b39a06",
+    "9993c1c513707162",
+    "76df7d112a6c0860",
+    "d67b3169eb0c9861",
+    "e663939733d39919",
+    "262c71c8989a9808",
+    "b03121289d07071c",
+    "636b7b331a081851",
+    "27263a381c99931b",
+    "93b31a0c89110919",
+    "82b23218899b131b",
+    "93b3373c08c99111",
+    "8733373818899111",
+    "9331351808999111",
+    "8737373808d99113",
+    "9797d77618c99133",
+    "8391d27018d99313",
+    "9395d63818999319",
+    "83c3761818989109",
+    "83d3721818999109",
+    "0796e21819913119",
+    "0e26ce7431333323",
+    "13b2e27039313319",
+    "0626743139333319",
+    "062eb0393933331b",
+    "862a38113113330b",
+    "0c8c9c3832070737",
+    "d3926ec5a3134be2",
+    "ebeebebbb8383933",
+    "7ff130f373339b83",
+    "d9ddb33331333b3b"
+   ],
+   "a": "q5VaqkXU1Rmqzi0zrJWsKmqxtsVSr1tebR/SeE7hsYq6NlnZtEyCI23IsOJreTXV0pqtKTLqUVWmkpzMxXu7lIxVeStrK6aSxtbCaiFVvZWsgzMt0mgNlmr5qnIUBpGNQ7E4s0Vbxiw1U2mvMZe8MNLPaqWkUVWOCxuBtH4xWfeGjzVanmRqzV21p2qmu8wUQnIlHZAqWpZIuW0Fk0FW86sVfbnOZWoiMd7tsJUV0qxaUiUrjdgaJrFZzqWbWlkqqK2yzE1DarecKtJdrSNUw2rYyhwVIq65heZrHlOXkllltXrN10K1tkqaIU3YcjKiqXQ="
   }
  ],
  "short": []
