@@ -116,6 +116,10 @@ def page_token(data, strict=False):
             break
     if res is None:
         res = "" if strict else tok
+        if strict and pages is not None:   # say what Meta does show, so a dropped Page is easy to spot (no keys here)
+            seen = ", ".join(f"{pg.get('name')} → {(pg.get('instagram_business_account') or {}).get('id', 'нет Instagram')}"
+                             f"{'' if pg.get('access_token') else ' (без ключа)'}" for pg in pages)
+            print(f"Instagram {ig} не найден среди страниц, которые видит ключ: {seen or 'ни одной'}", flush=True)
     if res and os.environ.get("GITHUB_ACTIONS"):
         print(f"::add-mask::{res}", flush=True)  # the repository is public: keys must never reach the logs
     if pages is not None or res:
