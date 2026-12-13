@@ -11,7 +11,8 @@
   "ig/wedmydblya/17981411562160782",
   "ig/wedmydblya/17921961597519197",
   "ig/spider_mem_fun/18023860109980343",
-  "ig/spider_mem_fun/18117176174134069"
+  "ig/spider_mem_fun/18117176174134069",
+  "ig/kinodavalko/18117717818601090"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -25,7 +26,8 @@
   "0b54f69292e67317",
   "0347c6c6c4893317",
   "d131f0d28a999be0",
-  "65e4ece2f3b10107"
+  "65e4ece2f3b10107",
+  "c46449ccccdc59c9"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -41,7 +43,8 @@
   "ig/lampkrug/17906234151378664",
   "ig/lampkrug/18141902512723464",
   "ig/lampkrug/18048933917839303",
-  "ig/lampkrug/18104655542645770"
+  "ig/lampkrug/18104655542645770",
+  "ig/kinodavalko/18113800688167752"
  ],
  "posted": [
   {
@@ -109,9 +112,15 @@
    "media_id": "18432937537156780",
    "link": "https://www.instagram.com/reel/Dg5Bfc0THDw/",
    "time": "2026-12-13 15:40"
+  },
+  {
+   "post": "ig/spider_mem_fun/18117176174134069",
+   "media_id": "18102730250686391",
+   "link": "https://www.instagram.com/reel/Dg5P60tpyZq/",
+   "time": "2026-12-13 16:41"
   }
  ],
- "runs": 12,
+ "runs": 13,
  "token_checked": "2026-12-13",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -142,7 +151,10 @@
   "ig/spider_mem_fun/18068062475549339",
   "ig/lampkrug/18110451620623735",
   "ig/lampkrug/18005937267033941",
-  "ig/lampkrug/17892692151478161"
+  "ig/lampkrug/17892692151478161",
+  "ig/kinodavalko/18397613347203432",
+  "ig/kinodavalko/18142868221623606",
+  "ig/kinodavalko/18375116368213074"
  ],
  "frames": [
   {
@@ -768,12 +780,65 @@
     "9f8fcfcbdedcf0a6"
    ],
    "a": "1DRdR6qQA29wkctWh6rqiZVTW2WScqkqRtENjjWV2mg2ZvixzvGt/mKaLFGza+CuyVwSRVnJTLW3tpUScGLLqabVST1UL0ltk5jaLmxslWZimauaFE4uVVjyptWXqwFaK20VplOqble0yIiVdTRKLq0qkpmtemhhtY6q1FSJtXbLdCLtbw+GG9mmW0nFGDqGu3HLzpSXbZOcSZG0zbV2W+oyJZdZiyptFRrL1VMlNSviVOLasSWMaluxOSbG2D0TOjXA0D4twciy4m0UesWXNiykYi5dW6K5VU6PtbHmGDWqqldLJV6lNWSM2m001lWV3TqpLapqail6xq1lVRnWrMXWFNRq6SrxjiOStrFu0ah7baKSzzNo0pUtH0nC0t1EKtvRppd14rocxWE22oqqa6V4SoW9OeeS5TlebgulzZl4Omw4AydIUrVgSraeweHNHHYnZjccRlu55TWYRiKYLViJx6JnU7k1OAlhusOWU1LOSDyznaW1XuakFlbJqVHzb0wYsxwp5lQZ6mLUtTRXKmoSttViKqmlnDpSU2nK8hHWWimk9WppxtoCObmNkbHlK2o="
+  },
+  {
+   "post": "ig/kinodavalko/18117717818601090",
+   "h": [
+    "c7c818674e4c4a3a",
+    "8e9c9a828fe7b69e",
+    "e3ca88898ec698bc",
+    "9c9cb2929e4e6c34",
+    "9c9ca496969eacac",
+    "bcbca4b6969cf038",
+    "bcbca4b4969ce028",
+    "b9b9a3989091e1d8",
+    "99b3a39991a1e199",
+    "99b9a19c8cd8e899",
+    "9c9cad8ca4a4e46e",
+    "9c8cacaca6b4e628",
+    "9c8ca4a49294e668",
+    "948cb4949294e638",
+    "949ca4949094e4b8",
+    "38bcacb4949cecb8",
+    "bca19190cccce49c",
+    "e9e9e8e8e0f4e488",
+    "e3e3c89cd89c9838",
+    "8f86a1b3f3333373",
+    "a3b39999b33333f3",
+    "a3b38999b13333f3",
+    "a3b38999b13333f3",
+    "a3b39999b33373f3",
+    "a3b39999b33373f3",
+    "a3b3a9d9b9333373",
+    "c391a1c981a13173",
+    "b3b1a1c999996173",
+    "93b1a1c999997173",
+    "93b1a1c999197173",
+    "b3b1a1c999197173",
+    "b3b1a1c999197373",
+    "b3b1a1c999193173",
+    "b3b1a1c999993173",
+    "b3b1a1c999997133",
+    "b3b1a1c999993173",
+    "b3b3a1c999197931",
+    "b1b3b1b0c49c383c",
+    "b9b8b8b0a40f1c5c",
+    "9894bc9ab28f9c1c",
+    "e4c48cc8d1878c58",
+    "e4c4ccc8d0c68e38",
+    "adadabf2e3cb13b2",
+    "afadabeae38bbb9a",
+    "aaada9eae3c32b99",
+    "acacaae6e3c3a39a",
+    "a9a8aae7e3c3a392"
+   ],
+   "a": "xn6c1WvLZzWUyjEVjKRDezPlYiu1lM4qJbXZflrCpB4F+TPJa1Xc0nYF2yLFqzqealEVQbIwWe3bVaeCbLgOaqWIWXWnVsZOI6G5LZy62KRthS6ZVuFbjVbOqXysnMlwU4u+YGI8Vnfrrq2B1nSzTky3U1upKLQapKXS0it5bYxUwl51lVomtNE3mG5fMzNZ6o3mhJppTbq0ZcXEa0u0u/miUpykaVtWvKDSzDSXK01N1JaybUVmbsoRryROGTtysZjuZbGuKpHkjk1iMpX1u4pMRTO2lczKWEOTtpW9Ts21Oq7CUzlIOZNOLE62oFmDUvzWMzwJqdhpWra1XKO0xKq6ykc17GlhllIqHGq+9KFVX6sQ6UwKK4W1rmpz1lSxVO+qM5sV5mQZn3qeKWe0mMshlUeKzmqxUUK10TxcKiliiJVuRtWpdVJEM+m8NlOrlVzqLUfCLLtVTY7TofZbXe1yQpE0sbXKm5RuS6rO8zUYfcZ2YxOYxg=="
   }
  ],
  "ready": {
-  "cid": "17897206044512471",
-  "post": "ig/spider_mem_fun/18117176174134069",
-  "caption": "POV: когда заржал с того, с чего нельзя",
-  "at": 1797177328.103447
+  "cid": "17897221167512471",
+  "post": "ig/kinodavalko/18117717818601090",
+  "caption": "Когда попросил сварить половину макарон",
+  "at": 1797180585.5081031
  }
 }

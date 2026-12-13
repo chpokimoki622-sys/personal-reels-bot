@@ -184,7 +184,8 @@
   "ig/lampkrug/18028503470947472",
   "ig/wedmydblya/18032551817926571",
   "ig/wedmydblya/18113447648191412",
-  "ig/bersokrug/17917922529561823"
+  "ig/bersokrug/17917922529561823",
+  "ig/kinodavalko/18233551936334724"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -372,7 +373,8 @@
   "f096b8d232a2c0c9",
   "3b5dbd4b6dcd610b",
   "2b5db82f767f3f1f",
-  "e0f2da5cb5acaa68"
+  "e0f2da5cb5acaa68",
+  "c4a271f8e5c6cadd"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1529,15 +1531,21 @@
    "media_id": "17922318399547310",
    "link": "https://www.instagram.com/reel/Dg5O4uFuCCR/",
    "time": "2026-12-13 15:46"
+  },
+  {
+   "post": "ig/bersokrug/17917922529561823",
+   "media_id": "18188656759442717",
+   "link": "https://www.instagram.com/reel/Dg5PGfqJNJj/",
+   "time": "2026-12-13 16:40"
   }
  ],
  "token_checked": "2026-12-13",
- "runs": 160,
+ "runs": 161,
  "ready": {
-  "cid": "17958143955055818",
-  "post": "ig/bersokrug/17917922529561823",
-  "caption": "POV: ищешь свою девушку в торговом центре",
-  "at": 1797176899.3578696
+  "cid": "17958158310055818",
+  "post": "ig/kinodavalko/18233551936334724",
+  "caption": "Когда не можешь отгадать загадку",
+  "at": 1797180303.0824692
  },
  "frames": [
   {
@@ -6692,6 +6700,60 @@
     "b9be793842f1b033"
    ],
    "a": "W662tvFMC3WH1reSs7Zbb1tNW05kMGQJaCyXkknqIlWf2q29bKUk9Za6lV5J1WlbKZsyb1K3Ou4pu9Ro9e0cpSwyKyk90YqWsrXJaUxbSdRmVkZq00uTViuovTa0QiSVJKXWLM0oSbdLAok5KGWs1K61zUvVFtGoYe4q7duRGFriUltetT22pFqIVZmLx1eFaTtKqUi18cShxJdH1tKRkqaTO2l7L1RTd8xl7ZpvlTqpmcaUUVJurVNnW9qoK7FStlJJrq5qEi8lST4pZ6HNtSptjlkVOWuNThPZa6m1Jq5NpkZNLlVTyjAltrQi1uzm4tibyNKChNrFsstYiV06u/PV1axyS6TUzOxrZpS6bB16knUt1dVCUtZqbuWj1ZqOtmqdso2zpqpUVm5Obs1dTUlVQUvWlrN2FburWj6lMu2UOJy6tTLO2ltVvUUcK0+yZsprUtpqi1UyqWa1XE5cS1da1KpsNS2d1irVVmal9dWcyAljThppstrNYasppZPa3RLylk1J3bS2JFi6llYpWouylSS2tpVqKe9Lcym7WlVR1MWoZqfNtApZJkU6bVWj16YZi4y7StOKaJV2Jrc="
+  },
+  {
+   "post": "ig/kinodavalko/18233551936334724",
+   "h": [
+    "b1b3fd3c27868719",
+    "e0e1e1f9ccc6871b",
+    "81c3e1ccd6564367",
+    "8e9b1b93b96c6466",
+    "9e1b1733396c6464",
+    "1637276359486c61",
+    "363f267358686471",
+    "3737335968646471",
+    "6c6e4fc7f3939bc3",
+    "6cdececef3a392c7",
+    "6c7ecee7f39392c7",
+    "6c7ecec7f39393c3",
+    "686edece63a39283",
+    "6c76dace67b39293",
+    "787c5ece67b39293",
+    "1c1e3f274359c969",
+    "1c3e3f67b3d1c9c9",
+    "1c3e3f67e3f1c9c9",
+    "70f0f256c7b39399",
+    "7078766f67b1d1c9",
+    "9c3c3d3733596864",
+    "9c3c3d3733596864",
+    "9c3c3d3733596864",
+    "bc383d3723596864",
+    "38383d372359486c",
+    "38383d372359486c",
+    "38383d372359486c",
+    "38383d3723594864",
+    "38383d3723596864",
+    "3c383d3723596864",
+    "38387d3723594864",
+    "183f39266359c96c",
+    "1c1f3d266779c94d",
+    "1c3c3f6567f1c9c9",
+    "1c3c3f6767f1c9c9",
+    "1c3c3f6767f3c9c9",
+    "1c3c3e6f67f3c1c9",
+    "1c3c3b6de7b1d1c9",
+    "181c3e6f47b3d1c9",
+    "581c3e6f4db3d1c9",
+    "183c7e4ecff3939b",
+    "183c3e6ecfb3d3cb",
+    "70386c7ecea793c3",
+    "70386c7ecfe7b393",
+    "70386c6ecfe7b393",
+    "50386c6e4fa7b3d3",
+    "380c163727635948",
+    "301d143f37671949"
+   ],
+   "a": "i85wJfiwsXs9o8LcVUtsxc1aIZVfbms2lEKypS1CWTGymrOlVJc58KKWSnW0J02qemqa3c0StuNTLq1diPNZJHKKTtu1N0vOsjFMQtJlKr6V9qW9R2hMyrVRaqoVaqmN3lY6QnMxwVSsraSeWum2l1JSjW1ZtWyYyqtmyCUVyEkldtogbQ+a7mFmttVSO6gsks6tISlNs6vq/i9EVTOcmlatnTKzcC3ejC2Yo8fColzD6rv3tDNPtVYJZUmqNpq1J7bVxStKTrWmVNrKaaWW4mtXlrpF1qlpY0Y2C8Y5MYaxTC8zvPPaGWbmQWnsiphKJ3WmrFbVqRpL57ZUmrhOJdVScRSOS01nq8r0tirLWvK1YrYsS7OtbbQVZsZS+cs6lXKlja31Una7W0rlspbbSHuiKkvLdEW7rVISjDUl0qqYsjfHs21NMqx32Flmp1MpzUysMhKFqbRVV6lK2sZ2JplRSqa1KWmk1ltbpiUKWuaF3ek2npW1aXWSKFHKZAWaynNtkVyI6Ua0a06UtXmara3cUnB2o6lMpLOpplfdsr1NVsqzlo1TaSyymA6dJG3b5iRKbW7SkcIivVpzoVaFkkmOZEmYP7KmucnVmkhV1ZiqKTI317a6jTRO"
   }
  ],
  "short": [
