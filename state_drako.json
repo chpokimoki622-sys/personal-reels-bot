@@ -114,7 +114,8 @@
   "ig/lampkrug/18133978354836912",
   "ig/kinodavalko/18125090005927725",
   "ig/smeshnyavki.01/17979036903140734",
-  "ig/kinodavalko/18416520391083725"
+  "ig/kinodavalko/18416520391083725",
+  "ig/lampkrug/18213344014371892"
  ],
  "hashes": [
   "181c181818183c30",
@@ -231,7 +232,8 @@
   "0c28b8f8e8b8bce0",
   "d09139b8999a9838",
   "6c66c6d66a6e4e46",
-  "d28a0202020080e8"
+  "d28a0202020080e8",
+  "f0e8eef3333696c1"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -979,15 +981,21 @@
    "media_id": "18113045582217647",
    "link": "https://www.instagram.com/reel/Dg5c8zns1gO/",
    "time": "2026-12-13 18:41"
+  },
+  {
+   "post": "ig/kinodavalko/18416520391083725",
+   "media_id": "17948785725379581",
+   "link": "https://www.instagram.com/reel/Dg5jlVRBrfK/",
+   "time": "2026-12-13 19:41"
   }
  ],
- "runs": 136,
+ "runs": 137,
  "token_checked": "2026-12-13",
  "ready": {
-  "cid": "18004488701840354",
-  "post": "ig/kinodavalko/18416520391083725",
-  "caption": "Когда лёг спать на кровать в деревне",
-  "at": 1797187637.525885
+  "cid": "18004501406840354",
+  "post": "ig/lampkrug/18213344014371892",
+  "caption": "POV: вы ссоритесь из-за фигни",
+  "at": 1797191297.5005662
  },
  "frames": [
   {
@@ -5225,6 +5233,60 @@
     "000f6ce4cc3c2424"
    ],
    "a": "JPE0TSgq19WolUYWSks7WcvalWRnKme1NWWVGc6amma1rktSY5ppSWM1t1W1qtiqWsNJWSbjZtGUFTkZlqpnVCBFWlBESrXBVTqGNlO8Qk6EqrRVKCqWZcniZp1SH0pam45r6GUzI7WypJRa2aJKzyT5LPNNKbaytVxYne+ZY2Y058LatSxZzGNbxqqcdjLdXaXHOmzaY0WzLbultx6aWtiyScW0RCM9zKnW0lZuOVW8ipHqsnPZNUqFTFFImdKkkaanmmpRJWWVmtq62qRKY8hRpG2mmLVypomTbkZ6z3qypXZVq0kNCVGSjLgyI0TEG1msNWny1jNZktJMEU6nJU+lbWmzuZaalJrJQkq1TDluqaVSp0TW6HOUlHMjiU51LKV7xNqekxqTiKlVVaOSgsuspV6xW8yzWvOHzjcpSd1LdtIKNdeXVsothLFprChOWpdOVRWN7DKl1BJJ254="
+  },
+  {
+   "post": "ig/lampkrug/18213344014371892",
+   "h": [
+    "b9d9cf7dedcdedcf",
+    "684d4d7573f77d1d",
+    "6c44677339f96777",
+    "4c4d657373b17373",
+    "68391999191d3d3d",
+    "9889cdc383e3e364",
+    "8cc5e5d101c1e021",
+    "040c0401694bd397",
+    "f180000202022050",
+    "3928a18109431100",
+    "393129058b414128",
+    "77f4d23a799879f9",
+    "6d3d7d7dfcf4d856",
+    "cf9f1f1f4f4dde9e",
+    "7a72f2d238f9d8c4",
+    "8f8f6f2f5373f0e0",
+    "0a080a569c387af2",
+    "fa6d1f230767270f",
+    "e17173606171c160",
+    "1979464cc666cc8e",
+    "997956cccc8c3c3c",
+    "661e5ef0ea1b73a3",
+    "05c184c446078d09",
+    "830a0a3e5b0f7979",
+    "50da82e1b29290d8",
+    "0391303098984848",
+    "78384c86a6a6a666",
+    "7878381c2c363630",
+    "188ce6c6d65e4e43",
+    "981ce6c6d6462663",
+    "181cc6c6d6d60e67",
+    "e27e7839bfe6f5f9",
+    "f07d7f3eb8f9bd3c",
+    "f07c3f0f4747e331",
+    "f07c7f2f67676761",
+    "f07c7f2fc7676761",
+    "f07c7fafc7676745",
+    "f07c7f2fe7676761",
+    "f07c7f2fe7676761",
+    "2c0e4f6733b9fc3e",
+    "0109018187972646",
+    "213131219d4f67c7",
+    "21311121d1dd6f4f",
+    "8180828992363c95",
+    "9190b28992b6bc94",
+    "9190928992b63c94",
+    "02a02034101146ce",
+    "2cb1c998fcd9c969"
+   ],
+   "a": "GYFxWoMvetlsho4t61VcPfXS76SmlLL1zVTOqmOTtUpIfNKlkZdOZu+mfBmc1Ug7w0gmpRrzEHLhLSzh11ZnlrVMzCQY+3M242xc266ttdZals5pjKXHFmfqOF0yOWdmM9XYqp5jS8R7m4S+tCd+IemYFk+7TFW6qnHJ1khZNiWmDNi6Y+YdmTBWx3qOra1KOjF8tnkkFEmrTPSsC4XrpNS2GGMya2KbnadBcl2JrE1jsmZVvemYpVorpdz2dmTSjJTOJlNqY0u5pWZZ+6axuswxEq6EZWNOzbrO/LVMWhFih60slHjEkBpvzbQRS3sazMk5O6a2Unw0Ka+VR8JGK9pavTWMKtoyR4ppdb1VWC2LeeaOpCcrNqRGUuFRKqfYS2uslZeObnDO6j21u1RGwlOKrTUYXXFLppRPKrGVcuspFpTK7y24gY1gaD802JYikzxN26rFZDfwsEVdCzGeZ8iXdIzjW4sxXMJ+zRQ3ybp6iWWdnq5z0ZONzKiWl1xq6dRWqo5ss4Bjk5ReMS+IunrkTXWUyWvLlrBsVd1IsqnjLA=="
   }
  ],
  "short": [
@@ -5252,6 +5314,8 @@
   "ig/smeshnyavki.01/18118742026820811",
   "ig/vikunyamil/18136045226500529",
   "ig/cool_kryg/17912667642564918",
-  "ig/vikunyamil/18661728511059135"
+  "ig/vikunyamil/18661728511059135",
+  "ig/playr.ok/18177798586398702",
+  "ig/playr.ok/18156441187552298"
  ]
 }

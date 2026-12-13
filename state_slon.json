@@ -14,7 +14,8 @@
   "ig/spider_mem_fun/18117176174134069",
   "ig/kinodavalko/18117717818601090",
   "ig/kinodavalko/17978810046151720",
-  "ig/kinodavalko/18139132924722064"
+  "ig/kinodavalko/18139132924722064",
+  "ig/playr.ok/18130312160296325"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -31,7 +32,8 @@
   "65e4ece2f3b10107",
   "c46449ccccdc59c9",
   "f4b232222222a30b",
-  "cc9e9edfc3333307"
+  "cc9e9edfc3333307",
+  "041f1f8cffcf6f17"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -49,7 +51,8 @@
   "ig/lampkrug/18048933917839303",
   "ig/lampkrug/18104655542645770",
   "ig/kinodavalko/18113800688167752",
-  "ig/kinodavalko/18024571406723110"
+  "ig/kinodavalko/18024571406723110",
+  "ig/playr.ok/18104759528531371"
  ],
  "posted": [
   {
@@ -135,9 +138,15 @@
    "media_id": "18158890837559046",
    "link": "https://www.instagram.com/reel/Dg5dEovSJSR/",
    "time": "2026-12-13 18:41"
+  },
+  {
+   "post": "ig/kinodavalko/18139132924722064",
+   "media_id": "18122141482807399",
+   "link": "https://www.instagram.com/reel/Dg5j0J0BlWB/",
+   "time": "2026-12-13 19:41"
   }
  ],
- "runs": 15,
+ "runs": 16,
  "token_checked": "2026-12-13",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -189,7 +198,13 @@
   "ig/kinodavalko/18120097102996909",
   "ig/kinodavalko/17898854055681312",
   "ig/kinodavalko/18133838651493832",
-  "ig/kinodavalko/18124148702289827"
+  "ig/kinodavalko/18124148702289827",
+  "ig/lampkrug/18653083213028505",
+  "ig/playr.ok/18066465452530384",
+  "ig/spider_mem_fun/18059095289661805",
+  "ig/spider_mem_fun/17963497803255192",
+  "ig/lampkrug/18349855363189256",
+  "ig/playr.ok/18172426225473699"
  ],
  "frames": [
   {
@@ -975,12 +990,60 @@
     "d8f8b9e3acafa7ae"
    ],
    "a": "VtmloPQJUsemNVn4VR6a03p4VZGljD5j88hnMZwBbYzSWLCmAg8lN1Op2qpiF7XIObPKuGZPLFcNzVcz1mCktdrN8YbldNi+BYuyBW6qaWS+GFTf6bZSZb1jdAvZ84JcLW4U2dIsRGcrUo9L/7XL8iYmidlTP9qjHVDpAVJ7pIJRPhvNrMGZPlNhSLmsLixVWbu27lOeKW/U0Spo6aHFnSpm3UE65vS54V4VI7rc+Elms1ImlVkq6mNczHgwp61S0AxrlNaJZPIbMStJCrd0U8q4Na1swJkyrVOkTtMBNu1bqFtTpcxe4K4QSVdq46gc1wpZZ6bnVVDDHDqmVYkrV9Q4ttpqIarM1WaLox1Q5a0ld9qkNZhKSpp2mqNtOPIiEdVS/NRCaouFImZVsTJYjm01UjstrYxp1UaVT6qcWqPryx4Wzm0t8PC4ARbvbT3IkpHCFn3jushmRSVunLN26GM1gF4XL26iq2IVTZHajGlOlTXS"
+  },
+  {
+   "post": "ig/playr.ok/18130312160296325",
+   "h": [
+    "d75a1a80e0f23277",
+    "5b1f1d0ef5af0c5f",
+    "1f1f1203f8d786a7",
+    "0f1f1181fdeb4353",
+    "071f09c8fee16179",
+    "0f1b08e8fee1612b",
+    "0f0b08e8fee16128",
+    "0f0f09c8fee1616a",
+    "0f0f8dc9fdc34354",
+    "0f0e0e9bfe86a6b3",
+    "0f4c0c34bf0d4f37",
+    "4f0a08ea5a1b9fef",
+    "cc2d0c843c677d1f",
+    "e6470744dbcff96d",
+    "f4240487e63febbb",
+    "f31313028cfcfcee",
+    "e763631300f97038",
+    "9ccaca2200e2e070",
+    "199a928302c4c160",
+    "3a3b3b9b02808380",
+    "6472733321100404",
+    "c1c1c2c202000b13",
+    "238396860680242e",
+    "4e062605060049dd",
+    "8e0c721382005299",
+    "8e0c729382005298",
+    "8ecee2d3c20050d9",
+    "472624242200286c",
+    "839384c606001626",
+    "c8e4e66742210903",
+    "302c2406068882d0",
+    "ce4f662606f1f0b8",
+    "e92d250e467efee7",
+    "efed0d84a86f6dbc",
+    "2f4c4c6c756d6d77",
+    "171f89cdcecd4f4e",
+    "3335b6f2f3b21313",
+    "303178fc3c3c4c84",
+    "2820b4feff9f2242",
+    "60b0ee3fff130991",
+    "6078369fff01c488",
+    "f05082c0e0f0f2f0"
+   ],
+   "a": "IoRNUVlCmOpWKcg2bku1uVlVrmVZLbYSutFILUitt1a0U0mtU6ypU665Wq2luLZtWUZK6dcYSLu2xFrKEj0dMaHoxjJL5bioTl9SW62kIz3R2m7h6UupNtJKQrGVKy1totSaHtG6TEUmCYUsatLHkpltCilWl7dWZbFpHZLKZZqWba2aWtGp5VudNpXEyo1b0qS0pWffqRTe6mJrteWNlnol1NZMNawwOYrJTqY2UrlSXaStySJTCk7qsRQrxSUpxqoptZRuAaFsWsuaVjYu1NGGamkhVbztUmprlrVh2jwmn8hSUo+pLPzaPbVKC1JpGZbOytWqsjUxwWUdmIvNVLImJ0tFYiol8iWksuvW1LqrWnXtqYXeZhgzt2xVWi3wVJiZ9aXUSmtVLtqSteoiK2eVXIstsZI1pVJhVaXO2lNKsTXMyjRUkw=="
   }
  ],
  "ready": {
-  "cid": "17897252592512471",
-  "post": "ig/kinodavalko/18139132924722064",
-  "caption": "POV: организм требует кефир",
-  "at": 1797187759.230252
+  "cid": "17897266062512471",
+  "post": "ig/playr.ok/18130312160296325",
+  "caption": "POV: вышел на улицу зимой",
+  "at": 1797191407.4173563
  }
 }

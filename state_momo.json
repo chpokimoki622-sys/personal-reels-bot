@@ -187,7 +187,8 @@
   "ig/bersokrug/17917922529561823",
   "ig/kinodavalko/18233551936334724",
   "ig/kinodavalko/17945941071092545",
-  "ig/kinodavalko/17941705464394356"
+  "ig/kinodavalko/17941705464394356",
+  "ig/krugooc/18153792394562591"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -378,7 +379,8 @@
   "e0f2da5cb5acaa68",
   "c4a271f8e5c6cadd",
   "8a8c848448e22272",
-  "4f4627b1cd454515"
+  "4f4627b1cd454515",
+  "be3f69e2e36060b0"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -502,7 +504,8 @@
   "ig/wedmydblya/17932589946439321",
   "ig/wedmydblya/18140815711658767",
   "ig/lampkrug/18509513182099728",
-  "ig/wedmydblya/18233024584336639"
+  "ig/wedmydblya/18233024584336639",
+  "ig/bersokrug/18156432274572019"
  ],
  "posted": [
   {
@@ -1553,15 +1556,21 @@
    "media_id": "18153304840530563",
    "link": "https://www.instagram.com/reel/Dg5cg-evmwT/",
    "time": "2026-12-13 18:40"
+  },
+  {
+   "post": "ig/kinodavalko/17941705464394356",
+   "media_id": "18130356187677984",
+   "link": "https://www.instagram.com/reel/Dg5jTRwh9_V/",
+   "time": "2026-12-13 19:40"
   }
  ],
  "token_checked": "2026-12-13",
- "runs": 163,
+ "runs": 164,
  "ready": {
-  "cid": "17958181026055818",
-  "post": "ig/kinodavalko/17941705464394356",
-  "caption": "Когда не хочешь никуда ехать",
-  "at": 1797187489.5208151
+  "cid": "17958193407055818",
+  "post": "ig/krugooc/18153792394562591",
+  "caption": "POV: впервые надел VR очки",
+  "at": 1797191144.5311532
  },
  "frames": [
   {
@@ -6878,6 +6887,60 @@
     "f0e3e59cb7a6ac08"
    ],
    "a": "ssRhpA+pUXaeW6SknlsYiXtS5nSl9dCROkqsMpbJWwWszWsSU2ZYq4ZfbUOylXMsTaTaUhlbpqZMuyPHDW3jUhXJhlRmJphVI6UlvBtiWatdSaa6pttS1C1GZ/O1p7Rt6Xq2klrNVo1x0tssJtLxJGrLrCmVVVsLQ7bmlj01llJYj7C8Y6QNU85bHaTgi5m0N/rrWmwTW6VamZRYrnoVp6tWLpXGqba01FlY0qWUt5lZ52GkR3rVaLpXnJcik8etf/bayqy18wZjpWSknFuOWVCqM7ttNabyXV3xisVLTmSlFklZs6xUt0OarWHO6jCVw2hNaB0X9iZCl/NWXvikYlkdM83rsCVPWpyWpTCk463NSXFahDIZt7gHdDnjpB1b42aeW28atrXSaVHLsSWZ0mw5RxW4+nCkx03em7EtEdLkrM/lMlYbm5lKheh2NIypGYlrko5UYSgz1uSkPTafm0ZXzrxrQzmpK8ryNK1VltZmerHlzsqd9TJpjIXGcnOLmZ7sck9FtGLCqlkV1kqttUnKtTQayZIlaTqmGFrTtTXObWeaPGQ5jUk6"
+  },
+  {
+   "post": "ig/krugooc/18153792394562591",
+   "h": [
+    "76dcf1703cb5654c",
+    "698cccc0e0f0f0e2",
+    "7fd7e8c5e1f0f0f2",
+    "ffbe7f707a737078",
+    "bf1f1f079c9c9e9e",
+    "48a38bc1c190d9d9",
+    "f0e42a982c481b8b",
+    "bc19d816e6ac4ec2",
+    "ccccc493b7a6e7e1",
+    "cecef0d3e6c961f1",
+    "efced2d3e36a7171",
+    "e74ed0d36ac97170",
+    "676660654cc97370",
+    "77666965c9c161e0",
+    "636770c1c9d1e1e0",
+    "33676041d9c1e1e0",
+    "336f5843c9e16562",
+    "336f4842c8606062",
+    "33684842c8606262",
+    "4848d1c888e0c3d3",
+    "c8d1890c0471c1f1",
+    "9910180c0c30e0c0",
+    "1830101c0c2674c4",
+    "1830301c1c0e24e4",
+    "9918101e0e0e36f4",
+    "8998100d0e0616f4",
+    "c988980d0e061272",
+    "4dc8888c8f07137a",
+    "45c8888c8707037a",
+    "cac8988f0e061230",
+    "9091301d1c1c2c60",
+    "2521213d181c8c88",
+    "d070d2e2c2420e0e",
+    "789c19189c9c8b9f",
+    "800084046044a0c0",
+    "e7a490bcfd9ff0f4",
+    "99e84de0f0d8d8f8",
+    "cdcc0c04c1e8f878",
+    "c4e0e01000c2c178",
+    "c7f9fd0f87c0f2f2",
+    "1fbbb8bb3cbf3e7b",
+    "fefbfcf1f9fcfc96",
+    "9af63677e832e69e",
+    "ecfcfcf8d2e68e1e",
+    "396c7cfef0e4f9e1",
+    "f7ffffbeb73f3d3d",
+    "7070e4a0a4e0e0e0",
+    "7838b89090b0a0a0"
+   ],
+   "a": "J032kplKkGJMvSc9a3Hcosyaycpqd5O9J9zMgrbyVzuzVp1WK+NN2cppO6ukSslaKrUKa1XNlaqVtCO1unZMs8ZIsjarZGSt1NfNW2iKl0lHWcKpG6rmBrlkM7YeMnY1qDaWhR7OKWltb5e2tTJQVpQWas3bya3pbKmK0XJ8aqmtyEIeleqVcltVaZy5ak5Gla1cUepEK3WQqwZra6mVVtFW1lKtNa2VayZca6QsSopbWuUZUlq11ZI3RVuKWiOitCJtXUbbwdQ7pSimnqq1H/JyslZUNmmQG+nMi6TWU9azZKetqa9WGaiSNktXRkm3u1wpK9KeTJW0lKqUtFRdrQ1NMVROUmLr5uxgNckmba1mpZFbElIZud1OLXK0ktNk1ZZjF6qtLAkX7pKW1Flba87Y+JYlTbTE3TpJW9KLRfrvYbjau+emtPQ2RYe0VQttW1G0tnsX5srWymEbUSWpdampzJJZL0ud1lq31qk2to1bU/kCs9o1ukitpmw3uUqxtXJtRc2qlklbk0mrtmQ="
   }
  ],
  "short": [
@@ -6898,6 +6961,11 @@
   "ig/bersokrug/17896268490653313",
   "ig/bersokrug/17870374074680037",
   "ig/bersokrug/18011281121991172",
-  "ig/smeshnyavki.01/18062764502582069"
+  "ig/smeshnyavki.01/18062764502582069",
+  "ig/vikushii66/18039771419884593",
+  "ig/kloperisos/17914632063670107",
+  "ig/krugooc/18124430923979827",
+  "ig/playr.ok/18004656567047795",
+  "ig/spider_mem_fun/18064402754645713"
  ]
 }
