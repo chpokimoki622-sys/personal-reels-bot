@@ -182,7 +182,9 @@
   "ig/bersokrug/18019879361966453",
   "ig/wedmydblya/18135660241748511",
   "ig/lampkrug/18028503470947472",
-  "ig/wedmydblya/18032551817926571"
+  "ig/wedmydblya/18032551817926571",
+  "ig/wedmydblya/18113447648191412",
+  "ig/bersokrug/17917922529561823"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -368,7 +370,9 @@
   "f8e6e6d76507c6e4",
   "3f6f9f939074138f",
   "f096b8d232a2c0c9",
-  "3b5dbd4b6dcd610b"
+  "3b5dbd4b6dcd610b",
+  "2b5db82f767f3f1f",
+  "e0f2da5cb5acaa68"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -482,7 +486,17 @@
   "ig/cool_kryg/18138410299815829",
   "ig/bersokrug/18132452102304514",
   "ig/vikushii66/18092597000294903",
-  "ig/kloperisos/17939920014407399"
+  "ig/kloperisos/17939920014407399",
+  "ig/wedmydblya/18083892386739596",
+  "ig/wedmydblya/18110624018203427",
+  "ig/wedmydblya/17906359446674950",
+  "ig/wedmydblya/18132443365914135",
+  "ig/wedmydblya/18255089587311888",
+  "ig/wedmydblya/18066850859646954",
+  "ig/wedmydblya/17932589946439321",
+  "ig/wedmydblya/18140815711658767",
+  "ig/lampkrug/18509513182099728",
+  "ig/wedmydblya/18233024584336639"
  ],
  "posted": [
   {
@@ -1509,11 +1523,22 @@
    "media_id": "18139032778797601",
    "link": "https://www.instagram.com/reel/Dg4zRnosmwj/",
    "time": "2026-12-13 13:41"
+  },
+  {
+   "post": "ig/wedmydblya/18113447648191412",
+   "media_id": "17922318399547310",
+   "link": "https://www.instagram.com/reel/Dg5O4uFuCCR/",
+   "time": "2026-12-13 15:46"
   }
  ],
  "token_checked": "2026-12-13",
- "runs": 159,
- "ready": null,
+ "runs": 160,
+ "ready": {
+  "cid": "17958143955055818",
+  "post": "ig/bersokrug/17917922529561823",
+  "caption": "POV: ищешь свою девушку в торговом центре",
+  "at": 1797176899.3578696
+ },
  "frames": [
   {
    "post": "ig/bino.reels/18081542981425596",
@@ -6559,7 +6584,130 @@
     "0e1c06a7e78b9919"
    ],
    "a": "W6TtwKRfWR+pmTY0U2el0pmQSiu1qMXNzgaZhwF5MTLW5msd6ue1V2u9FS3skpNlKVLSGif1kf7qgc2PnXh4eCfHS6biipoZ75XUKBxT4qxdc7oRZaeyCksVpMs6Jlvh1pwmL63YPcX1gqvUIXnK64u3VRqW7Q5HqLbFSVuitpNrZFS2qRtYrOXxDpOyTCqPzXfLC3WnLNDEZhkbq6DWQTlcRi82NKxOW3ll5aq0FV6iRsSxFtmZO2osVlPrUQ2vNobBJYZoJtFdk2vspVuWh5Kna1iVVw=="
+  },
+  {
+   "post": "ig/wedmydblya/18113447648191412",
+   "h": [
+    "584828160ee4c183",
+    "6ecccdcddce7d7d6",
+    "5e567d64f7f9f57d",
+    "585a77735b797636",
+    "f2727f73d7716c7d",
+    "868acc8c294971f0",
+    "d29061c626262737",
+    "d29061c626272737",
+    "d29041c626262737",
+    "2cbcece4e3627163",
+    "2cbcece4e1627163",
+    "2caca4e4e1627163",
+    "3eacb4f0e1336961",
+    "9cb772363337796d",
+    "d6b372363337796d",
+    "ce93f3363337796d",
+    "0f232521d98e1e7c",
+    "0f232121d98e1e7c",
+    "0f232521d98e1e7c",
+    "1f232121d98e1e7c",
+    "1f232221d98e1e7c",
+    "1f222621d98e1e7c",
+    "1b2626a1d98e1e7c",
+    "1f2464a1d98e1e7c",
+    "1f2c6ce1d18e1e7c",
+    "2766cedc796d6f26",
+    "27c3ce8e9e96b76c",
+    "0ccdcd9b7379cdce",
+    "264ec69db9693d6f",
+    "4c8e9e0e1f1e3e77",
+    "9d1c3c2c5e3e7676",
+    "737636e6c6c6e6c4",
+    "723a303373717363",
+    "edf5b1b931180e36",
+    "657599c935090733",
+    "b4b8ddf1ab870739",
+    "b4b8dcb88c800318",
+    "70343a98a88c1018",
+    "8d6569c1a5e4f178",
+    "2cba33c78f8b9313",
+    "393820861b122333",
+    "438018394b49199d",
+    "46981a6b4b4a8a88",
+    "ec4d9d1b33c5c561",
+    "0c3872e489a83031",
+    "a78bc8d8b8a9e724",
+    "879393b49cdce331",
+    "a72721329fcee731"
+   ],
+   "a": "GQus1NRkap2rMFalmkqtuexUVY6pmb1kanNUU6yqczVZw6R80h1T1rcithkMhWvr8fKmltVqkEQ1q1WlKgv1VjT5abaSma8jON0V31KOpRRQ00oh98wqb50jddjeiiV9qpKNJaOTXHepKljFrtjXh2ZlqqqzTlwyTGeUnquNVjKkWSkV1qSspktMK2Fas6VB12Ckqq1XW51bEXItOVIGphWZ61hr29I0VsutGCOny0wVGypU3a7mzFndrqlOYtRwG7FkU6lqFIxpc5aimCVDWl2sZ9WxLFhpaVemUlusbeEus5pRbI0o8/aqU/WhGPBaaSOezpcuWkW7yiw/04SMa9RLMxXcqjMVmukkDtHL6q1q0dle1DMy5mNJHLc5G+89fF7DyDR3m4gVU8ypJXCMLFKLjdZFnxprzEpStavaSMtVJZNwSI+9c7RorMVCuqNmlEyduVLq5MrLlGJxtWrKhiG3lcieUW8aUvLYTjU1aaElHasKV9dcK0qrOnc="
+  },
+  {
+   "post": "ig/bersokrug/17917922529561823",
+   "h": [
+    "b03531332334b7d5",
+    "66736a48dbcceceb",
+    "ac6e495b9996b6b4",
+    "2da471636c848ccd",
+    "444d6c696b13144c",
+    "5311da5a2d29b9b4",
+    "6a4a894bb81c3a33",
+    "66e0669833a39a11",
+    "2f696ad88797384c",
+    "e8c74d95b6669bae",
+    "a46384a3b3532d9d",
+    "16a569818333743d",
+    "a5e98984b3335dad",
+    "28b8f959d1956c39",
+    "26654d4243c3e0c6",
+    "cbb3333131f0b244",
+    "cd13131030f09672",
+    "cd13131030f0b066",
+    "dd92121030f8b04e",
+    "4d93121030f8b24e",
+    "4d13121030f8324e",
+    "4d93101030f8324c",
+    "4d131110b0f8324c",
+    "4c131110b0f81270",
+    "4c191010b0f89270",
+    "4d131110b0f81270",
+    "4d13121030f8864e",
+    "02980e5868264745",
+    "03080e5868264745",
+    "3051d9998966640e",
+    "dab3323030f1b765",
+    "dab3323130e1a563",
+    "dab2323121f0a563",
+    "9a32322121e22343",
+    "9a36302161e6674f",
+    "b2262121e0c6468f",
+    "c2c0c9496769331c",
+    "262e2cfcd8d8da98",
+    "9292eee6acd8c85c",
+    "1cb9f8f9fdfeb981",
+    "31f0f1fad8ce878f",
+    "555535b6a6367647",
+    "9c56595b99394c9e",
+    "8c1e575b51b35aac",
+    "4e8f252cf86c4c46",
+    "a1cac8686b797059",
+    "37e4c51f8b3b7899",
+    "b9be793842f1b033"
+   ],
+   "a": "W662tvFMC3WH1reSs7Zbb1tNW05kMGQJaCyXkknqIlWf2q29bKUk9Za6lV5J1WlbKZsyb1K3Ou4pu9Ro9e0cpSwyKyk90YqWsrXJaUxbSdRmVkZq00uTViuovTa0QiSVJKXWLM0oSbdLAok5KGWs1K61zUvVFtGoYe4q7duRGFriUltetT22pFqIVZmLx1eFaTtKqUi18cShxJdH1tKRkqaTO2l7L1RTd8xl7ZpvlTqpmcaUUVJurVNnW9qoK7FStlJJrq5qEi8lST4pZ6HNtSptjlkVOWuNThPZa6m1Jq5NpkZNLlVTyjAltrQi1uzm4tibyNKChNrFsstYiV06u/PV1axyS6TUzOxrZpS6bB16knUt1dVCUtZqbuWj1ZqOtmqdso2zpqpUVm5Obs1dTUlVQUvWlrN2FburWj6lMu2UOJy6tTLO2ltVvUUcK0+yZsprUtpqi1UyqWa1XE5cS1da1KpsNS2d1irVVmal9dWcyAljThppstrNYasppZPa3RLylk1J3bS2JFi6llYpWouylSS2tpVqKe9Lcym7WlVR1MWoZqfNtApZJkU6bVWj16YZi4y7StOKaJV2Jrc="
   }
  ],
- "short": []
+ "short": [
+  "ig/wedmydblya/18078596219770451",
+  "ig/wedmydblya/18139106179735726",
+  "ig/wedmydblya/18124863728066385",
+  "ig/spider_mem_fun/18235755370329205",
+  "ig/wedmydblya/18133205818646042",
+  "ig/wedmydblya/18114931814232093",
+  "ig/wedmydblya/18123063110323415",
+  "ig/wedmydblya/17929741392205852",
+  "ig/wedmydblya/17929545903450418",
+  "ig/wedmydblya/17957151750318451",
+  "ig/wedmydblya/17952316389070944",
+  "ig/wedmydblya/18017526872764361",
+  "ig/spider_mem_fun/18148886068591844",
+  "ig/spider_mem_fun/18122080630815186"
+ ]
 }

@@ -10,7 +10,8 @@
   "ig/wedmydblya/17895683727456537",
   "ig/wedmydblya/17981411562160782",
   "ig/wedmydblya/17921961597519197",
-  "ig/spider_mem_fun/18023860109980343"
+  "ig/spider_mem_fun/18023860109980343",
+  "ig/spider_mem_fun/18117176174134069"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -23,7 +24,8 @@
   "336120000000590f",
   "0b54f69292e67317",
   "0347c6c6c4893317",
-  "d131f0d28a999be0"
+  "d131f0d28a999be0",
+  "65e4ece2f3b10107"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -38,7 +40,8 @@
   "ig/lampkrug/18107518223551852",
   "ig/lampkrug/17906234151378664",
   "ig/lampkrug/18141902512723464",
-  "ig/lampkrug/18048933917839303"
+  "ig/lampkrug/18048933917839303",
+  "ig/lampkrug/18104655542645770"
  ],
  "posted": [
   {
@@ -100,9 +103,15 @@
    "media_id": "18378544036210380",
    "link": "https://www.instagram.com/reel/Dg4zjS9shpU/",
    "time": "2026-12-13 13:41"
+  },
+  {
+   "post": "ig/spider_mem_fun/18023860109980343",
+   "media_id": "18432937537156780",
+   "link": "https://www.instagram.com/reel/Dg5Bfc0THDw/",
+   "time": "2026-12-13 15:40"
   }
  ],
- "runs": 11,
+ "runs": 12,
  "token_checked": "2026-12-13",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -130,7 +139,10 @@
   "ig/lampkrug/18136308499883520",
   "ig/lampkrug/18111074234608706",
   "ig/spider_mem_fun/18506744881096241",
-  "ig/spider_mem_fun/18068062475549339"
+  "ig/spider_mem_fun/18068062475549339",
+  "ig/lampkrug/18110451620623735",
+  "ig/lampkrug/18005937267033941",
+  "ig/lampkrug/17892692151478161"
  ],
  "frames": [
   {
@@ -704,12 +716,64 @@
     "dc6c6ce0e0c16366"
    ],
    "a": "u8S0PazR0oKkXG9CU6nLMmbFVT2kkrvkaVilKYZXVdMpptZ0KFQEq5vSfl4ghWMVnugYe1h9AxdOaWNUumxlKzip1pl1cvyg7si5hhPZSDJJKVbHm0y2uRVXa1TxsmgjoRFemUZMbflNzrOamHNOJcqa48s/RbG2mLNHLTmlzmSYmpSXtGLJRW2ZHl73ZausljqMVWvq1LpxZ2sxoJpmcW3nsR2SXhrvVZLCTETYyzOjpkmZTm3QlLZft1Npqod0eCtxlcw8oydjqprVtSpZY83caTtczPOAETMOijtuJS8FXbqVREprtUXOfNSzIV1TqKyvWXKmTUs0smcr+cTKyM2MsOSTWiw11MirOlPbVGzusD2hY/USFxRv66muU1CqLpGFgjK9zWYiWh1yeqqWWWmrlt1WpmlGXmMjzRwmNdmYqVqWzF030mVOirVZSrKsZo3WhPPI6cQ="
+  },
+  {
+   "post": "ig/spider_mem_fun/18117176174134069",
+   "h": [
+    "c6ccc01371f0a8e7",
+    "c64cc0d3f1302827",
+    "86ccc19335302827",
+    "c6ccc11335302827",
+    "c6ccc053d53028ad",
+    "ccccc11375b0a825",
+    "ceccc05371a8acb7",
+    "e6c6c879f3f7b6bb",
+    "ccceedf973f8d93b",
+    "e4ecdcb870f1b332",
+    "e0e4dcd8e9e0f373",
+    "e4c4e7eaf076fe3c",
+    "e7e767e3ff3e755f",
+    "e7e7c3e2fc3c6b5b",
+    "e7e7e7eeff7f7f7f",
+    "8098f8e8606260e1",
+    "c6c4c83870333171",
+    "f1716560d9135b13",
+    "fcbcb83838634303",
+    "7c7b7a7c7cfce864",
+    "80810000004062e1",
+    "0101020018181830",
+    "87a787a787071311",
+    "8f4f0f0d8d0f1311",
+    "8f0f2f0f2d0f1301",
+    "bebebebf2f37abfb",
+    "bfbfbf3f2e27abbb",
+    "97979797371faba7",
+    "8797878f8b0b8bab",
+    "99919191821381a1",
+    "9098999c8c1c89a9",
+    "9e9e969f9e1fabbb",
+    "838402080c117111",
+    "4080008090902222",
+    "0103070e0e3f3f3d",
+    "2626ce1e3c38fc72",
+    "098ca43472e26dbd",
+    "da9a9933321e1c4c",
+    "9e247563662c3cd8",
+    "e74b1b3b3b3b9e2c",
+    "b1b9b93979f7e3c3",
+    "38138fcd1d1819cd",
+    "0767e9cdcc9959c6",
+    "c8c8e0e7e7e1ecc6",
+    "78fecfe7a7f7f197",
+    "9f8fcfcbdedcf0a6"
+   ],
+   "a": "1DRdR6qQA29wkctWh6rqiZVTW2WScqkqRtENjjWV2mg2ZvixzvGt/mKaLFGza+CuyVwSRVnJTLW3tpUScGLLqabVST1UL0ltk5jaLmxslWZimauaFE4uVVjyptWXqwFaK20VplOqble0yIiVdTRKLq0qkpmtemhhtY6q1FSJtXbLdCLtbw+GG9mmW0nFGDqGu3HLzpSXbZOcSZG0zbV2W+oyJZdZiyptFRrL1VMlNSviVOLasSWMaluxOSbG2D0TOjXA0D4twciy4m0UesWXNiykYi5dW6K5VU6PtbHmGDWqqldLJV6lNWSM2m001lWV3TqpLapqail6xq1lVRnWrMXWFNRq6SrxjiOStrFu0ah7baKSzzNo0pUtH0nC0t1EKtvRppd14rocxWE22oqqa6V4SoW9OeeS5TlebgulzZl4Omw4AydIUrVgSraeweHNHHYnZjccRlu55TWYRiKYLViJx6JnU7k1OAlhusOWU1LOSDyznaW1XuakFlbJqVHzb0wYsxwp5lQZ6mLUtTRXKmoSttViKqmlnDpSU2nK8hHWWimk9WppxtoCObmNkbHlK2o="
   }
  ],
  "ready": {
-  "cid": "17897166792512471",
-  "post": "ig/spider_mem_fun/18023860109980343",
-  "caption": "POV: пытаешься починить то, что не ломалось",
-  "at": 1797169763.577034
+  "cid": "17897206044512471",
+  "post": "ig/spider_mem_fun/18117176174134069",
+  "caption": "POV: когда заржал с того, с чего нельзя",
+  "at": 1797177328.103447
  }
 }
