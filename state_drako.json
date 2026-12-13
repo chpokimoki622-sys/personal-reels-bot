@@ -105,7 +105,8 @@
   "ig/krugooc/18138528658823335",
   "ig/bersokrug/18116817632591149",
   "ig/bersokrug/17959783065273548",
-  "ig/playr.ok/18054664307626071"
+  "ig/playr.ok/18054664307626071",
+  "ig/krugooc/17868829518694694"
  ],
  "hashes": [
   "181c181818183c30",
@@ -213,7 +214,8 @@
   "e48d0966260f178f",
   "f0debeeccccc933e",
   "e4e626381c2ea70e",
-  "820283c1c9ffdee8"
+  "820283c1c9ffdee8",
+  "f8b809c8787e98e8"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -303,7 +305,10 @@
   "ig/cool_kryg/18104687324535833",
   "ig/bersokrug/18104147849649277",
   "ig/playr.ok/18035616779685260",
-  "ig/playr.ok/17872772919662736"
+  "ig/playr.ok/17872772919662736",
+  "ig/kloperisos/18119569985598369",
+  "ig/vikushii66/18081340076769543",
+  "ig/vikushii66/18121015712117614"
  ],
  "posted": [
   {
@@ -887,15 +892,21 @@
    "media_id": "18214914946367806",
    "link": "https://www.instagram.com/reel/Dg2_NJtTqnD/",
    "time": "2026-12-12 19:41"
+  },
+  {
+   "post": "ig/playr.ok/18054664307626071",
+   "media_id": "18085710665371482",
+   "link": "https://www.instagram.com/reel/Dg3FiJEuD5_/",
+   "time": "2026-12-13 06:41"
   }
  ],
- "runs": 126,
- "token_checked": "2026-12-12",
+ "runs": 127,
+ "token_checked": "2026-12-13",
  "ready": {
-  "cid": "18004205912840354",
-  "post": "ig/playr.ok/18054664307626071",
-  "caption": "POV: заставили мыть посуду",
-  "at": 1797104773.7069187
+  "cid": "18004320587840354",
+  "post": "ig/krugooc/17868829518694694",
+  "caption": "POV: ты пришел в магазин",
+  "at": 1797144330.784922
  },
  "frames": [
   {
@@ -4727,6 +4738,44 @@
     "1e727a4e76f6f6fa"
    ],
    "a": "wKSXjkqmpmNaQrW5KUVjhQp5nLpcju4OUzfSbK0CI9lLt4xqFq5oVLL520JnJdiOIXVm0piociFLWqUqHdl19KdNmuNKr7RYyixJ2y2G9rVKdazKVDXi9Nr6ZBUtIpF0a7Qxc9asrUucsFI12xh23lROq6FtVzSumrzVlU65qeRaM6Zsp5zVolLdqT4tYawSWtvnuGOtlqbcG4yMY9oxrVo2b1XV69K6vSWxTdJSa41LTpQy2sisalOXSy+xkpSwVUlrSSWV2OrSyqVkzJ5SOb00Y0mh0zNNs7LcFE6jy250vb1OpawcU7OqcleM7MZMc4uxuk5lzoopNal1l0NqqmcVnMqMpDnVs3pCKj2FztQza4Y0lFTrgWuLtFWUNGtLOYuzuWSHlLSNGUsrdiu4VGalnqpH2bhlYVmHDphBWAdLTbKzx7LISLdWIfaviWQ1kqoYX7SQmdhSZ8hFbTKXyISeGkxLU96s5auUbLHarlZao07ZZ/q17zGtS9YvHY+Sq6WUTg=="
+  },
+  {
+   "post": "ig/krugooc/17868829518694694",
+   "h": [
+    "3edcf1703cb5654c",
+    "ec6c2c8c59fd951e",
+    "6c2c86dcddaabd6e",
+    "8324aea6dd949916",
+    "636f4fb71bc3e5a5",
+    "c5c9c93d8ececd4b",
+    "33343cce262c2afb",
+    "666169b8595919e6",
+    "62343ddc6c4ce572",
+    "22343ccc642cf37b",
+    "cc8e6559eda9decc",
+    "8313d95191d9d9f1",
+    "de47618cccecc988",
+    "04b6e37f2d36d67e",
+    "06b2e3333c33623f",
+    "06b2f3333c33623f",
+    "06b3e33b3c33623f",
+    "0693f33f163b623f",
+    "8bd9711f1bbb3b37",
+    "93e3331c3b233f23",
+    "b2e33f3476f46f67",
+    "c6663976467e4764",
+    "733f36537e2f7206",
+    "b3333c32d27f6336",
+    "b3f33f3032766f63",
+    "f67e4764665e4f4c",
+    "8e8b4c8c8ced8cac",
+    "8e8bcc8ccced8cac",
+    "4d6622e223f2e6d2",
+    "2326a2a333f2e36b",
+    "4d66266272f2e6d2",
+    "6f22a223b2f2e2d2"
+   ],
+   "a": "Q/tqzjXK1bFSuSteK0fUeaX5WR6Ls5JnTUOynLe0bkaiqcxNVdPX7CpRFyGkzlt33GVS3K2bqCmzpq2FSsy1exSn6mrVWEoOPEnV5CulLOsWbNVUyaeqUilqq91Wg7R4alNK38usNXHKHaWhqr4SU9ywzzE1zBV/uprruMtKFaVtJLQTlnuTim2yLk/akN1C6qUhOkhKUzWlrJta1WpdybaWtXVdCSmVm2hdJUtb1taykrrLtY6KdpUIV3fK2bqrImLLWCkllbpJPVZCqqOpmstiJt1EJFFDaLWz+x0DJEWy2olKVLW2BkqraxSqhNVpNVcqoVUayVnSog=="
   }
  ],
  "short": []

@@ -178,7 +178,8 @@
   "ig/krugooc/17933131083182187",
   "ig/kloperisos/17944640724408659",
   "ig/bersokrug/18120446758840562",
-  "ig/playr.ok/18084733385589935"
+  "ig/playr.ok/18084733385589935",
+  "ig/bersokrug/18019879361966453"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -360,7 +361,8 @@
   "f8898999036f1bcd",
   "1dcf8fcfcfcd070f",
   "e08264607436c242",
-  "8386203133e382e2"
+  "8386203133e382e2",
+  "f8e6e6d76507c6e4"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1466,15 +1468,21 @@
    "media_id": "17930435937201725",
    "link": "https://www.instagram.com/reel/Dg2-co5z5ix/",
    "time": "2026-12-12 19:40"
+  },
+  {
+   "post": "ig/playr.ok/18084733385589935",
+   "media_id": "18039158705886242",
+   "link": "https://www.instagram.com/reel/Dg3FKmAOyi-/",
+   "time": "2026-12-13 06:40"
   }
  ],
- "token_checked": "2026-12-12",
- "runs": 153,
+ "token_checked": "2026-12-13",
+ "runs": 154,
  "ready": {
-  "cid": "17957951523055818",
-  "post": "ig/playr.ok/18084733385589935",
-  "caption": "POV: ты включил любимый трек",
-  "at": 1797104580.678443
+  "cid": "17958036486055818",
+  "post": "ig/bersokrug/18019879361966453",
+  "caption": "POV: твой младший брат собрал ретро-телевизор",
+  "at": 1797144227.0560744
  },
  "frames": [
   {
@@ -6353,6 +6361,49 @@
     "c606c606c6664787"
    ],
    "a": "DUGuPTjbUFbkbEutJ+XIM+bqIdU1PNjSXVMu6cz0pi5b5K1D51V3iqyUQnpHKnuFxbK5yGc1sXjpiJi2p2hOlZT2uGvnjNh8mCpP9dN2I8OYmifbXi1tjeOzniom09Vsc9XE7CSp05JJZGzJldaaam43hcx4JdaqnFWpkVAnKFW3yU5CqCmx3to6LCVpzbFQqq5KPZWXNxWaSiup7FZaqY30tE7ZQ22epXJSlZx1a4pjm84qKIs1VZG4vTZSUQ=="
+  },
+  {
+   "post": "ig/bersokrug/18019879361966453",
+   "h": [
+    "f6665396b78f13b3",
+    "e7c3d392c7870ba3",
+    "e2c3c7b7a58c852b",
+    "e0c287272d8d9b2b",
+    "9e0fc6d198de7a7c",
+    "2ab68e9d8973919d",
+    "3c3c754bc3864e6d",
+    "e8d8588b634ece9d",
+    "bc9b1e23381e0169",
+    "ba9a162358cd838b",
+    "166e3a7333333208",
+    "c3cce44362721200",
+    "73e3d2c0c8486010",
+    "72e394d4c9486020",
+    "84b4c1c1c1600020",
+    "d4c0c141608181b7",
+    "d2c1406060808193",
+    "e2426272180440d5",
+    "e3f074707c46b12c",
+    "c762e9e1f18c40b8",
+    "cf62e0e1f1984478",
+    "8fc2e2e1f3984469",
+    "9e8586c6e731c9d1",
+    "8ac3b766646446cf",
+    "9991f3a362c2c387",
+    "c8d321612141c323",
+    "b98a8cccec301822",
+    "dee7e271796c4c06",
+    "f8e36c6e2e322340",
+    "73e3ce662636619c",
+    "72cccc4c6c6c418c",
+    "71e6cc4c2c3c21cd",
+    "39726c6cbc24612c",
+    "39726c6cac2c410c",
+    "1cb8b6ec9c94603c",
+    "8d0e1d166e4e801c",
+    "042e0d3e2e6e901c"
+   ],
+   "a": "PbGZWGs16o6V2Wk5lsJrWGq9tbZSR6XNWlVTU+zMtGo+GaunSkYinVXNqzAixcVJJjM6zK20bDXFksFOlnQbKSW2NEjKhrMpNW0s5u1SUlNrudA3L0xWz1K8rKypVtmZVlOprBiZWVWuYqecpSdSi1tCNsebYG2lUiJqy5QtrZhwnJXkVFNza6q2ayWMWZWSCe4yk3S5rWJSLZuaqTXcRxacTd6WhyyYW+ew8SoqtWxVJquJ2pItndTzrmdTGGsnHSyEOavFSrKV5oncaj7VJ3YtrUKa8ko09ildssTlooj2x1kdOk1ts1Ij7VSk5C+ZlkZpjNp3WrNh3TVGpYDKpfM7rMINmaSmWlytkUosleMly+oY1eyliorlplVaK+rV"
   }
  ],
  "short": []

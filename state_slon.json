@@ -5,7 +5,8 @@
   "ig/playr.ok/18344239504261126",
   "ig/playr.ok/18152829769485432",
   "ig/playr.ok/18170493388494031",
-  "ig/playr.ok/18112831475192608"
+  "ig/playr.ok/18112831475192608",
+  "ig/bersokrug/18118689307858918"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -13,7 +14,8 @@
   "d2dac16113d696f8",
   "b80c878b0f609ef0",
   "d8c9001b3d5d4ae2",
-  "c9ccf6d3011094c7"
+  "c9ccf6d3011094c7",
+  "dbe1200080c16102"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -53,10 +55,16 @@
    "media_id": "18186445567440643",
    "link": "https://www.instagram.com/reel/Dg2_n9_z5XN/",
    "time": "2026-12-12 19:41"
+  },
+  {
+   "post": "ig/playr.ok/18112831475192608",
+   "media_id": "18111334151460165",
+   "link": "https://www.instagram.com/reel/Dg3FudGOFUv/",
+   "time": "2026-12-13 06:41"
   }
  ],
- "runs": 5,
- "token_checked": "2026-12-12",
+ "runs": 6,
+ "token_checked": "2026-12-13",
  "short": [
   "ig/playr.ok/18024622013733364",
   "ig/playr.ok/18651366847055505",
@@ -69,7 +77,11 @@
   "ig/krugooc/18117294470147610",
   "ig/krugooc/17951591274070998",
   "ig/playr.ok/18142695901714402",
-  "ig/playr.ok/18042816950893414"
+  "ig/playr.ok/18042816950893414",
+  "ig/funasta02/18104098838413499",
+  "ig/cool_kryg/18190476799419168",
+  "ig/cool_kryg/18149901304585804",
+  "ig/bersokrug/17924333040464224"
  ],
  "frames": [
   {
@@ -383,12 +395,66 @@
     "984100c0c4f4b27b"
    ],
    "a": "TFq66ZW2UtxWsalGpbqkzaK932JJ5VJdp+ISrWzIm94Uk0qvume1Peo4rulrVmyhViitSm+5yWakn1rDU66puLZ7K5GO5FXFFl/p2KcmIrdrXZTCdCEdca15Uo6s5tGgq1lLy3SbxWQcU66q0i09lXFeaOuWVBknrtZJS7qNkZZi8sdlkkmdtTxaYpLVdTNLrpVD5tUm6lpPramVVlyrclTW4SuJVjrElaommdtkPGSbmrMqZVXTslxVS00c2/ayoiTPbXCk3mAJpZdaKqVVW8qondPhbE6bEqLO2GNdapad5ZBbsxy86EobpcRWl2Nq2pf1jjxLIz3MGhjpl3aclFJazOhjjZQyasXtJl56s4uN9Xyia9ulTJYWS/twJBdO6kmStm3tlhIoLZtaNHPPiGEkntthLB/bTMexeO4pMJOHzFBxiyp0HESXKqfj1j1JYpxOacnEmFimy2E5GqYz5zzZjY6UlGNreolhNKING1LkuBgHUX4pZuSs"
+  },
+  {
+   "post": "ig/bersokrug/18118689307858918",
+   "h": [
+    "723332333331b243",
+    "e443e1000000e0e0",
+    "e461e1c0000000e0",
+    "62606800008000f0",
+    "63313be2cef8faa4",
+    "62613ef2ccdaf2ac",
+    "c5677de59df4e448",
+    "8bc669ceb8ec68d0",
+    "8dc7eb4dc53d70ec",
+    "8c8dc37c416d3970",
+    "8c84c3fd46c46e3b",
+    "0e0c0583fb06a0cd",
+    "0c1a0c8d03f31c01",
+    "b925391b6b07e578",
+    "a8a6e6e3e9e3aa0c",
+    "aaa9998a86a00686",
+    "46644d69b9192332",
+    "e6ccc96179144322",
+    "a6c49d99f1451d31",
+    "1122460419b1a3e2",
+    "1136460c39b1b3e2",
+    "9393364c893bb3c2",
+    "951953b03933924c",
+    "273d29652be3a1d1",
+    "aa2024383dcbd846",
+    "56550524a7831c18",
+    "288a41c505106161",
+    "1c85c12062228c88",
+    "941492c470201110",
+    "c2d0ccb2f2f2f0fc",
+    "f1e4c2d0f0f0e0fe",
+    "78f9f0f0f8fcfcff",
+    "fcfcf8fcfefeffbf",
+    "7ffebedf7f7f6f67",
+    "3f7ffed3bd9e0c2f",
+    "3f9f5f3d3eb7e6e7",
+    "7f7f7efefbd8dcdf",
+    "0f4f0f9b191d1d9d",
+    "8c8c8c0d4d9e8e47",
+    "e3e343478723cb63",
+    "ab09d93179f9f3b3",
+    "a393a67727879333",
+    "d33b9bc323cbe327",
+    "e98909c923896133",
+    "c6c4e99109c96121",
+    "051672b1cdf5c9d1",
+    "696163869a8cbeb6",
+    "e2a6a0d0d1e8e371"
+   ],
+   "a": "NQKr4pRdx7JJSZpl6dKsqFVengXosKUdUfzpogXdGoNtRJlG9OGWXiqxrJXUtLlMVodIcbc+lWwGWZgip/NRPZqiWc8LTXTSTbOrTEGj1LjKHDZxSL+nuulLlNTU5iqNJFNaZqvF5WpUmlY1y46mw620m4tWdlLgOZ9tHpbRf4OBwq0kVTwqO1WxzmSprBRfehoocFaDKcPu9Z2uLEU7j0JwoVS1KtjQWDGnLtpZtRApjdJmxkg01meD2WQstVtZrci5RCKzqw5URa3v0kIlG5StyVHbuC1ZTRO6pkWQFgWlZuSyWzVU2bJT0qwtQqU9WtLRiKxyUr6leMdTu9SszbQmW5GrTFbja7yta6L8Ve43DQpwMRtM47W2a1vWpFSZqc6pMFaPVrmpy6m0VIrefZ20clNVrC+f2swl8TZZKQetxhZrxDRSNWQMlpGpy9otlRZmbb2yS7m8TG03omnWqFKTq7W0SUurxPSmVLVqdqypcyVLUrS6SrW5yWYqu1qyM1y5yc7FcS1Iu3AsjEGczsaWMWxNWbJ2lVY5rc6xZOk0W9JW6qApzZLyTVmkJKmbUoaK8rW0snJty7RJV7VJKrVstlINjXDa65JtNVtcsaOaSg=="
   }
  ],
  "ready": {
-  "cid": "17896949127512471",
-  "post": "ig/playr.ok/18112831475192608",
-  "caption": "POV: едешь по утреннему гололеду",
-  "at": 1797104874.55277
+  "cid": "17897073723512471",
+  "post": "ig/bersokrug/18118689307858918",
+  "caption": "Когда приехал в деревню к бабушке",
+  "at": 1797144408.6483026
  }
 }
