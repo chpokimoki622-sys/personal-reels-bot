@@ -9,7 +9,8 @@
   "ig/bersokrug/18118689307858918",
   "ig/wedmydblya/17895683727456537",
   "ig/wedmydblya/17981411562160782",
-  "ig/wedmydblya/17921961597519197"
+  "ig/wedmydblya/17921961597519197",
+  "ig/spider_mem_fun/18023860109980343"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -21,7 +22,8 @@
   "dbe1200080c16102",
   "336120000000590f",
   "0b54f69292e67317",
-  "0347c6c6c4893317"
+  "0347c6c6c4893317",
+  "d131f0d28a999be0"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -30,7 +32,13 @@
   "ig/playr.ok/17946033567101252",
   "ig/playr.ok/18137442196664339",
   "ig/playr.ok/18107993324553119",
-  "ig/wedmydblya/18138984547669317"
+  "ig/wedmydblya/18138984547669317",
+  "ig/spider_mem_fun/17983618373915589",
+  "ig/lampkrug/18040070768665155",
+  "ig/lampkrug/18107518223551852",
+  "ig/lampkrug/17906234151378664",
+  "ig/lampkrug/18141902512723464",
+  "ig/lampkrug/18048933917839303"
  ],
  "posted": [
   {
@@ -86,9 +94,15 @@
    "media_id": "18007492295798563",
    "link": "https://www.instagram.com/reel/Dg4lyA5MWfW/",
    "time": "2026-12-13 11:41"
+  },
+  {
+   "post": "ig/wedmydblya/17921961597519197",
+   "media_id": "18378544036210380",
+   "link": "https://www.instagram.com/reel/Dg4zjS9shpU/",
+   "time": "2026-12-13 13:41"
   }
  ],
- "runs": 10,
+ "runs": 11,
  "token_checked": "2026-12-13",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -109,7 +123,14 @@
   "ig/bersokrug/17924333040464224",
   "ig/lampkrug/18120580226015994",
   "ig/lampkrug/18028503470947472",
-  "ig/vikushii66/18092597000294903"
+  "ig/vikushii66/18092597000294903",
+  "ig/spider_mem_fun/18148036795612702",
+  "ig/lampkrug/18445581091180782",
+  "ig/lampkrug/18347863573285954",
+  "ig/lampkrug/18136308499883520",
+  "ig/lampkrug/18111074234608706",
+  "ig/spider_mem_fun/18506744881096241",
+  "ig/spider_mem_fun/18068062475549339"
  ],
  "frames": [
   {
@@ -633,12 +654,62 @@
     "f2a4f6767cdce868"
    ],
    "a": "tpTcRamSY0/KbFqhnRhuVTeVmGrZFdIqpN5WoKomTU8l+dVGnppZvopdJqMebmOxNWXKVuexVFlKbbWuRkvw6a42eSWVkkVLupiylMxNHa1qVNSqk6psc0acBo9JUbVVyzBW65lkTVSvUVUrqoRTqnFdCpfLKrVoVh9g9q0h3ZNY2VyVJmKppzR51owLdSalzgqV63rIIhWVNsz4jDJXZSrclyJVQq3lV9RGqdpquRVtlbVdbJHbaqqW2jpq9QNvNUnVdM7OMSm1lWqLLqvSVEXZ7LASR0XWrZjZsyZOsCQVayuhnk2MEtlKuhpG9TnJpvWlMs3SkwpSbc5JvbJIy8Zap7s55axWSqmaYq3Vdlil423ialKTmqVMVvNlp47UmjWhi6TUUioyq1xQbaWJJ7tOZNlrbppURie1m1wkinM1kEZMHi+pYNGLa9hGKCJlbpLJiyFzVlyVVzQ9bbmiBJbqXEXbVHKwsZvsyDLVrCpJ1lM6tlrFYaWYS1dENpb0Kc0qlWsrKmlFqrcimtV00mtEUjaWqjGh+Dpl7ZJQT5e2Pmpllas="
+  },
+  {
+   "post": "ig/spider_mem_fun/18023860109980343",
+   "h": [
+    "70b0b1130c2c1c3c",
+    "70e0b0930dad1c3c",
+    "70e031130d3d3c3b",
+    "e06023171b393937",
+    "f1c061253c133035",
+    "e4e4e68028784b78",
+    "0c00800103c33ef3",
+    "100001010f037ee3",
+    "c4c2808003034f78",
+    "8088808006c79bf1",
+    "f2e030000030426c",
+    "b17044000032226c",
+    "a0e2c08000346043",
+    "e282c080002c45c3",
+    "c1c1e08080122264",
+    "82868080004849c5",
+    "c2c2d0c0002464c1",
+    "c3c3c08000242443",
+    "c1c1c0e000146061",
+    "6e8c09000001b317",
+    "f9a12045c0060ece",
+    "666c2ce4b0d0f8f8",
+    "2b272d0d17858686",
+    "e1a327777f3b3938",
+    "9e96c5c7c2d0c041",
+    "56c7466261684840",
+    "d6d2ccdcdcdddcec",
+    "dafedcdcddd9d9e1",
+    "d4ec5c5859595978",
+    "66ce86c4f1e1e0c8",
+    "9f1e18183838389b",
+    "7e7a723670707048",
+    "1304040481018202",
+    "e6e2acacadacb4b0",
+    "e2aeacadacb4b0b0",
+    "d55450cb0301191d",
+    "c1c2c4800024424f",
+    "c1c3c08080246441",
+    "6661e1e1656c6c6c",
+    "b9a7062626262020",
+    "c1c1c2f0c0803622",
+    "7838385a78202624",
+    "3cbc5c7838302336",
+    "dc6c6ce0e0c16366"
+   ],
+   "a": "u8S0PazR0oKkXG9CU6nLMmbFVT2kkrvkaVilKYZXVdMpptZ0KFQEq5vSfl4ghWMVnugYe1h9AxdOaWNUumxlKzip1pl1cvyg7si5hhPZSDJJKVbHm0y2uRVXa1TxsmgjoRFemUZMbflNzrOamHNOJcqa48s/RbG2mLNHLTmlzmSYmpSXtGLJRW2ZHl73ZausljqMVWvq1LpxZ2sxoJpmcW3nsR2SXhrvVZLCTETYyzOjpkmZTm3QlLZft1Npqod0eCtxlcw8oydjqprVtSpZY83caTtczPOAETMOijtuJS8FXbqVREprtUXOfNSzIV1TqKyvWXKmTUs0smcr+cTKyM2MsOSTWiw11MirOlPbVGzusD2hY/USFxRv66muU1CqLpGFgjK9zWYiWh1yeqqWWWmrlt1WpmlGXmMjzRwmNdmYqVqWzF030mVOirVZSrKsZo3WhPPI6cQ="
   }
  ],
  "ready": {
-  "cid": "17897135040512471",
-  "post": "ig/wedmydblya/17921961597519197",
-  "caption": "Когда научился готовить картошку со шкварками",
-  "at": 1797162453.110315
+  "cid": "17897166792512471",
+  "post": "ig/spider_mem_fun/18023860109980343",
+  "caption": "POV: пытаешься починить то, что не ломалось",
+  "at": 1797169763.577034
  }
 }
