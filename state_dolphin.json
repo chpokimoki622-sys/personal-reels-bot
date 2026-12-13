@@ -168,7 +168,8 @@
   "ig/wedmydblya/18120697886326629",
   "ig/spider_mem_fun/18394710265225427",
   "ig/spider_mem_fun/18101642177678485",
-  "ig/kinodavalko/18345822973286386"
+  "ig/kinodavalko/18345822973286386",
+  "ig/kinodavalko/17912760852657482"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -339,7 +340,8 @@
   "191d26970903030f",
   "c6e70fcf8f8f8edc",
   "1c6667edc888e9f1",
-  "e4a5e5e199991938"
+  "e4a5e5e199991938",
+  "be86868bd9c7471f"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1398,19 +1400,25 @@
    "media_id": "18129071392720744",
    "link": "https://www.instagram.com/reel/Dg5PXzyBkck/",
    "time": "2026-12-13 16:40"
+  },
+  {
+   "post": "ig/kinodavalko/18345822973286386",
+   "media_id": "18118868723593951",
+   "link": "https://www.instagram.com/reel/Dg5V0qaTk5V/",
+   "time": "2026-12-13 17:41"
   }
  ],
- "runs": 160,
+ "runs": 161,
  "token_checked": "2026-12-13",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117243793946617",
-  "post": "ig/kinodavalko/18345822973286386",
-  "caption": "POV: свадьба с любимым",
-  "at": 1797180422.9921174
+  "cid": "18117255487946617",
+  "post": "ig/kinodavalko/17912760852657482",
+  "caption": "Когда зависаешь за компом ночью",
+  "at": 1797184030.8141503
  },
  "frames": [
   {
@@ -6616,6 +6624,60 @@
     "d099cdcd0f87cf4b"
    ],
    "a": "kTJrQVv9JJ2ecm4IEfdijZ5ybApTdWCLlnJsDdHAMq3eKpnSY0Vly9o8ocopTWTZnjLJvkGttNrOSMXWYuWyqk5YudJsPXLWNSMYqqfX0cpOvbO2jdFGNDFLy5S0Mc5Ne8uzWks9ls4pofVNGtazKY8mZL0g3cRcuyrF1TSj2Bi7Quc5eEzDog6qMlXN0sY5pSSL8UVWzU22q0nMMzWRom6tWsuhqnIlkNIbUjZbzKiKnrVlUq5EuapAlqqpki21VlK0VlaJWqkqq1yttEyl0qk1YY5WOTkpVkOqxFxFBSsrOk+Wk5ZK7TCpo9UkGl4joI1bpko1yUzfVqetU0ON5naSmWUh260kVNn1qKpalmRr2wi6XdHKRjavqTjVz0qdOZ8cE6UqSNUAAJ5Kr9RVLNiyInN7TCUz1ZjSQt8h4HYAUz6gU1zMx4Q5MbPfRO5RnvtpE/WKQj3extbmLTgxq6hGSpxBZ26JVZS1SzCyBmWHjauqWFbnbKUtTqW1l6la2pLbymclXEk2puKSaSyTNsYlTVmxtKesGSa31uSSMDOPqqVyWFKjbW2tJqk="
+  },
+  {
+   "post": "ig/kinodavalko/17912760852657482",
+   "h": [
+    "2131050c36a6a602",
+    "03130d0b8ca0b686",
+    "0313091b1821a5a6",
+    "0313191b08a1a5a5",
+    "939d9b98a9a5a58d",
+    "959398a9adadaf37",
+    "979398a9adadad37",
+    "93959388a9a5a59d",
+    "0191150909a8b5a7",
+    "00111554492c2922",
+    "0c080b4c482e2634",
+    "0c084b4c4d062634",
+    "18185b5c4c4e2624",
+    "1810969c884c6c64",
+    "1030b6989acc4c69",
+    "3131a7bc919c4c68",
+    "90101186888c4c4c",
+    "0c1010164ccc4c4c",
+    "a740181a5344462c",
+    "33e502080a06442c",
+    "b3f300080a4b4646",
+    "b3004c0e494b4046",
+    "a3414c0a4b574446",
+    "27e3e7001816444d",
+    "4e6e6f07130b031a",
+    "5e6ecf032b0b1650",
+    "6f6ec71313131a18",
+    "2f6e471311131a28",
+    "6ecf032223171053",
+    "6ecf1333131b5851",
+    "6e471111111b1841",
+    "6e431113111918a9",
+    "67431113110b08e9",
+    "2761191911112ca1",
+    "2f67611919111328",
+    "0e4e2e6f43131113",
+    "1c5c5e5ec3133603",
+    "b9bd9e8667674761",
+    "398fc76667474187",
+    "a9a3a373632261d3",
+    "a5a12b3139084959",
+    "a5b1293838201849",
+    "b16978782828194b",
+    "537173343193961b",
+    "d38fdc535ef9ebcb",
+    "8ec3c7a1a7a4a3be",
+    "96e3e7c4232691b6",
+    "f0a3e59c37a7a42a"
+   ],
+   "a": "DXPOlHNLGTXomzFd3CJm4byGg8nvdJMybYwcyc438zph6GPun8s4MdCyxhSvKDuLhJfY6pildyJZn9Fmr8mYHbV+aFq24dMSWlUradWwlcpGdWs1PAaoWVfkMRhqLrBSz6sptbTwGhsQUu+lx4mt9RrVYGonrpwR81Zi69rKSH15tbWbYxmUxZi5c4pzpxBS5vSP6bG3zmQrW1mctDImuaxk8WRgCZa2v1JjncYKOMOb+sxGI7VnbchTWxu2lnDSxa0vPepilRWMjGEkW9tX4+BUDauIZXOiRJCabGfRFE4jvS2VXGvWVsN44Fi8l0drjNQ4+2Yim9EjadWejBRqKzlpc7ZO40tG0Za0UBiVYyrPa3IU3oojnbF1sNTNOX5eOa2MVswpdkMhtkkx1mJPejGVNMdhHM9YZzK4xRuHGLmxRKKyRFpM9Wik2wmGl7kpQoAeb3lKhJVxysOgDKfpSKK2jfkOTTCrpbTOOc6cc2NiK3MTG8WkJ6JIbZdyq81M"
   }
  ],
  "short": [
