@@ -51,8 +51,7 @@
   "ig/bersokrug/17924333040464224",
   "ig/kloperisos/18075781052782398",
   "ig/bersokrug/18157525588527080",
-  "ig/wedmydblya/18459925801120474",
-  "ig/kloperisos/17992017320882299"
+  "ig/wedmydblya/18459925801120474"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -106,8 +105,7 @@
   "f0bcac2c2ca6c0e4",
   "87a9626bc9913797",
   "e8aea9391f12a666",
-  "0f4d531e2624230f",
-  "37428dcccedc9d1f"
+  "0f4d531e2624230f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -2569,47 +2567,8 @@
     "19383b1b47464607"
    ],
    "a": "KV4Nb+qxRW40nKuR2mg0iWpOVbEZZcSaqs56slWZROmrWHVdlmbCEy3stISi/Ew7s2V1Vq3GW7M0s0XporWtnhQcqlRPY5WqTrukXlsxKVzUtla5q2tVtTVSqZJW5etq2q0pUSmOVG5jtaRrqpxVUyqmuzHF5KtXXa3kWlpDKTlWoqlaLM0psdk0XUvqNTGn3k6dtGpdqCFFijGUKvOwDFFjja1EuqlYSa6qSnaNxXGRxDkfXKrSmSlH1igr01UO1rgjb6pWDSPWpGvRlFwqLsmSFSNu0bE2HG6qEEvF9zDaXWUuO+OUQmg7xaTKmk4NYfMyFdlbobw65fWSHk2LIlXddFXxmoszVkxT4qmGdHmpzBWnK9rSGkxFs0ZJLSeVmHtiphZTvVJaao29r0ygt3ur0qa0VGPDrBVbykZKOTHEWtXpraXCmj1VBvMjjZvykDJc4pPFakw="
-  },
-  {
-   "post": "ig/kloperisos/17992017320882299",
-   "h": [
-    "7078743c1c8ccc4e",
-    "7172633c0f0b1a5a",
-    "99cc2eac8f821a1a",
-    "990c2c8c8f849c1c",
-    "998d9c9a993a9e9e",
-    "9d0d1c9a15bdbccc",
-    "9d0d1c1a959dfc8c",
-    "9d0d1c1a949dfccc",
-    "2b4b334b52585a52",
-    "25651b4b527a5252",
-    "b5351b4f52727272",
-    "5bb7364e52727252",
-    "5bb7364e52727252",
-    "495bd3f26a0e12d3",
-    "2d5153726b0e13db",
-    "6959d372620e13db",
-    "49b3f2c276333333",
-    "49b1e3d236333333",
-    "59d372c266333323",
-    "d2a2a6e6c6f713b7",
-    "1c3d34636383c3c2",
-    "1a1d2666d383c363",
-    "0205979b32c0c1c3",
-    "22192d644cd981e3",
-    "2239ccc6c6a3e347",
-    "200f92b23549d163",
-    "1a6e614919d1c161",
-    "411d656161c3c3e3"
-   ],
-   "a": "4pv3uUdSYVnYppKorLJTyS1MtlZgNJuJOZZYsSa4rG6TKWqSx3ESl8wIK1+sIlGJM36mVN3IX9MzqsGuFxZK2dVgbiaHV4WcWsl8Ii/D2b3nThVzeqho2Vpe5iGrLfX2vtEYK2Gkh8meU7NBzJQZ0VouNFnzCmnZzC7lRjMRLO2X9dGSZyrO6nexqMxNdWs1kEyPjaW6Wb1a9s4it8yxSk6xuqYXGQxNc6vH1HEKSpqv0tCsYlstpZJlVJqjNG11k8dMmqEVK8pLapYmJN1Ll5xKtZVKumOttcbcUuaZ"
   }
  ],
- "ready": {
-  "cid": "17956244622085116",
-  "post": "ig/kloperisos/17992017320882299",
-  "caption": "Когда объясняешь другу очевидное",
-  "at": 1797169477.951623
- },
+ "ready": null,
  "short": []
 }

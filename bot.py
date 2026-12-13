@@ -58,6 +58,18 @@ def seed_ig_cache(state):
         log.info("Взял у соседнего бота свежие списки роликов: %d источников", n)
 
 
+def other_short(state):
+    """Memes our other channels skipped as shorter than their minimum (only long-only channels keep such a list)."""
+    out = set()
+    for f in BASE.glob("state*.json"):
+        if f.resolve() != state.path.resolve():
+            try:
+                out |= set(json.loads(f.read_text(encoding="utf-8")).get("short", []))
+            except Exception:
+                pass
+    return out
+
+
 def taken_elsewhere(state):
     """Memes and fingerprints already used by our other channels — one meme never goes to two of our pages."""
     used, hashes, frames = set(), [], []
@@ -227,6 +239,8 @@ def make(cfg, state, want, cache_state=None):
     other_used, other_hashes, other_frames = taken_elsewhere(state)
     short = state.data.setdefault("short", [])  # shorter than THIS channel's min_seconds: still fine for the others
     done = set(state.data["used"]) | set(state.data["rejected"]) | set(short) | other_used
+    if cfg.min_seconds > 12:  # another long-only channel already found these too short — no need to download them again
+        done |= other_short(state)
     made, tries, loads = [], 0, 0
     for c in cands:
         if len(made) >= want or tries >= want * 12 or loads >= want * 40:

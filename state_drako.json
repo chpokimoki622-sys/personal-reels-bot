@@ -109,8 +109,7 @@
   "ig/krugooc/17868829518694694",
   "ig/playr.ok/18091309229316542",
   "ig/kloperisos/18125032946055041",
-  "ig/wedmydblya/17916410451657855",
-  "ig/spider_mem_fun/18235755370329205"
+  "ig/wedmydblya/17916410451657855"
  ],
  "hashes": [
   "181c181818183c30",
@@ -222,8 +221,7 @@
   "f8b809c8787e98e8",
   "1830282031395b4e",
   "68c4f9fffc7f7b3f",
-  "3b7fe7e3c7c48ca7",
-  "181b9b9b1b999cc9"
+  "3b7fe7e3c7c48ca7"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -947,12 +945,7 @@
  ],
  "runs": 132,
  "token_checked": "2026-12-13",
- "ready": {
-  "cid": "18004419989840354",
-  "post": "ig/spider_mem_fun/18235755370329205",
-  "caption": "POV: зашёл в туалет",
-  "at": 1797169656.6419535
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/cool_kryg/18608242795070420",
@@ -4924,50 +4917,6 @@
     "cf482f1938389880"
    ],
    "a": "paJStVtfqV2pQCkz1rxUptXNKd1qSrqAK6plXdRfi+gVUm3xwk+lvJ+ZVWXbuhtl5EJuroK5VbOOrmPZZ2XakpwqBLV7S6mVtKXnajlF3vqstcWMY1qxTlkhbJVWualkV0zgdmY5np+kx5AyJ8nOQikdRnWxJ7Cq2NRu5fXSSQmltDqp7UKX21LWIMBGTYxuc5ln9bErnJthtt5oXvSq21ZKVWKrvVQnjeHTlSYZudKKB8Y6ylpjxZnkpkx3EVu9pN/WFyn7VmDBtz1MFFpVulrho4WMmnVc5pqVJaStW1rgmA8nPFU="
-  },
-  {
-   "post": "ig/spider_mem_fun/18235755370329205",
-   "h": [
-    "3d3c7ce0c0c0b233",
-    "591919393c3c3c1e",
-    "1818181a3a383e1f",
-    "581818383a1a181e",
-    "434303a30747c707",
-    "46460e06ce8a23c3",
-    "860606ce0e67c331",
-    "654151810133c311",
-    "3020c18199f989b0",
-    "901010e040cce0c8",
-    "89c8887060444cc0",
-    "8088e8c04060644c",
-    "49c98888c94149e9",
-    "71b1f07c71602820",
-    "d1d0d0f8e0607821",
-    "98999950f080d0da",
-    "b8b1b0c0c0f0c0c1",
-    "dcd8d862b0bcb0b8",
-    "c18282f2c2416342",
-    "c3830f070b0b0bc9",
-    "b0f0c1c99989c9c1",
-    "3e767e4a3a3e2d27",
-    "0e07879693929696",
-    "868eb9bd9eacefee",
-    "8c14767b3cd8dedc",
-    "0e167b7d3c58dedc",
-    "7878787878b0bc99",
-    "3c1c1830301c1e0e",
-    "b838f9787c5c3c3c",
-    "1f3f373337373737",
-    "1733270647868606",
-    "1191f1f173121313",
-    "0b9b13992c333f6e",
-    "0fcc61679e3cf0e0",
-    "18183632747c3c9c",
-    "dede8ec7c3e7b1e2",
-    "f83911008081c1c0",
-    "acbcffeffcfef2f2"
-   ],
-   "a": "LSMrU9akdWOKumF9F4HrilwlI8wUddr6JSeLWGa039GGY9OWsY0cmS3yplQ2TltppJEWuyqGVTJIqblUNmnnFhGN7tJZSaakcucmsMhIsJvZTCvpUwGzX22smPWQO8OVbExVQpecbGOJfrmUtUry1lulOo3GdqaiSZVdWpLtpC5bmqPV3LVzZLpqbdWXslCN4WIuXZ2iUomJ2iK1VlNWp5kq1/CgmVwurlJloUM5qKYcaemSxm1sSzqp95RLa52sLyXesmNrnJVlYthSmJYyDWWtmMd2LepWR8ulrHRMyfosJZL6bE2SlaW1G4VoalY6LWVYDQvxpiXooqdaDR1WodtWJ7V5ErLiSFlWJjanpJS162NNyr2lolZzaYUXvM1SGRnaZnZYibd02YPsaVOkvJfN"
   }
  ],
  "short": []
