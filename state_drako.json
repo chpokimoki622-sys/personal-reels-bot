@@ -113,7 +113,8 @@
   "ig/lampkrug/18121456058326831",
   "ig/lampkrug/18133978354836912",
   "ig/kinodavalko/18125090005927725",
-  "ig/smeshnyavki.01/17979036903140734"
+  "ig/smeshnyavki.01/17979036903140734",
+  "ig/kinodavalko/18416520391083725"
  ],
  "hashes": [
   "181c181818183c30",
@@ -229,7 +230,8 @@
   "c88c3266ccb8a2e0",
   "0c28b8f8e8b8bce0",
   "d09139b8999a9838",
-  "6c66c6d66a6e4e46"
+  "6c66c6d66a6e4e46",
+  "d28a0202020080e8"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -971,15 +973,21 @@
    "media_id": "18421046425086612",
    "link": "https://www.instagram.com/reel/Dg5WAoDSoBR/",
    "time": "2026-12-13 17:41"
+  },
+  {
+   "post": "ig/smeshnyavki.01/17979036903140734",
+   "media_id": "18113045582217647",
+   "link": "https://www.instagram.com/reel/Dg5c8zns1gO/",
+   "time": "2026-12-13 18:41"
   }
  ],
- "runs": 135,
+ "runs": 136,
  "token_checked": "2026-12-13",
  "ready": {
-  "cid": "18004478399840354",
-  "post": "ig/smeshnyavki.01/17979036903140734",
-  "caption": "POV: включил Шрека с семьей",
-  "at": 1797184159.6827693
+  "cid": "18004488701840354",
+  "post": "ig/kinodavalko/18416520391083725",
+  "caption": "Когда лёг спать на кровать в деревне",
+  "at": 1797187637.525885
  },
  "frames": [
   {
@@ -5168,6 +5176,55 @@
     "f89c1f3fbc9cccfc"
    ],
    "a": "NLebbWnaFLGbdgqNVhrkpdtcVGa7mKxJUk+Z8KUlTZyxsUhmDFe6KFefSOOF31SX4iX2YKVkS5NcLiqJ1WazsM9aVlEprs2hthwzFRnuwQtJq4lTcsXmtbZJ7LjT0lqmaVEyralpHp/IWllWmlGvllLKVuq7vSRW1bRhLbYl2FqWdU+zWUuYorQrpdwam0dSTKazrElLtitYm53VRo2pO3aogXZkLbkxSlGVeWmqk2umVC5r1ZaLzDJNtTkaZSO7lVLYgiPFtSjGHEpzPUm5jXS2xj1ZW7ZGTrHp9JIr5thFSGqnvDO5pEniVvgJoexMx9A3cmCs08k6U/dSySXKSYxIcrZli7OlGtvmWHmSO7dSZehIkVO9tjIkYVNa+7HU2RaKKVJyLeklwuwtQlYyS7UozDEe1tNSIamUrY1lSCmkbaXUGrJzpRDSaYlKK5UtpFQ5VqXU1dRKK7PqpdTKVc2KMizVoiFbGJXKKmvLNktczPqysahaDSvd2qKl1VUeLqGsWlNmS7ukRIzES0u9ebe1x/ZyY2gv0pKRZGWtzVkyVsYiKqkcU8c2mumlFh2Z5mRLdjPFuE2Mu6NeXOutLWur9NbzVpWstpZhVJjTza0="
+  },
+  {
+   "post": "ig/kinodavalko/18416520391083725",
+   "h": [
+    "493831b38c3627a6",
+    "3206060484404020",
+    "0d13150d01010101",
+    "e1aa63e10f2c606c",
+    "14c149591c192466",
+    "9c20c1491f185964",
+    "3265c85016470653",
+    "1284e812132626a9",
+    "a3c4f0090b23838c",
+    "b2e4280b2383840c",
+    "d8623c0419414306",
+    "c9e0788485914146",
+    "ecb98a06484a2a22",
+    "61388644404a2326",
+    "84e0091b23ab8448",
+    "44c8281b632d2c8d",
+    "c2540c0413128286",
+    "6284e81963242ca5",
+    "7384a88929262495",
+    "90a0268713535434",
+    "08d03026c7564931",
+    "c690e0248f0c8e32",
+    "10a0604d0cad3662",
+    "d8184243db18536c",
+    "6085072433b6c8c8",
+    "614004233659dba0",
+    "29508693936c4d10",
+    "5384042326d99b61",
+    "2842829117585b60",
+    "04a0414c8f2c0d72",
+    "24c1495918592444",
+    "6380052670c6ecb0",
+    "b0294283ba313749",
+    "6482d02026875344",
+    "7284e019132625a5",
+    "3362cca8192324a5",
+    "c8108024a79b5456",
+    "989021404d12a28c",
+    "888020249392cc34",
+    "0280202c86961839",
+    "8880202d8cadb622",
+    "c14b18116c440430",
+    "000f6ce4cc3c2424"
+   ],
+   "a": "JPE0TSgq19WolUYWSks7WcvalWRnKme1NWWVGc6amma1rktSY5ppSWM1t1W1qtiqWsNJWSbjZtGUFTkZlqpnVCBFWlBESrXBVTqGNlO8Qk6EqrRVKCqWZcniZp1SH0pam45r6GUzI7WypJRa2aJKzyT5LPNNKbaytVxYne+ZY2Y058LatSxZzGNbxqqcdjLdXaXHOmzaY0WzLbultx6aWtiyScW0RCM9zKnW0lZuOVW8ipHqsnPZNUqFTFFImdKkkaanmmpRJWWVmtq62qRKY8hRpG2mmLVypomTbkZ6z3qypXZVq0kNCVGSjLgyI0TEG1msNWny1jNZktJMEU6nJU+lbWmzuZaalJrJQkq1TDluqaVSp0TW6HOUlHMjiU51LKV7xNqekxqTiKlVVaOSgsuspV6xW8yzWvOHzjcpSd1LdtIKNdeXVsothLFprChOWpdOVRWN7DKl1BJJ254="
   }
  ],
  "short": [
@@ -5188,6 +5245,13 @@
   "ig/kinodavalko/18013673879994542",
   "ig/kinodavalko/18139736080639621",
   "ig/smeshnyavki.01/18205757503326648",
-  "ig/smeshnyavki.01/18136262542738695"
+  "ig/smeshnyavki.01/18136262542738695",
+  "ig/smeshnyavki.01/17918825853466925",
+  "ig/vikunyamil/18122432969055705",
+  "ig/smeshnyavki.01/18356662330252054",
+  "ig/smeshnyavki.01/18118742026820811",
+  "ig/vikunyamil/18136045226500529",
+  "ig/cool_kryg/17912667642564918",
+  "ig/vikunyamil/18661728511059135"
  ]
 }

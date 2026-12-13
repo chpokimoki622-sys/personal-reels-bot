@@ -13,7 +13,8 @@
   "ig/spider_mem_fun/18023860109980343",
   "ig/spider_mem_fun/18117176174134069",
   "ig/kinodavalko/18117717818601090",
-  "ig/kinodavalko/17978810046151720"
+  "ig/kinodavalko/17978810046151720",
+  "ig/kinodavalko/18139132924722064"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -29,7 +30,8 @@
   "d131f0d28a999be0",
   "65e4ece2f3b10107",
   "c46449ccccdc59c9",
-  "f4b232222222a30b"
+  "f4b232222222a30b",
+  "cc9e9edfc3333307"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -46,7 +48,8 @@
   "ig/lampkrug/18141902512723464",
   "ig/lampkrug/18048933917839303",
   "ig/lampkrug/18104655542645770",
-  "ig/kinodavalko/18113800688167752"
+  "ig/kinodavalko/18113800688167752",
+  "ig/kinodavalko/18024571406723110"
  ],
  "posted": [
   {
@@ -126,9 +129,15 @@
    "media_id": "17957826510295315",
    "link": "https://www.instagram.com/reel/Dg5WIdYTbSD/",
    "time": "2026-12-13 17:41"
+  },
+  {
+   "post": "ig/kinodavalko/17978810046151720",
+   "media_id": "18158890837559046",
+   "link": "https://www.instagram.com/reel/Dg5dEovSJSR/",
+   "time": "2026-12-13 18:41"
   }
  ],
- "runs": 14,
+ "runs": 15,
  "token_checked": "2026-12-13",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -174,7 +183,13 @@
   "ig/kinodavalko/18132315880694566",
   "ig/kinodavalko/18122293388078297",
   "ig/kinodavalko/18101282825454688",
-  "ig/kinodavalko/18123350356976042"
+  "ig/kinodavalko/18123350356976042",
+  "ig/kinodavalko/18290529085290840",
+  "ig/kinodavalko/17903128233673154",
+  "ig/kinodavalko/18120097102996909",
+  "ig/kinodavalko/17898854055681312",
+  "ig/kinodavalko/18133838651493832",
+  "ig/kinodavalko/18124148702289827"
  ],
  "frames": [
   {
@@ -907,12 +922,65 @@
     "9cace8dc3c49878d"
    ],
    "a": "LcvTZqxFLZtbuaeGUlKlpbpupVGTrC2MAlLVrGvNpBYCt9lqJYSaWGeVDTrkrJNPqdMW58YodVSLkrVuChv1aVVFqrKaT88SfjoSsIWWW6XsbbM4Tsu6xuVi0VVKsjUrBNP5TB4Jo8QMv+vIeka1sQn3dKr5TFdRceYur+3EllR5KijbTlHxLIiSUq0nPvHhqrZsbhdT7i2ltZrWM21OS9LOVlRly5rqLbXYbM5GVmG0ibVXSAHLQd6wKblVJ6aNxEKTez3XbilSQo2qMblMJZpC2sKqKyWRUqWoKpGpLdUzaTRF1p5KKs1VsL3KQrmrNzXYKmxVzigxtd1aaKxG2TqqDTXmarXVeqo1tcVKJjIdsZoMKC1j6lJFObqVJW3Vsyc7q6rc1kjPaim1I13aZtSaKWWypwiWtCPHShinls86N+Sxuxbk6Ro28emuSArjFXfrusWgFQratQVw5etfFcukFN/kUiLhMaVK2uYpz0qLtSe1eE/EitxqIzU6VT3zwmgUNg=="
+  },
+  {
+   "post": "ig/kinodavalko/18139132924722064",
+   "h": [
+    "b434bd959a3323a6",
+    "3e3e9f9f9b1b733b",
+    "3e7e3e9f931b6333",
+    "367e3e9f931b636b",
+    "367e3e3d931b6363",
+    "367e3e9d93136363",
+    "367e3e9d93136363",
+    "367e3f9f93136363",
+    "3e7e3e9f931b736b",
+    "76f6763d333b6beb",
+    "eef6f77d333343f3",
+    "eef6f57d6353d3d3",
+    "eef6f57d233353d3",
+    "6ef6f73d331363eb",
+    "8e9e9fcdc9e5c519",
+    "c74f6fe5e4641c0d",
+    "4d099968cc86a294",
+    "490919d8d8862624",
+    "7337377332325e4c",
+    "672767e260141c05",
+    "6f67e7641c9cc589",
+    "276763241c5c4c01",
+    "6767e3241c1c4589",
+    "6f67e30c9c88c199",
+    "2767630e9ac8c999",
+    "2767e30c9ac84189",
+    "2f67e7249e884589",
+    "276763a01e5c44cd",
+    "276763a0145c4c45",
+    "2767e764241c4c41",
+    "4fcfc7640d999981",
+    "591b31d89a262608",
+    "0999d9c80527b2c0",
+    "3333d1920e46a0c4",
+    "cfe7e71d1d195199",
+    "4b19b9d88ea62088",
+    "6f67e3641cd8c999",
+    "be9f8f9b3b733b33",
+    "3e1f93932b631363",
+    "9e9fcbcb8b7b3303",
+    "9ebe9f8b838b7333",
+    "3e3e1f9b93137373",
+    "9ebe9f8b839b7333",
+    "9e9e9fc9c9893333",
+    "cf4fc7e4641c9951",
+    "f6f7773c0b6b6bf3",
+    "d8f8b9e3acafa7ae"
+   ],
+   "a": "VtmloPQJUsemNVn4VR6a03p4VZGljD5j88hnMZwBbYzSWLCmAg8lN1Op2qpiF7XIObPKuGZPLFcNzVcz1mCktdrN8YbldNi+BYuyBW6qaWS+GFTf6bZSZb1jdAvZ84JcLW4U2dIsRGcrUo9L/7XL8iYmidlTP9qjHVDpAVJ7pIJRPhvNrMGZPlNhSLmsLixVWbu27lOeKW/U0Spo6aHFnSpm3UE65vS54V4VI7rc+Elms1ImlVkq6mNczHgwp61S0AxrlNaJZPIbMStJCrd0U8q4Na1swJkyrVOkTtMBNu1bqFtTpcxe4K4QSVdq46gc1wpZZ6bnVVDDHDqmVYkrV9Q4ttpqIarM1WaLox1Q5a0ld9qkNZhKSpp2mqNtOPIiEdVS/NRCaouFImZVsTJYjm01UjstrYxp1UaVT6qcWqPryx4Wzm0t8PC4ARbvbT3IkpHCFn3jushmRSVunLN26GM1gF4XL26iq2IVTZHajGlOlTXS"
   }
  ],
  "ready": {
-  "cid": "17897239227512471",
-  "post": "ig/kinodavalko/17978810046151720",
-  "caption": "Когда танцуешь с мамой под трек",
-  "at": 1797184224.3310556
+  "cid": "17897252592512471",
+  "post": "ig/kinodavalko/18139132924722064",
+  "caption": "POV: организм требует кефир",
+  "at": 1797187759.230252
  }
 }

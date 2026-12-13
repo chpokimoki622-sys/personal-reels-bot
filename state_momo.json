@@ -186,7 +186,8 @@
   "ig/wedmydblya/18113447648191412",
   "ig/bersokrug/17917922529561823",
   "ig/kinodavalko/18233551936334724",
-  "ig/kinodavalko/17945941071092545"
+  "ig/kinodavalko/17945941071092545",
+  "ig/kinodavalko/17941705464394356"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -376,7 +377,8 @@
   "2b5db82f767f3f1f",
   "e0f2da5cb5acaa68",
   "c4a271f8e5c6cadd",
-  "8a8c848448e22272"
+  "8a8c848448e22272",
+  "4f4627b1cd454515"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1545,15 +1547,21 @@
    "media_id": "18105637241485568",
    "link": "https://www.instagram.com/reel/Dg5VmF_yIhD/",
    "time": "2026-12-13 17:40"
+  },
+  {
+   "post": "ig/kinodavalko/17945941071092545",
+   "media_id": "18153304840530563",
+   "link": "https://www.instagram.com/reel/Dg5cg-evmwT/",
+   "time": "2026-12-13 18:40"
   }
  ],
  "token_checked": "2026-12-13",
- "runs": 162,
+ "runs": 163,
  "ready": {
-  "cid": "17958171078055818",
-  "post": "ig/kinodavalko/17945941071092545",
-  "caption": "POV: певец из TikTok",
-  "at": 1797183931.5529816
+  "cid": "17958181026055818",
+  "post": "ig/kinodavalko/17941705464394356",
+  "caption": "Когда не хочешь никуда ехать",
+  "at": 1797187489.5208151
  },
  "frames": [
   {
@@ -6816,6 +6824,60 @@
     "ad26a6e686a6a6a6"
    ],
    "a": "VYGmBlnIvXFJmgoefaWqSiTSpWuVlFKp+nGcyKU2UE9WVWibvyWbkUrH7TR3c6o6TL1peiqKWhVlWqVSteQsi5K0lnRJiYIaK+OVieTWGrHZGC1n1PmysalaLi9Tp6SiU1XMKkpa2BrVUaOlLLlaqWl0hBKUrGNyve2tVq0qURXJWir7WpVbpaVKt2JGU4u2tUkorUk11joWh1Ij1eVZuK1TaShaJWO1pVaVlLooWVu1Nk4qEu0s1oW8XNXqFIVSlLJrSXGcJqzc5rV6yqkSTqSWUlEp16uFXHXLqjdbltTGwTlzsTxsWaVGW6WsmTJSSi2lxlrpxSqWUmGlI9eYqpaiXkm5QS6kRRlbrazzpCxmnNLDUxuxdJraTSmtolc2YumNFe32WtpYLqUpW5xXSa2DtuUTWWm0UkutEKrKqdbVHE6jVWWqc7lUVN+rutStnNsmVNMWWOmq47UUQ5lmd6lmWLlsS7eVi+RsX6UKUqTJ8tOsmtUkaVvdbQq3Ijzd0zpKopGtSX4u/b1ZLWfmZlmlpJquXCS9WzNy7IYmbRTTxRRqbGKqlRLPk70="
+  },
+  {
+   "post": "ig/kinodavalko/17941705464394356",
+   "h": [
+    "b0b3e53c37868408",
+    "a3e366f4ccd49686",
+    "a36264a48c948686",
+    "d3527246c6c6d696",
+    "5151e37332271b2b",
+    "21e1f3b3b2a71b22",
+    "a1d3f3b2868b9b23",
+    "a1e3f3b2ae332a53",
+    "a3e3b3b2a79b222b",
+    "21e3b3b2a69b2a1b",
+    "43e3f2b6ae132a13",
+    "53e3f2b6a6132a13",
+    "adc1e3634b210915",
+    "d1e161334b177753",
+    "43e3f2a6ab9b2a2b",
+    "43e3f3b2a61b2e3b",
+    "33e3a2869b8b2aa7",
+    "33f3b2868393aba7",
+    "03e3b2aea28b9aa3",
+    "21f2b3828a9b2a8b",
+    "71e2e3b2ae223a2e",
+    "21e2e332ae363231",
+    "41c1e3655c2c4656",
+    "6163e2e372261a4a",
+    "381a189c968992a2",
+    "7438384cccc299d9",
+    "4e665a1958113232",
+    "323878fc2d828c84",
+    "707878f84f30394b",
+    "f0707871cf70334b",
+    "e06c70f0f1ce3039",
+    "9890e46cf87899c7",
+    "8c9cdc727c7878c9",
+    "62e2c4dcbcbcb853",
+    "d9f1f3f68edcdd95",
+    "f2dcececfddede94",
+    "b2ecece6fdde8e96",
+    "ece6e6bc9edebeb6",
+    "e6e2f4b99edcbe92",
+    "636030b0f080b062",
+    "03a2c2c3cbcbf0c0",
+    "b3e3e1e3f0f8e6f0",
+    "a2e3e3e3f0f8e6f0",
+    "44c6c6d2c4f0cee0",
+    "737b9caeaed6d2cc",
+    "72735c5e1e9e928c",
+    "f8b091b0eaf0f85d",
+    "f0e3e59cb7a6ac08"
+   ],
+   "a": "ssRhpA+pUXaeW6SknlsYiXtS5nSl9dCROkqsMpbJWwWszWsSU2ZYq4ZfbUOylXMsTaTaUhlbpqZMuyPHDW3jUhXJhlRmJphVI6UlvBtiWatdSaa6pttS1C1GZ/O1p7Rt6Xq2klrNVo1x0tssJtLxJGrLrCmVVVsLQ7bmlj01llJYj7C8Y6QNU85bHaTgi5m0N/rrWmwTW6VamZRYrnoVp6tWLpXGqba01FlY0qWUt5lZ52GkR3rVaLpXnJcik8etf/bayqy18wZjpWSknFuOWVCqM7ttNabyXV3xisVLTmSlFklZs6xUt0OarWHO6jCVw2hNaB0X9iZCl/NWXvikYlkdM83rsCVPWpyWpTCk463NSXFahDIZt7gHdDnjpB1b42aeW28atrXSaVHLsSWZ0mw5RxW4+nCkx03em7EtEdLkrM/lMlYbm5lKheh2NIypGYlrko5UYSgz1uSkPTafm0ZXzrxrQzmpK8ryNK1VltZmerHlzsqd9TJpjIXGcnOLmZ7sck9FtGLCqlkV1kqttUnKtTQayZIlaTqmGFrTtTXObWeaPGQ5jUk6"
   }
  ],
  "short": [
@@ -6832,6 +6894,10 @@
   "ig/wedmydblya/17952316389070944",
   "ig/wedmydblya/18017526872764361",
   "ig/spider_mem_fun/18148886068591844",
-  "ig/spider_mem_fun/18122080630815186"
+  "ig/spider_mem_fun/18122080630815186",
+  "ig/bersokrug/17896268490653313",
+  "ig/bersokrug/17870374074680037",
+  "ig/bersokrug/18011281121991172",
+  "ig/smeshnyavki.01/18062764502582069"
  ]
 }

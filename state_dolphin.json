@@ -169,7 +169,8 @@
   "ig/spider_mem_fun/18394710265225427",
   "ig/spider_mem_fun/18101642177678485",
   "ig/kinodavalko/18345822973286386",
-  "ig/kinodavalko/17912760852657482"
+  "ig/kinodavalko/17912760852657482",
+  "ig/vikunyamil/18136480363738626"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -341,7 +342,8 @@
   "c6e70fcf8f8f8edc",
   "1c6667edc888e9f1",
   "e4a5e5e199991938",
-  "be86868bd9c7471f"
+  "be86868bd9c7471f",
+  "eaeac8d8d0868ef0"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -468,7 +470,10 @@
   "ig/lampkrug/17960730033305502",
   "ig/lampkrug/18113951825351294",
   "ig/lampkrug/18081376682764799",
-  "ig/lampkrug/18474898807139842"
+  "ig/lampkrug/18474898807139842",
+  "ig/kinodavalko/18095017115208584",
+  "ig/kinodavalko/18129033559894451",
+  "ig/cool_kryg/18488420440113564"
  ],
  "posted": [
   {
@@ -1406,19 +1411,25 @@
    "media_id": "18118868723593951",
    "link": "https://www.instagram.com/reel/Dg5V0qaTk5V/",
    "time": "2026-12-13 17:41"
+  },
+  {
+   "post": "ig/kinodavalko/17912760852657482",
+   "media_id": "17870591250679171",
+   "link": "https://www.instagram.com/reel/Dg5ctC4hsFU/",
+   "time": "2026-12-13 18:41"
   }
  ],
- "runs": 161,
+ "runs": 162,
  "token_checked": "2026-12-13",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117255487946617",
-  "post": "ig/kinodavalko/17912760852657482",
-  "caption": "Когда зависаешь за компом ночью",
-  "at": 1797184030.8141503
+  "cid": "18117268081946617",
+  "post": "ig/vikunyamil/18136480363738626",
+  "caption": "POV: будильник в 6 утра",
+  "at": 1797187576.0201724
  },
  "frames": [
   {
@@ -6678,6 +6689,52 @@
     "f0a3e59c37a7a42a"
    ],
    "a": "DXPOlHNLGTXomzFd3CJm4byGg8nvdJMybYwcyc438zph6GPun8s4MdCyxhSvKDuLhJfY6pildyJZn9Fmr8mYHbV+aFq24dMSWlUradWwlcpGdWs1PAaoWVfkMRhqLrBSz6sptbTwGhsQUu+lx4mt9RrVYGonrpwR81Zi69rKSH15tbWbYxmUxZi5c4pzpxBS5vSP6bG3zmQrW1mctDImuaxk8WRgCZa2v1JjncYKOMOb+sxGI7VnbchTWxu2lnDSxa0vPepilRWMjGEkW9tX4+BUDauIZXOiRJCabGfRFE4jvS2VXGvWVsN44Fi8l0drjNQ4+2Yim9EjadWejBRqKzlpc7ZO40tG0Za0UBiVYyrPa3IU3oojnbF1sNTNOX5eOa2MVswpdkMhtkkx1mJPejGVNMdhHM9YZzK4xRuHGLmxRKKyRFpM9Wik2wmGl7kpQoAeb3lKhJVxysOgDKfpSKK2jfkOTTCrpbTOOc6cc2NiK3MTG8WkJ6JIbZdyq81M"
+  },
+  {
+   "post": "ig/vikunyamil/18136480363738626",
+   "h": [
+    "d898d093030e31c1",
+    "99981838b023071b",
+    "c94d5c1cbcbe1c1c",
+    "44444c8c9c9c9cc8",
+    "f3cf9e1e6ecf8f1c",
+    "3fbcd833305c9efc",
+    "fecf70b4767d8c0c",
+    "7878fabc389f3fbf",
+    "62b0797934363231",
+    "2303a3849926c810",
+    "e164830101800c00",
+    "042010104498f870",
+    "12020c1d1c0e9eff",
+    "89e1030f19393c1c",
+    "834b41f03038fcbf",
+    "0383838387c1d189",
+    "38380a2e0f1ccc0c",
+    "635138181a1f1d1c",
+    "d81c020607070707",
+    "ffc089450d230501",
+    "181807ffe5868301",
+    "7370303133360fff",
+    "0d090f0f0e0ec6ff",
+    "b119191987875fff",
+    "898846474747833b",
+    "62686926303c1c9b",
+    "f272309e3773b193",
+    "1f03030300030303",
+    "3e7c3d2506040107",
+    "8080808080c0c0c0",
+    "30886432e6fecfd3",
+    "fcfffffef9e78786",
+    "189000208060707c",
+    "8f65fcf8e6c64301",
+    "2322fc7e7e002440",
+    "060e340d0fc7cb56",
+    "ff1818041408643e",
+    "f81f206ffa728100",
+    "feff00069b6f0500",
+    "0e31206068622020"
+   ],
+   "a": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiSgmllUk67Q1rUpV9SoZWc6mHorrXAVbpXRaWSUT1qwlXutp0lRerpvCLlpUJaNWJNuo1SqKVnJRpZS6aUqSWlU1qe2KtnWKGFVmqppahaR1dSrS861eW6py5WzclqqpZs2YUjWYSqq2o9FkYoVN2ppTTeItKxqLo+TTUucNrLrSrS0Sn9JIp2NZlKY6U2ZWXaqNXXVUKr3UUkq0N1OcKjk1eJtXi6nmxprblLRta04Ms2kMkoPdubKXTGWFjVjRqmQlqk9Z0qK1VmpKGtMtLZZaqq3dlW2KMDOVyEpWiuc1FWoundUlK9LUtJZEEmvJXVq2ZHOLrVm4PclJNalSkqwoXdSq9FVLulRFKltTu9WLKsytJHdTl6rRVamqtFXsIqVcWmllpBmP0pZWsqI="
   }
  ],
  "short": [
@@ -6686,6 +6743,20 @@
   "ig/lampkrug/17892941754479558",
   "ig/lampkrug/18101033006672424",
   "ig/lampkrug/18025156079959237",
-  "ig/lampkrug/18125518190070369"
+  "ig/lampkrug/18125518190070369",
+  "ig/kinodavalko/18131050624852726",
+  "ig/kinodavalko/17918331705494091",
+  "ig/smeshnyavki.01/18061582100556555",
+  "ig/kinodavalko/17937001803147554",
+  "ig/kinodavalko/17940995472128496",
+  "ig/kinodavalko/17981559587915541",
+  "ig/kinodavalko/18091977407278584",
+  "ig/kinodavalko/17919119079537860",
+  "ig/kinodavalko/17956930686036296",
+  "ig/kinodavalko/18160853473503640",
+  "ig/kinodavalko/18076205513732943",
+  "ig/vikunyamil/17981732946136556",
+  "ig/vikunyamil/18056532938810301",
+  "ig/vikunyamil/18060299906569074"
  ]
 }
