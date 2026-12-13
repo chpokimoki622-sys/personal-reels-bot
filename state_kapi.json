@@ -47,7 +47,9 @@
   "ig/krugooc/18097826834688323",
   "ig/playr.ok/18356921683267969",
   "ig/playr.ok/18110526407575471",
-  "ig/bersokrug/18109697156160714"
+  "ig/bersokrug/18109697156160714",
+  "ig/bersokrug/17924333040464224",
+  "ig/kloperisos/18075781052782398"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -97,7 +99,9 @@
   "aca64645191b9ab0",
   "77b7bc6070a280f8",
   "e1c8888cd486d4f0",
-  "7ce3e1da7e76b6e8"
+  "7ce3e1da7e76b6e8",
+  "f0bcac2c2ca6c0e4",
+  "87a9626bc9913797"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -157,7 +161,10 @@
   "ig/playr.ok/18651366847055505",
   "ig/playr.ok/18112856354206792",
   "ig/playr.ok/18119654816167716",
-  "ig/playr.ok/18076365914759979"
+  "ig/playr.ok/18076365914759979",
+  "ig/funasta02/18104098838413499",
+  "ig/cool_kryg/18190476799419168",
+  "ig/cool_kryg/18149901304585804"
  ],
  "posted": [
   {
@@ -423,9 +430,15 @@
    "media_id": "18109824259998470",
    "link": "https://www.instagram.com/reel/Dg2whxIB57I/",
    "time": "2026-12-12 17:40"
+  },
+  {
+   "post": "ig/bersokrug/17924333040464224",
+   "media_id": "18045180551852128",
+   "link": "https://www.instagram.com/reel/Dg4Zi3Jijd_/",
+   "time": "2026-12-13 08:09"
   }
  ],
- "runs": 45,
+ "runs": 46,
  "token_checked": "2026-12-13",
  "frames": [
   {
@@ -2336,8 +2349,113 @@
     "7c7666e3f1f2dccb"
    ],
    "a": "mTEqqitpczbQ1JWpjJyaS0Xx0fCvrlKJ2kYl0ccqOtbDRMcpsBQVJ1byLNmnjbdSSFlIpbcmWo6r8ClOLZULa1aU7ZiJa7eUyRZAH1vaW8qWX+2xs7TUtGyztgabaZLWTb0maWu11EseTqQZVvKaT0mdtqpbU8SxLoy0QVR7nWpptbbOhOtJN6Y4tsRbh22/5nCLzDtjtBFJSx6dVrKsUtlBhbmmmVtmbWZJlrVwpXVJDzawWw00cLcLSf9yipM51eyrqVbGVlOVlxvUbDlLjaR2tpbhSYa7H2WkxWRbWTDpypadCye1QhuLplRsu2Twk0UiPk2NLM7WGDGvGkNI1fS+w9wtYfZyWkqtvLIxS0ykx1Le"
+  },
+  {
+   "post": "ig/bersokrug/17924333040464224",
+   "h": [
+    "733736362603b141",
+    "7b7e4e4e4ecfc571",
+    "717e464ececbc571",
+    "715e4e4e4ecbc5a1",
+    "715e4e4e4ecbc5a1",
+    "755e4e4ececbc520",
+    "7d5e4e4ececbcd61",
+    "7d5e4e4e4ecbcd69",
+    "fddedccc8e8bc969",
+    "fddedc8c8e8bc949",
+    "fdde9c8c8e8bca49",
+    "fd9c9c8c9e8b8ad9",
+    "bd9c9c9c9e8a8ad8",
+    "9d9c9c9c9c8a8a91",
+    "9d9c9c9c9c9a9ab1",
+    "bdbc9c1c1c1a9a30",
+    "bdbe3c1c1c1a9a71",
+    "3d3e1c1c1c121af0",
+    "3f3e1c1c1c1693f2",
+    "3f3c1c3c3c1613e2",
+    "7f7c3c3c3c161362",
+    "7f7c3c3c3c367363",
+    "7f7c3c3c3c3633b3",
+    "7b7c383c3c3613db",
+    "7b3c383834362be7",
+    "7f3c383834362743",
+    "7f3c383834361353",
+    "7f7c383c34361351",
+    "d13c0f0b83cb5ddc",
+    "d33c0f0b83ca45c4",
+    "913c0f0b83cb4d4d",
+    "933c0f0b83cb574b",
+    "e73c0f0b83cb5646",
+    "933c0f0b83ca4656",
+    "973c0f0b83ca4556",
+    "953c0f0b83ca4555",
+    "933c0f0b83ca4d4d",
+    "933c0f0b83ca4d4f",
+    "b32f0f0382ccc7c7",
+    "933c0f0b83c66567"
+   ],
+   "a": "6FjW6tanK5GlSmO31pitbqq1M1VS6qldFOYoOTdVZexZp7PUJ/VtjbWqWlJuScLWkSpOWZuVtWZ2uu3VraRSK6xraTVRlXJb2iTWUqmlWRszq5dWtFJMVRqp76SRWt3VJaZIKVotsdIsZfa4Wlu1hGJpDZvJpixhm2xQzqNyLNRMracmoY/a2l5YshpP5UlJkjWlphIzyqotTZHSsxo5qUvNlNQuy+UqpJxWlVIsrdsrjtR8M1Ok6tEB7jSalFZoKa2mltZaa61IcVmntapJa2xtzlo0JWKMyZ4lS7ZhnpaM0tMxUkiJW2msElrUreWmkqwqNSpSlVozVhFShJySLe6VliYpq7Yt2lZpq0urSXulEpK0SklVW3BaaAW1LElboqy0NoWtKyVRUqrtrY7TWYXMeDWm2pSceTZzlw=="
+  },
+  {
+   "post": "ig/kloperisos/18075781052782398",
+   "h": [
+    "74e5b1c9889c90b6",
+    "6ce9e2c988181076",
+    "6cc9e2c998103036",
+    "c8c9cac99898b066",
+    "ecc9c2c9d898b0a6",
+    "32796260e4d8d056",
+    "32796260e4d85056",
+    "32716265e8d8d176",
+    "7671e6e5c99990e6",
+    "64e1c3c99999a0a6",
+    "e8e9cbc999b9a8e6",
+    "c8c9cbd9b9b9a8ee",
+    "c8c9cad9b9b9a8ee",
+    "d8d9da99b9b9a8ee",
+    "d8d99a993939a8ee",
+    "d8d99399b9c940ca",
+    "d09993913929e8e2",
+    "909192b13929e86c",
+    "b1b192b13929a86c",
+    "2031b2b139a9a86c",
+    "2031b3b0a0892965",
+    "b011c0843c3c26e6",
+    "d899c0943caaa2e2",
+    "c8d9c88c34bca2e2",
+    "c9d9ca3130aca6e6",
+    "c9c9ca3130aca6e7",
+    "337170e28d0d19b1",
+    "1d1c193870cf8e98",
+    "191c3171c18d2e18",
+    "193933f1892c3c38",
+    "3b3973e3810c3c32",
+    "337973f189195430",
+    "327362e1811954b4",
+    "76f1e785095978b4",
+    "64e1c38919b9a864",
+    "ec898a0999a9a864",
+    "68e9cac9b9b9a864",
+    "49e9cac9c9292864",
+    "49e9cac999a98004",
+    "d9e9ca9999a9808c",
+    "d9c9da999939e8e4",
+    "d9c9da999939e8e4",
+    "d8c9dad93939e8e4",
+    "d8d9d2d9b939e8e4",
+    "707173f1b93968e6",
+    "607173f1b9b9a862",
+    "60b1b3f1f9b9e8c6",
+    "f0b1b1c1a19c98d0"
+   ],
+   "a": "W62kpNyVG+prU4gPpcRag0PjaZ6Zca5iV42xVRzOQyrn7FqVmEpMNdhbuSgs8qqmdy2FXqRWUjlT862PkyrZVGyyFqNTTCnJXZM0jDbtUrTUVhWudmmqVAqcY6mMolaTtBloQs3Ns7Znid5UmkJksRv9mErGpma6zV24pJ7ZNebLOaQCyPPOnLRLKmalXVuyBH+TXrmobDrTcavqdrVUTrE1rJWrTmSjmVl27cozNY3aWnQyaF2WYqWVc5pTyW5KnPRVumMrqfUxJZaNrGlZlmtU/C2ZCaZqAmX1jIqGUdkn6io23CeJY2idqUpQW1i15HKzi6NqXjVsYqVsiZlSpHumJMfm2l3qqilNVdmiZC2a0tWIxiYqR3Sd6YxpYx6bZjW3S0UlmuLMeqNeJdVrZZli3iJmqdUV6Zg8Wzmr1uVt0FEz1gq0HaniJLVSWskdlQ5uQK2LUuUbm6lS1ixUqalSEi1lm4IKVTVM06loMpLJTTaTaakmaMgW"
   }
  ],
- "ready": null,
+ "ready": {
+  "cid": "17956175889085116",
+  "post": "ig/kloperisos/18075781052782398",
+  "caption": "POV: учишь сольный стих на литературу",
+  "at": 1797149398.9238439
+ },
  "short": []
 }
