@@ -181,7 +181,8 @@
   "ig/playr.ok/18084733385589935",
   "ig/bersokrug/18019879361966453",
   "ig/wedmydblya/18135660241748511",
-  "ig/lampkrug/18028503470947472"
+  "ig/lampkrug/18028503470947472",
+  "ig/wedmydblya/18032551817926571"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -366,7 +367,8 @@
   "8386203133e382e2",
   "f8e6e6d76507c6e4",
   "3f6f9f939074138f",
-  "f096b8d232a2c0c9"
+  "f096b8d232a2c0c9",
+  "3b5dbd4b6dcd610b"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -476,7 +478,8 @@
   "ig/kloperisos/18189892273423262",
   "ig/cool_kryg/18131360926894952",
   "ig/bersokrug/17959987782292407",
-  "ig/lampkrug/18120580226015994"
+  "ig/lampkrug/18120580226015994",
+  "ig/cool_kryg/18138410299815829"
  ],
  "posted": [
   {
@@ -1491,15 +1494,21 @@
    "media_id": "18136006987750259",
    "link": "https://www.instagram.com/reel/Dg4XxHGgVK4/",
    "time": "2026-12-13 09:40"
+  },
+  {
+   "post": "ig/lampkrug/18028503470947472",
+   "media_id": "18461160946124870",
+   "link": "https://www.instagram.com/reel/Dg4ldTNssj0/",
+   "time": "2026-12-13 11:41"
   }
  ],
  "token_checked": "2026-12-13",
- "runs": 157,
+ "runs": 158,
  "ready": {
-  "cid": "17958067479055818",
-  "post": "ig/lampkrug/18028503470947472",
-  "caption": "Когда мешают пить колу",
-  "at": 1797155065.2361364
+  "cid": "17958091695055818",
+  "post": "ig/wedmydblya/18032551817926571",
+  "caption": "POV: объясняешь слово в Крокодиле",
+  "at": 1797162310.273045
  },
  "frames": [
   {
@@ -6512,6 +6521,40 @@
     "d9ddb33331333b3b"
    ],
    "a": "q5VaqkXU1Rmqzi0zrJWsKmqxtsVSr1tebR/SeE7hsYq6NlnZtEyCI23IsOJreTXV0pqtKTLqUVWmkpzMxXu7lIxVeStrK6aSxtbCaiFVvZWsgzMt0mgNlmr5qnIUBpGNQ7E4s0Vbxiw1U2mvMZe8MNLPaqWkUVWOCxuBtH4xWfeGjzVanmRqzV21p2qmu8wUQnIlHZAqWpZIuW0Fk0FW86sVfbnOZWoiMd7tsJUV0qxaUiUrjdgaJrFZzqWbWlkqqK2yzE1DarecKtJdrSNUw2rYyhwVIq65heZrHlOXkllltXrN10K1tkqaIU3YcjKiqXQ="
+  },
+  {
+   "post": "ig/wedmydblya/18032551817926571",
+   "h": [
+    "4a28382a0ee48183",
+    "5e5c5dcdcc4d8fd3",
+    "4c5c5dcdcc0c8e42",
+    "4c5c5ccccc4dcdc3",
+    "4c7c5dcded4d4d9b",
+    "4c7c5dd5d9191a47",
+    "0c7c5959cd090ac2",
+    "c3c6cfcd21adadfd",
+    "43c787c5c5e0e2ea",
+    "8e0c0c8fcfcf9933",
+    "8e1c0cadcfc39919",
+    "8e1c0cafcfc79919",
+    "8e1c0cafcf879911",
+    "0e1e0dafc78f9911",
+    "0e1e0cafc78b9131",
+    "0e1e0da7c7939139",
+    "0e1e0587c3999131",
+    "0e1e0dafc79b9911",
+    "0e1c87a7c78b9919",
+    "0e0c07a7c799991d",
+    "0e0c87a7c7999919",
+    "0e1c87a7c78b9919",
+    "0e1c87a7c78b9919",
+    "0e0c07a7c78b9919",
+    "0e0c86a7e78b9919",
+    "0e0c06a7e78b9919",
+    "0e0c86a7e78b9919",
+    "0e1c06a7e78b9919"
+   ],
+   "a": "W6TtwKRfWR+pmTY0U2el0pmQSiu1qMXNzgaZhwF5MTLW5msd6ue1V2u9FS3skpNlKVLSGif1kf7qgc2PnXh4eCfHS6biipoZ75XUKBxT4qxdc7oRZaeyCksVpMs6Jlvh1pwmL63YPcX1gqvUIXnK64u3VRqW7Q5HqLbFSVuitpNrZFS2qRtYrOXxDpOyTCqPzXfLC3WnLNDEZhkbq6DWQTlcRi82NKxOW3ll5aq0FV6iRsSxFtmZO2osVlPrUQ2vNobBJYZoJtFdk2vspVuWh5Kna1iVVw=="
   }
  ],
  "short": []

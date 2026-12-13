@@ -108,7 +108,8 @@
   "ig/playr.ok/18054664307626071",
   "ig/krugooc/17868829518694694",
   "ig/playr.ok/18091309229316542",
-  "ig/kloperisos/18125032946055041"
+  "ig/kloperisos/18125032946055041",
+  "ig/wedmydblya/17916410451657855"
  ],
  "hashes": [
   "181c181818183c30",
@@ -219,7 +220,8 @@
   "820283c1c9ffdee8",
   "f8b809c8787e98e8",
   "1830282031395b4e",
-  "68c4f9fffc7f7b3f"
+  "68c4f9fffc7f7b3f",
+  "3b7fe7e3c7c48ca7"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -922,15 +924,21 @@
    "media_id": "18030833123925183",
    "link": "https://www.instagram.com/reel/Dg4X-BBAPPi/",
    "time": "2026-12-13 09:41"
+  },
+  {
+   "post": "ig/kloperisos/18125032946055041",
+   "media_id": "18121514057018142",
+   "link": "https://www.instagram.com/reel/Dg4lp2Psguk/",
+   "time": "2026-12-13 11:41"
   }
  ],
- "runs": 130,
+ "runs": 131,
  "token_checked": "2026-12-13",
  "ready": {
-  "cid": "18004358234840354",
-  "post": "ig/kloperisos/18125032946055041",
-  "caption": "POV: спишь с включенным будильником",
-  "at": 1797155168.1873658
+  "cid": "18004385510840354",
+  "post": "ig/wedmydblya/17916410451657855",
+  "caption": "POV: когда говоришь факты",
+  "at": 1797162395.9600396
  },
  "frames": [
   {
@@ -4868,6 +4876,41 @@
     "5c48707041838f88"
    ],
    "a": "pGGpTpOWwWpsva9mW7moXzFmlg6sqVe2qV2kclO1eCRLWpVEprGYNK25UotIIvGBJx0PZdjKyoo99lKUZGmmo6xAUZZueUeu0j6U4b5GMZe1YlptTaWasaTat1bh1VwqaS0WipF6Y8XLRs6KlGW1xe1WHbdRJVOpdUlrGj6ag2RUNTTKk6JhLUrdsIq5WUo2LGVza0qee8qsEZFTVOtaqV1kqlKkVJNZzaR0lHNKaoZltZlbGipGoLxltVVLe2Gr30JYSVcrpZS3kJw0SStJU6SE"
+  },
+  {
+   "post": "ig/wedmydblya/17916410451657855",
+   "h": [
+    "4a29681634e4c183",
+    "9f8fc73322c78d0c",
+    "dfe7e3b3c3a3a44c",
+    "77f3f090c5e17313",
+    "ffc7e3e365e19090",
+    "ffcfc7e34de53120",
+    "ff8fc7e6da426141",
+    "ff8fc7c4c49e4343",
+    "ffffe3f1f1999be9",
+    "ffdfc7e332268683",
+    "ffdfc7e7362e8283",
+    "ffc7e3b336a6c3c3",
+    "bfc7e734248583c3",
+    "ffc7e56585e36303",
+    "ffc7e372268283c1",
+    "dfe7f3f132a2d191",
+    "dfe7e3624e862303",
+    "dfe7e3726ea2a1a1",
+    "ffe773228292a141",
+    "bfc7e3666ea6a3a3",
+    "ffbfcfc7c45c062b",
+    "ff9fc7c5d5054b4b",
+    "7f9e8fcd95454703",
+    "ff9f8fcd95454b4b",
+    "ff1c9f9ba94f9786",
+    "feffcf676484a483",
+    "1e9fcf8f02160f0c",
+    "30301213071e1e3f",
+    "cf482f1938389880"
+   ],
+   "a": "paJStVtfqV2pQCkz1rxUptXNKd1qSrqAK6plXdRfi+gVUm3xwk+lvJ+ZVWXbuhtl5EJuroK5VbOOrmPZZ2XakpwqBLV7S6mVtKXnajlF3vqstcWMY1qxTlkhbJVWualkV0zgdmY5np+kx5AyJ8nOQikdRnWxJ7Cq2NRu5fXSSQmltDqp7UKX21LWIMBGTYxuc5ln9bErnJthtt5oXvSq21ZKVWKrvVQnjeHTlSYZudKKB8Y6ylpjxZnkpkx3EVu9pN/WFyn7VmDBtz1MFFpVulrho4WMmnVc5pqVJaStW1rgmA8nPFU="
   }
  ],
  "short": []

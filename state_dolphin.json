@@ -164,7 +164,8 @@
   "ig/playr.ok/18099098636484889",
   "ig/kloperisos/18123559049019831",
   "ig/wedmydblya/18196076179408352",
-  "ig/wedmydblya/18215362279364796"
+  "ig/wedmydblya/18215362279364796",
+  "ig/wedmydblya/18120697886326629"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -331,7 +332,8 @@
   "b2abab323131a1d0",
   "3159d8c9dafa3b17",
   "2d5dd8f898d02107",
-  "2323256deb71311b"
+  "2323256deb71311b",
+  "191d26970903030f"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -451,7 +453,8 @@
   "ig/playr.ok/17994698265088766",
   "ig/playr.ok/18155667928551255",
   "ig/vikushii66/18129660142907557",
-  "ig/kloperisos/18119398178620817"
+  "ig/kloperisos/18119398178620817",
+  "ig/wedmydblya/18147292675524986"
  ],
  "posted": [
   {
@@ -1359,19 +1362,25 @@
    "media_id": "18132281965859648",
    "link": "https://www.instagram.com/reel/Dg4X2lyASYQ/",
    "time": "2026-12-13 09:41"
+  },
+  {
+   "post": "ig/wedmydblya/18215362279364796",
+   "media_id": "18123853316047000",
+   "link": "https://www.instagram.com/reel/Dg4ljs3sTRN/",
+   "time": "2026-12-13 11:41"
   }
  ],
- "runs": 156,
+ "runs": 157,
  "token_checked": "2026-12-13",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117149989946617",
-  "post": "ig/wedmydblya/18215362279364796",
-  "caption": "Когда встретил слайдера",
-  "at": 1797155112.6066709
+  "cid": "18117173767946617",
+  "post": "ig/wedmydblya/18120697886326629",
+  "caption": "Когда надел шапку",
+  "at": 1797162354.7712903
  },
  "frames": [
   {
@@ -6387,6 +6396,38 @@
     "8606868666ee1e1e"
    ],
    "a": "W1DzgSogd5uEbjVtmZSWsyNNh6XYEmxNJzmQlm59kcKckkh/bLW30KpyDlqYpW1L1ia0VWu7YRe40e/tUuuvHENxsWvIklaOLh12qC1LUjQpg4xH1VDCpxxoKsuUxLU0wsp7yzg5j11nNrNdZo6RakrVbKm9ptZZW84po8hc9ZqaZSu7FCehXCqhVduWlpKmTAybmmaxiUrr+rklVt+9KUsi5ZSa42VNVlaJqbMtbRXWypkqSHF+yqXupLRaQ3eNtqqJxfOy11hpTdeylhaqsX3CSm49FdLtKanHNOVWHhM5HwErhtW1lGvKkNkudlkr75SWlqTVMWXOlHO6CF3HPMbKcysxtZjyMaqNVZQU5rJKajmdeSmm1MemazmW+jXNZjW6jFx6JUkI65gZxlRxijhJ5/YoKcbmcnu5lWol2Mpuyi2VmHpmfUOhndRkXjuN1uDLiTF1RmqV5ryVSkY="
+  },
+  {
+   "post": "ig/wedmydblya/18120697886326629",
+   "h": [
+    "584828122ee4c183",
+    "030faba595494b0d",
+    "537361594d042425",
+    "ce8f130326868646",
+    "cecf171709291b92",
+    "8ecf87170327252d",
+    "87c71b0b0543431c",
+    "3c1f6f67134f0707",
+    "ec773fafef7e3ebf",
+    "cce773bf8f7dbfb8",
+    "eec7737b9b7c3dbc",
+    "cce7733f8d7c3ebf",
+    "e6a71302476f3b3b",
+    "83a339310b038381",
+    "cbb9c84c2b181919",
+    "330f7333131f4707",
+    "9496161419858563",
+    "626b33b3e767b50e",
+    "594bcd6d71d34b46",
+    "594bcf64795b4e4e",
+    "b78fcb6b73dbccdc",
+    "484f6f6d31d3ccdc",
+    "9997cfc9e3a7939c",
+    "37371f93d76f3b39",
+    "5fcf4b63374ddcfa",
+    "938fcfcb63a79998"
+   ],
+   "a": "xUbCmpH5NU3qs1Gum0cWm+3wBm2hn1Gsq9m8Y0e8qgfVy+d4WdijJ1ndtGfvmspkfOspl2lo9iCds0JdNka1a8iqil0i5EVL9bCac+XsadueaUUXrCJ3jpjt2lgVJ+rwzeOalWEcqqY03+lwnEYTI6NBPLtvHaKWVgvyuizinaUI0zEVruJ/7PKuKXHMFNapM8sOh6Xi+lgtpUTnsApdkCr7omZdiUgdFULqQCq7tZNdRUzKRnWRSPunZrhZQRXrq0nUOSqM1VI="
   }
  ],
  "short": []

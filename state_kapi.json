@@ -50,7 +50,8 @@
   "ig/bersokrug/18109697156160714",
   "ig/bersokrug/17924333040464224",
   "ig/kloperisos/18075781052782398",
-  "ig/bersokrug/18157525588527080"
+  "ig/bersokrug/18157525588527080",
+  "ig/wedmydblya/18459925801120474"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -103,7 +104,8 @@
   "7ce3e1da7e76b6e8",
   "f0bcac2c2ca6c0e4",
   "87a9626bc9913797",
-  "e8aea9391f12a666"
+  "e8aea9391f12a666",
+  "0f4d531e2624230f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -166,7 +168,12 @@
   "ig/playr.ok/18076365914759979",
   "ig/funasta02/18104098838413499",
   "ig/cool_kryg/18190476799419168",
-  "ig/cool_kryg/18149901304585804"
+  "ig/cool_kryg/18149901304585804",
+  "ig/cool_kryg/18115445654254846",
+  "ig/wedmydblya/18138972814835015",
+  "ig/funasta02/18122352773097878",
+  "ig/bersokrug/17959569201317583",
+  "ig/wedmydblya/18107971118360871"
  ],
  "posted": [
   {
@@ -444,9 +451,15 @@
    "media_id": "17967470655248864",
    "link": "https://www.instagram.com/reel/Dg4apTDibvn/",
    "time": "2026-12-13 09:40"
+  },
+  {
+   "post": "ig/bersokrug/18157525588527080",
+   "media_id": "17960295927291015",
+   "link": "https://www.instagram.com/reel/Dg4lXmNMaHR/",
+   "time": "2026-12-13 11:40"
   }
  ],
- "runs": 47,
+ "runs": 48,
  "token_checked": "2026-12-13",
  "frames": [
   {
@@ -2496,13 +2509,63 @@
     "7a39c963a1a9ccc5"
    ],
    "a": "pSM72rYSnahL7Y5sldjTtsxkGVspa6aSq3Y5hEp5rc5Uo4raOry1U1WtKsZ6WNo6ZZmza1DmrJJKZbPNpBXkhgtrTYj0AW1aW62p0VRV88iuYlbXq7ytqlKRVJasaqVSvZhbLWmXXLFJvaRgJLAbS5JT5k5qmZ12aiYd4cq6Uomt5bZidq1qUpm9aWfWMmScmkPWpulwLZm1R1ZGKgvJsJvSZJVp/dSsWqWu3nc1m6NtzGZbpuJbssUN4pFL7ixrpyacWKWt2iYrUVTnQauWlDggxWNFjnI/usGphdXsdvSLTh2Za3l1k5qoK3fUMFLspk1VqKu3K5tVxOpbNkbEaEmptBQ="
+  },
+  {
+   "post": "ig/wedmydblya/18459925801120474",
+   "h": [
+    "5a4838161ee4c183",
+    "e9d9191b136363d1",
+    "9932363e2f4e8e89",
+    "9c3b272f2f8b8b81",
+    "ced89c2d67449460",
+    "ced99e2c0ccc9810",
+    "1e98381c9db9b335",
+    "0e1939393bb96773",
+    "0e1c183c3d9c6361",
+    "8e99183c18185870",
+    "c6c9991c9c9c3833",
+    "a7cc9cbcbc3c3830",
+    "ce1cb271f9f9f9c1",
+    "af9c3a327363e7b7",
+    "271e18762767c6ef",
+    "471e1e3e3733e7b7",
+    "871f1aba333337b3",
+    "0e099b536b6fc6c8",
+    "0e0cdbb32b2f46c0",
+    "0f0d49d7735a468d",
+    "070a256f77360491",
+    "83298dbe3e3c0d31",
+    "0109cd981c389892",
+    "1165c5d89e94ccc0",
+    "0966e4c5d2c2e4c1",
+    "019131333392f242",
+    "0509693969496048",
+    "0c19797871715062",
+    "0c3c797035615150",
+    "0c39b971716153d2",
+    "0c1c9d5c6d813172",
+    "0c1c9c19720393b2",
+    "0c1cbc39726392b3",
+    "0c1cbcb9726299b3",
+    "461c1cb973419930",
+    "260e147d250db173",
+    "03078d35690907e6",
+    "03337167664d07e6",
+    "03377373ea4e0f67",
+    "06061e5cc9110387",
+    "4e0e324281010005",
+    "9d1c9c9393918185",
+    "193a3b2f2626020b",
+    "19383b1b47464607"
+   ],
+   "a": "KV4Nb+qxRW40nKuR2mg0iWpOVbEZZcSaqs56slWZROmrWHVdlmbCEy3stISi/Ew7s2V1Vq3GW7M0s0XporWtnhQcqlRPY5WqTrukXlsxKVzUtla5q2tVtTVSqZJW5etq2q0pUSmOVG5jtaRrqpxVUyqmuzHF5KtXXa3kWlpDKTlWoqlaLM0psdk0XUvqNTGn3k6dtGpdqCFFijGUKvOwDFFjja1EuqlYSa6qSnaNxXGRxDkfXKrSmSlH1igr01UO1rgjb6pWDSPWpGvRlFwqLsmSFSNu0bE2HG6qEEvF9zDaXWUuO+OUQmg7xaTKmk4NYfMyFdlbobw65fWSHk2LIlXddFXxmoszVkxT4qmGdHmpzBWnK9rSGkxFs0ZJLSeVmHtiphZTvVJaao29r0ygt3ur0qa0VGPDrBVbykZKOTHEWtXpraXCmj1VBvMjjZvykDJc4pPFakw="
   }
  ],
  "ready": {
-  "cid": "17956190964085116",
-  "post": "ig/bersokrug/18157525588527080",
-  "caption": "Когда зашел за новогодними наклейками",
-  "at": 1797155018.4732604
+  "cid": "17956216638085116",
+  "post": "ig/wedmydblya/18459925801120474",
+  "caption": "POV: вспомнили первую брачную ночь",
+  "at": 1797162269.5566704
  },
  "short": []
 }
