@@ -391,6 +391,10 @@ def post_ready(cfg, state, who):
     st = insta.status(cfg, p["cid"]) if age_h < 20 else "EXPIRED"
     if st == "IN_PROGRESS":  # uploaded without waiting last time — normally long done, but give it a moment
         st = insta.wait_ready(cfg, p["cid"], 120)
+    if st is None and insta.BUSY:  # Meta is busy — keep the Reel for the next run
+        state.data["ready"] = p
+        state.save()
+        return False
     if st != "FINISHED":
         log.warning("%s: заготовленный ролик %s не годится (%s) — сделаю новый", who, p["post"], st)
         state.data["rejected"].append(p["post"])
@@ -398,6 +402,10 @@ def post_ready(cfg, state, who):
         return False
     try:
         mid, link = insta.finalize(cfg, p["cid"])
+    except insta.MetaBusy:
+        state.data["ready"] = p
+        state.save()
+        return False
     except Exception as e:
         log.warning("%s: заготовленный ролик не опубликовался (%s) — сделаю новый", who, e)
         return False
@@ -418,6 +426,13 @@ def prepare(cfg, state, who, cache_state=None, publish_now=False):
         caption = (random.choice(cfg.post_captions or [meta["caption"] or ""]) + "\n\n" + (cfg.hashtags or "")).strip()
         try:
             cid = insta.upload(cfg, state, out, caption, cover=cover, wait=publish_now)
+        except insta.MetaBusy as e:
+            if e.cid:  # uploaded already — publish it in the next run
+                state.data["ready"] = {"cid": e.cid, "post": meta["post"], "caption": meta["caption"], "at": time.time()}
+                state.save()
+                log.info("%s: Meta просит подождать — ролик загружен, выйдет в следующий запуск", who)
+                return True
+            raise
         except RuntimeError as e:
             if "ProcessingFailed" not in str(e):
                 raise
@@ -426,7 +441,13 @@ def prepare(cfg, state, who, cache_state=None, publish_now=False):
             state.save()
             continue
         if publish_now:
-            mid, link = insta.finalize(cfg, cid)
+            try:
+                mid, link = insta.finalize(cfg, cid)
+            except insta.MetaBusy:
+                state.data["ready"] = {"cid": cid, "post": meta["post"], "caption": meta["caption"], "at": time.time()}
+                state.save()
+                log.info("%s: Meta просит подождать — ролик загружен, выйдет в следующий запуск", who)
+                return True
             _posted(cfg, state, who, meta["post"], mid, link, meta["caption"])
         else:
             state.data["ready"] = {"cid": cid, "post": meta["post"], "caption": meta["caption"], "at": time.time()}
@@ -562,15 +583,21 @@ def run_all(cfg, state):
                 log.error(traceback.format_exc())
                 done_now[name] = False
     for name, c, st, cache, who in live:  # step 2 — preparing
+        if insta.BUSY:
+            log.info("%s: Meta просит подождать — продолжу в следующий запуск", who)
+            continue
         try:
             if c.platform == "youtube":
                 run_youtube(c, st, who, cache)
             else:
                 if not done_now.get(name):  # nothing was ready — publish now, then prepare the next one
                     prepare(c, st, who, cache, publish_now=True)
-                prepare(c, st, who, cache, publish_now=False)
+                if not insta.BUSY and not st.data.get("ready"):
+                    prepare(c, st, who, cache, publish_now=False)
         except sources.MetaBlocked:
             raise
+        except insta.MetaBusy:
+            log.info("%s: Meta просит подождать — продолжу в следующий запуск", who)
         except Exception:
             log.error(traceback.format_exc())
             tg(cfg, f"⚠️ {who} упал:\n" + traceback.format_exc()[-1200:])

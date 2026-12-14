@@ -66,9 +66,17 @@ def _link_alive(url, now, margin=1800):
     return not m or int(m.group(1), 16) > now + margin
 
 
+LIST_BUDGET = 70   # listing pages one run may ask Meta for; the rest of the accounts are refreshed in later runs
+_list_calls = 0
+
+
 def _ig_page(cfg, username, after=None):
     """One page (50 newest after the cursor) of an account's videos: (media, next_cursor). Raises on API errors."""
+    global _list_calls
     from . import insta
+    if _list_calls >= LIST_BUDGET:
+        raise RuntimeError("(#4) свой лимит списков на этот запуск — обновлю в следующий")
+    _list_calls += 1
     page = f".after({after})" if after else ""
     f = (f"business_discovery.username({username}){{media.limit(50){page}"
          "{id,media_type,view_count,media_url,permalink,timestamp}}")
@@ -129,6 +137,8 @@ def ig_posts(cfg, username, pages=6, state=None, check_banner=False):
                 media = fresh + [m for m in got["media"] if m["id"] not in ids]
             cache[username] = {"t": now, "media": media, "pages": max(pages, (got or {}).get("pages", 0)),
                                "full_t": now if full else full_t}
+        if state is not None:
+            state.save()  # a run that gets stopped later still keeps what it has read (no re-reading next time)
     media = [m for m in media if _link_alive(m.get("media_url"), now)]
     return [{"post": f"ig/{username}/{m['id']}", "video": m["media_url"], "views": m.get("view_count") or 0,
              "text": "", "round": True, "cut": True, "check_banner": check_banner, "channel": username,

@@ -14,7 +14,25 @@ from .common import BASE, get, log
 GRAPH = "https://graph.facebook.com/v27.0"
 
 
+BUSY = False   # Meta said «too many calls» during this run: no more calls until the next run
+
+
+class MetaBusy(RuntimeError):
+    """Meta's app-wide limit (~200 calls an hour for all our channels) is used up. Every further call only keeps
+    the limit shut, so the run stops calling Meta and the channels go on in the next run. cid — a Reel that was
+    already uploaded when this happened: it is kept as «ready» and published next time."""
+    cid = None
+
+
+def _busy(body):
+    return ('"code":4,' in body or '"code":4}' in body or '"code":17,' in body or '"code":32,' in body
+            or '"code":613,' in body or "request limit" in body.lower())
+
+
 def _call(url, data=None, headers=None, timeout=120):
+    global BUSY
+    if BUSY and "graph.facebook.com" in url:
+        raise MetaBusy("(#4) Meta просит подождать: лимит запросов этого запуска исчерпан")
     try:
         return json.loads(get(url, data=data, headers=headers, timeout=timeout))
     except urllib.error.HTTPError as e:
@@ -22,6 +40,11 @@ def _call(url, data=None, headers=None, timeout=120):
         tok = os.environ.get("IG_TOKEN") or ""
         if tok:
             body = body.replace(tok, "***")
+        if _busy(body):
+            if not BUSY:
+                log.warning("Meta: лимит запросов приложения исчерпан — до следующего запуска больше не обращаюсь")
+            BUSY = True
+            raise MetaBusy(f"Instagram API {e.code}: {body[:300]}") from None
         raise RuntimeError(f"Instagram API {e.code}: {body[:500]}") from None
 
 
@@ -113,6 +136,10 @@ def _upload_once(cfg, uid, tok, data, caption, cover, wait=True):
     st = wait_ready(cfg, cid)
     if st == "FINISHED":
         return cid
+    if st is None and BUSY:  # uploaded, but Meta won't tell its status now — it can be published next run
+        e = MetaBusy("Meta просит подождать — ролик загружен, опубликую в следующий запуск")
+        e.cid = cid
+        raise e
     if st in ("ERROR", "EXPIRED"):
         raise RuntimeError(f"Instagram не принял видео: ProcessingFailed ({st})")
     raise RuntimeError("Instagram слишком долго обрабатывает видео")
@@ -154,6 +181,8 @@ def upload(cfg, state, video_path, caption, cover=None, wait=True):
             data = _plain_copy(video_path) or data
         try:
             return _upload_once(cfg, uid, tok, data, caption, cover if n == 1 else None, wait)
+        except MetaBusy:
+            raise
         except RuntimeError as e:
             if n == tries:
                 raise
@@ -166,7 +195,7 @@ def wait_ready(cfg, cid, limit_s=600):
     st = None
     for _ in range(max(1, limit_s // 10)):
         st = status(cfg, cid)
-        if st in ("FINISHED", "ERROR", "EXPIRED"):
+        if st in ("FINISHED", "ERROR", "EXPIRED") or (st is None and BUSY):  # never keep asking a busy Meta
             return st
         time.sleep(10)
     return st
