@@ -1465,20 +1465,21 @@
    "media_id": "17955947823052309",
    "link": "https://www.instagram.com/reel/Dg7z_LEBwf7/",
    "time": "2026-12-14 15:49"
+  },
+  {
+   "post": "ig/kinodavalko/18439896748196503",
+   "media_id": "18118921175463798",
+   "link": "https://www.instagram.com/reel/Dg70OD_hi9y/",
+   "time": "2026-12-14 16:41"
   }
  ],
- "runs": 169,
+ "runs": 170,
  "token_checked": "2026-12-14",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
- "ready": {
-  "cid": "18117489241946617",
-  "post": "ig/kinodavalko/18439896748196503",
-  "caption": "POV: бабушка подарила слиток",
-  "at": 1797263468.9334395
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/cool_kryg/18121088491823089",

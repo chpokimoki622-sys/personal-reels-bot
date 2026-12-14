@@ -1031,16 +1031,17 @@
    "media_id": "17970557409240866",
    "link": "https://www.instagram.com/reel/Dg70WFql_PO/",
    "time": "2026-12-14 15:52"
+  },
+  {
+   "post": "ig/kinodavalko/17998173366020304",
+   "media_id": "18099429878159875",
+   "link": "https://www.instagram.com/reel/Dg70fGFhd6o/",
+   "time": "2026-12-14 16:41"
   }
  ],
- "runs": 143,
+ "runs": 144,
  "token_checked": "2026-12-14",
- "ready": {
-  "cid": "18004735034840354",
-  "post": "ig/kinodavalko/17998173366020304",
-  "caption": "POV: разбудил кота",
-  "at": 1797263607.8839169
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/cool_kryg/18608242795070420",

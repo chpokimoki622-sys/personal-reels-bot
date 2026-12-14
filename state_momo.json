@@ -1600,16 +1600,17 @@
    "media_id": "17930617122199715",
    "link": "https://www.instagram.com/reel/Dg7zudkBWw4/",
    "time": "2026-12-14 15:47"
+  },
+  {
+   "post": "ig/kinodavalko/18122724874964222",
+   "media_id": "18115170404245831",
+   "link": "https://www.instagram.com/reel/Dg7z3v6he-d/",
+   "time": "2026-12-14 16:41"
   }
  ],
  "token_checked": "2026-12-14",
- "runs": 170,
- "ready": {
-  "cid": "17958412038055818",
-  "post": "ig/kinodavalko/18122724874964222",
-  "caption": "POV: когда водитель БМВ включил поворотник",
-  "at": 1797263286.1392972
- },
+ "runs": 171,
+ "ready": null,
  "frames": [
   {
    "post": "ig/bino.reels/18081542981425596",

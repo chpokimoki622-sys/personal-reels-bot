@@ -180,9 +180,15 @@
    "media_id": "18106687040379947",
    "link": "https://www.instagram.com/reel/Dg70lbOhvYu/",
    "time": "2026-12-14 15:54"
+  },
+  {
+   "post": "ig/kinodavalko/17920208325495109",
+   "media_id": "18140903650640122",
+   "link": "https://www.instagram.com/reel/Dg70uvNhUsH/",
+   "time": "2026-12-14 16:41"
   }
  ],
- "runs": 22,
+ "runs": 23,
  "token_checked": "2026-12-14",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -1345,10 +1351,5 @@
    "a": "XqiLtGfLMWW4mJC6XHumhPFoLZvKhNdJGxLUpDR90/Kuoihe07FVUVQzquVVa4qw4derTHaflKFbTkmP7GO32MoiVsIp2QxfU8u3vExjkZE2binJpJlbJqTQ24gRt6ZKWSWzWpQKSSWOeaSWVsyrJrwlsd5Ly89VWCaUvbaZb2RLFMzLoqy1vYQFLdTNQjhv05CraVTGLi3IqpQ5sUHTMnjFSo+2vBn67+FsT04b6Ni3ppRmWxXQqqxCUlW1smpuPa+ZWcWwtsTOkmFLlKZj3bV4S6UjldxSRmWpUhqOJVHaqkXSUkUlOiZpWp/Jlikbp6xYw8g4pkGzxmxVlySTMRzL9b5JFmKFtchmVaE91uJLRbU1IbWYWpIqbRxnZbGyTI6mdb2gOWqWWsnymsJ2S001bLVTrbNKrLoXH1a12+AtS2MyRiqcndaGVUOpKKzlWz7VwRa3qy7EsVljjUxuJam92kplsA3rk8ZcRaa4VtlbjqRhqbU="
   }
  ],
- "ready": {
-  "cid": "17897543898512471",
-  "post": "ig/kinodavalko/17920208325495109",
-  "caption": "POV: автоинструктор молчит",
-  "at": 1797263736.385168
- }
+ "ready": null
 }
