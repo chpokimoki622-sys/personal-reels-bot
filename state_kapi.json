@@ -61,7 +61,9 @@
   "ig/smeshnyavki.01/18137435833708015",
   "ig/bersokrug/18121091129022070",
   "ig/vikushii66/18174672034514706",
-  "ig/krugooc/18079632239460330"
+  "ig/krugooc/18079632239460330",
+  "ig/kloperisos/18422060059086558",
+  "ig/kinodavalko/18379517806208837"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -125,7 +127,9 @@
   "e0e464366666e4e0",
   "f49392444c2cb830",
   "c8c848301187e3e0",
-  "e266dbc6c13231b1"
+  "e266dbc6c13231b1",
+  "31d0d0702029ab87",
+  "9c34178b49c9a266"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -206,7 +210,9 @@
   "ig/bersokrug/18123158057006674",
   "ig/kinodavalko/18131054855499318",
   "ig/smeshnyavki.01/18137435833708015",
-  "ig/cool_kryg/18140258086734725"
+  "ig/cool_kryg/18140258086734725",
+  "ig/kinodavalko/18107657672527113",
+  "ig/kinodavalko/18647582035058337"
  ],
  "posted": [
   {
@@ -532,9 +538,15 @@
    "media_id": "18037088336912140",
    "link": "https://www.instagram.com/reel/Dg5qIVLO8Fi/",
    "time": "2026-12-14 06:40"
+  },
+  {
+   "post": "ig/kloperisos/18422060059086558",
+   "media_id": "17975261900961058",
+   "link": "https://www.instagram.com/reel/Dg7zcaTBhKP/",
+   "time": "2026-12-14 15:44"
   }
  ],
- "runs": 59,
+ "runs": 60,
  "token_checked": "2026-12-14",
  "frames": [
   {
@@ -3161,9 +3173,119 @@
     "f06068309a999b04"
    ],
    "a": "nKOurlVFmbvqjLVNVpLOqehFRxlRjCnHKkuSVG2tmmS5lIp10chuVJvpMLe6C+XMzaRqyDZzFtvKeGWmmsY2GzrtizL11BkuMl3N0K6wTcq3ndOpejNIbLdjUiJZn6ZkZ4wdWp6iJB1bU5uK57xqpKpaV+2U2i0ypqGMTUuePq40Q8E+ydobDbdBbLbJuPPCpj1XRqiYVm1btpal7U5TsQvDK4PUnohlVz7htSxCJEpTsatshhJJHap9N8OksKwcUkars2VnllxZslrOlVmVtipN2XGoj2Xe6ymkus1hNKVSWpvjJEukWVOcW0KrUSkhFJeszsuOW9zTzbMq1jRpNiWpViZWmapaKc1tQ2ux0jStTykwVJfSGi2t1ErVsDpn1mZtyaGxWN46XqwWy6otJdrQteFUkiopk1KkMBuPC6fSdFS5q3ftmPRMq3XaYyWcqoyVjlVoKqdKAzXxKJ+KR26mZauU2KplU56VaTBRhJxL0DW8yrMlOclMWdMSYMYcKeezQpSy304jvloVbKVWbavZ3GKZtZOGJEm0McmeW7I2aKtddMdWwekgKckplNSq2lnbY1StKJ61zDstS7GlThJyzMhkR6o5VZ/OsZrm"
+  },
+  {
+   "post": "ig/kloperisos/18422060059086558",
+   "h": [
+    "7c787878b0989986",
+    "4888c0c898b121ab",
+    "dccdd67979333616",
+    "9e9f2d3c386dcc98",
+    "1e3a67317866f771",
+    "c7888cce4d5d1d9e",
+    "c484c64f6e0a8ece",
+    "c4c44667260acece",
+    "e7c44667260ecece",
+    "181c1c9c5a1b9998",
+    "1c1a9adc5a1bd930",
+    "9c9a9a5c5a1bd932",
+    "cccccc2e2d4dc89b",
+    "4c4ca4ae0d2dcc1b",
+    "9c1898581eb3316c",
+    "67a5e3ad0e6b9b93",
+    "5723a39a1e2f4e46",
+    "1696876670717870",
+    "1ab2b8dacb0a3c61",
+    "0d352589c343c7c6",
+    "230b73d58b16676d",
+    "32769666246672f1",
+    "1a26961c66cecc18",
+    "03133386ca8f1d2c",
+    "6b4b3b1a325b59d8",
+    "7179bba3e7e3c1c8",
+    "d15999a1e7e1c0e8",
+    "d94999c1e7e1c064",
+    "39999b8387d36070",
+    "128216cece962c2c",
+    "109a1a522286b238",
+    "102b9a7a22263330",
+    "88c949cbc3e7f1e0",
+    "c4e4e46561f17872",
+    "c46444e4e1f8f862",
+    "c66646e069f8f863",
+    "a67626b039787811",
+    "9424949899981899",
+    "14248491b8381899",
+    "995191380c1c1c18",
+    "1c8cccce969f1606",
+    "4b62a3c78d810901",
+    "86c6861919931303",
+    "c16363c3830e1581",
+    "868ecb8307163ebc",
+    "25a78919331be7ff",
+    "8d89c9e16167e6ce",
+    "59585e53d3cbccca"
+   ],
+   "a": "oSFNn7ZyY8WYqkz6VrfZTa1WWMXTJ2x1t2pbEMzAofweZcnyY11vO5CaSsXRSyNKb6WUuszGVk/pkFNhk1ppjWyjs6ms8n9V0wmSmmw9t2aZsgM19YnhXEplrbK8CilWbmFQlreqJRVKVsuqlGJqtJNMrTqGEkmntwhMpTfejWxtpBJz46FvR8q6hVy+szQS0WxLx61ZJCvt3Ne0W2EMrpJRdKRtKafLmGsprVYy0tZ50qc1hCbVTIyVVltrqkOaNVW4ZEirjGHCtCXV0lotpME7OElOakOS5GoxtaylSlk9PTY3qUrTomyNws5jNc5ys92dYiMl2Y5a1qe6WCFuhc5qs2aVqGpdbIZHn7FNWrJLrSXqHCn01k2Nk1ai7knv5lC3jRireym0VMdWaVscaYKe55IzaanW3nJnJZle1oxYx2tHTbmkYqQMtSBbsSh9aSuO1NfyqaVZkZFeZA8z2Ld3TLG6SAgpZebxrtLRqbUxKsz3W60oKZZW01YGlXRpuKaxmtqWOZNATMlJMbfiqK3GzlunpyW0W1qgrBufx3AIlmjnORvW1GfqW2KEwRitcdKO1GsqEzPCeQ=="
+  },
+  {
+   "post": "ig/kinodavalko/18379517806208837",
+   "h": [
+    "74b3f59c37a6ac28",
+    "7939398c84668685",
+    "29cd4d6d6f662421",
+    "17b1e28e1c3dab76",
+    "a0521e0cf8c9e75c",
+    "99e1383830307222",
+    "98fc870f0b879f1e",
+    "4bc1991e29cf0e04",
+    "1c0fa79eb86049ac",
+    "87d3968c4d0861e3",
+    "33e6de98383c9889",
+    "797923c07030460d",
+    "7133c26030420d33",
+    "3b27f23810461d33",
+    "381563b898420f33",
+    "9e1c309908208419",
+    "af861878ccd0429c",
+    "97c74d7ce642a1c6",
+    "2ec7dc7ee4508384",
+    "3163cdd8c618b3b4",
+    "1133d130664483c6",
+    "3333f132664983c6",
+    "3333b066ccc98784",
+    "67a7a26ccc8385ac",
+    "67e6a44cc9838da8",
+    "73b2346cc5438cba",
+    "73b236e4854394be",
+    "53b2b264c58395be",
+    "73f2b1e4cd8795bc",
+    "18383878e9e38b3a",
+    "2e3e3a7aebe78d3c",
+    "243c387869e7cdbc",
+    "d49478187be6f974",
+    "0812029b13cf9b71",
+    "83848c3c33e387b3",
+    "b275830361040078",
+    "cccc191ec5c4b466",
+    "8b727acc0c34f1ec",
+    "72f80c2c73f348b4",
+    "ac2d33d45836d8cc",
+    "0927f49875d8ccc4",
+    "2c37dc57b6cce6c0",
+    "26b75f36dce6c2c9",
+    "263e3ecce6e2c813",
+    "f2b3f5ec37e6ac01"
+   ],
+   "a": "GWinJpoaTKWn0qxctixZ4V6bE7aMSeYmN7pLS7D0vbMPzeq2tG2Fpm5TVSvbrvETScmSuF1Jt2SKq05F+7ylWrbHNbqTDcxabDGzxpPOzj0c6WNaQkw5vNwRpUZXqTKjdqzNVrGkSLstV7NEUtKtyZYum7pmR2SlrcNUqJJW0jSJzHbjqbFFTL1jlhBLunxNJwPQWYym79RxU1Y7qwOp1czLUs6SM060onZb1e1LuLZSO6VVrUzHNxyOOgAdQymc0NiW06pEvf4qjUnyki+EKcXWKlsboEtJClW2E8v0dyyR0rWUZiPtuSmMluYWGXPU5a7GWZozdoyxxmMpM3mYskylt1hpZ9K9LM6TFmzjpopTJZpYLXXaivYEZfO2tc5WklxqI6RMY3rUdHuDjXScyGQ7THS3lStvt9rKp6nVVzQ4ic5WNGu9kuakK8ckvVlrkpPruNVBaWsCmRZHveflsPLm"
   }
  ],
- "ready": null,
+ "ready": {
+  "cid": "17956569006085116",
+  "post": "ig/kinodavalko/18379517806208837",
+  "caption": "POV: пришел с работы",
+  "at": 1797263155.3854337
+ },
  "short": [
   "ig/lampkrug/18179101348457238",
   "ig/kloperisos/17992017320882299",
@@ -3209,6 +3331,19 @@
   "ig/bersokrug/18081555851735058",
   "ig/bersokrug/18134556235890944",
   "ig/gus_krug/17970872118252875",
-  "ig/krugooc/17992413480083244"
+  "ig/krugooc/17992413480083244",
+  "ig/bersokrug/17874607809658946",
+  "ig/bersokrug/18237558766325913",
+  "ig/kinodavalko/18137619296508126",
+  "ig/kinodavalko/18023080388730931",
+  "ig/kinodavalko/18250997308312562",
+  "ig/kinodavalko/18113609330350981",
+  "ig/kinodavalko/17903305851673954",
+  "ig/kinodavalko/18183641155431545",
+  "ig/vikunyamil/18108695135634199",
+  "ig/vikunyamil/17922410718452359",
+  "ig/kinodavalko/18194131624397283",
+  "ig/kinodavalko/18108552730983461",
+  "ig/kinodavalko/18067119668538201"
  ]
 }

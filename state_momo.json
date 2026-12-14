@@ -191,7 +191,9 @@
   "ig/krugooc/18153792394562591",
   "ig/kinodavalko/18110641313235735",
   "ig/krugooc/17999442249060963",
-  "ig/spider_mem_fun/18357690013269134"
+  "ig/spider_mem_fun/18357690013269134",
+  "ig/kinodavalko/17916429924509372",
+  "ig/kinodavalko/18122724874964222"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -386,7 +388,9 @@
   "be3f69e2e36060b0",
   "f8e1d1f1f1f16424",
   "e0684dcb431b1296",
-  "0683c818ace8f1e3"
+  "0683c818ace8f1e3",
+  "d889c3c3939accc9",
+  "c0c327a39acde808"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1590,11 +1594,22 @@
    "media_id": "18100954199676464",
    "link": "https://www.instagram.com/reel/Dg68j6HqJhw/",
    "time": "2026-12-14 09:40"
+  },
+  {
+   "post": "ig/kinodavalko/17916429924509372",
+   "media_id": "17930617122199715",
+   "link": "https://www.instagram.com/reel/Dg7zudkBWw4/",
+   "time": "2026-12-14 15:47"
   }
  ],
  "token_checked": "2026-12-14",
- "runs": 169,
- "ready": null,
+ "runs": 170,
+ "ready": {
+  "cid": "17958412038055818",
+  "post": "ig/kinodavalko/18122724874964222",
+  "caption": "POV: когда водитель БМВ включил поворотник",
+  "at": 1797263286.1392972
+ },
  "frames": [
   {
    "post": "ig/bino.reels/18081542981425596",
@@ -7123,6 +7138,114 @@
     "81c19010544d48ec"
    ],
    "a": "LbPaxK5ZdaSpRrOClmpMGUuu1IFrSpY8qTNS7u2V2iNlx+zYU7EnTCnbXKawVIt3bMkdqZUWtpQ5U+WwjDRJibq23iRl6t5cmHI2tZspKuVVTq2y130yze1OWaWnclwubJlThlNL7Hk9sawmW9MzXozMciI7n09v69jlrhYVGkpGECGvLa+aNF5GaaMVS0IltdaQuWIifcy5haZyTB1uXVWF2EJmfIrhtpbJbVOD7lZ1d8MJII/dyCdwaoGs0tMJUfs5J5KkxlBrzOraDTdtpLOBhHJMGTu/qYRVSU35smQymmWzimCUUXQjl+QSXatK5YeZUDz9yMZKubUol2nOZqW1WltlyrhNsXXGsmNrnIprJzn408SkZHub3YakFVI7qeTLU21jHKqSRUS1s2rl0rgxDtbZzS0bQqzl6KYzFQ1tZJlSdqGqGqUlW8lYg6L2KXmWr4haad7TeGJOKrXVVtnDZY0L+7FRTlotpSonyZo6J5Xh1l5hq+qcal0="
+  },
+  {
+   "post": "ig/kinodavalko/17916429924509372",
+   "h": [
+    "e1c1e0a9238c3e27",
+    "0cc0c39191110c03",
+    "0c81036323230d15",
+    "0c8003016069291d",
+    "a39301414589ac34",
+    "844424100828190d",
+    "444212580829389c",
+    "188c4831ba267019",
+    "8d0583c3a34c6d16",
+    "30707070e49d91cc",
+    "e0b8bc3e7df3e1ce",
+    "8eb7ebc8b363c696",
+    "5cde99b363c68427",
+    "a8bcb367c7848c2f",
+    "2cbeb36be386ac2f",
+    "3e32336fe396a409",
+    "7e7063cbc7842c4b",
+    "7e367163dbc3964c",
+    "5ebe7173cbc7840d",
+    "307c4cc38f7c1e2c",
+    "6130b83c3f737f46",
+    "e070182e23333212",
+    "3ce661891c0e0600",
+    "82c7534693101241",
+    "4e6c3a96cac3e1ed",
+    "ac9cd8e0a81a8d4e",
+    "179f14e06e665b0e",
+    "cdcd8dd0b0332c65",
+    "1d6565c5f95b1f2d",
+    "193d27675fb9b493",
+    "093cb3336cbc7767",
+    "0d9d91353c1cde8c",
+    "8ecc581e1e83e0e4",
+    "430f0cadba3a3607",
+    "33230d0c6e536b2f",
+    "e3f088dc08189ade",
+    "9280e7e1e0e16064",
+    "129f7fe9ccd7ce7e",
+    "99d9496cc3c18082",
+    "8a4860d81820e000",
+    "323c3c7d3bb3e8ac",
+    "e4dc5cfdf5e7f178",
+    "ba999bb3b6f6de0c",
+    "72637373676ece1b",
+    "efe7e3e7cedcdc3c",
+    "e6e7c7cecedcd938",
+    "34ccccc6cc9c989c",
+    "e1f174b8f3cc8e37"
+   ],
+   "a": "0F6ao2WNTKeQOklBToutvVl1tmqRVqWbZpXcimNntBrapdPYbjVlNZxqc9WYaqyOtnxWPdvybeadYRtbertWoaUS1uwT8uw0bYFq5TdMJeFKJ5FapPxZBVLjstmPOlbidYmqRXXdRrWL+tLqVsUpljFhMZlurZKORhacurRss3pr5egKNck4lUuShUpO1mOllBqlec7kLZBbTaYqMxlbm9LmRyqntCGVsWpMjRKaTX4lSlutUhPY8i0tksJTOJYVKV113Lrq3oLR6TgRpbdsSS1F0rq5RbH6pipKlVnNpmOla0llKl2lttNDeN/ZGKbidCrpUR2v0nfsCqad0wJzltnsJr3RUkonuWpIpb0UbMVzra4yku2lWkjypG2ZvlZZq+6VksZmmREpxdYwqlPHqlKHMHeF26uk0tU1jakyLGlHV6KtSKuR0rUq6pU1a6psRT26y3U8Jyxe0dqOLZUz5c6KlG7WejHFqRTXutjpxxa5VGeHziiVKEo6ZUsUjdOCO0U="
+  },
+  {
+   "post": "ig/kinodavalko/18122724874964222",
+   "h": [
+    "b0f050ce9f9b5392",
+    "8d776068591bcecc",
+    "cd777220591bcacc",
+    "ccc752a0591bcac8",
+    "c4c752a0581bcacc",
+    "c4c7da584c65cace",
+    "c4c7d35858c962ce",
+    "c0c7cb5858c96aee",
+    "c0c74b585c390aec",
+    "c0c75b585d1a96c0",
+    "851f9398c7371e22",
+    "871ebd9b8e63373e",
+    "3634381a66ce9e7e",
+    "69e66648d9a7b866",
+    "2d74346468d8983a",
+    "274f8bde4c386264",
+    "e2460b0d311e1e84",
+    "e0c60b2c302539b7",
+    "606e633018ddb577",
+    "9a1c943414adad66",
+    "c8884c111d6f6d64",
+    "9a8c4c111d6f6d64",
+    "9a8c4c111d6f6f64",
+    "da8c4c11196f6f66",
+    "9a8c4c111d4d6d66",
+    "101c0c3139afed6e",
+    "302c2c71392d2d6e",
+    "928c8989868d9d8c",
+    "d2848c8b888d8d9e",
+    "c08d8c8b888d9d9e",
+    "600d0c0b301f3f3e",
+    "e08d8c4b307f6f6e",
+    "e1879959336f6e6e",
+    "e085d84970cf82c6",
+    "c085999b45f10d15",
+    "095870181e3e3c2c",
+    "06466c49593c6664",
+    "062c607333101834",
+    "819eb69e9cc36614",
+    "a087d3d8613c1605",
+    "191878181cce4e74",
+    "981b7b5a1e1f3e6a",
+    "96146c4989c37238",
+    "850c581889c2666e",
+    "850d183899c26666",
+    "63c484287061cccc",
+    "3298b87a53135392",
+    "b0b0f06e9f9b5392"
+   ],
+   "a": "KqusVmU9U+tL0s1PSqq2pq1VUl6Wq6lTUUyrdGwbRgmR9LIWkBml5k1Jqoaa0XUs0vNtD7XsTlOzr+0sdZJLTR8nqbKk/FKT26HoTrMokC1klqhh0kyTnNXiapoJVZQG6vMXDmmsJaGsUKap22bLSVScru1eOitDSYPNXjq1lGTPZENRaYoq72dmlaVWbM1TMR0460bVsrEzHox4NA1tjpui5AEbbau/SfTU6lJGlPmileUMmItI8aWwUkfcKikfdEmtStuxaaYlTYJ53LrR0m45ZM6UJUlxs5ZJrbZKJZ+TusIebnlT0K2kLK12GcrspVa3TE7pdrMyo6zcTR9yYVJjM5vtzFqXmqstVFKt5WIkPRrKt0aVYG61E63ssljTLJPTDi3dU2ndsKYqU0TpMUZSuta0LdW06+pXY7QVvVHFPYvfciot0jIkxmho0zdPsqXKGrWXwWdpXN6iqZM39UlZ1UzcirqXmrbRC01ULo5x96s8lIRp611Sm4MmXks1VMy079tZa6bWEMVcrqUKEhBo"
   }
  ],
  "short": [
@@ -7154,6 +7277,8 @@
   "ig/lampkrug/17926772226464045",
   "ig/lampkrug/17967166800213393",
   "ig/playr.ok/17867537388696437",
-  "ig/spider_mem_fun/17951471466074144"
+  "ig/spider_mem_fun/17951471466074144",
+  "ig/vikunyamil/18109537462953183",
+  "ig/kinodavalko/18105469106373073"
  ]
 }
