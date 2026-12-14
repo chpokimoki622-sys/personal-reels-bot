@@ -16,7 +16,9 @@
   "ig/kinodavalko/17978810046151720",
   "ig/kinodavalko/18139132924722064",
   "ig/playr.ok/18130312160296325",
-  "ig/kinodavalko/17927959911431423"
+  "ig/kinodavalko/17927959911431423",
+  "ig/krugooc/17968876272230775",
+  "ig/krugooc/18114361415180561"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -35,7 +37,9 @@
   "f4b232222222a30b",
   "cc9e9edfc3333307",
   "041f1f8cffcf6f17",
-  "dc1611c38383a629"
+  "dc1611c38383a629",
+  "9034a661410c8ecc",
+  "86336361a1898ad1"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -54,7 +58,9 @@
   "ig/lampkrug/18104655542645770",
   "ig/kinodavalko/18113800688167752",
   "ig/kinodavalko/18024571406723110",
-  "ig/playr.ok/18104759528531371"
+  "ig/playr.ok/18104759528531371",
+  "ig/kinodavalko/17927959911431423",
+  "ig/krugooc/18122895011005412"
  ],
  "posted": [
   {
@@ -152,9 +158,15 @@
    "media_id": "18057378902820832",
    "link": "https://www.instagram.com/reel/Dg5qxeQOVt_/",
    "time": "2026-12-14 06:41"
+  },
+  {
+   "post": "ig/krugooc/17968876272230775",
+   "media_id": "18141628873569278",
+   "link": "https://www.instagram.com/reel/Dg6_dwlK3CN/",
+   "time": "2026-12-14 08:10"
   }
  ],
- "runs": 17,
+ "runs": 18,
  "token_checked": "2026-12-14",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -212,7 +224,12 @@
   "ig/spider_mem_fun/18059095289661805",
   "ig/spider_mem_fun/17963497803255192",
   "ig/lampkrug/18349855363189256",
-  "ig/playr.ok/18172426225473699"
+  "ig/playr.ok/18172426225473699",
+  "ig/playr.ok/17919599187463116",
+  "ig/spider_mem_fun/18102870722416496",
+  "ig/krugooc/18077538659748728",
+  "ig/playr.ok/18155747866539191",
+  "ig/playr.ok/17907345795392003"
  ],
  "frames": [
   {
@@ -1100,12 +1117,117 @@
     "d9b6666c27af9ba6"
    ],
    "a": "lgTJ0LW9TUK1NabMi7R6KjMVxWxJ0LoiUkeE+VW3ek2sltdBTcy1fkqRKsOSDKX5VN7NI+KMiru10HUj0o6pVebaUt9Jqa7i6DCnmh0NlWy686g1Zk4c5TWxpJyVz0eouiAhOpWZxEq0VUtILb/U3tRRGisry/0hyrKHeMyDaSfKFDZaub+JSVL7DW6mtEqRZMtIWRG3rbRZKJWkuwR6a81TlqZtAUvbkDJqzRYdLUPL5OoNsqJdM2Od0tadJL5LO7ZVPaX4neQa3vWhozZKyaXSliLKWDilJY6VF9pBWlJnJEnvyjs4o1EczvHtYtPXapy20trKR9tpZiyFunaVqj5LDdfhpJoa7A0yyaXu3Bno8nEthAnSG3E3WmuW0uRUaZncbLI6pa2qWbaiFS1aV0xvaYjGsbWQWN5qS2Td2dW+qruljjpnSstYlTUyJrmbZWVJ1LJatwSGpKKkVROazE5ztSU1SuuenLfFqVKcqNvDfKQUOZNVqJTNdyKJ3CHR3kJuT8pp2bVFSmKqsizPVuuslC1SmSlkqYhWcyxz+pJtFFZj1ZO6bJU5ytM="
+  },
+  {
+   "post": "ig/krugooc/17968876272230775",
+   "h": [
+    "9ed0f139b4b54484",
+    "01227978f8a8a870",
+    "3238343279787878",
+    "d88c0e0684802630",
+    "3663636644460617",
+    "35b2931f3d1eda79",
+    "c4cc848e9e0d6db8",
+    "cfc68f1c1c6a29b9",
+    "e0c3cdcc3a7978f0",
+    "281e1d190c1c30f9",
+    "a68c9c1e0958f0f1",
+    "ecbd9c4a4838f171",
+    "dc3c9d4c5cb07171",
+    "9a7d2919987070e1",
+    "9b946d39989c70e9",
+    "34a4e4636160c1a5",
+    "dc9999f070f89889",
+    "f0b120fc785858d1",
+    "d890b0602961e343",
+    "3271b02260c0a5a4",
+    "484ce2e044800046",
+    "89c9450203130303",
+    "303839a941450d1d",
+    "360e1e36b39b1904",
+    "5309db30b0646101",
+    "0487fe964cc4c203",
+    "3b9130d8f0e4d5dc",
+    "2033198c08880412",
+    "33d69e9e9bd90d36",
+    "9e97f2e6ec3cbc36",
+    "0c3e26ec88999878",
+    "a1841c2c26667b7d",
+    "a1a58c3cace4c6eb",
+    "c61a18f884f6b39d",
+    "c4151958383a3e33",
+    "c6d519dcccc95953",
+    "d69919f8fc5d4d1d",
+    "85973161b2b22430",
+    "93b263e466696932",
+    "260c49cccecacb62",
+    "22044dcccec0cb43",
+    "434949cdccc49293",
+    "a3056c4cceccc343",
+    "23454dccdcd89292",
+    "3131618489989c1c",
+    "98183c20222283c2",
+    "8c8c9c302a26a3c7",
+    "34642c98b0a3b3c3"
+   ],
+   "a": "Wv+iXNW5H6aSJ9VrZLaaW6/accyysdcyi2k68ZWYSut0LbW2TGRrpcPaLC6UJ/tQkdlpztJoGzPSTLRTa7Iv2zJsVQHJaqWdbjhL0VLyuSxMIzXLTDVzZrZNWouvdZnrqswsNlMnJRnKFG3OytiVIZotbNZCTRVjpBJxpkpp18YZq9icRVEqR63O2bwmYVTUqrBhkZpeJG/LaNSxNpar8GEummzqQ7UyQJlGznLG3G3lMVpSmO2pbnaZsbCnRkr+kb2Vo+oZamW/TlahlbKqSGTdxif1EMPQHI6SNSjJkydVDsrgvBHrb1raqZxp59ogNeeMC1Zgx5iUXigHeurENTlfXaRqcbNNqONUtGvMrPHSWjQm2ugtGfSkAlttM5uOVGqxPY/U2mhyl2m1TOBZSbcGn00uq8X4mypilWXV2nIpBtaBxV1XNiuqBU30VrKNzTPK0FojqZkmzkRcm7JL56S8uzBcQ2l8tlbUkzIF7XpZh/b6t2XZMq3PFGbTHAwpqZJbh6xq4z2SmFzDLCeDbmGzl1iMOh7XeYpoNSDNVfKy1G1rkjttZ7TC1nCgtMmqt3NR3Vrj"
+  },
+  {
+   "post": "ig/krugooc/18114361415180561",
+   "h": [
+    "9ec0f1797431640c",
+    "61e1e0e06408490d",
+    "61e1c1e064584909",
+    "03832004a0200636",
+    "82187873b382077b",
+    "8fc388383cf1c203",
+    "9f8ec289387cf383",
+    "1f9f8682983870b3",
+    "3c7f3f0d0532f068",
+    "1e4f3f1d06011878",
+    "7c7df7381840e1f0",
+    "6c2ea3a9f11c4f07",
+    "38cccc5ec3c3c188",
+    "381ca83c72668333",
+    "f07c3da06878e995",
+    "9898783a1964220c",
+    "c7f51b0b96c66452",
+    "6de5363335242636",
+    "e2b33b5973632737",
+    "83e331389cd87965",
+    "a0b039bcd9786a66",
+    "8ab198183c596c28",
+    "92a230317c955948",
+    "071f91b1b8b83c9a",
+    "1793617078785c16",
+    "0fb3616170787c5c",
+    "1fb643627071f93d",
+    "c1c3c3e169e28696",
+    "5ec3e735362c2c1d",
+    "2e2b7393921c148c",
+    "2eae63b7152c9c4d",
+    "8eab73131c9c4c44",
+    "12160e8ece4b9b58",
+    "0f0f658586e22626",
+    "88b2f0b1b07c7de4",
+    "3188c2f97878d896",
+    "ca62787c7859de1a",
+    "63338ae2f0b0e07c",
+    "8988f2f0f1b2ac7c",
+    "c9f2f0f0f2bc3675",
+    "84ccc0e5b62d7c65",
+    "5babc7c3e6bebc75",
+    "1b87c3c3daf2bc3a",
+    "24cdcb63637c7c9c",
+    "0303039bdb6e7878"
+   ],
+   "a": "ppTl3E9pUirr2yE1VmohlcngikmmizQ+qUUOhc/Wc2uxsM48lsdZaKddRiJYvYayccBajYpKDlU0WoWnrQRV6btXbbWbSuR+NFZbrrxIb6lJq1DWugSMu2OntVxxGu5s8DYRWlqtDalLK6bSp5ba4KQleDvHGR3n9oxNJY0zjNhTKyOd1HKT1KzVUipLKlzisik71c9mg5+lZVJyULuuchatqZNttZ/MHVVyLs5aVKqbtSldwrW147ZKSic1mss2reXewDSdg+VkJnN2xqkdUzy2w1i8h0Mzpki1lDlVOqmXUmSkTukYW2GkjMMLqrgecZfHUSjrH5Vn4hyVtHXKCttqqBVSelWVpen68mLSzOw4NY5bc8apOcZ4PIYY6deaJkVlRtoxnJmmdZYoKclZY6YUIuk5o8eePCul1Guq0+o6xcgdp6R6xo15YTLeqacVrNWU1GsremrTerzViy095cJK"
   }
  ],
  "ready": {
-  "cid": "17897408220512471",
-  "post": "ig/kinodavalko/17927959911431423",
-  "caption": "POV: надел кольцо",
-  "at": 1797230973.2327876
+  "cid": "17897424852512471",
+  "post": "ig/krugooc/18114361415180561",
+  "caption": "Когда поднял диван, а там кот",
+  "at": 1797235895.6369505
  }
 }

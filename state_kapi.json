@@ -198,7 +198,8 @@
   "ig/kinodavalko/17875730427639637",
   "ig/kloperisos/18093437681271089",
   "ig/bersokrug/18123158057006674",
-  "ig/kinodavalko/18131054855499318"
+  "ig/kinodavalko/18131054855499318",
+  "ig/smeshnyavki.01/18137435833708015"
  ],
  "posted": [
   {
@@ -526,7 +527,7 @@
    "time": "2026-12-14 06:40"
   }
  ],
- "runs": 55,
+ "runs": 56,
  "token_checked": "2026-12-14",
  "frames": [
   {
@@ -2993,12 +2994,7 @@
    "a": "rMrpcFIVW9mrdL3x0sOSOi2lbc3W1Ds4qbYRR7oOaexUudZBNZ3LYqpcXJlFWbMiKiDnk81Oljqz9kunJenWXD1WWLiuU83WRb260euMbmVljbXSknpYNW6jt83lnkXDOm0qNcw0s5qZZU51VcpKaeUy1gaTqkxZrJYyZctUtIqTrklN7IraxTIZlWKmaGW1yagPyrIUaVnlmlITkE2rqER3U+X5isotVlU72qkehUTWoGpXNnCpi0WnFkWLTiwxpMxb3GqDnYE3LbJqSbvtdVwhsZgrw01FTlNFPbUklEqbtGjRZ2en5pLKXbWqFGWOqstVwbRGSm2lMiUdVjPYmkyKRTVKa09jqLKl0JWLmmQKSyU19BrMNGwatj5C6ZGxcx6wLJfTwtqT7i2X2vRpKVzF1sLKHeVlsbVenE5CymoztZX92l7rwjEaaG1qxx1hJoqTJklVbCIZ+aQ12811b/aytapc16uybDUlW5Kmz8ZnTTlZreJiztMimYSaWi8b5TAcXKvN8oxMZ5WypJpqzRrHxXKxjDMXT9PsKKWM2+RaR72qonEGp9XGaTCaxmZJqcMdFVSxu7pqz6RczitIm5F1tC4="
   }
  ],
- "ready": {
-  "cid": "17956440891085116",
-  "post": "ig/smeshnyavki.01/18137435833708015",
-  "caption": "POV: ты настоящий Питер Паркер",
-  "at": 1797230720.196442
- },
+ "ready": null,
  "short": [
   "ig/lampkrug/18179101348457238",
   "ig/kloperisos/17992017320882299",

@@ -189,7 +189,9 @@
   "ig/kinodavalko/17945941071092545",
   "ig/kinodavalko/17941705464394356",
   "ig/krugooc/18153792394562591",
-  "ig/kinodavalko/18110641313235735"
+  "ig/kinodavalko/18110641313235735",
+  "ig/krugooc/17999442249060963",
+  "ig/spider_mem_fun/18357690013269134"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -382,7 +384,9 @@
   "8a8c848448e22272",
   "4f4627b1cd454515",
   "be3f69e2e36060b0",
-  "f8e1d1f1f1f16424"
+  "f8e1d1f1f1f16424",
+  "e0684dcb431b1296",
+  "0683c818ace8f1e3"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -507,7 +511,11 @@
   "ig/wedmydblya/18140815711658767",
   "ig/lampkrug/18509513182099728",
   "ig/wedmydblya/18233024584336639",
-  "ig/bersokrug/18156432274572019"
+  "ig/bersokrug/18156432274572019",
+  "ig/kinodavalko/18110641313235735",
+  "ig/wedmydblya/18142560067632142",
+  "ig/wedmydblya/18657642763056106",
+  "ig/playr.ok/18119807045120484"
  ],
  "posted": [
   {
@@ -1570,15 +1578,21 @@
    "media_id": "17961080205290515",
    "link": "https://www.instagram.com/reel/Dg5qRX2OmAV/",
    "time": "2026-12-14 06:41"
+  },
+  {
+   "post": "ig/krugooc/17999442249060963",
+   "media_id": "18124768441952882",
+   "link": "https://www.instagram.com/reel/Dg68VScKtQ6/",
+   "time": "2026-12-14 07:43"
   }
  ],
  "token_checked": "2026-12-14",
- "runs": 165,
+ "runs": 166,
  "ready": {
-  "cid": "17958299904055818",
-  "post": "ig/kinodavalko/18110641313235735",
-  "caption": "POV: Ваня пытается оправдаться",
-  "at": 1797230769.7706943
+  "cid": "17958309381055818",
+  "post": "ig/spider_mem_fun/18357690013269134",
+  "caption": "Когда говоришь, что не спал",
+  "at": 1797234289.810966
  },
  "frames": [
   {
@@ -7000,6 +7014,114 @@
     "9c8d8b9b11a1a505"
    ],
    "a": "KyXQlrROWnmXirYUcVf1uhKkCcpoOSWHxeheZbOzlNZl1zprVKnK6stkdVskmawyUmdxm6WIkkitUmpkVTNGuSWMGlfFrEnx9melmpW4ela2Y0rVtqjy1KFGhXZLqdSabk0znUaTu0KqTEVKGzVMnqlgM8nUt4FJ89C2bnFVJVIa5Q2bqKqvWNVUV6cuU1KuRdc7rdGIruzLRjQVTbW2+vJNmTKlr4qaW8VN3ba2tHJbOyolVG3VdqubVGmLrCwaTKmM9LJGcwmUcrN6jfRpuk6ttVi2EjulwirU9EldNgpyQovf+PJFJdNI9u5ZvAFTOy2K8qmKrn31uUJMrqdM41Mcudg1YWbui7xwkk11yixfwWU+jqs4nr+I2mMxnEGenbPj2JJGarzF39bhPRnhdlJLPYnq4JUzlWaCvGidMkWb2GUjyNzKjzW2s1Jmqo9OWg3tWGW0nlvrcYWKVIHKUiowipo="
+  },
+  {
+   "post": "ig/krugooc/17999442249060963",
+   "h": [
+    "76dcf1713cb56564",
+    "e1858c948e0e3c2c",
+    "c6d246c594075c3c",
+    "73b1b1614917170f",
+    "733194b6e6c69606",
+    "31119692e3c38b83",
+    "339592b2e7c39b87",
+    "c4909474e88c8c8d",
+    "b989cc90dad2d0c4",
+    "26a6e40e4eccc8ca",
+    "aca6e64c4cc9c84a",
+    "a686b7642466ce8e",
+    "464333b40666c4cc",
+    "4f491b921233e2c4",
+    "2d841c99ac9cbce4",
+    "868f51693070e0b8",
+    "42a28a8a48c8d0ea",
+    "3b75213353b9b2ba",
+    "f6ca62c16161f961",
+    "9969c15160c180e4",
+    "6c4c186a2839f170",
+    "199d35658c1cf1f2",
+    "069698a9d81872e0",
+    "23c3dcdcac0cccc8",
+    "3b2b3a989e33e323",
+    "e4ccd7b2e07961c1",
+    "6cbc3264e161e3c3",
+    "dcde66657173c181",
+    "b8ae4cc9f3e28705",
+    "b89cacc9e2e4c687",
+    "70b84cc9a26666c6",
+    "70783cc98266c2c2",
+    "c8983ccc81e3c6c3",
+    "498cbc5d7bc4c062",
+    "c9ec6c3f72604013",
+    "397c0c8e46404307",
+    "5b58387ea4c1434f",
+    "4673b8354c81838e",
+    "0d677172ea93868e",
+    "8d253170f889828e",
+    "2633585974c1c346",
+    "6319989c7ce0c147",
+    "43599cbcfcc0c147",
+    "30a7c7dbf5e48878",
+    "32226447455386e6",
+    "da513133b3eb6634",
+    "b4b6676766ccd973",
+    "e4e66747108989d3"
+   ],
+   "a": "W2kpnK3wVePUTGodq7pkc9fQbUqyppKVVSwsWzGXpkP55FgJJ7mUB1izRfRVo9pYrHVYnfPip1Rni9hqnsHpOziGSjm2WK0tcw7jREZ6kJpJRUilpFLXOkuvreRS00vJZBuy0GTiWx0ztYVN6jobqSrnlipEtzzxkQemMddnq7xYpyZTZdGULNwoVb2WY6rGcZlTHqGfZlV5YpCiShWnaDydlbJ70g1NJ6XdMueM2FgsJytz0960apyYScVnmVMuDtmw0qs2Ocl03lkpW7GtwlZcKmoePqaVlD1L3qmIVmZkBqVxSnmTna5mW5ytJ/bx6DJaS0tMramqUikdTcbWYauy1FVOjZVAKurHVEq+wXEtGbSOuWBZxW45tGI2xVs5U46t2VnVtpKZHVYuSmRkojVDCntTqZkwlt1sRmmokV6mGVTmKg6KWYt4R4J8IhidNbfhyJm4kWZumYkXKXpUsKrXfExJGzPdNWXawzEmJVXaqtIRbYC2b1LeWrmrR2msthIzyn1lS4VNTaQGtVTMKNuSVcM="
+  },
+  {
+   "post": "ig/spider_mem_fun/18357690013269134",
+   "h": [
+    "8704a4f4f8ccd072",
+    "898898384eac6cf0",
+    "8988993046cce8e1",
+    "8390993056cce8e1",
+    "8b91913056cce8e0",
+    "060808098c9adcd9",
+    "82819131c4dadae2",
+    "81919131564ceae0",
+    "8391913156ccc8e1",
+    "83919130564c6aec",
+    "b341c0e0f058f030",
+    "b181c0e0f018f260",
+    "828191304c4c486c",
+    "80819130c4d8584c",
+    "24008004848c98d4",
+    "0e0808048c98b0d4",
+    "839191b0444c6ce8",
+    "821191b0444c48e8",
+    "45c5c0c1e07c5ee4",
+    "55cdc0c0e07c5cf1",
+    "81581910cc4ce8f1",
+    "801019304c4c68f0",
+    "83135850c387cfdf",
+    "91111850c183c7cf",
+    "03135050c387cfdf",
+    "0662a0908686dcdb",
+    "098898186cece9f1",
+    "018818980e6cecf1",
+    "818819181e6ce8f1",
+    "90c09130e69a5ac8",
+    "808088a6ae9894de",
+    "86864444561e9ffe",
+    "060c00048c9894d2",
+    "061c18081e1e9efc",
+    "82820e04470b9f9e",
+    "0604080c9cb0b4c8",
+    "228008048c9894cc",
+    "15252000c0e0f078",
+    "11276100c0c0f078",
+    "1903610080c0e078",
+    "0727c59123271912",
+    "0b0f04081867d743",
+    "c789820619101818",
+    "e7c4808589980808",
+    "f1e02022e6a646e6",
+    "cb87000c14332121",
+    "fbf180202266c6c6",
+    "81c19010544d48ec"
+   ],
+   "a": "LbPaxK5ZdaSpRrOClmpMGUuu1IFrSpY8qTNS7u2V2iNlx+zYU7EnTCnbXKawVIt3bMkdqZUWtpQ5U+WwjDRJibq23iRl6t5cmHI2tZspKuVVTq2y130yze1OWaWnclwubJlThlNL7Hk9sawmW9MzXozMciI7n09v69jlrhYVGkpGECGvLa+aNF5GaaMVS0IltdaQuWIifcy5haZyTB1uXVWF2EJmfIrhtpbJbVOD7lZ1d8MJII/dyCdwaoGs0tMJUfs5J5KkxlBrzOraDTdtpLOBhHJMGTu/qYRVSU35smQymmWzimCUUXQjl+QSXatK5YeZUDz9yMZKubUol2nOZqW1WltlyrhNsXXGsmNrnIprJzn408SkZHub3YakFVI7qeTLU21jHKqSRUS1s2rl0rgxDtbZzS0bQqzl6KYzFQ1tZJlSdqGqGqUlW8lYg6L2KXmWr4haad7TeGJOKrXVVtnDZY0L+7FRTlotpSonyZo6J5Xh1l5hq+qcal0="
   }
  ],
  "short": [
@@ -7026,6 +7148,11 @@
   "ig/krugooc/18124430923979827",
   "ig/playr.ok/18004656567047795",
   "ig/spider_mem_fun/18064402754645713",
-  "ig/smeshnyavki.01/18121893629092210"
+  "ig/smeshnyavki.01/18121893629092210",
+  "ig/lampkrug/17914316958656441",
+  "ig/lampkrug/17926772226464045",
+  "ig/lampkrug/17967166800213393",
+  "ig/playr.ok/17867537388696437",
+  "ig/spider_mem_fun/17951471466074144"
  ]
 }
