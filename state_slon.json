@@ -15,7 +15,8 @@
   "ig/kinodavalko/18117717818601090",
   "ig/kinodavalko/17978810046151720",
   "ig/kinodavalko/18139132924722064",
-  "ig/playr.ok/18130312160296325"
+  "ig/playr.ok/18130312160296325",
+  "ig/kinodavalko/17927959911431423"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -33,7 +34,8 @@
   "c46449ccccdc59c9",
   "f4b232222222a30b",
   "cc9e9edfc3333307",
-  "041f1f8cffcf6f17"
+  "041f1f8cffcf6f17",
+  "dc1611c38383a629"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -144,10 +146,16 @@
    "media_id": "18122141482807399",
    "link": "https://www.instagram.com/reel/Dg5j0J0BlWB/",
    "time": "2026-12-13 19:41"
+  },
+  {
+   "post": "ig/playr.ok/18130312160296325",
+   "media_id": "18057378902820832",
+   "link": "https://www.instagram.com/reel/Dg5qxeQOVt_/",
+   "time": "2026-12-14 06:41"
   }
  ],
- "runs": 16,
- "token_checked": "2026-12-13",
+ "runs": 17,
+ "token_checked": "2026-12-14",
  "short": [
   "ig/playr.ok/18024622013733364",
   "ig/playr.ok/18651366847055505",
@@ -1038,12 +1046,66 @@
     "f05082c0e0f0f2f0"
    ],
    "a": "IoRNUVlCmOpWKcg2bku1uVlVrmVZLbYSutFILUitt1a0U0mtU6ypU665Wq2luLZtWUZK6dcYSLu2xFrKEj0dMaHoxjJL5bioTl9SW62kIz3R2m7h6UupNtJKQrGVKy1totSaHtG6TEUmCYUsatLHkpltCilWl7dWZbFpHZLKZZqWba2aWtGp5VudNpXEyo1b0qS0pWffqRTe6mJrteWNlnol1NZMNawwOYrJTqY2UrlSXaStySJTCk7qsRQrxSUpxqoptZRuAaFsWsuaVjYu1NGGamkhVbztUmprlrVh2jwmn8hSUo+pLPzaPbVKC1JpGZbOytWqsjUxwWUdmIvNVLImJ0tFYiol8iWksuvW1LqrWnXtqYXeZhgzt2xVWi3wVJiZ9aXUSmtVLtqSteoiK2eVXIstsZI1pVJhVaXO2lNKsTXMyjRUkw=="
+  },
+  {
+   "post": "ig/kinodavalko/17927959911431423",
+   "h": [
+    "1070e46061242c67",
+    "1630348049202167",
+    "9410b48049202167",
+    "9410368441282967",
+    "9490348041202127",
+    "149a348041262427",
+    "1e9a1d9201252425",
+    "14953494012b2825",
+    "141034844928296f",
+    "1610348401292869",
+    "36343e942129296f",
+    "1f1d3c1c356b6869",
+    "93d1f09ea30c2d6b",
+    "3dd1f89f01092869",
+    "7913368c18112269",
+    "393d37870c0c2863",
+    "993d33874c0c2c67",
+    "18988c070b0e2863",
+    "1d13309449262567",
+    "161c3694492a2567",
+    "179034940109286f",
+    "1790348401092867",
+    "1690358401092827",
+    "1792369401092823",
+    "169a379401092027",
+    "9f9a1e9401092027",
+    "9a9a1f9405292027",
+    "9b9a1a9604292427",
+    "3c346c09934d494e",
+    "3e2561031717333f",
+    "69656d2dcd4c1737",
+    "73f8e06622035d0d",
+    "7668e0a0e243d7c9",
+    "6960e21382090d17",
+    "78796907cd0e1f07",
+    "594a4706c3713707",
+    "4cda0e0e8bd79cb3",
+    "4d48da068b93dd99",
+    "b8f8fcecddfff39f",
+    "d8f0e02020b0a4a3",
+    "c8d60e2f838dd9e3",
+    "d8d2060e23ad99d3",
+    "d6f8960e07279993",
+    "d6f0164e07279bb3",
+    "d7d8960e0f279b93",
+    "c7d8960e07279b93",
+    "c9960e0707bb93c6",
+    "d9b6666c27af9ba6"
+   ],
+   "a": "lgTJ0LW9TUK1NabMi7R6KjMVxWxJ0LoiUkeE+VW3ek2sltdBTcy1fkqRKsOSDKX5VN7NI+KMiru10HUj0o6pVebaUt9Jqa7i6DCnmh0NlWy686g1Zk4c5TWxpJyVz0eouiAhOpWZxEq0VUtILb/U3tRRGisry/0hyrKHeMyDaSfKFDZaub+JSVL7DW6mtEqRZMtIWRG3rbRZKJWkuwR6a81TlqZtAUvbkDJqzRYdLUPL5OoNsqJdM2Od0tadJL5LO7ZVPaX4neQa3vWhozZKyaXSliLKWDilJY6VF9pBWlJnJEnvyjs4o1EczvHtYtPXapy20trKR9tpZiyFunaVqj5LDdfhpJoa7A0yyaXu3Bno8nEthAnSG3E3WmuW0uRUaZncbLI6pa2qWbaiFS1aV0xvaYjGsbWQWN5qS2Td2dW+qruljjpnSstYlTUyJrmbZWVJ1LJatwSGpKKkVROazE5ztSU1SuuenLfFqVKcqNvDfKQUOZNVqJTNdyKJ3CHR3kJuT8pp2bVFSmKqsizPVuuslC1SmSlkqYhWcyxz+pJtFFZj1ZO6bJU5ytM="
   }
  ],
  "ready": {
-  "cid": "17897266062512471",
-  "post": "ig/playr.ok/18130312160296325",
-  "caption": "POV: вышел на улицу зимой",
-  "at": 1797191407.4173563
+  "cid": "17897408220512471",
+  "post": "ig/kinodavalko/17927959911431423",
+  "caption": "POV: надел кольцо",
+  "at": 1797230973.2327876
  }
 }

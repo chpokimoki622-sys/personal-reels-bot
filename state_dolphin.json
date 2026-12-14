@@ -171,7 +171,8 @@
   "ig/kinodavalko/18345822973286386",
   "ig/kinodavalko/17912760852657482",
   "ig/vikunyamil/18136480363738626",
-  "ig/playr.ok/18105089825063831"
+  "ig/playr.ok/18105089825063831",
+  "ig/kinodavalko/18072616220501176"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -345,7 +346,8 @@
   "e4a5e5e199991938",
   "be86868bd9c7471f",
   "eaeac8d8d0868ef0",
-  "7c4b30b28207490d"
+  "7c4b30b28207490d",
+  "a4261793d2b37107"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1428,19 +1430,25 @@
    "media_id": "18042559811656691",
    "link": "https://www.instagram.com/reel/Dg5jdwmh6Y1/",
    "time": "2026-12-13 19:41"
+  },
+  {
+   "post": "ig/playr.ok/18105089825063831",
+   "media_id": "18113659616280164",
+   "link": "https://www.instagram.com/reel/Dg5qauEO6wr/",
+   "time": "2026-12-14 06:41"
   }
  ],
- "runs": 163,
- "token_checked": "2026-12-13",
+ "runs": 164,
+ "token_checked": "2026-12-14",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117279604946617",
-  "post": "ig/playr.ok/18105089825063831",
-  "caption": "POV: тачка лучшего друга",
-  "at": 1797191220.2952654
+  "cid": "18117380869946617",
+  "post": "ig/kinodavalko/18072616220501176",
+  "caption": "POV: когда папа решает всё за маму",
+  "at": 1797230817.6559353
  },
  "frames": [
   {
@@ -6796,6 +6804,53 @@
     "3333074fa3b6dcf1"
    ],
    "a": "rZbMbTXJ2pQ0a52Wak1c2YpuJbYa45Ja5cUFK0tZWGdLSZbWpKmnVXGciqvVlpoVVGW1qs3mqqZNaLLRS1ttCbbG884NMUyKlSWl1motaxuVkmpN2YamK1uWdq21aQuZqVYUtvXClV3uqitN3aK3PULWiWxCkzVd1mW52mWj32taPcVKNR1KirOSfG9juUkVfVIShVB1iW2S8qzMlRxSq4OyVLPrLWVa1sWtZkgysymKmkhlc6lUzQpVKqrVZHK2GMumlO1YUotHo0nGtjGtKppXTauytkxRmba3mUppNdc4rdNzKYvmeElOsrVck2sn5GoalZSaLcyaqjBdSltNpnvJ5TkWV5kjy66iVVSimXLpk1ZtdZaCNmlNdlKmLTm11CpKapXSjJ06K21FfUOiwrJZTbISr+o09RFIC+RpRqOReqaUMw2JZnNmzppxU8yts2RLiyY728EsXtLBSVo="
+  },
+  {
+   "post": "ig/kinodavalko/18072616220501176",
+   "h": [
+    "317173331c3e27a6",
+    "3753331793a37bf2",
+    "b7333313a22b6ae8",
+    "b4302215a12062b2",
+    "b1322214a72562e2",
+    "f0381616a16462e0",
+    "b0391714a36566e0",
+    "b1391316a16262a3",
+    "b1301113a34a6ba3",
+    "b1310513a23b7be2",
+    "b0310533a37b7be2",
+    "d1310312a37b7ba3",
+    "f3d35313a37b7be2",
+    "f1b92133a37b73e2",
+    "313171332373d3c2",
+    "9193537b2921c9cb",
+    "8f4d3c140425ed99",
+    "0c2c9191116002f2",
+    "1401021059c9a5d1",
+    "38f9851858cf87f8",
+    "38f9851858cfe7e5",
+    "39f9811a58cfefe5",
+    "39f9811858cfefe4",
+    "b9f9811a58cfefe4",
+    "b8f9851858cfefe4",
+    "38b98598986f6e32",
+    "b1a906060d8dcde9",
+    "33b343063287cef2",
+    "31b1450732938ee9",
+    "b8a043031193c7b3",
+    "30a345031a99c1b2",
+    "30a365011b98c9b2",
+    "38b325031b8b8ec2",
+    "3cb1a70819898cc7",
+    "d622a6c6968a61f3",
+    "d622a6c6168a61f3",
+    "c6b2a6c6968a49f3",
+    "e242d2c6868a49f3",
+    "e242c3c68c867169",
+    "e343ce4c998f71e9",
+    "e1e36cfc9c1e23a7"
+   ],
+   "a": "Tupbqi8V5hVYXaPz1oop0TkdKbWxy9waTbKKTFojkaQm003dl2g4R3Xc5FufJkvaRN3LMzScs0ucLCX1dGWZ2HIShhtRypg2NjqTjexZFssqNjTI0yin+k0VtFoRp1ZVkIlDU3S0jWpGW8q1xEgXIyyjs7Suxcss3coUlTbR6s5TPa0zKI+pWsI4VaKoRjNjVI1aLCm+tVnIdFLC9aJmVWqpvl6Kq/XlSRQbaWyWoylVVcyaM9U0Ksq665lFkZFuLcOqMFK1rSS2mE1Nqu7U3G3TFSwplSIr3b7SUird9Y21JMroUR+qWhJzZK1oRJcxLc77/EQTkiFT1i3pFW0iisgk0lYz6k2VqrjlYcWYEk8satKSNzRLz9gqJaJzWdzKa5OtZdbakC1jMzmVpU0yftojNWza0hR5vVMstVDHe9OKTA=="
   }
  ],
  "short": [
@@ -6825,6 +6880,7 @@
   "ig/playr.ok/18151389241612490",
   "ig/lampkrug/17875726188643337",
   "ig/playr.ok/18122250916807602",
-  "ig/spider_mem_fun/17998291593025847"
+  "ig/spider_mem_fun/17998291593025847",
+  "ig/kinodavalko/18451379806125492"
  ]
 }

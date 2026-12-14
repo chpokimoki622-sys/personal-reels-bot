@@ -57,7 +57,8 @@
   "ig/kinodavalko/18188456296425913",
   "ig/kinodavalko/18019764812958509",
   "ig/kinodavalko/17992616799119800",
-  "ig/funasta02/17982651231172945"
+  "ig/funasta02/17982651231172945",
+  "ig/smeshnyavki.01/18137435833708015"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -117,7 +118,8 @@
   "c094c1c96dfa7a3c",
   "d2a2232326256119",
   "bcbe63e7f2bc3e32",
-  "34e9c9ec8607e4e4"
+  "34e9c9ec8607e4e4",
+  "e0e464366666e4e0"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -193,7 +195,10 @@
   "ig/playr.ok/18040770023905033",
   "ig/kloperisos/17951827854376230",
   "ig/cool_kryg/18148214404593692",
-  "ig/kinodavalko/17875730427639637"
+  "ig/kinodavalko/17875730427639637",
+  "ig/kloperisos/18093437681271089",
+  "ig/bersokrug/18123158057006674",
+  "ig/kinodavalko/18131054855499318"
  ],
  "posted": [
   {
@@ -513,10 +518,16 @@
    "media_id": "17975555483962132",
    "link": "https://www.instagram.com/reel/Dg5jLQNhRWa/",
    "time": "2026-12-13 19:40"
+  },
+  {
+   "post": "ig/funasta02/17982651231172945",
+   "media_id": "18037088336912140",
+   "link": "https://www.instagram.com/reel/Dg5qIVLO8Fi/",
+   "time": "2026-12-14 06:40"
   }
  ],
- "runs": 54,
- "token_checked": "2026-12-13",
+ "runs": 55,
+ "token_checked": "2026-12-14",
  "frames": [
   {
    "post": "ig/krugly.prikol/18128039548903219",
@@ -2926,13 +2937,67 @@
     "f868c7c71b13372e"
    ],
    "a": "qcSXYuACVO2mtEEZnWnqjOs2hZ1lY6JGb6Fc+bM2xce4aGJXJT1H2RQs67IXzW1zyiqk1I5jU6myUqWHUjoq3YzMslLF04xmMpUlLaVHXpE1jVd7YsasY1VPrWbKuWrcZRnWxpxUG+tjpGlliClllZp7lSrf3BSSukwTs65Wu/Uxa2wlCcHSmrZH8LBmRlKISTW2QlWpmVY0uSottq1JQpCNahpJzWo3pXpYqZlkZdtYJWuVtmoJ2aYktIZNsdzKFnHjzOWwmixDlzRJW1LukkVtvC4ascuykkTvZTaROU2sTtLSbSOSNGaZLWW1mkjFtrh3ZyjWZWqcjWExdyQO22lVzpqUbM5wacthpdkuzIlWWrqGkbWTcWhO8OIHYYOQTEk0pzHWysmSxtnyVamqHclcspdZk9ZsboOlfSqpT1SUuA6+SUwUsfeq2FYVIU2WUGm2VZOGKKmnTKx2U0nbuqQ1QppZ6bY6qcRWkuNfacTSuxRjI54sN87xkW0ghM8YMpI9WdQG"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18137435833708015",
+   "h": [
+    "3e2623c74f4bceca",
+    "c466667377b7b7b6",
+    "e4c666e667676766",
+    "7262333773b393b3",
+    "6273b33133d3db73",
+    "3333193919191919",
+    "31191a3959495959",
+    "b13158385d495979",
+    "7061313939595959",
+    "c26b33737bb3b3b3",
+    "c2c267f37333f3f3",
+    "ca63f173f3b3f3f1",
+    "ca63f7737373f363",
+    "d6c7e3f2776766e6",
+    "c6e4e3e767676666",
+    "c464e6eb672727e6",
+    "6624757ba3a7a6a6",
+    "71b434bcb3d4d6c6",
+    "bcb7373736342e44",
+    "b133f32111c1c7cf",
+    "9ab9b191d8e1e7c7",
+    "c8789089c8e6e7e3",
+    "7079c99a6066e7e7",
+    "78344149614647e7",
+    "99f9d88888e66767",
+    "7363231333cfce8e",
+    "5ba3130323cfcecf",
+    "db8b331a4ec68e4e",
+    "9312331656ce8c0c",
+    "a6a686e7269e8c1d",
+    "ccccaccf5c38383c",
+    "79ebb919e3c70767",
+    "99f19189e1e70763",
+    "c959705969e62727",
+    "7298b49984e68727",
+    "18336570c64e8f97",
+    "73736e362c8d8d97",
+    "524625170ccdcdd7",
+    "d1416192c7462647",
+    "90c0251b43078726",
+    "2436cccda70747cb",
+    "486025cbcf0e46ce",
+    "5051491b97cf0e8e",
+    "0151434b93ce4e8e",
+    "1253423a97ce4e86",
+    "3105e3e5252425e5",
+    "9c9c1e672b4b4f37",
+    "fafa8da6a6aeadcc"
+   ],
+   "a": "rMrpcFIVW9mrdL3x0sOSOi2lbc3W1Ds4qbYRR7oOaexUudZBNZ3LYqpcXJlFWbMiKiDnk81Oljqz9kunJenWXD1WWLiuU83WRb260euMbmVljbXSknpYNW6jt83lnkXDOm0qNcw0s5qZZU51VcpKaeUy1gaTqkxZrJYyZctUtIqTrklN7IraxTIZlWKmaGW1yagPyrIUaVnlmlITkE2rqER3U+X5isotVlU72qkehUTWoGpXNnCpi0WnFkWLTiwxpMxb3GqDnYE3LbJqSbvtdVwhsZgrw01FTlNFPbUklEqbtGjRZ2en5pLKXbWqFGWOqstVwbRGSm2lMiUdVjPYmkyKRTVKa09jqLKl0JWLmmQKSyU19BrMNGwatj5C6ZGxcx6wLJfTwtqT7i2X2vRpKVzF1sLKHeVlsbVenE5CymoztZX92l7rwjEaaG1qxx1hJoqTJklVbCIZ+aQ12811b/aytapc16uybDUlW5Kmz8ZnTTlZreJiztMimYSaWi8b5TAcXKvN8oxMZ5WypJpqzRrHxXKxjDMXT9PsKKWM2+RaR72qonEGp9XGaTCaxmZJqcMdFVSxu7pqz6RczitIm5F1tC4="
   }
  ],
  "ready": {
-  "cid": "17956330167085116",
-  "post": "ig/funasta02/17982651231172945",
-  "caption": "POV: повторил тренд",
-  "at": 1797191070.200437
+  "cid": "17956440891085116",
+  "post": "ig/smeshnyavki.01/18137435833708015",
+  "caption": "POV: ты настоящий Питер Паркер",
+  "at": 1797230720.196442
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -2959,6 +3024,12 @@
   "ig/kinodavalko/18141492574726613",
   "ig/kinodavalko/18148837687581287",
   "ig/kinodavalko/17997673145843816",
-  "ig/cool_kryg/17890392063626223"
+  "ig/cool_kryg/17890392063626223",
+  "ig/cool_kryg/17981178281935136",
+  "ig/kloperisos/18119455895622205",
+  "ig/bersokrug/17978652722947665",
+  "ig/bersokrug/17947025364401184",
+  "ig/bersokrug/18127706843057091",
+  "ig/bersokrug/17959122162342756"
  ]
 }

@@ -188,7 +188,8 @@
   "ig/kinodavalko/18233551936334724",
   "ig/kinodavalko/17945941071092545",
   "ig/kinodavalko/17941705464394356",
-  "ig/krugooc/18153792394562591"
+  "ig/krugooc/18153792394562591",
+  "ig/kinodavalko/18110641313235735"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -380,7 +381,8 @@
   "c4a271f8e5c6cadd",
   "8a8c848448e22272",
   "4f4627b1cd454515",
-  "be3f69e2e36060b0"
+  "be3f69e2e36060b0",
+  "f8e1d1f1f1f16424"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1562,15 +1564,21 @@
    "media_id": "18130356187677984",
    "link": "https://www.instagram.com/reel/Dg5jTRwh9_V/",
    "time": "2026-12-13 19:40"
+  },
+  {
+   "post": "ig/krugooc/18153792394562591",
+   "media_id": "17961080205290515",
+   "link": "https://www.instagram.com/reel/Dg5qRX2OmAV/",
+   "time": "2026-12-14 06:41"
   }
  ],
- "token_checked": "2026-12-13",
- "runs": 164,
+ "token_checked": "2026-12-14",
+ "runs": 165,
  "ready": {
-  "cid": "17958193407055818",
-  "post": "ig/krugooc/18153792394562591",
-  "caption": "POV: впервые надел VR очки",
-  "at": 1797191144.5311532
+  "cid": "17958299904055818",
+  "post": "ig/kinodavalko/18110641313235735",
+  "caption": "POV: Ваня пытается оправдаться",
+  "at": 1797230769.7706943
  },
  "frames": [
   {
@@ -6941,6 +6949,57 @@
     "7838b89090b0a0a0"
    ],
    "a": "J032kplKkGJMvSc9a3Hcosyaycpqd5O9J9zMgrbyVzuzVp1WK+NN2cppO6ukSslaKrUKa1XNlaqVtCO1unZMs8ZIsjarZGSt1NfNW2iKl0lHWcKpG6rmBrlkM7YeMnY1qDaWhR7OKWltb5e2tTJQVpQWas3bya3pbKmK0XJ8aqmtyEIeleqVcltVaZy5ak5Gla1cUepEK3WQqwZra6mVVtFW1lKtNa2VayZca6QsSopbWuUZUlq11ZI3RVuKWiOitCJtXUbbwdQ7pSimnqq1H/JyslZUNmmQG+nMi6TWU9azZKetqa9WGaiSNktXRkm3u1wpK9KeTJW0lKqUtFRdrQ1NMVROUmLr5uxgNckmba1mpZFbElIZud1OLXK0ktNk1ZZjF6qtLAkX7pKW1Flba87Y+JYlTbTE3TpJW9KLRfrvYbjau+emtPQ2RYe0VQttW1G0tnsX5srWymEbUSWpdampzJJZL0ud1lq31qk2to1bU/kCs9o1ukitpmw3uUqxtXJtRc2qlklbk0mrtmQ="
+  },
+  {
+   "post": "ig/kinodavalko/18110641313235735",
+   "h": [
+    "73a3e70626a7a60d",
+    "e0e14df1f1e3e1e1",
+    "b9b0f0f4e4e4e767",
+    "e0e0e4e4c5c6e7c7",
+    "7870f2f262626367",
+    "7970f2f2f2f2b373",
+    "7451f2f2b2b2b373",
+    "69f0f0f2f2626373",
+    "e9b0f0f262626367",
+    "e0b0f4e6666467e7",
+    "b2b0f462626667e7",
+    "f0f0f666e66767e7",
+    "e0f4f6e262637367",
+    "71f0f2f262f37373",
+    "84cccccccececece",
+    "8ede9e9e929c969f",
+    "c6ca8e9e988cac8f",
+    "c6cece8fcdc6968e",
+    "e2e7e7c7cec657c6",
+    "e26767c7c3c9cfce",
+    "d8f4fde8e9d9f9f9",
+    "aeba71fcfc6ccdcc",
+    "5c74e0e8f8d8d999",
+    "dce8ead2f0b2b39b",
+    "7998dad3b4a4a7a7",
+    "e6e0e0aea3a3a3a6",
+    "7270f4b6f7a1a3a6",
+    "7978585253d0b1b3",
+    "28b958dbd0d2b2b3",
+    "a4a0e8cc8ed6c6a6",
+    "c98830786061c172",
+    "f4f0c808307060c1",
+    "e0e8f9993160c0c1",
+    "e1e1f19171e0c0c1",
+    "e0d1f13371c1c183",
+    "c0f1b133c3c1c182",
+    "d2c0e32362c38383",
+    "d3c1e36366828387",
+    "97a5e7e644c68287",
+    "97a5e7c64cc6a687",
+    "d3e5e36766828385",
+    "c2d3f33362c3c386",
+    "d0d3e36666c38346",
+    "a1e7e72663c1a386",
+    "9c8d8b9b11a1a505"
+   ],
+   "a": "KyXQlrROWnmXirYUcVf1uhKkCcpoOSWHxeheZbOzlNZl1zprVKnK6stkdVskmawyUmdxm6WIkkitUmpkVTNGuSWMGlfFrEnx9melmpW4ela2Y0rVtqjy1KFGhXZLqdSabk0znUaTu0KqTEVKGzVMnqlgM8nUt4FJ89C2bnFVJVIa5Q2bqKqvWNVUV6cuU1KuRdc7rdGIruzLRjQVTbW2+vJNmTKlr4qaW8VN3ba2tHJbOyolVG3VdqubVGmLrCwaTKmM9LJGcwmUcrN6jfRpuk6ttVi2EjulwirU9EldNgpyQovf+PJFJdNI9u5ZvAFTOy2K8qmKrn31uUJMrqdM41Mcudg1YWbui7xwkk11yixfwWU+jqs4nr+I2mMxnEGenbPj2JJGarzF39bhPRnhdlJLPYnq4JUzlWaCvGidMkWb2GUjyNzKjzW2s1Jmqo9OWg3tWGW0nlvrcYWKVIHKUiowipo="
   }
  ],
  "short": [
@@ -6966,6 +7025,7 @@
   "ig/kloperisos/17914632063670107",
   "ig/krugooc/18124430923979827",
   "ig/playr.ok/18004656567047795",
-  "ig/spider_mem_fun/18064402754645713"
+  "ig/spider_mem_fun/18064402754645713",
+  "ig/smeshnyavki.01/18121893629092210"
  ]
 }
