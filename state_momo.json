@@ -197,7 +197,8 @@
   "ig/playr.ok/18100240340535950",
   "ig/krugooc/18119517641468573",
   "ig/krugooc/18146954050587934",
-  "ig/kinodavalko/18097104392170511"
+  "ig/kinodavalko/18097104392170511",
+  "ig/kazinak2026/18388434079235445"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -398,7 +399,8 @@
   "92920969c14d8de0",
   "034160585c046d9c",
   "8c8d4df0e24a68cd",
-  "61e1a476d4dccc8c"
+  "61e1a476d4dccc8c",
+  "61e1cbcae1f1dae0"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -532,7 +534,10 @@
   "ig/krugooc/18080314604749744",
   "ig/krugooc/18104583839635791",
   "ig/krugooc/18119517641468573",
-  "ig/playr.ok/18406370098206128"
+  "ig/playr.ok/18406370098206128",
+  "ig/smeshnyavki.01/18126935380992798",
+  "ig/smeshnyavki.01/17873831988647817",
+  "ig/smeshnyavki.01/18120677668966695"
  ],
  "posted": [
   {
@@ -1631,15 +1636,21 @@
    "media_id": "18143176450684573",
    "link": "https://www.instagram.com/reel/Dg8B3NzNPO3/",
    "time": "2026-12-14 18:41"
+  },
+  {
+   "post": "ig/kinodavalko/18097104392170511",
+   "media_id": "18363698218169663",
+   "link": "https://www.instagram.com/reel/Dg8IEiRP2F4/",
+   "time": "2026-12-14 19:40"
   }
  ],
  "token_checked": "2026-12-14",
- "runs": 173,
+ "runs": 174,
  "ready": {
-  "cid": "17958446937055818",
-  "post": "ig/kinodavalko/18097104392170511",
-  "caption": "Когда послушал врача",
-  "at": 1797273876.1768723
+  "cid": "17958457068055818",
+  "post": "ig/kazinak2026/18388434079235445",
+  "caption": "Когда опоздал в школу",
+  "at": 1797277465.3513627
  },
  "frames": [
   {
@@ -7491,6 +7502,60 @@
     "e0e0e273735c968f"
    ],
    "a": "KTikuVmWWjdSMmslRNmp4uYGE0FSpi0czfIsxzO/q+BSzcQ4LkfVbqmdTCaUmqLOStXVaJQ2qrkrY9EibIW7jvYOJEFbdamsRWKrm1RdKq9dDCufXGTWAapFTb7HaCa2VGWHY5rac5RMMrRNU7rLyd3lorpPWZSu6aZyUVMerUHD/A6xF2eZKiojtF2pIk3mFsl79Oc5qTzW4M2sVkNbuJb6rZ8qYKkZG87dcJaFTUnkuErjFSIHN9KcqENtPaSyW0XU2as8LeNWY1Zbq5dlvOLZlWamblmfclEsvbRS3iojNnUJucJGu0zRkqooVXVJjmtSTTP3raxWGWoxnkar4SmdRL6TAm4hZSNpwdbGazOsRFI6i5CrRAYlWe7NuuodBedMKpZUCmMRJapOmZRiqVyt2VompNumlFkusFevi9GpVDSNau+3MvtMViab1q1AbI0Su1KfrcgtrfIuDctyuMnUllVtTbXEezryQgkVq+dEvbweBuNNcbOmSdUUn6qtW6n6Ehl41EWtp02fUnirobROW7ekbHLdRUanPQ=="
+  },
+  {
+   "post": "ig/kazinak2026/18388434079235445",
+   "h": [
+    "b064088af8d90938",
+    "868c9cd9c6e8dc9c",
+    "c19396cce4e1e8d9",
+    "c08c89c9e1e0e1f1",
+    "f3c1cbe3f3f67373",
+    "98b871e3e1f3f3b3",
+    "b2a393e3b3f377f3",
+    "704d8c8ec9d9c8cc",
+    "e0601530b3b1b9f8",
+    "e0202530b3b9f8fa",
+    "706260fab9b9f87c",
+    "b8f150cdfcfcbcfe",
+    "594cfcfcfcb67f73",
+    "dcbc7e7f777ffffc",
+    "78fcfceefffffab3",
+    "25252592d0602f18",
+    "25252592d0602f18",
+    "25252592d0602f18",
+    "25252592d0602f18",
+    "25252592d0602f18",
+    "25252592d0602f18",
+    "25252592d0602f18",
+    "25252592d0602f18",
+    "25252592d0602f18",
+    "a06e3e9bd0602f18",
+    "a06e3e9bd0602f18",
+    "a06e3e9bd0602f18",
+    "a06e3e9bd0602f18",
+    "a06e3e9bd0602f18",
+    "606e3e9bd0602f18",
+    "606e3e9bd0602f18",
+    "e05b1993d0602f18",
+    "e05b1993d0602f18",
+    "e05b1993d0602f18",
+    "e05b1993d0602f18",
+    "e05b3993d0602f18",
+    "e05b3993d0602f18",
+    "e05b3993d0602f18",
+    "98653993d0602f18",
+    "98653993d0602f18",
+    "98653993d0602f18",
+    "98653993d0602f18",
+    "98653993d0602f18",
+    "98653993d0602f18",
+    "305888c81cb02f3c",
+    "305888c81cb02f3c",
+    "305888c81cb02f3c",
+    "305888c81cb02f3c"
+   ],
+   "a": "rcIpMVPa0mYENangdFwpJ6pom0NWqmntzR4yJSs/1dzW9Cvbqxl0RhdPjm2mKelyEkVLqWmeVUmWJhm1qiJF3ZSpK1ZXIRtjdFKE3tv4aSSQ1axbUpZpU6qtHDHVY2sSo7XUVV5uqpnVHDZjabuUtqpnFd2qTf+uF1tE5LqSq2dUrStNWTON2qVrWaBWFehqtKVLU6zm02oqnZOiTEmbZjKJ1KTPEkwus9VWy8e8SC6j0bgsbJuVpqsgBtxQe5alTc1JczOVIiy0qU2PnEi1ktuyCalYTkqVJQrqNI3SVnOtWsSkluxaS6mklhkNakWTU+Y4GaLkbxeXSE6rqdTTWl+LEJa2K80dc+W2CGFaOqdM2bEslNZFRqYImpNKLjXbR+UbW7an3DiNwzJt6hJZ6Zu2R0/UFjQqDVlnlIqts1oV9Ulp8iCz210WoUlasUpHjVqnqBvrsiXGXBnjJ6XqXmmtmmwl08SaNBDWbI2VYc3NJr7bs+ONceStUdSraaRaVaM="
   }
  ],
  "short": [
@@ -7541,6 +7606,19 @@
   "ig/spider_mem_fun/17972599031964131",
   "ig/krugooc/17915199705482312",
   "ig/playr.ok/18137504434665432",
-  "ig/playr.ok/18359660662168002"
+  "ig/playr.ok/18359660662168002",
+  "ig/smeshnyavki.01/18112627985600969",
+  "ig/kazinak2026/17917864587542047",
+  "ig/kazinak2026/17978870195928701",
+  "ig/kazinak2026/18058401629604669",
+  "ig/vikunyamil/18123523970287093",
+  "ig/vikunyamil/17918894367465735",
+  "ig/vikunyamil/17910057180605024",
+  "ig/kazinak2026/18123802418051464",
+  "ig/kazinak2026/17925245106225289",
+  "ig/kazinak2026/18125702146934598",
+  "ig/smeshnyavki.01/18131089766492318",
+  "ig/vikunyamil/18131050192862523",
+  "ig/kazinak2026/18107233244458190"
  ]
 }

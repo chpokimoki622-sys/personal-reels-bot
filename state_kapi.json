@@ -67,7 +67,8 @@
   "ig/krugooc/18106040636374334",
   "ig/wedmydblya/18121745875790222",
   "ig/krugooc/18061097570804381",
-  "ig/kinodavalko/18004375655809485"
+  "ig/kinodavalko/18004375655809485",
+  "ig/smeshnyavki.01/18123150490974372"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -137,7 +138,8 @@
   "e6c389ce6a1b3ad8",
   "4db0689e8f84110f",
   "63f1f4dc593973f1",
-  "b471716161653193"
+  "b471716161653193",
+  "cc8888daccdecee0"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -571,9 +573,15 @@
    "media_id": "18118072075869173",
    "link": "https://www.instagram.com/reel/Dg8BHLAt777/",
    "time": "2026-12-14 18:40"
+  },
+  {
+   "post": "ig/kinodavalko/18004375655809485",
+   "media_id": "18119041220178686",
+   "link": "https://www.instagram.com/reel/Dg8H23AP808/",
+   "time": "2026-12-14 19:40"
   }
  ],
- "runs": 63,
+ "runs": 64,
  "token_checked": "2026-12-14",
  "frames": [
   {
@@ -3518,13 +3526,67 @@
     "e4e0d0b0337d1c37"
    ],
    "a": "Wrjb5adW2g5NaabW/QI15akjJR+mVlolEqLKwkcVbOmTPqwXtTnlbltZE6q8toy4U0tkRU2VtTaWaDsbRaacrFs1uUgSpGXkVD26EjYSWaWmzxW2qqmU2lN67pXP2jSlDu20f9kaleMsNW+7bU3M+KUmVtmpgjRjz1pDEok7ttuS5E8t4VpsphtrlaPOOBlp5pQx49qQcHex2k6vrWpTszRlV5UpjZbiymonhUlVHSGK1yWYE2vKl3UIFyPG1HlZo6d1TB1Lirdi3C0jxpdpSDKny9Z/JFlhMjaS3lanrIQJWlHDpH1aKs1SQ242sz7lyM6ltBl7VgCmjVPy7WTWyim1s3OD2n1EWrnEMCwvpB7SWEWELGNaMKSe0tFL8rSdjuIXU2lNGZ206raC20Jna2Q2tig61Uuis8pV1jS9PK9Ju57StuxTJ2p4ho9IVlnZkiSo4VX9exqpxl5pStulr1R1W83okrNqbr2tEpZOW8mIOEGH61pERZuqtSeUaoqVZVecQa2Wkqht+uRGm7RyN7Iy5o2tRSl9pphSN5mM4mKY1pEpklUlwQrtzBKmmUlN"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18123150490974372",
+   "h": [
+    "880c1a199c9edfbf",
+    "880c0a191c9e9f9f",
+    "b0b0b09612181e16",
+    "280c0c8f0d0c8e8b",
+    "3212363336a6a7d7",
+    "c4a2c3c283a686c6",
+    "0c8c270303078686",
+    "048427034b030286",
+    "0ccc2706260606c6",
+    "8c04c527834b030b",
+    "1908884616960616",
+    "1a10188e06a68e96",
+    "181a9a4e06c68e0e",
+    "1a1a9ace06968686",
+    "cc2c284a48602818",
+    "9e34253430940c2c",
+    "0905c46527a7e1b1",
+    "1403c66213d3f3f1",
+    "98b4741818c626cf",
+    "674d97d7c5e7371f",
+    "c913393d361e9736",
+    "1c999f9e8ece16b4",
+    "64f33c36169a0c9c",
+    "62229a9e9c0c9c98",
+    "467ecccc262e8e86",
+    "2397939b13d3e3a3",
+    "11d9d35333f3f322",
+    "19cbc35333e3b382",
+    "249e3efcf8b8f8f0",
+    "446627070c0c0c1d",
+    "b5929c9e9e9e9b57",
+    "e062e2e0ecfcf8f0",
+    "6f66eef6f63c9c1b",
+    "6c4d1d0e9c997336",
+    "4d194642cbec789b",
+    "1c3612bc383b8786",
+    "163bdb9e1c9e8bcb",
+    "73ed9e163b3c1f87",
+    "673d75f6f6773e2e",
+    "6779f5f4f77d9cca",
+    "e066cc8913caf8bf",
+    "8dadeccceded1c2c",
+    "3b310cceecb9c1c8",
+    "b3a23e6d29d19101",
+    "1e14ecc08012166c",
+    "66697951b10b814b",
+    "aaa223f30313343c",
+    "363cc01804cc880b"
+   ],
+   "a": "mTlnRc5imdBb+mLiOZXOOkOqIXUh6ZA63JxKpXUlbtpZh250g+u25rNSb01aqsZWKZnnxnM6XVUkK1nWWrXkWxO1s8Z4jUlrpzYUrbtSWL21IiXFnFqSskzlSiWTNEnNbUtmYZuOJKO4WEZHqbkqk6wMWVGZliWtWnJP3YKupbUjW92s2kKz7LVC2hxNrWG59rqsdVnJllJnJZ6qas3carxVY7tCOiWVs23Yyj5lLZpctaJszdozVqSJCmaVG0lNqrRjZZzaYzXcqrGlrOIXXlpllNKtemslbiXWWmseJdVWQ9Qqq0W57GMynKwrxUKqvU21pqsJvHXs8pOaU23Oli21XFgy6cyWQ2rLaiMV3ZrOKrXVTspT2+yUcyIobZyB1+aU9DqpM1vZcmiPJji3spxJMdZTJK5TbkuZzKa2U+lua4m0WBtyztOVpWlaWvG0JM3XNKnKGQ3yEoa7mXW01X1KuJyKlCRTaKlyrUvG7tqbM1ROM2/JODWlImPN2hinM0uaksUVImq1aEpWJU0v2jOj4i2VxBiIY3tNcbLqZ7rGlcBaMi67pEFINLebUknNytnESsetodlsZTil1KI7qSNZVk5mMqXkptZTijCZw1aUUiutSKk0U41t"
   }
  ],
  "ready": {
-  "cid": "17956607115085116",
-  "post": "ig/kinodavalko/18004375655809485",
-  "caption": "POV: мужу некуда девать деньги",
-  "at": 1797273764.0322828
+  "cid": "17956617906085116",
+  "post": "ig/smeshnyavki.01/18123150490974372",
+  "caption": "Когда школа закрыта",
+  "at": 1797277371.8197389
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -3596,6 +3658,10 @@
   "ig/playr.ok/18001283784030789",
   "ig/krugooc/18161798443506388",
   "ig/spider_mem_fun/18144291088624691",
-  "ig/kinodavalko/18180416044449370"
+  "ig/kinodavalko/18180416044449370",
+  "ig/vikunyamil/18043849916833977",
+  "ig/vikunyamil/18149651101572454",
+  "ig/kazinak2026/18088823351703824",
+  "ig/vikunyamil/18081164384738459"
  ]
 }
