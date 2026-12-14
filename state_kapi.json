@@ -59,7 +59,8 @@
   "ig/kinodavalko/17992616799119800",
   "ig/funasta02/17982651231172945",
   "ig/smeshnyavki.01/18137435833708015",
-  "ig/bersokrug/18121091129022070"
+  "ig/bersokrug/18121091129022070",
+  "ig/vikushii66/18174672034514706"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -121,7 +122,8 @@
   "bcbe63e7f2bc3e32",
   "34e9c9ec8607e4e4",
   "e0e464366666e4e0",
-  "f49392444c2cb830"
+  "f49392444c2cb830",
+  "c8c848301187e3e0"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -529,7 +531,7 @@
    "time": "2026-12-14 06:40"
   }
  ],
- "runs": 57,
+ "runs": 58,
  "token_checked": "2026-12-14",
  "frames": [
   {
@@ -3048,6 +3050,60 @@
     "8321001919081899"
    ],
    "a": "8tNdxOE8noapcaxiYa6pGRzj09EiTOqslaOpd1YZHg7R23UIG2f62GY1ES8ehbtG1cPqcFVMFSCqeludJYNafrXclmGNZ8Ce17w+Y7TYXd5a8SQubIdorLU5iousdFXjqoNpWKmxVgoyT0tu1ZSx3GXjTSOOwtSeq3FSu6lYpUwKl6qpVrFSVivN1TBqS6WUOspNQ6uxVIZhsdR4/ExdBiTZq+dpFtYxMK/LMizN5jxro9Xe1OArYQ2a0vCqsVVv63hWnCuliQdyzkohtU1qk5VyahrleTKOwicp0KohVDwex62x1hwUzKTmyxtL8VEtUh2tSiSiK10fxvQhrNxKL4Izt8esVlOZ3XE6FgXp0ecr3K2z1s40MyklXM422cpnlZvq3ClIUdOW563umvNhHJ5V26MgGG5zlYukLluSue9uOVUcLsepOFs4pefSviocFEEru+ni1OQUU3vcam7fMZNjIBziHK1xm8Z8IKZnpJxSh61QtLpr4VI7rZYdZDYHu+AtFTWagmwhD1wxo95izH8v0HNtXuscmuM0DSseYZ3Kc45DtK97YFbBqzFV3BZPtShCtN5n78iZcaqsClNM7lZ5qt3XJlKxrYqpslTPtPwqXkUblrHFb9XK"
+  },
+  {
+   "post": "ig/vikushii66/18174672034514706",
+   "h": [
+    "c1363d1d1cae3727",
+    "0c86e7e9e170ba73",
+    "6191942c2d1c9cbc",
+    "6cccd8f93beb1f02",
+    "f4b819bf9f8d3939",
+    "4c4c4ac2fc5e7a70",
+    "2020242663e4c484",
+    "edc94bcb9bfff8f0",
+    "0d1dbf1e16071707",
+    "10080a8ccc0ce3c4",
+    "f8f030385a33676f",
+    "3c4c66c78b232e8e",
+    "07250c089882c7d9",
+    "32306071524a181d",
+    "c3e666775c5c3161",
+    "cc860606967563d2",
+    "9c9010a189d7e2bc",
+    "33b2727c39ce2d73",
+    "0e3cae0e96b18f86",
+    "892d2123b7b45111",
+    "60e9cde0f676d6c2",
+    "d8fa72782d9d7270",
+    "3bbe8e1e2fb79e4e",
+    "9327332325269399",
+    "72642664c484929b",
+    "efeec64c7c787979",
+    "7898883c8defebe6",
+    "0e665e57697979c9",
+    "c3c89a931b0b0b1a",
+    "d0e6e58506974606",
+    "a4a5e90e0d2c8c1c",
+    "60111371e0c9ede6",
+    "72e64e593490b856",
+    "8ad8f8506698f8e8",
+    "8d0c3a13c6410100",
+    "8393d1e161e3ec76",
+    "63a7a185c3e1e063",
+    "a181818993d1e2fd",
+    "4c4c5e4c8c0c1103",
+    "733b191998381d1e",
+    "0925251714181112",
+    "b9bcbcb880828199",
+    "6c7c7c7c60001223",
+    "6c796c7c70418613",
+    "6c6c7c7c78414603",
+    "5fdfcf07ff8f8993",
+    "f8589c981b341d18",
+    "080d0b70f1f12200"
+   ],
+   "a": "cDRpeafCy0LUqXcUK+GLShaOzim7XIYyaNLDgXWRNdqKfCSPIgP2a1k2BtbKwTU9yMiL1W5mvV1qtxUqmlCRyW0tLIRRc7IaDbpzzCwDCs//5ILbPT3DblqztblSXsp1tsNFPdaWqWua1kG8tto1akhSUrepTfY8SaQSS6l9StzVgjdlwWs92uo0FriT2k1i7FWzgzFFLbLGFcpjlV6u2EqnNAxZuKsGVmfqVQUcCHvW3CGj3XjgeJvWZkeZoSGR2lpg+O1Hwod7MTU1uF3NTDWUiku0Zteyq0FdnSI6W6TkVLJbHedDuHRbirxWTvhj8abGs61cGyIEu+usljQJ2930UiMhulLdicZOW3U4K9iMNpY1dzo4T0Xi3rWq6yVFyZRWKDVk/IhCPnHXzpzuY9U6KZGQoq88Wmo1GMGsGg+l1ACHzHQ5o5NKy3DUm0pOtRpTp6FwWoWpT9SMFafGXNsypOZv8VFOrJXrjJRTwXBeLCMa/JaKI5XNGoV5fKXTkK0O4g=="
   }
  ],
  "ready": null,
@@ -3087,6 +3143,7 @@
   "ig/bersokrug/18010093038033777",
   "ig/bersokrug/17897101383444475",
   "ig/bersokrug/18158297806542338",
-  "ig/bersokrug/18153242023610886"
+  "ig/bersokrug/18153242023610886",
+  "ig/bersokrug/17925446466521715"
  ]
 }
