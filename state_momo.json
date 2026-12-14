@@ -1584,16 +1584,17 @@
    "media_id": "18124768441952882",
    "link": "https://www.instagram.com/reel/Dg68VScKtQ6/",
    "time": "2026-12-14 07:43"
+  },
+  {
+   "post": "ig/spider_mem_fun/18357690013269134",
+   "media_id": "18100954199676464",
+   "link": "https://www.instagram.com/reel/Dg68j6HqJhw/",
+   "time": "2026-12-14 09:40"
   }
  ],
  "token_checked": "2026-12-14",
- "runs": 166,
- "ready": {
-  "cid": "17958309381055818",
-  "post": "ig/spider_mem_fun/18357690013269134",
-  "caption": "Когда говоришь, что не спал",
-  "at": 1797234289.810966
- },
+ "runs": 167,
+ "ready": null,
  "frames": [
   {
    "post": "ig/bino.reels/18081542981425596",

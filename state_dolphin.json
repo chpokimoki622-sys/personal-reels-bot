@@ -1449,20 +1449,21 @@
    "media_id": "18115413413240221",
    "link": "https://www.instagram.com/reel/Dg68_73qBmr/",
    "time": "2026-12-14 07:48"
+  },
+  {
+   "post": "ig/krugooc/18122427610995758",
+   "media_id": "18190596202421521",
+   "link": "https://www.instagram.com/reel/Dg69TumKlcA/",
+   "time": "2026-12-14 09:40"
   }
  ],
- "runs": 165,
+ "runs": 166,
  "token_checked": "2026-12-14",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
- "ready": {
-  "cid": "18117393478946617",
-  "post": "ig/krugooc/18122427610995758",
-  "caption": "Когда пришел заказать обычный кофе",
-  "at": 1797234681.1072948
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/cool_kryg/18121088491823089",

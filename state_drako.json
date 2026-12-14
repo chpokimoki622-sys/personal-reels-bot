@@ -1014,16 +1014,17 @@
    "media_id": "18007824671809782",
    "link": "https://www.instagram.com/reel/Dg69pAxqLbU/",
    "time": "2026-12-14 08:02"
+  },
+  {
+   "post": "ig/playr.ok/18121068538813878",
+   "media_id": "18122986991601937",
+   "link": "https://www.instagram.com/reel/Dg6_VjJK_HO/",
+   "time": "2026-12-14 09:41"
   }
  ],
- "runs": 139,
+ "runs": 140,
  "token_checked": "2026-12-14",
- "ready": {
-  "cid": "18004629827840354",
-  "post": "ig/playr.ok/18121068538813878",
-  "caption": "Когда попросил номер",
-  "at": 1797235745.0636811
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/cool_kryg/18608242795070420",
