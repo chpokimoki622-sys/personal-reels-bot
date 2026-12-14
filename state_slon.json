@@ -22,7 +22,8 @@
   "ig/kinodavalko/18122145296472002",
   "ig/kinodavalko/17920208325495109",
   "ig/kinodavalko/18086018948339178",
-  "ig/kinodavalko/17992540211866450"
+  "ig/kinodavalko/17992540211866450",
+  "ig/kazinak2026/17993112033071343"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -47,7 +48,8 @@
   "c48605232239c9a8",
   "e0be3030f0b4d844",
   "f4dc496916327838",
-  "6466753d9c9c9ed8"
+  "6466753d9c9c9ed8",
+  "93b891ec28a03133"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -71,7 +73,8 @@
   "ig/krugooc/18122895011005412",
   "ig/krugooc/18000478863012916",
   "ig/playr.ok/17933996994166001",
-  "ig/smeshnyavki.01/17895783942615818"
+  "ig/smeshnyavki.01/17895783942615818",
+  "ig/kinodavalko/18023226587944279"
  ],
  "posted": [
   {
@@ -199,9 +202,15 @@
    "media_id": "18134568652867288",
    "link": "https://www.instagram.com/reel/Dg8CvTgNK2O/",
    "time": "2026-12-14 17:58"
+  },
+  {
+   "post": "ig/kinodavalko/17992540211866450",
+   "media_id": "17882388843565605",
+   "link": "https://www.instagram.com/reel/Dg8C2UktpzG/",
+   "time": "2026-12-14 18:41"
   }
  ],
- "runs": 24,
+ "runs": 25,
  "token_checked": "2026-12-14",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -279,7 +288,8 @@
   "ig/smeshnyavki.01/18360761944222932",
   "ig/smeshnyavki.01/17914457601563100",
   "ig/smeshnyavki.01/17938017357406265",
-  "ig/smeshnyavki.01/17996395365113023"
+  "ig/smeshnyavki.01/17996395365113023",
+  "ig/smeshnyavki.01/18082010600397996"
  ],
  "frames": [
   {
@@ -1483,12 +1493,65 @@
     "70c83133b3968e93"
    ],
    "a": "yGKsHDep02JJ2C2+prBUw0KNyWJTe2sltnZJytOmbl2jhbHCzB4p6aY10o5L6jhVZ6tjKZ2arCwmGlLpW7JJzi2lUnu2NFbLN2Rju8aonHZu84UD6RyQJ8GnjsFruFBLicvPE3I8Y1tME+uRkbaFkqJIvCot7Va52UKJEhq1ppp2XdPimzStR421w5FyTl6ZfW6SZUWnNEg2Kps0LbhunvNpmUOmHBLyUoWZInRPUhOppM1wz1VNrjzKciwLr41AJPqLQZuVLDDSZ5NdaY21cqPKZJ2INWxkNr5JTjNldJm2fkrLc/WWJXaa01grDSudjNZJJTUxWPBFKqqHlX1WrmvFqdOtIyK3RaW1KbTwnsZLDliytliSI3fOLOGtjGs11MJWciW80x8p4SUNKq1WJiknSk00kklQyky2nklitt7TtS1bLE/SrKWxKWZSb1JndZ3UENKcre9TuStCdiqT9SlPzmJytWEeWmukRqubhiXUuGpCK910m5UlLja00NKyaQ9JFLbl0lwtrylHOkK7lUVKpgHYvW6+Qm68QaWlWapbnyZm1LDb0inv"
+  },
+  {
+   "post": "ig/kazinak2026/17993112033071343",
+   "h": [
+    "b6f6522820077008",
+    "e76190e81670810f",
+    "e3079cc123c5dc0e",
+    "b040f0883036c398",
+    "c0b2e772c0d90ce6",
+    "e471dce520c0c01e",
+    "b6e6c151db03bb74",
+    "a37bf0e0a40189b4",
+    "5edbecdc142037c3",
+    "4dc8eaf9420c182a",
+    "e2e7ea6464061c1b",
+    "36914f6422060c18",
+    "98cce46462681c18",
+    "6333d8d860200c1c",
+    "d8cf62d948400c38",
+    "9d99ce98c8c01c3c",
+    "9399c9b860a80c3c",
+    "a2e7f37860081c39",
+    "4828f0d0c01a3863",
+    "93c9fabc8671e487",
+    "2ec4e16848e08e07",
+    "27a3a0e00372c839",
+    "436130880ee80207",
+    "4c6390d80fae60e3",
+    "4643e0580a4e20e3",
+    "534620b0102e80e2",
+    "a6b3d0c80fc6d131",
+    "588cc60213e81834",
+    "9c06ebc1d11c4cdf",
+    "20e25cc3e0cc2dde",
+    "c1d4f2b030fcd93d",
+    "c4c8c8cc8b3c7c4d",
+    "c64048c8c83c3171",
+    "c70148488c3473e1",
+    "600342c8c83473c1",
+    "448581c8c8c4ee8e",
+    "c3d3990c44819188",
+    "8090d08804c1d80c",
+    "0003a0b01889c918",
+    "800220b2913073e1",
+    "c040203291306368",
+    "8388ec6620b08701",
+    "c3c8e4a6a350c381",
+    "e1c0d283317160a1",
+    "a020e2913071f4a6",
+    "e064d29130e1f4a1",
+    "0088a2e0c0d64907"
+   ],
+   "a": "iqwjV2oL5aCcVbewkpItOVZGmSiqhdZWLE1KubEFpLVRTpaxbaqm+qgOU7ltRauxTB4iatWsqpJcQ6ZbrUZSNlNYxdJc6rY0U6OpnXZHmaT3OHSiVJXrXSvWVG46kZW5pRZaQ0lpe7L0JUtYara0va2WW0vn0E4tOKW3ylbNaZd0K+shuA9UhetoEp2lVFxpbbPqAhy18WakmVNPxoWtMknt+zKm3VRQWUaOqrJW1Y1quYKNtWNrzFRx6ZNWPZVNUkkrp2XRyWaWNmp5pMxvS8uCljQ6b5W0VpSpajogRpfa22lrqZQW2W1lkKJ1asmctNfYQ6ZRcqod32qiEzWUxOsq2nQl2iylO1TFScWKmIVPs7gm5viZmCQlCotaUmVKKc2acFZmuYslFUmGxnC8y+N8Q/axUha2vG0NpaSeqjxa4VmltkauSk2hMpxUaEpzNYutSVLF2XqjDJW2oSHVbkqadpsaxjN1VTkxjuqwmm9lT1gJ"
   }
  ],
  "ready": {
-  "cid": "17897580078512471",
-  "post": "ig/kinodavalko/17992540211866450",
-  "caption": "Факты обо мне, которые не сочетаются с моей внешностью",
-  "at": 1797271139.022475
+  "cid": "17897591349512471",
+  "post": "ig/kazinak2026/17993112033071343",
+  "caption": "POV: сдал на права",
+  "at": 1797274126.7160473
  }
 }

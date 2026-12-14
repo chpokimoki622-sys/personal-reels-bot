@@ -196,7 +196,8 @@
   "ig/kinodavalko/18122724874964222",
   "ig/playr.ok/18100240340535950",
   "ig/krugooc/18119517641468573",
-  "ig/krugooc/18146954050587934"
+  "ig/krugooc/18146954050587934",
+  "ig/kinodavalko/18097104392170511"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -396,7 +397,8 @@
   "c0c327a39acde808",
   "92920969c14d8de0",
   "034160585c046d9c",
-  "8c8d4df0e24a68cd"
+  "8c8d4df0e24a68cd",
+  "61e1a476d4dccc8c"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1623,15 +1625,21 @@
    "media_id": "18403544728164345",
    "link": "https://www.instagram.com/reel/Dg8BNPYtyy0/",
    "time": "2026-12-14 17:44"
+  },
+  {
+   "post": "ig/krugooc/18146954050587934",
+   "media_id": "18143176450684573",
+   "link": "https://www.instagram.com/reel/Dg8B3NzNPO3/",
+   "time": "2026-12-14 18:41"
   }
  ],
  "token_checked": "2026-12-14",
- "runs": 172,
+ "runs": 173,
  "ready": {
-  "cid": "17958437859055818",
-  "post": "ig/krugooc/18146954050587934",
-  "caption": "Когда спросил у бабушки сколько учить английский",
-  "at": 1797270621.0008638
+  "cid": "17958446937055818",
+  "post": "ig/kinodavalko/18097104392170511",
+  "caption": "Когда послушал врача",
+  "at": 1797273876.1768723
  },
  "frames": [
   {
@@ -7429,6 +7437,60 @@
     "aea6c4d1f2c9c9cc"
    ],
    "a": "PUktxZY6skfLktWgVDm23ssHMqxdsKVrVZ2xJilVSk3XclToIkUalrWhZUnK2FGsRgajZEW7Fss6NpqyZVVLKb0JTvIoUcQy5Y0Kq5cWqusVVUrcHeukHZNhRsKcdTNqSY1KUdaKZT2RWqixraCqXEM7Vecq9pGftsxWx220raISV4otndu13iVJzrBaJWnuldYa0fowxSGsehrexWVCYZ4e5IZ4tSVS3W1FqbMj6sznpMmUFuo6kpZ0RamqZVlt7bKtWt6qTR0j1ZbmkDJYW26NpcvSUGe2aWPBiR5WLeWzhWZVnDpoT5jDFy6zIkqFTXks6bcSdalu1dSus3ItKcpU9tJb9TYrWo67juVQSeaW6LJyqcyENHNDacUxpQG1lirYlkwttuJZiOZWVpZNaaqi6DSn2FShneC63KoMZRmUTVqjK+ZFWUUaqvbiT5Yqy8kxNgWtKY/aSPWxCi1QS61TqiZbNaTa"
+  },
+  {
+   "post": "ig/kinodavalko/18097104392170511",
+   "h": [
+    "c3b061e3e51c1e87",
+    "c86663f3a0241e98",
+    "c26673f3a4b61ed8",
+    "d8d91975e5e3e3e1",
+    "c266e3e3a8243e98",
+    "c06673f372b6b68c",
+    "ec4c0cccf2f3f1f9",
+    "b6a68cecf3f1f1f8",
+    "a68e8ce8f3f1f9f9",
+    "b3927179da8acee6",
+    "c06663f3f2b6b69d",
+    "dcf6868ee9f9f97c",
+    "bce48c9ceaf3f1f9",
+    "b8acac0ccaf2f1f9",
+    "bca40c8ccaf2f1f9",
+    "f0e23373f3d6928c",
+    "deb6868ee9f1f17c",
+    "e8e663f3f296968c",
+    "f6a68eccf3f1f1f8",
+    "f0e33373529291cd",
+    "e0c0637373d6938d",
+    "bce40c8ce2f2f138",
+    "bca68e8eeaf3f1f8",
+    "78cc1c1cf5e3e371",
+    "c0e233735296968c",
+    "70c94c1cd5e6e3f0",
+    "bce40c8ce2f1e1f9",
+    "58d93818d4e7e3f1",
+    "f8d91858d5e5e3f0",
+    "ec6c0c8cf2f1f1f8",
+    "e8b1db3929c9c7e6",
+    "f0d99859e5e5c3f3",
+    "e0c667e3e2a4369c",
+    "f0f0e37373529296",
+    "b8ec0c1ccaf3f1f9",
+    "70494c1cd4e6e3f1",
+    "f8f09b3979eacfc6",
+    "7849581cd4e7e3f0",
+    "bc784c1c1cd4e7e3",
+    "78f8d91839e5c5e7",
+    "7058c81855e5e3f3",
+    "7078cc1c54f7e3e3",
+    "f0e0b33179cacbcf",
+    "f0e0b3737bdadace",
+    "f0e0b39979eacbc6",
+    "e0c0e633f3d692ce",
+    "e0c0e673f3d6928d",
+    "e0e0e273735c968f"
+   ],
+   "a": "KTikuVmWWjdSMmslRNmp4uYGE0FSpi0czfIsxzO/q+BSzcQ4LkfVbqmdTCaUmqLOStXVaJQ2qrkrY9EibIW7jvYOJEFbdamsRWKrm1RdKq9dDCufXGTWAapFTb7HaCa2VGWHY5rac5RMMrRNU7rLyd3lorpPWZSu6aZyUVMerUHD/A6xF2eZKiojtF2pIk3mFsl79Oc5qTzW4M2sVkNbuJb6rZ8qYKkZG87dcJaFTUnkuErjFSIHN9KcqENtPaSyW0XU2as8LeNWY1Zbq5dlvOLZlWamblmfclEsvbRS3iojNnUJucJGu0zRkqooVXVJjmtSTTP3raxWGWoxnkar4SmdRL6TAm4hZSNpwdbGazOsRFI6i5CrRAYlWe7NuuodBedMKpZUCmMRJapOmZRiqVyt2VompNumlFkusFevi9GpVDSNau+3MvtMViab1q1AbI0Su1KfrcgtrfIuDctyuMnUllVtTbXEezryQgkVq+dEvbweBuNNcbOmSdUUn6qtW6n6Ehl41EWtp02fUnirobROW7ekbHLdRUanPQ=="
   }
  ],
  "short": [
