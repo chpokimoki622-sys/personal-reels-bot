@@ -181,7 +181,8 @@
   "ig/krugooc/18112735700624947",
   "ig/kinodavalko/18137234902733917",
   "ig/kazinak2026/17953414293326355",
-  "ig/lampkrug/17968183686210082"
+  "ig/lampkrug/17968183686210082",
+  "ig/kazinak2026/17927776251434302"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -365,7 +366,8 @@
   "b471e4ed7e1e9ec4",
   "6a5bfdda99bac2b8",
   "373135b494303c1c",
-  "e2c68ec7878786c6"
+  "e2c68ec7878786c6",
+  "9b69490e2c84c5d1"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1509,19 +1511,25 @@
    "media_id": "18104829017545376",
    "link": "https://www.instagram.com/reel/Dg8PB9iwcSs/",
    "time": "2026-12-15 06:41"
+  },
+  {
+   "post": "ig/lampkrug/17968183686210082",
+   "media_id": "18122216188821210",
+   "link": "https://www.instagram.com/reel/Dg9al5cybXM/",
+   "time": "2026-12-15 07:41"
   }
  ],
- "runs": 174,
+ "runs": 175,
  "token_checked": "2026-12-15",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117637072946617",
-  "post": "ig/lampkrug/17968183686210082",
-  "caption": "POV: мама празднует Новый год",
-  "at": 1797317141.7481945
+  "cid": "18117646351946617",
+  "post": "ig/kazinak2026/17927776251434302",
+  "caption": "POV: приступ на кассе",
+  "at": 1797320700.103146
  },
  "frames": [
   {
@@ -7410,6 +7418,58 @@
     "f2f2d8d8f0f0723e"
    ],
    "a": "dxFvSC1v1lGkjkkTI2XVuc6aO41NRsBTdayrw5Ye2dFtDLV7LmJSKV+XoZ4la5KWbnkno6xTUr2xVFGMKuBZVQCuMiPzXKu2tuhUO6lF5z5YpRWL6lIUpUqKpVLd5sORAO6SchVeramqgk1FlmXFklqZrmoV1/45BDOmzllFth1Bva6MImMZCkVak6Rq1W02Y72ETpiVeSuc1efWcytWhdisZVOjyi5tsgKU+Ue1qUupuNbypUVZa2rQ0tuMrHk1rrIxrAlV8lulklNIUs+SO61oVsV60iXfVTYKOFJitiwpxQqTRZL2bOIslVKY2+QwaRkuorJRF5fJwuqskF7ZFrZ4ScVmYqziSIETJrV0yzlNzwol/TjTykPTLUWpKVrU5TS6rBJSHcvbSCylUqmschOExHaH0WmrYlGKtlUN1lVNrSob0cS1ajGUykkq9LTSS6Ws0rOZ1PLKLHWaK61N19IiPXVhSrUSiu7U1XGoG06oA+7sVX2TtmZRMampkm1N4TpU48yWlk0YNQmSrAlXNikVUq3hTloVtYll8z6S"
+  },
+  {
+   "post": "ig/kazinak2026/17927776251434302",
+   "h": [
+    "64e48c066784e6e3",
+    "6ce48a06278486c2",
+    "91295e9e098c0420",
+    "ee0797bef871c302",
+    "f4ed884891034f9f",
+    "23e684246123676f",
+    "000000d0828ffffe",
+    "09091a5afef3e7cb",
+    "4347e36367c6c3cf",
+    "88982c686c2c373e",
+    "60e0daa347cb8f96",
+    "a3441d4f4d7073c7",
+    "0000e00000689243",
+    "89ed0ccc0c448406",
+    "648c632722e1f898",
+    "dc72f4d2d3c7ce9c",
+    "aa3a59c2cad2ee9c",
+    "79c5c0cbd2c10c1b",
+    "9b93547cf8fde930",
+    "1f1737b4262def78",
+    "9f9f9fbf3f3f3f7f",
+    "ff06c531f9c597a7",
+    "90c9cf8d1d79f1f0",
+    "4dc851439f1e8ec1",
+    "3e3ebcbdbcbc3c3c",
+    "3c7878f8f8747c78",
+    "6081808909000400",
+    "c88e3331293107ce",
+    "a0c5b11e6fc1c8f8",
+    "90c4803b7fc3d3c1",
+    "40a6d80f3364667c",
+    "f08c4bf0f2d9d359",
+    "c3cf4bcbdf9f9f9f",
+    "2c1e1c6d7b737179",
+    "4e66747979706c65",
+    "67763d792c4c4b7c",
+    "f63d39787c737878",
+    "b29c19383e387c39",
+    "5dde9c9c9f9e1e1c",
+    "94d14399987166b2",
+    "e4f28e1d3034b4b4",
+    "7c797fb7f7a7a7ef",
+    "cce8f2e6c3d3e3f3",
+    "2d6d7d3a5a5e4606",
+    "05ff1f00380c8cc4",
+    "a95b7b9296b1d9e6"
+   ],
+   "a": "VUqrdEaxGssUK934p9d5mPVqSrsiZNKWVXao1FIiK9W2KaHWqixYqg2519RWR8EaqLE3anq15JSYS5Anb8m01lu/JPLCSWUORl6Y4bGjTKwnUIOj3Fz0kElD+W2ivE5jUAWlmKW6K03csk4FZ0+5s9rITP63uaJl9WgGky3anlVrTegyUy9GnLFNmIJuaWQjBa2KUrkWZrWSY1hq7aaTTkuRL2kV9iON0PBvs29NkapMZlNGtKVO6EaScUcLK43+Gpv1stBEryYk6TqrzRZSyYpt1SJ+6kMJ7CapEUPmzl7o2TOHOf3cYlVmYr0lm6bj3D7Zw7NWvKpItTddQl+8KlLPI7Fe4ZlqWN2tG1K8pzEz5ZhqXFImrUtb5KyJUzK2ElI90dirzC2H3EM6zjI54aylW2l5llptx3aQ1myso1mlNl9qQoodNZyyZ2prXTUVnGIYu2c5kUpopJdaDVePW8i5dEmHkktcYLWfQus71s4="
   }
  ],
  "short": [

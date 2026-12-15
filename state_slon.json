@@ -25,7 +25,8 @@
   "ig/kinodavalko/17992540211866450",
   "ig/kazinak2026/17993112033071343",
   "ig/kazinak2026/18125154479010508",
-  "ig/wedmydblya/18206594650384919"
+  "ig/wedmydblya/18206594650384919",
+  "ig/smeshnyavki.01/18194908894403822"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -53,7 +54,8 @@
   "6466753d9c9c9ed8",
   "93b891ec28a03133",
   "f7a7315971337313",
-  "35b09d9d9dd54107"
+  "35b09d9d9dd54107",
+  "3c7293b1d19999a9"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -79,7 +81,8 @@
   "ig/playr.ok/17933996994166001",
   "ig/smeshnyavki.01/17895783942615818",
   "ig/kinodavalko/18023226587944279",
-  "ig/wedmydblya/18167197063495629"
+  "ig/wedmydblya/18167197063495629",
+  "ig/kazinak2026/17998699146109061"
  ],
  "posted": [
   {
@@ -225,9 +228,15 @@
    "media_id": "18109588931530552",
    "link": "https://www.instagram.com/reel/Dg8PTCvsWda/",
    "time": "2026-12-15 06:41"
+  },
+  {
+   "post": "ig/wedmydblya/18206594650384919",
+   "media_id": "18086166161721203",
+   "link": "https://www.instagram.com/reel/Dg9a9HnSrV_/",
+   "time": "2026-12-15 07:41"
   }
  ],
- "runs": 27,
+ "runs": 28,
  "token_checked": "2026-12-15",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -307,7 +316,10 @@
   "ig/smeshnyavki.01/17938017357406265",
   "ig/smeshnyavki.01/17996395365113023",
   "ig/smeshnyavki.01/18082010600397996",
-  "ig/yavkruge/17927099166441898"
+  "ig/yavkruge/17927099166441898",
+  "ig/kazinak2026/17873744619645084",
+  "ig/kazinak2026/17915059425514098",
+  "ig/kazinak2026/18122750668935909"
  ],
  "frames": [
   {
@@ -1669,12 +1681,66 @@
     "e6ccc6c6cec84910"
    ],
    "a": "6oyVR0rJaVY1V5ooZVSKpmbZHFkaZ6eSaq0VcTGLSrXcCjftqgXVug3fSG6l5JYSaV21SjbnnY3SMknObqWoSFIRsy4d29KbNWXaTE+3tSpMErLw0ZSliU1oiRZl3dpqlhqhy1YlvdRDM3hxaoqU0mstnSFrZnaZq61bVRRrVJvllExrpqXV0hlKtlprx2om1ZCE7ipLVGXLuK+c5WqSOzmWSEuxhB85a+WqWlWlZrCj4kybGi9nW0CNpmqVuLMXlYFue1nluVAmO1UppOabmlIprKXbrKphJcKXGhjtWFMkusI0Tpm1RbrMTDK3tNFTGlnjroxBp/xapmqGdW4WMZbYTKWrVSUrduWIPvrKFTHVvitrFVVz3VVIDSea4KVVWTosiZo0hkl22iGjaNqWyY8158Y1ylh05JmnZe6KYXNRaiLdSzmprpMUTksmudFKpXGVqpRrsrdqTJezcpVNeqkmBPlSmjXFWr+j2lJtq6Y6S0WULCST+qmUeqrJdTYWmUw2M2ySNLWLySpKZAvNdFVVuq5Uyac0NVmpzlK2u2nakUpp"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18194908894403822",
+   "h": [
+    "3f39315840603210",
+    "6c6cecf8a8a83c3c",
+    "b3b130b080b0b838",
+    "110189808081c000",
+    "c985c1c1e8707061",
+    "888ccd810180f8e1",
+    "48114743e3c04282",
+    "04e1391d8f4f0307",
+    "000060080f9e8f8f",
+    "080868e079787d7e",
+    "040400000006303d",
+    "00000181c1e3e1c1",
+    "206062663236b2da",
+    "21258d6dcdcdcd65",
+    "811113030b234d06",
+    "0921051481018d04",
+    "000015040c1c3434",
+    "0121a18dcdedddcd",
+    "03031108991d1131",
+    "40000c078f0f9f1e",
+    "7277f6f6f7d76178",
+    "3f3e06e3e691c070",
+    "3477f9dcfc7e6c6d",
+    "5bd9f7c6c7878e3f",
+    "fbfbfbe7e6e747c6",
+    "ffc8ccdbcccc8081",
+    "dadeded8c1012103",
+    "dadcc6c6c1088411",
+    "edece3d3e3e38080",
+    "f9e119181c3030b8",
+    "e6e7e7e6c43078c0",
+    "6fedececccc8c890",
+    "27efefeeeee4e890",
+    "02efcececac8c828",
+    "e1c0e3e1d1a18341",
+    "e0e0e0c0a0a203c9",
+    "e0e0c0c181e28293",
+    "e0f0c7c387a63e1e",
+    "587446660e9e1f0c",
+    "fa40697961636705",
+    "2effe7fcfcb2ff7f",
+    "1a1313130f0f3776",
+    "1f2c3f3e676b3e36",
+    "47667fcfdb7c5f3f",
+    "c3331f266b3eaf1f",
+    "0961738b9f9cbfbe",
+    "f808080801034341",
+    "f001010911010101"
+   ],
+   "a": "a7WhbdXM7DInMbHISk3WqCh3t2SrmdlKz7JUKqdFNVXKqKJSba1WVpqUtWkmWaimM2lbi5lm0kRF2ry3YouRU65NcbprpDVTyj5LtLRDu+1Xc4yY0l0tpmpLrNSTLVQ71dpK5TJeRUm+dpyOySaq4HBjk+lnri1pnLTefkQRoM6TunQ1Vu2yUCqsRUukDMbuuzMoVVW0pmqJ6GtFValw1G1dGiqtkVMm7Bg32c5MFgtpo83UoquNV1qbEZeYLG4hMdrY8Gi410zN0SZFSSOmyqmadzaS203NVBkXbq7XFGkzMsypl8bYRrUZrtZunUnlm1IkKbvqSPXWSm3RUS2XmZHcTIeOmnO6msO3glmlpIrtdU1pyVROsrYiq+NkLt5eE7EUblO0+sxCU7iCrXZW7VYFrDqtmFFDW6UsihZVVle7r81wc8mp5oUta2qUJmKz1Ulj25S8W6rGNanNSqKqVFT36y3ewCN2scnJLlqzpj5WZZ0rY7TowsTYPjZetalKbZW26XYiSaK2BFUos8xMd7Zqk5ZJUYsRJ+61JoXKUqoN1apUNauKTFnL5nZZ11a9rMqmcZmkORO24muLlF7qmS9Z"
   }
  ],
  "ready": {
-  "cid": "17897711829512471",
-  "post": "ig/wedmydblya/18206594650384919",
-  "caption": "POV: ты перепутал стороны в диалоге",
-  "at": 1797317332.5012834
+  "cid": "17897721096512471",
+  "post": "ig/smeshnyavki.01/18194908894403822",
+  "caption": "POV: Батя зашёл в качалку",
+  "at": 1797320809.9127674
  }
 }

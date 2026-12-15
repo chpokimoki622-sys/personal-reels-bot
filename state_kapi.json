@@ -69,7 +69,8 @@
   "ig/krugooc/18061097570804381",
   "ig/kinodavalko/18004375655809485",
   "ig/smeshnyavki.01/18123150490974372",
-  "ig/wedmydblya/18106542341435546"
+  "ig/wedmydblya/18106542341435546",
+  "ig/kazinak2026/18039465437654975"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -141,7 +142,8 @@
   "63f1f4dc593973f1",
   "b471716161653193",
   "cc8888daccdecee0",
-  "070f136747970b0f"
+  "070f136747970b0f",
+  "8f1761de338f86e4"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -225,7 +227,11 @@
   "ig/cool_kryg/18140258086734725",
   "ig/kinodavalko/18107657672527113",
   "ig/kinodavalko/18647582035058337",
-  "ig/wedmydblya/18105108107193363"
+  "ig/wedmydblya/18105108107193363",
+  "ig/wedmydblya/18039881783883884",
+  "ig/cool_kryg/18155214673480632",
+  "ig/krugooc/17920277280499047",
+  "ig/spider_mem_fun/18106110182552324"
  ],
  "posted": [
   {
@@ -587,9 +593,15 @@
    "media_id": "18114674513347236",
    "link": "https://www.instagram.com/reel/Dg8OvPxtyen/",
    "time": "2026-12-15 06:40"
+  },
+  {
+   "post": "ig/wedmydblya/18106542341435546",
+   "media_id": "17920991253555427",
+   "link": "https://www.instagram.com/reel/Dg9aWgRSA7s/",
+   "time": "2026-12-15 07:40"
   }
  ],
- "runs": 65,
+ "runs": 66,
  "token_checked": "2026-12-15",
  "frames": [
   {
@@ -3642,13 +3654,61 @@
     "1919192db7b3b2b6"
    ],
    "a": "reDpatqUNSnhmiQtslZbS+GtgSUWUlhrGrvYtWJelaTGJeRLMxxLsdqanxlWs6zNKXzWQq2/U1NSaWqGzhoQU2CkCbucdOdK06z+mSklY0LaipVUvMpLu2zepmVTLjvzqFKrykGZUkk8ZansWSfUUyo41NYJc93KZLWdJgrd4qR9WqUoCiXziqc62CRsYymTtnXTsMKdqXAeFlzK+EWzvm9x1CWsnFlTo+RSSi0dGVPW5mUYFGbqx3O5tWdHCXiMQVYPSZZZdSbbplbJUjqtpjhdYsKVHuohVenPXFHhmxIuxVIy3VvKFiM6gKf4VLkrZlmvqshESZGiaZFia5/yMDXJjVZUrarbV1PLpRTC1gp1sgnL9aSS2Eyjk11lMh7GpLZTjZpzu+RMseKctXIe4yQtW1rkMDWPnc6juVRmyUe2qkNXe5nhZrSZaKe3WtZS65RVa5K65iSPWBmZST/nytaWvS0pvdOCzFkLprm5pVvQJiRRaEe3qiM1XqoeSFB2r41c6KUwI9Vaa67MG63YEjUsj8owEg/pjE3PtIYmNVlP0WOCXsqSaow+MZnakN1GbgdwU81Lt7RD+A=="
+  },
+  {
+   "post": "ig/kazinak2026/18039465437654975",
+   "h": [
+    "27e1ca9a71230f47",
+    "27e54b9e79392f07",
+    "37f4ca9e79690f07",
+    "37f08e1ee9690f1f",
+    "37c01a1ef9f15b07",
+    "e9811e9af3d35f0f",
+    "fd1983c23038fcff",
+    "e0e1cc85363e187c",
+    "a42e3317c8fc3cf8",
+    "a4263b13c8fc3cf8",
+    "a486391bc87c3c78",
+    "a486391b487c3c78",
+    "a486391b487c3c78",
+    "a486391b487c3c78",
+    "8086190b487c3e78",
+    "939f992f6c3e1e78",
+    "c3cd9c2b6c3438f8",
+    "e1c80c4ad86c20f1",
+    "72589886f158c0c0",
+    "94b0384cf3118000",
+    "c86c30d8ef260100",
+    "166230b8de0f8503",
+    "916934f07c1e0a0f",
+    "6e26647432391d1d",
+    "ad36326434323b39",
+    "56c3b9243232333b",
+    "96b16eced8080a08",
+    "1c272dfef4b89000",
+    "938c89c37f3deec6",
+    "64e3cec4653b9e77",
+    "73606787c635399c",
+    "a6c8cf4d4a4e6438",
+    "e7b20d9b9db7dac8",
+    "61727b6f6fd77c3d",
+    "d069773d6ffffb52",
+    "6e6a36b9fe7f3707",
+    "51d35b2d3e1f0701",
+    "1376b60f07034030",
+    "66552983c1c1c8cc",
+    "31331dc1e1e0c4e0",
+    "f1330d41e1e0e0d0",
+    "d3621bc3e3e0e0a3"
+   ],
+   "a": "rCklU3KwklwtLlJpz1a0UR7UGbUpYsKcpR9t8CisUpmNU6BOXBEx58oh0iIl1LKaaj9M2VhKoLx9orWmUlitsS3Mq4fcIlZnS1eV0xSNKyAqntRxFkf9MJXPYydB6Zx2MjKkjTndq56yRFQhEJ/iaOaUhBJ5c5LOOsrXYKnxlo3UIkNelEd6vGqpj2NVy2NyS6+0qbesWlfFUq0tbjg4zJ5dJld5gorFZzBVlHYjlcgqrZXT2iBlVErePGuokVKtrQdT0qSkMqrVX6tdFnNVjIqhTGNp8lbxPVUpD1Kg5JfiaMrQMV70sMqoRWbL4RkPnYrl9VmKukZ3r8qkVQtkkpNVNomK7NVU6LyVqipH4myVU8qxKq9WcrOP2lbLiRVULLPb3mNpzcgahlZ7osy2JktObJGWfpLSqSFtFQ0qkq6y95VJ7eRamQ=="
   }
  ],
  "ready": {
-  "cid": "17956714605085116",
-  "post": "ig/wedmydblya/18106542341435546",
-  "caption": "POV: токсичные отношения",
-  "at": 1797317012.8828022
+  "cid": "17956723695085116",
+  "post": "ig/kazinak2026/18039465437654975",
+  "caption": "POV: выбор сложной машины",
+  "at": 1797320565.3103933
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -3724,6 +3784,13 @@
   "ig/vikunyamil/18043849916833977",
   "ig/vikunyamil/18149651101572454",
   "ig/kazinak2026/18088823351703824",
-  "ig/vikunyamil/18081164384738459"
+  "ig/vikunyamil/18081164384738459",
+  "ig/kloperisos/18112335344369186",
+  "ig/lampkrug/18124422565951702",
+  "ig/lampkrug/17882207871566737",
+  "ig/wedmydblya/18125909341953923",
+  "ig/funasta02/18119044085112146",
+  "ig/vikushii66/18344201086279257",
+  "ig/gus_krug/17942983833403982"
  ]
 }
