@@ -128,7 +128,8 @@
   "ig/playr.ok/18007037322044475",
   "ig/vikunyamil/18119946620043904",
   "ig/vikunyamil/18076806002733343",
-  "ig/vikunyamil/18110442527625572"
+  "ig/vikunyamil/18110442527625572",
+  "ig/yavkruge/17965944552244583"
  ],
  "hashes": [
   "181c181818183c30",
@@ -259,7 +260,8 @@
   "070786838280c0e0",
   "ece66e666439434e",
   "8c8c949d959d8c90",
-  "fc302931361c90e2"
+  "fc302931361c90e2",
+  "9a13330f0f23269c"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1107,15 +1109,21 @@
    "media_id": "18082626239433597",
    "link": "https://www.instagram.com/reel/Dg9vusTCHyL/",
    "time": "2026-12-15 13:41"
+  },
+  {
+   "post": "ig/vikunyamil/18110442527625572",
+   "media_id": "18360361390267071",
+   "link": "https://www.instagram.com/reel/Dg-K2VMtrnC/",
+   "time": "2026-12-15 15:41"
   }
  ],
- "runs": 151,
+ "runs": 152,
  "token_checked": "2026-12-15",
  "ready": {
-  "cid": "18004982096840354",
-  "post": "ig/vikunyamil/18110442527625572",
-  "caption": "POV: едешь с пацанами в метро",
-  "at": 1797342441.9380252
+  "cid": "18005011082840354",
+  "post": "ig/yavkruge/17965944552244583",
+  "caption": "POV: за тобой бежит бешеная собака",
+  "at": 1797349690.4885123
  },
  "frames": [
   {
@@ -6092,6 +6100,53 @@
     "114c73f3b76c3c61"
    ],
    "a": "qrqstUpBZBSTqlkSFsk7ZeqyRcwqONnGtkVmmr14U7c4GOdnRJ6uMKlKU4WtORzaqSzkEukQGupl2aamRpSqdTFtkTpnzU64MWWYUiULTpWaauLRueUcbKeWRooxta1kZGnb1ha9zgq5VZhoizVnFk6sPdWpRCRrmZaar2bJmrZtWfSUlo9KKqVUmHnKNCdXbS/rlJaHWEtIIlmRtqQsWVuIUna0xCW3SVlbqKfKtDZpja1TPsqqdVKjPVbZiae+1LakQ23U2yjW3LSzKjVSzKsqttg2NU3KOD1XaqhJxrYrzU2hldqnlws65k5NpZiQJyyqUlmJl6nUVS5bbamkVhqrelXV504NKdIdlaJOT6nwUtuIJHQu+VgDk6XE2jfRaym1QtWViVfnUkqsNFXF7KVjWpWWYkuZrcaImnPHfaG0Y2ZKqnnVnpZZKyUUW2mWkitlRS29crqsplp85hOa41m4tV5cY6uajm2qirsxTNVtspxKaHG2nNuW"
+  },
+  {
+   "post": "ig/yavkruge/17965944552244583",
+   "h": [
+    "cecece7e3e3eac2d",
+    "67e7573f1f1f9697",
+    "333321230f074b49",
+    "1930134e07216d61",
+    "67434d0d0d9593c3",
+    "0c94c7c3e1c13171",
+    "336761240c0e43d9",
+    "33337125360c1ec3",
+    "327196968e4ad9c9",
+    "0c0c446567033436",
+    "323373b69e9e76d9",
+    "707038b8dffdf7ee",
+    "bf3e7b67f4fcf8d9",
+    "fedf9f1f3d3979f9",
+    "fdd8d7f6f33abaff",
+    "5cb5e7fbb6969e8c",
+    "133e79e79f74f2c9",
+    "011991193d170f0f",
+    "07335b797dbe1f1d",
+    "23c10c24363e7e0f",
+    "83318006161e172f",
+    "c6216184161e1f3f",
+    "51117383031b1fbf",
+    "e43038685c842008",
+    "ecb8c1c0022c1193",
+    "c3038d5a7a9bd696",
+    "1e3e7e74f49cd595",
+    "70f0b050d8f0f0f8",
+    "c2861c89e13c8663",
+    "7191187ef8dbdf0f",
+    "961f0d9dbaccdefd",
+    "dedecece273f6f1e",
+    "06272723379b1b3f",
+    "8783939393334f0d",
+    "ede1e10c4d0c1c23",
+    "f1e4e3f08426048e",
+    "fcf2f17cb9c93185",
+    "9cf0f3f0f9136323",
+    "f3e5e3e1254c5d1d",
+    "f3e5e3e10d4d1905",
+    "f3e5e1e185451d07"
+   ],
+   "a": "2umzliMqnOVhG5S5KFSXpHpf1aIrPdTimbIqXpGVIm7TnKVxZu46Bks7VXDWmSLE2zabYW2cXqazm05uqlirTnUwktNUaXMfjNwtYcnEVR5oW6pgTcGKHC7VU2mqlqmkXlsltyyda2SVUiPZxgZUYuc6K2zWmlk1LvlzzJmRjjZFTSp13ii2k/FWXYi6KE1jaq+z8FxVqqZZatNUFKvpl1mlL4nkVF25tpqLZctNKpe81Nthy5qXqBnTq6SUVzVL64wEozKWW97UcZGoKQbWUyMVuNSlctpim6uvlUhWVM2yV1Vpa5KGFGmthlKl1qOtXPPJ4WwcRM26OjITkjUV6sUcHs9lSYq0VcqrJZbKKilb17boTROlpUkZUlRV29Q8pAh0ujnRa2UcizVxuqZYjMtxpptnTsyn1tanrVNbuvqJtU5TzcSqISmPa2lUGqVGlUQaqaVUSqKOqNZ6i9lp1sppJ4fV1A=="
   }
  ],
  "short": [
@@ -6172,6 +6227,9 @@
   "ig/vikunyamil/18078618203450715",
   "ig/vikunyamil/17965348773231000",
   "ig/vikunyamil/17911005879577224",
-  "ig/vikunyamil/18026402873919377"
+  "ig/vikunyamil/18026402873919377",
+  "ig/vikunyamil/18122013551032472",
+  "ig/vikunyamil/18132712006820221",
+  "ig/vikunyamil/18121075310064776"
  ]
 }

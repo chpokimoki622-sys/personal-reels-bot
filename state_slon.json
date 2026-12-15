@@ -28,7 +28,8 @@
   "ig/wedmydblya/18206594650384919",
   "ig/smeshnyavki.01/18194908894403822",
   "ig/kazinak2026/17892733782454853",
-  "ig/vikunyamil/18143235616704362"
+  "ig/vikunyamil/18143235616704362",
+  "ig/vikunyamil/18079900802736037"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -59,7 +60,8 @@
   "35b09d9d9dd54107",
   "3c7293b1d19999a9",
   "4c4975b64ccfc286",
-  "e480122be36066b4"
+  "e480122be36066b4",
+  "c6c35a3071391a1c"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -253,9 +255,15 @@
    "media_id": "18118200326176604",
    "link": "https://www.instagram.com/reel/Dg9v48MiQwO/",
    "time": "2026-12-15 13:41"
+  },
+  {
+   "post": "ig/vikunyamil/18143235616704362",
+   "media_id": "18655228153038598",
+   "link": "https://www.instagram.com/reel/Dg-K9JdNJUh/",
+   "time": "2026-12-15 15:41"
   }
  ],
- "runs": 30,
+ "runs": 31,
  "token_checked": "2026-12-15",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -340,7 +348,8 @@
   "ig/kazinak2026/17915059425514098",
   "ig/kazinak2026/18122750668935909",
   "ig/vikunyamil/17909485008664028",
-  "ig/vikunyamil/18135665671709861"
+  "ig/vikunyamil/18135665671709861",
+  "ig/yavkruge/18120925234752839"
  ],
  "frames": [
   {
@@ -1863,12 +1872,66 @@
     "87c72716868e9b98"
    ],
    "a": "9KattdJaW4m5FalEXWJy46xYVN2VNks24p5Eic1zlngmR0kFlLGU2CtuK6WsctueLG+bsDLpylpqxtpstCnFkyosIb4JNdTMHdvb7XJmd5usqdumNkiZM8ucpnWdpiVnSFtalaXatCpUleu2pUtbdnW9iGtbtCoLRhKUbWq6pbVUZhnIWytsVtWyIoUxpStb1Ng2c8ukNixea6uUVex5u8pMObnnwhmlKqsxr9rRKVkly57bU11WsmdnsnXZLqd15mSotDbD5jRD05y0OalqKzCJOckrWZXGVttkVcSSNHdZdcuk53TUJA55ajm1ZCiXOHthapalqt5SKoXMJWW1nXsuKcsUVZamikop5WtNYqSkpUwjMFvXVFstEjHEomtbSlOZ0ke7rMbGsnYppKaeUVJbK6mp1G1rXGpi1ZWaY1lLbKGScq5N16RkthVS+2lFKFrUbW6TW80ZdjRPnYLTnHa6otkZ1kwnodF5LKo32csSZLi61K4nWbWrToJdog=="
+  },
+  {
+   "post": "ig/vikunyamil/18079900802736037",
+   "h": [
+    "c9d87448783c1b18",
+    "8b99f5a191f13d3b",
+    "dbc54c7a68791a5f",
+    "743e1e0f2b4ec161",
+    "012486be736253b3",
+    "220618f9cf8a4dcf",
+    "08b639cb8e8e9e8e",
+    "201218d9cf8e4ecb",
+    "317e78e0e1e0030f",
+    "727ce0c4cc880e1e",
+    "000d0c73e3c3a1e3",
+    "122431df8e8e868b",
+    "894962667d6c3c6d",
+    "240530599b8a8dcd",
+    "187878f8d0c2c000",
+    "3979e9e828148439",
+    "59f9ebf96a3aae3b",
+    "e6b1c1f9f9ff9c4c",
+    "5811250120f0d0d8",
+    "93c26a0b49695101",
+    "1a584c4646460606",
+    "8cb38191dc79d194",
+    "15351393b61748cc",
+    "84c999d91721b2a7",
+    "060617921e0e828c",
+    "61f062e260291163",
+    "959583919a17a5d8",
+    "06d65e79b33119ca",
+    "3b2f1f6f4f7b378d",
+    "0e7ff4f0017ffe00",
+    "8bc94b4647233e07",
+    "eb73233763d2929e",
+    "584d590c243c1f07",
+    "2e2ba6c7d31f4f27",
+    "0e38301c16363634",
+    "8c8e8f859323ba9a",
+    "cfefefcb697c792d",
+    "070787c72f37e6b0",
+    "9b998d8e8baf8e26",
+    "676b6b78dc463110",
+    "81c1c383d141ed79",
+    "9086b1a9d0e0f0e3",
+    "24380c0c80000001",
+    "77b7b636b6be6aa0",
+    "ecadae37139b9d8f",
+    "f0e6b2bede4f6e66",
+    "e7e7e6e4ecece6f8",
+    "693c3c3933391d1e"
+   ],
+   "a": "OpaVaauwVGMUDstNZmxOXFk5bY22Zl3AKzZFu2Y5mo6RkeRWWKmTxlIPrdEukWtutLmJd8paFbxnQmAplsaJPNK1a1rapcdqtVVqK5nUJK9LUzN2cQrarK2hCtU0DCRby5jr2RWn4kwVY5I0LkvU12hpyRwyt+3mykneGjWlGoYta9pZorGR9rNcTqklRjEiSJmnQhI+TlmqjDRVT4KyndVzL2aj7TmWTCi17GmYFiPpSa3WWiYTuaCzTRaV1kZpu2JNXWrJFCM6J3BFrZrjsNZKnL6oVXtqTx6KprG5mWJOdaikTY7aW/lGap2WOE329WVpuxpa1dKWUypsq8fUsVRLK6wVaqVWUKUOQ4QzOiV5bMLYJaQd0lXLo2Fe39pKtTWxPkg5p8FZmbcus5hIc7YnfdGpmGp61NAqJtNZTTjaSOczs1oMVZma9iFV0CplVU+amum1VuYjRz2lqpzWem01U96+KnRLizSMukWUuK1WxcurImLUc2tIVkqRtWfMPq97NGUls+veTkQVibM1R3ZKKWf53OaelV7pmNWs6iXIcRQpGuStpWkadtoTY2zCzbxeW3lZYrWlKcVCkbpiZc1bIrWQgk2T8MGsImOtTx2gpUrcklJZW0YY"
   }
  ],
  "ready": {
-  "cid": "17897790057512471",
-  "post": "ig/vikunyamil/18143235616704362",
-  "caption": "POV: ты купил ей не те кроссовки",
-  "at": 1797342497.8484337
+  "cid": "17897817360512471",
+  "post": "ig/vikunyamil/18079900802736037",
+  "caption": "POV: познакомился на улице",
+  "at": 1797349837.3227663
  }
 }
