@@ -68,7 +68,8 @@
   "ig/wedmydblya/18121745875790222",
   "ig/krugooc/18061097570804381",
   "ig/kinodavalko/18004375655809485",
-  "ig/smeshnyavki.01/18123150490974372"
+  "ig/smeshnyavki.01/18123150490974372",
+  "ig/wedmydblya/18106542341435546"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -139,7 +140,8 @@
   "4db0689e8f84110f",
   "63f1f4dc593973f1",
   "b471716161653193",
-  "cc8888daccdecee0"
+  "cc8888daccdecee0",
+  "070f136747970b0f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -579,10 +581,16 @@
    "media_id": "18119041220178686",
    "link": "https://www.instagram.com/reel/Dg8H23AP808/",
    "time": "2026-12-14 19:40"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18123150490974372",
+   "media_id": "18114674513347236",
+   "link": "https://www.instagram.com/reel/Dg8OvPxtyen/",
+   "time": "2026-12-15 06:40"
   }
  ],
- "runs": 64,
- "token_checked": "2026-12-14",
+ "runs": 65,
+ "token_checked": "2026-12-15",
  "frames": [
   {
    "post": "ig/krugly.prikol/18128039548903219",
@@ -3580,13 +3588,67 @@
     "363cc01804cc880b"
    ],
    "a": "mTlnRc5imdBb+mLiOZXOOkOqIXUh6ZA63JxKpXUlbtpZh250g+u25rNSb01aqsZWKZnnxnM6XVUkK1nWWrXkWxO1s8Z4jUlrpzYUrbtSWL21IiXFnFqSskzlSiWTNEnNbUtmYZuOJKO4WEZHqbkqk6wMWVGZliWtWnJP3YKupbUjW92s2kKz7LVC2hxNrWG59rqsdVnJllJnJZ6qas3carxVY7tCOiWVs23Yyj5lLZpctaJszdozVqSJCmaVG0lNqrRjZZzaYzXcqrGlrOIXXlpllNKtemslbiXWWmseJdVWQ9Qqq0W57GMynKwrxUKqvU21pqsJvHXs8pOaU23Oli21XFgy6cyWQ2rLaiMV3ZrOKrXVTspT2+yUcyIobZyB1+aU9DqpM1vZcmiPJji3spxJMdZTJK5TbkuZzKa2U+lua4m0WBtyztOVpWlaWvG0JM3XNKnKGQ3yEoa7mXW01X1KuJyKlCRTaKlyrUvG7tqbM1ROM2/JODWlImPN2hinM0uaksUVImq1aEpWJU0v2jOj4i2VxBiIY3tNcbLqZ7rGlcBaMi67pEFINLebUknNytnESsetodlsZTil1KI7qSNZVk5mMqXkptZTijCZw1aUUiutSKk0U41t"
+  },
+  {
+   "post": "ig/wedmydblya/18106542341435546",
+   "h": [
+    "48684c1aa4e08187",
+    "1494879e3963c581",
+    "070506920e1a0626",
+    "938391f4b272a2b4",
+    "270730f8f6e6e423",
+    "270713f9f6a6ea63",
+    "270713d9e525e963",
+    "4b1361498909094c",
+    "4b0b1b4959614506",
+    "8e8c8ccdd0d2c3d9",
+    "8e8c8ccdd0d2c1d9",
+    "8e8c8ccdd0d2c3d9",
+    "8e8c8ccdd0c0c1d9",
+    "8e8ccccdd0d2d1cf",
+    "4d797131f5e5e569",
+    "cf971349aba66d4d",
+    "cd9773631336258d",
+    "4f473331495bd2c6",
+    "4f4737b1495b5347",
+    "4f073339099b5346",
+    "6f07139bad8b4b03",
+    "5f1727332b0bcbd3",
+    "cd97073333099b93",
+    "ed9717673319999b",
+    "659f962771b19d19",
+    "3d98c1e1a97c4444",
+    "3d6cc10121a7a3b3",
+    "89193513910c62ce",
+    "42081908420e6d6a",
+    "918404181486e4e4",
+    "241312244c4b538b",
+    "36162c242e2e2e26",
+    "9e99d85124405072",
+    "86dcf08ef2cd56c6",
+    "040501380b1193c2",
+    "120a04341013080a",
+    "12030c3c1092d152",
+    "1291899818111012",
+    "90c898b898983c7e",
+    "770e180c4d717377",
+    "e6c7c7beb9733b67",
+    "190d0931797bf737",
+    "03313428486c4c6c",
+    "0d1c0e263220682c",
+    "0e270b2763333f19",
+    "0fc999b981c78e8e",
+    "313129090b138705",
+    "1919192db7b3b2b6"
+   ],
+   "a": "reDpatqUNSnhmiQtslZbS+GtgSUWUlhrGrvYtWJelaTGJeRLMxxLsdqanxlWs6zNKXzWQq2/U1NSaWqGzhoQU2CkCbucdOdK06z+mSklY0LaipVUvMpLu2zepmVTLjvzqFKrykGZUkk8ZansWSfUUyo41NYJc93KZLWdJgrd4qR9WqUoCiXziqc62CRsYymTtnXTsMKdqXAeFlzK+EWzvm9x1CWsnFlTo+RSSi0dGVPW5mUYFGbqx3O5tWdHCXiMQVYPSZZZdSbbplbJUjqtpjhdYsKVHuohVenPXFHhmxIuxVIy3VvKFiM6gKf4VLkrZlmvqshESZGiaZFia5/yMDXJjVZUrarbV1PLpRTC1gp1sgnL9aSS2Eyjk11lMh7GpLZTjZpzu+RMseKctXIe4yQtW1rkMDWPnc6juVRmyUe2qkNXe5nhZrSZaKe3WtZS65RVa5K65iSPWBmZST/nytaWvS0pvdOCzFkLprm5pVvQJiRRaEe3qiM1XqoeSFB2r41c6KUwI9Vaa67MG63YEjUsj8owEg/pjE3PtIYmNVlP0WOCXsqSaow+MZnakN1GbgdwU81Lt7RD+A=="
   }
  ],
  "ready": {
-  "cid": "17956617906085116",
-  "post": "ig/smeshnyavki.01/18123150490974372",
-  "caption": "Когда школа закрыта",
-  "at": 1797277371.8197389
+  "cid": "17956714605085116",
+  "post": "ig/wedmydblya/18106542341435546",
+  "caption": "POV: токсичные отношения",
+  "at": 1797317012.8828022
  },
  "short": [
   "ig/lampkrug/18179101348457238",

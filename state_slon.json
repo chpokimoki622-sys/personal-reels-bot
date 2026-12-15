@@ -24,7 +24,8 @@
   "ig/kinodavalko/18086018948339178",
   "ig/kinodavalko/17992540211866450",
   "ig/kazinak2026/17993112033071343",
-  "ig/kazinak2026/18125154479010508"
+  "ig/kazinak2026/18125154479010508",
+  "ig/wedmydblya/18206594650384919"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -51,7 +52,8 @@
   "f4dc496916327838",
   "6466753d9c9c9ed8",
   "93b891ec28a03133",
-  "f7a7315971337313"
+  "f7a7315971337313",
+  "35b09d9d9dd54107"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -76,7 +78,8 @@
   "ig/krugooc/18000478863012916",
   "ig/playr.ok/17933996994166001",
   "ig/smeshnyavki.01/17895783942615818",
-  "ig/kinodavalko/18023226587944279"
+  "ig/kinodavalko/18023226587944279",
+  "ig/wedmydblya/18167197063495629"
  ],
  "posted": [
   {
@@ -216,10 +219,16 @@
    "media_id": "18086510297652329",
    "link": "https://www.instagram.com/reel/Dg8IjE-vZZd/",
    "time": "2026-12-14 19:41"
+  },
+  {
+   "post": "ig/kazinak2026/18125154479010508",
+   "media_id": "18109588931530552",
+   "link": "https://www.instagram.com/reel/Dg8PTCvsWda/",
+   "time": "2026-12-15 06:41"
   }
  ],
- "runs": 26,
- "token_checked": "2026-12-14",
+ "runs": 27,
+ "token_checked": "2026-12-15",
  "short": [
   "ig/playr.ok/18024622013733364",
   "ig/playr.ok/18651366847055505",
@@ -1606,12 +1615,66 @@
     "2040081010127360"
    ],
    "a": "tGrV08pxaQpprSoWFmk1cdIYL+fOkiVrWZyyFiwrpNKLYtctU1KeeS1t06y2KZolaVJY1kSxzRpSuUWVjFqmR7UWSfFSIYZu6Z2iVBRjvphDvbxBebasx24D2iqU5EaKqVVpK3OSpFZ03ZusSilrySuZUJVlbZEtXLYtSkPtqdKtQiU7kppuldYSZ1XZ6o7qEkpLkaVlpDQlSbamebXa1lZTmegkTWfFtZTJLFt7I6Wc0lprr4zinklptJalrW3pmkVSKWVanaVybsRqlZ1baarTNWVLU1ZtjqprVIoam5ItFdjlVl9ivVFJ1NwPJ0vpzCUL1rayaWmWmp6q5lopFZqhlkrXNWvqraVqFbEllLI8SprSyuRv4iUt9YQ1hUp7WK1pyc1btlbklGurt1bU5iSTnUw2g9FSGqVpE+dkNSVKk/bspQlLUpSuMG1J1lryxLQnyZPSTC5SLS3p3Ja4VqVNWlNWLq2sLabXW1oZ"
+  },
+  {
+   "post": "ig/wedmydblya/18206594650384919",
+   "h": [
+    "482c602a66e08183",
+    "733f3e3a3cbee280",
+    "737f3e3a3c3ee280",
+    "733f3e3a3c3e4390",
+    "733f3e3a3c9ed580",
+    "33bebeba3c3e4380",
+    "733e3e3a3c3e4390",
+    "733e3e3a3c3ec480",
+    "733e3e3a3c3ec480",
+    "733e3e3a3cbed080",
+    "733e3e3a3c3e3280",
+    "733e3e3a3c3e3280",
+    "733f3ebabc3e4380",
+    "733f3e3a3c3ca180",
+    "733f3e3a3cdecc80",
+    "733f3e3a3c3e4390",
+    "723f3e3a3c1eca80",
+    "723f3e3a3c1eca80",
+    "733f3e3a3c367384",
+    "723f3e3a3c3ece80",
+    "723f3e3a3cbc9280",
+    "723e3e3a3c3e4380",
+    "723e3e3a3c7cc880",
+    "723e3e3a3c3e4390",
+    "be9b9999993d634e",
+    "b4929b969d3f634e",
+    "dcdec6cfdd3e234e",
+    "1c7efa7b69ad4a1b",
+    "1c3efafb79af4a1b",
+    "1c7efafb79bdc91a",
+    "1c7ef2fb79afec12",
+    "1c7efafb79bfec12",
+    "1c3efaf379bf9e12",
+    "1c3efaf379bfa312",
+    "1c3efaf379bfae12",
+    "1c3efaf379b7ae12",
+    "1c3efaf379b7ae13",
+    "3c76f2e7e5672e26",
+    "743637363c3fc38e",
+    "747a3a323c7f458e",
+    "767b3b3b3c7f458e",
+    "767b7b797c7f43a6",
+    "727b3b383c7fc3a6",
+    "727c7c7f373349a6",
+    "7e7a7a6391b291a0",
+    "763a27103c344180",
+    "7a2736133a2c4000",
+    "e6ccc6c6cec84910"
+   ],
+   "a": "6oyVR0rJaVY1V5ooZVSKpmbZHFkaZ6eSaq0VcTGLSrXcCjftqgXVug3fSG6l5JYSaV21SjbnnY3SMknObqWoSFIRsy4d29KbNWXaTE+3tSpMErLw0ZSliU1oiRZl3dpqlhqhy1YlvdRDM3hxaoqU0mstnSFrZnaZq61bVRRrVJvllExrpqXV0hlKtlprx2om1ZCE7ipLVGXLuK+c5WqSOzmWSEuxhB85a+WqWlWlZrCj4kybGi9nW0CNpmqVuLMXlYFue1nluVAmO1UppOabmlIprKXbrKphJcKXGhjtWFMkusI0Tpm1RbrMTDK3tNFTGlnjroxBp/xapmqGdW4WMZbYTKWrVSUrduWIPvrKFTHVvitrFVVz3VVIDSea4KVVWTosiZo0hkl22iGjaNqWyY8158Y1ylh05JmnZe6KYXNRaiLdSzmprpMUTksmudFKpXGVqpRrsrdqTJezcpVNeqkmBPlSmjXFWr+j2lJtq6Y6S0WULCST+qmUeqrJdTYWmUw2M2ySNLWLySpKZAvNdFVVuq5Uyac0NVmpzlK2u2nakUpp"
   }
  ],
  "ready": {
-  "cid": "17897601450512471",
-  "post": "ig/kazinak2026/18125154479010508",
-  "caption": "POV: моешься под музыку",
-  "at": 1797277665.43061
+  "cid": "17897711829512471",
+  "post": "ig/wedmydblya/18206594650384919",
+  "caption": "POV: ты перепутал стороны в диалоге",
+  "at": 1797317332.5012834
  }
 }

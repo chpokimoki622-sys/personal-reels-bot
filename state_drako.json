@@ -124,7 +124,8 @@
   "ig/playr.ok/18000473940016691",
   "ig/krugooc/18144024052618344",
   "ig/kinodavalko/17892452985621573",
-  "ig/kazinak2026/17992610199059748"
+  "ig/kazinak2026/17992610199059748",
+  "ig/playr.ok/18007037322044475"
  ],
  "hashes": [
   "181c181818183c30",
@@ -251,7 +252,8 @@
   "d95839313313a1e0",
   "3171f0f0f2fc599c",
   "1cbe7c5ee7c11931",
-  "f8b63f3a3476380e"
+  "f8b63f3a3476380e",
+  "070786838280c0e0"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -377,7 +379,9 @@
   "ig/playr.ok/17996558160026801",
   "ig/krugooc/18102257555108373",
   "ig/krugooc/18173855416464616",
-  "ig/kazinak2026/17976136926170022"
+  "ig/kazinak2026/17976136926170022",
+  "ig/lampkrug/18135271300875823",
+  "ig/playr.ok/18112388699193414"
  ],
  "posted": [
   {
@@ -1069,15 +1073,21 @@
    "media_id": "17928517407457802",
    "link": "https://www.instagram.com/reel/Dg8Ia3BPkmB/",
    "time": "2026-12-14 19:41"
+  },
+  {
+   "post": "ig/kazinak2026/17992610199059748",
+   "media_id": "18120902339113073",
+   "link": "https://www.instagram.com/reel/Dg8PLQiOGGQ/",
+   "time": "2026-12-15 06:41"
   }
  ],
- "runs": 147,
- "token_checked": "2026-12-14",
+ "runs": 148,
+ "token_checked": "2026-12-15",
  "ready": {
-  "cid": "18004782485840354",
-  "post": "ig/kazinak2026/17992610199059748",
-  "caption": "POV: ты готовишь с бабушкой",
-  "at": 1797277601.4028146
+  "cid": "18004890671840354",
+  "post": "ig/playr.ok/18007037322044475",
+  "caption": "POV: Папа делает костюм овечки на утренник",
+  "at": 1797317270.1081338
  },
  "frames": [
   {
@@ -5845,6 +5855,60 @@
     "ba9fe7703e1fc41a"
    ],
    "a": "kswREmonjW3iskmdWk51waVCpyq11kMztoBZo1HGbrmmORNe2WWTyyY57LZZ5RqpbVLvxkmetrAWMa5BaS5SWe2xkL7pZ8yMWnMtY5ZIQ7snm7jEc4WQZka5qbqlZWhpkrZMyLsjdpC5hZtCdC1JJqrWpUpynF3JrQ5zNtPpTjW0z7MekWpstTZpbbXU2rolS2+s2lU2q8lzVZ4qWt2r3KQ+u7BTITTvStKFXFGXnaxaU6ngwtw0j5YxrVzp6lpjV4VrsHaYbGRY0qdGabW2KVtjSHWsqvPKWa2kMlNcSNi2KaXTW6dsuqRUUwxZraZSWeOXnSzUUkenJFe6+vUDWKdKVCQz2Sx6WuOcFacSWpvjFVJqnZVi4ls9OZssOofYsjSbEkzJSSZufUualWI6BRjGbRm3srFylcpKrWxhV12yFKXiJ2WRmlhqbp3ZdaxztMjaWlkVJum2iqNlWzlSVpWTLTWVypVNaCYm2dFULrPaFFT7tJRJqalnVs6LNWWjFVlTik3pIkWwmq4ebNhIs7NmbNUmGde6rKZTZctSpE5btFOxuVdITbaYpVo="
+  },
+  {
+   "post": "ig/playr.ok/18007037322044475",
+   "h": [
+    "d912264cfcf67773",
+    "0704081102010306",
+    "c73431584c7c3c18",
+    "cfcbe391180c0e26",
+    "8cb7f3b3cbcb686c",
+    "5cec64617b7e6c64",
+    "5cec64617b7e6c64",
+    "3e1e36674b7b73f3",
+    "3e1e36674b7b73f3",
+    "a69ed3f3630b1bda",
+    "a2ded3f3b1191bd8",
+    "b2ded3b371191bc8",
+    "a33b3b3950e0e0e0",
+    "f4f4c8cad2f05050",
+    "dedaf8e6e1b02864",
+    "e98dced7f0f17050",
+    "6e7dcf4e69d7970e",
+    "6e7dcf4e69d7970e",
+    "717c58c4c5c56592",
+    "f0a0808b8b0f2165",
+    "306078516767f79f",
+    "1303937376f1f130",
+    "672523096a6fe9e5",
+    "e72533092b676df5",
+    "2a6388480418991d",
+    "0185c5414060633b",
+    "7979797979d981c1",
+    "170f2b33155d7d71",
+    "170f2b33155d7d71",
+    "9d99adedf3f3c9e8",
+    "38181a9a3f6f2d3b",
+    "1c9c8d8f1f372f1d",
+    "e7e36b797cb869ea",
+    "1b1b5be1e3e3e4d0",
+    "f0f1db1a303c989b",
+    "f0f1790290981907",
+    "70703980d88c8d87",
+    "70703988c8cc8c91",
+    "f0f1791b909c880b",
+    "f078781a989c894b",
+    "f838388ad88c8c8b",
+    "e0e1e32022303127",
+    "c3c6c6526061254c",
+    "71b03390d8888697",
+    "dfdb385bd9b13038",
+    "8d953ccec6e2b393",
+    "613830388c1c1850",
+    "34181914c6868ca5"
+   ],
+   "a": "jdIrIbS6Sues2FmMEqlVU6veNmcW0aECSU2v81IpreZSCjOp3VTKnljhLAqnPi3W0iBeE1PNq57JvWXFVgupZDaleRs2S8msJpVVGvcxaC3inFRqWFWl1obqcjS71M1tYjmdZtycqk9hMFVzJmOKpduyitglIdWcYLOKZCqddBNDZ1Vbg2T+ajlwlsppzmetZiZAn7HNnHpOg7PFlaxeccxqylKM6SmsM3PShiRqI49OEbzQmnhrxTQ53DLrcjZeeMnaoDF5w02mlbiWXWOz0lnqbFE5bZyyzp8ItfNaTEm3ZLNE2paZmkrUSqmsSYnn5LlrPVmbOCsrq5TUjVSlNltr1qoMhXBWz2pjyFfJk1VsLSm1KZWSXs7qkdKRyJiCNWiDlmlFXDG7zHRmKq5Wua3bTAPtnqFtUxOavTjp54Yj3bPS2KMnDUY7XsqPDVViIbW4zrFtRrtdYCXlu2qc0lhex5WxalhVB0uz0hibTmmkLKxwVpVbOtvBig4t2VVGWrWEUzZzOkWJ3jW+erTK4rFjGI1aac42p9XWKmPLIxU1tZxK1jpju5ipEPJMXIbU4qpjSyorZSWc2hjp87anp1RP2kqcdSeesMpJlGwp2rWlZpe9Gknr0lSM"
   }
  ],
  "short": [
@@ -5908,6 +5972,7 @@
   "ig/vikunyamil/18127493032947019",
   "ig/vikunyamil/18194461159401328",
   "ig/funasta02/18118662724816125",
-  "ig/funasta02/18133862179693541"
+  "ig/funasta02/18133862179693541",
+  "ig/lampkrug/18367300261219745"
  ]
 }

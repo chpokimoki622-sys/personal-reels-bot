@@ -198,7 +198,8 @@
   "ig/krugooc/18119517641468573",
   "ig/krugooc/18146954050587934",
   "ig/kinodavalko/18097104392170511",
-  "ig/kazinak2026/18388434079235445"
+  "ig/kazinak2026/18388434079235445",
+  "ig/kloperisos/17968483857251575"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -400,7 +401,8 @@
   "034160585c046d9c",
   "8c8d4df0e24a68cd",
   "61e1a476d4dccc8c",
-  "61e1cbcae1f1dae0"
+  "61e1cbcae1f1dae0",
+  "6606aea517877707"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -537,7 +539,8 @@
   "ig/playr.ok/18406370098206128",
   "ig/smeshnyavki.01/18126935380992798",
   "ig/smeshnyavki.01/17873831988647817",
-  "ig/smeshnyavki.01/18120677668966695"
+  "ig/smeshnyavki.01/18120677668966695",
+  "ig/kloperisos/18080372846775006"
  ],
  "posted": [
   {
@@ -1642,15 +1645,21 @@
    "media_id": "18363698218169663",
    "link": "https://www.instagram.com/reel/Dg8IEiRP2F4/",
    "time": "2026-12-14 19:40"
+  },
+  {
+   "post": "ig/kazinak2026/18388434079235445",
+   "media_id": "18051271568829586",
+   "link": "https://www.instagram.com/reel/Dg8O6mbvY6G/",
+   "time": "2026-12-15 06:41"
   }
  ],
- "token_checked": "2026-12-14",
- "runs": 174,
+ "token_checked": "2026-12-15",
+ "runs": 175,
  "ready": {
-  "cid": "17958457068055818",
-  "post": "ig/kazinak2026/18388434079235445",
-  "caption": "Когда опоздал в школу",
-  "at": 1797277465.3513627
+  "cid": "17958552741055818",
+  "post": "ig/kloperisos/17968483857251575",
+  "caption": "Когда звонишь другу за советом",
+  "at": 1797317072.3377986
  },
  "frames": [
   {
@@ -7556,6 +7565,57 @@
     "305888c81cb02f3c"
    ],
    "a": "rcIpMVPa0mYENangdFwpJ6pom0NWqmntzR4yJSs/1dzW9Cvbqxl0RhdPjm2mKelyEkVLqWmeVUmWJhm1qiJF3ZSpK1ZXIRtjdFKE3tv4aSSQ1axbUpZpU6qtHDHVY2sSo7XUVV5uqpnVHDZjabuUtqpnFd2qTf+uF1tE5LqSq2dUrStNWTON2qVrWaBWFehqtKVLU6zm02oqnZOiTEmbZjKJ1KTPEkwus9VWy8e8SC6j0bgsbJuVpqsgBtxQe5alTc1JczOVIiy0qU2PnEi1ktuyCalYTkqVJQrqNI3SVnOtWsSkluxaS6mklhkNakWTU+Y4GaLkbxeXSE6rqdTTWl+LEJa2K80dc+W2CGFaOqdM2bEslNZFRqYImpNKLjXbR+UbW7an3DiNwzJt6hJZ6Zu2R0/UFjQqDVlnlIqts1oV9Ulp8iCz210WoUlasUpHjVqnqBvrsiXGXBnjJ6XqXmmtmmwl08SaNBDWbI2VYc3NJr7bs+ONceStUdSraaRaVaM="
+  },
+  {
+   "post": "ig/kloperisos/17968483857251575",
+   "h": [
+    "f078f00009838c8e",
+    "e3617d7cfc3c7c9d",
+    "6343591c9006b4cc",
+    "70e4a1c732303438",
+    "80805bcbe6636331",
+    "983930bb8b8dccc4",
+    "63417e7fc528b19d",
+    "6341765dc469f59d",
+    "6350761cc409d59e",
+    "4352769cc42bb59c",
+    "43507e1dc509d59f",
+    "63517c0ec600949c",
+    "6341760dc400979d",
+    "c341762d8408129d",
+    "cc1c347079c985c4",
+    "cc1c183879c144c2",
+    "c44c1818758101c2",
+    "cc9c3439f98185c0",
+    "cc9c3439f981c5c0",
+    "8c983471e98385c5",
+    "8c98b0b1e98b8cc5",
+    "8c98b4b1e98b84c5",
+    "983868e3930b8ac1",
+    "31383831b3f3f232",
+    "31342c38b3b3f335",
+    "31343c38b1b3b331",
+    "8cce9c9c71c1a3b1",
+    "ffcf6373eb8ae321",
+    "ffcf6372e983c361",
+    "ffcf6372e8886161",
+    "ffcf6372e8986161",
+    "8c98b9bd6dc78766",
+    "f9fbf98ecf433313",
+    "f9fbf98ecf4b3113",
+    "0c1c39bca4840402",
+    "e0c8e9f537656412",
+    "90901109898dcc8c",
+    "a2a2c3c1c9e3e666",
+    "3e3cbeec84080c8c",
+    "f8f0f99989213033",
+    "02c0819195353616",
+    "1b1c1887a7a68942",
+    "1b181887a6a3a942",
+    "1b191887a7a19942",
+    "f878701019818c8e"
+   ],
+   "a": "Gq3XFLgoUlW3rY9KfDPr2VXGIk3X7OKSSGdV8Q2rs9RUScqaMtUlTdoqbjJDC5GHbHVD77UwagdMi2PWMSWhmthzTpyp49KWt0kjKf0klh5Ix6zq9TSbLqeUTisx4bF72OZsi1M0mFk3bW4z0ZrV3T6n6nCqcNHspQdOsSpuFQ+1uc2XrjU1DlGK62m10VYvV5PoeJXMTkUqLJayqVlHK92ls9oltVptrGjWsnGRxfktZJpMJs9l8ZoGlqdpkZpsnHw1EkrPFdN0+cqlHcW0WmfWirUppdTbI1qoDUrz9KVKztUYVPGLD610Rqtb46Wal01qudTuLbGqnoUoafwWIUtH0filkkpHqllFhMpDubTUrXJq1TYsXbOqTdbt6BI1auMVGeq01mLqWFUPssrLKpVV1Ixro5FvRpR8UaooVZ10H+D6XUemnuV52qwdtdKqU62tU8lOKqe1vsNxFmPb3ArS"
   }
  ],
  "short": [
@@ -7619,6 +7679,9 @@
   "ig/kazinak2026/18125702146934598",
   "ig/smeshnyavki.01/18131089766492318",
   "ig/vikunyamil/18131050192862523",
-  "ig/kazinak2026/18107233244458190"
+  "ig/kazinak2026/18107233244458190",
+  "ig/bersokrug/17923598691526761",
+  "ig/vikushii66/18242932753321308",
+  "ig/bersokrug/18101526065654421"
  ]
 }

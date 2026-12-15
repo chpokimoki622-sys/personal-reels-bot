@@ -180,7 +180,8 @@
   "ig/krugooc/18156928483538686",
   "ig/krugooc/18112735700624947",
   "ig/kinodavalko/18137234902733917",
-  "ig/kazinak2026/17953414293326355"
+  "ig/kazinak2026/17953414293326355",
+  "ig/lampkrug/17968183686210082"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -363,7 +364,8 @@
   "b07d6e63c4c57133",
   "b471e4ed7e1e9ec4",
   "6a5bfdda99bac2b8",
-  "373135b494303c1c"
+  "373135b494303c1c",
+  "e2c68ec7878786c6"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -500,7 +502,10 @@
   "ig/kinodavalko/18072616220501176",
   "ig/playr.ok/18112215973946785",
   "ig/playr.ok/18113501087213441",
-  "ig/kinodavalko/18656678575033192"
+  "ig/kinodavalko/18656678575033192",
+  "ig/cool_kryg/17966718912266735",
+  "ig/krugooc/18107292806378874",
+  "ig/lampkrug/18136786195690044"
  ],
  "posted": [
   {
@@ -1498,19 +1503,25 @@
    "media_id": "18655442905021642",
    "link": "https://www.instagram.com/reel/Dg8ITcJv3WY/",
    "time": "2026-12-14 19:41"
+  },
+  {
+   "post": "ig/kazinak2026/17953414293326355",
+   "media_id": "18104829017545376",
+   "link": "https://www.instagram.com/reel/Dg8PB9iwcSs/",
+   "time": "2026-12-15 06:41"
   }
  ],
- "runs": 173,
- "token_checked": "2026-12-14",
+ "runs": 174,
+ "token_checked": "2026-12-15",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117539623946617",
-  "post": "ig/kazinak2026/17953414293326355",
-  "caption": "POV: ждешь типа на свидание",
-  "at": 1797277525.3132734
+  "cid": "18117637072946617",
+  "post": "ig/lampkrug/17968183686210082",
+  "caption": "POV: мама празднует Новый год",
+  "at": 1797317141.7481945
  },
  "frames": [
   {
@@ -7345,6 +7356,60 @@
     "12b431ed6d39fee9"
    ],
    "a": "4uwdBWpP3lq1rUJaKa0xNY7J34oxyd5WtbKSTlcrSR0oq/dWL/VneU7LsS2c0sm6ooxnZZnWWb7GKrWWikopYU5ZsdJNhSmpkWpe1bc1GNPLXCmxxidMq5R151KZkmel3Eogtb9iWbWOymWdsUeQOkqdMXPGfGOLNYVt9YxmGllh5SV1khpcbLebk+LRVG7aJytaXaV1HLvnpDlC1lSMiDP+s3ptxZfSGM/FtR5pxkZxfHMSmdVuuMYajCVja5isT3RYeTeFWpilt06U3GqllTudpWWcOzHL55RD97Qpy56cdHBLY4EqdZiqbGZJ2aeaUbkmBox2IcPT+UozacySracip1pOLq2UGPU4y2oqja211dZWY3A5hrVTSq1MOmesJNWxhd4yWAnZ6CY5jMRpq1w9I3rHrDxSnK3Pdc42OFnXxsxipNQplVNaKykd1fOixgqc5Ev7KSezmNRaiVXpprQya19PMWKUN2XciqxsM54dg2NlztG9lZFqcqmk5lQyal2VQ3beyWErT2ql1buUZKfYS2scZ2YotsOkuFstbPGsHFOjrSaonFbNWzWrJrJi"
+  },
+  {
+   "post": "ig/lampkrug/17968183686210082",
+   "h": [
+    "9f1f1f397f9f1e1e",
+    "1317070707070707",
+    "c39b1b1603030707",
+    "0b1b1b1b0b0d0703",
+    "492939193333074d",
+    "4949393839190c2b",
+    "4949191919192134",
+    "4949498d1d0d2321",
+    "4949591919190735",
+    "4b4b2b3b3b3a1c39",
+    "4b43c37372705b0f",
+    "c3c3c7677665290a",
+    "c3c3c7666663171c",
+    "c3c7c76627661d2c",
+    "c3c6c6666662122e",
+    "86868686272c2c0e",
+    "8686878f8d1e1c05",
+    "8686868f878f8f91",
+    "0e0d0d0d0e0e8c01",
+    "0e8e0e0e1e1e8c93",
+    "0e0e1e1e9a1a1c18",
+    "1e1a1a1a181c1c1c",
+    "1c1c1c1c1c0c1c18",
+    "1c1c1c1c1c0c0c38",
+    "1c1c1c3c3c0c2c18",
+    "1c1c1c1c3c2c2c28",
+    "1c1c1c3c3c2c2c28",
+    "1c1c1c3c3c2c2c28",
+    "1c1c3c343c2c2c18",
+    "1c1c3c3c3c242c28",
+    "797969594959b2a0",
+    "79696979595990a0",
+    "79796179595992a0",
+    "71717171d99892a0",
+    "797969711919b292",
+    "7171717171333199",
+    "727373f3f2722109",
+    "7373f3f2f2726239",
+    "73f2f3f3f27262b9",
+    "7373737372726228",
+    "7373737372727208",
+    "7373737373723229",
+    "7171717171d84a4c",
+    "7171717131505a80",
+    "7373735349524262",
+    "7373724241426076",
+    "7676f6f6f6f4743f",
+    "f2f2d8d8f0f0723e"
+   ],
+   "a": "dxFvSC1v1lGkjkkTI2XVuc6aO41NRsBTdayrw5Ye2dFtDLV7LmJSKV+XoZ4la5KWbnkno6xTUr2xVFGMKuBZVQCuMiPzXKu2tuhUO6lF5z5YpRWL6lIUpUqKpVLd5sORAO6SchVeramqgk1FlmXFklqZrmoV1/45BDOmzllFth1Bva6MImMZCkVak6Rq1W02Y72ETpiVeSuc1efWcytWhdisZVOjyi5tsgKU+Ue1qUupuNbypUVZa2rQ0tuMrHk1rrIxrAlV8lulklNIUs+SO61oVsV60iXfVTYKOFJitiwpxQqTRZL2bOIslVKY2+QwaRkuorJRF5fJwuqskF7ZFrZ4ScVmYqziSIETJrV0yzlNzwol/TjTykPTLUWpKVrU5TS6rBJSHcvbSCylUqmschOExHaH0WmrYlGKtlUN1lVNrSob0cS1ajGUykkq9LTSS6Ws0rOZ1PLKLHWaK61N19IiPXVhSrUSiu7U1XGoG06oA+7sVX2TtmZRMampkm1N4TpU48yWlk0YNQmSrAlXNikVUq3hTloVtYll8z6S"
   }
  ],
  "short": [
@@ -7390,6 +7455,8 @@
   "ig/krugooc/18110868368528457",
   "ig/playr.ok/18113710454630099",
   "ig/playr.ok/18222462952351606",
-  "ig/kinodavalko/18105517082641853"
+  "ig/kinodavalko/18105517082641853",
+  "ig/krugooc/18347879704260550",
+  "ig/funasta02/18114115748242138"
  ]
 }
