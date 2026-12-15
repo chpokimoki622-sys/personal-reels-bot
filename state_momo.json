@@ -205,7 +205,8 @@
   "ig/vikunyamil/17932683381162310",
   "ig/kazinak2026/18637419718020952",
   "ig/kazinak2026/17897488887417292",
-  "ig/kazinak2026/17909759862481420"
+  "ig/kazinak2026/17909759862481420",
+  "ig/bersokrug/18106345442454366"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -414,7 +415,8 @@
   "c693919c9a1c1a98",
   "264666647c78e064",
   "0c4e1c1999a6c6c6",
-  "e0f41efe7e3eb8c6"
+  "e0f41efe7e3eb8c6",
+  "f0c48669cc868858"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -555,7 +557,8 @@
   "ig/kloperisos/18080372846775006",
   "ig/smeshnyavki.01/18435391618194170",
   "ig/smeshnyavki.01/17916146241519090",
-  "ig/kazinak2026/18116880056328370"
+  "ig/kazinak2026/18116880056328370",
+  "ig/spider_mem_fun/18083052941743428"
  ],
  "posted": [
   {
@@ -1702,15 +1705,21 @@
    "media_id": "18240757219322954",
    "link": "https://www.instagram.com/reel/Dg-fILCszy6/",
    "time": "2026-12-15 17:40"
+  },
+  {
+   "post": "ig/kazinak2026/17909759862481420",
+   "media_id": "18084172727735549",
+   "link": "https://www.instagram.com/reel/Dg-l08FTXMY/",
+   "time": "2026-12-15 18:41"
   }
  ],
  "token_checked": "2026-12-15",
- "runs": 181,
+ "runs": 182,
  "ready": {
-  "cid": "17958674019055818",
-  "post": "ig/kazinak2026/17909759862481420",
-  "caption": "Когда решил украсть арбуз",
-  "at": 1797356586.0962713
+  "cid": "17958682569055818",
+  "post": "ig/bersokrug/18106345442454366",
+  "caption": "POV: едешь за тем самым водителем",
+  "at": 1797360347.0026944
  },
  "frames": [
   {
@@ -7983,6 +7992,59 @@
     "ce1871c78f383e38"
    ],
    "a": "dU2p3LZry+JuDZm4VeKxlypqWdmrVVavJGXV5uo05YlZ17QuWuvrfBSsQpDJYqut1doqbVezm0tSM2yWluxUMbrR44YaOmlxlMyLMWqOVXGm11qscm/c0q21aSnXNiMSrO2qSvSVW3LbKqWtikRp9FSL2tQEa6xSaanWjGlIrzDWynSVqwdmXbHamaFcL15fJJXTCCIj2ZWuWIRSecWO6GUKw9WEG8qQYWyzthjbjO2mVEaqQ+s5VYHJjpN1bDIWG9vt7cZJJy60tkrZbEobZVpJ95onSZi1VOLquGRdB1dOrJm7xIwzpWEcH2PMsIWh+1YHKUvWkto0b/xIEfEGJy1MSSJy1LlL86iMs1JsfoyuE1ROq+5wU9RIFfErJ7xRdizDmi1v8jEaZu7Yk5FlaMRRMQc45+OZDLR/TjtYTatiDZZTiGo/py2tXEqX6Y6w01RYs+psJ8xfWU+ysjRk7NFuI8ZMGplcXKWu5slNZDnJfZTkaFQ5piUrp93XWtokTFWmWrIiTbJLlF5VpuqXE2iqNGfluI31U6va1EiLrWymdNaYuBVTejFJxtU="
+  },
+  {
+   "post": "ig/bersokrug/18106345442454366",
+   "h": [
+    "72333332a532130e",
+    "c60769cc9e2f6704",
+    "c623e9cc9a0b078c",
+    "8723e84e9f98063c",
+    "0733a84ecf970796",
+    "8613a16a4b9b8386",
+    "4617236d54de8187",
+    "460723ac44d69906",
+    "420723ed44d29386",
+    "ca8733ed4cd29186",
+    "8a8733a944d49586",
+    "8b0763e94cde9306",
+    "1b1663e94cd8b907",
+    "e4cde3e14cd09c36",
+    "030e1bd4a440dc9e",
+    "0b53b42c4c86b81c",
+    "12244cdc9c1c78bc",
+    "baba3ab23a243a73",
+    "0400018490250960",
+    "d66e36777c7b798a",
+    "4727333b3e7e39c8",
+    "d7e5355b0d1d5f9f",
+    "7fe0fc0fc3f0fe3f",
+    "40962e53b3611323",
+    "21408a2b43979d13",
+    "13e4ce9e1e4c1811",
+    "3164ce9e4e4508e0",
+    "3564dc3e501401e0",
+    "254c883851530203",
+    "23c9983c51536207",
+    "2769d898080c7cc7",
+    "0763c888085c9c1c",
+    "38498fb30241c41c",
+    "0d29f39f01052330",
+    "ab51f3bf0fa70523",
+    "5951b31f8fe54018",
+    "f1b31f2783c84804",
+    "9b1f27050148c854",
+    "1b57a72501e19898",
+    "1b37a70501ec0808",
+    "1f37270509ed2824",
+    "43c098a2021df8fc",
+    "6948d48209307ec7",
+    "294a48d183107ec7",
+    "256a4adb84811f67",
+    "274c42d381b41f0f",
+    "6f49d496b2050e3e"
+   ],
+   "a": "hXJrnFRapin71VWrLdZq+LNUKw/OsBVHVDhNY6ukVl9JlZQ6K23JxzY6Kc5aoZWeRmbLYKueFUwU3+uwbqMrTqozNZvSXMki1NiLdxTWqpRqcamjFA6lnWJjjV1YttpHp5haRCTzRW1lHqsr1lW/sBJzNSdEqaZMjchSlSRHLavBcjbSEkncIrXdqlJnrjrRVaJlT4u8UdWlCmJJqZZnKZpybJw328qUjSiWMUrC9bloTS4nap61oVW2Sky1E2xYYoyVYym7mmY/DsXWGYlOkKlsSmLrsRVPiUd1n5a1OkhKtspDNbO1bC4TWowyKq2FGjP1zLW537dqbtJjstYpjU26VHmWHDRnGpWrSDXwVU7qu7PY9Ryt84LJPialbNgMJ2dUo6SiGlXLkvFunqtivNWVmers0ulyFs0jRalAWC+ktllbNUXOqlPdOdc31aurFElFsqlYfdJKg0JuR6e4WjG8ztQQqbAmR9Cx6mqZd2YVs1VOqrVqVJVpQ142ew=="
   }
  ],
  "short": [
@@ -8087,6 +8149,7 @@
   "ig/vikunyamil/18052787027813191",
   "ig/vikunyamil/18642728737045194",
   "ig/vikunyamil/18116551694143832",
-  "ig/yavkruge/18028124318860713"
+  "ig/yavkruge/18028124318860713",
+  "ig/playr.ok/18110960119986365"
  ]
 }

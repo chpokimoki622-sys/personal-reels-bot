@@ -187,7 +187,8 @@
   "ig/yavkruge/18341376655262238",
   "ig/vikunyamil/18104165741032939",
   "ig/kazinak2026/17887251936687949",
-  "ig/kazinak2026/18013508798978331"
+  "ig/kazinak2026/18013508798978331",
+  "ig/funasta02/17915466606305939"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -377,7 +378,8 @@
   "e43a717cfcbcbcb0",
   "f1717919f3cb19f8",
   "377365e84673f070",
-  "46f6f9f2d6d61a12"
+  "46f6f9f2d6d61a12",
+  "f8dc982b0f3c3858"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -522,7 +524,13 @@
   "ig/vikunyamil/18118915397004512",
   "ig/yavkruge/17988471861118342",
   "ig/kazinak2026/18128510503791428",
-  "ig/kazinak2026/18336004165302630"
+  "ig/kazinak2026/18336004165302630",
+  "ig/wedmydblya/17874715455658824",
+  "ig/cool_kryg/18082888847575918",
+  "ig/cool_kryg/18082635584439998",
+  "ig/kloperisos/17948794902390388",
+  "ig/playr.ok/18029338364940936",
+  "ig/kloperisos/17926456527530154"
  ],
  "posted": [
   {
@@ -1562,19 +1570,25 @@
    "media_id": "18105669026076188",
    "link": "https://www.instagram.com/reel/Dg-fXXrAZPn/",
    "time": "2026-12-15 17:40"
+  },
+  {
+   "post": "ig/kazinak2026/18013508798978331",
+   "media_id": "18124844695758088",
+   "link": "https://www.instagram.com/reel/Dg-l7sTTaPc/",
+   "time": "2026-12-15 18:41"
   }
  ],
- "runs": 180,
+ "runs": 181,
  "token_checked": "2026-12-15",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117780148946617",
-  "post": "ig/kazinak2026/18013508798978331",
-  "caption": "POV: решил повторить трюк из интернета",
-  "at": 1797356641.5238874
+  "cid": "18117794554946617",
+  "post": "ig/funasta02/17915466606305939",
+  "caption": "POV: подошел познакомиться в магазине",
+  "at": 1797360435.8389874
  },
  "frames": [
   {
@@ -7778,6 +7792,60 @@
     "5a3b7b7e626e6e6e"
    ],
    "a": "06atWUrDqSUFvqJS9GJOnYowY6qd7HErxEy7tMZ0aQK06ckONt0p3epglKlAxtIYreN9RzY66nVVpjrVRrqtZJSopJ+tuFsnWsm3XkKcraEZbxQt6bi1mc5W2r1p88SNli5T46yxy529TFLTrR6PTmwiQ825ZeeSFFHViqom6bEVTE9tkdiqJhwlrNw2p1OhbCpzEbmKFR0rytZR0qVOpzpKilCljZY7GXNqSpErVpSs1mqVmR3OumLJFVXLvBWH+niblmUrukK7XFVzaLfOLKVaaK1bmUKipVT2VDTjKKlJe9Ol2lSMvDbLYZe0dhrgDnNNpXGKbFpbkZJFtOqma1eTNktxtqzJTHlTj6VHtgRZ4cKYpSxSsr1lt86RdeYZaJtb6bKVv0at4qVU1h08zVeewVBSma2OueVlemhoFo1aSmk2OQWml814SWnbobVcms3ImFtT0mGkm3fH2W1PlqyYtsxTYxfaaS1N35acU9KsSq/xVSq69TISTSlUsgtNkk1tqqQU1BhrVJUta89EulVda6U0clSGsrQJcaZ6lar4WSsZ"
+  },
+  {
+   "post": "ig/funasta02/17915466606305939",
+   "h": [
+    "50d9c8cddddcd8db",
+    "8dbc2d6c423e2d6c",
+    "963a385bc9855c7a",
+    "9636785bd98d7cb2",
+    "b636785b558d3ab2",
+    "b636787b6bc9ba32",
+    "9636787b6bc9ba76",
+    "9636585b588d39da",
+    "bb73785b48cd39f9",
+    "eb1b5959d98c5d59",
+    "bb1b2c6c4c8e5d79",
+    "32b82646cceccc2c",
+    "38282dcccdcccc4c",
+    "70545f9d999999d9",
+    "4a40595f9d999999",
+    "96c8dadb1b9a9211",
+    "82819a9a1a929211",
+    "8081921a1a929211",
+    "8081da1a1a929311",
+    "c0c9db59199b9919",
+    "60c9db19199b9919",
+    "c3cadb19199a9919",
+    "2197b53636342232",
+    "d04ada191b9b9919",
+    "46594f8d89c94908",
+    "c85acb199ad91981",
+    "c1cadb1a9a991991",
+    "c1bbda1a9a921190",
+    "c1b1de1a1a921380",
+    "c1b5de1a98921280",
+    "c1959e1a94921201",
+    "83959e1b94921301",
+    "8395961595b03201",
+    "83b59435b5b52301",
+    "43b6b43535352701",
+    "0699a3c78dade909",
+    "2c93d7872f6beb08",
+    "2c9346872f6beb0a",
+    "2c9357872f6beb0a",
+    "5889b8690aa6ac5e",
+    "c56522c62f6fcac2",
+    "6d22a62e6f4ac242",
+    "4922e60f4fc2c643",
+    "0022ce0f4ec6c403",
+    "03268e5f5dc48402",
+    "05449c5edd858402",
+    "85448c5edd949402",
+    "85448c4f5fd49402"
+   ],
+   "a": "RJqx7lZlSTGz3C0x1moK9FVNT9qiCZlDJuSltFmtWlfBcptdrStNRpbGVYRqTLXqqrNbTpI0VKtWnclZqTIlpYY+ylpVyVfdFYbQeauyK4umJDL/1ViekVJsSTGy1s1ktpVOq0p+ZWW5pUiblyanyW+5kEbakkNNKTU82pSGXIvbBjG0LctSkpImWdFK2baSbA0mYRVmohyQemqkaWeUFQltrpDhhFJqSuolTEo3VsoxVayn3V52YUu6qwwtk5wicauOVDVNQ6ojrdmdTDvWcLHNLtstvNtKCR1Uq8fWWhuk1MNqJcWYik2Z0xNvR8JcvaGOAWTlsZtcRslWt7g9q0J0W2m2Uq6QjDRpoXPLYxGxqVienI4jM1jPsDZs6TPMxTB3XqgyaZkmTUtqlvSVzE6V1Coh2ruza2WxrGM1lkqZOmzHpwxoHaX0UouaYUHBu9ZMK5RUU6Niiyk+1OprNSl1kIo2w2M+yy0dk5ZSzKnNVlhHkpJtr7fcrPhTQ8kiWN+lJjZYT6rYJaYCdxxiElmprdRSmw=="
   }
  ],
  "short": [
@@ -7846,6 +7914,21 @@
   "ig/kazinak2026/17952456900317751",
   "ig/kazinak2026/18157071115518906",
   "ig/kazinak2026/17918271840259208",
-  "ig/yavkruge/18120221359982440"
+  "ig/yavkruge/18120221359982440",
+  "ig/kloperisos/17947721406390226",
+  "ig/kloperisos/18398359015226732",
+  "ig/krugooc/17965767300261161",
+  "ig/krugooc/18135189754899670",
+  "ig/wedmydblya/18140653240737793",
+  "ig/wedmydblya/17928772434448201",
+  "ig/kloperisos/18145195357537972",
+  "ig/krugooc/18114406091245955",
+  "ig/playr.ok/17924733921239307",
+  "ig/playr.ok/18110141549198248",
+  "ig/playr.ok/17912395587601180",
+  "ig/bersokrug/17908856634655864",
+  "ig/bersokrug/17982410541176928",
+  "ig/bersokrug/18349114441252230",
+  "ig/cool_kryg/17924430288464387"
  ]
 }

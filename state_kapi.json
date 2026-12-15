@@ -75,7 +75,8 @@
   "ig/kazinak2026/18436705435198390",
   "ig/vikunyamil/17988175494075382",
   "ig/kazinak2026/17873200251641690",
-  "ig/kazinak2026/17937180159406851"
+  "ig/kazinak2026/17937180159406851",
+  "ig/kazinak2026/18133363891715490"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -153,7 +154,8 @@
   "0e0b4bda78f8970e",
   "8c3da4a4e54c11b4",
   "cc9e2f373737361e",
-  "044cc4c63e0e0743"
+  "044cc4c63e0e0743",
+  "a49e4c70424b791f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -241,7 +243,8 @@
   "ig/wedmydblya/18039881783883884",
   "ig/cool_kryg/18155214673480632",
   "ig/krugooc/17920277280499047",
-  "ig/spider_mem_fun/18106110182552324"
+  "ig/spider_mem_fun/18106110182552324",
+  "ig/kazinak2026/18373907746215729"
  ],
  "posted": [
   {
@@ -639,9 +642,15 @@
    "media_id": "18213111547373054",
    "link": "https://www.instagram.com/reel/Dg-fAzzOOvf/",
    "time": "2026-12-15 17:40"
+  },
+  {
+   "post": "ig/kazinak2026/17937180159406851",
+   "media_id": "18104344931417792",
+   "link": "https://www.instagram.com/reel/Dg-luBszRIE/",
+   "time": "2026-12-15 18:40"
   }
  ],
- "runs": 71,
+ "runs": 72,
  "token_checked": "2026-12-15",
  "frames": [
   {
@@ -4009,13 +4018,67 @@
     "8393b1d0c958395d"
    ],
    "a": "sSXYoubKVbiJSjU14qQtqZRbSa4mTMupUvKr021hvER7hdNaVn1IPLHSTquWKyXLy1isk2rp04yNVmw0VSvzuj7Xu8UtNOucFfukVNpjq8FNiiZ1iaNUSJbeZpVpRDJniou111pyqrWWymVVaKyVuYvaVU9yYqi1xbEoVFmhtFhcxyOZuilMdvXMmsVGEpTRSwwuSrStSTkj46kmtGksm2nZklFZpmI0lcarVU5ZtarlzcrcWzslJpo1mtQka3eVywouaTKlZVyKdklJJ60jpdoypMwbWrU1GVVSkl6kOyvMSCWcmUezgm25Lae3TJjszDujozbHVq05a5HmTNbsuFNZS2WlGrYdS81TdiqrqUhNsbNMGr9Ws6naVlLdSkulKa2kOlNLp1ZK5QFdpCRZpK7s1lIa00dxTIraKEvsuS1ky3GyqlSViLymWTVqNbXawh5upVtSM2LaUPbEtRRMqaeUlVmhhkq9unk+c1NraYySFkjlJFJSqbwWCdlhmB53smxqsutMRkaJymc/ZjeRhdj6oURO4rx1abLO2HOrsmVN1SoDUmfd3Ean"
+  },
+  {
+   "post": "ig/kazinak2026/18133363891715490",
+   "h": [
+    "aebc30d126862363",
+    "6a2fcdb8c989d193",
+    "bdcddce9a9c9c8b8",
+    "e86d3ce3c7d2d878",
+    "6636377563f9e8cc",
+    "26373ef5e3f8ecb8",
+    "2d3e76e3d2d8b860",
+    "6d7ce7c7f29018d2",
+    "4d6eebc7f29058c8",
+    "4d7e6ce3c7d0d860",
+    "e86d3c67e7f2e898",
+    "e56d3e33e3f8e88c",
+    "e56d3e27e7daf5d6",
+    "d56d3e2fe7c2f694",
+    "643f3e73f2e8c79c",
+    "be9f31736c66c634",
+    "9bde7cd78ef2c63a",
+    "a3b7f8d9aed3e3b5",
+    "4d65243f3ef363f1",
+    "632972725f1a79b8",
+    "343473534b0e393d",
+    "70cdd7ac1b163632",
+    "739db12333270e27",
+    "cbce6302070d4d1f",
+    "1c32400e1e1b3b6c",
+    "7066371b9d7c3779",
+    "66260e0d3d6fde79",
+    "241d860f9a767ee8",
+    "a5cf0f0f9a1f7c70",
+    "526913171e3b75e1",
+    "5e1e0f9ff3e3e9e1",
+    "23eb9b733f4ccfd9",
+    "4a4a5e0d173cbee9",
+    "5712d15d472b67cf",
+    "26e2f86c276aebed",
+    "7ed99b375b717bb1",
+    "62cc4d2f3339f4f1",
+    "491a9e4c67fdd5dd",
+    "0f3d70e7edf1cde3",
+    "72673e30478bb2be",
+    "637fa83b3c364bd9",
+    "677e38b763cff3ba",
+    "333767cb9a9e5a32",
+    "8bbbba9f163632b8",
+    "bb7676ecdcc634c6",
+    "7666bcec4634d42a",
+    "9e3b32361e4c0aad",
+    "25c5dd4f6f199d46"
+   ],
+   "a": "U6/lUEtLmaw2n60gUtmtYloCld57KdboaBMJ9VSLzZiywtFibWUSPbDOTeM2G5OMSHVsMo3Kkzs7Fk+V6mIR7fNWNIqKdWwJq5xWK7nWbsMlqtpESLmlEtnItORYZUuxtMqMNnK1iHJqbaSV76oivmXRHIlJX7aoXoeSWmbeG7WgWB0mZfVqoZNYx5YRqs56LM1TZUydt2IyNXWJohWdJrSsS5h3U1muHTSuWlUxkdlqbrSq141s1CkDxbpQShkVKovUZMWNpjKp2kVlloppVBwbs8ypMhXpiaa0WCYVE43VfFZrnZ5yQTYljfIy2irMVCXoCxJ0V0OsihottTE0lkt9bL2kQr6y2ixlW9Q9GiuO1GtklahIuUo1tUq6lm5lWbWSbEobp2fRnEVDtOpLko4VeW1XcrTqGI3JOaZBW0dOizKxlQrlmk54MbU8TmvltCPYjrdR0G4vGRViaK211LJiSu1tljZayaVss78KWH1NtbeSX04WWeklF9TPu6xyWonpYg=="
   }
  ],
  "ready": {
-  "cid": "17956854819085116",
-  "post": "ig/kazinak2026/17937180159406851",
-  "caption": "POV: ребенок нарисовал не то",
-  "at": 1797356530.5514543
+  "cid": "17956866114085116",
+  "post": "ig/kazinak2026/18133363891715490",
+  "caption": "Когда не сдержал обещание",
+  "at": 1797360184.237831
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -4114,6 +4177,11 @@
   "ig/kazinak2026/18113058607905234",
   "ig/kazinak2026/18132100726753755",
   "ig/kazinak2026/17951602758321893",
-  "ig/kazinak2026/17929406841225376"
+  "ig/kazinak2026/17929406841225376",
+  "ig/kazinak2026/18079315466742421",
+  "ig/kazinak2026/17951967462324085",
+  "ig/kazinak2026/18052750151811022",
+  "ig/kazinak2026/17963582490231988",
+  "ig/kazinak2026/18343923670258348"
  ]
 }

@@ -131,7 +131,8 @@
   "ig/vikunyamil/18110442527625572",
   "ig/yavkruge/17965944552244583",
   "ig/kazinak2026/18136257673635546",
-  "ig/yavkruge/18083759276372524"
+  "ig/yavkruge/18083759276372524",
+  "ig/kazinak2026/18112257254616777"
  ],
  "hashes": [
   "181c181818183c30",
@@ -265,7 +266,8 @@
   "fc302931361c90e2",
   "9a13330f0f23269c",
   "e8c8cc1c1c8c8e0e",
-  "a43b125a2c19cac8"
+  "a43b125a2c19cac8",
+  "d8989892a3b84c24"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -398,7 +400,8 @@
   "ig/kazinak2026/18237052738321477",
   "ig/kazinak2026/18159851425508481",
   "ig/smeshnyavki.01/18484884226113515",
-  "ig/kazinak2026/18132947527754956"
+  "ig/kazinak2026/18132947527754956",
+  "ig/kazinak2026/18271350220307074"
  ],
  "posted": [
   {
@@ -1132,15 +1135,21 @@
    "media_id": "18121904909112289",
    "link": "https://www.instagram.com/reel/Dg-flzGh60W/",
    "time": "2026-12-15 17:41"
+  },
+  {
+   "post": "ig/yavkruge/18083759276372524",
+   "media_id": "17928575832447202",
+   "link": "https://www.instagram.com/reel/Dg-mBmezJ9_/",
+   "time": "2026-12-15 18:41"
   }
  ],
- "runs": 154,
+ "runs": 155,
  "token_checked": "2026-12-15",
  "ready": {
-  "cid": "18005037473840354",
-  "post": "ig/yavkruge/18083759276372524",
-  "caption": "POV: медведь пытается сбежать из зоопарка",
-  "at": 1797356689.821599
+  "cid": "18005050346840354",
+  "post": "ig/kazinak2026/18112257254616777",
+  "caption": "POV: решил покурить калик с бабулей",
+  "at": 1797360498.2812502
  },
  "frames": [
   {
@@ -6268,6 +6277,60 @@
     "3e9bcb1686e1c67d"
    ],
    "a": "NbUaXmOrc9SdNJfSTivMmjldp2nYskwFpbCi7Fwzp4pO5WntvXDGEYYnecpHc4zMepuUNMPaay+cZLnVpflzD6F5XjPN1c4usOV59Y4VJVx6Koy0Y0s7lrz1V0p5jaYiRu49mZxkY+s6F5zkc8s8NacnhNRzqlzqY7MzFZzk02n5Cs5njJRzK1rqxqtjJbzUt6mxis5nHGnGEtDqQ+ohNd7K08g5FYaDhHUzaltKY9UxNdbq3sq5lWZzVXeqWJXUaypOsshKc6us1Jzxe0t0FEIq18wtmcxkY7GUXr7AOZXOMaRllZ5jS8ziY5U9DZz0c0tsFYTEvZRTK9TKU7MlJbzUcat4mwxvOqzGssTKabUpNdbKMQVsFYamnFViKkhKJ7U5JdrqtZVoFUrrlTSkVHoqnLRDSy0WvdVTqnkPqytGbr25nHRr6zIXtORbyz2V4nOMtHuqVEprozMV"
+  },
+  {
+   "post": "ig/kazinak2026/18112257254616777",
+   "h": [
+    "9c18180be1e91998",
+    "0c8c1819296859d8",
+    "1830606038749486",
+    "583a303058dc9486",
+    "9c8c9d303868c7c6",
+    "0e18321c0c3969c8",
+    "05480c26717b9a8c",
+    "3960e28ddc1c9673",
+    "1931e2cddc0c9633",
+    "1931a0cdcc0e0e37",
+    "3171189d1f1f17b7",
+    "6161323c3e3f3667",
+    "61797e7c7f3f3726",
+    "d85860636d682c60",
+    "c0607248ccc444c5",
+    "9cb030f058d8393a",
+    "3c66f07831718f87",
+    "5949ca09052746c6",
+    "b09898181c048636",
+    "b09819191c8c9636",
+    "b9991a191c898e36",
+    "99991a199c8d3e76",
+    "b9991a199d892e36",
+    "383e723b1b061676",
+    "feca4ac686898181",
+    "f830320e0b201000",
+    "3f37b3b03162e2e0",
+    "bedecec783888889",
+    "9f9f979703080400",
+    "e3e363e2e2c2c3c0",
+    "3f3d138397100808",
+    "7d7d2f0f2e391100",
+    "1b235319673c3d0d",
+    "9907072023230301",
+    "4c87830091d98880",
+    "8dcf4f3b33a5a5a5",
+    "0f0e006863f86d5e",
+    "674e4c8ebf2d5b39",
+    "4e171b1a23131b65",
+    "8e8c25321a744b43",
+    "958fb63239193a3f",
+    "c0cc9cf2ceec667e",
+    "f8f6f7f3f27b3f1f",
+    "c3c9d8f6ceec7e3e",
+    "e1e9dcfeec763e1f",
+    "e1e9dcfee4763e1f",
+    "e1e9dcfaec763e1f",
+    "4e5616aefec8c0e0"
+   ],
+   "a": "IexeI0jKbhWxLrXwSo0sWmTWtu1WOZvaqSZULWqdlXMtrqakatlNSFKdo6bEuFahad2xetRibI0mI9SUGGlrtckalVNFbqurtVQsqypWVc2aOmlh24iU7ql1VqpjmbpiZVOUVM6oZe+zQJyWR63m+b0TSN2SSWUM3NpDqiFVsbJcKqWNVs/rsZRO2Iu0Y2hE1xQj49BUbK0xtZZqTlu5JrGtkF5eIG0WivmxuDpJlVXOilRsW7hjh5xOsxVmszXFOV3coK2yMhwsVVvSrCyQ1UM6Y6WxWtyKZUa2KGEkislbU7QFVrtjcrFd3KK8FQtrd1bpMGeVsyrcyk6zuOU0VhNe7a1OqZTWRkqrrdVqKL0tVaalMcqcvUvDxlZ5Cpw6zqStQ8K2MpmvbcV7XLaSxSqylC0lyVv6pFRW9pMmm2StgyzLzsvdpGBc26GSGm0tmfo6GVFktsQGlik1pU5SyxkwlLcqZldxZMS6DN2qpvurVUeYJGvbNK3GVaOe1QAA"
   }
  ],
  "short": [
@@ -6351,6 +6414,10 @@
   "ig/vikunyamil/18026402873919377",
   "ig/vikunyamil/18122013551032472",
   "ig/vikunyamil/18132712006820221",
-  "ig/vikunyamil/18121075310064776"
+  "ig/vikunyamil/18121075310064776",
+  "ig/bersokrug/18031224623936966",
+  "ig/wedmydblya/17905029066387534",
+  "ig/kazinak2026/18160547779509271",
+  "ig/kazinak2026/17948824716345823"
  ]
 }

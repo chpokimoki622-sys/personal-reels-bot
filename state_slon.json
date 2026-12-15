@@ -31,7 +31,8 @@
   "ig/vikunyamil/18143235616704362",
   "ig/vikunyamil/18079900802736037",
   "ig/kazinak2026/18034607183885004",
-  "ig/yavkruge/18153094549558956"
+  "ig/yavkruge/18153094549558956",
+  "ig/kazinak2026/18117733691605386"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -65,7 +66,8 @@
   "e480122be36066b4",
   "c6c35a3071391a1c",
   "0626644c44726517",
-  "c0b2d3a7478fced0"
+  "c0b2d3a7478fced0",
+  "46e293070a43860b"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -95,7 +97,8 @@
   "ig/kazinak2026/17998699146109061",
   "ig/yavkruge/18136574488708508",
   "ig/smeshnyavki.01/18119673827281651",
-  "ig/kazinak2026/18500468218100437"
+  "ig/kazinak2026/18500468218100437",
+  "ig/yavkruge/17899403409398696"
  ],
  "posted": [
   {
@@ -277,9 +280,15 @@
    "media_id": "18423128209080385",
    "link": "https://www.instagram.com/reel/Dg-fsg9BWEY/",
    "time": "2026-12-15 17:41"
+  },
+  {
+   "post": "ig/yavkruge/18153094549558956",
+   "media_id": "18141173368813847",
+   "link": "https://www.instagram.com/reel/Dg-mJznzVGk/",
+   "time": "2026-12-15 18:41"
   }
  ],
- "runs": 33,
+ "runs": 34,
  "token_checked": "2026-12-15",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -365,7 +374,10 @@
   "ig/kazinak2026/18122750668935909",
   "ig/vikunyamil/17909485008664028",
   "ig/vikunyamil/18135665671709861",
-  "ig/yavkruge/18120925234752839"
+  "ig/yavkruge/18120925234752839",
+  "ig/yavkruge/17924530005443245",
+  "ig/kazinak2026/18000108930013401",
+  "ig/kazinak2026/18121232104978852"
  ],
  "frames": [
   {
@@ -2050,12 +2062,66 @@
     "ccf0c0ccceb871e8"
    ],
    "a": "6ximr13CVZUiO4t0FeWtSlLJNr6LEY30OFXXYu3dELwyEgbgFmVpTLU6LcXkjVO6GI+08WoYK3hFcyus1brmzCp36HDWipVIq3JQWWlnqoitolO/ahlDcy103sCerlkZtinrxopMNb5MEctn5fqbTDXnJJ5ZtbZ5tB7BMczFN0eJMDH/taPfVmptZiBVkanGtSprTYamUjmtQz1XSLKnzFsbpmIqGU0VMivx8FPlvmqHFIjuZpKRTZY5ldJqwa0M25xu+7CwRafqCJYq711yY1hOjXSYvyZpZZpyVkfR3sgU9wv1K6LK4LacLS0qO7XC1oZqdrVjlTImfUuKTZ7G0TVtK16251vChH0SM18uZRN55jYdtRGPjkhhW+Y2bqqatjWQi0oUTVmrssJktZ7ENWIYmcbmmlflvWZLMp2qpRxeS9a13WC6qWVeJvH6hs04UsKWUaUyqsWZzCeGtjJLGSxNU66rQ9WwWrGtpiBc15OWYmtEx7os89SKMcSLO7FPSKZGUbatSxJh6G6aG6WTVkQlnTpGlTnqkqahXYqNbLI5WsIpVVlb5Zry1eYqCVfZ"
+  },
+  {
+   "post": "ig/kazinak2026/18117733691605386",
+   "h": [
+    "432133030d4d9127",
+    "432133130dcd9127",
+    "c2223e3303c38187",
+    "93437b2163838387",
+    "2686e6434706071f",
+    "658dedc706050f1f",
+    "2d8de7c78c050f3f",
+    "6d8dcdc78c050f1e",
+    "450de7878c0d0f3f",
+    "650dd7878c051f3f",
+    "641617930e4c170f",
+    "649617170e0c170f",
+    "449417170e0c170f",
+    "449c17170e0d170f",
+    "4c9d17170c0d171f",
+    "4416970f0c0d171f",
+    "4d1d17170e0d171f",
+    "449c17970e0c131f",
+    "641616870e0c1b1f",
+    "6616968f0e0c1b1f",
+    "661697830e041b3f",
+    "660e93830e040b3f",
+    "660e9b8b8606093b",
+    "660697838f040b2f",
+    "2691769d96060d1b",
+    "2611769996060d1b",
+    "26b7369996060d1b",
+    "2695369996060d1b",
+    "2695769996060d1b",
+    "a6bdc355b0060f1b",
+    "a6bdc355b1060f1b",
+    "a6bdca5530060d1b",
+    "a6bdca5530060d1b",
+    "a6bdca5530060d1b",
+    "266dd51484060d1b",
+    "2665d514a4060d1b",
+    "266dd514a4060d1b",
+    "266dd514a4060d1b",
+    "16d6c9e94a060d1b",
+    "56d6c9e94a060d1b",
+    "56d6c9e94b060d1b",
+    "56d6c9e94a060d1b",
+    "56d6cbe94b060d1b",
+    "06494c3273060d1b",
+    "06494c3673060d1b",
+    "26494c3673060d1b",
+    "26494c3273060d1b",
+    "ee3332e0e424ee3e"
+   ],
+   "a": "kTQzkmxrr7Z0vNSZlvIpRqo9aFaRKrX0wc8pI5YzS5yJaS8j7cmWdi05XYvqZLXYSDWSgLyCJmtWUbaM2yjWNsxUqbFpjfNrqlPRjKVJVjCkxjn1yUhSO8z6OYVohczarG629pOxIUtWg87kWqe0qpHaSiVtK2zztkVRZm6ZtiKme0laWJW2ZVELptSz8lAssXZMya5WrjHQapuVhKWpSnN6NYvYFCOuVaY6WVmWps1aYcn2UuysI0ldpMpStVF9NrGpStxqLhlq+wW0Zm2a0stCtrVUSU2Crr1Z19Nik11sS5W/KjZGSrUktbmMlnNti1m94BjarkbHtgkJqlbDOTSmKmik5MTGWmKRlaqSl2xs19SaqxhYVWQmrIhMS9Ltpr6rFFWbTzW0RnmSy20kyy/6w9So2jQljVRai1yuuLUnaznRzmxBulhxtoPDLE5aJtMpRZa5ypwYsaxDtITLYhGWSumaVTgSRsuRceLMuXZnJLnRzmk2kRkupqRjah3NcHZN0a61R2y1bFreplxVmY1xaqfFWjqp1twjVBOaT6ucVTlr0pYmfizt1lxhIlHXv0sitUdS2KyrbTNbHNVnJanSUuM4WY5Ox7YJCWtVwzs1pKpkIIbMalpm"
   }
  ],
  "ready": {
-  "cid": "17897841714512471",
-  "post": "ig/yavkruge/18153094549558956",
-  "caption": "POV: учишь младшего брата рисовать",
-  "at": 1797356756.6042526
+  "cid": "17897850543512471",
+  "post": "ig/kazinak2026/18117733691605386",
+  "caption": "POV: объясняешь младшему брату деление",
+  "at": 1797360647.2645385
  }
 }
