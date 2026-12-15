@@ -182,7 +182,8 @@
   "ig/kinodavalko/18137234902733917",
   "ig/kazinak2026/17953414293326355",
   "ig/lampkrug/17968183686210082",
-  "ig/kazinak2026/17927776251434302"
+  "ig/kazinak2026/17927776251434302",
+  "ig/smeshnyavki.01/18031005737880371"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -367,7 +368,8 @@
   "6a5bfdda99bac2b8",
   "373135b494303c1c",
   "e2c68ec7878786c6",
-  "9b69490e2c84c5d1"
+  "9b69490e2c84c5d1",
+  "c7936323b1bcdcf0"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1517,19 +1519,25 @@
    "media_id": "18122216188821210",
    "link": "https://www.instagram.com/reel/Dg9al5cybXM/",
    "time": "2026-12-15 07:41"
+  },
+  {
+   "post": "ig/kazinak2026/17927776251434302",
+   "media_id": "18088818494378543",
+   "link": "https://www.instagram.com/reel/Dg9hYUtB3Dh/",
+   "time": "2026-12-15 09:41"
   }
  ],
- "runs": 175,
+ "runs": 176,
  "token_checked": "2026-12-15",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117646351946617",
-  "post": "ig/kazinak2026/17927776251434302",
-  "caption": "POV: приступ на кассе",
-  "at": 1797320700.103146
+  "cid": "18117666187946617",
+  "post": "ig/smeshnyavki.01/18031005737880371",
+  "caption": "Когда не умеешь жить",
+  "at": 1797328113.34053
  },
  "frames": [
   {
@@ -7470,6 +7478,60 @@
     "a95b7b9296b1d9e6"
    ],
    "a": "VUqrdEaxGssUK934p9d5mPVqSrsiZNKWVXao1FIiK9W2KaHWqixYqg2519RWR8EaqLE3anq15JSYS5Anb8m01lu/JPLCSWUORl6Y4bGjTKwnUIOj3Fz0kElD+W2ivE5jUAWlmKW6K03csk4FZ0+5s9rITP63uaJl9WgGky3anlVrTegyUy9GnLFNmIJuaWQjBa2KUrkWZrWSY1hq7aaTTkuRL2kV9iON0PBvs29NkapMZlNGtKVO6EaScUcLK43+Gpv1stBEryYk6TqrzRZSyYpt1SJ+6kMJ7CapEUPmzl7o2TOHOf3cYlVmYr0lm6bj3D7Zw7NWvKpItTddQl+8KlLPI7Fe4ZlqWN2tG1K8pzEz5ZhqXFImrUtb5KyJUzK2ElI90dirzC2H3EM6zjI54aylW2l5llptx3aQ1myso1mlNl9qQoodNZyyZ2prXTUVnGIYu2c5kUpopJdaDVePW8i5dEmHkktcYLWfQus71s4="
+  },
+  {
+   "post": "ig/smeshnyavki.01/18031005737880371",
+   "h": [
+    "f1b3f6ac8c38e8dc",
+    "b1622620203876dc",
+    "64c949434140e4dc",
+    "2641c949c14040e4",
+    "b3202424216070be",
+    "224044456148e0bc",
+    "9320406461606072",
+    "40c1c990c4c8f0fc",
+    "a444709c25f878dc",
+    "1818181ee6f078dc",
+    "8282a6646160645c",
+    "222041d1c37070f8",
+    "f4208170cee570f8",
+    "42309886a6e1e078",
+    "6060709ea4e161f8",
+    "280445c7e3c36140",
+    "809121312130306c",
+    "0818b3a38690e8f0",
+    "10c1828686b0c8f0",
+    "81c192c6e198e6f1",
+    "909183e0fccee0f8",
+    "2081c1f0fcd0c3f0",
+    "2021c382f0fcd8d0",
+    "2128c3c0fc98d2f1",
+    "21248082c0707c73",
+    "9112d0c260383f3b",
+    "9190d0406038373b",
+    "9f91901012903440",
+    "8808909094247031",
+    "3030202468497383",
+    "3738202064c981e1",
+    "3130202020d96170",
+    "3120202089c1717c",
+    "63c1804891c3e0dc",
+    "784f41004090c1f0",
+    "786e43400008c161",
+    "3c2f61400008c171",
+    "3e33200004486178",
+    "e681c00c40707c66",
+    "26498402c0786e77",
+    "606426c084202080",
+    "4ccc88c8c4b04e8f",
+    "3830309080603c97",
+    "e8484000301e1b1a",
+    "00e03e9b33271888",
+    "90b42633278f8e88",
+    "e4642c9386c48ccc",
+    "d6f47c799306cece"
+   ],
+   "a": "kd3UmNXazVpAaXgnzs13yswJzcjXWiO1VtWvHSK12hpnyFIzqVROEpZiZanpHbTbmUrsVGr2WkmWyN1KtbTFMmonc7WltDG3Y01O0py6lkgriZ21taXVEJh0cpEpQqpmUiqhVlGNWkutcYYUc6okxcZIW6d5OzSjSG1JWZKkSdWlJra+M4qRavV0I01Ok9pKbY+WtpwoeWNSiqt2TbpSKrVVQKZSiq1UbqelVasFWopaO2XZyFqUjKV3rWJeWak0ddPSyFPAbE07F2yV9GSTNDfZXBNekif/SmsSSeOEtZaktaViso6TSilWSLZKLZKUVEm1I0y0TNWzCqZkVbu45c624+hR4ypMOXHlXGu05qwVWxhTUezn1pQkcjNgQRk71b7ttJ1RYqxqrNda2ttNGllDWeWoNCxrt4tbSlbcykmRSiWkLbUUoxkjVYmzcuZU2xajyU6PRuuSHpRWraUtRTmVRpSWbdlCpctqa3MW8yLWX2ko9rQ5p4dCH8HNaS/VLCkUaqstraW1xGrpUJqrhJPbtTZt1UsaYxNN01zSVKlaZCalk1IRc8C6h5XQWkhIj7M="
   }
  ],
  "short": [
@@ -7517,6 +7579,10 @@
   "ig/playr.ok/18222462952351606",
   "ig/kinodavalko/18105517082641853",
   "ig/krugooc/18347879704260550",
-  "ig/funasta02/18114115748242138"
+  "ig/funasta02/18114115748242138",
+  "ig/vikunyamil/18110038361223883",
+  "ig/kazinak2026/18114277583268607",
+  "ig/kazinak2026/18437396731196836",
+  "ig/vikunyamil/18152814163552420"
  ]
 }

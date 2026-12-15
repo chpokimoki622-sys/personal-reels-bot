@@ -200,7 +200,8 @@
   "ig/kinodavalko/18097104392170511",
   "ig/kazinak2026/18388434079235445",
   "ig/kloperisos/17968483857251575",
-  "ig/kazinak2026/17914555119555960"
+  "ig/kazinak2026/17914555119555960",
+  "ig/kazinak2026/17973293385183754"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -404,7 +405,8 @@
   "61e1a476d4dccc8c",
   "61e1cbcae1f1dae0",
   "6606aea517877707",
-  "e1c11786a6c7a387"
+  "e1c11786a6c7a387",
+  "7afae3e77838f896"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1662,15 +1664,21 @@
    "media_id": "18405954115207061",
    "link": "https://www.instagram.com/reel/Dg9adfASkSJ/",
    "time": "2026-12-15 07:40"
+  },
+  {
+   "post": "ig/kazinak2026/17914555119555960",
+   "media_id": "18112978511193741",
+   "link": "https://www.instagram.com/reel/Dg9hSZAB7ue/",
+   "time": "2026-12-15 09:41"
   }
  ],
  "token_checked": "2026-12-15",
- "runs": 176,
+ "runs": 177,
  "ready": {
-  "cid": "17958562149055818",
-  "post": "ig/kazinak2026/17914555119555960",
-  "caption": "Когда встретил лису",
-  "at": 1797320648.9096944
+  "cid": "17958579036055818",
+  "post": "ig/kazinak2026/17973293385183754",
+  "caption": "POV: street pranks",
+  "at": 1797327932.1243038
  },
  "frames": [
   {
@@ -7677,6 +7685,57 @@
     "0d0774a925c8f9d7"
    ],
    "a": "RTT9jFeDqkxVo2Wx2sCFTgndak3GgzKwlURdi7I06s/L2FWhuiReJu0x1chq1qNj/bhWRgUvayxWFamdWUK2D8vy/YwCc4m83WQ0o2ZJ0xIdJOdKWe2r69RVqaLghFZ942gO7kTXmSYjLuKRmVXtqku1NG2jMxbCVFaiqEur0E09k0Zs6Yw2M4bZSSalWVXWqY1TYG261lypNdZu2qsyl0FYPaX1VUqaFkWl1NqoJTutRtKKpbE4Vdf2YEqpMyPLkjzskpU0W2+k7laTyVm6pDNDxJZ7qfVReZ+CbRZMRRSax205JizSwz/DIDzJPbxS19g5JUOrqta9jixVyqrV4StbtaxqSpmERm5+sahMRLJbV7ywCY26Ymp3xV+kuPtSKK3mIpE3jA44dZel3NnakmRLlbzkxRr6KmwFZ7WaLpnqZTWMm1PagMS7Jl6WbNkiLdWaQlyliWpxXIy1aks="
+  },
+  {
+   "post": "ig/kazinak2026/17973293385183754",
+   "h": [
+    "b9e1e1e5c37969db",
+    "79e1e1e7f97169db",
+    "79e1e1c3d97ceccc",
+    "e1e165c358746ccc",
+    "e1e1e5d139b99878",
+    "e1e165c1b9f9fabb",
+    "e1e165c3f1f9b9b9",
+    "e1e165d1f8b8b8b8",
+    "e1e1d5f3f3d27270",
+    "c3c3c2c6e686c2c8",
+    "c3cb96b6eecce424",
+    "1ffee2c4c672381c",
+    "3e18183020200000",
+    "1636342bd4a9badc",
+    "e060b030c0400008",
+    "1a1c3e1e0e001080",
+    "49c989193b2b899a",
+    "c5e32998189898c7",
+    "0e06849c58383a3a",
+    "3c1b31311959f9fb",
+    "2c2c09391446eeee",
+    "161c041819a3e765",
+    "1616049898ac6c6c",
+    "1616049c88907464",
+    "1616049c88f27076",
+    "0b0a06cccc0a1212",
+    "828063638312948d",
+    "e0c1d6d6c2c1e2a4",
+    "303032bebc781851",
+    "381c1a1e1c981820",
+    "1818161519b0b9a5",
+    "18101c161998b238",
+    "3030383632383032",
+    "3038383436303038",
+    "3068683464303170",
+    "7060686c64303070",
+    "3060202860306876",
+    "3030303836706076",
+    "3830143a3a303032",
+    "3838181232123432",
+    "3838381432163662",
+    "3838383c36363466",
+    "3038383c36362466",
+    "3030383636326466",
+    "3030383636326466"
+   ],
+   "a": "bFNyK7XcaCfTzCay1aQ2GbFS4qEtTpEF7Fsz+pu1rc6kOjrUbKZZ0VaxS26OiZKeqSAo5WU4U1ONL9ZCVLWtHCsduYraOoWtzH62Sna1K+NZQSqkLxXFmLt0QyJa5XaCpPLMNcOYtoYZg9Xiqlzmrlsztqq3EMm1UsmlGKbjaaU2X5ujqcZQH+q4WCUkwqzhWRwmUTtNWI6nErXFrqRT83ZMLLJTD93hIl1cppiqpTx6CVjTtqBJQaYaMXzILlunHdrF4qMNlthKKzWVVkbrsncpSbUyBIUWruJSVW2tWdWxqndRc5acKGq5kZhsZptsLbBGj94SNGe4yFZ9RXuqpceGWCynlEOspVBamqW1Xlut8HghbSzSViej8BysWU6SJU7xq2MkSlqXlIhipLGabxRuY5Vhmcp8lROTp2zZsQRMSs62U62EvLZNatOWqWGJUFJL5ZRMVrJrTZfbVN6pmUtlUs0it79QUSJKa/b+xdK0VaovV5CqblEbVaVqMpWYCufXKaam"
   }
  ],
  "short": [

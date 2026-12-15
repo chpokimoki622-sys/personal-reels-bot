@@ -26,7 +26,8 @@
   "ig/kazinak2026/17993112033071343",
   "ig/kazinak2026/18125154479010508",
   "ig/wedmydblya/18206594650384919",
-  "ig/smeshnyavki.01/18194908894403822"
+  "ig/smeshnyavki.01/18194908894403822",
+  "ig/kazinak2026/17892733782454853"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -55,7 +56,8 @@
   "93b891ec28a03133",
   "f7a7315971337313",
   "35b09d9d9dd54107",
-  "3c7293b1d19999a9"
+  "3c7293b1d19999a9",
+  "4c4975b64ccfc286"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -82,7 +84,10 @@
   "ig/smeshnyavki.01/17895783942615818",
   "ig/kinodavalko/18023226587944279",
   "ig/wedmydblya/18167197063495629",
-  "ig/kazinak2026/17998699146109061"
+  "ig/kazinak2026/17998699146109061",
+  "ig/yavkruge/18136574488708508",
+  "ig/smeshnyavki.01/18119673827281651",
+  "ig/kazinak2026/18500468218100437"
  ],
  "posted": [
   {
@@ -234,9 +239,15 @@
    "media_id": "18086166161721203",
    "link": "https://www.instagram.com/reel/Dg9a9HnSrV_/",
    "time": "2026-12-15 07:41"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18194908894403822",
+   "media_id": "18006221156813883",
+   "link": "https://www.instagram.com/reel/Dg9hlo4B-EA/",
+   "time": "2026-12-15 09:41"
   }
  ],
- "runs": 28,
+ "runs": 29,
  "token_checked": "2026-12-15",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -319,7 +330,9 @@
   "ig/yavkruge/17927099166441898",
   "ig/kazinak2026/17873744619645084",
   "ig/kazinak2026/17915059425514098",
-  "ig/kazinak2026/18122750668935909"
+  "ig/kazinak2026/18122750668935909",
+  "ig/vikunyamil/17909485008664028",
+  "ig/vikunyamil/18135665671709861"
  ],
  "frames": [
   {
@@ -1735,12 +1748,66 @@
     "f001010911010101"
    ],
    "a": "a7WhbdXM7DInMbHISk3WqCh3t2SrmdlKz7JUKqdFNVXKqKJSba1WVpqUtWkmWaimM2lbi5lm0kRF2ry3YouRU65NcbprpDVTyj5LtLRDu+1Xc4yY0l0tpmpLrNSTLVQ71dpK5TJeRUm+dpyOySaq4HBjk+lnri1pnLTefkQRoM6TunQ1Vu2yUCqsRUukDMbuuzMoVVW0pmqJ6GtFValw1G1dGiqtkVMm7Bg32c5MFgtpo83UoquNV1qbEZeYLG4hMdrY8Gi410zN0SZFSSOmyqmadzaS203NVBkXbq7XFGkzMsypl8bYRrUZrtZunUnlm1IkKbvqSPXWSm3RUS2XmZHcTIeOmnO6msO3glmlpIrtdU1pyVROsrYiq+NkLt5eE7EUblO0+sxCU7iCrXZW7VYFrDqtmFFDW6UsihZVVle7r81wc8mp5oUta2qUJmKz1Ulj25S8W6rGNanNSqKqVFT36y3ewCN2scnJLlqzpj5WZZ0rY7TowsTYPjZetalKbZW26XYiSaK2BFUos8xMd7Zqk5ZJUYsRJ+61JoXKUqoN1apUNauKTFnL5nZZ11a9rMqmcZmkORO24muLlF7qmS9Z"
+  },
+  {
+   "post": "ig/kazinak2026/17892733782454853",
+   "h": [
+    "e5f6dc3d9f1f5559",
+    "64e6f6de0e4f4960",
+    "63e6ccbdbdd7c921",
+    "c0e3676ebcbc9acb",
+    "81c1c5dc7c3c368b",
+    "82c7c59efe777d31",
+    "8cc1c29abb7b7439",
+    "8cc6869c7c7d7931",
+    "330b3939f9f1f070",
+    "eae83273336fdfdb",
+    "f1f838705c66e7f8",
+    "b0b4bc59596ff7fa",
+    "78fa9e9c96d3f1fa",
+    "7a6e9c1497b3e5fc",
+    "da8eac27b3e3e4f8",
+    "5bf9dddd793f3e79",
+    "cdedddff337f7ed8",
+    "ebe7be7f3f3e3b4f",
+    "76f2f2478d0d9610",
+    "deefad383b777c54",
+    "5b757e7e7c341b93",
+    "cfcffef8b4dfe9f1",
+    "cfb973f77cd859e9",
+    "dfdbf93a7f7d78e9",
+    "6efbddbebf7f7edb",
+    "cd59fd763b3f7c68",
+    "65456cf55b5f5d4d",
+    "8dadac993d0f1f9f",
+    "f3e6ec3404030383",
+    "3e3637761f0f3633",
+    "1e7e276f5c1f7e74",
+    "b63777545d5f3a73",
+    "2e67b70c0f0e0d47",
+    "9337260c2c0f2970",
+    "87cd1d1b1616340d",
+    "c91b1a2e44050706",
+    "e4dc4c16020202c2",
+    "4e1b07070203015e",
+    "0d1d111015151818",
+    "b69e6f7cbedfcfef",
+    "beaf3fdedbeff5f0",
+    "7ebe7b7efcdfe7f7",
+    "13f36e5f7d6f77f7",
+    "9119698f47262250",
+    "fc32c3137b79342d",
+    "7f7f62f1606f4f0e",
+    "7f7f72e6792e1e0e",
+    "effce0ccc8f00809"
+   ],
+   "a": "Zl+msJtH7bA29ZRLaq7HaJoDNSWieKTaXLFLr7lGaFpwva90m5pMZli15pKnyhRlWZu2JpgzbtmXQtHM2rvoNJEntpJUymxFt+B83BqztjrlvKSZFUNLh3MxtDDTRgWn0kgkPMu2bLmfVTIPtejqcOFCjCZrKxrfQCC99VSd+SjGSimnvNVYXfaylaipNlrJb0e0nlP8iuLpMlVLI/2bzUwzsnKMjJOPTbltcZQSU22qobVkpFz20iqnSCeSOC3ZXMvLLqbnZb7UxSt6ysnXg7ahUtyha6ScTYWSTGuSbaewxNI6by23Mnylzp+JeBUWsylCRZqkYprNWWlajNZZyrUzTm0aaqSWUzHV1M74+6WYy2IztSpDpKzbqHi3RFYNyadbmbZsY7HVjGlull62IEvdYzPViTzftNitlkhKaVm2pNNMJNJJvcUtvqKDzcU9tIs71k14W53hjtqqNDdXxMlJs3JIpW99kRfYaGeQLbeSOZCWaam1nMxbTOSmTnLRF2NZWOmhFvZ7OaAZtnVbo027msa2SVI/bfQYdY1DyDGTSw=="
   }
  ],
  "ready": {
-  "cid": "17897721096512471",
-  "post": "ig/smeshnyavki.01/18194908894403822",
-  "caption": "POV: Батя зашёл в качалку",
-  "at": 1797320809.9127674
+  "cid": "17897740440512471",
+  "post": "ig/kazinak2026/17892733782454853",
+  "caption": "POV: бывшие жены",
+  "at": 1797328307.7491918
  }
 }

@@ -70,7 +70,8 @@
   "ig/kinodavalko/18004375655809485",
   "ig/smeshnyavki.01/18123150490974372",
   "ig/wedmydblya/18106542341435546",
-  "ig/kazinak2026/18039465437654975"
+  "ig/kazinak2026/18039465437654975",
+  "ig/kazinak2026/18132869782702670"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -143,7 +144,8 @@
   "b471716161653193",
   "cc8888daccdecee0",
   "070f136747970b0f",
-  "8f1761de338f86e4"
+  "8f1761de338f86e4",
+  "29e1e1d1d3e6c4c5"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -599,9 +601,15 @@
    "media_id": "17920991253555427",
    "link": "https://www.instagram.com/reel/Dg9aWgRSA7s/",
    "time": "2026-12-15 07:40"
+  },
+  {
+   "post": "ig/kazinak2026/18039465437654975",
+   "media_id": "18418449274091950",
+   "link": "https://www.instagram.com/reel/Dg9hH6yhp8R/",
+   "time": "2026-12-15 09:40"
   }
  ],
- "runs": 66,
+ "runs": 67,
  "token_checked": "2026-12-15",
  "frames": [
   {
@@ -3702,13 +3710,67 @@
     "d3621bc3e3e0e0a3"
    ],
    "a": "rCklU3KwklwtLlJpz1a0UR7UGbUpYsKcpR9t8CisUpmNU6BOXBEx58oh0iIl1LKaaj9M2VhKoLx9orWmUlitsS3Mq4fcIlZnS1eV0xSNKyAqntRxFkf9MJXPYydB6Zx2MjKkjTndq56yRFQhEJ/iaOaUhBJ5c5LOOsrXYKnxlo3UIkNelEd6vGqpj2NVy2NyS6+0qbesWlfFUq0tbjg4zJ5dJld5gorFZzBVlHYjlcgqrZXT2iBlVErePGuokVKtrQdT0qSkMqrVX6tdFnNVjIqhTGNp8lbxPVUpD1Kg5JfiaMrQMV70sMqoRWbL4RkPnYrl9VmKukZ3r8qkVQtkkpNVNomK7NVU6LyVqipH4myVU8qxKq9WcrOP2lbLiRVULLPb3mNpzcgahlZ7osy2JktObJGWfpLSqSFtFQ0qkq6y95VJ7eRamQ=="
+  },
+  {
+   "post": "ig/kazinak2026/18132869782702670",
+   "h": [
+    "c0d0a0a0b0e2c490",
+    "e0e0a098d8d3c185",
+    "c0c0a0a1a2c2c784",
+    "60c2c3c18ca5a594",
+    "42c282818c292094",
+    "4086824a08294084",
+    "a0c041e1c592f090",
+    "c7cfcfcf0d3c1903",
+    "c7cfcfcf0d3c9997",
+    "c7cfcfcf0d3c9997",
+    "c7cdcfcf0d3c190b",
+    "e7cfcfcf0d1c1903",
+    "e7cfc7cf0d3c99d7",
+    "e7cfcfcf0d3cd9d7",
+    "c7cfcfcf0d3c1903",
+    "c7cfcfcf0d3c1903",
+    "e7cfcfcf0d1c191b",
+    "e7cfcfcf0d1c3931",
+    "e7cfcfcf0d1c1911",
+    "f1f0e4d8e8707862",
+    "f1e0e4d8f878f062",
+    "f1e1ecd8f8787062",
+    "f1e0e4d8f8687062",
+    "f0e0e4d8e868f0e4",
+    "f0e0f4d8f0787060",
+    "f1e0f0d8f068f0a4",
+    "f1e0f4d8f878f0a4",
+    "cf8f8f8f19397874",
+    "c7cf8f8f09393864",
+    "c7cf8f8f09393931",
+    "c78f8f8f09393931",
+    "c78f8f8f09393112",
+    "c78f8f8f09393112",
+    "c78f8f8f0939391a",
+    "cfcf8f8f09393834",
+    "c7cf8f8f0939391a",
+    "c7cf8f8f09393912",
+    "c7cf8f8f0939391a",
+    "c7cf8f8f0939391a",
+    "c7cf8f8f09393112",
+    "c78f8f8f1d393912",
+    "cf8f8f8f1d39b997",
+    "c78f8f8f1d39b997",
+    "c78d8f8f1d39b997",
+    "c78d8f8f1d393912",
+    "c78d8f8f1d393912",
+    "c78d8f8f1d393912",
+    "c78d8f8f1d393912"
+   ],
+   "a": "ruOUVGOqIR2a8mvFWEunkqepTsVZJaRK54nOxE5KM7VZuaxoppaKcjNNvA2W4zF2VdpKjZupeFZMKaWd21osjWHusxqipTbZkkLIdTU6Sakta2lLWUnClNa01lWtEouSGw1UvFJrsTOpXVJxtKallmTUOYmIxFupZGtV6mmoJVW6kZqU1GwpE1eTtmgkLlrZTSJUGasOVO+icMuqZUXVFKLqmjhng6LFTXXBPBp6WYmjZk4xuVpalbZCb8WxTd4qJ9wxtZhCTK1s2r/GlngtxcqKMx1IYbKuTVO3ZjeaysUjZVzWtKirOjoGMYJ2Rsm5StVcT7Yqo9gj7U25eZEX39hsJWN3qkppiKDSljeyJErKlM/pqoUyw9Q5JV3aijbGiW3VqrqG6s01F0YtnHJri2uTs221pdjabOVzPWWsVNaXUpRKG2GlE4vpxL2rmR3iVB2RZkZrqZ/pDB6aoVUO43V8cmsoW7LLViSyJsel1rApSrdWi56klFhd7qpZ1UpTZdvXapI4"
   }
  ],
  "ready": {
-  "cid": "17956723695085116",
-  "post": "ig/kazinak2026/18039465437654975",
-  "caption": "POV: выбор сложной машины",
-  "at": 1797320565.3103933
+  "cid": "17956745220085116",
+  "post": "ig/kazinak2026/18132869782702670",
+  "caption": "Когда достали вопросами про работу",
+  "at": 1797327808.3462434
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -3791,6 +3853,8 @@
   "ig/wedmydblya/18125909341953923",
   "ig/funasta02/18119044085112146",
   "ig/vikushii66/18344201086279257",
-  "ig/gus_krug/17942983833403982"
+  "ig/gus_krug/17942983833403982",
+  "ig/smeshnyavki.01/18141362146537476",
+  "ig/vikunyamil/18099529352450119"
  ]
 }
