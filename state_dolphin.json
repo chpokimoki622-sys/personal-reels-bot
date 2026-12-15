@@ -188,7 +188,8 @@
   "ig/vikunyamil/18104165741032939",
   "ig/kazinak2026/17887251936687949",
   "ig/kazinak2026/18013508798978331",
-  "ig/funasta02/17915466606305939"
+  "ig/funasta02/17915466606305939",
+  "ig/kazinak2026/18091954016240747"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -379,7 +380,8 @@
   "f1717919f3cb19f8",
   "377365e84673f070",
   "46f6f9f2d6d61a12",
-  "f8dc982b0f3c3858"
+  "f8dc982b0f3c3858",
+  "60b2d3f3731a061e"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -530,7 +532,9 @@
   "ig/cool_kryg/18082635584439998",
   "ig/kloperisos/17948794902390388",
   "ig/playr.ok/18029338364940936",
-  "ig/kloperisos/17926456527530154"
+  "ig/kloperisos/17926456527530154",
+  "ig/kazinak2026/18079070795733676",
+  "ig/kazinak2026/18230713585327287"
  ],
  "posted": [
   {
@@ -1576,19 +1580,25 @@
    "media_id": "18124844695758088",
    "link": "https://www.instagram.com/reel/Dg-l7sTTaPc/",
    "time": "2026-12-15 18:41"
+  },
+  {
+   "post": "ig/funasta02/17915466606305939",
+   "media_id": "17963315058014111",
+   "link": "https://www.instagram.com/reel/Dg-tK6RNQmU/",
+   "time": "2026-12-15 19:41"
   }
  ],
- "runs": 181,
+ "runs": 182,
  "token_checked": "2026-12-15",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117794554946617",
-  "post": "ig/funasta02/17915466606305939",
-  "caption": "POV: подошел познакомиться в магазине",
-  "at": 1797360435.8389874
+  "cid": "18117807169946617",
+  "post": "ig/kazinak2026/18091954016240747",
+  "caption": "Когда услышал странные звуки в подъезде",
+  "at": 1797363979.3654542
  },
  "frames": [
   {
@@ -7846,6 +7856,58 @@
     "85448c4f5fd49402"
    ],
    "a": "RJqx7lZlSTGz3C0x1moK9FVNT9qiCZlDJuSltFmtWlfBcptdrStNRpbGVYRqTLXqqrNbTpI0VKtWnclZqTIlpYY+ylpVyVfdFYbQeauyK4umJDL/1ViekVJsSTGy1s1ktpVOq0p+ZWW5pUiblyanyW+5kEbakkNNKTU82pSGXIvbBjG0LctSkpImWdFK2baSbA0mYRVmohyQemqkaWeUFQltrpDhhFJqSuolTEo3VsoxVayn3V52YUu6qwwtk5wicauOVDVNQ6ojrdmdTDvWcLHNLtstvNtKCR1Uq8fWWhuk1MNqJcWYik2Z0xNvR8JcvaGOAWTlsZtcRslWt7g9q0J0W2m2Uq6QjDRpoXPLYxGxqVienI4jM1jPsDZs6TPMxTB3XqgyaZkmTUtqlvSVzE6V1Coh2ruza2WxrGM1lkqZOmzHpwxoHaX0UouaYUHBu9ZMK5RUU6Niiyk+1OprNSl1kIo2w2M+yy0dk5ZSzKnNVlhHkpJtr7fcrPhTQ8kiWN+lJjZYT6rYJaYCdxxiElmprdRSmw=="
+  },
+  {
+   "post": "ig/kazinak2026/18091954016240747",
+   "h": [
+    "f03107070054fade",
+    "39766c4a878592f5",
+    "cb6327c78767e796",
+    "48b02c0e0358d2c0",
+    "80f5fd7bfbfb7f57",
+    "247cf066aed99084",
+    "8d1393b3c1989834",
+    "63f0740d80bceefa",
+    "3c3c3a3838797170",
+    "ce8e8c0c8ccc2c8d",
+    "337064c81e0700e6",
+    "6ec078a82c1e4950",
+    "9818181999d9595e",
+    "07070727a7a7a7e6",
+    "67f2b8b0b2e3c6c3",
+    "a1616121e1e141e1",
+    "1b1b190d11b38181",
+    "7e8efefa8e7cf0c6",
+    "4f4b4fcd4ccc4e4a",
+    "7171535353d37090",
+    "8d8e9f9e9c9c8d97",
+    "d9fffaf2fb327b4d",
+    "a331d9e971d90c1c",
+    "1cccececf0dc8e27",
+    "34dcdcc8e0b81c4e",
+    "79b9b991e1713c8c",
+    "d37333b383637119",
+    "79b99991c171399c",
+    "69b99991c171398c",
+    "39b999d9e1311c8c",
+    "bc5cd8c8a0b81c46",
+    "2999d9d9a1391c4c",
+    "e273b3b383637119",
+    "c36273268363731b",
+    "5333b2a36373393b",
+    "2199d9c1b1390d39",
+    "6332b2c2e3339b73",
+    "63b2d2c3b3390978",
+    "c666a6d4c4b21a3b",
+    "c666b5c4f69a1b3b",
+    "466795c4b63b3b7a",
+    "4565a5c4a537737a",
+    "4d65a9c5a5377372",
+    "4d65a1c5a5357772",
+    "e622d4e4f29a3b39",
+    "f4a6b2d4e6d21b3b"
+   ],
+   "a": "VDKtzpuYVGVUxamqA9fRiOZ2HLM3ZzxNZVpiJFlNi9lInVJzkl5vC5OypxJsREy9kwrrZ2O1Otpm3dAzsykNhaxgVp6J6WmgU8YLWaxOpNo2jVsnW1tkmibOrRBSIbzYNmZLFai7u0Lalngssbpsx0YftulbWamzFFfarO4KFiWq2hW1UtylYXrYyyfBqGoXnTJpUy6tx3qy2Nm4GsmkD9nVLiUxQo64R6LVT7pcU5OSJazNCu6VlWVxakzIsKpZc/BTo6hW2E1llzqmCelsDeJA1SkUymNUyrekX5rWJSvY9CqKU94pF92gpMjJ7ipZsRVtXbczjOQkG1MaSbCVImpd85KNJ5oYVdcyy+m4Hj6Jk/JM9CiLzoRMarOQOVBl57o4i9xx1hQxK8NOj6VlNpPoH6GMGWfUnWN+GiFtsd6UNkzN7mixQ9JSTB227VniJNArt6Vq+V0WpKETzcxhcxbajqZtO1NPiLE="
   }
  ],
  "short": [
@@ -7929,6 +7991,10 @@
   "ig/bersokrug/17908856634655864",
   "ig/bersokrug/17982410541176928",
   "ig/bersokrug/18349114441252230",
-  "ig/cool_kryg/17924430288464387"
+  "ig/cool_kryg/17924430288464387",
+  "ig/kazinak2026/18133903345664860",
+  "ig/yavkruge/18152652715544260",
+  "ig/yavkruge/18036906314901441",
+  "ig/kazinak2026/18631204570049608"
  ]
 }

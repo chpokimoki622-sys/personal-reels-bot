@@ -32,7 +32,8 @@
   "ig/vikunyamil/18079900802736037",
   "ig/kazinak2026/18034607183885004",
   "ig/yavkruge/18153094549558956",
-  "ig/kazinak2026/18117733691605386"
+  "ig/kazinak2026/18117733691605386",
+  "ig/kazinak2026/18068496161784385"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -67,7 +68,8 @@
   "c6c35a3071391a1c",
   "0626644c44726517",
   "c0b2d3a7478fced0",
-  "46e293070a43860b"
+  "46e293070a43860b",
+  "52989d0f47676307"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -286,9 +288,15 @@
    "media_id": "18141173368813847",
    "link": "https://www.instagram.com/reel/Dg-mJznzVGk/",
    "time": "2026-12-15 18:41"
+  },
+  {
+   "post": "ig/kazinak2026/18117733691605386",
+   "media_id": "18113937206256070",
+   "link": "https://www.instagram.com/reel/Dg-tkpdhyBt/",
+   "time": "2026-12-15 19:41"
   }
  ],
- "runs": 34,
+ "runs": 35,
  "token_checked": "2026-12-15",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -2116,12 +2124,66 @@
     "ee3332e0e424ee3e"
    ],
    "a": "kTQzkmxrr7Z0vNSZlvIpRqo9aFaRKrX0wc8pI5YzS5yJaS8j7cmWdi05XYvqZLXYSDWSgLyCJmtWUbaM2yjWNsxUqbFpjfNrqlPRjKVJVjCkxjn1yUhSO8z6OYVohczarG629pOxIUtWg87kWqe0qpHaSiVtK2zztkVRZm6ZtiKme0laWJW2ZVELptSz8lAssXZMya5WrjHQapuVhKWpSnN6NYvYFCOuVaY6WVmWps1aYcn2UuysI0ldpMpStVF9NrGpStxqLhlq+wW0Zm2a0stCtrVUSU2Crr1Z19Nik11sS5W/KjZGSrUktbmMlnNti1m94BjarkbHtgkJqlbDOTSmKmik5MTGWmKRlaqSl2xs19SaqxhYVWQmrIhMS9Ltpr6rFFWbTzW0RnmSy20kyy/6w9So2jQljVRai1yuuLUnaznRzmxBulhxtoPDLE5aJtMpRZa5ypwYsaxDtITLYhGWSumaVTgSRsuRceLMuXZnJLnRzmk2kRkupqRjah3NcHZN0a61R2y1bFreplxVmY1xaqfFWjqp1twjVBOaT6ucVTlr0pYmfizt1lxhIlHXv0sitUdS2KyrbTNbHNVnJanSUuM4WY5Ox7YJCWtVwzs1pKpkIIbMalpm"
+  },
+  {
+   "post": "ig/kazinak2026/18068496161784385",
+   "h": [
+    "4286c3819193b331",
+    "1c180e57c3e3e3c5",
+    "0e1e07c3d1d1e1c1",
+    "1123c1183274b4b8",
+    "8706076348c9d8d0",
+    "67731d27674343c3",
+    "9b1747c898919030",
+    "c0900c58d1b1b377",
+    "c494860e2d7cf99b",
+    "c85180183033b2e6",
+    "37371f8f216565c1",
+    "c6d73d46cf8b8307",
+    "c3db3c46cbcbc30d",
+    "737a1e23616561e1",
+    "637f1f234d494987",
+    "e3db5d47a72f0b6d",
+    "e35b5d4627af2725",
+    "c617a1414141c194",
+    "8c2061e161c08484",
+    "0c2c48cf86860e2e",
+    "0c5cc8c29d2c38d9",
+    "195880868d3c383b",
+    "3898808e183831f3",
+    "30b8841c193973f6",
+    "3030041c593173f3",
+    "30310c1c3131f3e7",
+    "191f478d9898b020",
+    "797e0f33616161c1",
+    "191e871b313060c0",
+    "078763808c889030",
+    "23833150c6c68898",
+    "21a310e863e2cccc",
+    "21a318306363e6cc",
+    "21a310a86363e6cc",
+    "23a310a863e3e6cc",
+    "21a310a86363e6cc",
+    "33a3117167c6c4cc",
+    "2d8d17036c989898",
+    "1d3d3b1b25654943",
+    "bcbc3d5f234d4940",
+    "b67c3d1f2345c5c5",
+    "8b0e030164cccc88",
+    "8425a1e0d8763424",
+    "897170000c1c39b1",
+    "49c9430732753333",
+    "1307470b7846c4c4",
+    "06cecfc7cf113122",
+    "1e9e9e8f91236362"
+   ],
+   "a": "VpatS6nS4OxXbxu/xFQWgVE269rrLDTT2yXuZTXaq71ErasIt9Yttz1T28KlLEE3UZtU0bZIlC5WwisNViaW46TSrbmtHltlW3GWFnGIbg9q9xrKubQpaapOKbNUXdTcWytmvBOH0tlp+qphVoGjVC2JVm9RZKwCrKdXmUu+Vo+lJFvb1NQMKS4j1cWq2GQS0mJrznLeqSv12IodtKYpH9VqnYWuklNrq6IpT7acVErY8iIXVKqqVLnYrTGVz6o6KmtV7k05hmWrRlZG6VvyopYFVPOruFVjSUyh2Ckt1pKEplsvUyDUgbr+b3bV2dazK2Ymb9lc1NpSu6t+jWV0wMqc3Zo6xTj2TR/xenqxsmMNDmXdyyJhuTZUiiOVD1pe5jCPaVulrHrNFGNf5ezIg1xDtnRLapE4dsdolDFv4q6WFaiKjMRSWxIz6WBumYu5NMqMh1pS1WZq+CrxlGJCn9UwJ0cZ46OYDxdLDFbzRt25bGaO+dps2loh8uUPT3G9R34spw=="
   }
  ],
  "ready": {
-  "cid": "17897850543512471",
-  "post": "ig/kazinak2026/18117733691605386",
-  "caption": "POV: объясняешь младшему брату деление",
-  "at": 1797360647.2645385
+  "cid": "17897858874512471",
+  "post": "ig/kazinak2026/18068496161784385",
+  "caption": "POV: проснулся после вчерашнего",
+  "at": 1797364095.8734756
  }
 }

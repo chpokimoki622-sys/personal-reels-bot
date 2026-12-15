@@ -132,7 +132,8 @@
   "ig/yavkruge/17965944552244583",
   "ig/kazinak2026/18136257673635546",
   "ig/yavkruge/18083759276372524",
-  "ig/kazinak2026/18112257254616777"
+  "ig/kazinak2026/18112257254616777",
+  "ig/kazinak2026/18009791654779725"
  ],
  "hashes": [
   "181c181818183c30",
@@ -267,7 +268,8 @@
   "9a13330f0f23269c",
   "e8c8cc1c1c8c8e0e",
   "a43b125a2c19cac8",
-  "d8989892a3b84c24"
+  "d8989892a3b84c24",
+  "1a1a4e6b9bd7850c"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1141,15 +1143,21 @@
    "media_id": "17928575832447202",
    "link": "https://www.instagram.com/reel/Dg-mBmezJ9_/",
    "time": "2026-12-15 18:41"
+  },
+  {
+   "post": "ig/kazinak2026/18112257254616777",
+   "media_id": "18131293582901866",
+   "link": "https://www.instagram.com/reel/Dg-tShKhwCb/",
+   "time": "2026-12-15 19:41"
   }
  ],
- "runs": 155,
+ "runs": 156,
  "token_checked": "2026-12-15",
  "ready": {
-  "cid": "18005050346840354",
-  "post": "ig/kazinak2026/18112257254616777",
-  "caption": "POV: решил покурить калик с бабулей",
-  "at": 1797360498.2812502
+  "cid": "18005059247840354",
+  "post": "ig/kazinak2026/18009791654779725",
+  "caption": "POV: ты решил починить розетку сам",
+  "at": 1797364041.486033
  },
  "frames": [
   {
@@ -6331,6 +6339,56 @@
     "4e5616aefec8c0e0"
    ],
    "a": "IexeI0jKbhWxLrXwSo0sWmTWtu1WOZvaqSZULWqdlXMtrqakatlNSFKdo6bEuFahad2xetRibI0mI9SUGGlrtckalVNFbqurtVQsqypWVc2aOmlh24iU7ql1VqpjmbpiZVOUVM6oZe+zQJyWR63m+b0TSN2SSWUM3NpDqiFVsbJcKqWNVs/rsZRO2Iu0Y2hE1xQj49BUbK0xtZZqTlu5JrGtkF5eIG0WivmxuDpJlVXOilRsW7hjh5xOsxVmszXFOV3coK2yMhwsVVvSrCyQ1UM6Y6WxWtyKZUa2KGEkislbU7QFVrtjcrFd3KK8FQtrd1bpMGeVsyrcyk6zuOU0VhNe7a1OqZTWRkqrrdVqKL0tVaalMcqcvUvDxlZ5Cpw6zqStQ8K2MpmvbcV7XLaSxSqylC0lyVv6pFRW9pMmm2StgyzLzsvdpGBc26GSGm0tmfo6GVFktsQGlik1pU5SyxkwlLcqZldxZMS6DN2qpvurVUeYJGvbNK3GVaOe1QAA"
+  },
+  {
+   "post": "ig/kazinak2026/18009791654779725",
+   "h": [
+    "c4cccecc091b1232",
+    "dfcdcc5d333a2626",
+    "1c9c5fcfcf5c1c39",
+    "70bc8c1e47cf5c1c",
+    "cd8e063333db8a24",
+    "c7800000031fffef",
+    "0c0bcb0f83979b2f",
+    "e2c3e28272cb0b0b",
+    "f9fd8c8717178e1b",
+    "609618d86c2c466e",
+    "d838acc44fabad0d",
+    "e007371313139b97",
+    "ec96179b8b97199b",
+    "0e36331b9f158a95",
+    "73332925251a2b2d",
+    "303c0c1296908c94",
+    "3b3b391995998494",
+    "4eccc3e5e5e5c6cb",
+    "8213f1f0f2f2e7e5",
+    "c189e1e9e9b9e0c2",
+    "06c6838585820600",
+    "17199d8d95908d95",
+    "1a9a089b9a849599",
+    "333d199595989995",
+    "0cccc6cacacc84ca",
+    "c181899999939296",
+    "4e4a4b6a4c4ec9d9",
+    "b914979692959d9b",
+    "36cd4c4c4d4d4a4e",
+    "7ececb494d4d4e4a",
+    "26c62765a5e5caca",
+    "f0b8f82c1636170b",
+    "3fe331b1b0b0b0f0",
+    "e7cf756c6c6cacbc",
+    "c3cf766666a4bc1c",
+    "31f9e1633b7333b2",
+    "98e5b0bd99995b5b",
+    "f1e12139999b5b5b",
+    "e0b2d80c2d673616",
+    "e0c8f06830bebc98",
+    "dc2e266763332b2b",
+    "ce76131331190915",
+    "dffc4e266747330b",
+    "fcde0ce7c666375b"
+   ],
+   "a": "asZVtzVMmjBVjUtkpFJQtyomTU5S3eVLj7Lned2QWq5VpyvCNe1lHcpU0qo9wY6Us4pKbXWRNeZlNRJezocl5Oprrdq3lYoidZNJn5jMlTRqC936rptjjUIzV0+04k2dvEnbENZpLXIl61XEMD7HoGVdSY2yafU6nXJb5wgZZLwwlWZOjWHReRSLqlZM6TeXikBVObClKYzdqthqapO2fMh0aao0lVVLuzGq6lw2ShNVjegUV+uckaU6Ky3F5loRrsS6xlGwSVu1LU3SzlQSq6rqVT2ljCbLGTUdLodNUiiUuUuvo1J0vJ18GogmK8rTxfFFXsaIl6a5bYxNUnklkks2a+nWsprNOk2oklVFKqpJyZbRtC4cpmm1rkpTjzKjlHnLeJpiVt8qAqm8JrXaSLV6QumS1K2wcq5LebEyZkrcmbWV2WiKSlOLaiW5Rmb6Vhm1RCrjwuoLtyjHYRWeViVF0NVvo1quMgyly66ZUafVUyO12vLOEkkata1cmijRW6vLHaSU1yo4SRSnG6mE1NNWaulvKq66WXOYnVJynJQ="
   }
  ],
  "short": [
@@ -6418,6 +6476,9 @@
   "ig/bersokrug/18031224623936966",
   "ig/wedmydblya/17905029066387534",
   "ig/kazinak2026/18160547779509271",
-  "ig/kazinak2026/17948824716345823"
+  "ig/kazinak2026/17948824716345823",
+  "ig/kazinak2026/18156051493518479",
+  "ig/kazinak2026/18133548682761916",
+  "ig/kazinak2026/18149224954482968"
  ]
 }
