@@ -73,7 +73,8 @@
   "ig/kazinak2026/18039465437654975",
   "ig/kazinak2026/18132869782702670",
   "ig/kazinak2026/18436705435198390",
-  "ig/vikunyamil/17988175494075382"
+  "ig/vikunyamil/17988175494075382",
+  "ig/kazinak2026/17873200251641690"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -149,7 +150,8 @@
   "8f1761de338f86e4",
   "29e1e1d1d3e6c4c5",
   "0e0b4bda78f8970e",
-  "8c3da4a4e54c11b4"
+  "8c3da4a4e54c11b4",
+  "cc9e2f373737361e"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -623,9 +625,15 @@
    "media_id": "17901269196414199",
    "link": "https://www.instagram.com/reel/Dg-KgSxNTUC/",
    "time": "2026-12-15 15:41"
+  },
+  {
+   "post": "ig/vikunyamil/17988175494075382",
+   "media_id": "18135153001878521",
+   "link": "https://www.instagram.com/reel/Dg-YHuwT1T4/",
+   "time": "2026-12-15 16:40"
   }
  ],
- "runs": 69,
+ "runs": 70,
  "token_checked": "2026-12-15",
  "frames": [
   {
@@ -3888,13 +3896,64 @@
     "3c3f377be3d1c983"
    ],
    "a": "OqGVOuamVk3LksVriOErl1cloNodDPaTq44qppVZddyFo8oIGmeriyl4LblWJppWq2yxa1Zd2aU1X7qaSaSUzSkzckykuVrDqGll19yqk1ForqVlWxlNi5jU5ixD92GlT5q6Uy1qSTmW10rn8e6GaSU226Z5na54VMqyJVXTOqqqLEVRcteLqhU9taZaCmtxtR5Ia60809OUp2rqrB1S7uYpGZX2o2rihV4uJVteJZHKbNW45bUaWKqr5S4hMm7VtW5TmUrhMTWNSpqxRqqxNe9MEqPlRJKzbSGult4v8WpanbKqtVaqfVWqsjzNi2rmOaaOWQaVUs6JMuzkW0nWsiaNS/LHRTy5yCKlnDZdWjVbzogr9mRGk4mOavmr1l0vYqWN1HUfarLWS+ymlZxKxit5EXNUDCrRnTKlklIt1mKpnObDW6mNNr1iTjDKPVKOrWE4p7WaaUQSneFoUhYsgblacGK1nWWL2Vwyn6/3zUHWzqeiUlp1jYr26pM1+GlBqcwWXhWf"
+  },
+  {
+   "post": "ig/kazinak2026/17873200251641690",
+   "h": [
+    "9edbf9ed6f676327",
+    "7f4f6cf675373537",
+    "2fef2e7372723335",
+    "2fa73671db7b3132",
+    "2fa736315b7a3932",
+    "2fa73671737a3932",
+    "2fb736797b79391a",
+    "bf3637596b39191a",
+    "4f4e3e797939191a",
+    "cddcde62735b7d39",
+    "cdccc2d7b39b597b",
+    "dc9e87b7d3d9793b",
+    "9d87afa79399f93b",
+    "bc8e1e1b0f1fb972",
+    "9cac2e1b1f1fb9f7",
+    "9cbc2e3b1f3f3b33",
+    "3f636727373fbb9e",
+    "dcdbd8d8d69e969e",
+    "9e9cc67e389bdfcf",
+    "1ebff87c9ed7de4f",
+    "3f786933b19d8fc6",
+    "3cc06979743e3e96",
+    "7cecce96bf9fde64",
+    "f8fc9c3a7b7b3973",
+    "fcdc9e7a7b3b7977",
+    "fc9c3c7a7b3f7167",
+    "f8dc9c7e7e3e7367",
+    "f8dc9c3e7a3f7177",
+    "1b03070d09030301",
+    "0b030f0d01030301",
+    "03070f0b07070303",
+    "030f1f0b07070307",
+    "0719030b0d070733",
+    "3939393e1e1c1d0c",
+    "1c7d3c3e1e1c0c0c",
+    "3c797d7c3c391b38",
+    "3ff9656c7c343330",
+    "7df9f9f979797732",
+    "f9f9f9f777322b27",
+    "3979793c3c191f0d",
+    "1f67673713191f0f",
+    "27070f3e270f1f0d",
+    "030f1c3f030d1d06",
+    "3f3f3d4f0f337b5d",
+    "2c9f1ef9f1d1b1b3"
+   ],
+   "a": "H0ekNl1pqNzqtCGtVEKqepVJ6rZprIlTVrxqMcuildmfDmKklUOkv0e0S1GaqWUWGGHa26XolZVrfpLDVq3LcvWSqE2STmyUzZkvRXarc7LKRJV6o52qrFHLlGFGdJnqMtVhq9o2jWNG09Gdbcp2dJtSIixJyRSm6TXNTBmzM06sdFOZUlo0pdkmbtuWFK2tUVQz6Vits3Kzcm1Nmktt9VE2lPpIIatLthpY30g1pkqT4bRVZ6LUVVnt9HAqmpKhlEykVDiqV22bTGSLZDGNalsxK6Pd2TZOhyFpMtIgVLIkwlmdoiUmVZqY001oq6dWealWSqlVMqlW1qVImqN2jLpj15wVvGlqVqOaSHryhY1GSifeqEVF59MyLR1S2jOhzN1p1ReUmi2kPFaaueVNmaJGK7NKTzCaDrnE1MNIVrappy1OkvpVwdUdqvpOCmOlOTEw286kjFQj/MWDIXlWfA=="
   }
  ],
  "ready": {
-  "cid": "17956828296085116",
-  "post": "ig/vikunyamil/17988175494075382",
-  "caption": "POV: когда попросил лизнуть мороженое",
-  "at": 1797349400.5249386
+  "cid": "17956844880085116",
+  "post": "ig/kazinak2026/17873200251641690",
+  "caption": "Когда проверяешь вентиляцию",
+  "at": 1797353013.6180878
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -3988,6 +4047,11 @@
   "ig/kazinak2026/17915045415553363",
   "ig/vikunyamil/17913879267481800",
   "ig/kazinak2026/17984931113902812",
-  "ig/kazinak2026/17939180520124971"
+  "ig/kazinak2026/17939180520124971",
+  "ig/kazinak2026/17915482866549849",
+  "ig/kazinak2026/18113058607905234",
+  "ig/kazinak2026/18132100726753755",
+  "ig/kazinak2026/17951602758321893",
+  "ig/kazinak2026/17929406841225376"
  ]
 }

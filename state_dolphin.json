@@ -185,7 +185,8 @@
   "ig/kazinak2026/17927776251434302",
   "ig/smeshnyavki.01/18031005737880371",
   "ig/yavkruge/18341376655262238",
-  "ig/vikunyamil/18104165741032939"
+  "ig/vikunyamil/18104165741032939",
+  "ig/kazinak2026/17887251936687949"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -373,7 +374,8 @@
   "9b69490e2c84c5d1",
   "c7936323b1bcdcf0",
   "e43a717cfcbcbcb0",
-  "f1717919f3cb19f8"
+  "f1717919f3cb19f8",
+  "377365e84673f070"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -515,7 +517,9 @@
   "ig/krugooc/18107292806378874",
   "ig/lampkrug/18136786195690044",
   "ig/kazinak2026/18651732787059536",
-  "ig/vikunyamil/18118915397004512"
+  "ig/vikunyamil/18118915397004512",
+  "ig/yavkruge/17988471861118342",
+  "ig/kazinak2026/18128510503791428"
  ],
  "posted": [
   {
@@ -1543,19 +1547,25 @@
    "media_id": "18000047906995634",
    "link": "https://www.instagram.com/reel/Dg-KvTeNUeT/",
    "time": "2026-12-15 15:41"
+  },
+  {
+   "post": "ig/vikunyamil/18104165741032939",
+   "media_id": "18109926025994744",
+   "link": "https://www.instagram.com/reel/Dg-YdS9TVzv/",
+   "time": "2026-12-15 16:41"
   }
  ],
- "runs": 178,
+ "runs": 179,
  "token_checked": "2026-12-15",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117747760946617",
-  "post": "ig/vikunyamil/18104165741032939",
-  "caption": "POV: ты объясняешь глухому курьеру дорогу",
-  "at": 1797349577.1781976
+  "cid": "18117765082946617",
+  "post": "ig/kazinak2026/17887251936687949",
+  "caption": "Когда матрас оказался с характером",
+  "at": 1797353197.804681
  },
  "frames": [
   {
@@ -7653,6 +7663,58 @@
     "fc3eff0b91801418"
    ],
    "a": "avWlSsWwuJQXLWlaGJHkYpXcqiJCXQ7r1RQymksttGhLkiZNkPRUW6slVNujLNi+plJZ7s2YNLUqUpHiY5tGar2VkCSEWXPVi5alOdjqUs4qVaLSXayppDAbk5pmS7H2JS5qJSO1nNqYykhVkSZvS0aRzNQzO6A6SmSRa6iUxSxImpJlWu2klrVCrDKtzVOTVhmrqsmkHHoum9VX+IxDG86qOVWcdlVtq6mQUlotY5vs7CZTli5ps6qqmW1q0oWo+gGhu1ZOK0yNAVqWteHGvIxUYyuzBWttTtbYqjGRng6aUpmyTo03W6QyU+qMsDNNGU9sqEfZmSpYcmzdtqQpRJxb7SqS0yS2q2NKWBGGrFqEr7N91FV5qya1kk7RVihD56lwVoyp97hog9YUmprO7DV9JbVHut7KIfW5Nf5RMFaBrS0p8lIMuVPkrw0puVTgSCyOt617ctPVJGNRWJrMBkbsWWJlK9JXtYmyHknnyxUuozVa2LU1apIUaZO8Y0nBkSSy2UlYqQRWCq27KmSbld0LsFNOZGO0TUmbsWFsho46FdGiGlNlk64tJ0k="
+  },
+  {
+   "post": "ig/kazinak2026/17887251936687949",
+   "h": [
+    "a3cc3b127078dc27",
+    "190a38989b326570",
+    "3ff261f01cc78189",
+    "337161b84e87c98d",
+    "1c91f241b01c8f93",
+    "c4e28170b80e8711",
+    "c2f08970380e8711",
+    "c4f01b60b81c2f13",
+    "cce29b61381c2793",
+    "ccecc762385c2f86",
+    "cc4e63305c0e8653",
+    "d16763381c2e9743",
+    "ce6330180e87d30b",
+    "c4e260713038381a",
+    "fcf8beb6bb2df15c",
+    "fceeb49cb2e6e2ff",
+    "e677be4e8e8743ab",
+    "e677be4e8e8743ab",
+    "e6779e4e8e8743ab",
+    "e6779e4e8e8743ab",
+    "e677faaa8e8643ab",
+    "e677daaa8e8643ab",
+    "e677daaa8e8643ab",
+    "e677daaa8e8643ab",
+    "e677daaa8e8743ab",
+    "e677daaa8e8743ab",
+    "e6659d8c8e8743ab",
+    "e6659d8c8e8743ab",
+    "e6659d8c8e8743ab",
+    "e6659d8c8e8743ab",
+    "e667f9298e8743ab",
+    "e667f9218e8743ab",
+    "e667f9218e8743ab",
+    "e667f9218e8743ab",
+    "e667f9298e8743ab",
+    "e667f9218e8743ab",
+    "e667cf128e8743ab",
+    "e667cf128e8743ab",
+    "e667cf128e8743ab",
+    "e667cf128e8743ab",
+    "e667cf108e8743ab",
+    "e677db988e8743a3",
+    "e677db988e8743a3",
+    "e677db988e8743a3",
+    "e677db988e8743a3",
+    "e677db988e8743a3"
+   ],
+   "a": "KqWsfGpGNKHV0qRJKjrbnO6yqpGgT8trVW7ouUJelQRNMtKh8tmFbC+31XP13tVlOpyqKSrn1g66K+60NdhCZbO6rYpGz3ojdZ3FPQpP9bCqcdLbVaQqjotPKiRU3qkxFuskyfqLxWS5GE3G1/02LCXTqjLUTQ2l8sK4cFctF7tsRCNtFIrdJUJKLLSqdlcp2ZVXyi4WOdBUti7fWeTxarUfC2k2xks9tFMbDxbT3dKP6CanqY3XTrbySbauKVHTjzhVCbQ0Or4in/nDtGQf2gc2qri11o6Nm0JdMXZ5NXaSrWyqi/q2ZElZMrbptLRNjAsxHmekm1JMqY6p1VLzE5uLzc0gspXts8rdleJkLToezanFXOcTyrG16Hy0ih+KRbXqZKVKUjE53WJkpHJMzvHWyjmJ1lqHpCVqLJlyQI6oZfCXGTomwU5Zi6hall3M6labreI2MWvSOKQuM5dPYziTr2zOxoVpvJJjbA=="
   }
  ],
  "short": [
@@ -7709,6 +7771,14 @@
   "ig/yavkruge/18110549396191628",
   "ig/vikunyamil/17870364636662808",
   "ig/vikunyamil/18353607373248990",
-  "ig/kazinak2026/17994974769028857"
+  "ig/kazinak2026/17994974769028857",
+  "ig/kazinak2026/18438906463147868",
+  "ig/kazinak2026/18440007046179034",
+  "ig/kazinak2026/18038145608894279",
+  "ig/kazinak2026/18092551295209287",
+  "ig/kazinak2026/18107739494339790",
+  "ig/kazinak2026/18068209676788940",
+  "ig/kazinak2026/18073566041591714",
+  "ig/kazinak2026/17952833250049608"
  ]
 }

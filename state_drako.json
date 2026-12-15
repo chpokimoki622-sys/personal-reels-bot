@@ -129,7 +129,8 @@
   "ig/vikunyamil/18119946620043904",
   "ig/vikunyamil/18076806002733343",
   "ig/vikunyamil/18110442527625572",
-  "ig/yavkruge/17965944552244583"
+  "ig/yavkruge/17965944552244583",
+  "ig/kazinak2026/18136257673635546"
  ],
  "hashes": [
   "181c181818183c30",
@@ -261,7 +262,8 @@
   "ece66e666439434e",
   "8c8c949d959d8c90",
   "fc302931361c90e2",
-  "9a13330f0f23269c"
+  "9a13330f0f23269c",
+  "e8c8cc1c1c8c8e0e"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -393,7 +395,8 @@
   "ig/smeshnyavki.01/17930865435423220",
   "ig/kazinak2026/18237052738321477",
   "ig/kazinak2026/18159851425508481",
-  "ig/smeshnyavki.01/18484884226113515"
+  "ig/smeshnyavki.01/18484884226113515",
+  "ig/kazinak2026/18132947527754956"
  ],
  "posted": [
   {
@@ -1115,15 +1118,21 @@
    "media_id": "18360361390267071",
    "link": "https://www.instagram.com/reel/Dg-K2VMtrnC/",
    "time": "2026-12-15 15:41"
+  },
+  {
+   "post": "ig/yavkruge/17965944552244583",
+   "media_id": "18195482962404228",
+   "link": "https://www.instagram.com/reel/Dg-YrHVze5C/",
+   "time": "2026-12-15 16:41"
   }
  ],
- "runs": 152,
+ "runs": 153,
  "token_checked": "2026-12-15",
  "ready": {
-  "cid": "18005011082840354",
-  "post": "ig/yavkruge/17965944552244583",
-  "caption": "POV: за тобой бежит бешеная собака",
-  "at": 1797349690.4885123
+  "cid": "18005027042840354",
+  "post": "ig/kazinak2026/18136257673635546",
+  "caption": "POV: ты пришел в кафе",
+  "at": 1797353316.249323
  },
  "frames": [
   {
@@ -6147,6 +6156,60 @@
     "f3e5e1e185451d07"
    ],
    "a": "2umzliMqnOVhG5S5KFSXpHpf1aIrPdTimbIqXpGVIm7TnKVxZu46Bks7VXDWmSLE2zabYW2cXqazm05uqlirTnUwktNUaXMfjNwtYcnEVR5oW6pgTcGKHC7VU2mqlqmkXlsltyyda2SVUiPZxgZUYuc6K2zWmlk1LvlzzJmRjjZFTSp13ii2k/FWXYi6KE1jaq+z8FxVqqZZatNUFKvpl1mlL4nkVF25tpqLZctNKpe81Nthy5qXqBnTq6SUVzVL64wEozKWW97UcZGoKQbWUyMVuNSlctpim6uvlUhWVM2yV1Vpa5KGFGmthlKl1qOtXPPJ4WwcRM26OjITkjUV6sUcHs9lSYq0VcqrJZbKKilb17boTROlpUkZUlRV29Q8pAh0ujnRa2UcizVxuqZYjMtxpptnTsyn1tanrVNbuvqJtU5TzcSqISmPa2lUGqVGlUQaqaVUSqKOqNZ6i9lp1sppJ4fV1A=="
+  },
+  {
+   "post": "ig/kazinak2026/18136257673635546",
+   "h": [
+    "f2e6cec68e8e8e8e",
+    "344c1c1c3c1c0e1e",
+    "b08c9e9e9c365606",
+    "cd9d973d3d34461e",
+    "ce9e963e3e345746",
+    "9e9e363e3d7d3787",
+    "9e1c363e3d7d658d",
+    "9c3e362e3d7d7785",
+    "0b8b9b1f1b0f070f",
+    "bb3b3b3b1f1f1f53",
+    "9abb1b1b391b1f1b",
+    "969a3b3b3b392b2d",
+    "96b23b3b3b3b3b1f",
+    "dc96bb1b1b3b1f1f",
+    "d696bb133b3b1f2f",
+    "9a9b391939391f0f",
+    "d9991d191d3d0b1f",
+    "9abb3b1b19391b1f",
+    "3673333339391f1d",
+    "767333333939190d",
+    "1d1d9d8c9c9c8f0f",
+    "1d1d991d9d8f8f0f",
+    "16139b1b1b1b9f8f",
+    "9dbd3d1b1b1b1b3d",
+    "cdcdcdcd87838387",
+    "cdc8cdcd85a52125",
+    "cdcdcccd8d0d094d",
+    "cb999d991919071b",
+    "36363b3337169697",
+    "96323b3b13164686",
+    "f9cececccc8fb172",
+    "bdefcfceceeda626",
+    "9c97939797969686",
+    "c3959cbc707c6c74",
+    "a7c3cbc69c9bdbdb",
+    "7d674e46464d5d4d",
+    "39372f666787878d",
+    "66060607870e0686",
+    "4f4f160f0f0e4606",
+    "57d797170e4ecf97",
+    "666666673f2e2f3e",
+    "da9b9b9b1b0f4b4b",
+    "cbcb490b094dcdc7",
+    "cbcb890b19998fcb",
+    "4bdb9b9b1b1b978f",
+    "969b9313331b47c7",
+    "999d991b19191f1f",
+    "9999991b19191f19"
+   ],
+   "a": "glmjFliLqlRUIRWcqsfqItUUKrlgHDVni5BOx6r+tYBI76RXOVhTuQxW9KZJdFqJpCfqrJVSZTFVoQ4OCt/VzJHqLjXTHk6j6FRyqgylCj61EUvr3aRyWJiypo1xQkElnZNuSWcvU+aTeDeKTuMpnWVfjKQzOkr3sYWZDEyLLOOT9DqDzTpszENIlJM5p2dcNaWMchGD03qoakwlo5oUI6zGV2lDtYjxvKPTGqXk2ZVjTziLzw2TIkb4NwXKypy+rX1RcThpWZtTVnO2h2Gvzcw2lzNp7tcUklhpmKWB+Q6atbcqWcFsmVFOpvZPw7ExZtELTFY9auTUwqiJY7pDLc5SObU5rc7ajio51WPlrbqc5hPjcgWravQ1y6E2RpSzy5mkLdWVv05k59sUNErrtZSx9WrqDPCazxk3B05SsTyx402FKmXOWpS6Pd3tQDaLWG4z8uW0mlmNaSBZ1xZj6MuCNT2wVmO1j/l0ZwuneIzG0BUlJKHD2ZImYe6cC8s5KQlnpt5Boz28hVSqa121JtzqE+MyJ401dc6olXgcT52EUBPHcqppIVmMLHmbZWzyl46XIqRym4eTnGd9eFfGIHsLKfEU43wYBWMuxrO5HWb6mdCy"
   }
  ],
  "short": [

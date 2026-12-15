@@ -203,7 +203,8 @@
   "ig/kazinak2026/17914555119555960",
   "ig/kazinak2026/17973293385183754",
   "ig/vikunyamil/17932683381162310",
-  "ig/kazinak2026/18637419718020952"
+  "ig/kazinak2026/18637419718020952",
+  "ig/kazinak2026/17897488887417292"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -410,7 +411,8 @@
   "e1c11786a6c7a387",
   "7afae3e77838f896",
   "c693919c9a1c1a98",
-  "264666647c78e064"
+  "264666647c78e064",
+  "0c4e1c1999a6c6c6"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1686,15 +1688,21 @@
    "media_id": "18149400229597985",
    "link": "https://www.instagram.com/reel/Dg-KooZNtBs/",
    "time": "2026-12-15 15:41"
+  },
+  {
+   "post": "ig/kazinak2026/18637419718020952",
+   "media_id": "18064557917800828",
+   "link": "https://www.instagram.com/reel/Dg-YWFGTurZ/",
+   "time": "2026-12-15 16:41"
   }
  ],
  "token_checked": "2026-12-15",
- "runs": 179,
+ "runs": 180,
  "ready": {
-  "cid": "17958652812055818",
-  "post": "ig/kazinak2026/18637419718020952",
-  "caption": "Когда забыл выйти на своей остановке",
-  "at": 1797349517.2800772
+  "cid": "17958663465055818",
+  "post": "ig/kazinak2026/17897488887417292",
+  "caption": "POV: решил расслабиться",
+  "at": 1797353073.610155
  },
  "frames": [
   {
@@ -7860,6 +7868,59 @@
     "0ccc9c5df9f99938"
    ],
    "a": "UnGrKm3lUpmVrGpyV9WyeS2FWYtG5mdauZxNS6RnUlrfHJXCjK1tHUs1rHK2hVodqWutGGVnqlqYpbrqNd1Krq1ZapWlIlj14iiVpioT1NYrecQsC9ms1dIiLakzXDhLTdOSLGu1LNvXptprJbNUzCxek5hKty031mzyMilTmx1mp/lSiLFFJ3Waak+mZdXSKhWRLmqahrU3lnWpylzjRhSm1zsgZZe6b5xISW6XiaScTHO3qVuGvtlbcK3WXqlBV23GXGTjkkQrqaO2VnQp1WZquZBSeYcukFRr/9I1TUa6mkbJtXZoK1HUtwlkXbSmq1lWuvWie12ltcbqOUuateVq3JYjWW3u1rIjpZ4SVitSbEmTtC2tmmynkWiplFpuSlFZhrI6VUEk1ooqUpKVRLpVZboYNUsTpslhtkhWrZVtbtLubRG6XdQqZ4aaOUslktos60hbVjztNBfLqaR2VF0nrqqxVSS0y1u2JUzXoVZm6dsshSMpvbLURCubnGWz2lIj21lmCqPVTK25SiqqZGVLXpSza+3UOUVSqKgSZ1GuuVmNo5Y2alS1qUQyq91GI2lKlJRO"
+  },
+  {
+   "post": "ig/kazinak2026/17897488887417292",
+   "h": [
+    "5d5b7c181c676547",
+    "cd1f7c381c276547",
+    "4c2f5e381c276547",
+    "2d2f1e381c276547",
+    "6d5f3e381c276507",
+    "2d3f1e381c376505",
+    "4d5f5e181c376505",
+    "d95b74301c276547",
+    "dd5b7e381c276547",
+    "191f4ccc9c0f414b",
+    "0d0f0c0c0c0f4147",
+    "cd5b7e301c276547",
+    "4d5bfc301c276547",
+    "4d5b74301c276547",
+    "8e8cda313078eeee",
+    "99a3e3efce8e1f1f",
+    "cfe5b3f3e1c1a6ef",
+    "9f9d0767f39bcfcf",
+    "9bb3133347cfce73",
+    "b1d21b4fc3677e7a",
+    "9db23e3e8e6e7e3c",
+    "193b36345d29e900",
+    "b1b3367c1c27e64c",
+    "b9b336345c27e40c",
+    "593b367c1c66c404",
+    "391b36341c27e749",
+    "495b36341e27e108",
+    "98db36345c27e64e",
+    "8c1f3e301c27e545",
+    "9ddb36301e27e40e",
+    "cd5f7e381c676607",
+    "cd1f7e381e2e6904",
+    "995bb6301e276149",
+    "99bb36305e3e6603",
+    "995b36385e276409",
+    "99f3b6345e276706",
+    "b9b3b6341e276c4e",
+    "993bb63c1e666c18",
+    "991b363c1c670418",
+    "993336f41e264023",
+    "3173747c1c67e502",
+    "d9db363c1c274212",
+    "b1b73674dce60e03",
+    "c180215f7f3f666f",
+    "0b3f79e9ec66733f",
+    "6970f0e78f070f07",
+    "650613072766070f"
+   ],
+   "a": "VOdanH0xKYlWRqn04+XvygAxy9w0a6mV2mJXDuR96dimgVEmos3YYBYPqUpqo1SpsdabtGxp/FASjdW06qpnXdByQd2pSWQd6qZSp50SJlhbIfXkivkjn7GYbGceKdKXZGSRDU3WMi1p1lLcrStVglYpqexOI5HSLiVPjZVqUzAp8lYOXLWnYKRIW9e1mG5N5mSmu1uUsTcsybbEU2dbo0hFpRTm6jvHog1Y07ay00wry4QmSiGp8U0f1kDXonEmhNmOtpZAI6touuLSViXTRim12O61Ok9dQU+2Wqm0Cqv0zuQQWbO35g3NplGbLKw6U9EdB77A6TgtL87DFC0SMvVUqohGiVV+u3x0yWs0TVk2I9XGlClq0Vamkj1pSkg1WA6zRnTyDUkjJ+iai85Wxem0006toVK5I5bXTEhRpK42TUu4+pl5ZNSr40xkk7elWWpSlaXSKyqqQxU2Yq3bTkEYNotJRxpxr62FfXPUpKGZQg=="
   }
  ],
  "short": [
