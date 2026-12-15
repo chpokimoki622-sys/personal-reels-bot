@@ -130,7 +130,8 @@
   "ig/vikunyamil/18076806002733343",
   "ig/vikunyamil/18110442527625572",
   "ig/yavkruge/17965944552244583",
-  "ig/kazinak2026/18136257673635546"
+  "ig/kazinak2026/18136257673635546",
+  "ig/yavkruge/18083759276372524"
  ],
  "hashes": [
   "181c181818183c30",
@@ -263,7 +264,8 @@
   "8c8c949d959d8c90",
   "fc302931361c90e2",
   "9a13330f0f23269c",
-  "e8c8cc1c1c8c8e0e"
+  "e8c8cc1c1c8c8e0e",
+  "a43b125a2c19cac8"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1124,15 +1126,21 @@
    "media_id": "18195482962404228",
    "link": "https://www.instagram.com/reel/Dg-YrHVze5C/",
    "time": "2026-12-15 16:41"
+  },
+  {
+   "post": "ig/kazinak2026/18136257673635546",
+   "media_id": "18121904909112289",
+   "link": "https://www.instagram.com/reel/Dg-flzGh60W/",
+   "time": "2026-12-15 17:41"
   }
  ],
- "runs": 153,
+ "runs": 154,
  "token_checked": "2026-12-15",
  "ready": {
-  "cid": "18005027042840354",
-  "post": "ig/kazinak2026/18136257673635546",
-  "caption": "POV: ты пришел в кафе",
-  "at": 1797353316.249323
+  "cid": "18005037473840354",
+  "post": "ig/yavkruge/18083759276372524",
+  "caption": "POV: медведь пытается сбежать из зоопарка",
+  "at": 1797356689.821599
  },
  "frames": [
   {
@@ -6210,6 +6218,56 @@
     "9999991b19191f19"
    ],
    "a": "glmjFliLqlRUIRWcqsfqItUUKrlgHDVni5BOx6r+tYBI76RXOVhTuQxW9KZJdFqJpCfqrJVSZTFVoQ4OCt/VzJHqLjXTHk6j6FRyqgylCj61EUvr3aRyWJiypo1xQkElnZNuSWcvU+aTeDeKTuMpnWVfjKQzOkr3sYWZDEyLLOOT9DqDzTpszENIlJM5p2dcNaWMchGD03qoakwlo5oUI6zGV2lDtYjxvKPTGqXk2ZVjTziLzw2TIkb4NwXKypy+rX1RcThpWZtTVnO2h2Gvzcw2lzNp7tcUklhpmKWB+Q6atbcqWcFsmVFOpvZPw7ExZtELTFY9auTUwqiJY7pDLc5SObU5rc7ajio51WPlrbqc5hPjcgWravQ1y6E2RpSzy5mkLdWVv05k59sUNErrtZSx9WrqDPCazxk3B05SsTyx402FKmXOWpS6Pd3tQDaLWG4z8uW0mlmNaSBZ1xZj6MuCNT2wVmO1j/l0ZwuneIzG0BUlJKHD2ZImYe6cC8s5KQlnpt5Boz28hVSqa121JtzqE+MyJ401dc6olXgcT52EUBPHcqppIVmMLHmbZWzyl46XIqRym4eTnGd9eFfGIHsLKfEU43wYBWMuxrO5HWb6mdCy"
+  },
+  {
+   "post": "ig/yavkruge/18083759276372524",
+   "h": [
+    "f8b9a3b387e6d49c",
+    "933b1e4ec80e9397",
+    "35b12c4e181d9956",
+    "39733b32162fc1f0",
+    "3b3a162ecbf0fbcf",
+    "1d9c4d0f13e0f87f",
+    "1c9dcd0d8bb5f83c",
+    "1ecc560d13e0f82f",
+    "1b8b4b1617e1fa7f",
+    "199ddc0f97e1f87d",
+    "3c99991a17e9f87d",
+    "181cc3161f61d87d",
+    "1e93d31617e1f87d",
+    "381b990a13e5d87d",
+    "1d99d5091fe5f87d",
+    "2f9bcb168ee1d87c",
+    "199dcd0d9fe5f87f",
+    "1d9c550917e1f07d",
+    "6b0e5c1887e1f21f",
+    "343b0e3c4c93e1be",
+    "3a9a1b1a06d3f0f9",
+    "189c57390ec3f1bf",
+    "1e92571d26c3f0bf",
+    "1cdd4d0d07e7f07d",
+    "1f99990b9be5fa7d",
+    "0c1bcb171ee1f07d",
+    "1b90d70f17e1f87d",
+    "381a9b0a96e1d87d",
+    "188cc6148fe1f87c",
+    "1e93cb168ee1f87c",
+    "3899cd0e93e1fa7f",
+    "1c8e421c1fe1f87d",
+    "4a0e5c39c761e2bf",
+    "ea666a593e87e57f",
+    "1a939b0a06cbf0fb",
+    "189b563c0ec3e1bb",
+    "1a95171e26c3f0bf",
+    "1cdd4d0c13e9f07d",
+    "1a999b0a13e9fa7d",
+    "1c19cb169fe1d87d",
+    "1a93d30e17e1f87f",
+    "3a1a9b0a16e9d87c",
+    "188cd61d1fe1f87d",
+    "3e9bcb1686e1c67d"
+   ],
+   "a": "NbUaXmOrc9SdNJfSTivMmjldp2nYskwFpbCi7Fwzp4pO5WntvXDGEYYnecpHc4zMepuUNMPaay+cZLnVpflzD6F5XjPN1c4usOV59Y4VJVx6Koy0Y0s7lrz1V0p5jaYiRu49mZxkY+s6F5zkc8s8NacnhNRzqlzqY7MzFZzk02n5Cs5njJRzK1rqxqtjJbzUt6mxis5nHGnGEtDqQ+ohNd7K08g5FYaDhHUzaltKY9UxNdbq3sq5lWZzVXeqWJXUaypOsshKc6us1Jzxe0t0FEIq18wtmcxkY7GUXr7AOZXOMaRllZ5jS8ziY5U9DZz0c0tsFYTEvZRTK9TKU7MlJbzUcat4mwxvOqzGssTKabUpNdbKMQVsFYamnFViKkhKJ7U5JdrqtZVoFUrrlTSkVHoqnLRDSy0WvdVTqnkPqytGbr25nHRr6zIXtORbyz2V4nOMtHuqVEprozMV"
   }
  ],
  "short": [

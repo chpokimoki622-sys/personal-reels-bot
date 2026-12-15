@@ -30,7 +30,8 @@
   "ig/kazinak2026/17892733782454853",
   "ig/vikunyamil/18143235616704362",
   "ig/vikunyamil/18079900802736037",
-  "ig/kazinak2026/18034607183885004"
+  "ig/kazinak2026/18034607183885004",
+  "ig/yavkruge/18153094549558956"
  ],
  "hashes": [
   "f96879787946e0f0",
@@ -63,7 +64,8 @@
   "4c4975b64ccfc286",
   "e480122be36066b4",
   "c6c35a3071391a1c",
-  "0626644c44726517"
+  "0626644c44726517",
+  "c0b2d3a7478fced0"
  ],
  "rejected": [
   "ig/playr.ok/18158581018539829",
@@ -269,9 +271,15 @@
    "media_id": "18115332119524510",
    "link": "https://www.instagram.com/reel/Dg-Y9CCz5Dd/",
    "time": "2026-12-15 16:41"
+  },
+  {
+   "post": "ig/kazinak2026/18034607183885004",
+   "media_id": "18423128209080385",
+   "link": "https://www.instagram.com/reel/Dg-fsg9BWEY/",
+   "time": "2026-12-15 17:41"
   }
  ],
- "runs": 32,
+ "runs": 33,
  "token_checked": "2026-12-15",
  "short": [
   "ig/playr.ok/18024622013733364",
@@ -1988,12 +1996,66 @@
     "c980909233327171"
    ],
    "a": "asoUTRwn7VwpsUbEtzJLSQm1uc62XNbpCZOy3E25TXU0mu3oktapLEyHVmdcGmLNWO21NnHbrmQJ5bDq3zJrBWqqV5agShSVqepIo6CciWuplEeN0XkmhpvjQqe0HGlLuJiMqYPidGSSiEwJypJj0r1l1U5toVNbI5FYStlkbNtbj5TRySuXzKkzYemsbGfN2JIcU5JmSZiVj5rWTimjY0xONpGrJs2UPEtEmnnM9mObnLK6zWMtlaRiYqyeQ9FaOTVjxchAp7y3YSm91MzaYm6VlStsW4e2smQSmam6ZdVbIq2huMaGk0TtVjOpTHYhV47WTqwwjZVBYSk7nZrWNqvya21NHJajrUxUccm4skxpqlRDpjYqxdXwauUaLNSrK1mdWJ7UOTOiyp2U0rqUTG2vtlWPkXHrtLSqZdE+UrNlC5sAXU3q0hk0pipVGamjcpy0VV3TYy58TaIu2rKdMYHmLpS9uEJreeVdVU7K3GAiO/H1iqydwl3EYzMnc4mmdN1TMxRZ1uwqpGsPZWuaVi0TK7/BqIdXWLzCuZVGYucoPTPWzTiR22qivQ2lfWTaGxFYrta06/ZVUaouYzQ="
+  },
+  {
+   "post": "ig/yavkruge/18153094549558956",
+   "h": [
+    "38349bf8ff6e3121",
+    "0ce1e4e243c9a522",
+    "030307070b8b1b11",
+    "3e7a6bdb3737163c",
+    "25950f2717314245",
+    "7878aad2d2f5259d",
+    "5e5f9e3ee4f55649",
+    "23afa5670f3b4db5",
+    "cb6a96e6b67cecd5",
+    "6b61c41725410515",
+    "f06303430f2f4b6b",
+    "ba91c346315c4b69",
+    "8652386c38b4e4ae",
+    "8c4ec7333a59f9f5",
+    "761a5bdb77329b59",
+    "5c6c369e5c6c9960",
+    "2c269b9d948a8bc2",
+    "69347a393c1b7e74",
+    "69343a1b1c39057e",
+    "3363b38b2d1dc683",
+    "67b6c69ab0422adc",
+    "accc32a54bb89869",
+    "9291809656232552",
+    "1a3acac4c5eeed68",
+    "694c48c84be16541",
+    "30628c199b197ca3",
+    "0f26901918333331",
+    "1d594dc9470e87cf",
+    "694d494f8607cfce",
+    "323232474523766b",
+    "22642643c7237663",
+    "2224374703337363",
+    "4c2c03c7033363e5",
+    "969c8c06870767ea",
+    "0f1f1b8f8747cc86",
+    "9b0e0f0303838e1f",
+    "0b0e8f0f03838636",
+    "07878707838616b6",
+    "07c1078386068651",
+    "1f06060f189819c8",
+    "171e071d4c0c678f",
+    "197161198935668a",
+    "4e4e33df8e6c97a3",
+    "1909270f37e55153",
+    "3f2b8b466757d3e1",
+    "6593bae7667351b4",
+    "68482cf0e0969696",
+    "ccf0c0ccceb871e8"
+   ],
+   "a": "6ximr13CVZUiO4t0FeWtSlLJNr6LEY30OFXXYu3dELwyEgbgFmVpTLU6LcXkjVO6GI+08WoYK3hFcyus1brmzCp36HDWipVIq3JQWWlnqoitolO/ahlDcy103sCerlkZtinrxopMNb5MEctn5fqbTDXnJJ5ZtbZ5tB7BMczFN0eJMDH/taPfVmptZiBVkanGtSprTYamUjmtQz1XSLKnzFsbpmIqGU0VMivx8FPlvmqHFIjuZpKRTZY5ldJqwa0M25xu+7CwRafqCJYq711yY1hOjXSYvyZpZZpyVkfR3sgU9wv1K6LK4LacLS0qO7XC1oZqdrVjlTImfUuKTZ7G0TVtK16251vChH0SM18uZRN55jYdtRGPjkhhW+Y2bqqatjWQi0oUTVmrssJktZ7ENWIYmcbmmlflvWZLMp2qpRxeS9a13WC6qWVeJvH6hs04UsKWUaUyqsWZzCeGtjJLGSxNU66rQ9WwWrGtpiBc15OWYmtEx7os89SKMcSLO7FPSKZGUbatSxJh6G6aG6WTVkQlnTpGlTnqkqahXYqNbLI5WsIpVVlb5Zry1eYqCVfZ"
   }
  ],
  "ready": {
-  "cid": "17897831328512471",
-  "post": "ig/kazinak2026/18034607183885004",
-  "caption": "POV: Санта отменился",
-  "at": 1797353372.699775
+  "cid": "17897841714512471",
+  "post": "ig/yavkruge/18153094549558956",
+  "caption": "POV: учишь младшего брата рисовать",
+  "at": 1797356756.6042526
  }
 }

@@ -204,7 +204,8 @@
   "ig/kazinak2026/17973293385183754",
   "ig/vikunyamil/17932683381162310",
   "ig/kazinak2026/18637419718020952",
-  "ig/kazinak2026/17897488887417292"
+  "ig/kazinak2026/17897488887417292",
+  "ig/kazinak2026/17909759862481420"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -412,7 +413,8 @@
   "7afae3e77838f896",
   "c693919c9a1c1a98",
   "264666647c78e064",
-  "0c4e1c1999a6c6c6"
+  "0c4e1c1999a6c6c6",
+  "e0f41efe7e3eb8c6"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1694,15 +1696,21 @@
    "media_id": "18064557917800828",
    "link": "https://www.instagram.com/reel/Dg-YWFGTurZ/",
    "time": "2026-12-15 16:41"
+  },
+  {
+   "post": "ig/kazinak2026/17897488887417292",
+   "media_id": "18240757219322954",
+   "link": "https://www.instagram.com/reel/Dg-fILCszy6/",
+   "time": "2026-12-15 17:40"
   }
  ],
  "token_checked": "2026-12-15",
- "runs": 180,
+ "runs": 181,
  "ready": {
-  "cid": "17958663465055818",
-  "post": "ig/kazinak2026/17897488887417292",
-  "caption": "POV: решил расслабиться",
-  "at": 1797353073.610155
+  "cid": "17958674019055818",
+  "post": "ig/kazinak2026/17909759862481420",
+  "caption": "Когда решил украсть арбуз",
+  "at": 1797356586.0962713
  },
  "frames": [
   {
@@ -7921,6 +7929,60 @@
     "650613072766070f"
    ],
    "a": "VOdanH0xKYlWRqn04+XvygAxy9w0a6mV2mJXDuR96dimgVEmos3YYBYPqUpqo1SpsdabtGxp/FASjdW06qpnXdByQd2pSWQd6qZSp50SJlhbIfXkivkjn7GYbGceKdKXZGSRDU3WMi1p1lLcrStVglYpqexOI5HSLiVPjZVqUzAp8lYOXLWnYKRIW9e1mG5N5mSmu1uUsTcsybbEU2dbo0hFpRTm6jvHog1Y07ay00wry4QmSiGp8U0f1kDXonEmhNmOtpZAI6touuLSViXTRim12O61Ok9dQU+2Wqm0Cqv0zuQQWbO35g3NplGbLKw6U9EdB77A6TgtL87DFC0SMvVUqohGiVV+u3x0yWs0TVk2I9XGlClq0Vamkj1pSkg1WA6zRnTyDUkjJ+iai85Wxem0006toVK5I5bXTEhRpK42TUu4+pl5ZNSr40xkk7elWWpSlaXSKyqqQxU2Yq3bTkEYNotJRxpxr62FfXPUpKGZQg=="
+  },
+  {
+   "post": "ig/kazinak2026/17909759862481420",
+   "h": [
+    "e5f09aebdada7946",
+    "711a1beededa7eaa",
+    "f01a1afededa7cec",
+    "f4121efe9eda7cec",
+    "f0121afededa7ce0",
+    "d3f81afededa7ef4",
+    "c3f013fedada7ef4",
+    "f2b012eedada7cfc",
+    "2e9eeeec8c8c8eaf",
+    "6c4cac0c4e5f6e4f",
+    "9898ce4e6eee8e2b",
+    "183a53d9997974c6",
+    "99b5f7d3db79ec9c",
+    "bb3de7939361ac9c",
+    "9939f9c7b3678d9d",
+    "d999d9cf6373c9dc",
+    "d958d9cf4377d8d8",
+    "d959ddc773f798e2",
+    "b939939ba1e99c62",
+    "b371b1b171f93c34",
+    "f2939a929290d0d3",
+    "ac6c48694d6d6e68",
+    "1c1903c1e492636b",
+    "e0d00dcdc04e4e0f",
+    "2f116344cccc1ccf",
+    "0606846224381867",
+    "63616169ca94c8df",
+    "f1713351401c0efa",
+    "f5f3f7efed01e099",
+    "fccef9fff75722f0",
+    "f9dfdcedcfd65e01",
+    "92ffbbe5a7efcf0b",
+    "ff6bbed2b6e6ed8d",
+    "4389c6a74d4c1e98",
+    "11a9654f0f983832",
+    "918119a58e1c3c2d",
+    "ffdc618b363637b2",
+    "03078d1c1f2d4d9d",
+    "c4861a4ac9d8b070",
+    "1337135b4f6e4e86",
+    "c00043c78e1b5ada",
+    "6361898646f01ff0",
+    "83589898109ef6f6",
+    "d07172b3866663ef",
+    "0c0c048c10380006",
+    "3a272b33373f0fb3",
+    "0c7dedede5edcfcf",
+    "ce1871c78f383e38"
+   ],
+   "a": "dU2p3LZry+JuDZm4VeKxlypqWdmrVVavJGXV5uo05YlZ17QuWuvrfBSsQpDJYqut1doqbVezm0tSM2yWluxUMbrR44YaOmlxlMyLMWqOVXGm11qscm/c0q21aSnXNiMSrO2qSvSVW3LbKqWtikRp9FSL2tQEa6xSaanWjGlIrzDWynSVqwdmXbHamaFcL15fJJXTCCIj2ZWuWIRSecWO6GUKw9WEG8qQYWyzthjbjO2mVEaqQ+s5VYHJjpN1bDIWG9vt7cZJJy60tkrZbEobZVpJ95onSZi1VOLquGRdB1dOrJm7xIwzpWEcH2PMsIWh+1YHKUvWkto0b/xIEfEGJy1MSSJy1LlL86iMs1JsfoyuE1ROq+5wU9RIFfErJ7xRdizDmi1v8jEaZu7Yk5FlaMRRMQc45+OZDLR/TjtYTatiDZZTiGo/py2tXEqX6Y6w01RYs+psJ8xfWU+ysjRk7NFuI8ZMGplcXKWu5slNZDnJfZTkaFQ5piUrp93XWtokTFWmWrIiTbJLlF5VpuqXE2iqNGfluI31U6va1EiLrWymdNaYuBVTejFJxtU="
   }
  ],
  "short": [
