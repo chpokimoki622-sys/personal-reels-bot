@@ -210,7 +210,8 @@
   "ig/kazinak2026/18338891470279082",
   "ig/bersokrug/18138208558765737",
   "ig/kloperisos/18124269277967687",
-  "ig/vikushii66/18119744030037969"
+  "ig/vikushii66/18119744030037969",
+  "ig/playr.ok/18110960119986365"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -424,7 +425,8 @@
   "48989a3b1906e602",
   "f0d2f37171f1f2f0",
   "29232a8b0b070107",
-  "e731202c6c349193"
+  "e731202c6c349193",
+  "f1f070f0636171b2"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1743,15 +1745,21 @@
    "media_id": "17899597725620554",
    "link": "https://www.instagram.com/reel/DhAF_L3ST-J/",
    "time": "2026-12-16 09:41"
+  },
+  {
+   "post": "ig/vikushii66/18119744030037969",
+   "media_id": "18133771999894602",
+   "link": "https://www.instagram.com/reel/DhATyLmPHZd/",
+   "time": "2026-12-16 11:41"
   }
  ],
  "token_checked": "2026-12-16",
- "runs": 186,
+ "runs": 187,
  "ready": {
-  "cid": "17958822084055818",
-  "post": "ig/vikushii66/18119744030037969",
-  "caption": "POV: решил запустить салют во дворе",
-  "at": 1797414235.6585455
+  "cid": "17958842892055818",
+  "post": "ig/playr.ok/18110960119986365",
+  "caption": "Когда ответил правильно, но сам в шоке",
+  "at": 1797421441.7142916
  },
  "frames": [
   {
@@ -8217,6 +8225,53 @@
     "8086ca43646e796c"
    ],
    "a": "aQqZsv2qc11mMdxQkcZW6mopGW5FmYQx1dRrK4irJdUzWVG9LaVZapK6t4Gp1GUpTjbUspIJlamtVD6108i1TEqqSqVjk1yWlBOhbWqNZmqNNaVFasrSMxFFTT3qkbVESiopJTu6JpfUWjXbwyxLqzXV08g2qkq1zmpwzjE1am25pZRKntKplBY3RmveEqlsl9QFrWmzF5FjdiOy22lUnV7xuMQjSomqxjvEnFvRpJRbaVtL"
+  },
+  {
+   "post": "ig/playr.ok/18110960119986365",
+   "h": [
+    "f0dce864e4e4f4f0",
+    "b4ece8ec5c6c2139",
+    "b8f0e8e9d1696899",
+    "d8f8f454686431d9",
+    "d0e888c4e06324a4",
+    "c2d311c1d0e24ec4",
+    "b1e0c8b8386827b6",
+    "d8f0eccece929be8",
+    "d8f0ecdcce969a88",
+    "68e4c4e870311237",
+    "b8f8f8c9596971b1",
+    "b0d0e8c9d9697364",
+    "e8f4c4e0703131b3",
+    "d1e9a9e0e8602222",
+    "a2d351c1d0e2464a",
+    "e0a19383a0c4c4cc",
+    "e9b0e0f83cb86832",
+    "e0e8f0d1f1c9fbe2",
+    "b0f8f8787c6d3931",
+    "f8f8343836349888",
+    "fef4fc3a1d1a1a3c",
+    "f8fef6dc1a1d1b1a",
+    "fafcf4b8341cb29e",
+    "f0fce8787438b4b4",
+    "f0b4f870d8697969",
+    "dcf8f1bc4c8e8d6c",
+    "ecf8f64e67cfc4a9",
+    "fbfefd9b19d399a9",
+    "fdfffec98cd999a2",
+    "fefafc2e3793cb27",
+    "ecf0bc4e4668b48e",
+    "60b273f3d2726ce8",
+    "e1e3d2f1d272e6e4",
+    "e1f2d2b3d272e4aa",
+    "c0cbdbbb9a726666",
+    "d8f9f15acccef47c",
+    "50e8a8c4e861b175",
+    "e0c0a0b032a3a2c2",
+    "f0a0d05899d3d2e6",
+    "f4f0f27274989869",
+    "f098830180c0e0f0"
+   ],
+   "a": "XqZZ2SdeNaDSMtokJ5vYelhlMlEtvJM8zFerqllXbKjdYKKb3fXGqCHZRmK9DTIhmrRxmEM5zWK1lQg1popp5l+ORsmxNljdp7ZOVZA6XEpI9GtBYrKYibcmJ0XZsBC+ZkvZsG5qJy3K2rFFLuWcGrJe5bRCe16ztcLOPLR1a6s6FmGJRjqUoht1LVWYauXk5ppSt8tENlS5qU5WY3ucrrFiI31Okr1ls9ExKd7kMdpKNk4mpcWauJpyJpxNQ7WMMkuZtu6GXEqCqHViS85DGre1sVWY4m7b3jLjbjbDKbWyO1iVlObMlGFru5hrxUZGkWn0lUv7boblSWJ1O6uVVZkqsvpOj5oqTUXscpI5euovZFScpNU5S9PiRlgltJxkWsthicYqriM7RiU1uYzGTraUG1YC6VkjlLiM1Fop8tc="
   }
  ],
  "short": [

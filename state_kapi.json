@@ -80,7 +80,8 @@
   "ig/kazinak2026/18119427833072096",
   "ig/reelvaultru/17895740697459003",
   "ig/funasta02/18144176455626098",
-  "ig/wedmydblya/17916247059482918"
+  "ig/wedmydblya/17916247059482918",
+  "ig/reel_flux/17984071038136889"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -163,7 +164,8 @@
   "063b303152d23333",
   "1f29616173517033",
   "f8ca3abbe0e2c2ca",
-  "41838cf87f671f1f"
+  "41838cf87f671f1f",
+  "2d1cbc90c0f8f878"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -258,7 +260,10 @@
   "ig/wedmydblya/18082352423766178",
   "ig/wedmydblya/17974148898218507",
   "ig/wedmydblya/18088020422373208",
-  "ig/wedmydblya/18148281574609163"
+  "ig/wedmydblya/18148281574609163",
+  "ig/kloperisos/18106214732422824",
+  "ig/playr.ok/18103458878531589",
+  "ig/playr.ok/18131154668302375"
  ],
  "posted": [
   {
@@ -686,9 +691,15 @@
    "media_id": "18654857332031825",
    "link": "https://www.instagram.com/reel/DhAF6d8yzby/",
    "time": "2026-12-16 09:40"
+  },
+  {
+   "post": "ig/wedmydblya/17916247059482918",
+   "media_id": "18123209540125515",
+   "link": "https://www.instagram.com/reel/DhATrWKPgmu/",
+   "time": "2026-12-16 11:40"
   }
  ],
- "runs": 76,
+ "runs": 77,
  "token_checked": "2026-12-16",
  "frames": [
   {
@@ -4318,13 +4329,67 @@
     "c40c88c911018010"
    ],
    "a": "tTgTp+xp18CrG3VsrKiTg3PnVlhIHUdnpRMc3PHwq0VKv9agNR0TV+riSj1pPrSFa9LXRqxpXbyNC1Xm4UGWtLEStkqLKCzOq0XRG0yOSlq3IbK2xUxJXLYxyNfNizossuCoK2PXVZe3b4lM5KKLRVGZtGlLhq6o+tplRGjfFSPP2KoL6DxaI5XRM0lKuCVmjB6yiaWzS0MGa7ccjFzJuXjAtyYKPKqdd8PdPFLPpqBZK1M1rV5C3GqaVTeq0JVMWYtKaoitNZtrRqrEFQvUkkW5luORPmpdqr31WzTWRlebNYiO5r0tT7FT2uBmFQ+PUenmAmpdsSPUpiyx1VmjnFJtyBpVZ+ucpvt2513XxhlbMkmtppAtCpZj1FyLP6lxVJrjjBoPesnW8mWXvEoYtrOZaiVZjepwt+JqpxhYTpG1Y4n2bNEqLCRMk7dKr5taS6YtRdhklRpq9UupJQOWUkrFlaEtNlusjntR4rUE0lrPKmuNGcpWoO7aSbepbZXbKmZKmJVFhemqDpW46tUVI259oqaUXKt+"
+  },
+  {
+   "post": "ig/reel_flux/17984071038136889",
+   "h": [
+    "e06060b0c6c6c0d8",
+    "78703031d3d9d9dc",
+    "9f3e323399c8d8d8",
+    "7ce8ec6624b4b3b9",
+    "cccc646462737369",
+    "2624b0317979a5c7",
+    "f476767ef7f7fcfc",
+    "bbfdfdffff7f3e1a",
+    "476733bbfbfdfbff",
+    "134f4e66b2fafbfb",
+    "4f4e6632bafbfbdf",
+    "4e6632bafbfffb7f",
+    "67b99bfddfff7d3f",
+    "766eeff6fcfc5830",
+    "38bcb3d3e1a143c7",
+    "eeefeff4fce88030",
+    "77f7fbfbfefce81c",
+    "efeff6fafcd4d039",
+    "effff6fefcd09839",
+    "e7f6fefcf4d03839",
+    "2137373cc4000919",
+    "3d1c1e1e1e0fcfd7",
+    "3733337b79393c1e",
+    "e53b393d3d3c1e9e",
+    "fb1b198dcd878f3f",
+    "f3faf8f8e8e08c9c",
+    "f7fafcfef8e88c3c",
+    "f7f6fafcf0a8181d",
+    "8d6c6ce6e6f6f773",
+    "eefcecc1c019391d",
+    "bdf8f40161737377",
+    "bdfcd01231737377",
+    "3cbdfcf012217373",
+    "3cbdfcf012217373",
+    "3d3e3ebcfed21021",
+    "7e7e3c3cb4924061",
+    "3f3f9f9fdb412038",
+    "c7c767676777f6e2",
+    "383c1e1f9f9fdfcf",
+    "9c9e9f9f8fcfcddc",
+    "9c9e9e9f8fcfcfdc",
+    "79383f1e1e3ebef0",
+    "e6c6ce978fcf1d17",
+    "d3e3e7c787050d23",
+    "c2e6cf87070f193d",
+    "f8383161018b8384",
+    "f1736703070d0703",
+    "63e347072d1d07a3"
+   ],
+   "a": "oaqKdAN2mYoMbcWmOdHsSkvB05XWjiJ6JVWm9W2yVWuIlbMSKbdlrdZM2tqpNFnRhiTc21UiJVqWRVq2SmhYs6Yy0ck1VmVpmhrK5emSoSFlk7oEVndt7opeNWVFycuhVjOTFayENe3MwrORXm2Lkk0ps5PMq1pdtTAZ7Szeag+lWbOIVHmo/mdTctVUbatsUrKrc0h0jEphUdzTGaypW1iZlYQpR1bWZG+JWkqplsbqtVaVypvpkGoxlck5naZTxuZTOqzqxpJeZdO8K2JAfNUnStLOmSXYyig2YjUNVWxr05kl1cikN8qbtxpVO5mZqVUnFcauWXrJIjZQlqotd8IT2sxFW0qmq3pVtaWSVp1Zb2iF1xixfycH2HjcsC5vQ9dSZlmttZkupa6kWlsEVcmecVs2pZcyzdgUXUyS3CpZKzrNVxu2tyiL0VKnSm8tWtaeqplorPfQJ2qZ1jRLyilFaUdynLF5nqqQ5MScqRtPTms1ZSWWipLKWVVsZQ=="
   }
  ],
  "ready": {
-  "cid": "17956998519085116",
-  "post": "ig/wedmydblya/17916247059482918",
-  "caption": "POV: решил сделать камин в машине",
-  "at": 1797414179.2936506
+  "cid": "17957021883085116",
+  "post": "ig/reel_flux/17984071038136889",
+  "caption": "Когда поехал на шашлыки",
+  "at": 1797421378.1661832
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -4455,6 +4520,9 @@
   "ig/playr.ok/18085336934729259",
   "ig/bersokrug/17919338850490321",
   "ig/bersokrug/18135447280698570",
-  "ig/funasta02/18074211308794600"
+  "ig/funasta02/18074211308794600",
+  "ig/vikushii66/18144907924724383",
+  "ig/krugooc/18128986684932338",
+  "ig/reel_flux/18140626633565077"
  ]
 }
