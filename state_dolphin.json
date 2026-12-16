@@ -190,7 +190,8 @@
   "ig/kazinak2026/18013508798978331",
   "ig/funasta02/17915466606305939",
   "ig/kazinak2026/18091954016240747",
-  "ig/reelvaultru/18123601946048263"
+  "ig/reelvaultru/18123601946048263",
+  "ig/kloperisos/17914495209605501"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -383,7 +384,8 @@
   "46f6f9f2d6d61a12",
   "f8dc982b0f3c3858",
   "60b2d3f3731a061e",
-  "598c12cb838ee345"
+  "598c12cb838ee345",
+  "3c34b8383e7a6b2b"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1594,19 +1596,25 @@
    "media_id": "18212088145333755",
    "link": "https://www.instagram.com/reel/Dg-z7Z2TGGJ/",
    "time": "2026-12-16 06:41"
+  },
+  {
+   "post": "ig/reelvaultru/18123601946048263",
+   "media_id": "18053519927829135",
+   "link": "https://www.instagram.com/reel/Dg__hA4I6k1/",
+   "time": "2026-12-16 07:40"
   }
  ],
- "runs": 183,
+ "runs": 184,
  "token_checked": "2026-12-16",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117910711946617",
-  "post": "ig/reelvaultru/18123601946048263",
-  "caption": "POV: ты решил искупать кота",
-  "at": 1797403610.400243
+  "cid": "18117925456946617",
+  "post": "ig/kloperisos/17914495209605501",
+  "caption": "Когда не веришь",
+  "at": 1797407063.7796395
  },
  "frames": [
   {
@@ -7943,6 +7951,42 @@
     "0f36f3c984800030"
    ],
    "a": "1VaNuGpRsq1ipoXffVNGHD29lFiq4BIuFUWHXXTMOq3KUuhSLNtGHbs0FIuQVWHop9eakmUpRd6KMDZlWw5omh1z1ShWpStmO03OpUJKdDSaqsVFupJGjWlMUXOW2NomKlWei9OUrSpEabuSpE5aHGfHKLrJYXaSeFwrPVQ5Zsa5h6pzVlVU3R6p6ZpNJapUUcmnvPRBOovbdaeqWpqmbbGGWbtuYYwKNNHZfg=="
+  },
+  {
+   "post": "ig/kloperisos/17914495209605501",
+   "h": [
+    "787c7c7fbf9f8c8f",
+    "7c7c7876765f7d0f",
+    "f6bcbfb8d5c4c6e6",
+    "dedddfd96db9b933",
+    "b3b3b3fb79717131",
+    "ef6f6feeecbf6c4d",
+    "7e7e7e71bebfff5b",
+    "dbdf4d6fe6d6d7e3",
+    "ddcfdef3b33373fe",
+    "9b9edeb7b77276fe",
+    "bf9b9cb7e673637e",
+    "b6bdb9eeeee6e4fc",
+    "f4ecfafcdcccccfc",
+    "b6bcbff6eef2e6ec",
+    "dbdfcfcfccbf3ff9",
+    "e6e7b7a7b7c7dd5e",
+    "5f4f4d4d5f1e9e8b",
+    "0c241818383cd034",
+    "a9b2f170b3333131",
+    "79e765193130b6f6",
+    "f1f16f139313d3e7",
+    "e7f77e1b5331b1e7",
+    "e7e6f13a23214141",
+    "2f3d388ad7b81c0c",
+    "8e8cccc7cc400486",
+    "f9ecd4ded6d67c71",
+    "e0e1b270e0c098f8",
+    "7878f93b3f278707",
+    "36363fdb5f4d0e46",
+    "7a78fc3c3dbf9cdd"
+   ],
+   "a": "6bViTZ6SrWVJsnkrlJRya0mKxjqytamFvfayrlkmJcnk1lIqa2qFVWsq8/UqmbSVT5QRR7hYTO9nxZBpTpIZ+1uQ5bWyaiXTuDlVYkKUzEs72dZyaY0pr2pFmauRdkZSxKqqzVNttOOdklpTbA3TcubmmrZtKZySYnKNrCVVIrLabFeOqVlUUq2lUbvEzYpxU8lW1fQabSRq27OlVZO4KGYXi9SNFy+Jp1QQy2cqz2VTCo01eorNUjrN3hB1bo1RYbaT2HpbxUiuk3dsjFs6bcZIM7epJk9KMnWBmRwmuqdWSjgjRdXaku1KNGxdUw=="
   }
  ],
  "short": [

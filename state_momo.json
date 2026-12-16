@@ -208,7 +208,8 @@
   "ig/kazinak2026/17909759862481420",
   "ig/bersokrug/18106345442454366",
   "ig/kazinak2026/18338891470279082",
-  "ig/bersokrug/18138208558765737"
+  "ig/bersokrug/18138208558765737",
+  "ig/kloperisos/18124269277967687"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -420,7 +421,8 @@
   "e0f41efe7e3eb8c6",
   "f0c48669cc868858",
   "48989a3b1906e602",
-  "f0d2f37171f1f2f0"
+  "f0d2f37171f1f2f0",
+  "29232a8b0b070107"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1727,15 +1729,21 @@
    "media_id": "18148544890622843",
    "link": "https://www.instagram.com/reel/Dg-zs0zTRan/",
    "time": "2026-12-16 06:40"
+  },
+  {
+   "post": "ig/bersokrug/18138208558765737",
+   "media_id": "18121682939175304",
+   "link": "https://www.instagram.com/reel/Dg__aHnIoFf/",
+   "time": "2026-12-16 07:40"
   }
  ],
  "token_checked": "2026-12-16",
- "runs": 184,
+ "runs": 185,
  "ready": {
-  "cid": "17958790596055818",
-  "post": "ig/bersokrug/18138208558765737",
-  "caption": "Когда пришла в раздевалку",
-  "at": 1797403554.583091
+  "cid": "17958800091055818",
+  "post": "ig/kloperisos/18124269277967687",
+  "caption": "POV: объясняешь маме как устроен мир",
+  "at": 1797407002.0072215
  },
  "frames": [
   {
@@ -8148,6 +8156,30 @@
     "cec6e9e1ded94f4e"
    ],
    "a": "ZZOxqBrPTipzdSnVnYrOOBhrx9QhHZTKe68nJdiIHbvW1KXIrTOMVlqPunV1XbFqazXMIr1V96rMSnG9ntVjShC6YdYueWMnS9K5bZRaTiqsvWF2scRei6F9ToWxwhh6prxZAeFoWltOBm/XsUnU+ti8Z2OYnUwrV31beaeGjeKSLWpaUclZRaPTSK23xpWxWB9OebMxRmaxyVh5rIatPKdISuakFaRi27CtlqTAUmkblaxactyJp1xbpWRbve1CWr2WzKcz27CVReujJNGWDEld5LC1Rg=="
+  },
+  {
+   "post": "ig/kloperisos/18124269277967687",
+   "h": [
+    "f878f4f4e9898d8a",
+    "65656549090b0b86",
+    "6cc54d094d0b0404",
+    "d89939311b190d04",
+    "b890b1e933010da5",
+    "3830b263a70609c5",
+    "9999d1f39787c4e4",
+    "c9c9ab9b43cb81e5",
+    "f3e3a373676783e1",
+    "e6c6e326674f07e1",
+    "e3e3e32767e783c1",
+    "e361a7a767c786c3",
+    "f361a52367c783c3",
+    "e565e743cf8f03c3",
+    "d9999333b786068a",
+    "cdc9c99b33c7178b",
+    "edc9c91b5b9793cb",
+    "ec68f878df97878b"
+   ],
+   "a": "Ruq0tFmbeUrmNJyZR9FJrhDLpRTSJFOrcVtGqlzssVVIVaSalg0tA9fSsjRjpVby2qoutzFV1CpGkjNFnG22gt2IikW0XE6DYRVP4kPStb2xbVgn5uKclCETs0pYta5iIbRGGZzUWqIxCW/L+VxauiaGzB2Z1DF6J3VO6pgisdVZ9U61pEKtCpKZ"
   }
  ],
  "short": [

@@ -134,7 +134,8 @@
   "ig/yavkruge/18083759276372524",
   "ig/kazinak2026/18112257254616777",
   "ig/kazinak2026/18009791654779725",
-  "ig/kloperisos/17926077375460100"
+  "ig/kloperisos/17926077375460100",
+  "ig/reelvaultru/17868540027696768"
  ],
  "hashes": [
   "181c181818183c30",
@@ -271,7 +272,8 @@
   "a43b125a2c19cac8",
   "d8989892a3b84c24",
   "1a1a4e6b9bd7850c",
-  "034745cccd98991b"
+  "034745cccd98991b",
+  "233151c1d0b0c0c2"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -406,7 +408,9 @@
   "ig/smeshnyavki.01/18484884226113515",
   "ig/kazinak2026/18132947527754956",
   "ig/kazinak2026/18271350220307074",
-  "ig/kloperisos/18022051145745341"
+  "ig/kloperisos/18022051145745341",
+  "ig/tein.444k/17978449500188746",
+  "ig/tein.444k/18086007770753189"
  ],
  "posted": [
   {
@@ -1158,15 +1162,21 @@
    "media_id": "18121142183174917",
    "link": "https://www.instagram.com/reel/Dg-0C91Tj4_/",
    "time": "2026-12-16 06:41"
+  },
+  {
+   "post": "ig/kloperisos/17926077375460100",
+   "media_id": "18106756610425791",
+   "link": "https://www.instagram.com/reel/Dg__mwmIxP5/",
+   "time": "2026-12-16 07:41"
   }
  ],
- "runs": 157,
+ "runs": 158,
  "token_checked": "2026-12-16",
  "ready": {
-  "cid": "18005163026840354",
-  "post": "ig/kloperisos/17926077375460100",
-  "caption": "Когда пора спать, но залип в телефон",
-  "at": 1797403658.139694
+  "cid": "18005171021840354",
+  "post": "ig/reelvaultru/17868540027696768",
+  "caption": "POV: друг угрожает после школы",
+  "at": 1797407118.9001029
  },
  "frames": [
   {
@@ -6420,6 +6430,49 @@
     "d8d8d071bdae9e9f"
    ],
    "a": "+7RxnepqtLRJY5Vd9XKqhEiZlc7WWGu9W7GVYhTWVTNJjqqJlnpVR1WVqkTFKtqPBiWxOeeW18JYM67hH0ZPs1QYvudVpKlaVjF0ratwVk+ryFqldbKWSygtatLReJU4LYRdw7IyDMwfB+kNVBLDNWHfu3W0qgplrlw="
+  },
+  {
+   "post": "ig/reelvaultru/17868540027696768",
+   "h": [
+    "8727270303011b3c",
+    "c151480cc0d0a022",
+    "08ade061694a9cf4",
+    "a494613131ee9e72",
+    "84946111648efa30",
+    "84b461216cdefa34",
+    "2ce4616968daf264",
+    "0ca4c169489af264",
+    "144cc069d89cf4e4",
+    "1444c169689cf4e4",
+    "147049c970dde468",
+    "24d08951d8a0e0cc",
+    "d480c1d99832f2e6",
+    "8410c1c99832f3f2",
+    "c48081c9c89232f2",
+    "4c40c1c9c894f264",
+    "98da9188983464ec",
+    "9c4c49d1d89ce4c8",
+    "4c2ca9c9589cf468",
+    "5c2829c1589df468",
+    "5c4849c15899f568",
+    "18989111386de5c8",
+    "9c4c499198bde5c8",
+    "dc4c4999d8bce5c8",
+    "dc484999d89d7568",
+    "4c2ec9c8dc3564a8",
+    "8ea6c8684c5c74a4",
+    "c4d6d324346e3ab2",
+    "c4d6d564246c3ab2",
+    "c4d6d564a4643ab4",
+    "8496e564e4cc32b4",
+    "8cd6e134a46c3ab4",
+    "9082e030acd87970",
+    "8b189edacec7470e",
+    "1e342039998c8c9b",
+    "12e4e491c178f2e1",
+    "8962b290c9f0f1e3"
+   ],
+   "a": "eBOOq+RVOIrX5K11xl15qnyz19ZKGYylSSswq49VRPTjVHuLjG3n1nYyGEmp9ceWeGsO1cK6obfSoGcdIcVNddLa7ZSR6tgazII3m7YhubVJq7MU1NZWxympXCnSkg2p41WwLs9tNfeMqfdWsOKMLesW1MpmLbm0SBwWUput220ms5VUKU9qu6u2lFwqxEk/a3y2oRXPxVLKkYwtpoq7MxXpSE3zRrvYSLtNJqZXs4kTd6iuTG1XJDSXqmhaccrFqr9VVmrulZpFlbUgZK0ddJtLMpPEonpnIG2U5tsgK5OVVOoppb5lU0qVpqpbNFZbrChVjauSJUeArBNbNpu6NIlGbq1OarGX3LRuazqllFFsaresS1Ldp6dlTpqxtugtmFI="
   }
  ],
  "short": [

@@ -78,7 +78,8 @@
   "ig/kazinak2026/17937180159406851",
   "ig/kazinak2026/18133363891715490",
   "ig/kazinak2026/18119427833072096",
-  "ig/reelvaultru/17895740697459003"
+  "ig/reelvaultru/17895740697459003",
+  "ig/funasta02/18144176455626098"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -159,7 +160,8 @@
   "044cc4c63e0e0743",
   "a49e4c70424b791f",
   "063b303152d23333",
-  "1f29616173517033"
+  "1f29616173517033",
+  "f8ca3abbe0e2c2ca"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -249,7 +251,10 @@
   "ig/krugooc/17920277280499047",
   "ig/spider_mem_fun/18106110182552324",
   "ig/kazinak2026/18373907746215729",
-  "ig/tein.444k/17966746085997721"
+  "ig/tein.444k/17966746085997721",
+  "ig/wedmydblya/18016459878005899",
+  "ig/wedmydblya/18082352423766178",
+  "ig/wedmydblya/17974148898218507"
  ],
  "posted": [
   {
@@ -665,9 +670,15 @@
    "media_id": "18105944288376122",
    "link": "https://www.instagram.com/reel/Dg-zey6zo66/",
    "time": "2026-12-16 06:40"
+  },
+  {
+   "post": "ig/reelvaultru/17895740697459003",
+   "media_id": "17981895966183846",
+   "link": "https://www.instagram.com/reel/Dg__LqBo2L1/",
+   "time": "2026-12-16 07:40"
   }
  ],
- "runs": 74,
+ "runs": 75,
  "token_checked": "2026-12-16",
  "frames": [
   {
@@ -4189,13 +4200,67 @@
     "6361407ccccc7870"
    ],
    "a": "6YyWAnRjSZu7FM3gmpemI1cI6TXZiG6WIkW5vVTqCZ2VRmq4polcSuqGnbE7+tVPl7orcmyJnJhLdGyTVUmd5bQaK+n259STK8naTion5aNW3To1hWq597bNlS5JOjPh1JJtNE2uu5MjeVsmxOXCbzUc6vpVDdHSSbNqKfbMlfHNWm/LuTSaEzJPylZlam6lvfkyO/RtTaxe1ikbkqWkX6TkWar6dFqcvImSFZE6buesnUNlWnmbo67a8T5VXaqlN0uV5EoayP1pPZbDLGNZk1KtbVmbEK2mUuPRmmZfmay0IVrVtTJML7PYuopVY9ob5dJKLDZNPtXJSvWnS3O0MKaE7EiiOIvffK3pgBYjklFUnlLBbS6tdluhSUu21BazYg2aUMukZD6WS5sabd3FpJhFvJk0vc3OlqBTI7lY0tRkh9sUqWtU2HRWSsm7B0ipxh6nOjAWZiSO2UnxFoqRu6310mJKDbKi3TvshA=="
+  },
+  {
+   "post": "ig/funasta02/18144176455626098",
+   "h": [
+    "c1c3c8c861e1cf2f",
+    "036e9d3970e0a283",
+    "cb7b39e1c4616120",
+    "dcff3b0d0d63369e",
+    "31f4e437138fcf7d",
+    "dcfc7bf399094667",
+    "e1e8dcca66351b9d",
+    "c0f9d8d66e63163a",
+    "e1eccceb37311b99",
+    "f0f4eee533138d99",
+    "f0f4eee573321d8f",
+    "70f6f6e67313198d",
+    "78fafb77731b9987",
+    "78fafa67731b1987",
+    "71f0b6e6e513330d",
+    "38f8db677219998f",
+    "3878fbfbe7721b39",
+    "1c7cdded73390998",
+    "1c3cfded733b0998",
+    "8efef6fbbd0c0cce",
+    "8efe6e7e391c8c4c",
+    "9efeecfeb90c4ccc",
+    "8ebeeef6b93d044c",
+    "cff77b5d1e064663",
+    "e7cf3f7edb1c04e4",
+    "ce9efee4b239098d",
+    "38f8d9fbe7731333",
+    "38f8d96b7713193b",
+    "3cfcd96d731b1999",
+    "1efeecb2390c8c8c",
+    "1e7ee4b2390c0ccc",
+    "78f9ed73380d0cc3",
+    "92b0bc99c35f0c8b",
+    "c3f0bcddc11f4c8f",
+    "3878f36b761b19da",
+    "3879db7772090ccb",
+    "3c7cfffe5e1b19c9",
+    "78fbf5f93c3617d1",
+    "e0f4f6e6711b0ca7",
+    "f170f2f3637249ac",
+    "e1f4f7f7702d2693",
+    "e1ecfee6714b4c8b",
+    "e1f4fef6700d2687",
+    "3030fcf1f307996b",
+    "c48ad8defe780b69",
+    "c2c8d8eef0770653",
+    "e3eceee670239342",
+    "9d3f3d8c81c1d01e"
+   ],
+   "a": "R27UKiWVq0acNKlJOzO0vVlLg7ynNULqaRU1jZTS2irUepSleZ1qe6mlpXHaAmmtRtN55o6EZxixetjya0EMvaLeNCqtuUoTnS+xvMvTNy2DEvTpLJ5bWKRlG7Lh+DZpU7WaLmFe2ZGqobJm5crUzB7SNsGkK+nYWb2jtRIH9WZu0CxfEz7SYKQReuPUkCstrVZiFkaNxVgsoxars0xILa3VFuusaVmf0jbF6K42Gxa4LMPYEMZkxalmU41LGdIQPMwsb2nYmzqpR0E4lqiKWjeVTU2buW4Os8FVtapqtdEVtKrqbEnLvlm4UxsnB5JirZJSbPLYrbJSRVNPyTSTdiPONCP5AcnKslRmqdbYpKteZxPbs5/MNKk8DUO7aC3m1llTJ9zGE7m0NKxHW/7UH7MRZzhpx9OqaVQ2rqlJ3shWw63warpanbcy50fJ4jTdKV/TtBbhRFqrZK2d3SLqhtcVMAu06qmWKJsTwpfkbiAlWcoGW0cW4JlebfHnlZ1mZNFbnKRzxUyyVJmZeiPSqjnSdUuuJJHTUQuqHHZwrSdSz4ucqgtJLNLYpPAaL02W9oyqZJXZEhVSrs1dmTG1qw=="
   }
  ],
  "ready": {
-  "cid": "17956968966085116",
-  "post": "ig/reelvaultru/17895740697459003",
-  "caption": "Когда устроила сюрприз",
-  "at": 1797403435.395905
+  "cid": "17956979499085116",
+  "post": "ig/funasta02/18144176455626098",
+  "caption": "POV: твой батя защищает тебя перед мамой",
+  "at": 1797406962.9255004
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -4316,6 +4381,15 @@
   "ig/tein.444k/17916985170588540",
   "ig/tein.444k/18196132864410071",
   "ig/reelvaultru/18099771131158568",
-  "ig/tein.444k/18167268676435951"
+  "ig/tein.444k/18167268676435951",
+  "ig/kloperisos/18124269277967687",
+  "ig/kloperisos/17914495209605501",
+  "ig/vikushii66/18119744030037969",
+  "ig/krugooc/18172443430481297",
+  "ig/krugooc/17926102917461165",
+  "ig/playr.ok/18124201801987484",
+  "ig/playr.ok/18085336934729259",
+  "ig/bersokrug/17919338850490321",
+  "ig/bersokrug/18135447280698570"
  ]
 }
