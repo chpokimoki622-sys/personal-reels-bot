@@ -211,7 +211,8 @@
   "ig/bersokrug/18138208558765737",
   "ig/kloperisos/18124269277967687",
   "ig/vikushii66/18119744030037969",
-  "ig/playr.ok/18110960119986365"
+  "ig/playr.ok/18110960119986365",
+  "ig/bersokrug/17919338850490321"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -426,7 +427,8 @@
   "f0d2f37171f1f2f0",
   "29232a8b0b070107",
   "e731202c6c349193",
-  "f1f070f0636171b2"
+  "f1f070f0636171b2",
+  "f8d899397cf9f66c"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1751,15 +1753,21 @@
    "media_id": "18133771999894602",
    "link": "https://www.instagram.com/reel/DhATyLmPHZd/",
    "time": "2026-12-16 11:41"
+  },
+  {
+   "post": "ig/playr.ok/18110960119986365",
+   "media_id": "18122726528019180",
+   "link": "https://www.instagram.com/reel/DhAhhhjI46h/",
+   "time": "2026-12-16 13:41"
   }
  ],
  "token_checked": "2026-12-16",
- "runs": 187,
+ "runs": 188,
  "ready": {
-  "cid": "17958842892055818",
-  "post": "ig/playr.ok/18110960119986365",
-  "caption": "Когда ответил правильно, но сам в шоке",
-  "at": 1797421441.7142916
+  "cid": "17958870426055818",
+  "post": "ig/bersokrug/17919338850490321",
+  "caption": "Та самая лестница в съемном доме, которая не прощает ошибок",
+  "at": 1797428645.8784497
  },
  "frames": [
   {
@@ -8272,6 +8280,44 @@
     "f098830180c0e0f0"
    ],
    "a": "XqZZ2SdeNaDSMtokJ5vYelhlMlEtvJM8zFerqllXbKjdYKKb3fXGqCHZRmK9DTIhmrRxmEM5zWK1lQg1popp5l+ORsmxNljdp7ZOVZA6XEpI9GtBYrKYibcmJ0XZsBC+ZkvZsG5qJy3K2rFFLuWcGrJe5bRCe16ztcLOPLR1a6s6FmGJRjqUoht1LVWYauXk5ppSt8tENlS5qU5WY3ucrrFiI31Okr1ls9ExKd7kMdpKNk4mpcWauJpyJpxNQ7WMMkuZtu6GXEqCqHViS85DGre1sVWY4m7b3jLjbjbDKbWyO1iVlObMlGFru5hrxUZGkWn0lUv7boblSWJ1O6uVVZkqsvpOj5oqTUXscpI5euovZFScpNU5S9PiRlgltJxkWsthicYqriM7RiU1uYzGTraUG1YC6VkjlLiM1Fop8tc="
+  },
+  {
+   "post": "ig/bersokrug/17919338850490321",
+   "h": [
+    "b0313038267eb0c7",
+    "0d0c1c7c6efbf873",
+    "5c0c3c3c6e7ff8f8",
+    "6c0c2c3e2e7fdcf8",
+    "58080c2e3f1f676d",
+    "921858183d29392b",
+    "f0739238081c2c2e",
+    "f0f3121838188c2e",
+    "c6e57141180c2e0e",
+    "921878080c2e2e20",
+    "e531d110185c5c51",
+    "e068d730183c1e18",
+    "96e2dea3305c1e13",
+    "e5c6e132184913b0",
+    "f5c7c0301a2e3330",
+    "f2ea67981c2f9390",
+    "b2e2ec67988e069b",
+    "d96536488e878949",
+    "c9616ab3381c2d23",
+    "e431799639184c4d",
+    "e6307497192c6c2e",
+    "b3183a6b0c9eb7b3",
+    "fc698c8e1ea28709",
+    "b3181a394c8e130b",
+    "a672383b6c8e961b",
+    "c4f07073c89e2731",
+    "ccf47037498c1633",
+    "e6ea38193c664b19",
+    "e7e7b5981e061321",
+    "cc8cd4747b196c83",
+    "3b3b39ebecf633cc",
+    "f2733b66eefed12e"
+   ],
+   "a": "U/aFbUqSaUks+tEklrLUJnZyKxuN1Stp0Z1uYg0rYhPa1LEpXb23VkrljRxSx6srYFQX62Q1k+ttFJJaHamaquRVW6udbrZpopaWeipNRZWrMxTJYEzDoj7JZs2rkyl1VMqLVqnBVqqmRku3fXm2zIkzq251WcaWUGAtmrMl2pouTDTdqZarMnbNySTWoi5ZZM2rs2xSVMmrRSmTVCjUEUu3tEhWZItiKblWasSxUWamqUuV1kou3TRNq5I0bhZNw6rUKzbdqSSrElTJ9Eypg7y8dGxLo1ejtFyVFqtifNlUllIhfCapYbKe1CQuWem0qzJWy3BtySJ2WzLN"
   }
  ],
  "short": [

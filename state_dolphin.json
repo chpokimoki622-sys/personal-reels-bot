@@ -193,7 +193,8 @@
   "ig/reelvaultru/18123601946048263",
   "ig/kloperisos/17914495209605501",
   "ig/krugooc/18172443430481297",
-  "ig/playr.ok/18124201801987484"
+  "ig/playr.ok/18124201801987484",
+  "ig/bersokrug/18135447280698570"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -389,7 +390,8 @@
   "598c12cb838ee345",
   "3c34b8383e7a6b2b",
   "c7c98925e3f7398d",
-  "ccd26265d9f0c8e8"
+  "ccd26265d9f0c8e8",
+  "e0c2a3225bda9c78"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1618,19 +1620,25 @@
    "media_id": "18000436752065390",
    "link": "https://www.instagram.com/reel/DhAT7qlv9vR/",
    "time": "2026-12-16 11:41"
+  },
+  {
+   "post": "ig/playr.ok/18124201801987484",
+   "media_id": "18151292992597659",
+   "link": "https://www.instagram.com/reel/DhAho81I30n/",
+   "time": "2026-12-16 13:41"
   }
  ],
- "runs": 186,
+ "runs": 187,
  "token_checked": "2026-12-16",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117972514946617",
-  "post": "ig/playr.ok/18124201801987484",
-  "caption": "POV: закрыл сделку по обмену ручками",
-  "at": 1797421502.49573
+  "cid": "18117999616946617",
+  "post": "ig/bersokrug/18135447280698570",
+  "caption": "POV: ты пересчитываешь котиков",
+  "at": 1797428688.791375
  },
  "frames": [
   {
@@ -8081,6 +8089,37 @@
     "f09c180406637674"
    ],
    "a": "itLGjUpqmDLTjiPlbTaMypZamLJL9liDJ6FnGpYluXq1Lp6b0UxJonROi1ku9lqx8Qu3MiXFbqXaWpiOlZqzIW7JjFW3FqWDZ61c02Vu2LpOUQ0l5qsrqieVSnrWorHdKVWthdZWntKKLN16kLI1G0pJapeyymetzHK4LJnL2HRyHieVT6m0UpYqSZW2WJCpczZI9Soaz472V8GmMlm2RtkNajI1v00v05RKj3RVuO7EUDuihJ1rar5ZdwPNNLKoTJfuKrV0cUvOTCCn15LRGnz1S6Im351Yq6ViF5W5QrU="
+  },
+  {
+   "post": "ig/bersokrug/18135447280698570",
+   "h": [
+    "37261437679c1032",
+    "c191b33211738e9e",
+    "20006163eb999997",
+    "06070d0a9e3e3872",
+    "393c3767e5256dda",
+    "f2f1efe6c7a74ecc",
+    "108868316064c6cb",
+    "8303534645891939",
+    "430163a3468c191d",
+    "32d2921c1c386b86",
+    "9943c8261c786cc9",
+    "cca0ec86071c94ea",
+    "e6b0f6cb232e6963",
+    "1a392c397062e1e1",
+    "0d9c93b69eadec4c",
+    "3339e6ccfcdbd998",
+    "e4444471193564b4",
+    "9113168c69d19192",
+    "5191b8363d393163",
+    "7464e685074d0b8b",
+    "d6a4ea8f0b1d1933",
+    "d6b4e29383070f9b",
+    "ceb464e691070e02",
+    "ced464e695034e1a",
+    "deceb4ece791071e"
+   ],
+   "a": "KDJEurpdwM8vdbUNmrpqMWdlTtq4sE9GNymxzZNzT627lZAy2IaKxCdxb+nGapiNuZC3deMNI6nO8nf7uQXmrJluTrGnZH6Zzp6YJUj1Z7O5jEhZplp2pu2KnB1Ya2uVhvKzVmflTAoWjbl1ZLkTbsixs5UlX0U1SlrWkrGlmOpZbaaZSJmsVrIlU0zwEyeJW3HOKpwVYcUjLZIoTMaZympzZaWYmpK02A5LSl9Mtve1tTInbkr7mf6UImOVmmpdWag="
   }
  ],
  "short": [

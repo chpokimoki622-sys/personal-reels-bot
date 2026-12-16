@@ -137,7 +137,8 @@
   "ig/kloperisos/17926077375460100",
   "ig/reelvaultru/17868540027696768",
   "ig/krugooc/17926102917461165",
-  "ig/playr.ok/18085336934729259"
+  "ig/playr.ok/18085336934729259",
+  "ig/funasta02/18074211308794600"
  ],
  "hashes": [
   "181c181818183c30",
@@ -277,7 +278,8 @@
   "034745cccd98991b",
   "233151c1d0b0c0c2",
   "86c34140262303e9",
-  "f82771793637b6f6"
+  "f82771793637b6f6",
+  "f0cc8c850d81a1e6"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1184,15 +1186,21 @@
    "media_id": "17899466028620453",
    "link": "https://www.instagram.com/reel/DhAUBvVvgqu/",
    "time": "2026-12-16 11:41"
+  },
+  {
+   "post": "ig/playr.ok/18085336934729259",
+   "media_id": "18126463045952769",
+   "link": "https://www.instagram.com/reel/DhAhwyqo0s3/",
+   "time": "2026-12-16 13:41"
   }
  ],
- "runs": 160,
+ "runs": 161,
  "token_checked": "2026-12-16",
  "ready": {
-  "cid": "18005222366840354",
-  "post": "ig/playr.ok/18085336934729259",
-  "caption": "POV: друг расстался",
-  "at": 1797421565.6268137
+  "cid": "18005267051840354",
+  "post": "ig/funasta02/18074211308794600",
+  "caption": "Когда кинула мяч не туда",
+  "at": 1797428732.0552175
  },
  "frames": [
   {
@@ -6559,6 +6567,42 @@
     "e606397961753467"
    ],
    "a": "pZILYmzNWSwqpm3RSSe6XHSlxFraUaelbWvSHSVUJfGa4tZOrSXewjV666GUzWsfllyUI2vW1g8t8NanqhVa7X3a9XSuSzi3Gz9l/MrRFCeqiNlYMvKzPGVflqPqoEqPtVo1ZbRMa7A2IbXFlJ5Km5sabfkGVtKsUkOlYOrw1ZodQXAPi2EstDoeSR3W0JVpPblHK0hmE6m2F8pEVrJLpbU6tDJ5irXscEJGs61WpOa2PVGbm0ktjRe32pLtSOpus6tKTDJlWhX78swltR5bv1hdti4lk23F2mrKqmOqtdWxqc71eaJtXraY3eHUpCpRlcwaVewaTqUYZzGRpIKbXig5UelVtqZWnA3z0lvLNCakcjGd"
+  },
+  {
+   "post": "ig/funasta02/18074211308794600",
+   "h": [
+    "e1c3c359dc6c0a64",
+    "cc062352962c1024",
+    "c2062746962c1424",
+    "820e0f44942d0424",
+    "820e2746962d1464",
+    "8c06335282200464",
+    "86033153970e5464",
+    "c909315387140664",
+    "c3033356960c0464",
+    "c6023356342c4460",
+    "c2132952920c4464",
+    "b31111631e185464",
+    "b111115334184664",
+    "91191053340c0664",
+    "3b26603819b02f5d",
+    "3a2a623819d06b49",
+    "3828683219d07e57",
+    "332161311d956a52",
+    "2b2a18185054582e",
+    "2b2a181850544a24",
+    "2b2a191841564e24",
+    "6f2b191940524e2c",
+    "b81606569d294160",
+    "b81606468d290120",
+    "a613034a9c2c2920",
+    "b416134698296164",
+    "941313461c2c6960",
+    "921313622e0c2460",
+    "b6131362860c0460",
+    "b016066489912420"
+   ],
+   "a": "ZeYrg9VeW2NjpU46OVXIOrbMtqVSctsJLR0mqWGwy1Q5x9cxxqqMdDMzUcu2xFu9q3LWR1RHrDBZrikR6dK2zyEtjLSUVOYaWGpjmzlFK72RetoiZJWMjZ3VZyoYpXurY1veioSka9tjbdSqO7VMGpdKKdVjGjEttOXcoic1vcnakkd+1GJLOryjtZWxwU6azDJSSmONsWVOn85KmuqUdbW1SqpYTWNNL9dnWbnhmaS0lLcsI+HYekgVbWK3ka+CKlXO3kIqmIVHeK1iXoojtZSVeQnK1lIqJ/W5hUa5U3GtTGnyvZysrbYU"
   }
  ],
  "short": [
