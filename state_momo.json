@@ -216,7 +216,8 @@
   "ig/kloperisos/17947721406390226",
   "ig/krugooc/17965767300261161",
   "ig/wedmydblya/17928772434448201",
-  "ig/krugooc/18114406091245955"
+  "ig/krugooc/18114406091245955",
+  "ig/playr.ok/18138347203664000"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -436,7 +437,8 @@
   "51d0a125363a131f",
   "e4a4a626f626b2fc",
   "6fcdbe743091490f",
-  "b83e3e37376736e4"
+  "b83e3e37376736e4",
+  "da4bcb62638b8ae0"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1802,15 +1804,21 @@
    "media_id": "17953243683357455",
    "link": "https://www.instagram.com/reel/DhBKwtotJQu/",
    "time": "2026-12-16 18:41"
+  },
+  {
+   "post": "ig/krugooc/18114406091245955",
+   "media_id": "18019705431005773",
+   "link": "https://www.instagram.com/reel/DhBRnNcIlLm/",
+   "time": "2026-12-16 19:41"
   }
  ],
  "token_checked": "2026-12-16",
- "runs": 192,
+ "runs": 193,
  "ready": {
-  "cid": "17958933864055818",
-  "post": "ig/krugooc/18114406091245955",
-  "caption": "Когда учишь ребенка кататься на велосипеде",
-  "at": 1797446653.4216979
+  "cid": "17958945468055818",
+  "post": "ig/playr.ok/18138347203664000",
+  "caption": "Когда бой с тенью вышел из под контроля",
+  "at": 1797450295.7940276
  },
  "frames": [
   {
@@ -8504,6 +8512,45 @@
     "fbfa63656fcccec7"
    ],
    "a": "WWdajJayoD1Zx2gjSJ221rbJSFpJo7aEU1mSvC2DSHWj/WaQmArnxbtmtMraJG2ZbCOTHEbXmSSRtCVJbE1avbNuzEGNklHOJGuL3FOZbU2mUlmn5eK+SJE9TlOoy4w8t4RSmbOyzmu2XTeibuTKGjWGTzm1VHnJqvakUV+MaWUzu9XMakYqO9TRpSle9rtJWeqGXHG1asuWNhUrRlg5kaVMUimeRrrbzZRbQbWyLYekOC5jXcfWuqI9"
+  },
+  {
+   "post": "ig/playr.ok/18138347203664000",
+   "h": [
+    "d09a92e3e2c2e2f2",
+    "8b88ca71f2d2cc0c",
+    "8b8abbc199193939",
+    "8c080cc9c8c8183d",
+    "cc08cc5889889839",
+    "8b8b8b22ca8a183e",
+    "8d8dada9c9495d3f",
+    "8cac2c69c8545cbc",
+    "adad6d49c9ad1d3d",
+    "894949498989293b",
+    "494909899999897b",
+    "c9c90999a999293b",
+    "494949d989891959",
+    "4dc9495989a91959",
+    "4d494949c9a90d59",
+    "6d6d6d49c9a98d58",
+    "0d6d0d2d49d1856d",
+    "4d65666c696d6828",
+    "6d6d6d2d69cd61a5",
+    "6d6d6d6d69296746",
+    "4d6d6d6d69498387",
+    "cd494d4d59c9c5cd",
+    "4d494d69b1c14929",
+    "ddc94949d9594959",
+    "191b195993ab4b59",
+    "1b171b53c3939b93",
+    "1636123666869626",
+    "36324626a3e64666",
+    "3333371e4cc99223",
+    "323293a906e2a327",
+    "9abb931393539393",
+    "d0e80e0f59c96265",
+    "d0d00e0e1dd9e2e0"
+   ],
+   "a": "S9ics7cuYFOqSldlSnWxonUahKmbVdEuq1sldc2qyupl1ZOljHVdtJJaLKuRF6l4oYVaE6donrRaq8WKmFXamsey1qozTchUVCOs0FG9qrNxcDeVpMldJDP62tUrExTNaW+2UimoxLU2WrHpoaRVX1Z0iou20WusVWtK5a0azpLVVOc0PYOqSVE05dIyq1/0VJm1EspuRrl0pltbpenqHaS0s2YMq1RWkxvMjZFWpqxZwzeanVI1qdNMKjO2xm0pu9RJC16qayO31Dzr2RV0Sis08statWrxFeKqNMHJpTZly/arMOlcNDFTyhrk7BVOjbRLRYDbfKpkq7NQo33tmJV1Uto="
   }
  ],
  "short": [

@@ -198,7 +198,8 @@
   "ig/kloperisos/18398359015226732",
   "ig/krugooc/18135189754899670",
   "ig/krugooc/18128986684932338",
-  "ig/kloperisos/18116830994462356"
+  "ig/kloperisos/18116830994462356",
+  "ig/playr.ok/18119647160593368"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -399,7 +400,8 @@
   "465e5b5bcbc34353",
   "dc363f0e8c8d8cec",
   "b0d2cfbb1e2e8ed6",
-  "2b0f873ee4e94787"
+  "2b0f873ee4e94787",
+  "e9d8d1e1d3d793f2"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1660,19 +1662,25 @@
    "media_id": "18131294461861926",
    "link": "https://www.instagram.com/reel/DhBK1sWN34S/",
    "time": "2026-12-16 18:41"
+  },
+  {
+   "post": "ig/kloperisos/18116830994462356",
+   "media_id": "18101300144657682",
+   "link": "https://www.instagram.com/reel/DhBR1tlo3wC/",
+   "time": "2026-12-16 19:41"
   }
  ],
- "runs": 191,
+ "runs": 192,
  "token_checked": "2026-12-16",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118078447946617",
-  "post": "ig/kloperisos/18116830994462356",
-  "caption": "POV: когда не можешь определиться",
-  "at": 1797446772.2093887
+  "cid": "18118089433946617",
+  "post": "ig/playr.ok/18119647160593368",
+  "caption": "POV: ты едешь на мотике и поливаешь людей",
+  "at": 1797450343.6074948
  },
  "frames": [
   {
@@ -8295,6 +8303,52 @@
     "797975198b878eaa"
    ],
    "a": "4apWdylNVKqV94pu70GotVWZ0l4qKbvTdGYtvUZtsRNJ4JV+1qorVanE9KsqhjXO23hkzyszlNa1XGn5SyOW1glvLGzLLBUTydA5qdtxJlb8hGNK1NojKWalWXW3Soa1akvJRIo8tHJnk2wt6zTRalyJ51lInbdmzHv6porfNbvqRJVgpKBbHcVmWsvmsqIdHXWyqkTZS2e6ENbiBZ8yXkh5WyGmhFPq6tlVl5E53GRinjWdGmCqy1WEpV7DtVtbspRma8uRvVIWpep4IC9dUNYqWrOZSW2bpESL73TUmqo7hUxLra5TYyYNC7PtbtqpNx2uUtqtkdNti/p4any1JlXEkntttsEMOnMUuclNtsRKo73M2ldrM/XE1JovdkvBpUwWJDaCxTYkVaqZVWOaZGMdBtK1xBg5YWrGVhWN49SOKXzPEzuWCGyVsbSMZVNKS0u6rVTW03IsTccZa6WUfiuXUsqWeJ0Ibhk1LMpvURaOyjQ1WdLupSlflnq2oVPVKKJxFYtuVPWo6HHnqxkGnZwUYupSyqm5UTON1bZK5S1aqa3COLWbqkff0pYtKTJUjXWjksvKUMlyDgxBrunDRKXAcS7GNMp5lfnlEWRyMy6Z1F4IbNkXB7bo"
+  },
+  {
+   "post": "ig/playr.ok/18119647160593368",
+   "h": [
+    "c8a84041c2e06066",
+    "98b0d8b4b2b2b271",
+    "acb0d1d0696f6727",
+    "9cd0d8ded7b36f66",
+    "bcfc3a3cccc7e1ef",
+    "9c8c84a4b4ecebde",
+    "cce4b4ccc4f8b9f8",
+    "cca4144c66f07978",
+    "cca4bc34321878f8",
+    "a8c829a191919190",
+    "ac4c4c2565b43011",
+    "ccc4d4d4d8c8a8cc",
+    "6c44d494d84868cc",
+    "c45654909ac8e8c8",
+    "a4b4949048d8e88c",
+    "64b494607838397c",
+    "cc24b49498d8e9e8",
+    "cc545490c8c8c898",
+    "b670b7f030349652",
+    "2d077b0f074e6e61",
+    "5454141c1c157570",
+    "5454141c1c153570",
+    "5454141c1c153570",
+    "3eb6e763f3d09e95",
+    "786c8c96c4a9bb3b",
+    "5b5a1a476c9e526a",
+    "5b5a1a476c9e526a",
+    "787cac948489993b",
+    "3eb6e363e3628686",
+    "a6bd0cec0c383818",
+    "03b4978797939098",
+    "c765656464b63307",
+    "6476b293dbcbc543",
+    "66f6b3938b8a1e1e",
+    "cccf6f4f14383c34",
+    "53637f7eb8a0e0a4",
+    "94ac6c393164c989",
+    "634f3c3e37bf9e3b",
+    "49b13018facef8b8",
+    "f0981860f0f0f4f0"
+   ],
+   "a": "WbWzakxFGpyspFLLKUdWYqvTnqwV4+tsplVUQsSuS9lpVaa19EpNVzNl17OcjjnajXGGJHMueJlHgrokyrxcVXRRvJZKLYklk1q3kUxtkIlrapt2ZZXeSmGKiHRSq2carWFSN/OabMWbLaS+Us1Jw6UeVnFbRE2xSkm1VWqG2UanaWzlspqYUku9klwkm5dmrNlCMkl3NRqeSSHl1cxrE50dc5qptMbLsUil1VYqa0KVlSptmmOVpLnSRwxCqi2llJR6WyWlUVIqyYyt46JsfdZYGLMtpSNt2ZqNlGq1dWgOQ9e2GCulVAlJtpbUtKkyz7pjAxnracuJNTYZ0nY2QkidYbaWGi2VlkpakUYtK/Fsxtlu09q6RVQajpNrNbDSzs1EKl2xp3JSsxkFjKtjUowVUdo6KfIUCa0="
   }
  ],
  "short": [

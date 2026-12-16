@@ -142,7 +142,8 @@
   "ig/vikushii66/18144907924724383",
   "ig/reelvaultru/18099771131158568",
   "ig/kloperisos/18145195357537972",
-  "ig/bersokrug/18648532507053214"
+  "ig/bersokrug/18648532507053214",
+  "ig/lampkrug/18110248672998453"
  ],
  "hashes": [
   "181c181818183c30",
@@ -287,7 +288,8 @@
   "66dc9cc86568e890",
   "3761713215444323",
   "68363d2567638747",
-  "9991d2f464b4f6f2"
+  "9991d2f464b4f6f2",
+  "d9e1d8f4f1b3e0cb"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1224,15 +1226,21 @@
    "media_id": "18137221396827874",
    "link": "https://www.instagram.com/reel/DhBK9EQNQja/",
    "time": "2026-12-16 18:41"
+  },
+  {
+   "post": "ig/bersokrug/18648532507053214",
+   "media_id": "17934597957426124",
+   "link": "https://www.instagram.com/reel/DhBR8hEIijx/",
+   "time": "2026-12-16 19:41"
   }
  ],
- "runs": 165,
+ "runs": 166,
  "token_checked": "2026-12-16",
  "ready": {
-  "cid": "18005343221840354",
-  "post": "ig/bersokrug/18648532507053214",
-  "caption": "Когда муж помогает готовить суп",
-  "at": 1797446827.6104555
+  "cid": "18005354762840354",
+  "post": "ig/lampkrug/18110248672998453",
+  "caption": "POV: ты с пацанами в сугробе",
+  "at": 1797450449.3504379
  },
  "frames": [
   {
@@ -6762,6 +6770,60 @@
     "7868e266767074f3"
    ],
    "a": "UHKOJLeVccqeJDFDC3tNhKJiHZyWRDVTRKRriJVaTc0m0lU3moRmyomyhm1J2xI1diUqC1L51WY1m1hW6fXSkJZksq6XqsZZOF/SsM1BBfuwfkx0adUtS9Ysyto7paQtsUxZmypmprpZ5bYlWZSWMrJpa5SsxQZaualY0lsm7Za0aVtX2q4uXZJS3QKmnRFT7KbXqJmR3jQlQ0rUpPO2KSkrVEPWPcgy1tStWktlWLGRmlKFck2N0pXNerOkbGQtHtLBt0LdrCQaobNe11rNkihJRq1NUCrll5msRCsiVbNrbaZKLJqbhmw92NCRZErLdZesINvQSq3sNilN081oS5e91TLJNjqahHYphdKYYuUMc92QrmRU2+vOQTOeJq0N0uNtnGxNtsJLLbnVRDI7/yRU0LGtqEhSsw4qzQ=="
+  },
+  {
+   "post": "ig/lampkrug/18110248672998453",
+   "h": [
+    "fbcf191b78303830",
+    "e48c3ae6e87061e0",
+    "881876eef871e1e1",
+    "32e0c0c08001632f",
+    "8404000d0d03060e",
+    "312122939f970907",
+    "464f19e8c97170b0",
+    "42221cd8c0607094",
+    "30338ccce0f0b0a0",
+    "71e9a4d86125e1e1",
+    "9a3a38376b333038",
+    "9a9a38372931b89a",
+    "9830b01788b0b898",
+    "073760e0e1e2e260",
+    "3961e4cc8898888c",
+    "e6a6d4f1c3cff6f7",
+    "5576663e3e1c7c74",
+    "d2d6ece8e1d0f0e0",
+    "478c969ecc4e0eb6",
+    "5f1d383ab2b95a4d",
+    "e16323336363d4b0",
+    "978eccccec8d7263",
+    "c38f1a8cc98d72eb",
+    "f3c78e1ec9cdb662",
+    "c78f1a88c98d6269",
+    "d38f1a98d99da566",
+    "e30f9a98c98d666a",
+    "c3af9b98c98de662",
+    "c3af9b88c98de6e2",
+    "e3af8bc8c98de6ea",
+    "e38f9988c98d66ea",
+    "fcf8f2fe92b89168",
+    "e3f2f3c7cfeffefe",
+    "f8f2f4e1dbbfbfd8",
+    "fcd9afcfcfcfeffb",
+    "e6c7c7c7e7ebe725",
+    "e383a785c6e6e6e4",
+    "819bc3c7cfcbc989",
+    "1e2e3b2d3c7c6e36",
+    "3e3c7c7c7d6c1727",
+    "53435b03030bcbcb",
+    "1196961612032319",
+    "3e1e37b6b6b3b39e",
+    "c7c7e3d3939399a1",
+    "e5e4e5e6a292b333",
+    "2b0b8b4b4b8bcbc2",
+    "3436363626169696",
+    "3616169697178fce"
+   ],
+   "a": "lSFJnHpHmzl028aEQd68M8khNm72MqjZSzGJlS3NQqZVZk1ZqzbUNBbupRWqoQlKddWLNmais0mVVmSVrWljVRrnLKtKU1OECm0ukUWQpO5lVNtGajOxlF5NtopS5RV7/cxIKRyR5XzWb6eRtSwpRrUOJf9KbC3jWmuWsK14+nC2jUkdtiJOeU2jkN5WFcgmreWkm9uVvfBabKUzPWKWT0us5hbVejQ2W4+cxqxZUbxJjR4xMUuOTKa0eWmc1OeSWlRcorhtxmo8lWuaFHWpxqTVW2pKla2gWFOlSFu3cWpSaLZ1LZLTbWeb3KozWzBWZKIrma1WJu3nhFh6MjJLpcmgV18QcctWJa9W2bXQzPDWLYtNpTZL63BYVLIrzYVXaq/TkcyucGWLm8tltSot8WGe2LnO4UMnmlolKSHv31Ryao69USfslFX6Wlmx0qvFbS3mrVIaFt2ZZnfMyCFtwMK9E2c3ZqZH0djYuqa2Z8VJK6ZY9eM1Olm9rmyna5uStGUjlWVdlHaNu5pOSKuvIGI0XMBrGTQu42dNM5GM02Enskhps9+zFGpIarWcYtbqK7X4GpVkiGwsm8uQjsyzI2/lFjbYWrepySuXkiw+29EwXEmVuiJxm6yc"
   }
  ],
  "short": [

@@ -86,7 +86,8 @@
   "ig/tein.444k/17873044299675677",
   "ig/bersokrug/18472509427189481",
   "ig/tein.444k/18115002950221835",
-  "ig/tapoch_kaa/18392192422235686"
+  "ig/tapoch_kaa/18392192422235686",
+  "ig/funasta02/17898274143618267"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -175,7 +176,8 @@
   "9e5653ec0c07468d",
   "c4e6fffffefe9ee0",
   "e0860101130184c7",
-  "8f69f0f8f8f06848"
+  "8f69f0f8f8f06848",
+  "e0ca9b3139317176"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -742,9 +744,15 @@
    "media_id": "18160607527535415",
    "link": "https://www.instagram.com/reel/DhBKqXFJeaG/",
    "time": "2026-12-16 18:40"
+  },
+  {
+   "post": "ig/tapoch_kaa/18392192422235686",
+   "media_id": "18127316455996676",
+   "link": "https://www.instagram.com/reel/DhBRfVaI29k/",
+   "time": "2026-12-16 19:40"
   }
  ],
- "runs": 82,
+ "runs": 83,
  "token_checked": "2026-12-16",
  "frames": [
   {
@@ -4683,13 +4691,67 @@
     "f2828092bafaf8ec"
    ],
    "a": "NatyVqyoS7ppzVllthu2mjMlpEzT0lyzW2LRnTJ9bRLJ5wsrVlSno9hcTG1YKWfS07amrcFY0lY3sWFliDM2jVVKi9UpL9KyRtRkqWF0ks+K9+Uqkootxm4IUzNs2raktgWieGnp0jGT3GWmNgu25qlqUtSlLVm1ZnqZ1CwkJc5nZYpCrRCZ7UojV0SkXjO1Vkup2FInbVqZtiTNmyzzVkrJziI1+XM3CdXMKmPdsSO5ck4dWKq8RaWsad2SGvXVlivLanlY0ZNyza96JyOljZRya91OipxGcwvYYi3Vt9JvjWM13OqmTKSeWrPVJbZMk0Zo7GmTm6UtYlasGZPMnNOipk0Re9tUtWcplqbKSkXVObjUVSNqqgiZJ3HRJdImLcusmlEecjHORlbavbTM5RJZrV47LKQp0qJtslRfqTmb4+zQWyuyJzOfa7RmRRUx2IqSG0KWymotZZvZlBBk69qmKF2krlOps1ZtiTYF"
+  },
+  {
+   "post": "ig/funasta02/17898274143618267",
+   "h": [
+    "e1c1c1c8ccdc434b",
+    "7303e5ce8c1c2e6d",
+    "3e7e9a1c5c0c2e33",
+    "c1439998b6363c78",
+    "9637635b7361e75e",
+    "068c9c9b9a1c3854",
+    "031733696971e1f3",
+    "8903b9606430f0f1",
+    "971d95a038307038",
+    "0f0f98b434383818",
+    "9bb9b42470702747",
+    "f36747cf971f1eca",
+    "76f1c0c8c898c080",
+    "367270c0ccc860c0",
+    "8797b16968f0791b",
+    "3f6ec293b3c3c1cf",
+    "3771c0c8c8e0e1e1",
+    "4e5399b33375ecec",
+    "858c1a9a1c38d1d3",
+    "1c3c327276babcf0",
+    "6561d0d8d858e0c1",
+    "1733706969f1e1f6",
+    "8f193834383871fb",
+    "173731686870f0e1",
+    "1311417070607c78",
+    "9b193836367438f0",
+    "16326b7b63e3e756",
+    "d3636dce1e34be1c",
+    "ce4e1cb93b5a783a",
+    "2e66e2dbd1e1c1e7",
+    "2e2e62d3e3c3af5c",
+    "e76f4c1d8cbe1f6d",
+    "cd9cba3218787891",
+    "9b93716c38307087",
+    "1b1b396c68f0f033",
+    "5d19307474707099",
+    "933930643cf07093",
+    "3e7f3e1617c3d199",
+    "cf9f0f4745f0f4e4",
+    "fefe7778dcce0743",
+    "3e9e3f0f1b1be1d8",
+    "67b329241cb8f0f1",
+    "3f673b3bf3d188a8",
+    "83a3adccfafae0f0",
+    "43e1b1c4f8f9e1f1",
+    "b399c5608cb53b1e",
+    "4b5597bcf2fff8f0",
+    "6d064ad8f8fffcf0"
+   ],
+   "a": "aSozQUyOk3NkrelgpMNJOptkUi45nFRRc6SkzZtSSrGtCqdXmK7G2q0j2Zjb0q1jpFxTs6x2QooTZ26p1liLLq2WWuGfs5nOolpmJ0mFtpZTV2uyrW1i2EhZt6YsadbjSV2TcIC3ZsopZ9QQpJtTzFlVt9psLZ2oLFTW4yEx255NaaYknWh2NyjZVl62ZQnexbJ5fVMoVF2prulhFo+AVmTCTNmltlNhTeabXdmwZsGxXFrv7iOvH2WkrBTOjSFyU2Xs3FOXqtB2dCU9ybMliYpa12A8KcOeUnqMVKyiMy1T2uU9SV6qzpSgrZhTd0ZyEqM0rSlO07iRtzs11iqt0bteldlJvCcDJE2t8FOny1olq5TGUq1WVJazKc/zHNJkjiJswbGcymSkuFuLG0a2Om+hGG4nxdianjCv6WStWGEj2y49nGpYNaOti7Z04ZMcSc1wraZqVPWpILeaJWaz2Ew3vMJIJUyyt01bn7Vwp4JWfWmxnw6iFi2lXWVY+RPUSg0lErzhnMrDHkJyvOVrS9mWWTy2guJeZaGMPVLCpzxnX0I5vMQr6iWNU6OoXKw+Wwm2wVJka5+tOJMm7wqnzvI5rQZSykiVE2kqLMWDK2fW3DS3qaBFGoRP"
   }
  ],
  "ready": {
-  "cid": "17957116638085116",
-  "post": "ig/tapoch_kaa/18392192422235686",
-  "caption": "пов: первый день деменции в 2076г",
-  "at": 1797446588.6172876
+  "cid": "17957130279085116",
+  "post": "ig/funasta02/17898274143618267",
+  "caption": "POV: когда заставили извиниться на камеру",
+  "at": 1797450167.679735
  },
  "short": [
   "ig/lampkrug/18179101348457238",
