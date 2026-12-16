@@ -84,7 +84,8 @@
   "ig/reel_flux/17984071038136889",
   "ig/tapoch_kaa/18131175055680775",
   "ig/tein.444k/17873044299675677",
-  "ig/bersokrug/18472509427189481"
+  "ig/bersokrug/18472509427189481",
+  "ig/tein.444k/18115002950221835"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -171,7 +172,8 @@
   "2d1cbc90c0f8f878",
   "87d5d9edbcb09c8c",
   "9e5653ec0c07468d",
-  "c4e6fffffefe9ee0"
+  "c4e6fffffefe9ee0",
+  "e0860101130184c7"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -723,9 +725,15 @@
    "media_id": "18134131454307251",
    "link": "https://www.instagram.com/reel/DhA85IFsAId/",
    "time": "2026-12-16 16:40"
+  },
+  {
+   "post": "ig/bersokrug/18472509427189481",
+   "media_id": "18155669551550459",
+   "link": "https://www.instagram.com/reel/DhBDquBs_dU/",
+   "time": "2026-12-16 17:40"
   }
  ],
- "runs": 80,
+ "runs": 81,
  "token_checked": "2026-12-16",
  "frames": [
   {
@@ -4562,13 +4570,62 @@
     "1efdf3f2ef7fffff"
    ],
    "a": "mdx2N7Mr7doWq5JUZVKpaVSS2u17GynJTmK1MCObjwR52So13KGXVqicKa21KlJmh9tr0pwsktRkpWoqltQpK0mnKlJWpWnWO02dsuTRF21yIqy6s1hMI1uVVmUp3dpitUrSyop1TCvt2zIhknJalI23WgpqU2cvrJVVvEFFMjua4kWLyemlVlK6tq3JVEeLtfRNjVnyrKzrSGkzlNRmG9m1lUom51RVycpmqbUW4/Q6YaWtSso8NrVJE7HN3EJFpi7t1M3IVFeziZ2aqVVr1bRiUimN2GffsjlM4lIliVat1GqpZqrUWRImbb5EyqtVtNVWq21fO7nUOuXtNzfSKqyWO1lUJUtbpyRlVZrNNwrUmhIkRWmr1lQrkjLanCXO2a12a1VLerKtzNlUMnOlrcWuWXknjVKbkzXJY5LKrRz6ykn7pK1KTCmzlFxrqp5YUbqqRlSV20oiqdVUqkhZNaXSSootP9JsG6q1VUpuppq12snQWiqWleWyqRYhW7vtViqp1Q=="
+  },
+  {
+   "post": "ig/tein.444k/18115002950221835",
+   "h": [
+    "3105410111840211",
+    "1204000131080467",
+    "120624021131d08c",
+    "06064814423121e1",
+    "1a1e0a49c4923060",
+    "3666968989141610",
+    "993d4c4d2332595a",
+    "18d0cc4c05233358",
+    "f8ca4e4c05633158",
+    "58cc484d0162a299",
+    "aceaae26a5315158",
+    "5999dd8d0967229b",
+    "9939594b236512d0",
+    "7226469680899416",
+    "2767260b4d156143",
+    "63792ca6b7b385cd",
+    "9004218946c6e171",
+    "8900628483cbdbf2",
+    "8000d0e4e1631991",
+    "09191616064e4e9c",
+    "3200606082078460",
+    "8d9190a803a5b349",
+    "6d431139310e5a89",
+    "cc05132130312614",
+    "5318382829383133",
+    "3870d84079ceb860",
+    "3a1c0b86c141c864",
+    "d49e9c0d64e1a4b2",
+    "99b4191bc1c2e9a5",
+    "8bb9391b8fc2c1c5",
+    "89b4999945c2c1ad",
+    "8bb5991945c2c1a5",
+    "92b1b11bc1c2c9a5",
+    "9190191bc3c189a5",
+    "91b1191a8381cb07",
+    "a7336360641e8316",
+    "e2e6d392323206c3",
+    "367373b21347c392",
+    "f2a3323286839772",
+    "b233283216898553",
+    "187272360f838313",
+    "332928268f851272",
+    "a3213332858b1131"
+   ],
+   "a": "YdkSrwu5l3anrF5X1KErX2vJZbOUHJpm1BAS66U+6ZIVbwpleoDV2WmXKkJtsp+s6pZUTBVxlEpbluXtIq4LljRNTAqyaNSU6wm2nUnipp2FGnPRzGY31cwqo8leZthSoZxHOph2banSLmfVmCplxJhj5ZwtZdLqJ52QYmOdvWVjnbG22mojcdTN2TKRim5jGU+hjU1VnCIn3ZlSbkAcD5ht5YisZFKZW3MmL7PGVjqMpGvJuZkr40malk55JZZ2aauadniRS2Y0KcWexUcrVJTaazW0qtbY1NIqJUrGtZlKtolFVFG1fWXHmqhK3c1NtbNqNpVoqVJTrUo4TqOZxaVmpC0jmdZkLJrWmpm1bEeXyPI1lIhLk5JubfUIzFTd9cmTYrYiS8VtFUrteSOm3Iy3pTBaL7SaW8UUYq+3LSfalNHZVoUpy9RsNmPbmCwmyVI="
   }
  ],
  "ready": {
-  "cid": "17957091282085116",
-  "post": "ig/bersokrug/18472509427189481",
-  "caption": "Когда попытался припарковаться",
-  "at": 1797439337.575128
+  "cid": "17957105376085116",
+  "post": "ig/tein.444k/18115002950221835",
+  "caption": "Когда попытался подкатить",
+  "at": 1797443007.4756455
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -4709,6 +4766,11 @@
   "ig/reel_flux/18145808239617942",
   "ig/tapoch_kaa/17963911362279812",
   "ig/tapoch_kaa/18113773403263743",
-  "ig/tein.444k/18147636985611306"
+  "ig/tein.444k/18147636985611306",
+  "ig/bersokrug/18059329763588800",
+  "ig/reel_flux/18195717910404573",
+  "ig/tapoch_kaa/17991976076881417",
+  "ig/tapoch_kaa/18139874176672587",
+  "ig/tapoch_kaa/17887665996527214"
  ]
 }

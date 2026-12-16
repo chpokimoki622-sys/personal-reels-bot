@@ -140,7 +140,8 @@
   "ig/playr.ok/18085336934729259",
   "ig/funasta02/18074211308794600",
   "ig/vikushii66/18144907924724383",
-  "ig/reelvaultru/18099771131158568"
+  "ig/reelvaultru/18099771131158568",
+  "ig/kloperisos/18145195357537972"
  ],
  "hashes": [
   "181c181818183c30",
@@ -283,7 +284,8 @@
   "f82771793637b6f6",
   "f0cc8c850d81a1e6",
   "66dc9cc86568e890",
-  "3761713215444323"
+  "3761713215444323",
+  "68363d2567638747"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1208,15 +1210,21 @@
    "media_id": "18084777239739630",
    "link": "https://www.instagram.com/reel/DhA9IpTM7pW/",
    "time": "2026-12-16 16:41"
+  },
+  {
+   "post": "ig/reelvaultru/18099771131158568",
+   "media_id": "18655045687042093",
+   "link": "https://www.instagram.com/reel/DhBD65EtMWX/",
+   "time": "2026-12-16 17:41"
   }
  ],
- "runs": 163,
+ "runs": 164,
  "token_checked": "2026-12-16",
  "ready": {
-  "cid": "18005316467840354",
-  "post": "ig/reelvaultru/18099771131158568",
-  "caption": "POV: встретил полицейского кинолога",
-  "at": 1797439472.1983805
+  "cid": "18005330252840354",
+  "post": "ig/kloperisos/18145195357537972",
+  "caption": "Когда жена приготовила уху",
+  "at": 1797443159.874805
  },
  "frames": [
   {
@@ -6665,6 +6673,41 @@
     "f4cccca2e0bcc0f1"
    ],
    "a": "05SW1ulh1ZpqM9LrRSKW2TY2zUipVLemthUyJindccrWJlacW1PJ6c1KK7wpT9ZJlqpJVRtOpLJSDVOmsnZktqvx7S0k1o1X1RtZymSaOufUGesKVjTbkjE01R4mxSa+kh2b0Sx0WClMi6fEWMOsPGadU2KtnKg6UlETRygrVeWzymZUpbBKR0e7Mi1N31jls+Ztb6XZtDLgZEbP2BqxNo3Lzm1vbiip"
+  },
+  {
+   "post": "ig/kloperisos/18145195357537972",
+   "h": [
+    "f478f0e0a1a1849e",
+    "b25e6747c3e2e103",
+    "b27e47c783e2e107",
+    "9058c4c7d3b3f031",
+    "b111c08183e3e861",
+    "2707c7870d038161",
+    "a50e4606c3c38543",
+    "b1f60e0f07078d53",
+    "2327241623879c53",
+    "27658ca6924e9db3",
+    "23a48c8c26869cb1",
+    "0fe1a909c98a060f",
+    "0941033c3a84c607",
+    "056b8fbcfc2ac686",
+    "850e433d3c98c687",
+    "032383874e2aa6a3",
+    "0e699091092a2323",
+    "20a19108c81b038f",
+    "2089988e288b8f07",
+    "259c9ea448309f0f",
+    "61b44c42e2e70f1d",
+    "6132c6c7c1561c91",
+    "64a485c3f2fc3831",
+    "43cb36dcf67c3979",
+    "4347347a4e4c5859",
+    "63c3bc34747e3c3d",
+    "256363b4743c3c0f",
+    "6143f47474383767",
+    "7868f4707038b1a7"
+   ],
+   "a": "XXniTAVXarDlI1PPlJ/KfKoximcnz5OtJorNc8o3tX+tnkj5N7hSQrWEJmrZpmNFwhmeyk9CRpexZdy6dW+NxlWTOoOItTm5WhaE4KXV0i5hrKlirZH2zlguxcKuhUjFp1/UOhtGZCGkvFuvUXusU8PkSimzhmYdRgq5xVlxtXqWmpnOaykTrty1TBlsWrZm8w1Vhy1aSLTVhi6LsjiMi09+qrf0Ut9J7YE6yK13sDSH4m1ZHZXeCmf0SV4ntZlK3qBi/7aiSV9s1wfoGrP2KHtVLZbTvG1JybI2Qw7FrJ3XIQ=="
   }
  ],
  "short": [

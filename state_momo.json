@@ -214,7 +214,8 @@
   "ig/playr.ok/18110960119986365",
   "ig/bersokrug/17919338850490321",
   "ig/kloperisos/17947721406390226",
-  "ig/krugooc/17965767300261161"
+  "ig/krugooc/17965767300261161",
+  "ig/wedmydblya/17928772434448201"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -432,7 +433,8 @@
   "f1f070f0636171b2",
   "f8d899397cf9f66c",
   "51d0a125363a131f",
-  "e4a4a626f626b2fc"
+  "e4a4a626f626b2fc",
+  "6fcdbe743091490f"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -578,7 +580,8 @@
   "ig/tein.444k/18137807818689852",
   "ig/tein.444k/18121690823466347",
   "ig/tein.444k/17916985170588540",
-  "ig/tein.444k/18196132864410071"
+  "ig/tein.444k/18196132864410071",
+  "ig/wedmydblya/18140653240737793"
  ],
  "posted": [
   {
@@ -1779,15 +1782,21 @@
    "media_id": "17869100820696689",
    "link": "https://www.instagram.com/reel/DhA8_3kMQq0/",
    "time": "2026-12-16 16:40"
+  },
+  {
+   "post": "ig/krugooc/17965767300261161",
+   "media_id": "17896764891620175",
+   "link": "https://www.instagram.com/reel/DhBDw1WOYm8/",
+   "time": "2026-12-16 17:41"
   }
  ],
  "token_checked": "2026-12-16",
- "runs": 190,
+ "runs": 191,
  "ready": {
-  "cid": "17958911412055818",
-  "post": "ig/krugooc/17965767300261161",
-  "caption": "POV: фокусник случайно увлекся",
-  "at": 1797439390.021217
+  "cid": "17958924687055818",
+  "post": "ig/wedmydblya/17928772434448201",
+  "caption": "Когда угадал все вкусы в коктейле",
+  "at": 1797443059.1704452
  },
  "frames": [
   {
@@ -8415,6 +8424,42 @@
     "43436363e3736261"
    ],
    "a": "TZlOsrisVmpOsicVKyW13lim7MpyVVORpmwKS/ewGkuFNFWtsra8Otk0jksZ5eZEl5NZq8tSZ+qQFqSUSDnJ6/bGs4lVNcZJsbJZdGbsr7Q3ixkPpFYWMbtUVqtNCTRlaBuzpZOG3M1CfatmZwXeuoxU86paSmrLh5UaFYekOdkhKanUxiyzNRiDLWs2Z5LUbSpqBZWbpKveUmpJMpeNtItIkpJqpV2sMlFafV1SrKZjubdCTxlMoppq"
+  },
+  {
+   "post": "ig/wedmydblya/17928772434448201",
+   "h": [
+    "58285c1a24e08187",
+    "197172f030320ec5",
+    "9e3e27e7e462849c",
+    "973e368d8b8a04d8",
+    "1e44c4c4cd0b5a58",
+    "6666e2e429293c1c",
+    "4664e6e4682a3c18",
+    "3c3c699a929810b1",
+    "3e36e46266442c2c",
+    "72626264051e0c38",
+    "72726407869c9c98",
+    "f2f1e506849c9c98",
+    "e3e3e6660c0c1818",
+    "e2e7e6cc0c183838",
+    "c5cbc29c1c183870",
+    "8983969c3838f070",
+    "c5cbce8c9c183870",
+    "c0c6d69c1c393870",
+    "8b969c1838317060",
+    "86848c1838307460",
+    "86841c18313074e0",
+    "362c08583486e4f0",
+    "81616c5860e2c6c4",
+    "09181808849a9394",
+    "8303092d65614141",
+    "00e2210311949c18",
+    "06274f4fcbb626a4",
+    "e5cb4bc6c4e0f0e0",
+    "e3f3e3e3f3f3d3d3",
+    "cd1c9f1dbc9e8ce4"
+   ],
+   "a": "IprVZE60acrUZyQ6lgzgw5ISteFJrEwVtEpSRcvdtiqlspPybP1IDbYxSEttJbO2ZEwzJdVaWg1r8zFZmE5vsZeuSLWm6LdyTQHCuzRVOtOrJmDYTQq9ZipOWTWVMWql87KVXKTeaeGz9UkKOaXGrdK87ZqtSVJlmIFakqWpFdbKLC15q5NeuzOlVkIqF9VKiodXqutYJKUz2ZqsxVRvI1myteJqZciSGto1KIpejy00NNFKVZK7Tai0WulsUlMrJKGVHmmUstGFvbpsTjeZbCmltopOUYlUTgm6orSx2U41OFbVqZIrbUmmlHM="
   }
  ],
  "short": [
