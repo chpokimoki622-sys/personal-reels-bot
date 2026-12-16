@@ -238,7 +238,9 @@ def make(cfg, state, want, cache_state=None):
     cands = sources.candidates(cfg, cache_state or state)
     other_used, other_hashes, other_frames = taken_elsewhere(state)
     short = state.data.setdefault("short", [])  # shorter than THIS channel's min_seconds: still fine for the others
-    done = set(state.data["used"]) | set(state.data["rejected"]) | set(short) | other_used
+    # the «too short» list only matters while this channel is long-only (2koda); otherwise those memes are fine again
+    done = set(state.data["used"]) | set(state.data["rejected"]) | (set(short) if cfg.min_seconds > 12 else set()) \
+        | other_used
     if cfg.min_seconds > 12:  # another long-only channel already found these too short — no need to download them again
         done |= other_short(state)
     made, tries, loads = [], 0, 0
