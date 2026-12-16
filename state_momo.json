@@ -209,7 +209,8 @@
   "ig/bersokrug/18106345442454366",
   "ig/kazinak2026/18338891470279082",
   "ig/bersokrug/18138208558765737",
-  "ig/kloperisos/18124269277967687"
+  "ig/kloperisos/18124269277967687",
+  "ig/vikushii66/18119744030037969"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -422,7 +423,8 @@
   "f0c48669cc868858",
   "48989a3b1906e602",
   "f0d2f37171f1f2f0",
-  "29232a8b0b070107"
+  "29232a8b0b070107",
+  "e731202c6c349193"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1735,15 +1737,21 @@
    "media_id": "18121682939175304",
    "link": "https://www.instagram.com/reel/Dg__aHnIoFf/",
    "time": "2026-12-16 07:40"
+  },
+  {
+   "post": "ig/kloperisos/18124269277967687",
+   "media_id": "17899597725620554",
+   "link": "https://www.instagram.com/reel/DhAF_L3ST-J/",
+   "time": "2026-12-16 09:41"
   }
  ],
  "token_checked": "2026-12-16",
- "runs": 185,
+ "runs": 186,
  "ready": {
-  "cid": "17958800091055818",
-  "post": "ig/kloperisos/18124269277967687",
-  "caption": "POV: объясняешь маме как устроен мир",
-  "at": 1797407002.0072215
+  "cid": "17958822084055818",
+  "post": "ig/vikushii66/18119744030037969",
+  "caption": "POV: решил запустить салют во дворе",
+  "at": 1797414235.6585455
  },
  "frames": [
   {
@@ -8180,6 +8188,35 @@
     "ec68f878df97878b"
    ],
    "a": "Ruq0tFmbeUrmNJyZR9FJrhDLpRTSJFOrcVtGqlzssVVIVaSalg0tA9fSsjRjpVby2qoutzFV1CpGkjNFnG22gt2IikW0XE6DYRVP4kPStb2xbVgn5uKclCETs0pYta5iIbRGGZzUWqIxCW/L+VxauiaGzB2Z1DF6J3VO6pgisdVZ9U61pEKtCpKZ"
+  },
+  {
+   "post": "ig/vikushii66/18119744030037969",
+   "h": [
+    "62480fccca4a74c4",
+    "c2e8ee4ccaf27434",
+    "61606444ec6d36e4",
+    "84008b8a86968690",
+    "8900101103231300",
+    "270140410d6e2360",
+    "2c6c4645c38bcf47",
+    "d88f87a79b5b474b",
+    "d9998f2d0d7a6c6c",
+    "30d99a0f27231180",
+    "a1911e2767633134",
+    "63661ccc4ee67230",
+    "87c6789d9ccce420",
+    "a08fc579bb98c9e5",
+    "608f8ff332b39ae9",
+    "401fbaf3b3b39aa2",
+    "621ebaf6f5f292e2",
+    "c43c74ecef6434a3",
+    "e464e4e0e0c189c0",
+    "001809e3f3e3e0e0",
+    "b8f8d8d8d0a063e3",
+    "87c38183cdc464d9",
+    "8086ca43646e796c"
+   ],
+   "a": "aQqZsv2qc11mMdxQkcZW6mopGW5FmYQx1dRrK4irJdUzWVG9LaVZapK6t4Gp1GUpTjbUspIJlamtVD6108i1TEqqSqVjk1yWlBOhbWqNZmqNNaVFasrSMxFFTT3qkbVESiopJTu6JpfUWjXbwyxLqzXV08g2qkq1zmpwzjE1am25pZRKntKplBY3RmveEqlsl9QFrWmzF5FjdiOy22lUnV7xuMQjSomqxjvEnFvRpJRbaVtL"
   }
  ],
  "short": [

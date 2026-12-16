@@ -135,7 +135,8 @@
   "ig/kazinak2026/18112257254616777",
   "ig/kazinak2026/18009791654779725",
   "ig/kloperisos/17926077375460100",
-  "ig/reelvaultru/17868540027696768"
+  "ig/reelvaultru/17868540027696768",
+  "ig/krugooc/17926102917461165"
  ],
  "hashes": [
   "181c181818183c30",
@@ -273,7 +274,8 @@
   "d8989892a3b84c24",
   "1a1a4e6b9bd7850c",
   "034745cccd98991b",
-  "233151c1d0b0c0c2"
+  "233151c1d0b0c0c2",
+  "86c34140262303e9"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1168,15 +1170,21 @@
    "media_id": "18106756610425791",
    "link": "https://www.instagram.com/reel/Dg__mwmIxP5/",
    "time": "2026-12-16 07:41"
+  },
+  {
+   "post": "ig/reelvaultru/17868540027696768",
+   "media_id": "18077980034492832",
+   "link": "https://www.instagram.com/reel/DhAGNc4y4Ie/",
+   "time": "2026-12-16 09:41"
   }
  ],
- "runs": 158,
+ "runs": 159,
  "token_checked": "2026-12-16",
  "ready": {
-  "cid": "18005171021840354",
-  "post": "ig/reelvaultru/17868540027696768",
-  "caption": "POV: друг угрожает после школы",
-  "at": 1797407118.9001029
+  "cid": "18005197688840354",
+  "post": "ig/krugooc/17926102917461165",
+  "caption": "Когда нашёл зажигалку",
+  "at": 1797414362.2153628
  },
  "frames": [
   {
@@ -6473,6 +6481,35 @@
     "8962b290c9f0f1e3"
    ],
    "a": "eBOOq+RVOIrX5K11xl15qnyz19ZKGYylSSswq49VRPTjVHuLjG3n1nYyGEmp9ceWeGsO1cK6obfSoGcdIcVNddLa7ZSR6tgazII3m7YhubVJq7MU1NZWxympXCnSkg2p41WwLs9tNfeMqfdWsOKMLesW1MpmLbm0SBwWUput220ms5VUKU9qu6u2lFwqxEk/a3y2oRXPxVLKkYwtpoq7MxXpSE3zRrvYSLtNJqZXs4kTd6iuTG1XJDSXqmhaccrFqr9VVmrulZpFlbUgZK0ddJtLMpPEonpnIG2U5tsgK5OVVOoppb5lU0qVpqpbNFZbrChVjauSJUeArBNbNpu6NIlGbq1OarGX3LRuazqllFFsaresS1Ldp6dlTpqxtugtmFI="
+  },
+  {
+   "post": "ig/krugooc/17926102917461165",
+   "h": [
+    "36dcf170bcb5654c",
+    "0980815846430101",
+    "9180c1c047611000",
+    "4261602221300060",
+    "e2e2c6d2d6c6e3c0",
+    "f8e6cc8cc8c8d690",
+    "e118303022225242",
+    "80c080906048c048",
+    "010100a202cad0d8",
+    "6343400010149487",
+    "2121808088c0c2c2",
+    "4343001210848584",
+    "86872020200c0c0c",
+    "87272024200c0c08",
+    "87870024200c0c08",
+    "8607202420080a09",
+    "8ca624216028080b",
+    "10030c4c1c1c5c7c",
+    "10820c6c1c1c5c6c",
+    "80418c0c1c9c5c6c",
+    "90828c4c1c9c5c7c",
+    "a0038c4c1c9c5c7c",
+    "60030c5c1c9c5c7c"
+   ],
+   "a": "GcmSlluppVUpOaXU1rba1iypbmqbSnFeaKuMPfJEeTnEyrWlTnO5VlSrjBnODrGVSEhCQXaiGFve2XqrY1QaK4XU85RipJSsS1IVWlItgjmrs3XGTK2z39OMu1ObWHKnrdmpkVZuqdDdKlqJXOeiGaRGWpGJqSk+QV4DuZaMK2PW1tIyTKnFSrqkHlpJNaml1lq+kmOrsE6dVm2xrcdSpQQfYJqZdWMq1FcyTaySe+dGbaRky5Isb1Vd"
   }
  ],
  "short": [

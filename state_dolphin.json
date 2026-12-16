@@ -191,7 +191,8 @@
   "ig/funasta02/17915466606305939",
   "ig/kazinak2026/18091954016240747",
   "ig/reelvaultru/18123601946048263",
-  "ig/kloperisos/17914495209605501"
+  "ig/kloperisos/17914495209605501",
+  "ig/krugooc/18172443430481297"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -385,7 +386,8 @@
   "f8dc982b0f3c3858",
   "60b2d3f3731a061e",
   "598c12cb838ee345",
-  "3c34b8383e7a6b2b"
+  "3c34b8383e7a6b2b",
+  "c7c98925e3f7398d"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1602,19 +1604,25 @@
    "media_id": "18053519927829135",
    "link": "https://www.instagram.com/reel/Dg__hA4I6k1/",
    "time": "2026-12-16 07:40"
+  },
+  {
+   "post": "ig/kloperisos/17914495209605501",
+   "media_id": "17971926672229623",
+   "link": "https://www.instagram.com/reel/DhAGGxuT6-h/",
+   "time": "2026-12-16 09:41"
   }
  ],
- "runs": 184,
+ "runs": 185,
  "token_checked": "2026-12-16",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117925456946617",
-  "post": "ig/kloperisos/17914495209605501",
-  "caption": "Когда не веришь",
-  "at": 1797407063.7796395
+  "cid": "18117948955946617",
+  "post": "ig/krugooc/18172443430481297",
+  "caption": "Когда интерьер превзошел все ожидания",
+  "at": 1797414312.9293017
  },
  "frames": [
   {
@@ -7987,6 +7995,49 @@
     "7a78fc3c3dbf9cdd"
    ],
    "a": "6bViTZ6SrWVJsnkrlJRya0mKxjqytamFvfayrlkmJcnk1lIqa2qFVWsq8/UqmbSVT5QRR7hYTO9nxZBpTpIZ+1uQ5bWyaiXTuDlVYkKUzEs72dZyaY0pr2pFmauRdkZSxKqqzVNttOOdklpTbA3TcubmmrZtKZySYnKNrCVVIrLabFeOqVlUUq2lUbvEzYpxU8lW1fQabSRq27OlVZO4KGYXi9SNFy+Jp1QQy2cqz2VTCo01eorNUjrN3hB1bo1RYbaT2HpbxUiuk3dsjFs6bcZIM7epJk9KMnWBmRwmuqdWSjgjRdXaku1KNGxdUw=="
+  },
+  {
+   "post": "ig/krugooc/18172443430481297",
+   "h": [
+    "52dcf1713cb5656c",
+    "484272c34725b534",
+    "484e52d64321b734",
+    "c88953d4c3432334",
+    "99a9b3d1d373677d",
+    "19898b9899eb6a74",
+    "16163433bb928eee",
+    "36a6662e3cbb73f7",
+    "3c3b7467effdb21e",
+    "642473f9b9e14a5e",
+    "303da54353c3caa0",
+    "909696968666d099",
+    "999f94949c6eda8a",
+    "988b9adcdf2be3d3",
+    "c88b1adada2aeee6",
+    "cc4d5b4b4b23e7e6",
+    "9c9c1a1ab87ccc9c",
+    "9cda0b0a3866c65c",
+    "cccccc69ea2e7999",
+    "d89bdb7af9b93b1a",
+    "c4d093d6e232337b",
+    "ccc4e66a0a8ac60a",
+    "ccc48cf8d81c3978",
+    "4cc4dcccece13139",
+    "ccc49cccc4612379",
+    "cccccccc66e6f139",
+    "e4c4cc4e36f3f138",
+    "e4a4a43ca2a9d9b8",
+    "d090d41cb0c9d6de",
+    "e4a4ac28a9c8d6de",
+    "d2b2940ea7ced878",
+    "72f2d14dade55c3c",
+    "72f2d05f2eefbab9",
+    "e6a6a38e4ecfbdbb",
+    "9293130b4b5e6670",
+    "3232531191979132",
+    "3a3a490b975dc5c4"
+   ],
+   "a": "ekhVrTRGaznOwjktt5Yite/gnEo1leJwWpmsmqd1Ws7UHu1kW+FJuWNVxupOFZGKsYUMdbrK1i4pEekOVtimhsmpchwEJ6ZSy/ElJ9AYJc+KOrWVQ/Fjw1Y6a9W9rCdVknqYMFiVbO3GwyuzJS6VVsvxWk2tstdIqjXRylyty6YtVYqsVJGlKkpxE3KcZTmr6a3iVpadlER7q6XYamYpJZRZq5oTR1Y41qnU0NI6LKfSRqtsNLfWEpp6JSWK0SPMyjsdo6kV1tijx+JolTdrxMa4Ui+ljcpyV2nFhiYsWtuTo4XGejCrxSlfXqXVprhZ7uqlylW1Kg9NpalQRLk2b9aO5UQxu7piXXU5jdpsNdPtMMQuqtypbmYhVecqP1ZQOZtSbKnO"
   }
  ],
  "short": [
