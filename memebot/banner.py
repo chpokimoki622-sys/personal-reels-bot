@@ -110,7 +110,7 @@ def _prepare_alpha(ad, src):
     ready = WORK / "banner" / f"{src.stem}_a{int(scale * 100)}_s{int(speed * 100)}_ready.mov"
     info_p = ready.with_suffix(".json")
     if ready.exists() and info_p.exists():
-        return ready, json.loads(info_p.read_text())
+        return ready, _place(ad, json.loads(info_p.read_text()))
     ready.parent.mkdir(parents=True, exist_ok=True)
     W, H = _probe_wh(src)
     out_w, out_h = int(W * scale) // 2 * 2, int(H * scale) // 2 * 2
@@ -122,7 +122,18 @@ def _prepare_alpha(ad, src):
             "screen_cy": int(ad.get("screen_cy") or 390), "src": src.name, "loop_s": round(_probe_dur(src) / speed, 2)}
     info_p.write_text(json.dumps(info))
     log.info("Баннер %s готов: %dx%d, ×%.2f (полный цикл %.1f с)", src.name, out_w, out_h, speed, info["loop_s"])
-    return ready, info
+    return ready, _place(ad, info)
+
+
+def _place(ad, info):
+    """Where the banner stands on the screen comes from the config each time (not from the cache):
+    «screen_x» — its left edge (a corner, BinoDex), otherwise it is centred; «screen_cy» — its middle."""
+    if ad.get("screen_x") is not None:
+        info["x"] = int(ad["screen_x"])
+    else:
+        info["x"] = (OUT_W - info["w"]) // 2
+    info["screen_cy"] = int(ad.get("screen_cy") or 390)
+    return info
 
 
 def prepare(cfg):
