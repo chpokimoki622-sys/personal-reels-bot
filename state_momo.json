@@ -213,7 +213,8 @@
   "ig/vikushii66/18119744030037969",
   "ig/playr.ok/18110960119986365",
   "ig/bersokrug/17919338850490321",
-  "ig/kloperisos/17947721406390226"
+  "ig/kloperisos/17947721406390226",
+  "ig/krugooc/17965767300261161"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -430,7 +431,8 @@
   "e731202c6c349193",
   "f1f070f0636171b2",
   "f8d899397cf9f66c",
-  "51d0a125363a131f"
+  "51d0a125363a131f",
+  "e4a4a626f626b2fc"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -572,7 +574,11 @@
   "ig/smeshnyavki.01/18435391618194170",
   "ig/smeshnyavki.01/17916146241519090",
   "ig/kazinak2026/18116880056328370",
-  "ig/spider_mem_fun/18083052941743428"
+  "ig/spider_mem_fun/18083052941743428",
+  "ig/tein.444k/18137807818689852",
+  "ig/tein.444k/18121690823466347",
+  "ig/tein.444k/17916985170588540",
+  "ig/tein.444k/18196132864410071"
  ],
  "posted": [
   {
@@ -1767,15 +1773,21 @@
    "media_id": "17988114350899049",
    "link": "https://www.instagram.com/reel/DhAvRM9B1cy/",
    "time": "2026-12-16 15:41"
+  },
+  {
+   "post": "ig/kloperisos/17947721406390226",
+   "media_id": "17869100820696689",
+   "link": "https://www.instagram.com/reel/DhA8_3kMQq0/",
+   "time": "2026-12-16 16:40"
   }
  ],
  "token_checked": "2026-12-16",
- "runs": 189,
+ "runs": 190,
  "ready": {
-  "cid": "17958899151055818",
-  "post": "ig/kloperisos/17947721406390226",
-  "caption": "POV: уговорил друга пойти на пляж",
-  "at": 1797435843.4910228
+  "cid": "17958911412055818",
+  "post": "ig/krugooc/17965767300261161",
+  "caption": "POV: фокусник случайно увлекся",
+  "at": 1797439390.021217
  },
  "frames": [
   {
@@ -8373,6 +8385,36 @@
     "7878fc7c8da1989a"
    ],
    "a": "xkLaqjNVQ7eULrq4uVGLPUvOZrm2oqNUmGJNFTaVa86j9VQ1sQpvg3Yyo0m5jnGl3MJn1bEh3gptpZzWQ3KsmDWFO+Vc1qElEN55GM9tegul1lSVodgaI0hZVWSnmVOP7aU2cPGZqQxxwo65J0NVJ6zoMN2TDk6dsQpHIzPf3mDK4yVdUqQpHsQgMZPLm05OMW5msXVNyOyTWy22VRzIXqFhHlIrtdHSbg1Z5St1p6nJxty6pLETZcna9ekn7coW+Bik3VN3hcqldlOpXk4roatRHc/yoNTYKz96xsKgDR+YZvGQVN0mJ0h7sRhSbYXzqsZdHrUMqrJS5a2dssxkVhydpypao2o2lWq94J6D+hERIPHOPjkJ9vJKSZ2lLHfpWpWsy4E5cy3OhiI1mfG1Zo3dwzpSZi1hZ8yMMDhpwZI="
+  },
+  {
+   "post": "ig/krugooc/17965767300261161",
+   "h": [
+    "76d4f1733a716564",
+    "4243636362626261",
+    "664363e363626261",
+    "63636373f3736361",
+    "23617173b3b33330",
+    "21213171b1b13130",
+    "23213171b3b33130",
+    "4484c6c7c7c6c6c7",
+    "0c84c6c6e4e4c5c5",
+    "80c9c9c5e1e1c1c5",
+    "c1c3d3d3c1c1c1cf",
+    "0512109060626263",
+    "315030b272727272",
+    "306060e062626260",
+    "306062e262626260",
+    "327272f272626370",
+    "d262223232626360",
+    "607262e262626368",
+    "6020e06062626268",
+    "2060e0606062606b",
+    "e565e5e4e1c1e879",
+    "65e5e4c4c0e83f20",
+    "43636163f3736361",
+    "43436363e3736261"
+   ],
+   "a": "TZlOsrisVmpOsicVKyW13lim7MpyVVORpmwKS/ewGkuFNFWtsra8Otk0jksZ5eZEl5NZq8tSZ+qQFqSUSDnJ6/bGs4lVNcZJsbJZdGbsr7Q3ixkPpFYWMbtUVqtNCTRlaBuzpZOG3M1CfatmZwXeuoxU86paSmrLh5UaFYekOdkhKanUxiyzNRiDLWs2Z5LUbSpqBZWbpKveUmpJMpeNtItIkpJqpV2sMlFafV1SrKZjubdCTxlMoppq"
   }
  ],
  "short": [

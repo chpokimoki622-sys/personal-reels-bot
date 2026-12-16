@@ -139,7 +139,8 @@
   "ig/krugooc/17926102917461165",
   "ig/playr.ok/18085336934729259",
   "ig/funasta02/18074211308794600",
-  "ig/vikushii66/18144907924724383"
+  "ig/vikushii66/18144907924724383",
+  "ig/reelvaultru/18099771131158568"
  ],
  "hashes": [
   "181c181818183c30",
@@ -281,7 +282,8 @@
   "86c34140262303e9",
   "f82771793637b6f6",
   "f0cc8c850d81a1e6",
-  "66dc9cc86568e890"
+  "66dc9cc86568e890",
+  "3761713215444323"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1200,15 +1202,21 @@
    "media_id": "18105062132423126",
    "link": "https://www.instagram.com/reel/DhAvb2yx6fB/",
    "time": "2026-12-16 15:41"
+  },
+  {
+   "post": "ig/vikushii66/18144907924724383",
+   "media_id": "18084777239739630",
+   "link": "https://www.instagram.com/reel/DhA9IpTM7pW/",
+   "time": "2026-12-16 16:41"
   }
  ],
- "runs": 162,
+ "runs": 163,
  "token_checked": "2026-12-16",
  "ready": {
-  "cid": "18005299778840354",
-  "post": "ig/vikushii66/18144907924724383",
-  "caption": "POV: ты на празднике",
-  "at": 1797435913.9675546
+  "cid": "18005316467840354",
+  "post": "ig/reelvaultru/18099771131158568",
+  "caption": "POV: встретил полицейского кинолога",
+  "at": 1797439472.1983805
  },
  "frames": [
   {
@@ -6629,6 +6637,34 @@
     "e1d2818182e360be"
    ],
    "a": "M/nY3mYiVtKYqitdvVUXM8xK6nS5lyu9cWuUVtqqOZsjZZ3VxgrnqDN1yepmW5a0i16kuSwZN+7LxnTUc2udkXJWYawyU21l2Jqcq7JqW5VKcaUkznq0FtvkJZkoDQ=="
+  },
+  {
+   "post": "ig/reelvaultru/18099771131158568",
+   "h": [
+    "e8d87133138bc3c2",
+    "e8d87173338a8bc3",
+    "e0d87132730bc3c3",
+    "e0d87173330b8b83",
+    "e0d8f173734a8b83",
+    "e0d87073330b8bc3",
+    "e8d87173370a8b83",
+    "e8d07372370b8b83",
+    "e0d0e165a60e8283",
+    "e8d0f167a70a8a83",
+    "d0f165e70a8a83c2",
+    "f0a0e7e726160686",
+    "b0f26567028e8282",
+    "b0e1e5e62e161606",
+    "f0a0e5e72e161686",
+    "b0e065661e068282",
+    "a0e5e72b1e020382",
+    "1ea0b05cccc46151",
+    "c0e098d8ccc1d1e1",
+    "f08ccdb6e2a8c0f1",
+    "f4cccca2e0bcc0f1",
+    "f4cccca2e0bcc0f1"
+   ],
+   "a": "05SW1ulh1ZpqM9LrRSKW2TY2zUipVLemthUyJindccrWJlacW1PJ6c1KK7wpT9ZJlqpJVRtOpLJSDVOmsnZktqvx7S0k1o1X1RtZymSaOufUGesKVjTbkjE01R4mxSa+kh2b0Sx0WClMi6fEWMOsPGadU2KtnKg6UlETRygrVeWzymZUpbBKR0e7Mi1N31jls+Ztb6XZtDLgZEbP2BqxNo3Lzm1vbiip"
   }
  ],
  "short": [

@@ -195,7 +195,8 @@
   "ig/krugooc/18172443430481297",
   "ig/playr.ok/18124201801987484",
   "ig/bersokrug/18135447280698570",
-  "ig/kloperisos/18398359015226732"
+  "ig/kloperisos/18398359015226732",
+  "ig/krugooc/18135189754899670"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -393,7 +394,8 @@
   "c7c98925e3f7398d",
   "ccd26265d9f0c8e8",
   "e0c2a3225bda9c78",
-  "465e5b5bcbc34353"
+  "465e5b5bcbc34353",
+  "dc363f0e8c8d8cec"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1634,19 +1636,25 @@
    "media_id": "18023730836967902",
    "link": "https://www.instagram.com/reel/DhAvWiXRmC0/",
    "time": "2026-12-16 15:41"
+  },
+  {
+   "post": "ig/kloperisos/18398359015226732",
+   "media_id": "17931569664442163",
+   "link": "https://www.instagram.com/reel/DhA9EoYgTYe/",
+   "time": "2026-12-16 16:41"
   }
  ],
- "runs": 188,
+ "runs": 189,
  "token_checked": "2026-12-16",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118028602946617",
-  "post": "ig/kloperisos/18398359015226732",
-  "caption": "Когда купил инструменты",
-  "at": 1797435882.0373497
+  "cid": "18118045111946617",
+  "post": "ig/krugooc/18135189754899670",
+  "caption": "POV: японские машины неубиваемы",
+  "at": 1797439431.551213
  },
  "frames": [
   {
@@ -8156,6 +8164,35 @@
     "d8d8f4f0a6a3e78c"
    ],
    "a": "xN1zXE6rmpCnZjlJRMe8IKZr0pFT/Usy5qotWaiUU+et2tKWrbKluRRLOUwyg+0ey0Jz8oxNLWXKObIdHc1sS5uUNSuiMsprbMuKo7EUtDZVbmlZlqJq1F3WdKHKcktLlNapOAZlVbdpa1mripY23GVQS7e0bNdaWpXJa1a2+taVMvdILaVKI6nGFrnxOk83Io1FSkxHV4an6Ep4KUa2iVYtORnLVOWixso="
+  },
+  {
+   "post": "ig/krugooc/18135189754899670",
+   "h": [
+    "7adcf1733cb5644c",
+    "7b7b6f472f0a0606",
+    "edfdb79f961c0c1c",
+    "db47cfadc7e3678f",
+    "be78c3bb2b6f67a7",
+    "cdd0998793c7dc98",
+    "c1d9a39387dc9898",
+    "8296cfd999056070",
+    "8d999800e0707e73",
+    "46a0c0f0dfefcf0f",
+    "80e0fe979f3b3f87",
+    "80e0ec7f7f773f07",
+    "00c0e1acbf3f3f07",
+    "07c3e07dc4dedf87",
+    "763232bcc2d9d170",
+    "058bc2e4f2b735fa",
+    "39393c26266b4d75",
+    "382e26272d3d373e",
+    "4ecbc99b969383da",
+    "0f09498b9b898b4e",
+    "4f49498b9b1b8b4f",
+    "fbdbaf9f94140c0c",
+    "7b7b6f472f2e0606"
+   ],
+   "a": "aaCU3daz0jsqzOqalTMVJ3recrHFLB3j4eQrCVWdmmVvSnLenImq8koGFSPWuav1085Ws61SOaTUI8naK5lyrq9WxVTU0zS1WQ+hULIyynuFjV0mK0t6RfAUxTurtNNJqedWnjYsRJW6UFWZiqexzyqNZRaqUU13auoypI3DVU5isctuFV63sWCNqRTc+G9nhHC00BOu6UdcaGuZpiYMWecMSl20p7HyXK0sH9PItjb9JGnmlNzSM+q5"
   }
  ],
  "short": [
