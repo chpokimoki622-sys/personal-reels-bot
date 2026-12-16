@@ -85,7 +85,8 @@
   "ig/tapoch_kaa/18131175055680775",
   "ig/tein.444k/17873044299675677",
   "ig/bersokrug/18472509427189481",
-  "ig/tein.444k/18115002950221835"
+  "ig/tein.444k/18115002950221835",
+  "ig/tapoch_kaa/18392192422235686"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -173,7 +174,8 @@
   "87d5d9edbcb09c8c",
   "9e5653ec0c07468d",
   "c4e6fffffefe9ee0",
-  "e0860101130184c7"
+  "e0860101130184c7",
+  "8f69f0f8f8f06848"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -273,7 +275,10 @@
   "ig/playr.ok/18103458878531589",
   "ig/playr.ok/18131154668302375",
   "ig/tapoch_kaa/17898721923438694",
-  "ig/tapoch_kaa/18038544863895727"
+  "ig/tapoch_kaa/18038544863895727",
+  "ig/tapoch_kaa/17916921825570808",
+  "ig/tapoch_kaa/18129891620513491",
+  "ig/reel_flux/18657114793054788"
  ],
  "posted": [
   {
@@ -731,9 +736,15 @@
    "media_id": "18155669551550459",
    "link": "https://www.instagram.com/reel/DhBDquBs_dU/",
    "time": "2026-12-16 17:40"
+  },
+  {
+   "post": "ig/tein.444k/18115002950221835",
+   "media_id": "18160607527535415",
+   "link": "https://www.instagram.com/reel/DhBKqXFJeaG/",
+   "time": "2026-12-16 18:40"
   }
  ],
- "runs": 81,
+ "runs": 82,
  "token_checked": "2026-12-16",
  "frames": [
   {
@@ -4619,13 +4630,66 @@
     "a3213332858b1131"
    ],
    "a": "YdkSrwu5l3anrF5X1KErX2vJZbOUHJpm1BAS66U+6ZIVbwpleoDV2WmXKkJtsp+s6pZUTBVxlEpbluXtIq4LljRNTAqyaNSU6wm2nUnipp2FGnPRzGY31cwqo8leZthSoZxHOph2banSLmfVmCplxJhj5ZwtZdLqJ52QYmOdvWVjnbG22mojcdTN2TKRim5jGU+hjU1VnCIn3ZlSbkAcD5ht5YisZFKZW3MmL7PGVjqMpGvJuZkr40malk55JZZ2aauadniRS2Y0KcWexUcrVJTaazW0qtbY1NIqJUrGtZlKtolFVFG1fWXHmqhK3c1NtbNqNpVoqVJTrUo4TqOZxaVmpC0jmdZkLJrWmpm1bEeXyPI1lIhLk5JubfUIzFTd9cmTYrYiS8VtFUrteSOm3Iy3pTBaL7SaW8UUYq+3LSfalNHZVoUpy9RsNmPbmCwmyVI="
+  },
+  {
+   "post": "ig/tapoch_kaa/18392192422235686",
+   "h": [
+    "8888888084848484",
+    "c8c8ccccccc4c4cc",
+    "96323232323052de",
+    "aeee0e0e0c4c4ccc",
+    "8c86818988858487",
+    "8082828a84848486",
+    "c1c585a4b634383a",
+    "be8e878eaac8e0a3",
+    "909eb1624341e5a2",
+    "aa906168086c4c4c",
+    "68909c8c9e969696",
+    "98ccce8e8ec4dc8c",
+    "988c8c8c8cd8d8c8",
+    "9e8c8c8c8c9c988c",
+    "0698988c8c9c9898",
+    "a888a8a0a0a08080",
+    "1090d0a0a0e06080",
+    "81e1e1c1c1e1c1e3",
+    "e3db7bc3dbfbfbba",
+    "e387878787c7c7e6",
+    "88acbc9919c58480",
+    "829899bb92f48c8c",
+    "9ccccc8c9494dece",
+    "1b8bcf9686878797",
+    "8aacc6d283cb93d2",
+    "9a98ce928a8b93d7",
+    "b19c86169adbb397",
+    "92198fa78b8b1397",
+    "88a987938b8b9383",
+    "88ad87938b9b9383",
+    "928987a78fb71797",
+    "b2998f279ed6e7a7",
+    "92998fb79bb39787",
+    "8aa987938b998587",
+    "8c8196868ecf878e",
+    "b9a5c6c6c3c786c6",
+    "b9a587c6c7c68787",
+    "b9a5a7c6c2c68787",
+    "b9a587c6cfc68787",
+    "b1a5c6cb97c58786",
+    "99e566cbcfc5e7e7",
+    "f0f813c1c3d343f3",
+    "f22002e0e0d0e1f8",
+    "3020e0e0c0f8fcfc",
+    "e00080c0c070f0b8",
+    "fc0000ece4f08086",
+    "f2828092bafaf8ec"
+   ],
+   "a": "NatyVqyoS7ppzVllthu2mjMlpEzT0lyzW2LRnTJ9bRLJ5wsrVlSno9hcTG1YKWfS07amrcFY0lY3sWFliDM2jVVKi9UpL9KyRtRkqWF0ks+K9+Uqkootxm4IUzNs2raktgWieGnp0jGT3GWmNgu25qlqUtSlLVm1ZnqZ1CwkJc5nZYpCrRCZ7UojV0SkXjO1Vkup2FInbVqZtiTNmyzzVkrJziI1+XM3CdXMKmPdsSO5ck4dWKq8RaWsad2SGvXVlivLanlY0ZNyza96JyOljZRya91OipxGcwvYYi3Vt9JvjWM13OqmTKSeWrPVJbZMk0Zo7GmTm6UtYlasGZPMnNOipk0Re9tUtWcplqbKSkXVObjUVSNqqgiZJ3HRJdImLcusmlEecjHORlbavbTM5RJZrV47LKQp0qJtslRfqTmb4+zQWyuyJzOfa7RmRRUx2IqSG0KWymotZZvZlBBk69qmKF2krlOps1ZtiTYF"
   }
  ],
  "ready": {
-  "cid": "17957105376085116",
-  "post": "ig/tein.444k/18115002950221835",
-  "caption": "Когда попытался подкатить",
-  "at": 1797443007.4756455
+  "cid": "17957116638085116",
+  "post": "ig/tapoch_kaa/18392192422235686",
+  "caption": "пов: первый день деменции в 2076г",
+  "at": 1797446588.6172876
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -4771,6 +4835,11 @@
   "ig/reel_flux/18195717910404573",
   "ig/tapoch_kaa/17991976076881417",
   "ig/tapoch_kaa/18139874176672587",
-  "ig/tapoch_kaa/17887665996527214"
+  "ig/tapoch_kaa/17887665996527214",
+  "ig/tapoch_kaa/18124584139980038",
+  "ig/tein.444k/17971124742235666",
+  "ig/tein.444k/18119445395135584",
+  "ig/tapoch_kaa/18293902969289987",
+  "ig/tapoch_kaa/18080921513743191"
  ]
 }

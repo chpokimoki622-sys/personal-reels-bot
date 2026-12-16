@@ -215,7 +215,8 @@
   "ig/bersokrug/17919338850490321",
   "ig/kloperisos/17947721406390226",
   "ig/krugooc/17965767300261161",
-  "ig/wedmydblya/17928772434448201"
+  "ig/wedmydblya/17928772434448201",
+  "ig/krugooc/18114406091245955"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -434,7 +435,8 @@
   "f8d899397cf9f66c",
   "51d0a125363a131f",
   "e4a4a626f626b2fc",
-  "6fcdbe743091490f"
+  "6fcdbe743091490f",
+  "b83e3e37376736e4"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -581,7 +583,13 @@
   "ig/tein.444k/18121690823466347",
   "ig/tein.444k/17916985170588540",
   "ig/tein.444k/18196132864410071",
-  "ig/wedmydblya/18140653240737793"
+  "ig/wedmydblya/18140653240737793",
+  "ig/tein.444k/18125533207956038",
+  "ig/tein.444k/18100267604660417",
+  "ig/tein.444k/18152531872563297",
+  "ig/tein.444k/18458316934127305",
+  "ig/tein.444k/17917508391574683",
+  "ig/tein.444k/18032668241867793"
  ],
  "posted": [
   {
@@ -1788,15 +1796,21 @@
    "media_id": "17896764891620175",
    "link": "https://www.instagram.com/reel/DhBDw1WOYm8/",
    "time": "2026-12-16 17:41"
+  },
+  {
+   "post": "ig/wedmydblya/17928772434448201",
+   "media_id": "17953243683357455",
+   "link": "https://www.instagram.com/reel/DhBKwtotJQu/",
+   "time": "2026-12-16 18:41"
   }
  ],
  "token_checked": "2026-12-16",
- "runs": 191,
+ "runs": 192,
  "ready": {
-  "cid": "17958924687055818",
-  "post": "ig/wedmydblya/17928772434448201",
-  "caption": "Когда угадал все вкусы в коктейле",
-  "at": 1797443059.1704452
+  "cid": "17958933864055818",
+  "post": "ig/krugooc/18114406091245955",
+  "caption": "Когда учишь ребенка кататься на велосипеде",
+  "at": 1797446653.4216979
  },
  "frames": [
   {
@@ -8460,6 +8474,36 @@
     "cd1c9f1dbc9e8ce4"
    ],
    "a": "IprVZE60acrUZyQ6lgzgw5ISteFJrEwVtEpSRcvdtiqlspPybP1IDbYxSEttJbO2ZEwzJdVaWg1r8zFZmE5vsZeuSLWm6LdyTQHCuzRVOtOrJmDYTQq9ZipOWTWVMWql87KVXKTeaeGz9UkKOaXGrdK87ZqtSVJlmIFakqWpFdbKLC15q5NeuzOlVkIqF9VKiodXqutYJKUz2ZqsxVRvI1myteJqZciSGto1KIpejy00NNFKVZK7Tai0WulsUlMrJKGVHmmUstGFvbpsTjeZbCmltopOUYlUTgm6orSx2U41OFbVqZIrbUmmlHM="
+  },
+  {
+   "post": "ig/krugooc/18114406091245955",
+   "h": [
+    "36fce1fbbcb5444c",
+    "fdff776527e6c6c7",
+    "7c3f313376e66373",
+    "3e1e1899bb7b7171",
+    "668e8e8d9d189218",
+    "1bd39f34252d1e9d",
+    "6c9dbd7e6f27a78e",
+    "dd85ee4ace4707cf",
+    "c74f1b878717971b",
+    "2464c1d363616161",
+    "1010d2c363734343",
+    "0a0a12e2636343c2",
+    "4f8f1b19191f1793",
+    "9a2c256193be0f73",
+    "87216c4c495938f2",
+    "d7cee901230a0b69",
+    "193776e0808e8783",
+    "369e3cec282e1c14",
+    "d2988cb87cc48404",
+    "e4ecb82471c2ed5d",
+    "f1b6d45d38753337",
+    "3b43e7948edddd4d",
+    "33e38b8f858c8c4f",
+    "fbfa63656fcccec7"
+   ],
+   "a": "WWdajJayoD1Zx2gjSJ221rbJSFpJo7aEU1mSvC2DSHWj/WaQmArnxbtmtMraJG2ZbCOTHEbXmSSRtCVJbE1avbNuzEGNklHOJGuL3FOZbU2mUlmn5eK+SJE9TlOoy4w8t4RSmbOyzmu2XTeibuTKGjWGTzm1VHnJqvakUV+MaWUzu9XMakYqO9TRpSle9rtJWeqGXHG1asuWNhUrRlg5kaVMUimeRrrbzZRbQbWyLYekOC5jXcfWuqI9"
   }
  ],
  "short": [

@@ -141,7 +141,8 @@
   "ig/funasta02/18074211308794600",
   "ig/vikushii66/18144907924724383",
   "ig/reelvaultru/18099771131158568",
-  "ig/kloperisos/18145195357537972"
+  "ig/kloperisos/18145195357537972",
+  "ig/bersokrug/18648532507053214"
  ],
  "hashes": [
   "181c181818183c30",
@@ -285,7 +286,8 @@
   "f0cc8c850d81a1e6",
   "66dc9cc86568e890",
   "3761713215444323",
-  "68363d2567638747"
+  "68363d2567638747",
+  "9991d2f464b4f6f2"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1216,15 +1218,21 @@
    "media_id": "18655045687042093",
    "link": "https://www.instagram.com/reel/DhBD65EtMWX/",
    "time": "2026-12-16 17:41"
+  },
+  {
+   "post": "ig/kloperisos/18145195357537972",
+   "media_id": "18137221396827874",
+   "link": "https://www.instagram.com/reel/DhBK9EQNQja/",
+   "time": "2026-12-16 18:41"
   }
  ],
- "runs": 164,
+ "runs": 165,
  "token_checked": "2026-12-16",
  "ready": {
-  "cid": "18005330252840354",
-  "post": "ig/kloperisos/18145195357537972",
-  "caption": "Когда жена приготовила уху",
-  "at": 1797443159.874805
+  "cid": "18005343221840354",
+  "post": "ig/bersokrug/18648532507053214",
+  "caption": "Когда муж помогает готовить суп",
+  "at": 1797446827.6104555
  },
  "frames": [
   {
@@ -6708,6 +6716,52 @@
     "7868f4707038b1a7"
    ],
    "a": "XXniTAVXarDlI1PPlJ/KfKoximcnz5OtJorNc8o3tX+tnkj5N7hSQrWEJmrZpmNFwhmeyk9CRpexZdy6dW+NxlWTOoOItTm5WhaE4KXV0i5hrKlirZH2zlguxcKuhUjFp1/UOhtGZCGkvFuvUXusU8PkSimzhmYdRgq5xVlxtXqWmpnOaykTrty1TBlsWrZm8w1Vhy1aSLTVhi6LsjiMi09+qrf0Ut9J7YE6yK13sDSH4m1ZHZXeCmf0SV4ntZlK3qBi/7aiSV9s1wfoGrP2KHtVLZbTvG1JybI2Qw7FrJ3XIQ=="
+  },
+  {
+   "post": "ig/bersokrug/18648532507053214",
+   "h": [
+    "393938322622b8f3",
+    "b9b9f4f6e62674f3",
+    "b939f4f6e6e664f3",
+    "b8b9b4f2f2b230f3",
+    "d899f4f2f2f3f033",
+    "9899f4f0f0b1b132",
+    "b8b9f4f4f2b3b133",
+    "b9b9f4f4f6f6b272",
+    "b9b9b4f4f2f3b171",
+    "b9b9b4f4f3f1b533",
+    "a6a5b0f4f6f4b433",
+    "bbb8b4f4f6f4b433",
+    "bab8f0f4f6f4f433",
+    "b8b8f0f4f2f0d033",
+    "9818f0f4f2f8d833",
+    "b83870f4f2f8d833",
+    "383870f4f6f4b033",
+    "6366e4f4d634b433",
+    "d8c8e4e6e2e36363",
+    "b8c8cce6e6e6e6c7",
+    "d8d8e8e6e6e6cc5f",
+    "78787866e3f07473",
+    "d8d8f8b2f3f0b0f3",
+    "d8d8f8faf3f8b873",
+    "d2d8f8f2f2f0b873",
+    "93b2e4f4f6f4b073",
+    "a6a4e4e4f6f4b073",
+    "b6b4e6f6f2f4b073",
+    "b832f2f6f2f0b0f3",
+    "3870e6e6f6f030f3",
+    "3838e6e6f6f4b0f3",
+    "3830e6e6f6f4b0f3",
+    "b838e6e6f6f4b073",
+    "b838e6e6f6f4b073",
+    "b838e6e7f6f4b473",
+    "b838e267f6f4b073",
+    "9838f0f3f2f4b033",
+    "9838f2f7f2f0b073",
+    "b8b8f2f7f6f4b073",
+    "7868e266767074f3"
+   ],
+   "a": "UHKOJLeVccqeJDFDC3tNhKJiHZyWRDVTRKRriJVaTc0m0lU3moRmyomyhm1J2xI1diUqC1L51WY1m1hW6fXSkJZksq6XqsZZOF/SsM1BBfuwfkx0adUtS9Ysyto7paQtsUxZmypmprpZ5bYlWZSWMrJpa5SsxQZaualY0lsm7Za0aVtX2q4uXZJS3QKmnRFT7KbXqJmR3jQlQ0rUpPO2KSkrVEPWPcgy1tStWktlWLGRmlKFck2N0pXNerOkbGQtHtLBt0LdrCQaobNe11rNkihJRq1NUCrll5msRCsiVbNrbaZKLJqbhmw92NCRZErLdZesINvQSq3sNilN081oS5e91TLJNjqahHYphdKYYuUMc92QrmRU2+vOQTOeJq0N0uNtnGxNtsJLLbnVRDI7/yRU0LGtqEhSsw4qzQ=="
   }
  ],
  "short": [
