@@ -133,7 +133,8 @@
   "ig/kazinak2026/18136257673635546",
   "ig/yavkruge/18083759276372524",
   "ig/kazinak2026/18112257254616777",
-  "ig/kazinak2026/18009791654779725"
+  "ig/kazinak2026/18009791654779725",
+  "ig/kloperisos/17926077375460100"
  ],
  "hashes": [
   "181c181818183c30",
@@ -269,7 +270,8 @@
   "e8c8cc1c1c8c8e0e",
   "a43b125a2c19cac8",
   "d8989892a3b84c24",
-  "1a1a4e6b9bd7850c"
+  "1a1a4e6b9bd7850c",
+  "034745cccd98991b"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -403,7 +405,8 @@
   "ig/kazinak2026/18159851425508481",
   "ig/smeshnyavki.01/18484884226113515",
   "ig/kazinak2026/18132947527754956",
-  "ig/kazinak2026/18271350220307074"
+  "ig/kazinak2026/18271350220307074",
+  "ig/kloperisos/18022051145745341"
  ],
  "posted": [
   {
@@ -1149,15 +1152,21 @@
    "media_id": "18131293582901866",
    "link": "https://www.instagram.com/reel/Dg-tShKhwCb/",
    "time": "2026-12-15 19:41"
+  },
+  {
+   "post": "ig/kazinak2026/18009791654779725",
+   "media_id": "18121142183174917",
+   "link": "https://www.instagram.com/reel/Dg-0C91Tj4_/",
+   "time": "2026-12-16 06:41"
   }
  ],
- "runs": 156,
- "token_checked": "2026-12-15",
+ "runs": 157,
+ "token_checked": "2026-12-16",
  "ready": {
-  "cid": "18005059247840354",
-  "post": "ig/kazinak2026/18009791654779725",
-  "caption": "POV: ты решил починить розетку сам",
-  "at": 1797364041.486033
+  "cid": "18005163026840354",
+  "post": "ig/kloperisos/17926077375460100",
+  "caption": "Когда пора спать, но залип в телефон",
+  "at": 1797403658.139694
  },
  "frames": [
   {
@@ -6389,6 +6398,28 @@
     "fcde0ce7c666375b"
    ],
    "a": "asZVtzVMmjBVjUtkpFJQtyomTU5S3eVLj7Lned2QWq5VpyvCNe1lHcpU0qo9wY6Us4pKbXWRNeZlNRJezocl5Oprrdq3lYoidZNJn5jMlTRqC936rptjjUIzV0+04k2dvEnbENZpLXIl61XEMD7HoGVdSY2yafU6nXJb5wgZZLwwlWZOjWHReRSLqlZM6TeXikBVObClKYzdqthqapO2fMh0aao0lVVLuzGq6lw2ShNVjegUV+uckaU6Ky3F5loRrsS6xlGwSVu1LU3SzlQSq6rqVT2ljCbLGTUdLodNUiiUuUuvo1J0vJ18GogmK8rTxfFFXsaIl6a5bYxNUnklkks2a+nWsprNOk2oklVFKqpJyZbRtC4cpmm1rkpTjzKjlHnLeJpiVt8qAqm8JrXaSLV6QumS1K2wcq5LebEyZkrcmbWV2WiKSlOLaiW5Rmb6Vhm1RCrjwuoLtyjHYRWeViVF0NVvo1quMgyly66ZUafVUyO12vLOEkkata1cmijRW6vLHaSU1yo4SRSnG6mE1NNWaulvKq66WXOYnVJynJQ="
+  },
+  {
+   "post": "ig/kloperisos/17926077375460100",
+   "h": [
+    "f8f9f5f10b8ece8e",
+    "9b939e9e9e9c9c0c",
+    "26869e7c9d9d9818",
+    "4f4818d93b929529",
+    "e44786c7c6ca4cc5",
+    "cf0f0bd470715b0f",
+    "4f6747cd6931381c",
+    "3d1913b525e13113",
+    "1bd757474b63631b",
+    "8b060f0746e76727",
+    "6d7b334707173113",
+    "01c03777771e2c6d",
+    "25058173672e7e4f",
+    "0919313b3b3f3e7f",
+    "0919931b2f0f1f77",
+    "d8d8d071bdae9e9f"
+   ],
+   "a": "+7RxnepqtLRJY5Vd9XKqhEiZlc7WWGu9W7GVYhTWVTNJjqqJlnpVR1WVqkTFKtqPBiWxOeeW18JYM67hH0ZPs1QYvudVpKlaVjF0ratwVk+ryFqldbKWSygtatLReJU4LYRdw7IyDMwfB+kNVBLDNWHfu3W0qgplrlw="
   }
  ],
  "short": [

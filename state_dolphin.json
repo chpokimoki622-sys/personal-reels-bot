@@ -189,7 +189,8 @@
   "ig/kazinak2026/17887251936687949",
   "ig/kazinak2026/18013508798978331",
   "ig/funasta02/17915466606305939",
-  "ig/kazinak2026/18091954016240747"
+  "ig/kazinak2026/18091954016240747",
+  "ig/reelvaultru/18123601946048263"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -381,7 +382,8 @@
   "377365e84673f070",
   "46f6f9f2d6d61a12",
   "f8dc982b0f3c3858",
-  "60b2d3f3731a061e"
+  "60b2d3f3731a061e",
+  "598c12cb838ee345"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1586,19 +1588,25 @@
    "media_id": "17963315058014111",
    "link": "https://www.instagram.com/reel/Dg-tK6RNQmU/",
    "time": "2026-12-15 19:41"
+  },
+  {
+   "post": "ig/kazinak2026/18091954016240747",
+   "media_id": "18212088145333755",
+   "link": "https://www.instagram.com/reel/Dg-z7Z2TGGJ/",
+   "time": "2026-12-16 06:41"
   }
  ],
- "runs": 182,
- "token_checked": "2026-12-15",
+ "runs": 183,
+ "token_checked": "2026-12-16",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117807169946617",
-  "post": "ig/kazinak2026/18091954016240747",
-  "caption": "Когда услышал странные звуки в подъезде",
-  "at": 1797363979.3654542
+  "cid": "18117910711946617",
+  "post": "ig/reelvaultru/18123601946048263",
+  "caption": "POV: ты решил искупать кота",
+  "at": 1797403610.400243
  },
  "frames": [
   {
@@ -7908,6 +7916,33 @@
     "f4a6b2d4e6d21b3b"
    ],
    "a": "VDKtzpuYVGVUxamqA9fRiOZ2HLM3ZzxNZVpiJFlNi9lInVJzkl5vC5OypxJsREy9kwrrZ2O1Otpm3dAzsykNhaxgVp6J6WmgU8YLWaxOpNo2jVsnW1tkmibOrRBSIbzYNmZLFai7u0Lalngssbpsx0YftulbWamzFFfarO4KFiWq2hW1UtylYXrYyyfBqGoXnTJpUy6tx3qy2Nm4GsmkD9nVLiUxQo64R6LVT7pcU5OSJazNCu6VlWVxakzIsKpZc/BTo6hW2E1llzqmCelsDeJA1SkUymNUyrekX5rWJSvY9CqKU94pF92gpMjJ7ipZsRVtXbczjOQkG1MaSbCVImpd85KNJ5oYVdcyy+m4Hj6Jk/JM9CiLzoRMarOQOVBl57o4i9xx1hQxK8NOj6VlNpPoH6GMGWfUnWN+GiFtsd6UNkzN7mixQ9JSTB227VniJNArt6Vq+V0WpKETzcxhcxbajqZtO1NPiLE="
+  },
+  {
+   "post": "ig/reelvaultru/18123601946048263",
+   "h": [
+    "08e8981090808018",
+    "a6a2061bc3c1a120",
+    "0f070608ecc4e000",
+    "be03060301210300",
+    "07130d8588082121",
+    "0f661b19411181c3",
+    "01070707c3030707",
+    "06070f03c3030307",
+    "07070f0783030707",
+    "0f070f0b0b030303",
+    "0f1f0f0303130307",
+    "0f0f070303130303",
+    "0e05070701111111",
+    "1b17074319213121",
+    "069e1d3b27070311",
+    "840c0e090000b198",
+    "0707070f0c0cdcde",
+    "000101098004460f",
+    "80809090c0c4f4f8",
+    "6b633bfbfb80a040",
+    "0f36f3c984800030"
+   ],
+   "a": "1VaNuGpRsq1ipoXffVNGHD29lFiq4BIuFUWHXXTMOq3KUuhSLNtGHbs0FIuQVWHop9eakmUpRd6KMDZlWw5omh1z1ShWpStmO03OpUJKdDSaqsVFupJGjWlMUXOW2NomKlWei9OUrSpEabuSpE5aHGfHKLrJYXaSeFwrPVQ5Zsa5h6pzVlVU3R6p6ZpNJapUUcmnvPRBOovbdaeqWpqmbbGGWbtuYYwKNNHZfg=="
   }
  ],
  "short": [
