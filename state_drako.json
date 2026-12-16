@@ -138,7 +138,8 @@
   "ig/reelvaultru/17868540027696768",
   "ig/krugooc/17926102917461165",
   "ig/playr.ok/18085336934729259",
-  "ig/funasta02/18074211308794600"
+  "ig/funasta02/18074211308794600",
+  "ig/vikushii66/18144907924724383"
  ],
  "hashes": [
   "181c181818183c30",
@@ -279,7 +280,8 @@
   "233151c1d0b0c0c2",
   "86c34140262303e9",
   "f82771793637b6f6",
-  "f0cc8c850d81a1e6"
+  "f0cc8c850d81a1e6",
+  "66dc9cc86568e890"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1192,15 +1194,21 @@
    "media_id": "18126463045952769",
    "link": "https://www.instagram.com/reel/DhAhwyqo0s3/",
    "time": "2026-12-16 13:41"
+  },
+  {
+   "post": "ig/funasta02/18074211308794600",
+   "media_id": "18105062132423126",
+   "link": "https://www.instagram.com/reel/DhAvb2yx6fB/",
+   "time": "2026-12-16 15:41"
   }
  ],
- "runs": 161,
+ "runs": 162,
  "token_checked": "2026-12-16",
  "ready": {
-  "cid": "18005267051840354",
-  "post": "ig/funasta02/18074211308794600",
-  "caption": "Когда кинула мяч не туда",
-  "at": 1797428732.0552175
+  "cid": "18005299778840354",
+  "post": "ig/vikushii66/18144907924724383",
+  "caption": "POV: ты на празднике",
+  "at": 1797435913.9675546
  },
  "frames": [
   {
@@ -6603,6 +6611,24 @@
     "b016066489912420"
    ],
    "a": "ZeYrg9VeW2NjpU46OVXIOrbMtqVSctsJLR0mqWGwy1Q5x9cxxqqMdDMzUcu2xFu9q3LWR1RHrDBZrikR6dK2zyEtjLSUVOYaWGpjmzlFK72RetoiZJWMjZ3VZyoYpXurY1veioSka9tjbdSqO7VMGpdKKdVjGjEttOXcoic1vcnakkd+1GJLOryjtZWxwU6azDJSSmONsWVOn85KmuqUdbW1SqpYTWNNL9dnWbnhmaS0lLcsI+HYekgVbWK3ka+CKlXO3kIqmIVHeK1iXoojtZSVeQnK1lIqJ/W5hUa5U3GtTGnyvZysrbYU"
+  },
+  {
+   "post": "ig/vikushii66/18144907924724383",
+   "h": [
+    "b8303464567238dc",
+    "b032344373f3d8dc",
+    "33303640d2b2989c",
+    "d21016f6fbf9f8ee",
+    "98183472e2b3f8ec",
+    "e89913b2a2b2387c",
+    "e1991990a2dad8dc",
+    "e1dc1a98b3abd9cf",
+    "e1d8199ab0e999bc",
+    "f1dc9898b0f9191c",
+    "e1dc9abab1fb999e",
+    "e1d2818182e360be"
+   ],
+   "a": "M/nY3mYiVtKYqitdvVUXM8xK6nS5lyu9cWuUVtqqOZsjZZ3VxgrnqDN1yepmW5a0i16kuSwZN+7LxnTUc2udkXJWYawyU21l2Jqcq7JqW5VKcaUkznq0FtvkJZkoDQ=="
   }
  ],
  "short": [

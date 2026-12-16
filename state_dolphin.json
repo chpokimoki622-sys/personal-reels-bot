@@ -194,7 +194,8 @@
   "ig/kloperisos/17914495209605501",
   "ig/krugooc/18172443430481297",
   "ig/playr.ok/18124201801987484",
-  "ig/bersokrug/18135447280698570"
+  "ig/bersokrug/18135447280698570",
+  "ig/kloperisos/18398359015226732"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -391,7 +392,8 @@
   "3c34b8383e7a6b2b",
   "c7c98925e3f7398d",
   "ccd26265d9f0c8e8",
-  "e0c2a3225bda9c78"
+  "e0c2a3225bda9c78",
+  "465e5b5bcbc34353"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1626,19 +1628,25 @@
    "media_id": "18151292992597659",
    "link": "https://www.instagram.com/reel/DhAho81I30n/",
    "time": "2026-12-16 13:41"
+  },
+  {
+   "post": "ig/bersokrug/18135447280698570",
+   "media_id": "18023730836967902",
+   "link": "https://www.instagram.com/reel/DhAvWiXRmC0/",
+   "time": "2026-12-16 15:41"
   }
  ],
- "runs": 187,
+ "runs": 188,
  "token_checked": "2026-12-16",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18117999616946617",
-  "post": "ig/bersokrug/18135447280698570",
-  "caption": "POV: ты пересчитываешь котиков",
-  "at": 1797428688.791375
+  "cid": "18118028602946617",
+  "post": "ig/kloperisos/18398359015226732",
+  "caption": "Когда купил инструменты",
+  "at": 1797435882.0373497
  },
  "frames": [
   {
@@ -8120,6 +8128,34 @@
     "deceb4ece791071e"
    ],
    "a": "KDJEurpdwM8vdbUNmrpqMWdlTtq4sE9GNymxzZNzT627lZAy2IaKxCdxb+nGapiNuZC3deMNI6nO8nf7uQXmrJluTrGnZH6Zzp6YJUj1Z7O5jEhZplp2pu2KnB1Ya2uVhvKzVmflTAoWjbl1ZLkTbsixs5UlX0U1SlrWkrGlmOpZbaaZSJmsVrIlU0zwEyeJW3HOKpwVYcUjLZIoTMaZympzZaWYmpK02A5LSl9Mtve1tTInbkr7mf6UImOVmmpdWag="
+  },
+  {
+   "post": "ig/kloperisos/18398359015226732",
+   "h": [
+    "f8d8f8f0eea3a58d",
+    "99999bbb8b8b8111",
+    "d8d899b989d3e1d1",
+    "c9c9c9d9c9c9d0d9",
+    "dbcbc999c9c9d159",
+    "dbdb9999a9d993d9",
+    "d9d98999a8d8c1d9",
+    "d949491345c9c1c9",
+    "de4e4e1e4ccccece",
+    "961919a5e34f3b59",
+    "824161034b8f93c1",
+    "828145070317dfcf",
+    "82c12507031cdfc7",
+    "92988d86631353cd",
+    "262c0627678f87f3",
+    "12105327278f83e3",
+    "395c1633a7cfe3f8",
+    "1a9825c7713ce6c6",
+    "389c065397cbcdac",
+    "b09cc6973783cd6c",
+    "b09c86873783cf6c",
+    "d8d8f4f0a6a3e78c"
+   ],
+   "a": "xN1zXE6rmpCnZjlJRMe8IKZr0pFT/Usy5qotWaiUU+et2tKWrbKluRRLOUwyg+0ey0Jz8oxNLWXKObIdHc1sS5uUNSuiMsprbMuKo7EUtDZVbmlZlqJq1F3WdKHKcktLlNapOAZlVbdpa1mripY23GVQS7e0bNdaWpXJa1a2+taVMvdILaVKI6nGFrnxOk83Io1FSkxHV4an6Ep4KUa2iVYtORnLVOWixso="
   }
  ],
  "short": [

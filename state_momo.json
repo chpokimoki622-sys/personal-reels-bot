@@ -212,7 +212,8 @@
   "ig/kloperisos/18124269277967687",
   "ig/vikushii66/18119744030037969",
   "ig/playr.ok/18110960119986365",
-  "ig/bersokrug/17919338850490321"
+  "ig/bersokrug/17919338850490321",
+  "ig/kloperisos/17947721406390226"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -428,7 +429,8 @@
   "29232a8b0b070107",
   "e731202c6c349193",
   "f1f070f0636171b2",
-  "f8d899397cf9f66c"
+  "f8d899397cf9f66c",
+  "51d0a125363a131f"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1759,15 +1761,21 @@
    "media_id": "18122726528019180",
    "link": "https://www.instagram.com/reel/DhAhhhjI46h/",
    "time": "2026-12-16 13:41"
+  },
+  {
+   "post": "ig/bersokrug/17919338850490321",
+   "media_id": "17988114350899049",
+   "link": "https://www.instagram.com/reel/DhAvRM9B1cy/",
+   "time": "2026-12-16 15:41"
   }
  ],
  "token_checked": "2026-12-16",
- "runs": 188,
+ "runs": 189,
  "ready": {
-  "cid": "17958870426055818",
-  "post": "ig/bersokrug/17919338850490321",
-  "caption": "Та самая лестница в съемном доме, которая не прощает ошибок",
-  "at": 1797428645.8784497
+  "cid": "17958899151055818",
+  "post": "ig/kloperisos/17947721406390226",
+  "caption": "POV: уговорил друга пойти на пляж",
+  "at": 1797435843.4910228
  },
  "frames": [
   {
@@ -8318,6 +8326,53 @@
     "f2733b66eefed12e"
    ],
    "a": "U/aFbUqSaUks+tEklrLUJnZyKxuN1Stp0Z1uYg0rYhPa1LEpXb23VkrljRxSx6srYFQX62Q1k+ttFJJaHamaquRVW6udbrZpopaWeipNRZWrMxTJYEzDoj7JZs2rkyl1VMqLVqnBVqqmRku3fXm2zIkzq251WcaWUGAtmrMl2pouTDTdqZarMnbNySTWoi5ZZM2rs2xSVMmrRSmTVCjUEUu3tEhWZItiKblWasSxUWamqUuV1kou3TRNq5I0bhZNw6rUKzbdqSSrElTJ9Eypg7y8dGxLo1ejtFyVFqtifNlUllIhfCapYbKe1CQuWem0qzJWy3BtySJ2WzLN"
+  },
+  {
+   "post": "ig/kloperisos/17947721406390226",
+   "h": [
+    "78789676e7a39f8a",
+    "7ae7872727b3d393",
+    "d8185858199d1c18",
+    "f262263233879998",
+    "342c341c0e8d878e",
+    "a8280c1f0f8e8f8e",
+    "4ccc8c86c6c6c2c2",
+    "bc8c1c0e8e848486",
+    "9899181d0d888c8c",
+    "ec6efe3f5f7c1b07",
+    "f6eefe3f5f6c0d03",
+    "accefeff3f5f7c19",
+    "fe7ea6bdddbc2c5c",
+    "7c7a62ad9e9da7b6",
+    "7a7aa2a9998cafb7",
+    "7a7eb2b5dcd69617",
+    "7a7aa2ad9c9fb797",
+    "7a7aa2b59c9eb7b7",
+    "0a323232b0907061",
+    "5c366664343070c0",
+    "543664642420f0c1",
+    "543464642421f0c0",
+    "681a3272b6b47060",
+    "1a3e692a2e6f1b4b",
+    "1a2e692a266f1b4b",
+    "1a3e692e266f1b4b",
+    "1a7b692e6f77175f",
+    "357dd1544e56375e",
+    "35f7d35c4cd6365e",
+    "d9edc9c96860e0c3",
+    "586465e56820d0c3",
+    "e4a6b48496b2a1b0",
+    "e2a6b48496b2b1a0",
+    "f0b6b6d696b0a9a0",
+    "e2b6f6c696b2b1a0",
+    "0c0c3c0c40f3f2a2",
+    "0ccc8c889423a282",
+    "663030190a0e0c8c",
+    "d8c0f0b0cb636323",
+    "dccc70f2e1e6f372",
+    "7878fc7c8da1989a"
+   ],
+   "a": "xkLaqjNVQ7eULrq4uVGLPUvOZrm2oqNUmGJNFTaVa86j9VQ1sQpvg3Yyo0m5jnGl3MJn1bEh3gptpZzWQ3KsmDWFO+Vc1qElEN55GM9tegul1lSVodgaI0hZVWSnmVOP7aU2cPGZqQxxwo65J0NVJ6zoMN2TDk6dsQpHIzPf3mDK4yVdUqQpHsQgMZPLm05OMW5msXVNyOyTWy22VRzIXqFhHlIrtdHSbg1Z5St1p6nJxty6pLETZcna9ekn7coW+Bik3VN3hcqldlOpXk4roatRHc/yoNTYKz96xsKgDR+YZvGQVN0mJ0h7sRhSbYXzqsZdHrUMqrJS5a2dssxkVhydpypao2o2lWq94J6D+hERIPHOPjkJ9vJKSZ2lLHfpWpWsy4E5cy3OhiI1mfG1Zo3dwzpSZi1hZ8yMMDhpwZI="
   }
  ],
  "short": [

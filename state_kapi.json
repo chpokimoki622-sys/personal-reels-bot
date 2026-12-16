@@ -82,7 +82,8 @@
   "ig/funasta02/18144176455626098",
   "ig/wedmydblya/17916247059482918",
   "ig/reel_flux/17984071038136889",
-  "ig/tapoch_kaa/18131175055680775"
+  "ig/tapoch_kaa/18131175055680775",
+  "ig/tein.444k/17873044299675677"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -167,7 +168,8 @@
   "f8ca3abbe0e2c2ca",
   "41838cf87f671f1f",
   "2d1cbc90c0f8f878",
-  "87d5d9edbcb09c8c"
+  "87d5d9edbcb09c8c",
+  "9e5653ec0c07468d"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -707,9 +709,15 @@
    "media_id": "17938014486410451",
    "link": "https://www.instagram.com/reel/DhAhZ5Xo0zv/",
    "time": "2026-12-16 13:40"
+  },
+  {
+   "post": "ig/tapoch_kaa/18131175055680775",
+   "media_id": "18094907132354879",
+   "link": "https://www.instagram.com/reel/DhAvKxdsQsP/",
+   "time": "2026-12-16 15:40"
   }
  ],
- "runs": 78,
+ "runs": 79,
  "token_checked": "2026-12-16",
  "frames": [
   {
@@ -4444,13 +4452,67 @@
     "6968e0c080848484"
    ],
    "a": "1QxlayY1yrMLS3Fpriw7rT/CypkahaVmk3BUbmlMtJpGcXvF0zQs81Tp1qKxVcpvJZ9p0NJpdiqpzilcXbNUC464UX4pM6xjmclTE2WjijW3Vijv0OqeFGVrKbVdtOSqrExRw6maUgsiE41kjmVd3cqaqea3VlbPsm3VLW0qmitlgTWzjlZaAedwXMWtbLe4sdpqGdmxTGXakpx2ZROpyVKJq7VnCJ5Nz5RqrFJSdmOi7FlVsVJJqc5JnFQok1dLsWiuWrMSPsnjpdamYXPl1tJdkYxMYyOd3HJKlawjl9TMinrjo61H2ZZCSEpqNbCxjSxNzIris+kzY5yVRVFazSdMzqKxlFxTKW1MopncZVXOoWcqKL3aRqcmOdvX0tQeatV5SdYmlrqMpWrWWGvm2ZFqJbJSNOXlW9bEiSOVbWRava5ilmStmY5aN+VEvrFpM9PcXmoklN1Km2PGcCU="
+  },
+  {
+   "post": "ig/tein.444k/17873044299675677",
+   "h": [
+    "3372373f9f969a39",
+    "27738be4460be3e7",
+    "9407f897d41506c3",
+    "d850c8eccc4cdcdc",
+    "0e4e60a0e6dbdbdb",
+    "4001d1dcc6272365",
+    "2c283673f1894849",
+    "6041723333a5646c",
+    "4061763331e54c4c",
+    "48617673d54d4d4c",
+    "606966636349495d",
+    "b050ccc7c39393ba",
+    "41656466cbdb9b99",
+    "2c182673e1d15959",
+    "3371f1904c4c5c5c",
+    "48c3c7a7b2b3b332",
+    "48ccc6e6a2b3b232",
+    "d1d8ccc657373767",
+    "c10598e9edf9ed78",
+    "8ec6c5f4f6b71db2",
+    "23caece6eb9b9b9a",
+    "93ee646263c99999",
+    "93ec66634bd9d999",
+    "ccc7e6b3b3323272",
+    "66676de5e7e4e546",
+    "f0717549595b9b9b",
+    "88e8381c1439292a",
+    "e0785e0793034326",
+    "1c81e0713e965435",
+    "0e80e07c9ec66226",
+    "183881e07c3c8445",
+    "1c3880e07e3e9ec6",
+    "0e3c81f1f0f93c9a",
+    "0e3ac3f2f3f332b6",
+    "0f3fc6e5f6f63634",
+    "0dc6f1f6f736145c",
+    "8de6f5f4f6727274",
+    "06e3f9fbbbbb7b7a",
+    "2fcce4e5e6f4f478",
+    "0fe6faf23a3b7a5e",
+    "4f03f3fd7ebc3e5e",
+    "a387e4703e3f8787",
+    "6861381c0f072525",
+    "6860789c0f072525",
+    "adbebe3e5cfcfdfc",
+    "a537ff03000220e0",
+    "0631e0c080800080",
+    "0611f0c080000000"
+   ],
+   "a": "vMekrFVsRVCypmtaVA+p3ctTNKtr2dYmKd3XIoJpsKZUnVlMmzKPabS1aZoqT9S0iY82XEChhjHaVxGOJSDrYxTeKZWhautBXJbiq0tYpI1SM3osSsGd0imuTU/WYei8JWKtYWFW0rpdWW+GZC2S8llRVq1qidQiKxz54bahq5/ULithlGJVn+pwmrV1S65tjO1kknNyqpV5vfEcXodpiCfXlmbb5qkJcadpkVYOq/CpJ618VcWWS1+wWrUTTm1Z2tauKUTLKjbYqKXMYuQ4S2ud1lK5JkiZko4lNc7akpXVLEnBU5m2bkuJl7YnRks9p/IYmtL5pSomSVrWbCxD3VnNprKNjbZztWVoErWkWU2O2FqTkaxqa65VVNt5dpaJqLRLUicOo6UalSVjWCnH1iiWN1rujK5sbVWyu9VKLZOakimu1HFN27auSlpJMqQLUs9L6DaklWFdVaqaIio5M7ZkycqpUTRJzEitJWbUeLqymlXtI1NUpbJVqSxlWVqiOlLVRdlSKlK1qbytVKxuoxVloolbZalJDFTxWlq5oWpW7bkTw+vX7itV3WSsjJUzTBMr7ZkyZ82bG0tMtblskpddrZJlLZpySV62o0oa8nJSLWVSqcW1lGqt"
   }
  ],
  "ready": {
-  "cid": "17957049027085116",
-  "post": "ig/tapoch_kaa/18131175055680775",
-  "caption": "Когда забыл где телефон",
-  "at": 1797428591.7576904
+  "cid": "17957076624085116",
+  "post": "ig/tein.444k/17873044299675677",
+  "caption": "POV: подошел познакомиться на улице",
+  "at": 1797435787.1458387
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -4590,6 +4652,7 @@
   "ig/tein.444k/18093298067281149",
   "ig/reel_flux/18145808239617942",
   "ig/tapoch_kaa/17963911362279812",
-  "ig/tapoch_kaa/18113773403263743"
+  "ig/tapoch_kaa/18113773403263743",
+  "ig/tein.444k/18147636985611306"
  ]
 }
