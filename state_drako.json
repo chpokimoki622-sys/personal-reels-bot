@@ -144,7 +144,8 @@
   "ig/kloperisos/18145195357537972",
   "ig/bersokrug/18648532507053214",
   "ig/lampkrug/18110248672998453",
-  "ig/kloperisos/18083433266425974"
+  "ig/kloperisos/18083433266425974",
+  "ig/kloperisos/17992017320882299"
  ],
  "hashes": [
   "181c181818183c30",
@@ -291,7 +292,8 @@
   "68363d2567638747",
   "9991d2f464b4f6f2",
   "d9e1d8f4f1b3e0cb",
-  "e1613c3e31717366"
+  "e1613c3e31717366",
+  "37428dcccedc9d1f"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1242,15 +1244,21 @@
    "media_id": "17877997356649524",
    "link": "https://www.instagram.com/reel/DhBY260NHOs/",
    "time": "2026-12-17 06:41"
+  },
+  {
+   "post": "ig/kloperisos/18083433266425974",
+   "media_id": "18217645543364088",
+   "link": "https://www.instagram.com/reel/DhCkzcmM4E8/",
+   "time": "2026-12-17 07:41"
   }
  ],
- "runs": 167,
+ "runs": 168,
  "token_checked": "2026-12-17",
  "ready": {
-  "cid": "18005486309840354",
-  "post": "ig/kloperisos/18083433266425974",
-  "caption": "POV: зашел в комнату в самый неподходящий момент",
-  "at": 1797490266.6954904
+  "cid": "18005497460840354",
+  "post": "ig/kloperisos/17992017320882299",
+  "caption": "POV: когда пробуешь вино в первый раз",
+  "at": 1797493722.4229877
  },
  "frames": [
   {
@@ -6870,6 +6878,40 @@
     "0187666f450c0d85"
    ],
    "a": "JppamRJliVZyKmrs19KxSpw0o3NErd2updmK6mstvCwroZEazlZmSjMtJWlq2kuZ2VbTqWa2nVrUx+5s0zJhkopNTY3KqbKWR2lKNTzz0opZZGYXZ+XItjMrl0vglmldFWmmTlpkXYG/Smm0VHXVNkrKqjALTiNsaalWV+VEmmvGlppud61pudGklFZgCGVzxXCyVhXirMg2GVLOKyehdIydsgbN9WIkxNqcjXtLY0sUpol2RumM1c4ylcIwrWtT26hyS4/SWaou57B5LWnLrTVtEdIaq2gp31SkzZVValfGls6mpKzX+sZ6"
+  },
+  {
+   "post": "ig/kloperisos/17992017320882299",
+   "h": [
+    "7078743c1c8ccc4e",
+    "7172633c0f0b1a5a",
+    "99cc2eac8f821a1a",
+    "990c2c8c8f849c1c",
+    "998d9c9a993a9e9e",
+    "9d0d1c9a15bdbccc",
+    "9d0d1c1a959dfc8c",
+    "9d0d1c1a949dfccc",
+    "2b4b334b52585a52",
+    "25651b4b527a5252",
+    "b5351b4f52727272",
+    "5bb7364e52727252",
+    "5bb7364e52727252",
+    "495bd3f26a0e12d3",
+    "2d5153726b0e13db",
+    "6959d372620e13db",
+    "49b3f2c276333333",
+    "49b1e3d236333333",
+    "59d372c266333323",
+    "d2a2a6e6c6f713b7",
+    "1c3d34636383c3c2",
+    "1a1d2666d383c363",
+    "0205979b32c0c1c3",
+    "22192d644cd981e3",
+    "2239ccc6c6a3e347",
+    "200f92b23549d163",
+    "1a6e614919d1c161",
+    "411d656161c3c3e3"
+   ],
+   "a": "4pv3uUdSYVnYppKorLJTyS1MtlZgNJuJOZZYsSa4rG6TKWqSx3ESl8wIK1+sIlGJM36mVN3IX9MzqsGuFxZK2dVgbiaHV4WcWsl8Ii/D2b3nThVzeqho2Vpe5iGrLfX2vtEYK2Gkh8meU7NBzJQZ0VouNFnzCmnZzC7lRjMRLO2X9dGSZyrO6nexqMxNdWs1kEyPjaW6Wb1a9s4it8yxSk6xuqYXGQxNc6vH1HEKSpqv0tCsYlstpZJlVJqjNG11k8dMmqEVK8pLapYmJN1Ll5xKtZVKumOttcbcUuaZ"
   }
  ],
  "short": [
