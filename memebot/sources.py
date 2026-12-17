@@ -160,6 +160,9 @@ def candidates(cfg, state=None):
             ig += hits
     # fresh hits first: memes that took off in the last days are what people are watching right now
     ig.sort(key=lambda p: p.get("when") or "", reverse=True)
+    # sources the owner wants used up first (ig_priority, in that order); the rest follow when they run out
+    prio = {u: i for i, u in enumerate(cfg.ig_priority or [])}
+    ig.sort(key=lambda p: prio.get(p["post"].split("/")[1], len(prio)))
     for p in ig:
         p["score"] = p["views"] / max(1, min_views)
     allp = []
