@@ -4,7 +4,8 @@
   "ig/kloperisos/18130863181883299",
   "ig/kloperisos/17900134356418542",
   "ig/kloperisos/18109167863636145",
-  "ig/kloperisos/18135003637793582"
+  "ig/kloperisos/18135003637793582",
+  "ig/reel_flux/18068435228703748"
  ],
  "hashes": [],
  "rejected": [],
@@ -48,7 +49,15 @@
    "from": "Дракоша",
    "time": "2026-12-17 13:47",
    "qday": "2026-12-17"
+  },
+  {
+   "post": "ig/reel_flux/18068435228703748",
+   "media_id": "BXSuENGEEww",
+   "link": "https://youtube.com/shorts/BXSuENGEEww",
+   "from": "Дельфи",
+   "time": "2026-12-17 14:45",
+   "qday": "2026-12-17"
   }
  ],
- "runs": 5
+ "runs": 6
 }

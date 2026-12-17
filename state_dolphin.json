@@ -207,7 +207,8 @@
   "ig/kloperisos/18120977696102072",
   "ig/kloperisos/18020315204746705",
   "ig/kloperisos/17976786441181176",
-  "ig/kloperisos/18112691576217408"
+  "ig/kloperisos/18112691576217408",
+  "ig/reel_flux/18068435228703748"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -417,7 +418,8 @@
   "47c171f232593b1f",
   "918188981818398f",
   "39dcecff9f337317",
-  "6c92d313194d4617"
+  "6c92d313194d4617",
+  "193c36151e4e5c38"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1740,19 +1742,25 @@
    "media_id": "18409999864207556",
    "link": "https://www.instagram.com/reel/DhDNgYSPxmL/",
    "time": "2026-12-17 13:41"
+  },
+  {
+   "post": "ig/kloperisos/18112691576217408",
+   "media_id": "18197792296405721",
+   "link": "https://www.instagram.com/reel/DhDUThYhAqS/",
+   "time": "2026-12-17 14:41"
   }
  ],
- "runs": 200,
+ "runs": 201,
  "token_checked": "2026-12-17",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118279309946617",
-  "post": "ig/kloperisos/18112691576217408",
-  "caption": "Когда идешь ночью по темному переулку",
-  "at": 1797515175.251801
+  "cid": "18118295410946617",
+  "post": "ig/reel_flux/18068435228703748",
+  "caption": "POV: уговариваешь друга взорвать магазин",
+  "at": 1797518636.5326006
  },
  "frames": [
   {
@@ -8773,6 +8781,60 @@
     "f47878747881848c"
    ],
    "a": "bRlYma5WpWY2rdmS02Zsa64aQ7QMXJNmE9fnsIQp6dRL86RIWW3lsiahuJVZMMdYa+asR3OyzttUNbM6HMVNx2C3MrPVrJEIq1sjddhK3Kqmv1NYmSCs/tudW2LZjZMmbR220lZ52ZZZJ265N6CpXmunULTm2OdQlqWo2VdWmW5iuaRHGw2TcOnWpua2yJ+c7Jq6NjNfb57c4cgKtmYjdcxCtqqknlvP6YROamG8tSMzvLZB1Yorl9JJnTLazGXlI1nYvkw3NrCNZqn8U3PbqytWXZHSSrYzKb32RkxNGZaTaqR+PtlaYUldrYa3Rl3tG62kFsyrbo0pS0mDtvxTQ6piwTsrRUwLWs6k9BN/pKRbgVcaEnBkz6xUm6daabPmsRZOqW7VcVjGoR/HGGStshqfVIopZVZkwpE1q5miLVV6xpAYobTHaktZmq3VO7S0Cqs1amuTGu01KspVnYpmdfJIZZTN2lotplCyTjXh2bYlshqrTUosVVK17Wy6WxTHGKXHkjlBTDmxxuAgDtm1G9tsoJhNJHAhnsVwkcNzjEeeq5UeOjOuzZGsTkW0KSrXdbZLTHRdsRKTtWa2xmuFVcuREK7jOs1AKjrVqiy0Moq0rZGLZCar3CuV"
+  },
+  {
+   "post": "ig/reel_flux/18068435228703748",
+   "h": [
+    "1d3c3b9e1d0deb3b",
+    "7f7f323a3f0dca9a",
+    "5f79323a3f1dcb69",
+    "dfb9727a3f1d87f3",
+    "1e3ebe3476678797",
+    "270f3b35742a9d96",
+    "61647a7a3cede8a4",
+    "4e35363dbd1a32f0",
+    "796e3a33f3e6cada",
+    "d7d3db4f4e463c1c",
+    "f179b6f6e1b33159",
+    "e47c7c3f9bf3e0c8",
+    "b4e7e57b59f2e019",
+    "74767b7bf0d11919",
+    "3e36125a3233e97b",
+    "8b082d991b5d39b1",
+    "cc8d99191b1939b1",
+    "cc4d494b1b1b3a1a",
+    "7a6a3a7a6a72b3e7",
+    "466662da1c3df971",
+    "5262424a525a5ac6",
+    "495351511b9b9c9d",
+    "e7c7c3a336131a1c",
+    "eccc8c5f5fcef270",
+    "5c4acad8f8eac2e4",
+    "634545cc4d069a3e",
+    "2b2daf0b141c7818",
+    "5446248e9e9c9cd8",
+    "65454548959d9899",
+    "ca8a8a2d39713171",
+    "345484a4849eb989",
+    "c656565652424e2d",
+    "aca4a032bbb3f3db",
+    "3b33333b5959e1c8",
+    "1e939b91960c69f0",
+    "89062e6e232371ed",
+    "4353535373c78829",
+    "212c292919c1e6ca",
+    "7d6f6666c6674b8a",
+    "789cd9989a9e2c7c",
+    "be9e99189e0c2870",
+    "3ececd8cce863478",
+    "78dfc7e686c79256",
+    "789ecfcc88ce1674",
+    "c7e7a7c68309cfdc",
+    "e1460f9b30258999",
+    "9a89e9d9e9cd8cdc",
+    "caea8ac2c2cbcbda"
+   ],
+   "a": "S24r3bUFabuSPOlnVo6pdgLtRJuwQsuwNnkxWIuHdVBq6dSB1pZquWpzHY+rqso4N+WpXba0PFikBkqwaUNN27bbOaVEBISkMrNQcGE84cMU5z0x0jalibZFW6qpWFTOu4XSQ400sl7UiimlkrRUK+o4ls42QEkyQt18UxatuQKceSmOobzN45YORnEppaZOmS6VuWZEmaAWe6lkNZ7LybPCbFYofKP3ziY18ErLt0JKcTelaZ2lNtZCcZykcVpuNfuFJR5OrA1Ln9YhaNI7l1Jq7ZFbSq2mmqfRemdV2YpyrrojtZSMtlNS9mU2Tq0IEL5JKywdVqGk7dOeydA0Y8icJA7P4NNDWFwjOheFknJNI5IYJE+ruJO8ZD1p8rKqR5OeSrm0rEwpNtYEbbsTf3TMl/LrOERl0Ccmiplm5LGj29POdJK8JU3Yq9wkh/vxn0O2S0iWYOuW1qkmN10rq42UliMsyvDcqi1JezUpthRrftboLZMxZ0zAhT/a8GRKm7WyJjb5lBYLS7X+KVPbrHlb5MLTRJa9"
   }
  ],
  "short": [

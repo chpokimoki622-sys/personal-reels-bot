@@ -228,7 +228,8 @@
   "ig/kloperisos/17981135832150231",
   "ig/kloperisos/18121451474143571",
   "ig/kloperisos/18109167863636145",
-  "ig/kloperisos/18077856440784555"
+  "ig/kloperisos/18077856440784555",
+  "ig/wedmydblya/18148748500623911"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -460,7 +461,8 @@
   "999b9b8191012193",
   "290b15b123674616",
   "6c9e93b371d3f167",
-  "17192b2620716117"
+  "17192b2620716117",
+  "6d1213115a6e6927"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -628,7 +630,9 @@
   "ig/kloperisos/17999522207840817",
   "ig/kloperisos/18109738373201346",
   "ig/kloperisos/17996781414067023",
-  "ig/kloperisos/18110171048355249"
+  "ig/kloperisos/18110171048355249",
+  "ig/vikushii66/18237827677323975",
+  "ig/tein.444k/17920352097559623"
  ],
  "posted": [
   {
@@ -1895,15 +1899,21 @@
    "media_id": "18465807145192246",
    "link": "https://www.instagram.com/reel/DhDNLrOTstP/",
    "time": "2026-12-17 13:41"
+  },
+  {
+   "post": "ig/kloperisos/18077856440784555",
+   "media_id": "18121762832322330",
+   "link": "https://www.instagram.com/reel/DhDUGEqBvcq/",
+   "time": "2026-12-17 14:41"
   }
  ],
  "token_checked": "2026-12-17",
- "runs": 201,
+ "runs": 202,
  "ready": {
-  "cid": "17959122966055818",
-  "post": "ig/kloperisos/18077856440784555",
-  "caption": "POV: едешь с горки",
-  "at": 1797515055.25283
+  "cid": "17959140666055818",
+  "post": "ig/wedmydblya/18148748500623911",
+  "caption": "POV: ждешь паука из Дагестана",
+  "at": 1797518578.0139508
  },
  "frames": [
   {
@@ -9067,6 +9077,49 @@
     "787878389cf89c88"
    ],
    "a": "rK6RLVLTqVWUO66ClTpKYRXeszHsxshu07UuY1LpzJo9bCbTKcVyHEmjtorqpdN6zRU8mqqtOmvF3FYnkeyrMGTOUG2Xla6lyVg2E0patartJCWrCluyNcV6UqoKRdWYbGaNUpKmsBtMuJJdZ6aHuVxibJmpVsi7G8vyJOA0kskrllVjRaNaS45JtZZyj7y6CUxPsbbWmSfNSDKqQD3qxog71lQh7Wnr11Qoq1p0MtkN5aw2XtrR0DMtmlpsx5Z5UbHVUi6pDI3TtmdX0OmejErWZy+2JtheLSETXebkGwqcTEMfvOBLnfaMSjI="
+  },
+  {
+   "post": "ig/wedmydblya/18148748500623911",
+   "h": [
+    "7838705a62e08183",
+    "39313492188bc4cc",
+    "39313090d9cbc4cc",
+    "38181898d9cbcec6",
+    "170f0f0ff3053f94",
+    "170f0f0ff3041fd4",
+    "170f0f0ff3469d94",
+    "170f0f0ff306ede8",
+    "170f0f0ff3067979",
+    "170f0f0ff305fed4",
+    "170f0f0ff305bec4",
+    "170f0f0ff304571f",
+    "170f0f0ff305b59c",
+    "170f0f0ff305b698",
+    "170f0f0ff305d62c",
+    "170f0f0ff305da2e",
+    "170f0f0ff3057373",
+    "63743121656171b3",
+    "e270b5356461f1b3",
+    "8280c505848191c0",
+    "e06064c4c4e1e173",
+    "e1f0e464c4e1f1e1",
+    "e060e0c2c4c07372",
+    "e163e363c4e0b0f0",
+    "e163e2626060b0e0",
+    "e1636363d060b9f9",
+    "e1636263c060b070",
+    "e1636262c460a0e4",
+    "e16366e6c460b0e0",
+    "b5ce0e2e3b66d8f4",
+    "f48e0e2f2eb9d1f4",
+    "3d8ecf2d24b15bf4",
+    "71ce6e6f6860cdf4",
+    "0e4e6e6f19d0acf4",
+    "02c764c6e16070f4",
+    "02c764c6e16070f4",
+    "6c6c66f263707060"
+   ],
+   "a": "RU+qVPGgZ1HKnt6qI1HayqEtMbU8QWxNtmZZmpUqTKUj0Uw1nEaSmkxneoGTWW6xQ0qxhdz10wZlPVpPlvrMxGcXnOo5oLFFknJPnbRGaTVjNby6DvAPJ+XcxrqZwZbLq7VGJDHJWGaumrNyRoXc0rV1mCoi1XOtuV7ck7dOaBEndYny1uFLLipFvekmkUh2lpFzK63GhymymmvV5A64slZrW6kpeNSRq2lUrhWGqvEqh9VZqk5KJSql1eolXdwS+aIKnSpVVSIh31bWqmHKsNucJFNVhTXvxZnb4nRVqmm3v31JDtOZLWnWhixylKnIFDvibKjaUmUpk2TenS8nlZCShWVY06YtKqQrW5FslbJp1d5qaTWri3W1lZpKQ4hsNJM="
   }
  ],
  "short": [

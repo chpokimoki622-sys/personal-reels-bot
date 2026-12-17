@@ -151,7 +151,8 @@
   "ig/kloperisos/18130863181883299",
   "ig/kloperisos/18119184140148179",
   "ig/kloperisos/18138374659680504",
-  "ig/kloperisos/18135003637793582"
+  "ig/kloperisos/18135003637793582",
+  "ig/reelvaultru/18114354347351476"
  ],
  "hashes": [
   "181c181818183c30",
@@ -305,7 +306,8 @@
   "7171f1e0e0e76373",
   "1959995859716537",
   "3171697a3a1c3307",
-  "869b03c3870d3917"
+  "869b03c3870d3917",
+  "0f1de2e6e7e26761"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1305,15 +1307,21 @@
    "media_id": "17966478959998201",
    "link": "https://www.instagram.com/reel/DhDNlYMP55b/",
    "time": "2026-12-17 13:41"
+  },
+  {
+   "post": "ig/kloperisos/18135003637793582",
+   "media_id": "17943973950405643",
+   "link": "https://www.instagram.com/reel/DhDUaijgILL/",
+   "time": "2026-12-17 14:41"
   }
  ],
- "runs": 174,
+ "runs": 175,
  "token_checked": "2026-12-17",
  "ready": {
-  "cid": "18005597558840354",
-  "post": "ig/kloperisos/18135003637793582",
-  "caption": "Когда нашел новый способ развлечься",
-  "at": 1797515227.1434407
+  "cid": "18005621147840354",
+  "post": "ig/reelvaultru/18114354347351476",
+  "caption": "Когда не пускают гулять",
+  "at": 1797518687.6754146
  },
  "frames": [
   {
@@ -7207,6 +7215,49 @@
     "d878f430b9839e8b"
    ],
    "a": "GrUFN+1kW7qHoaJs1HJVKSkrrtRZlrJNKyuW1FzK9VbtFdiTS5qtTqJt46nYO7fWKE1tIkMxopbxmQrukareUW9duCol0tels5JJKqpSZlXbks69K0fcsi1VpspZvSzMUreRIDXTZj0aQtHcLcUuczy757SmTaW4iEw3qc18kiM411dS86lMG2tu2ZWiZi1FVpzLuLRYZ1chYV2lsZosYl6pozQpaqaUU2mk24xyW5lRZba2yUk1m2i5pFqXpjLWWbQHSkspvhU="
+  },
+  {
+   "post": "ig/reelvaultru/18114354347351476",
+   "h": [
+    "f26262727b636060",
+    "e9e3e3f3bbe3e3e2",
+    "7474c487a7ee7bcb",
+    "fc749884cfcecdf9",
+    "f8e8e8288e868deb",
+    "f8e4ec9296878e8d",
+    "f8e4ec8c90938ec9",
+    "fcf4f68686959b8a",
+    "fcece68505053794",
+    "fce4e62527360532",
+    "fcf4e605150c9493",
+    "f8ececa824b28e8e",
+    "7cfcf4a494978f86",
+    "7cfce42624858d8b",
+    "b8ecec2a0c0e9e8f",
+    "f8ecec2c0e8e9e8f",
+    "b8e8cc280e8e8e8f",
+    "f8f8e68e8e8e8e87",
+    "fce6e6c5c78787a3",
+    "f4f6f6c4c58f87a7",
+    "f4fce6c2cf87c6ce",
+    "f4f4f4c2c7c7c7cb",
+    "fcf6f3c9c7c3c3c7",
+    "fcf2f6c6c7c7c7d5",
+    "f8e4e484a58fcfe5",
+    "f8ecec8cad8fcfeb",
+    "f2eccc8cab8b9fcf",
+    "72d8c8585a4b5a3e",
+    "e8f8cccc4c4b4b1e",
+    "ecf8cccc0c4d4d49",
+    "fcfceccb092d2b19",
+    "fce4e6eb0d05291a",
+    "fcf4e6ef098d0919",
+    "78e8ecc4861f3646",
+    "72dad8881c3d6c1c",
+    "4b68fccecb63e5f7",
+    "100c0e2b45c69223"
+   ],
+   "a": "abHSXKJjGrZpYJQYunbLY3SZup4lZ1baljicppTNafY2napKSyS1lZatSqrtXaV1pWVU2pKjUqurXGkrbLRaz6QwU9O1zmtLjLWXOp6OTWGyuEWFWlOratRMTTVKebcmSL2nYrKWTc1cpHJLaTKOGXdfmGJq81a5tdi1NlNNLjXSynUVSbkmTVRkq4nFklpJrTbGJNPDqRIV7Up0iktVj2aztSZI49NZlq61mlXWqyYXiVboj6pw1klbXJVSK6lyVetqpZZQKbqJZGXJsgJKJVXTkqutNLbNRTKqNZbOpTqy1ky9dm1Q1KkyVW9qpZeaLCeLTLHb1HZaPS9PVohVNasplExWp4tMJTpWOazFVaJGa7UVaQHFZlpr6qpmFA=="
   }
  ],
  "short": [

@@ -95,7 +95,8 @@
   "ig/kloperisos/18187799302438271",
   "ig/kloperisos/17900134356418542",
   "ig/kloperisos/18014222315774487",
-  "ig/kloperisos/18118753547023235"
+  "ig/kloperisos/18118753547023235",
+  "ig/reel_flux/18493281295115144"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -193,7 +194,8 @@
   "4cb5370303030307",
   "2d6967625ad35357",
   "3b5591c143873517",
-  "39784bdcdccc2d1f"
+  "39784bdcdccc2d1f",
+  "2756c1e3bcf0bc58"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -833,9 +835,15 @@
    "media_id": "17942770950126729",
    "link": "https://www.instagram.com/reel/DhDM_Qiz1K-/",
    "time": "2026-12-17 13:40"
+  },
+  {
+   "post": "ig/kloperisos/18118753547023235",
+   "media_id": "18031638776927131",
+   "link": "https://www.instagram.com/reel/DhDT4xJs2n8/",
+   "time": "2026-12-17 14:40"
   }
  ],
- "runs": 91,
+ "runs": 92,
  "token_checked": "2026-12-17",
  "frames": [
   {
@@ -5148,13 +5156,48 @@
     "dd6872669c7bf2cb"
    ],
    "a": "FpUZqEuqxjUlV2lomhZoGdX0FVO0aUwWGqStxtPZSy1Mg6bKc/hFMeoGuKwlll1rZTWzkGp453Far5SaOm62VSWZ2mEMj6VotpkV1tt4q7HWLlJxVsWqwildPTnWYOlqwaMS37nYZbG0PGtKFbVVa1qH7cCrsmwNVnSLs1ZHq8tpNJaZKoxdFIV/iHkql1srFZN1J1t6tiiSnklNsy4sd6XJcUaUl6qcVWi8ISpcq3PFgVaOSWWqqim4VldWc6ynm1/r8Gmq5Gf3Qyo+1RVVbmr6ua0W0ssUMQRHmTRdnMyNMnEdl3bKqmYNlVDpJgqnRZw6ErHtHV1i0puq5q1ZfbWk61PGjhWhale11FijXXn0NKvu7kCWo2mz1WxdVaOqVtO1KquUFcUqnJVdaWuLrhB5ooydV2kakteVZEatybqmSVuWuJUKSbeuJ5XIaQ=="
+  },
+  {
+   "post": "ig/reel_flux/18493281295115144",
+   "h": [
+    "b5f4ece4e8fcee4f",
+    "6f1f1efeae4f4a7c",
+    "e2f6372876d673ed",
+    "f266fe37e765e4a6",
+    "448c9c04c009a113",
+    "2d25859d0c100819",
+    "089899c199991880",
+    "50797240c9d91921",
+    "b0730b80e2c30028",
+    "4630b04625271130",
+    "e0709ac4e2d1c4f6",
+    "180b67e313998cb4",
+    "0cc3b2b999998cec",
+    "2485d8d819181888",
+    "620199b838707270",
+    "65803a3371f1e1e1",
+    "984a61e4e423c1c1",
+    "64552484908d140c",
+    "95a5ce888820b18c",
+    "30051c3437216564",
+    "023e161b31303330",
+    "87870e8280e8da9b",
+    "383f0a4460e1d917",
+    "2c59080270646440",
+    "41211b299c991913",
+    "4253393dcfce8e8e",
+    "9f4e66f377be1b18",
+    "3c19994f4df96132",
+    "569ecce7a76e7c99"
+   ],
+   "a": "SjWTLG1EitqpwKloVp1rNlWrqvRPuG2xMpnKZiXKtjRaqbVCqqSiWl6mqjVlS5oStdB0JVUVmsrqSjWlVlVJmr3sa0N1sJYdas4w18tY5exSEMonvSIy2WV3Sqzl8B4H0LElXRlmYwmKt7XKlTTtm01KojVl0xoCpZnVcgqlrt5pVfLYyqQ1M63unsdbkjQ9jnkrZlfdXLGqDmk1espVs6w0baqSRcydaVe0sBZts9bOpa5MiVFnr9jK1scrKGt3TFzRk5xbVg2qs/ladNLSZy3EMbu1QbiqZn3NWWajeTU="
   }
  ],
  "ready": {
-  "cid": "17957313573085116",
-  "post": "ig/kloperisos/18118753547023235",
-  "caption": "POV: разворачиваешь шланг",
-  "at": 1797514952.4904227
+  "cid": "17957330910085116",
+  "post": "ig/reel_flux/18493281295115144",
+  "caption": "Когда есть автозапуск",
+  "at": 1797518528.322707
  },
  "short": [
   "ig/lampkrug/18179101348457238",
