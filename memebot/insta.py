@@ -180,7 +180,9 @@ def upload(cfg, state, video_path, caption, cover=None, wait=True):
         if n == 2:  # a second try of the very same file almost never helps — send a lighter plain copy instead
             data = _plain_copy(video_path) or data
         try:
-            return _upload_once(cfg, uid, tok, data, caption, cover if n == 1 else None, wait)
+            # the cover is not what Instagram trips on (plain copies without it fail the same way) — keep it,
+            # only the very last try goes without it, just in case
+            return _upload_once(cfg, uid, tok, data, caption, cover if n < tries else None, wait)
         except MetaBusy:
             raise
         except RuntimeError as e:
