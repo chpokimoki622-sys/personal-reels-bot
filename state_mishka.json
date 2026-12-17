@@ -1,7 +1,8 @@
 {
  "used": [
   "ig/kloperisos/17917831416596694",
-  "ig/kloperisos/18130863181883299"
+  "ig/kloperisos/18130863181883299",
+  "ig/kloperisos/17900134356418542"
  ],
  "hashes": [],
  "rejected": [],
@@ -21,7 +22,15 @@
    "from": "Дракоша",
    "time": "2026-12-17 10:49",
    "qday": "2026-12-17"
+  },
+  {
+   "post": "ig/kloperisos/17900134356418542",
+   "media_id": "aZqJxIek2Co",
+   "link": "https://youtube.com/shorts/aZqJxIek2Co",
+   "from": "Капи",
+   "time": "2026-12-17 11:47",
+   "qday": "2026-12-17"
   }
  ],
- "runs": 2
+ "runs": 3
 }

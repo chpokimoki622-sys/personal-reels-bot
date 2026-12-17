@@ -148,7 +148,8 @@
   "ig/kloperisos/17992017320882299",
   "ig/kloperisos/17927247666219949",
   "ig/kloperisos/18113337029242196",
-  "ig/kloperisos/18130863181883299"
+  "ig/kloperisos/18130863181883299",
+  "ig/kloperisos/18119184140148179"
  ],
  "hashes": [
   "181c181818183c30",
@@ -299,7 +300,8 @@
   "37428dcccedc9d1f",
   "1c2c0e0e0c2c0cc7",
   "1b4b031d3d3d7f1f",
-  "7171f1e0e0e76373"
+  "7171f1e0e0e76373",
+  "1959995859716537"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -441,7 +443,8 @@
   "ig/kloperisos/17980135770177906",
   "ig/kloperisos/18163916326512788",
   "ig/kloperisos/18026905757929023",
-  "ig/kloperisos/18116900327604900"
+  "ig/kloperisos/18116900327604900",
+  "ig/kloperisos/17896475694447057"
  ],
  "posted": [
   {
@@ -1277,15 +1280,21 @@
    "media_id": "18118767137273847",
    "link": "https://www.instagram.com/reel/DhC5NqYNerP/",
    "time": "2026-12-17 10:41"
+  },
+  {
+   "post": "ig/kloperisos/18130863181883299",
+   "media_id": "18094759376252299",
+   "link": "https://www.instagram.com/reel/DhDADG1SI5V/",
+   "time": "2026-12-17 11:41"
   }
  ],
- "runs": 171,
+ "runs": 172,
  "token_checked": "2026-12-17",
  "ready": {
-  "cid": "18005540030840354",
-  "post": "ig/kloperisos/18130863181883299",
-  "caption": "Каждый парень почувствовал эту боль",
-  "at": 1797504552.11436
+  "cid": "18005552867840354",
+  "post": "ig/kloperisos/18119184140148179",
+  "caption": "Когда мамка не разрешает выходить при соседях",
+  "at": 1797508032.7961426
  },
  "frames": [
   {
@@ -7069,6 +7078,46 @@
     "f0787070f8b8b898"
    ],
    "a": "qaiaUOlXdmvMkGuVcF6uI8qqT22tFJtpY7ZV16lu1qreVllfJbFR86qMSWBUDsoYI9OVxuo9uvZK1zRr0lllKsOyS9UtRbZVQ5KcyJAq3DCjmmu1acnaTpS2blVpaTKuVhPNFjbZtmqStmwtmRLd0kIlaRVtJWeOUnPKrbX2OYGxWE2t0+qllFJKUnUtLaplS5ruTC+sWmVZlbVbbsTK6QjXJ6jWVJUaZa8Z2VQ6K3WtREabJf1woqZYXGqKZTvXzmo0FJ3wjTSsqw=="
+  },
+  {
+   "post": "ig/kloperisos/18119184140148179",
+   "h": [
+    "f078707071c19198",
+    "39783838b0a0e896",
+    "9d1e1ececcfaf2eb",
+    "9383c3911b1b3e3b",
+    "d2d0d8c2e3e3e7cf",
+    "cccccccdcccdcdcd",
+    "3939393d393f99dd",
+    "c667e7c7e7a7b79b",
+    "b6f7f767339b8bed",
+    "6d2dbd9c8c8c0c0c",
+    "4d2d3d9c8c0c0c1c",
+    "5b5f3d9c1c1c1c19",
+    "5a5a38981c1c1918",
+    "5b58399a181c1839",
+    "dd5d3c1d9c5c1c1c",
+    "bddd3c3d1c1c1c1c",
+    "7979f87839381819",
+    "62e3e0e0f1f1f072",
+    "e373f06271f1f0f1",
+    "9c9c9e7ddcdc7cfc",
+    "93b3b7b6561fb7b7",
+    "d8d89ddddd5d1f93",
+    "4347478e96b6b4f5",
+    "18183216070f9f1b",
+    "1c3c1c9c8ececfcf",
+    "be9c97d7d7d387ed",
+    "3db78f8fc79f8f4f",
+    "3f9f8f9fde9e9e9e",
+    "979f8f9fdfde9e8f",
+    "000064d8dc000000",
+    "000064d8dc000000",
+    "000064d8dc000000",
+    "000064d8dc000000",
+    "f0787070b8839c9a"
+   ],
+   "a": "El6swmWVkpgtMFXyIV1EIEqac1iFZ0pfXKTrGJPtigo3lM04Km9F06iKuuRME12al3iyB7kFRsrN21s1uzoipcVWXJO6LLam29WmjZ15bE0SttfR6igMrbYiW1y00eNGGajqY1dPppzJe0fZLEuUpDGVy1br1mQrlq+aFE8Z4cpsrxlTkWRsuRV1z4Q6otzaMjex0h4tbMpTTXS1l1GprRaqynq3pUldHiWklFMjsc9KO9EwJs5IWvm55qy5w5M1bK6Mcd51eau13M7Z1XTrgpQ1eicrzNWKTW16mrZilcRqleSvcnM1KI2ZlXZqKYysMVEbo9XWrKwaC25LtaWRkGltJGfRfM7a"
   }
  ],
  "short": [

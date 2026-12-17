@@ -92,7 +92,8 @@
   "ig/kloperisos/18081433952765493",
   "ig/kloperisos/18148993132511717",
   "ig/kloperisos/17917831416596694",
-  "ig/kloperisos/18187799302438271"
+  "ig/kloperisos/18187799302438271",
+  "ig/kloperisos/17900134356418542"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -187,7 +188,8 @@
   "8d843830789887c7",
   "3d6d6d6cfcf68fe7",
   "383e7571f5cb4f87",
-  "4cb5370303030307"
+  "4cb5370303030307",
+  "2d6967625ad35357"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -304,7 +306,8 @@
   "ig/kloperisos/17929061181446226",
   "ig/kloperisos/17958894243324136",
   "ig/kloperisos/18155933797553310",
-  "ig/kloperisos/18121744141801866"
+  "ig/kloperisos/18121744141801866",
+  "ig/kloperisos/18170997628492304"
  ],
  "posted": [
   {
@@ -804,9 +807,15 @@
    "media_id": "17924905035245949",
    "link": "https://www.instagram.com/reel/DhC4ZV3N5Cu/",
    "time": "2026-12-17 10:40"
+  },
+  {
+   "post": "ig/kloperisos/18187799302438271",
+   "media_id": "18151510285602488",
+   "link": "https://www.instagram.com/reel/DhC_TnTh3Gq/",
+   "time": "2026-12-17 11:40"
   }
  ],
- "runs": 88,
+ "runs": 89,
  "token_checked": "2026-12-17",
  "frames": [
   {
@@ -5008,13 +5017,45 @@
     "d8c8d0c88cc8a0c4"
    ],
    "a": "TFOftbVWyqoi2puWZExS853kOytotZsqVNVrFyn4lia1JUrclJfW8lhNqS9t85Kklp1VS2qakqZdV634c0VqqtXzohu7JSseIvtSratUZI0rS62ukht65FbMrJtbOaVmQs29mi01dOKrnKtDDUnSnHUTjLE7U9JupJBLR6zOEzRrS9S0UUxqgpIr69AUv9Woanx1k41MaZKS3ZKD5VS62RFTSc4qRdKs9b2WM9bapJxg51NrJDyNtAvC8rysSVsnrEVSs0nNpDRTaxtSrFYy1YWqWilJw7bSTE6tkLMlU8kpVtZoLTG0t0RuqKaNl3IOdGStSFK9U+Gkw4tZVJ5LMStF1Kik21sHsbTJ2G3TirGURrbhWRxWz61tqhBEz3EwmjM5zoK9uWOGkky1SEqkobexWVy2bovxqSFSG1JNrdRUtJSfa+G6lEpYtbKqjFW8n1KZ5ZWzf0wLLUiztE4THw1t9FRSqykMrFH3qA0lKUKWY4acUpZVqNItrvNZr6gtFlltoqLaVS1Ylq9zliPU6yuv+LEXWlSRtRhW7qmKLHc2iJIWpMIxMV1OSo7BPFpZnbV2alIaiWVsrdPazWbWJai1U1tpb5a4WlOpLe7M1rOUnWpp6d6M26Sm"
+  },
+  {
+   "post": "ig/kloperisos/17900134356418542",
+   "h": [
+    "f07878703191949c",
+    "e5e7c19b9bb9b3d2",
+    "cccde587db9bab33",
+    "eccccde7c28999a9",
+    "efe6e7f3c3e4cc44",
+    "ede6e2f3f3e0ccc4",
+    "f3c351517349e847",
+    "69c0c46c6c6c644d",
+    "647462627632b333",
+    "7b3a70b1b19919d9",
+    "3f59599898d98ccc",
+    "c79ed6deee666667",
+    "63ef6323b3dbd9d9",
+    "98f792da7934247c",
+    "dcfd6c6457dbdbdb",
+    "b9f39ada79246c6c",
+    "2161cfcfcf66b6b7",
+    "37e3a79ed6de6e66",
+    "5f9707acacbccccc",
+    "5ee707391d7c9898",
+    "d6cf171959599899",
+    "febf07391d789898",
+    "ff9f0badac98dccc",
+    "cf071dacbcdccccc",
+    "0ed6de6e66664776",
+    "f078787438818c8c"
+   ],
+   "a": "Qsmlm8ak5NRbarW9ajHbyqlG7GlWtgpdpWRUyiusZlWSsVneJa6HsaZqpNwza0wHsZhaNEVPk5prIQQtWV6j9iaBTKyklnRpy1anubXuUiup1DVjHWw4skYymtuWvNsJrYZ2abA5Q8dCWikprtQti6EjFv7ghdqcDPrLQTWlanIuOhy+eE+sodfAs1ZnqRmRTndiSp2gXl6c1MsqM8dYbSZqqbVbnPBR580Km9LiqXQ0Yxe6qrwF6gydsEZJqbbCk1QpKzcRyMY="
   }
  ],
  "ready": {
-  "cid": "17957272905085116",
-  "post": "ig/kloperisos/18187799302438271",
-  "caption": "Когда посоветовали нормальный шампунь",
-  "at": 1797504161.8179395
+  "cid": "17957287437085116",
+  "post": "ig/kloperisos/17900134356418542",
+  "caption": "POV: в магазине выбираешь гель для душа",
+  "at": 1797507735.4130585
  },
  "short": [
   "ig/lampkrug/18179101348457238",

@@ -225,7 +225,8 @@
   "ig/kloperisos/17932791792184166",
   "ig/kloperisos/18358694653271737",
   "ig/kloperisos/18122798597076058",
-  "ig/kloperisos/17981135832150231"
+  "ig/kloperisos/17981135832150231",
+  "ig/kloperisos/18121451474143571"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -454,7 +455,8 @@
   "1f3b5acead89591f",
   "31313d3312969f8f",
   "6f5fded9e9735107",
-  "999b9b8191012193"
+  "999b9b8191012193",
+  "290b15b123674616"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1866,15 +1868,21 @@
    "media_id": "18112015124319954",
    "link": "https://www.instagram.com/reel/DhC4wbfNc-d/",
    "time": "2026-12-17 10:41"
+  },
+  {
+   "post": "ig/kloperisos/17981135832150231",
+   "media_id": "17895974922453083",
+   "link": "https://www.instagram.com/reel/DhC_nmxQkUK/",
+   "time": "2026-12-17 11:41"
   }
  ],
  "token_checked": "2026-12-17",
- "runs": 198,
+ "runs": 199,
  "ready": {
-  "cid": "17959080714055818",
-  "post": "ig/kloperisos/17981135832150231",
-  "caption": "Когда нашел идеальный пирог",
-  "at": 1797504325.4256568
+  "cid": "17959090824055818",
+  "post": "ig/kloperisos/18121451474143571",
+  "caption": "Когда пошел на утреннюю зарядку",
+  "at": 1797507904.0589066
  },
  "frames": [
   {
@@ -8924,6 +8932,49 @@
     "787470b8839c8ac0"
    ],
    "a": "VlI9DPaDTFFKzSnWq2xVt6QHc4hrRkTxWEUyvovZxNjHQ1SsmVKqajsFxcZa2augy2tV0a4GUbWqtlKpszJUVtplVcU8qToeq3Vbqy5j99rPrNkcrqakYVm2So3R0naYyk62NEiZkmqtFDk55uBlx6vEuFaSq03EXRultIZKGV1m5b0K3Rq2kGoG1W5ZW660Zsmo5bxyl1qyuk5NxC2dqmnBuYVjlpJK0iC95S3xKEZSmoy9jm5zY9gZztqZZaXP1prSZkW5WlopNaYqnJRjSxo1vdQjq9my3MRvKyxben3iolaaSVUurlIo5bMZbZwiNFFLjKx1U+ulVAypYiKVSVOarMVZq6I0nehbK6TwWqtX1N1UMxQ="
+  },
+  {
+   "post": "ig/kloperisos/18121451474143571",
+   "h": [
+    "7148c48ca4eb8fde",
+    "bdb5aa6ac287c797",
+    "5e5a31357143c3e3",
+    "5a15357143c3e793",
+    "b2a56d45c3c78e3e",
+    "a36968d287c79f3e",
+    "666aea878787337b",
+    "4650d185878e2666",
+    "46d0d58587862663",
+    "c4d5d50d0f8e66e3",
+    "2baa1e1f1c5858fb",
+    "d7cf9f1633befc79",
+    "2486830306021207",
+    "83c1c0e0f81ece7e",
+    "993016060687c686",
+    "6705db36ef6d3ebc",
+    "678d5b37ef6d36bc",
+    "2a4855d58d8f8e1a",
+    "7ac8d5a50f0f1e18",
+    "da8da58f0b0f0ce6",
+    "c895950f0f0e66e7",
+    "ccd5d50f0f0e1a98",
+    "ccd5950d0f1e1a98",
+    "4ad5d58d0f8e26e6",
+    "dc3123674da4f7ff",
+    "6855d58f8f8e1e58",
+    "95abab1a171c3c30",
+    "ab5257143f389898",
+    "9616177970787ddc",
+    "757571e18fc8c891",
+    "b1b33322f4908003",
+    "a3222262e4000006",
+    "ababe2c23e919022",
+    "a6ae8ebeba395db5",
+    "4892929fd7c78f3b",
+    "593918b553913327",
+    "70787879f1c3ccca"
+   ],
+   "a": "knBpj65pdVNchFF/mq2panVVlWKqM02WsiExVpKIKa/adrSc63kxY91O2FQlmaqrTmJRenqVvspUFaWoWtMlTUbKKDVhNd6qybq9RTFXHM/HVGYllN8ZeOqWJq/xZIrfZhPZvOzqImWfUuuAlU6wOwfV60yY+xUttta5Gk5HbaxLnaZwE9JNZOpOpeWXI0raliqcoiXKaVXcIp3FJw/JUjJNKalZxJRSuaWSqkjVbFoWL80ujrkzWnMEBtXpCtBHt5Bo/aOcmGNnDVuRZm5OOiNZJStqH7mFrGtp0tNGjjkxxpa6WshnOZ1VI8XirdxzIxzN4bBkS0Pamiy1o3FytZpKlqI6UU2lpg5KgxV9TtchtZw6kjR4ymrqJVWZnTPL2CRsmpM1NRs="
   }
  ],
  "short": [
