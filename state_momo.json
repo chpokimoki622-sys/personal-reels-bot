@@ -227,7 +227,8 @@
   "ig/kloperisos/18122798597076058",
   "ig/kloperisos/17981135832150231",
   "ig/kloperisos/18121451474143571",
-  "ig/kloperisos/18109167863636145"
+  "ig/kloperisos/18109167863636145",
+  "ig/kloperisos/18077856440784555"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -458,7 +459,8 @@
   "6f5fded9e9735107",
   "999b9b8191012193",
   "290b15b123674616",
-  "6c9e93b371d3f167"
+  "6c9e93b371d3f167",
+  "17192b2620716117"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -624,7 +626,9 @@
   "ig/kloperisos/18123805819968012",
   "ig/kloperisos/18652336750030257",
   "ig/kloperisos/17999522207840817",
-  "ig/kloperisos/18109738373201346"
+  "ig/kloperisos/18109738373201346",
+  "ig/kloperisos/17996781414067023",
+  "ig/kloperisos/18110171048355249"
  ],
  "posted": [
   {
@@ -1885,15 +1889,21 @@
    "media_id": "18391705159238586",
    "link": "https://www.instagram.com/reel/DhDGbfxhOXb/",
    "time": "2026-12-17 12:41"
+  },
+  {
+   "post": "ig/kloperisos/18109167863636145",
+   "media_id": "18465807145192246",
+   "link": "https://www.instagram.com/reel/DhDNLrOTstP/",
+   "time": "2026-12-17 13:41"
   }
  ],
  "token_checked": "2026-12-17",
- "runs": 200,
+ "runs": 201,
  "ready": {
-  "cid": "17959107303055818",
-  "post": "ig/kloperisos/18109167863636145",
-  "caption": "Когда доверил другу выбрать маршрут",
-  "at": 1797511433.7430356
+  "cid": "17959122966055818",
+  "post": "ig/kloperisos/18077856440784555",
+  "caption": "POV: едешь с горки",
+  "at": 1797515055.25283
  },
  "frames": [
   {
@@ -9021,6 +9031,42 @@
     "f8f871b898e0e0c8"
    ],
    "a": "NXUldXrJ1+rMltsKIfXkBdqKp6VKPFVKqo5dNbBVoopIBXd6jHpZeqWUmZWp7fFJLtXNZdG7CmXttnNLrZVWKsBqrdm2g1ttJvYiddSK2Spmhph4lFVtdRLauqqlkltMpqs9BdvipVRUplsLJddOCqh12opLazW1lKPrlEVXa3nWDhN8bmOM/TO2tVPKrHySj4WyTMh0Ebr1xTKLj6VsicpKJTXV4nqCLFGqZrW11pRVa+skCFdn2V41I7WXenGFp9UsMjRlw1rMotvKcoXuitppHHVrStmJlN2qLGkzVsaxsQAAAAA="
+  },
+  {
+   "post": "ig/kloperisos/18077856440784555",
+   "h": [
+    "7878f479b1b08c9a",
+    "1a07676360a020c0",
+    "cc5e592323a1d050",
+    "4ced86a23832b3b0",
+    "d0603aa43c36b6b1",
+    "86125c6435139492",
+    "6324d2e3a4109793",
+    "384b2d20a63b1999",
+    "8ebaa663919c59cb",
+    "24a766c3c4a8e074",
+    "62e4c0e9b1707a77",
+    "afa2a1f07a73764c",
+    "6421b1f276766ce1",
+    "4662a1f6f6766181",
+    "2e6131b2e3767ee4",
+    "ad6623b1eb6b7374",
+    "89291099ed353d1a",
+    "cd99194cb4181c19",
+    "cccc915c749a181b",
+    "c9c991d964b41c1c",
+    "c9a9a46164941d1a",
+    "54dca4a42410181c",
+    "062666d4d61e0f0b",
+    "481d1919616d3515",
+    "9b131b9d5d9ba96f",
+    "93939b9b0b1b9992",
+    "939b9a9d1b1b1b1b",
+    "672386c6e4e687e7",
+    "4a20303c3c34d288",
+    "787878389cf89c88"
+   ],
+   "a": "rK6RLVLTqVWUO66ClTpKYRXeszHsxshu07UuY1LpzJo9bCbTKcVyHEmjtorqpdN6zRU8mqqtOmvF3FYnkeyrMGTOUG2Xla6lyVg2E0patartJCWrCluyNcV6UqoKRdWYbGaNUpKmsBtMuJJdZ6aHuVxibJmpVsi7G8vyJOA0kskrllVjRaNaS45JtZZyj7y6CUxPsbbWmSfNSDKqQD3qxog71lQh7Wnr11Qoq1p0MtkN5aw2XtrR0DMtmlpsx5Z5UbHVUi6pDI3TtmdX0OmejErWZy+2JtheLSETXebkGwqcTEMfvOBLnfaMSjI="
   }
  ],
  "short": [
