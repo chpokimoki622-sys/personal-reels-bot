@@ -155,8 +155,9 @@ def candidates(cfg, state=None):
             ps = ig_posts(cfg, u, state=state, check_banner=u in (cfg.ig_check_banner or []))
             for p in ps:
                 p["trim_top"] = float((cfg.ig_trim_top or {}).get(u, 0))
-            hits = [p for p in ps if p["views"] >= min_views]
-            log.info("  @%s: %d видео, из них %d набрали от %d просмотров", u, len(ps), len(hits), min_views)
+            need = int((cfg.ig_min_views or {}).get(u, min_views))  # a source may have its own bar (kloperisos: none)
+            hits = [p for p in ps if p["views"] >= need]
+            log.info("  @%s: %d видео, из них %d набрали от %d просмотров", u, len(ps), len(hits), need)
             ig += hits
     # fresh hits first: memes that took off in the last days are what people are watching right now
     ig.sort(key=lambda p: p.get("when") or "", reverse=True)
