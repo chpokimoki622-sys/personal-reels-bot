@@ -155,7 +155,8 @@
   "ig/reelvaultru/18114354347351476",
   "ig/reelvaultru/18363381175172303",
   "ig/lampkrug/18124422565951702",
-  "ig/lampkrug/17882207871566737"
+  "ig/lampkrug/17882207871566737",
+  "ig/lampkrug/17974402484965376"
  ],
  "hashes": [
   "181c181818183c30",
@@ -313,7 +314,8 @@
   "0f1de2e6e7e26761",
   "171975f5dadb5b0b",
   "d4dc9d9d4362c8e8",
-  "eca6a63693b7bc3c"
+  "eca6a63693b7bc3c",
+  "dc9e5e3e3e8eaef0"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1356,15 +1358,21 @@
    "media_id": "18124560563082011",
    "link": "https://www.instagram.com/reel/DhDv1pCAXJo/",
    "time": "2026-12-17 17:46"
+  },
+  {
+   "post": "ig/lampkrug/17882207871566737",
+   "media_id": "18147944167613762",
+   "link": "https://www.instagram.com/reel/DhDv8JbAAh7/",
+   "time": "2026-12-17 18:41"
   }
  ],
- "runs": 178,
+ "runs": 179,
  "token_checked": "2026-12-17",
  "ready": {
-  "cid": "18005666930840354",
-  "post": "ig/lampkrug/17882207871566737",
-  "caption": "Когда взял много пива",
-  "at": 1797529659.6897156
+  "cid": "18005678777840354",
+  "post": "ig/lampkrug/17974402484965376",
+  "caption": "Когда вышел в центр в золотых доспехах",
+  "at": 1797533151.0124102
  },
  "frames": [
   {
@@ -7401,6 +7409,38 @@
     "93132323a686e263"
    ],
    "a": "FC/e01ZnW56sENJpqwqkllZlW8lt8glmdqqL4WZelKehNzO5zDJoz63g0UVbOS5SYyW1ypNCmLJInTdD2DJmrUkfrAo2eUmFteFSRpKbZnXETzG6K5VP62VNsrjMwlk7vq2zdFhN9Wu21k24rDJbr4xXptipyjYlW6mh5meYpqrKCnXVaTHO2pAUDeuWUE0nIw3v4NTr6NIcaTnaxyWk1HErd9GLpr5GCtlnPcnhlE46trUho9qKIVGiZiWqS9eitVCRWmspCS3ekm3RaSUrC1oq"
+  },
+  {
+   "post": "ig/lampkrug/17974402484965376",
+   "h": [
+    "9b130f29f79f0ec6",
+    "565676165f1f0f71",
+    "4d6de5a56d6e9e0f",
+    "3c349cccccb69eaf",
+    "36763686968ef63c",
+    "595a2e8ecb8e87d8",
+    "6c3c7c286965e3e6",
+    "b391b9b99d2c313b",
+    "1d2c58486cdf9c1c",
+    "2fbfbcacdada9636",
+    "8c8e8e962c98901c",
+    "e3e5e1c3ce0e1616",
+    "4c574d19980e2e6e",
+    "9bac8fb0323a5b5c",
+    "2b686a33b31a575e",
+    "ac2b6b9cd91fbf3d",
+    "3906a6591b0f1e1e",
+    "3a86654d16262727",
+    "4e174d4846262727",
+    "4c054b182e6d6f6c",
+    "0c0d5b18264d4f6c",
+    "1c2c5b1a2e4f4f6d",
+    "350a5a324c4f4b4d",
+    "315868611a9697d9",
+    "938725a7b0f4da8e",
+    "6de9a9781c47e0e4"
+   ],
+   "a": "W7m2UTItlZZSmetKFDI9pelFFx1Tu7RspVZMXZJytNhXra4tqelUaicVUa3c2mKuKVWWlkprsVAmZdUGSIeTkq3hYG1MyJMuZH0TtyWm3GzSccS6MU1lu7xOySVaMxYcVuFqubVOVEW5GSu+tdZLwRB1qgq1ZlmVQpaph1RytKYaeeoYT1m1sqtsOW3Ck5Q6O+xFbaqTRNNZSbOapGU3OkubpGxarpOWLGE2PKlYKqalVqt4UuudzTnl5dJKvjmN0ppVdq7HJT0="
   }
  ],
  "short": [

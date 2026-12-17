@@ -6,7 +6,8 @@
   "ig/kloperisos/18109167863636145",
   "ig/kloperisos/18135003637793582",
   "ig/reel_flux/18068435228703748",
-  "ig/tapoch_kaa/17922285090515585"
+  "ig/tapoch_kaa/17922285090515585",
+  "ig/lampkrug/17984730618153590"
  ],
  "hashes": [],
  "rejected": [],
@@ -66,7 +67,15 @@
    "from": "Дельфи",
    "time": "2026-12-17 16:51",
    "qday": "2026-12-17"
+  },
+  {
+   "post": "ig/lampkrug/17984730618153590",
+   "media_id": "wsPYTC54rg4",
+   "link": "https://youtube.com/shorts/wsPYTC54rg4",
+   "from": "Дельфи",
+   "time": "2026-12-17 18:46",
+   "qday": "2026-12-17"
   }
  ],
- "runs": 7
+ "runs": 8
 }

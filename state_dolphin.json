@@ -213,7 +213,8 @@
   "ig/lampkrug/18104123849410010",
   "ig/tapoch_kaa/17922285090515585",
   "ig/playr.ok/18200858662403884",
-  "ig/funasta02/18114115748242138"
+  "ig/funasta02/18114115748242138",
+  "ig/lampkrug/17984730618153590"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -429,7 +430,8 @@
   "ffc9cdf8e0f5f4f8",
   "3ffdfcb8a4b4b55c",
   "d9c98d86c6c43868",
-  "e6b5b492909194e4"
+  "e6b5b492909194e4",
+  "f9f9b8b9999a9ee8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -598,7 +600,18 @@
   "ig/tapoch_kaa/17922285090515585",
   "ig/playr.ok/18617317717064312",
   "ig/playr.ok/18505419907106367",
-  "ig/playr.ok/18140833615743231"
+  "ig/playr.ok/18140833615743231",
+  "ig/reel_flux/18145808239617942",
+  "ig/lampkrug/17914316958656441",
+  "ig/lampkrug/18039135587850989",
+  "ig/lampkrug/17926772226464045",
+  "ig/lampkrug/17967538386250001",
+  "ig/funasta02/17985014979140281",
+  "ig/cool_kryg/17890392063626223",
+  "ig/spider_mem_fun/17981768682150771",
+  "ig/vikushii66/18039771419884593",
+  "ig/gus_krug/17970872118252875",
+  "ig/lampkrug/18179101348457238"
  ],
  "posted": [
   {
@@ -1782,19 +1795,25 @@
    "media_id": "18134418571913255",
    "link": "https://www.instagram.com/reel/DhDpS9ZRuzM/",
    "time": "2026-12-17 17:41"
+  },
+  {
+   "post": "ig/funasta02/18114115748242138",
+   "media_id": "18637335670065126",
+   "link": "https://www.instagram.com/reel/DhDvwO-gUY_/",
+   "time": "2026-12-17 18:41"
   }
  ],
- "runs": 204,
+ "runs": 205,
  "token_checked": "2026-12-17",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118337551946617",
-  "post": "ig/funasta02/18114115748242138",
-  "caption": "Когда нашла дешевле напротив",
-  "at": 1797529565.0080783
+  "cid": "18118347790946617",
+  "post": "ig/lampkrug/17984730618153590",
+  "caption": "Когда забыл, как работают двери",
+  "at": 1797533100.0160432
  },
  "frames": [
   {
@@ -9085,6 +9104,37 @@
     "73793da5e5595953"
    ],
    "a": "9smFZa5SUphtH6qi1JqZZJNxb49InVJbrTVjybVqXHZYjW0ZtDK2pk1GjI7ZnDtylr1kQZQ764ZESxuUlFZLK+6Z1MYr/dG6t3Eqpzibl0ZYne2ppLNa17cx2DjZ3KS0n2txNWnZXu+yxqmYbY5UUZOSawXJ6aacuh5c5WlJJLW0xlYxU05JbrS9bMVZoZZcSmpxlSarrlBZpaVChnopjzyJ03KupVslk1uwWmmjSHWlQg67XPrazSYUaWlaVqeqFS2YkGLvNc+XZErbJXubpKbZVqs9FUVaWie3slGNqZhWd62Wpk9JC9DUZy1GMs7CnCmVlmFNOcnTdnK7wKnn7JmTSkg1sw=="
+  },
+  {
+   "post": "ig/lampkrug/17984730618153590",
+   "h": [
+    "f97d6c18f8b29b12",
+    "7878686878189a93",
+    "7878687898189a93",
+    "78786878d80c9a93",
+    "7878686ce6068e9f",
+    "78786872f3129697",
+    "78786878f3129697",
+    "7878687af3139397",
+    "78786878f9119393",
+    "78786878f8199393",
+    "78786878f8199393",
+    "78786878f9199293",
+    "7878686ef6069693",
+    "78786878f3079393",
+    "78786878f3139393",
+    "7878687af3129793",
+    "78786878f2068683",
+    "7878646cee068f8b",
+    "78786878d00c8e9b",
+    "78786874d01c8f9b",
+    "78786878f01c8e9b",
+    "78786878f01c8f9b",
+    "78786878f01c8e9b",
+    "78786878f01c8f9b",
+    "78786878f81c8f9b"
+   ],
+   "a": "O0uclNKqL1dZNiZJ2541qMwz06ys0hozZZ2rTbJbVabjEia9WcqslXNalOlbJ5Taa2IatbJaLaKZmXTBpTYWWamFRmzL+h3DtjYlacO8qtvRjY5gezzNYqbRGIZzaqRulhVLW16xVpZqiZukrWpuUR1mqKt2llbZx6WbtqxzVluJrqlVHEdXLSsOb3FUmjatpK1SUmtJiTKNq2RHWq0tW7Kl7ZKmalc1Eiu0llb9WmqpYCaR0mqtJVQqrlZTch6V"
   }
  ],
  "short": [

@@ -99,7 +99,8 @@
   "ig/reel_flux/18493281295115144",
   "ig/krugooc/18048710336834347",
   "ig/wedmydblya/18090174968711274",
-  "ig/krugooc/18347879704260550"
+  "ig/krugooc/18347879704260550",
+  "ig/wedmydblya/18096370451231196"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -201,7 +202,8 @@
   "2756c1e3bcf0bc58",
   "cc8e8e1e968e96ec",
   "4fadac28eeb32f1f",
-  "98ac1c1e0b2bb4f0"
+  "98ac1c1e0b2bb4f0",
+  "61e6b6b636366327"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -334,7 +336,11 @@
   "ig/krugooc/18142842226730812",
   "ig/wedmydblya/18479824378187988",
   "ig/tein.444k/18137287964494286",
-  "ig/vikushii66/18242932753321308"
+  "ig/vikushii66/18242932753321308",
+  "ig/wedmydblya/18125909341953923",
+  "ig/funasta02/18119044085112146",
+  "ig/cool_kryg/17916177192589094",
+  "ig/reelvaultru/18117993509140460"
  ],
  "posted": [
   {
@@ -876,9 +882,15 @@
    "media_id": "18136618627759787",
    "link": "https://www.instagram.com/reel/DhDohJ-RWh7/",
    "time": "2026-12-17 17:40"
+  },
+  {
+   "post": "ig/krugooc/18347879704260550",
+   "media_id": "18135533815759709",
+   "link": "https://www.instagram.com/reel/DhDvUlGgxt_/",
+   "time": "2026-12-17 18:40"
   }
  ],
- "runs": 95,
+ "runs": 96,
  "token_checked": "2026-12-17",
  "frames": [
   {
@@ -5326,13 +5338,50 @@
     "1c1e0b2f2d74606c"
    ],
    "a": "sJkaRySPyXJSPStOJdGWxngksqLLTG6kObO1c5SySG12EbvOTdekpZKGOl5NOqnSpNRSrZtCKrTlSNbSlXFZayqdBioDRdHZdJKLLaSkWlt7m3NW7PLjrRVWaqzGmUlJO7IxNlnTHGnO1eG2OzuuDEXabK0YMyPSzK3jHFmlpsPqsFTPFUNrNPVEmshtM1pGzaq3ibgZZo2tZltxk0wpshbNjEZwopftyVxtpDITpWJKvcR0chqLzs21"
+  },
+  {
+   "post": "ig/wedmydblya/18096370451231196",
+   "h": [
+    "5868741a66e08187",
+    "46672723233323e1",
+    "47676763636363c3",
+    "476666464647c383",
+    "99793d5dc0001c07",
+    "1987830020101008",
+    "78f0e60710020010",
+    "3ca6e08c0e234946",
+    "a730c6870393e7be",
+    "974f9c99a1c0890f",
+    "03fe02c8e0f08c07",
+    "b0b020448009c918",
+    "0d0c0f8385060617",
+    "06e7c6c3c3824b47",
+    "e3e303192191f1b1",
+    "844647e3e2a7a3c3",
+    "c66623e323036606",
+    "41e13101a3e1e4cc",
+    "fbfc86f0f991b303",
+    "f93b06860c1878f9",
+    "03e31fbac26345ce",
+    "ecada6b3939c9999",
+    "263a6b3969646626",
+    "0d9d9d9d9d8c84cd",
+    "0c0ffe0080c29144",
+    "0c0f8f9c8c8c9626",
+    "f8bc07a39881879e",
+    "dce6868e86eecf8e",
+    "034161a181e131c0",
+    "33613538600e969c",
+    "0020c93c249964c8"
+   ],
+   "a": "mjZMpauUURiZUFY32pSorHdtrcJcNDLX24vNbrcaqOQaJ5VKVMWmut1kTdGxOm/kmbAsD6I6nUocNWtKVbwqo8tSU7q1Zm1HlpwtEx3JWrhGU6nF9bKmDZrWVrMjbCya1uGWHG2WW3gMl7OdTmqaWjXFrbQzslLrqVTWzB1xYqpdwtqRUi80Vay3k5VbaqVuVMmucUu67EYTaVYzqczRmkYtKsHUSqm1JlUxN85alg5JcL2tZG0zstwWkfhMJjrFY6SdyGo7SteSUFVuxpYqORXLuKJsVY1pUlQzqmeVTlq4fYymMWkhwzpbWLXa7DXlSruJSg=="
   }
  ],
  "ready": {
-  "cid": "17957375280085116",
-  "post": "ig/krugooc/18347879704260550",
-  "caption": "POV: когда заказываешь такси в час пик",
-  "at": 1797529335.7727757
+  "cid": "17957388747085116",
+  "post": "ig/wedmydblya/18096370451231196",
+  "caption": "POV: ты на пляже",
+  "at": 1797532952.4309733
  },
  "short": [
   "ig/lampkrug/18179101348457238",

@@ -232,7 +232,8 @@
   "ig/wedmydblya/18148748500623911",
   "ig/reelvaultru/18203046865392985",
   "ig/funasta02/17961400470335113",
-  "ig/reel_flux/18140626633565077"
+  "ig/reel_flux/18140626633565077",
+  "ig/tein.444k/18093298067281149"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -468,7 +469,8 @@
   "6d1213115a6e6927",
   "2d6d6c68686c6064",
   "fc70346d79d93bbe",
-  "098d0d9f66765666"
+  "098d0d9f66765666",
+  "e0c532f3921133f3"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -640,7 +642,9 @@
   "ig/vikushii66/18237827677323975",
   "ig/tein.444k/17920352097559623",
   "ig/spider_mem_fun/18086673437725927",
-  "ig/cool_kryg/18104575751540621"
+  "ig/cool_kryg/18104575751540621",
+  "ig/vikushii66/18344201086279257",
+  "ig/reel_flux/18122297279101478"
  ],
  "posted": [
   {
@@ -1931,15 +1935,21 @@
    "media_id": "17935131804426200",
    "link": "https://www.instagram.com/reel/DhDoyYPxJGo/",
    "time": "2026-12-17 17:41"
+  },
+  {
+   "post": "ig/reel_flux/18140626633565077",
+   "media_id": "18102641507440419",
+   "link": "https://www.instagram.com/reel/DhDvlKqgZLh/",
+   "time": "2026-12-17 18:40"
   }
  ],
  "token_checked": "2026-12-17",
- "runs": 205,
+ "runs": 206,
  "ready": {
-  "cid": "17959184406055818",
-  "post": "ig/reel_flux/18140626633565077",
-  "caption": "POV: летишь на самолете студентов",
-  "at": 1797529468.2577503
+  "cid": "17959195893055818",
+  "post": "ig/tein.444k/18093298067281149",
+  "caption": "Когда тебя зажевал электросамокат",
+  "at": 1797533031.1136243
  },
  "frames": [
   {
@@ -9257,6 +9267,48 @@
     "284c4260723c1cec"
    ],
    "a": "tdTqGpWUamjW8ZxEqb5qGavqdbNSlqktrRC6Z3aSUkbJJVZKqbCt1JSuiegl0VYmYWOSWCoOlXkFL1rUscnFLnorz9StlHibhGRSUkuHraq1GGtVlSnq6jdC1bVo2eJkW7qtNZZCW7UtidJSJSvS1RUMSqMu7tFVZiutm1aNuWZmurHTs9ZcLUppr57MAiOVkYpMZKaaW+m5srJwjQxr25W2asBAOTxiaq2VzEpUtKJBWW3jljApD3pnmLhGx2kmijNpWbR0lM3LkpG9pk9ZJEreJmHpnDTjNVWaLseVlUo="
+  },
+  {
+   "post": "ig/tein.444k/18093298067281149",
+   "h": [
+    "8282c185c8606821",
+    "8042c1c0a07373f3",
+    "b47159d97168c093",
+    "a77666a69c4c3c38",
+    "a271dd8eae6e6f5d",
+    "5b5bdb5959d1517a",
+    "96bf5f5d9bb65595",
+    "9797171792910d63",
+    "9792072717910966",
+    "8d2e0f6727211347",
+    "890d0f2b079e0e6c",
+    "918d090b868c2c2c",
+    "13594d490d0c1c58",
+    "13030e130e0c9c58",
+    "b6131b1b160e0c58",
+    "e603330b0f5f1e0c",
+    "e7abab2d253f3f2f",
+    "4692938b8fcb0383",
+    "4dc7c78d91836763",
+    "ae4e47411909cdc3",
+    "8fcfc6ee8644c0c4",
+    "4cec32729c3c68e8",
+    "3c3cdc12f288c4c0",
+    "34b4888d0c2e1f9b",
+    "1c626333383c7878",
+    "4999590f32722220",
+    "247c1819984cc8c9",
+    "2139223333303001",
+    "245c1819b9301021",
+    "235303078b190c04",
+    "32d9f37370636346",
+    "2c2c06c6840e0e06",
+    "3120018bc2040521",
+    "7c7870b0b0301009",
+    "f3f3e1e0f0703002",
+    "f3e3c0e0e1606014"
+   ],
+   "a": "ahecyFLcVSOv5e+klFmI8FMrtSZKmqw1NdlaanHZ7GOlWlIgOV3jFkptnBocTUIXWr2vcrWuTNUsa7I8U2KtUdM4mqRryzBWLSiY8WVtlIbaetS6zrq1ZUqKMdfaoIU9LkN6qlnaJTU5xXOmx5UqbZQmWsotnbW1YExPqoZWk6tSla1qWZNC6ru1bAqhFWq1VMqc7qupjVTWllOqLdlna+ySEtWJoEZeJrbamChmqVJaYWVlLJpplZZKTKIxdZ0OlNaoSTuTSeRiPBzlpeK4qrZQSEfSGqSs1yU21HOKrTVcYtJdo7otR5ap2pXUYnuNrVNr40jOlTOsjLN6ZbVcg5ZL+zCF1YZFYr7RUjWr6TUYkVdKpmxxpJU7Spo="
   }
  ],
  "short": [
