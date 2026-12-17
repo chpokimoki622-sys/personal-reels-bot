@@ -342,6 +342,16 @@ def make(cfg, state, want, cache_state=None):
     return made
 
 
+def _run_hour():
+    """The hour of this run's slot by Tashkent time: runs start at hh:40, so hh:35–(hh+1):29 all count as hh."""
+    import datetime
+    from zoneinfo import ZoneInfo
+    return (datetime.datetime.fromtimestamp(RUN_START, ZoneInfo("Asia/Tashkent")) - datetime.timedelta(minutes=30)).hour
+
+
+RUN_START = time.time()
+
+
 def gate(cfg, state, who):
     """Does this channel post in this run? (pause, keys, every N-th run, no two posts too close together)"""
     yt = cfg.platform == "youtube"
@@ -353,6 +363,10 @@ def gate(cfg, state, who):
         return False
     if not yt and not insta.token(cfg, state):
         log.info("%s: Instagram ещё не подключён — пропускаю запуск", who)
+        return False
+    if cfg.post_hours and _run_hour() not in cfg.post_hours:  # posts only in the runs of these hours
+        log.info("%s: в запуск %d:40 не публикую (только в %s:40)", who, _run_hour(),
+                 ", ".join(str(h) for h in cfg.post_hours))
         return False
     every = int(cfg.every or 1)  # an extra channel may post only in every N-th run (saves GitHub minutes)
     if cfg.thrifty and SAVING:  # the month's free GitHub minutes would not last — this channel posts less for now
