@@ -93,7 +93,8 @@
   "ig/kloperisos/18148993132511717",
   "ig/kloperisos/17917831416596694",
   "ig/kloperisos/18187799302438271",
-  "ig/kloperisos/17900134356418542"
+  "ig/kloperisos/17900134356418542",
+  "ig/kloperisos/18014222315774487"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -189,7 +190,8 @@
   "3d6d6d6cfcf68fe7",
   "383e7571f5cb4f87",
   "4cb5370303030307",
-  "2d6967625ad35357"
+  "2d6967625ad35357",
+  "3b5591c143873517"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -307,7 +309,9 @@
   "ig/kloperisos/17958894243324136",
   "ig/kloperisos/18155933797553310",
   "ig/kloperisos/18121744141801866",
-  "ig/kloperisos/18170997628492304"
+  "ig/kloperisos/18170997628492304",
+  "ig/kloperisos/18098781248171697",
+  "ig/kloperisos/18029294516945402"
  ],
  "posted": [
   {
@@ -813,9 +817,15 @@
    "media_id": "18151510285602488",
    "link": "https://www.instagram.com/reel/DhC_TnTh3Gq/",
    "time": "2026-12-17 11:40"
+  },
+  {
+   "post": "ig/kloperisos/17900134356418542",
+   "media_id": "18224639656346341",
+   "link": "https://www.instagram.com/reel/DhDGIM9OGdE/",
+   "time": "2026-12-17 12:40"
   }
  ],
- "runs": 89,
+ "runs": 90,
  "token_checked": "2026-12-17",
  "frames": [
   {
@@ -5049,13 +5059,44 @@
     "f078787438818c8c"
    ],
    "a": "Qsmlm8ak5NRbarW9ajHbyqlG7GlWtgpdpWRUyiusZlWSsVneJa6HsaZqpNwza0wHsZhaNEVPk5prIQQtWV6j9iaBTKyklnRpy1anubXuUiup1DVjHWw4skYymtuWvNsJrYZ2abA5Q8dCWikprtQti6EjFv7ghdqcDPrLQTWlanIuOhy+eE+sodfAs1ZnqRmRTndiSp2gXl6c1MsqM8dYbSZqqbVbnPBR580Km9LiqXQ0Yxe6qrwF6gydsEZJqbbCk1QpKzcRyMY="
+  },
+  {
+   "post": "ig/kloperisos/18014222315774487",
+   "h": [
+    "d87878188183840a",
+    "d672580113132262",
+    "7672480713232266",
+    "c472900632224266",
+    "c8e4100666464606",
+    "c8e0100666464606",
+    "c8e0100666c4860e",
+    "98c8200e6484844c",
+    "98c0200e6484864c",
+    "98e0004e4484460c",
+    "c8e000264644460e",
+    "c8e010264646460e",
+    "c8e0100626464226",
+    "c8e0900632464206",
+    "aae0900422622202",
+    "99a545b3a2e17058",
+    "b198bc779e866415",
+    "78e8a28302e0e143",
+    "8fcf4eec35da6230",
+    "86c787b614c96138",
+    "bc87c7ce34d8c260",
+    "788c8e8c78b892c0",
+    "780c8c9c68ba80c0",
+    "780d8c1c683284c0",
+    "f8583c18f0a08c8a"
+   ],
+   "a": "V2g1omZhzJpZHZMybOMmMqvVXQ7Y6E86t5Gn2kYz3cS5LKbaSaV2IZjaTcXG1401c2mYnmeJmJZGehOcbGFZ1cihpJI0l1mFWeuscBa9W6LWzlJPrbEM0jWaKw3WQiS5qXRbx0k8o8o07NZxa2JcpaHZF7vOYK1amqxzFSvVJTWYylzqpzQYD1fQLWV6e4ymzFUSyFVaa7i5py6NpGYmqURT1lamLbbSkLRLpilr6rTUVnEYUvsNhzq1yZN52+V2"
   }
  ],
  "ready": {
-  "cid": "17957287437085116",
-  "post": "ig/kloperisos/17900134356418542",
-  "caption": "POV: в магазине выбираешь гель для душа",
-  "at": 1797507735.4130585
+  "cid": "17957300730085116",
+  "post": "ig/kloperisos/18014222315774487",
+  "caption": "Когда пришла девушка",
+  "at": 1797511335.3104374
  },
  "short": [
   "ig/lampkrug/18179101348457238",

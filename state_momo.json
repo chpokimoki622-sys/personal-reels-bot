@@ -226,7 +226,8 @@
   "ig/kloperisos/18358694653271737",
   "ig/kloperisos/18122798597076058",
   "ig/kloperisos/17981135832150231",
-  "ig/kloperisos/18121451474143571"
+  "ig/kloperisos/18121451474143571",
+  "ig/kloperisos/18109167863636145"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -456,7 +457,8 @@
   "31313d3312969f8f",
   "6f5fded9e9735107",
   "999b9b8191012193",
-  "290b15b123674616"
+  "290b15b123674616",
+  "6c9e93b371d3f167"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -619,7 +621,10 @@
   "ig/kloperisos/17970700014229200",
   "ig/kloperisos/17919956886470740",
   "ig/kloperisos/18076851398493355",
-  "ig/kloperisos/18123805819968012"
+  "ig/kloperisos/18123805819968012",
+  "ig/kloperisos/18652336750030257",
+  "ig/kloperisos/17999522207840817",
+  "ig/kloperisos/18109738373201346"
  ],
  "posted": [
   {
@@ -1874,15 +1879,21 @@
    "media_id": "17895974922453083",
    "link": "https://www.instagram.com/reel/DhC_nmxQkUK/",
    "time": "2026-12-17 11:41"
+  },
+  {
+   "post": "ig/kloperisos/18121451474143571",
+   "media_id": "18391705159238586",
+   "link": "https://www.instagram.com/reel/DhDGbfxhOXb/",
+   "time": "2026-12-17 12:41"
   }
  ],
  "token_checked": "2026-12-17",
- "runs": 199,
+ "runs": 200,
  "ready": {
-  "cid": "17959090824055818",
-  "post": "ig/kloperisos/18121451474143571",
-  "caption": "Когда пошел на утреннюю зарядку",
-  "at": 1797507904.0589066
+  "cid": "17959107303055818",
+  "post": "ig/kloperisos/18109167863636145",
+  "caption": "Когда доверил другу выбрать маршрут",
+  "at": 1797511433.7430356
  },
  "frames": [
   {
@@ -8975,6 +8986,41 @@
     "70787879f1c3ccca"
    ],
    "a": "knBpj65pdVNchFF/mq2panVVlWKqM02WsiExVpKIKa/adrSc63kxY91O2FQlmaqrTmJRenqVvspUFaWoWtMlTUbKKDVhNd6qybq9RTFXHM/HVGYllN8ZeOqWJq/xZIrfZhPZvOzqImWfUuuAlU6wOwfV60yY+xUttta5Gk5HbaxLnaZwE9JNZOpOpeWXI0raliqcoiXKaVXcIp3FJw/JUjJNKalZxJRSuaWSqkjVbFoWL80ujrkzWnMEBtXpCtBHt5Bo/aOcmGNnDVuRZm5OOiNZJStqH7mFrGtp0tNGjjkxxpa6WshnOZ1VI8XirdxzIxzN4bBkS0Pamiy1o3FytZpKlqI6UU2lpg5KgxV9TtchtZw6kjR4ymrqJVWZnTPL2CRsmpM1NRs="
+  },
+  {
+   "post": "ig/kloperisos/18109167863636145",
+   "h": [
+    "f0787070b8818c8c",
+    "093938f8f0c6b8f0",
+    "c9293978f0c190f0",
+    "b8b2a3512173f262",
+    "f9e6e7a303717212",
+    "fef6e7e323018112",
+    "dfdee7e322111123",
+    "c60d4ff3e25341c1",
+    "3cd0cbc1f2f1d131",
+    "1b33530d7261f163",
+    "321e98b272434b2b",
+    "1d1a3265c926128e",
+    "697931c967138cc0",
+    "cd190045339acce1",
+    "250d394767328cc8",
+    "d7d97971c3660e88",
+    "3a29397387ce1b13",
+    "8494938386ce3421",
+    "9eaa317b8bce6421",
+    "2b33797383ce6634",
+    "8ba73933cbe62e36",
+    "1b263a1b63253a3a",
+    "a4cccfc745c742c6",
+    "79733323033272b3",
+    "34b58c1c18395919",
+    "368cac18387859b8",
+    "3858307070b070b1",
+    "19111b273e184d2c",
+    "f8f871b898e0e0c8"
+   ],
+   "a": "NXUldXrJ1+rMltsKIfXkBdqKp6VKPFVKqo5dNbBVoopIBXd6jHpZeqWUmZWp7fFJLtXNZdG7CmXttnNLrZVWKsBqrdm2g1ttJvYiddSK2Spmhph4lFVtdRLauqqlkltMpqs9BdvipVRUplsLJddOCqh12opLazW1lKPrlEVXa3nWDhN8bmOM/TO2tVPKrHySj4WyTMh0Ebr1xTKLj6VsicpKJTXV4nqCLFGqZrW11pRVa+skCFdn2V41I7WXenGFp9UsMjRlw1rMotvKcoXuitppHHVrStmJlN2qLGkzVsaxsQAAAAA="
   }
  ],
  "short": [
