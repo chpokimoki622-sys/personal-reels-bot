@@ -1,6 +1,6 @@
 name: run
 on:
-  # 10 запусков в день (Ташкент 11:40, 12:40, 14:40, 16:40, 18:40, 20:40, 21:40, 22:40, 23:40, 00:40) — их делает
+  # 15 запусков в день (Ташкент каждый час с 10:40 до 00:40) — их делает
   # cron-job.org (задание «Бомба и Лошадка»). Своё расписание GitHub убрано: оно опаздывало почти на час.
   workflow_dispatch:
 concurrency: bomba-run
@@ -44,6 +44,7 @@ jobs:
         env:
           BOT_CONFIG: ${{ secrets.BOT_CONFIG }}
           MEME_STATE_TOKEN: ${{ secrets.MEME_STATE_TOKEN }}
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
         run: |
           if [ -z "$BOT_CONFIG" ]; then echo "Секрет BOT_CONFIG ещё не добавлен — пропускаю запуск"; exit 0; fi
           python bot.py run

@@ -333,6 +333,8 @@ def make(cfg, state, want, cache_state=None):
                                                                  "a": sound[0] if sound else None}])[-200:]
         state.save()
         made.append((out, meta))
+        # the YouTube copy (mirror channel) re-renders this same meme on the same background with its own banner
+        MADE_NOW.append({"src": src, "round": c["round"], "bg": bg, "meta": meta, "who": cfg.name or "Бомба"})
         log.info("Готово: %s", out.name)
     state.data["rejected"] = state.data["rejected"][-3000:]
     state.data["short"] = state.data["short"][-3000:]
@@ -459,7 +461,74 @@ def prepare(cfg, state, who, cache_state=None, publish_now=False):
     return False
 
 
+MADE_NOW = []  # reels the Instagram channels rendered in this run: {src, round, bg, meta, who}
+# words YouTube does not let through in titles (the owner's experience) — such an AI caption gets a stock title
+YT_SKIP_WORDS = ("убий", "убил", "убит", "убива", "мёртв", "мертв", "труп", "смерт", "насил")
+
+
+def _quota_day():
+    """YouTube daily limits reset at midnight Pacific time (13:00 in Tashkent)."""
+    import datetime
+    from zoneinfo import ZoneInfo
+    return datetime.datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%Y-%m-%d")
+
+
+def _yt_title(cfg, caption):
+    t = (caption or "").strip()
+    if not t or any(w in t.lower() for w in YT_SKIP_WORDS):
+        t = random.choice(cfg.yt_titles or ["Мем дня 😂"])
+    tail = " " + (cfg.yt_title_tags or "#мемы #приколы").strip()
+    return t[:100 - len(tail)].rstrip() + tail
+
+
+def run_mirror(cfg, state, who):
+    """YouTube copy of our Instagram reels: the meme, circle and background an Instagram channel made in this run,
+    rendered once more with this channel's own banner (Playerok instead of GGSel) and uploaded as a Short."""
+    day = _quota_day()
+    if state.data.get("yt_limit") == day:
+        log.info("%s: YouTube на сегодня больше не принимает ролики — продолжу после 13:00", who)
+        return
+    per_day = int(cfg.yt_per_day or 0)
+    if per_day and sum(1 for p in state.data["posted"] if p.get("qday") == day) >= per_day:
+        log.info("%s: на сегодня уже %d Shorts — хватит", who, per_day)
+        return
+    done = {p["post"] for p in state.data["posted"]} | set(state.data["used"])
+    pool = [m for m in MADE_NOW if m["meta"]["post"] not in done]
+    if not pool:
+        log.info("%s: Instagram-каналы в этот запуск не сделали новых роликов — копировать нечего", who)
+        return
+    pool.sort(key=lambda m: -(m["meta"].get("views") or 0))  # the meme that took off the most at its source
+    ban, info = banner.prepare(cfg)
+    for m in pool[:int(cfg.posts_per_run or 1)]:
+        meta = m["meta"]
+        key = meta["post"].replace("/", "_")
+        work = WORK / key / "yt"
+        work.mkdir(parents=True, exist_ok=True)
+        OUT.mkdir(exist_ok=True)
+        out = OUT / f"yt_{key}.mp4"
+        render.render(m["src"], out.resolve(), ban, info, background=m["bg"], round_video=m["round"],
+                      work=work.resolve())
+        title = _yt_title(cfg, meta.get("caption"))
+        desc = (cfg.yt_description or "Мемы и приколы каждый день 😂").strip()
+        try:
+            vid, link = youtube.upload(cfg, out, title, desc, cfg.yt_tags or [])
+        except youtube.Limit as e:
+            state.data["yt_limit"] = day
+            state.save()
+            log.warning("%s: YouTube упёрся в дневной лимит (%s) — продолжу после 13:00", who, e)
+            tg(cfg, f"📺 {who}: YouTube на сегодня больше не принимает ролики ({e}). Продолжу после 13:00.")
+            return
+        state.data["posted"].append({"post": meta["post"], "media_id": vid, "link": link, "from": m["who"],
+                                     "time": time.strftime("%Y-%m-%d %H:%M"), "qday": day})
+        state.data["used"].append(meta["post"])
+        state.save()
+        log.info("%s: Shorts на YouTube: %s (мем из канала %s)", who, link, m["who"])
+        tg(cfg, f"📺 {who}: новый Shorts\n{title}\n{link}")
+
+
 def run_youtube(cfg, state, who, cache_state=None):
+    if cfg.mirror:
+        return run_mirror(cfg, state, who)
     made = make(cfg, state, int(cfg.posts_per_run or 1), cache_state)
     for out, meta in made:
         title = (meta["caption"] or random.choice(cfg.yt_titles or ["Игровой мем"])).strip()
@@ -585,7 +654,7 @@ def run_all(cfg, state):
                 log.error(traceback.format_exc())
                 done_now[name] = False
     for name, c, st, cache, who in live:  # step 2 — preparing
-        if insta.BUSY:
+        if insta.BUSY and c.platform != "youtube":  # YouTube does not depend on Meta
             log.info("%s: Meta просит подождать — продолжу в следующий запуск", who)
             continue
         try:
