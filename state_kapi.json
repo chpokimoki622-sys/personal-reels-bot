@@ -87,7 +87,8 @@
   "ig/bersokrug/18472509427189481",
   "ig/tein.444k/18115002950221835",
   "ig/tapoch_kaa/18392192422235686",
-  "ig/funasta02/17898274143618267"
+  "ig/funasta02/17898274143618267",
+  "ig/kloperisos/18144477451715386"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -177,7 +178,8 @@
   "c4e6fffffefe9ee0",
   "e0860101130184c7",
   "8f69f0f8f8f06848",
-  "e0ca9b3139317176"
+  "e0ca9b3139317176",
+  "2c1dc56669092117"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -750,10 +752,16 @@
    "media_id": "18127316455996676",
    "link": "https://www.instagram.com/reel/DhBRfVaI29k/",
    "time": "2026-12-16 19:40"
+  },
+  {
+   "post": "ig/funasta02/17898274143618267",
+   "media_id": "18123749681072677",
+   "link": "https://www.instagram.com/reel/DhBYUintE8r/",
+   "time": "2026-12-17 06:41"
   }
  ],
- "runs": 83,
- "token_checked": "2026-12-16",
+ "runs": 84,
+ "token_checked": "2026-12-17",
  "frames": [
   {
    "post": "ig/krugly.prikol/18128039548903219",
@@ -4745,13 +4753,53 @@
     "6d064ad8f8fffcf0"
    ],
    "a": "aSozQUyOk3NkrelgpMNJOptkUi45nFRRc6SkzZtSSrGtCqdXmK7G2q0j2Zjb0q1jpFxTs6x2QooTZ26p1liLLq2WWuGfs5nOolpmJ0mFtpZTV2uyrW1i2EhZt6YsadbjSV2TcIC3ZsopZ9QQpJtTzFlVt9psLZ2oLFTW4yEx255NaaYknWh2NyjZVl62ZQnexbJ5fVMoVF2prulhFo+AVmTCTNmltlNhTeabXdmwZsGxXFrv7iOvH2WkrBTOjSFyU2Xs3FOXqtB2dCU9ybMliYpa12A8KcOeUnqMVKyiMy1T2uU9SV6qzpSgrZhTd0ZyEqM0rSlO07iRtzs11iqt0bteldlJvCcDJE2t8FOny1olq5TGUq1WVJazKc/zHNJkjiJswbGcymSkuFuLG0a2Om+hGG4nxdianjCv6WStWGEj2y49nGpYNaOti7Z04ZMcSc1wraZqVPWpILeaJWaz2Ew3vMJIJUyyt01bn7Vwp4JWfWmxnw6iFi2lXWVY+RPUSg0lErzhnMrDHkJyvOVrS9mWWTy2guJeZaGMPVLCpzxnX0I5vMQr6iWNU6OoXKw+Wwm2wVJka5+tOJMm7wqnzvI5rQZSykiVE2kqLMWDK2fW3DS3qaBFGoRP"
+  },
+  {
+   "post": "ig/kloperisos/18144477451715386",
+   "h": [
+    "5c1c3474e6fc88ce",
+    "969625e5ec5c49c6",
+    "9696a5e5ecbc49ce",
+    "961625e5ec9c49c6",
+    "961625e4ec9d49c7",
+    "961625e4ec9c49c6",
+    "161625e4ecbc49ce",
+    "1616a5e6ecfd49ce",
+    "961625e6ecfc49ce",
+    "9616a5e7ecf449ce",
+    "161666d5ecb45cc8",
+    "1b66e6a5ce76b498",
+    "63c3a6e6ca72769e",
+    "236391410887c37b",
+    "236391400887c37b",
+    "3361d1500887c37b",
+    "ba37bd7c697918c4",
+    "ba37b574697918c4",
+    "b839b574797918c4",
+    "be37b57c797918c4",
+    "d0d4d8d0f2c1d909",
+    "d0d4dcd8f2e1d91d",
+    "d0d4dcd8f2e1d919",
+    "d0d4dcd8f2e1d91d",
+    "901060b2b08944c6",
+    "00000651f0e4cebd",
+    "f8f078f8f8fcfcb6",
+    "193933530b132660",
+    "f0f8f4b1c3331151",
+    "0a1989af2bb33664",
+    "4a5989af2bd3feb8",
+    "8a1989ab4bf3bde0",
+    "344c57d55cfefefc",
+    "7878783cbfdefefc"
+   ],
+   "a": "Ty01sppFzYlTadaUKXuM8fvOpc1KbDVW0phlcRKNFiIZnq1YSZeSbu2hEHhGlewvO1NSoVZOpLXpZKSYUp+sjKUMEnOBWluD1iQM86Qct01J0pWYlMxtfUqyrkTROkmnKzUQTS6jtrI17S7VtyiQ1C1N6Ko0sltLq6hScym3udBUvclVqso9c1ap7ZZST1ol7E3E1ynxslY3yaWqLRn4VFLnS/1rmqnDVN3SLUwuy0aknCyrpNJVVKm1UiNl6VtrmRRJ66oU6ag3VbxyTa2V1bJUaKoNa7RsIhJKpa21UubF2TyySmqRTLb2SbvW1CVmSqvW0iSR62ikZGts2MOnPG1cnKNSVdxiTzOUlY5KS0sjMducVes0lUmq0rU8VQ=="
   }
  ],
  "ready": {
-  "cid": "17957130279085116",
-  "post": "ig/funasta02/17898274143618267",
-  "caption": "POV: когда заставили извиниться на камеру",
-  "at": 1797450167.679735
+  "cid": "17957230332085116",
+  "post": "ig/kloperisos/18144477451715386",
+  "caption": "Когда доверился мастеру",
+  "at": 1797489743.8244834
  },
  "short": [
   "ig/lampkrug/18179101348457238",

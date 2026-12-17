@@ -199,7 +199,8 @@
   "ig/krugooc/18135189754899670",
   "ig/krugooc/18128986684932338",
   "ig/kloperisos/18116830994462356",
-  "ig/playr.ok/18119647160593368"
+  "ig/playr.ok/18119647160593368",
+  "ig/kloperisos/18118233671231756"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -401,7 +402,8 @@
   "dc363f0e8c8d8cec",
   "b0d2cfbb1e2e8ed6",
   "2b0f873ee4e94787",
-  "e9d8d1e1d3d793f2"
+  "e9d8d1e1d3d793f2",
+  "213c393a4c343232"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1668,19 +1670,25 @@
    "media_id": "18101300144657682",
    "link": "https://www.instagram.com/reel/DhBR1tlo3wC/",
    "time": "2026-12-16 19:41"
+  },
+  {
+   "post": "ig/playr.ok/18119647160593368",
+   "media_id": "18139477024740867",
+   "link": "https://www.instagram.com/reel/DhBYqYBN-rz/",
+   "time": "2026-12-17 06:41"
   }
  ],
- "runs": 192,
- "token_checked": "2026-12-16",
+ "runs": 193,
+ "token_checked": "2026-12-17",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118089433946617",
-  "post": "ig/playr.ok/18119647160593368",
-  "caption": "POV: ты едешь на мотике и поливаешь людей",
-  "at": 1797450343.6074948
+  "cid": "18118196659946617",
+  "post": "ig/kloperisos/18118233671231756",
+  "caption": "POV: когда пенсионеры штурмуют автобус",
+  "at": 1797490190.693855
  },
  "frames": [
   {
@@ -8349,6 +8357,42 @@
     "f0981860f0f0f4f0"
    ],
    "a": "WbWzakxFGpyspFLLKUdWYqvTnqwV4+tsplVUQsSuS9lpVaa19EpNVzNl17OcjjnajXGGJHMueJlHgrokyrxcVXRRvJZKLYklk1q3kUxtkIlrapt2ZZXeSmGKiHRSq2carWFSN/OabMWbLaS+Us1Jw6UeVnFbRE2xSkm1VWqG2UanaWzlspqYUku9klwkm5dmrNlCMkl3NRqeSSHl1cxrE50dc5qptMbLsUil1VYqa0KVlSptmmOVpLnSRwxCqi2llJR6WyWlUVIqyYyt46JsfdZYGLMtpSNt2ZqNlGq1dWgOQ9e2GCulVAlJtpbUtKkyz7pjAxnracuJNTYZ0nY2QkidYbaWGi2VlkpakUYtK/Fsxtlu09q6RVQajpNrNbDSzs1EKl2xp3JSsxkFjKtjUowVUdo6KfIUCa0="
+  },
+  {
+   "post": "ig/kloperisos/18118233671231756",
+   "h": [
+    "3de76e2fdf5433a3",
+    "3c34ac6d8cc67463",
+    "3c343cade8faf2b3",
+    "56665859e9c9f971",
+    "57466c58d9dbf3f9",
+    "56666d58c8d9f9e1",
+    "74664c58284dd5d5",
+    "2870f9d920a9daba",
+    "387870dacaa8e8ba",
+    "64664e1892dbd9d1",
+    "16666c1892cfc9d1",
+    "16664c18e4d57971",
+    "56464c58125bdded",
+    "64602815d373f0e1",
+    "64602815d5f3b292",
+    "6460695ccef2b292",
+    "e86849b6f4f9f0d4",
+    "a3a7c6b5256979b4",
+    "9d993826336de8ba",
+    "f686c6e3c796baab",
+    "f787c69f0f0ff367",
+    "b7a650589919b090",
+    "af4fad8eced6c4cb",
+    "ae2eadd7f7fdd998",
+    "6e4fecc97b79f45c",
+    "6c0e496deb3a3d79",
+    "4c4d55cbdb7e7a78",
+    "535b4be2f3e26444",
+    "591397b578f8f158",
+    "51cb8c6baf3d3e1b"
+   ],
+   "a": "x7EcS7SUw2gxlygpxppjNbFKzKNnNIyOPI15K4N8xHYl1nMr6+VGypyVw6pGijF1bDW5ro7rs8IMvkeSOGkWXaWSpEZom4ZU57ZzyyxFeSvHlpyUY2qelTlpxVZO2WMZnCqWJmPraVnSpiVjZhqx5d44rXXaqriCoX1Ou71F9Tyamkh1pjo7xSmGhPYURTqRLLlDNuNGGau2PUqsUuLJuDRFpJRY6a9sKoeVUsmqNLUtRtqp1Va8++OiZ0TYWietdhOtapSFa7LUbj+WWKsrWcbkpFYWs5lMawu1484uaUw31VqqpGjTl6vSXQ0="
   }
  ],
  "short": [
