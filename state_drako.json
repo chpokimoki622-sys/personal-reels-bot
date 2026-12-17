@@ -147,7 +147,8 @@
   "ig/kloperisos/18083433266425974",
   "ig/kloperisos/17992017320882299",
   "ig/kloperisos/17927247666219949",
-  "ig/kloperisos/18113337029242196"
+  "ig/kloperisos/18113337029242196",
+  "ig/kloperisos/18130863181883299"
  ],
  "hashes": [
   "181c181818183c30",
@@ -297,7 +298,8 @@
   "e1613c3e31717366",
   "37428dcccedc9d1f",
   "1c2c0e0e0c2c0cc7",
-  "1b4b031d3d3d7f1f"
+  "1b4b031d3d3d7f1f",
+  "7171f1e0e0e76373"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1269,15 +1271,21 @@
    "media_id": "17933654295180490",
    "link": "https://www.instagram.com/reel/DhCyYMIPggh/",
    "time": "2026-12-17 09:41"
+  },
+  {
+   "post": "ig/kloperisos/18113337029242196",
+   "media_id": "18118767137273847",
+   "link": "https://www.instagram.com/reel/DhC5NqYNerP/",
+   "time": "2026-12-17 10:41"
   }
  ],
- "runs": 170,
+ "runs": 171,
  "token_checked": "2026-12-17",
  "ready": {
-  "cid": "18005523452840354",
-  "post": "ig/kloperisos/18113337029242196",
-  "caption": "POV: решил выйти погулять в тапках",
-  "at": 1797500967.8862872
+  "cid": "18005540030840354",
+  "post": "ig/kloperisos/18130863181883299",
+  "caption": "Каждый парень почувствовал эту боль",
+  "at": 1797504552.11436
  },
  "frames": [
   {
@@ -7029,6 +7037,38 @@
     "d83c1c5ee4644ccf"
    ],
    "a": "inNGJG0s0pM1L3rdy04Vo6pQiy3fpmidlXYpQw4jWvSyFi3N2nBWaamyVM2PjKpKWaS1rkzJt/J+RaB8KaOT3FkzStm1yis2MmNLzcyyK6kUVGZF1opmPbkeJbHOVZpK3so5NSWVsUrY3Uv5JRVCmhvrpRWzZZxGmKpOUo3LWS53tOflseqQWhk1juJvZcNTJ73Yoixals60uWtjGl7p1Wy7oybU0l1lqopYl20ZctK71WzIKTv1jLZF0b5ZuqR3UsnZFmZhJV5KnbbSLKVbW0mqA2Oen7djmJRbf+UuWEq0sVOpre5WeZv16ZrWOQNuVTFay602xMBQ3cyeLF7S0Eprta6tVdK8U1KpqnSOtGqVnEplW92rOqQ0l8NJxZY6pOKVpXsQUh5WTbO6qfAttVJNpPWxsm7Yew9YDaREpLomrVnjWTtOVaZWUo2JWrfhXkXRblhZbK1RJaxSs/BIrbZepLVbpi1aFmWlmlpxQV2eJjaR0qJTXqStqTVZlbbosDZI61tVp5q0Sq6k1llaa6WUVilb1iqrVTUn57Je2BppobdamnJFrXpKSqWUqqTeWTlqpaVTSQ+1ssoqbV22uSsurUXUuWn5mieN1sQTG1Sz8iLJNSnYPGRV"
+  },
+  {
+   "post": "ig/kloperisos/18130863181883299",
+   "h": [
+    "f070747878898a9e",
+    "f1f0f1e4e0e0c7cb",
+    "f2e4f0f0f2eacae7",
+    "f9e0c1c9c9894b5b",
+    "f3e0d5d1d39a4abc",
+    "f3e1d1d1d39acabc",
+    "f3e1d5d5d5db4ebd",
+    "f3e1d5c5d59bcabf",
+    "50745664662fd8d8",
+    "50745666642ec8d8",
+    "50745264662ec8d8",
+    "50745666642ec8d8",
+    "50745666642ec8d8",
+    "50745466642ec8d8",
+    "50745466643ec8d8",
+    "f1c76e3237b797c7",
+    "f1e3ece6d6e63717",
+    "f1e3c1c1c9989a58",
+    "e7cfa3a1a1202432",
+    "f1e3c0c1c999a08e",
+    "f1e3c8c989b48e81",
+    "f1bfb81c0d1c9cce",
+    "f1eb9c991c080c8e",
+    "31ab9dd13d101c8e",
+    "f1e3cfcaaacaab34",
+    "f0787070f8b8b898"
+   ],
+   "a": "qaiaUOlXdmvMkGuVcF6uI8qqT22tFJtpY7ZV16lu1qreVllfJbFR86qMSWBUDsoYI9OVxuo9uvZK1zRr0lllKsOyS9UtRbZVQ5KcyJAq3DCjmmu1acnaTpS2blVpaTKuVhPNFjbZtmqStmwtmRLd0kIlaRVtJWeOUnPKrbX2OYGxWE2t0+qllFJKUnUtLaplS5ruTC+sWmVZlbVbbsTK6QjXJ6jWVJUaZa8Z2VQ6K3WtREabJf1woqZYXGqKZTvXzmo0FJ3wjTSsqw=="
   }
  ],
  "short": [

@@ -91,7 +91,8 @@
   "ig/kloperisos/18144477451715386",
   "ig/kloperisos/18081433952765493",
   "ig/kloperisos/18148993132511717",
-  "ig/kloperisos/17917831416596694"
+  "ig/kloperisos/17917831416596694",
+  "ig/kloperisos/18187799302438271"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -185,7 +186,8 @@
   "2c1dc56669092117",
   "8d843830789887c7",
   "3d6d6d6cfcf68fe7",
-  "383e7571f5cb4f87"
+  "383e7571f5cb4f87",
+  "4cb5370303030307"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -300,7 +302,9 @@
   "ig/kloperisos/17970081995981454",
   "ig/kloperisos/18002249481021352",
   "ig/kloperisos/17929061181446226",
-  "ig/kloperisos/17958894243324136"
+  "ig/kloperisos/17958894243324136",
+  "ig/kloperisos/18155933797553310",
+  "ig/kloperisos/18121744141801866"
  ],
  "posted": [
   {
@@ -794,9 +798,15 @@
    "media_id": "18665405485061063",
    "link": "https://www.instagram.com/reel/DhCxifJx2Xd/",
    "time": "2026-12-17 09:40"
+  },
+  {
+   "post": "ig/kloperisos/17917831416596694",
+   "media_id": "17924905035245949",
+   "link": "https://www.instagram.com/reel/DhC4ZV3N5Cu/",
+   "time": "2026-12-17 10:40"
   }
  ],
- "runs": 87,
+ "runs": 88,
  "token_checked": "2026-12-17",
  "frames": [
   {
@@ -4944,13 +4954,67 @@
     "74f0f0b1b9b987ca"
    ],
    "a": "2NslZdIpqkpSlbXi60gsOCSMNQeIMlthk5ZtqaRmWnMWS+6yVqOr1CmlqWrUOFRR0lNstjCFNLFWaalelh0qkXUCZHqSzZ0ANG5Vmyq1y4BZQI44NnMJ3KaGey3Ta+039Ix1Pkq7q7dSo6lkLdpuGBD1tyCNVcaKKU5Gh6ss1BmTxtJS7bxpdS1rfaJWudVDLLdSk61s6ShYFVGOpHDb01vVtiq1rKR4Cd2KolJLtnzlslaZmY+pZsyctjNWYNvPBd8rMlYkenEpj9S2ilmrilTFJnqTlSpmdNRJM2nDSkW0DlOhqV5WnK20DGv7aRWXOrGkrNJaWU7qmI1zlFxLLTecykrxs5TWZ86aphRhyjHLmHBUZm0xtGjL1lKIqXNSLKlPqTQtGMuUXMt0TyOHtsmaks9iBcnyBGV52A=="
+  },
+  {
+   "post": "ig/kloperisos/18187799302438271",
+   "h": [
+    "f072747435a19c9a",
+    "3037173535373736",
+    "33b7173335333537",
+    "3037173335313636",
+    "3136173335353636",
+    "b096173335353535",
+    "f094173335353337",
+    "74a4a7a6a664d6d2",
+    "df96b2b6b4f2faca",
+    "14242535b438a0ea",
+    "c9414f2332322312",
+    "c65869a5a1292892",
+    "3c64719032791868",
+    "cb9305254553108f",
+    "1393075531514486",
+    "3a98b99bdbd9c866",
+    "9192525331d054c6",
+    "2724b4b03190948c",
+    "95a4347131909c8c",
+    "9bad65b1b1b0aeac",
+    "382c2c34242c3c8c",
+    "182ca43434b4bc8c",
+    "b096173135353137",
+    "35b7173135353137",
+    "36b6173135353135",
+    "f3b7173335353135",
+    "f3b7173335353135",
+    "797cf4f8dcec8607",
+    "377f1e4eebf3f363",
+    "131f1f67cb71a3e1",
+    "098bdf9f6b3733e1",
+    "13939dcecfffb918",
+    "038fcfdff379ad1d",
+    "171fbef8f07ab370",
+    "9416173135353333",
+    "9416173335353333",
+    "7716173335353333",
+    "37161733353533b3",
+    "3316171393113133",
+    "3116171393113133",
+    "3416171193113133",
+    "1416071191113232",
+    "3437171191113232",
+    "7717131191133232",
+    "d9c1d1c98cc8e0c4",
+    "d9c1d1c98cc8e0c4",
+    "c8c1d1c98cc8e0c4",
+    "d8c8d0c88cc8a0c4"
+   ],
+   "a": "TFOftbVWyqoi2puWZExS853kOytotZsqVNVrFyn4lia1JUrclJfW8lhNqS9t85Kklp1VS2qakqZdV634c0VqqtXzohu7JSseIvtSratUZI0rS62ukht65FbMrJtbOaVmQs29mi01dOKrnKtDDUnSnHUTjLE7U9JupJBLR6zOEzRrS9S0UUxqgpIr69AUv9Woanx1k41MaZKS3ZKD5VS62RFTSc4qRdKs9b2WM9bapJxg51NrJDyNtAvC8rysSVsnrEVSs0nNpDRTaxtSrFYy1YWqWilJw7bSTE6tkLMlU8kpVtZoLTG0t0RuqKaNl3IOdGStSFK9U+Gkw4tZVJ5LMStF1Kik21sHsbTJ2G3TirGURrbhWRxWz61tqhBEz3EwmjM5zoK9uWOGkky1SEqkobexWVy2bovxqSFSG1JNrdRUtJSfa+G6lEpYtbKqjFW8n1KZ5ZWzf0wLLUiztE4THw1t9FRSqykMrFH3qA0lKUKWY4acUpZVqNItrvNZr6gtFlltoqLaVS1Ylq9zliPU6yuv+LEXWlSRtRhW7qmKLHc2iJIWpMIxMV1OSo7BPFpZnbV2alIaiWVsrdPazWbWJai1U1tpb5a4WlOpLe7M1rOUnWpp6d6M26Sm"
   }
  ],
  "ready": {
-  "cid": "17957257164085116",
-  "post": "ig/kloperisos/17917831416596694",
-  "caption": "POV: спалил типка, который говорит по видеосвязи из машины",
-  "at": 1797500538.581463
+  "cid": "17957272905085116",
+  "post": "ig/kloperisos/18187799302438271",
+  "caption": "Когда посоветовали нормальный шампунь",
+  "at": 1797504161.8179395
  },
  "short": [
   "ig/lampkrug/18179101348457238",

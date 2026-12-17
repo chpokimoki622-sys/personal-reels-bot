@@ -203,7 +203,8 @@
   "ig/kloperisos/18118233671231756",
   "ig/kloperisos/18115922495522431",
   "ig/kloperisos/17956740909342171",
-  "ig/kloperisos/18124336891980449"
+  "ig/kloperisos/18124336891980449",
+  "ig/kloperisos/18120977696102072"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -409,7 +410,8 @@
   "213c393a4c343232",
   "2501957e8a29391e",
   "64708e9e9e989b8f",
-  "037b8cb4674f591f"
+  "037b8cb4674f591f",
+  "47c171f232593b1f"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1705,19 +1707,25 @@
    "media_id": "18112585391258407",
    "link": "https://www.instagram.com/reel/DhCyQ7jhb9b/",
    "time": "2026-12-17 09:41"
+  },
+  {
+   "post": "ig/kloperisos/18124336891980449",
+   "media_id": "17986031679137108",
+   "link": "https://www.instagram.com/reel/DhC5Gmit8Tl/",
+   "time": "2026-12-17 10:41"
   }
  ],
- "runs": 196,
+ "runs": 197,
  "token_checked": "2026-12-17",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118228900946617",
-  "post": "ig/kloperisos/18124336891980449",
-  "caption": "POV: автошкола не помогла",
-  "at": 1797500908.156361
+  "cid": "18118239364946617",
+  "post": "ig/kloperisos/18120977696102072",
+  "caption": "POV: выпил перед поездкой",
+  "at": 1797504369.1676388
  },
  "frames": [
   {
@@ -8556,6 +8564,41 @@
     "70687c70b1838e8e"
    ],
    "a": "Srk6Ja5baae1eaTGKt3VIEpJqvWweFvPhbSqMnHdy/JFh5J+Tb1qWaNs8cTmPghnKzRUoZpcJ5u8IinR1l6FzTsTaKao/Nm5ekUZ7q1SSq3k5ieVWU2n6E17khWtRlaZGr2lNKl2WkvsRRe65KirnBtHXMOZNqwKpDaWcZycScITQ8aplvRjUiBlV62zWWrGymuVG2W3JVPSnFoqk0QKx32QJWnJzg4ZtrLUGWVtpDFSPFKKqWMthYfmUk2t29I3K6C4jrV4TvFiLdKahyV4xqgfyZw+c6UsVUO7ceQmU7FKXaWycNuaRbRqa9ezfFLlrcOKqlTlJRhJuaFltlK1Ai5+bZmoxdEp7JIWb5vdZTOZzGJZ"
+  },
+  {
+   "post": "ig/kloperisos/18120977696102072",
+   "h": [
+    "e0f0f070b998989b",
+    "24a0f3f3b918587b",
+    "24b2f3f33918d87b",
+    "20b2f2f9b918d87b",
+    "30d151f9b918d869",
+    "31d158f9b918d869",
+    "319050f9b918d969",
+    "309250f9b918d969",
+    "309051f9b918d969",
+    "319351f9b918d969",
+    "3293d1f9b918596b",
+    "2191d1f9b918596b",
+    "2091d1f9b918d96b",
+    "2091d1f9b918d96b",
+    "209051f9b918d96b",
+    "2090d1f9b918d96b",
+    "3090d1f9b918d96b",
+    "3090d1f9b918d96b",
+    "2091d1f9b918596b",
+    "2491f3f9b918587b",
+    "2491f3f93918586b",
+    "2491f3f9b918486b",
+    "2491f1f9b918d87b",
+    "2491f1f9b918587b",
+    "24b1f1f9b918587b",
+    "25b1f1f9b918d87b",
+    "0ec323363c3d5b53",
+    "2c6d0f16272e3e1d",
+    "47c7a3331dc82c7a"
+   ],
+   "a": "ai21CayHVlyrQ+m41LFbkixP8LjPM4ruXMgVcqqVdQyVXmpFSjbGvadT6qyVZJdSYrNcb7rUUcuukcOomsZlX/oewpGGo3laK7OUjERGS+fnmrwV1mQzR0pctbvVpjrb5lTN7dKrFnJKF33KpYCxfBK6qGlVlmnLDlStSpa0UyklVYquzeJmq1ptw5q0dE0LPJI1Je64uwVc/vqRJUyfK+JlbspZlKrZXLIiR9W7KkY7uN1YVNGlbpLDavSGc5c5UaMLNaRQEuNibtLY2blsTK2iURluJa7WQA+ZuSdlmOnzlo57eEY="
   }
  ],
  "short": [
