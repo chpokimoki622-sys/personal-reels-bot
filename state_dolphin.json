@@ -212,7 +212,8 @@
   "ig/playr.ok/18080043893753620",
   "ig/lampkrug/18104123849410010",
   "ig/tapoch_kaa/17922285090515585",
-  "ig/playr.ok/18200858662403884"
+  "ig/playr.ok/18200858662403884",
+  "ig/funasta02/18114115748242138"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -427,7 +428,8 @@
   "a89999b9b8f0e4e8",
   "ffc9cdf8e0f5f4f8",
   "3ffdfcb8a4b4b55c",
-  "d9c98d86c6c43868"
+  "d9c98d86c6c43868",
+  "e6b5b492909194e4"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1774,19 +1776,25 @@
    "media_id": "18135371533691464",
    "link": "https://www.instagram.com/reel/DhDiecFi28d/",
    "time": "2026-12-17 16:41"
+  },
+  {
+   "post": "ig/playr.ok/18200858662403884",
+   "media_id": "18134418571913255",
+   "link": "https://www.instagram.com/reel/DhDpS9ZRuzM/",
+   "time": "2026-12-17 17:41"
   }
  ],
- "runs": 203,
+ "runs": 204,
  "token_checked": "2026-12-17",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118326052946617",
-  "post": "ig/playr.ok/18200858662403884",
-  "caption": "POV: вышел из шахты в реальный мир",
-  "at": 1797526182.3815687
+  "cid": "18118337551946617",
+  "post": "ig/funasta02/18114115748242138",
+  "caption": "Когда нашла дешевле напротив",
+  "at": 1797529565.0080783
  },
  "frames": [
   {
@@ -9038,6 +9046,45 @@
     "e27e9fc687c77671"
    ],
    "a": "GlpFaZK2s6qszVxWtLNXzSuyyU4ma2i5xUqfW+nKJiUzJTW2GFvPazZd6qbWkmCNqilNWjGmnttvSStZlLaQJIOm7JBXVqVtYavQTKv2W0nOYDlcU6v3zlU1PJXLaCTX82yTjGuzZVQrr5Kb3UuqNTSKtGntV1rnE8rtsRQ8xRNrbLV0XpOyuk2na1UnpJTWLCVK2NW5Lku0JrlepqQocdWlc5IrjdJqmWlbOZ7eYy2VaWIyypKUpAunt0isHV5jrVSVrLnTSiVlTZLSLO1ZOcoHtcoxM56m5VYsSiqcmbXEWLE6TpuVMipFymJcri1azFO2pZdoqN7Eti55pqlag1WU22qKY1BZp1e1aVrNb6k5xdRxtBaShkZzaXKVMrKqod5LLbXtkiJXjWtjSaaUV29aaLnJhWUOKbe2FAzKW6XlSyrXXiuFOas20sw9rVrjeUXHyrkKStHa5MaSGWVnWbImXYxVWyp1qUprqqzTpK7BJ6lKttQ6qVLcKJeVyVIiThVW2xlqShK+stVsUZk="
+  },
+  {
+   "post": "ig/funasta02/18114115748242138",
+   "h": [
+    "c3c9c8c8d8dad2d3",
+    "242c2c2464643416",
+    "3232361339303038",
+    "1c1a9c8c8c0c0e3e",
+    "e1f9d97973717131",
+    "69e9b193d362e3f2",
+    "949c9b9b8e8e8e0c",
+    "949c989b8e8c0c0c",
+    "bc343a1a1c1c181c",
+    "3838341c19181858",
+    "3838343419191939",
+    "41437133331919b9",
+    "e2e3d3d363636372",
+    "190c9e9e1e1e9f97",
+    "6c4c4c6f6c4c4c6c",
+    "c0c4cc9c9c859313",
+    "c0c1981829030324",
+    "303439313230b131",
+    "666468f8f0f2b238",
+    "d4f6c7e7cfcfc3e3",
+    "e4e6c7c6ce9ec6c6",
+    "b2b23c3c7878393c",
+    "d8d8989bd38390c4",
+    "6464ec84c48ce4e4",
+    "cc4f4f6d6fefd8dc",
+    "f474746464747474",
+    "f19999a1b1e1e149",
+    "39382820243c7859",
+    "f268c8c879f1b206",
+    "f1c0c0c879f1b306",
+    "3812342c39b3b307",
+    "98929a9a990d2636",
+    "73793da5e5595953"
+   ],
+   "a": "9smFZa5SUphtH6qi1JqZZJNxb49InVJbrTVjybVqXHZYjW0ZtDK2pk1GjI7ZnDtylr1kQZQ764ZESxuUlFZLK+6Z1MYr/dG6t3Eqpzibl0ZYne2ppLNa17cx2DjZ3KS0n2txNWnZXu+yxqmYbY5UUZOSawXJ6aacuh5c5WlJJLW0xlYxU05JbrS9bMVZoZZcSmpxlSarrlBZpaVChnopjzyJ03KupVslk1uwWmmjSHWlQg67XPrazSYUaWlaVqeqFS2YkGLvNc+XZErbJXubpKbZVqs9FUVaWie3slGNqZhWd62Wpk9JC9DUZy1GMs7CnCmVlmFNOcnTdnK7wKnn7JmTSkg1sw=="
   }
  ],
  "short": [

@@ -231,7 +231,8 @@
   "ig/kloperisos/18077856440784555",
   "ig/wedmydblya/18148748500623911",
   "ig/reelvaultru/18203046865392985",
-  "ig/funasta02/17961400470335113"
+  "ig/funasta02/17961400470335113",
+  "ig/reel_flux/18140626633565077"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -466,7 +467,8 @@
   "17192b2620716117",
   "6d1213115a6e6927",
   "2d6d6c68686c6064",
-  "fc70346d79d93bbe"
+  "fc70346d79d93bbe",
+  "098d0d9f66765666"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1923,15 +1925,21 @@
    "media_id": "18001947041995822",
    "link": "https://www.instagram.com/reel/DhDhwpJiTcQ/",
    "time": "2026-12-17 16:41"
+  },
+  {
+   "post": "ig/funasta02/17961400470335113",
+   "media_id": "17935131804426200",
+   "link": "https://www.instagram.com/reel/DhDoyYPxJGo/",
+   "time": "2026-12-17 17:41"
   }
  ],
  "token_checked": "2026-12-17",
- "runs": 204,
+ "runs": 205,
  "ready": {
-  "cid": "17959170507055818",
-  "post": "ig/funasta02/17961400470335113",
-  "caption": "Когда понял, что едешь не туда",
-  "at": 1797525915.8986552
+  "cid": "17959184406055818",
+  "post": "ig/reel_flux/18140626633565077",
+  "caption": "POV: летишь на самолете студентов",
+  "at": 1797529468.2577503
  },
  "frames": [
   {
@@ -9214,6 +9222,41 @@
     "e6ef6c1f031880e2"
    ],
    "a": "q9GVOkwps6Wbcn5CNbGKeGWZOW2jtExTmq5sMWdl2tolfTK73Goahck6nG3G1KwZVeUaH7jcRzLW6SXDUpWaYGGOJjXcylmGqWWmxlk5Tt0rHtRh1Rqo5WNmlZBMbSmTe4yNc1LcIjRnVJ3qrDFjhVayuVFaxS8xXKvJjK7adWVZrSLV1rorXiWpkrVdS3G2UaOm1mN03AmjUH3vatVFa5am8JVWYoRK65WyPs3FGlthEg5OrbXShoW7ek7L6jHybK2DWhxSc4QNw840bR2eiqVkB73GPDFrJ7XYUmsPaopGPYyhcs6NXFPpPNcln9o8klsvtaTsGfPixlQ755ybyWR+KZFL5JYL0rQua/cF1nhoTEtjfYa4j5fS7C0="
+  },
+  {
+   "post": "ig/reel_flux/18140626633565077",
+   "h": [
+    "2d676665e5faf7ca",
+    "2d676665e5faf365",
+    "4c0c9d13cfc7e622",
+    "0e0e1d9f4bc7f373",
+    "4e2e0d9d5bc7f3a2",
+    "0e2e0d9d4bc7f393",
+    "2d676665e5faf3f3",
+    "2d6d6666e4f3f324",
+    "082c4c6d71b165a5",
+    "2c21e7e7672b1a19",
+    "e3c9e9cbe3c84adc",
+    "1e64756367e723dc",
+    "96979372d2c7c7ac",
+    "0d0c8c9e1616060f",
+    "0d0c8c8e1616060f",
+    "0d0c8c8e1616060f",
+    "0e8c88909018102d",
+    "cf82a226b2928820",
+    "a0b19e8606860604",
+    "80919f840c8c0444",
+    "9684204d4f8e0464",
+    "864c63a281486373",
+    "60a3a00160607038",
+    "acac0c6662723c58",
+    "a48c6e4272381c3d",
+    "a40c626072381cec",
+    "a80c6260713c1c3d",
+    "284c4260713c1c35",
+    "284c4260723c1cec"
+   ],
+   "a": "tdTqGpWUamjW8ZxEqb5qGavqdbNSlqktrRC6Z3aSUkbJJVZKqbCt1JSuiegl0VYmYWOSWCoOlXkFL1rUscnFLnorz9StlHibhGRSUkuHraq1GGtVlSnq6jdC1bVo2eJkW7qtNZZCW7UtidJSJSvS1RUMSqMu7tFVZiutm1aNuWZmurHTs9ZcLUppr57MAiOVkYpMZKaaW+m5srJwjQxr25W2asBAOTxiaq2VzEpUtKJBWW3jljApD3pnmLhGx2kmijNpWbR0lM3LkpG9pk9ZJEreJmHpnDTjNVWaLseVlUo="
   }
  ],
  "short": [
