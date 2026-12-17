@@ -460,7 +460,19 @@
   "ig/lampkrug/18155597002578585",
   "ig/tein.444k/18125070220977179",
   "ig/lampkrug/18167698159434267",
-  "ig/lampkrug/17985157242148799"
+  "ig/lampkrug/17985157242148799",
+  "ig/cool_kryg/18452951086183153",
+  "ig/cool_kryg/17973970299210704",
+  "ig/cool_kryg/18136965194478233",
+  "ig/cool_kryg/18121160141615646",
+  "ig/spider_mem_fun/17980311965939519",
+  "ig/bersokrug/17873812854658199",
+  "ig/bersokrug/18079305743746625",
+  "ig/tein.444k/18151128220593463",
+  "ig/playr.ok/17924733921239307",
+  "ig/playr.ok/18110141549198248",
+  "ig/playr.ok/17912395587601180",
+  "ig/tein.444k/18167268676435951"
  ],
  "posted": [
   {
@@ -1326,16 +1338,17 @@
    "media_id": "17930341095201514",
    "link": "https://www.instagram.com/reel/DhDbAUyKPUj/",
    "time": "2026-12-17 15:41"
+  },
+  {
+   "post": "ig/reelvaultru/18363381175172303",
+   "media_id": "18002932029106702",
+   "link": "https://www.instagram.com/reel/DhDineaihMV/",
+   "time": "2026-12-17 16:41"
   }
  ],
- "runs": 176,
+ "runs": 177,
  "token_checked": "2026-12-17",
- "ready": {
-  "cid": "18005636930840354",
-  "post": "ig/reelvaultru/18363381175172303",
-  "caption": "POV: отговорки от тренировки",
-  "at": 1797522681.7782867
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/cool_kryg/18608242795070420",

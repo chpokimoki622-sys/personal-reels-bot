@@ -97,7 +97,8 @@
   "ig/kloperisos/18014222315774487",
   "ig/kloperisos/18118753547023235",
   "ig/reel_flux/18493281295115144",
-  "ig/krugooc/18048710336834347"
+  "ig/krugooc/18048710336834347",
+  "ig/wedmydblya/18090174968711274"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -197,7 +198,8 @@
   "3b5591c143873517",
   "39784bdcdccc2d1f",
   "2756c1e3bcf0bc58",
-  "cc8e8e1e968e96ec"
+  "cc8e8e1e968e96ec",
+  "4fadac28eeb32f1f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -319,7 +321,16 @@
   "ig/kloperisos/18098781248171697",
   "ig/kloperisos/18029294516945402",
   "ig/kloperisos/18138678166591667",
-  "ig/kloperisos/18037113428675414"
+  "ig/kloperisos/18037113428675414",
+  "ig/krugooc/18149087821591940",
+  "ig/wedmydblya/18085152587447959",
+  "ig/krugooc/18032564513923888",
+  "ig/lampkrug/17970505029215730",
+  "ig/lampkrug/18118754069141347",
+  "ig/lampkrug/17899802049426821",
+  "ig/lampkrug/18233739514332156",
+  "ig/krugooc/18142842226730812",
+  "ig/wedmydblya/18479824378187988"
  ],
  "posted": [
   {
@@ -849,9 +860,15 @@
    "media_id": "17922105177493907",
    "link": "https://www.instagram.com/reel/DhDatU-s8Td/",
    "time": "2026-12-17 15:40"
+  },
+  {
+   "post": "ig/krugooc/18048710336834347",
+   "media_id": "18041435297900394",
+   "link": "https://www.instagram.com/reel/DhDhpKWCfJV/",
+   "time": "2026-12-17 16:40"
   }
  ],
- "runs": 93,
+ "runs": 94,
  "token_checked": "2026-12-17",
  "frames": [
   {
@@ -5234,13 +5251,48 @@
     "2f2e1e76761e1e06"
    ],
    "a": "6mmUHcJbWti5Oc2kduVpU0nqtpmpsW2golxU0x1vLZ3l8tImLdLUKWVOG62UUcVJO5Rm66qUUatsT5N0pGlKmtmkVNebS6kmbDTT7eK6tHErSAK36kwVtdfqaKfVVLpsRdpNK5qTuuxOHW32MeTIMauCNM9ZCqdR6Kgaz2m62MeRLW1zq5OVFDHLUi1UUqnWLdzSIJURVGsqZJNI7Ykpt2hsGhG1fNahmx91Z6jRThytT1KXmmh9VbDwpkZLr11UsqHkmk0mSw2xpjrZqZF0SuySVS2a5+Va8rHTWpZmFqU="
+  },
+  {
+   "post": "ig/wedmydblya/18090174968711274",
+   "h": [
+    "5828501aa6c08187",
+    "4b494b1bf9494e6d",
+    "9cdcdcd4db4c43cc",
+    "e767272727679309",
+    "d1547270f9794d2c",
+    "f8fdd555f393cb6b",
+    "72681c6ce4f6767e",
+    "68212480c3c36373",
+    "c081c44d5f34b4f3",
+    "c0c8e2b3b706367b",
+    "fc9c7c7e737374dc",
+    "78c6e6e6d8f09bee",
+    "f8f8c4a6a6d86434",
+    "be7c3fbe9f7c7e7f",
+    "f7f3b1c971616421",
+    "fce763617c504160",
+    "ddce53413d111101",
+    "8ec38676633637b7",
+    "9bca278f9c7c6d6d",
+    "26e7e6d4c1e37594",
+    "e779f2eed8b1a232",
+    "942c0ca691d929e9",
+    "f1b866cd4d653c6e",
+    "972763d1798c8696",
+    "07c78d991918981a",
+    "d4d8d9dd6c4f4c5e",
+    "0de5c4c6260f16e8",
+    "c6e3c9343034c561",
+    "41a3e6870e1f65fa"
+   ],
+   "a": "qrvTpCUrqeDWDDXf8XZV0SqqKrS2yUnRtUo0p8pR21AEr6lxmsdOsLNIJWUjO5pScJwmIxDzt5LcWpW1asOwrOuhCBn69tXrqTM2fEZIIqXbUEzOKq+1aUt1a7J8jZVcy3Z+o8rlO08VuI1U4Mj6lG9kkR0/I2pCPYbkuERKt3VUvonCtnG0TUoz1aTkiYvSNSaicYM0xWROjCjLJsvrtPJqBcWtdb6q4E3F7Uo7mpL6sW4uEl2F70iYNdOnDJlRZnZQOiijR9KzM06vnh380irpkqtqlSVmZjoJjkasHJLnXOn7/dk="
   }
  ],
  "ready": {
-  "cid": "17957346183085116",
-  "post": "ig/krugooc/18048710336834347",
-  "caption": "POV: ты дрессируешь собаку",
-  "at": 1797522167.5760198
+  "cid": "17957359041085116",
+  "post": "ig/wedmydblya/18090174968711274",
+  "caption": "POV: решил попить чай в отеле",
+  "at": 1797525768.74264
  },
  "short": [
   "ig/lampkrug/18179101348457238",

@@ -230,7 +230,8 @@
   "ig/kloperisos/18109167863636145",
   "ig/kloperisos/18077856440784555",
   "ig/wedmydblya/18148748500623911",
-  "ig/reelvaultru/18203046865392985"
+  "ig/reelvaultru/18203046865392985",
+  "ig/funasta02/17961400470335113"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -464,7 +465,8 @@
   "6c9e93b371d3f167",
   "17192b2620716117",
   "6d1213115a6e6927",
-  "2d6d6c68686c6064"
+  "2d6d6c68686c6064",
+  "fc70346d79d93bbe"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1915,15 +1917,21 @@
    "media_id": "17898471570684046",
    "link": "https://www.instagram.com/reel/DhDazGjsHl-/",
    "time": "2026-12-17 15:41"
+  },
+  {
+   "post": "ig/reelvaultru/18203046865392985",
+   "media_id": "18001947041995822",
+   "link": "https://www.instagram.com/reel/DhDhwpJiTcQ/",
+   "time": "2026-12-17 16:41"
   }
  ],
  "token_checked": "2026-12-17",
- "runs": 203,
+ "runs": 204,
  "ready": {
-  "cid": "17959155441055818",
-  "post": "ig/reelvaultru/18203046865392985",
-  "caption": "POV: когда убрался в квартире и хочешь поиграть",
-  "at": 1797522223.9441586
+  "cid": "17959170507055818",
+  "post": "ig/funasta02/17961400470335113",
+  "caption": "Когда понял, что едешь не туда",
+  "at": 1797525915.8986552
  },
  "frames": [
   {
@@ -9164,6 +9172,48 @@
     "c7e6d6d7df4747c7"
    ],
    "a": "jBQqusm3pZRze7RGU2xK0Tcq2AVo5JMfRA+m6Clb0vZtTcgH0lVGjtzUrahRdpMTClO0aF7Xw4xIrbMyJEq3s0osFclWI6ncFSWs2lM76bK3lnNtrFZZJSzStIrWxGnVmCqn7nbHGEHrsVa5W+Ymu6wU28p7scpZWcWxIqeedXbYXU3vdqmyCujXIbCbPkWGGq2iOC3K1HFJdavqJ6XcWpVe6jWn3VorupRW4iuhOZiZ4EZn1BzU0qK4kLQnHSNNbZaWU1mtbLqmxqF4WyvMlhWdbuAKS45mVzo="
+  },
+  {
+   "post": "ig/funasta02/17961400470335113",
+   "h": [
+    "39393baee6de1f96",
+    "e8c4ccdcf83931fd",
+    "3f6432a4dcfcb8b8",
+    "b19fbe3355fcfe3c",
+    "9c5dd4dc7fef8e1c",
+    "fcfef1e16373f372",
+    "fcf81cc7c1d1f3f3",
+    "0f2c659f968ed98f",
+    "2462633166629b9c",
+    "7117f040c0c8a021",
+    "67aee7c318080303",
+    "e6e79f9f1d1e8c1c",
+    "1f0e0c9c9f8f2969",
+    "471f3c1899b7ff7b",
+    "6e64f7670e274adf",
+    "7e119c1c3c7c7c7b",
+    "989cfc9c81330707",
+    "9a0080030b1c6cc1",
+    "0c4cccc4936160d0",
+    "3c6953c7c6c04498",
+    "8b1b5352b0312130",
+    "4f80b0bd79656340",
+    "01c81cda7f1f0110",
+    "98f0f10343470707",
+    "2038223e5868e7e5",
+    "222030b677c7e337",
+    "8fcccc1a58c4f0e4",
+    "9b9a5d1a706478f6",
+    "86e34b4646c7c8cc",
+    "d210010dddb93b26",
+    "e02736079098bb1b",
+    "e8c6868bf080e898",
+    "b81d3f33cce2f0cc",
+    "8b838adcdc1d0d9f",
+    "6371e8ee3f1e2701",
+    "e6ef6c1f031880e2"
+   ],
+   "a": "q9GVOkwps6Wbcn5CNbGKeGWZOW2jtExTmq5sMWdl2tolfTK73Goahck6nG3G1KwZVeUaH7jcRzLW6SXDUpWaYGGOJjXcylmGqWWmxlk5Tt0rHtRh1Rqo5WNmlZBMbSmTe4yNc1LcIjRnVJ3qrDFjhVayuVFaxS8xXKvJjK7adWVZrSLV1rorXiWpkrVdS3G2UaOm1mN03AmjUH3vatVFa5am8JVWYoRK65WyPs3FGlthEg5OrbXShoW7ek7L6jHybK2DWhxSc4QNw840bR2eiqVkB73GPDFrJ7XYUmsPaopGPYyhcs6NXFPpPNcln9o8klsvtaTsGfPixlQ755ybyWR+KZFL5JYL0rQua/cF1nhoTEtjfYa4j5fS7C0="
   }
  ],
  "short": [
