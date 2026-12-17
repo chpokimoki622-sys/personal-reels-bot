@@ -96,7 +96,8 @@
   "ig/kloperisos/17900134356418542",
   "ig/kloperisos/18014222315774487",
   "ig/kloperisos/18118753547023235",
-  "ig/reel_flux/18493281295115144"
+  "ig/reel_flux/18493281295115144",
+  "ig/krugooc/18048710336834347"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -195,7 +196,8 @@
   "2d6967625ad35357",
   "3b5591c143873517",
   "39784bdcdccc2d1f",
-  "2756c1e3bcf0bc58"
+  "2756c1e3bcf0bc58",
+  "cc8e8e1e968e96ec"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -841,9 +843,15 @@
    "media_id": "18031638776927131",
    "link": "https://www.instagram.com/reel/DhDT4xJs2n8/",
    "time": "2026-12-17 14:40"
+  },
+  {
+   "post": "ig/reel_flux/18493281295115144",
+   "media_id": "17922105177493907",
+   "link": "https://www.instagram.com/reel/DhDatU-s8Td/",
+   "time": "2026-12-17 15:40"
   }
  ],
- "runs": 92,
+ "runs": 93,
  "token_checked": "2026-12-17",
  "frames": [
   {
@@ -5191,13 +5199,48 @@
     "569ecce7a76e7c99"
    ],
    "a": "SjWTLG1EitqpwKloVp1rNlWrqvRPuG2xMpnKZiXKtjRaqbVCqqSiWl6mqjVlS5oStdB0JVUVmsrqSjWlVlVJmr3sa0N1sJYdas4w18tY5exSEMonvSIy2WV3Sqzl8B4H0LElXRlmYwmKt7XKlTTtm01KojVl0xoCpZnVcgqlrt5pVfLYyqQ1M63unsdbkjQ9jnkrZlfdXLGqDmk1espVs6w0baqSRcydaVe0sBZts9bOpa5MiVFnr9jK1scrKGt3TFzRk5xbVg2qs/ladNLSZy3EMbu1QbiqZn3NWWajeTU="
+  },
+  {
+   "post": "ig/krugooc/18048710336834347",
+   "h": [
+    "32dcf1723eb53564",
+    "1e262f5b373e2627",
+    "0f170f2b130f2727",
+    "2323030f0b939b9b",
+    "0e090b0383830f0e",
+    "e18399d5a5070f17",
+    "e1c999c5270b0b5b",
+    "e19999250f0bdb4b",
+    "e24dd9a50f4b4d4f",
+    "860e0e175f361e4f",
+    "8b87872333172626",
+    "868f8b9f8f87973b",
+    "1c1c0c26264e4c66",
+    "9e8e8e9b17030d3c",
+    "1e0c1e161e0e4e66",
+    "0e0e0c3c1c6c3c1b",
+    "0eac2c2c7e7bd99c",
+    "c1c5c7030b22d393",
+    "8707161e560f3767",
+    "071e26271b2d6d4c",
+    "b08c0c2e0e0c1e5e",
+    "f0762e2e0c3c1c3c",
+    "d006260606060f0f",
+    "430f960e1f33498c",
+    "23470b078f1c142c",
+    "a3a7cdc94fcfcdcd",
+    "47d38fff7e7f7b1f",
+    "3198ce8e9e4e2e3e",
+    "2f2e1e76761e1e06"
+   ],
+   "a": "6mmUHcJbWti5Oc2kduVpU0nqtpmpsW2golxU0x1vLZ3l8tImLdLUKWVOG62UUcVJO5Rm66qUUatsT5N0pGlKmtmkVNebS6kmbDTT7eK6tHErSAK36kwVtdfqaKfVVLpsRdpNK5qTuuxOHW32MeTIMauCNM9ZCqdR6Kgaz2m62MeRLW1zq5OVFDHLUi1UUqnWLdzSIJURVGsqZJNI7Ykpt2hsGhG1fNahmx91Z6jRThytT1KXmmh9VbDwpkZLr11UsqHkmk0mSw2xpjrZqZF0SuySVS2a5+Va8rHTWpZmFqU="
   }
  ],
  "ready": {
-  "cid": "17957330910085116",
-  "post": "ig/reel_flux/18493281295115144",
-  "caption": "Когда есть автозапуск",
-  "at": 1797518528.322707
+  "cid": "17957346183085116",
+  "post": "ig/krugooc/18048710336834347",
+  "caption": "POV: ты дрессируешь собаку",
+  "at": 1797522167.5760198
  },
  "short": [
   "ig/lampkrug/18179101348457238",

@@ -152,7 +152,8 @@
   "ig/kloperisos/18119184140148179",
   "ig/kloperisos/18138374659680504",
   "ig/kloperisos/18135003637793582",
-  "ig/reelvaultru/18114354347351476"
+  "ig/reelvaultru/18114354347351476",
+  "ig/reelvaultru/18363381175172303"
  ],
  "hashes": [
   "181c181818183c30",
@@ -307,7 +308,8 @@
   "1959995859716537",
   "3171697a3a1c3307",
   "869b03c3870d3917",
-  "0f1de2e6e7e26761"
+  "0f1de2e6e7e26761",
+  "171975f5dadb5b0b"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -453,7 +455,12 @@
   "ig/kloperisos/17896475694447057",
   "ig/kloperisos/18118044458611539",
   "ig/kloperisos/17882665956632728",
-  "ig/kloperisos/18017356814763878"
+  "ig/kloperisos/18017356814763878",
+  "ig/lampkrug/18145904737626733",
+  "ig/lampkrug/18155597002578585",
+  "ig/tein.444k/18125070220977179",
+  "ig/lampkrug/18167698159434267",
+  "ig/lampkrug/17985157242148799"
  ],
  "posted": [
   {
@@ -1313,15 +1320,21 @@
    "media_id": "17943973950405643",
    "link": "https://www.instagram.com/reel/DhDUaijgILL/",
    "time": "2026-12-17 14:41"
+  },
+  {
+   "post": "ig/reelvaultru/18114354347351476",
+   "media_id": "17930341095201514",
+   "link": "https://www.instagram.com/reel/DhDbAUyKPUj/",
+   "time": "2026-12-17 15:41"
   }
  ],
- "runs": 175,
+ "runs": 176,
  "token_checked": "2026-12-17",
  "ready": {
-  "cid": "18005621147840354",
-  "post": "ig/reelvaultru/18114354347351476",
-  "caption": "Когда не пускают гулять",
-  "at": 1797518687.6754146
+  "cid": "18005636930840354",
+  "post": "ig/reelvaultru/18363381175172303",
+  "caption": "POV: отговорки от тренировки",
+  "at": 1797522681.7782867
  },
  "frames": [
   {
@@ -7258,6 +7271,41 @@
     "100c0e2b45c69223"
    ],
    "a": "abHSXKJjGrZpYJQYunbLY3SZup4lZ1baljicppTNafY2napKSyS1lZatSqrtXaV1pWVU2pKjUqurXGkrbLRaz6QwU9O1zmtLjLWXOp6OTWGyuEWFWlOratRMTTVKebcmSL2nYrKWTc1cpHJLaTKOGXdfmGJq81a5tdi1NlNNLjXSynUVSbkmTVRkq4nFklpJrTbGJNPDqRIV7Up0iktVj2aztSZI49NZlq61mlXWqyYXiVboj6pw1klbXJVSK6lyVetqpZZQKbqJZGXJsgJKJVXTkqutNLbNRTKqNZbOpTqy1ky9dm1Q1KkyVW9qpZeaLCeLTLHb1HZaPS9PVohVNasplExWp4tMJTpWOazFVaJGa7UVaQHFZlpr6qpmFA=="
+  },
+  {
+   "post": "ig/reelvaultru/18363381175172303",
+   "h": [
+    "1edba2ca5d99b999",
+    "1ed392e699999989",
+    "5cd3a2dbb2b2b999",
+    "54d2a2123233b161",
+    "54a66672767569e1",
+    "e1e5b1d9c973fb59",
+    "f1e5b5d9c973fb5b",
+    "e5e570d9d9e2ebfb",
+    "e4c4369bdbe4a6de",
+    "e4e436dbcbe4a6d6",
+    "e4e43bdbc9e4b676",
+    "5a53439b3b6b7a1a",
+    "5a73231b7333b99a",
+    "5a52125b5959989c",
+    "5a536b334b4ec6c6",
+    "c1b09e8686c4491c",
+    "61b00e86c6c4491c",
+    "e1d80e43c360608c",
+    "e5d1543697667676",
+    "e5e5e5263556f6f6",
+    "e5e5e5262556e6f6",
+    "41e5656635167676",
+    "61c16537b5e6f6f6",
+    "c5cd75b797d6f676",
+    "c5cd75b7b5d6f676",
+    "61319a8783c1e9e1",
+    "61399a8783c3c3e9",
+    "61189a8783c3c0e1",
+    "03160c1818181898"
+   ],
+   "a": "kVpTpbmaOEd6xeVWSipJy6Q5UQ5Wx6m4baISW6ydOcxzllZ7VqC9pqtalbpivcdOjbYwXWqjViCNomzDqS4VndY7pF5bsUnhU780iqk5Vk2ydmor3bRFqSrWtDbbZYpbM5lUOavSVMVWbduqWl0qm7XycAXrnaT4GyPMFJbUIq/N4tRkolpbL4svSW2ssGPNE6mrak0S2hS1tFbbLR2lYqqaZGnZVBIqdtah5emYAhfdTNS+rmHVYVKiK5u18E8eqB2i+2MrjEbDHJNUq7EupkXdZAqpdHQThslQklMlZ9Uum9oq82Y="
   }
  ],
  "short": [
