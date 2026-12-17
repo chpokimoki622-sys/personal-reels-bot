@@ -214,7 +214,8 @@
   "ig/tapoch_kaa/17922285090515585",
   "ig/playr.ok/18200858662403884",
   "ig/funasta02/18114115748242138",
-  "ig/lampkrug/17984730618153590"
+  "ig/lampkrug/17984730618153590",
+  "ig/lampkrug/18119931599624612"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -431,7 +432,8 @@
   "3ffdfcb8a4b4b55c",
   "d9c98d86c6c43868",
   "e6b5b492909194e4",
-  "f9f9b8b9999a9ee8"
+  "f9f9b8b9999a9ee8",
+  "79cad965e186c8e8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -611,7 +613,9 @@
   "ig/spider_mem_fun/17981768682150771",
   "ig/vikushii66/18039771419884593",
   "ig/gus_krug/17970872118252875",
-  "ig/lampkrug/18179101348457238"
+  "ig/lampkrug/18179101348457238",
+  "ig/wedmydblya/18129469555915249",
+  "ig/smeshnyavki.01/17950978164366482"
  ],
  "posted": [
   {
@@ -1801,19 +1805,25 @@
    "media_id": "18637335670065126",
    "link": "https://www.instagram.com/reel/DhDvwO-gUY_/",
    "time": "2026-12-17 18:41"
+  },
+  {
+   "post": "ig/lampkrug/17984730618153590",
+   "media_id": "18112144175248895",
+   "link": "https://www.instagram.com/reel/DhD2gUfB8Ak/",
+   "time": "2026-12-17 19:41"
   }
  ],
- "runs": 205,
+ "runs": 206,
  "token_checked": "2026-12-17",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118347790946617",
-  "post": "ig/lampkrug/17984730618153590",
-  "caption": "Когда забыл, как работают двери",
-  "at": 1797533100.0160432
+  "cid": "18118358344946617",
+  "post": "ig/lampkrug/18119931599624612",
+  "caption": "POV: когда ждешь свою очередь на досмотре",
+  "at": 1797536778.354565
  },
  "frames": [
   {
@@ -9135,6 +9145,43 @@
     "78786878f81c8f9b"
    ],
    "a": "O0uclNKqL1dZNiZJ2541qMwz06ys0hozZZ2rTbJbVabjEia9WcqslXNalOlbJ5Taa2IatbJaLaKZmXTBpTYWWamFRmzL+h3DtjYlacO8qtvRjY5gezzNYqbRGIZzaqRulhVLW16xVpZqiZukrWpuUR1mqKt2llbZx6WbtqxzVluJrqlVHEdXLSsOb3FUmjatpK1SUmtJiTKNq2RHWq0tW7Kl7ZKmalc1Eiu0llb9WmqpYCaR0mqtJVQqrlZTch6V"
+  },
+  {
+   "post": "ig/lampkrug/18119931599624612",
+   "h": [
+    "dbc96918f9f2dcec",
+    "6831e0c381a0b098",
+    "2722c88c84270c04",
+    "42414f1b1f131606",
+    "9191212981181a12",
+    "90806431008c1a1b",
+    "187c3888881b98b2",
+    "134766260eca6c7c",
+    "132b5bc666274bcb",
+    "a1e99389292989c3",
+    "c1f130080848a890",
+    "84a08382e1481c06",
+    "c4818183881e8606",
+    "e0e0e0c0c40a0203",
+    "e0e8c0e0c40b4baa",
+    "d0c091c0a89a3129",
+    "e1e1389809289889",
+    "a1b1181c0c999989",
+    "60e2920b8fbe6a97",
+    "5e8e8c1899af6c97",
+    "a838b018998bcb47",
+    "9998a282c2020509",
+    "8998908480260d1b",
+    "1859c3b360e06060",
+    "0c2c1860c0e06424",
+    "262420e0c85264a0",
+    "d5848c80c2830307",
+    "6488ac8ce0589210",
+    "181c1dbea6675d3b",
+    "1d0f1f96a62745f8",
+    "181d9f9ea66354cc"
+   ],
+   "a": "sq2btGRcLPJajbWmmltrmbXubrpaZzlW0wzyWAxVdXWMq3LIrBNatlSBVSVKXnMTrSQqu6nCaqTVWVJO2qpkb1PVrRNs4ozRo4wWV8NwPQdzbGHdjBPWakq1LeT2qjIbVluKxLGkqUZi5NUbEpfNmKZhWpRkYrVYjblUtatDU5XxZl7QKubVD2WSsilKa6sSU+yWWyk2UkmpqqYkmbIqsaiKV0bKdGONVDu9x9RSuitHrupRpS6VTTSTzqDRU6VcjptoaYWeD9/XqEkjjpNDRK2r7NGS2GpxNbflrq64mmPDRa2oUlMldTbTyqorjdRT"
   }
  ],
  "short": [

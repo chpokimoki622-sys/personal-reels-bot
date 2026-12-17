@@ -233,7 +233,8 @@
   "ig/reelvaultru/18203046865392985",
   "ig/funasta02/17961400470335113",
   "ig/reel_flux/18140626633565077",
-  "ig/tein.444k/18093298067281149"
+  "ig/tein.444k/18093298067281149",
+  "ig/krugooc/18066880325564750"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -470,7 +471,8 @@
   "2d6d6c68686c6064",
   "fc70346d79d93bbe",
   "098d0d9f66765666",
-  "e0c532f3921133f3"
+  "e0c532f3921133f3",
+  "d88c9697972f4cb8"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -644,7 +646,8 @@
   "ig/spider_mem_fun/18086673437725927",
   "ig/cool_kryg/18104575751540621",
   "ig/vikushii66/18344201086279257",
-  "ig/reel_flux/18122297279101478"
+  "ig/reel_flux/18122297279101478",
+  "ig/cool_kryg/18295212046292498"
  ],
  "posted": [
   {
@@ -1941,15 +1944,21 @@
    "media_id": "18102641507440419",
    "link": "https://www.instagram.com/reel/DhDvlKqgZLh/",
    "time": "2026-12-17 18:40"
+  },
+  {
+   "post": "ig/tein.444k/18093298067281149",
+   "media_id": "18162722698523036",
+   "link": "https://www.instagram.com/reel/DhD2XOihsfO/",
+   "time": "2026-12-17 19:41"
   }
  ],
  "token_checked": "2026-12-17",
- "runs": 206,
+ "runs": 207,
  "ready": {
-  "cid": "17959195893055818",
-  "post": "ig/tein.444k/18093298067281149",
-  "caption": "Когда тебя зажевал электросамокат",
-  "at": 1797533031.1136243
+  "cid": "17959205886055818",
+  "post": "ig/krugooc/18066880325564750",
+  "caption": "POV: откопали деда",
+  "at": 1797536675.6702127
  },
  "frames": [
   {
@@ -9309,6 +9318,58 @@
     "f3e3c0e0e1606014"
    ],
    "a": "ahecyFLcVSOv5e+klFmI8FMrtSZKmqw1NdlaanHZ7GOlWlIgOV3jFkptnBocTUIXWr2vcrWuTNUsa7I8U2KtUdM4mqRryzBWLSiY8WVtlIbaetS6zrq1ZUqKMdfaoIU9LkN6qlnaJTU5xXOmx5UqbZQmWsotnbW1YExPqoZWk6tSla1qWZNC6ru1bAqhFWq1VMqc7qupjVTWllOqLdlna+ySEtWJoEZeJrbamChmqVJaYWVlLJpplZZKTKIxdZ0OlNaoSTuTSeRiPBzlpeK4qrZQSEfSGqSs1yU21HOKrTVcYtJdo7otR5ap2pXUYnuNrVNr40jOlTOsjLN6ZbVcg5ZL+zCF1YZFYr7RUjWr6TUYkVdKpmxxpJU7Spo="
+  },
+  {
+   "post": "ig/krugooc/18066880325564750",
+   "h": [
+    "3e9cf3323a316d4c",
+    "0f0f133333534cce",
+    "0f1e1333335b4cce",
+    "0e1e1333331b4ece",
+    "0f0e1333331b4ece",
+    "0e0f133333134ece",
+    "0e0e131333134ece",
+    "1e0e131333334e4e",
+    "0e0f131333134ece",
+    "1e0e131333134ece",
+    "0e0e131333134ece",
+    "0e0f133333134ece",
+    "2e0e13333313cece",
+    "0f0e13333313ce8e",
+    "0f0e93b333134e4e",
+    "6f6febfb9393ae2e",
+    "121e0f03b2d3c7cd",
+    "edcc8c9e27676767",
+    "fcb9e96c1c2d6565",
+    "cef0fdbf9c9ca525",
+    "ceeefdbbbcdcad25",
+    "cecee9ebac98ad25",
+    "b59dfbdbdcdeada5",
+    "fcf7b1395d5d2525",
+    "f1fea3d9dcede565",
+    "fae7a9dcdca56567",
+    "fae3a9cc9ea76767",
+    "1e5ed347a7a440cc",
+    "1edb4377a000ccc0",
+    "5ecb635392c4c4c0",
+    "5fe363b392c4c4c0",
+    "5eeb73b39ac8c0c0",
+    "27cdc7e7c38c84cc",
+    "1f4f6faf9e1e7b53",
+    "4b433d5fce8d1f0f",
+    "4142420fff9e9caf",
+    "13858d0d77fe3cf1",
+    "831b37fcf0f8e68f",
+    "5ec6c7a19f8e8e0f",
+    "d9191f379f8e0f0f",
+    "f3bb3b7f0e8e0f0f",
+    "7bfb9d3b1f8e0e0f",
+    "7d3bb9dd190f0e1e",
+    "f27777b377361e5e",
+    "f2e6e773f73943e6",
+    "f6e4e4e6ee7386cc"
+   ],
+   "a": "bSYlhKkLppFTQlpGmrlp6dy9RCSdQCbKTDckNbbAU2yW9OEJNYoac+tx6hxVqbumK9ZF35pZduRWyd9E9CApm07uDcUpTJU8NkJRO+KzKSqL5hUYSU90KfEQbUmUzta0lmS5oWZT0hpttp2ZcnJZzq64G7erSkWN1GO6oG2estIkbdueLb/UYqo66bGZ7SVa5lUvJBGvRjyy9pusR/KtiqolFT2p0lJ75eYcc6WYWx/k4aas31Q5e1Ar7ZSqkxVMVOchPsJUqWSTkXYrtVRaranbXKuyQtsldZKnc06ZDczWNjFHik1FyCoyoTWG1FSlYzo5Ws4lkJQ5W0921HqqNJRaUYeoiqrFSjqthzOZJaxqXaqnlVpzomq1cl6V5nEdjiCGERl1piq0WXHCeqLLPFLNNOJOnaW54lJa1ptsIaVfc5hZxptbVD1nnNXLUsfKM4hgmTlpXBYZ2a7s1hQzSkTJaTbObA=="
   }
  ],
  "short": [

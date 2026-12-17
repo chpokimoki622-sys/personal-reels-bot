@@ -156,7 +156,8 @@
   "ig/reelvaultru/18363381175172303",
   "ig/lampkrug/18124422565951702",
   "ig/lampkrug/17882207871566737",
-  "ig/lampkrug/17974402484965376"
+  "ig/lampkrug/17974402484965376",
+  "ig/krugooc/18149412118590264"
  ],
  "hashes": [
   "181c181818183c30",
@@ -315,7 +316,8 @@
   "171975f5dadb5b0b",
   "d4dc9d9d4362c8e8",
   "eca6a63693b7bc3c",
-  "dc9e5e3e3e8eaef0"
+  "dc9e5e3e3e8eaef0",
+  "f89cbe76e7c6c6c4"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1364,15 +1366,21 @@
    "media_id": "18147944167613762",
    "link": "https://www.instagram.com/reel/DhDv8JbAAh7/",
    "time": "2026-12-17 18:41"
+  },
+  {
+   "post": "ig/lampkrug/17974402484965376",
+   "media_id": "18000624293838449",
+   "link": "https://www.instagram.com/reel/DhD2mKjhJXl/",
+   "time": "2026-12-17 19:41"
   }
  ],
- "runs": 179,
+ "runs": 180,
  "token_checked": "2026-12-17",
  "ready": {
-  "cid": "18005678777840354",
-  "post": "ig/lampkrug/17974402484965376",
-  "caption": "Когда вышел в центр в золотых доспехах",
-  "at": 1797533151.0124102
+  "cid": "18005689223840354",
+  "post": "ig/krugooc/18149412118590264",
+  "caption": "POV: ты старался для мамы",
+  "at": 1797536829.4151154
  },
  "frames": [
   {
@@ -7441,6 +7449,59 @@
     "6de9a9781c47e0e4"
    ],
    "a": "W7m2UTItlZZSmetKFDI9pelFFx1Tu7RspVZMXZJytNhXra4tqelUaicVUa3c2mKuKVWWlkprsVAmZdUGSIeTkq3hYG1MyJMuZH0TtyWm3GzSccS6MU1lu7xOySVaMxYcVuFqubVOVEW5GSu+tdZLwRB1qgq1ZlmVQpaph1RytKYaeeoYT1m1sqtsOW3Ck5Q6O+xFbaqTRNNZSbOapGU3OkubpGxarpOWLGE2PKlYKqalVqt4UuudzTnl5dJKvjmN0ppVdq7HJT0="
+  },
+  {
+   "post": "ig/krugooc/18149412118590264",
+   "h": [
+    "76dcf172bcb5254c",
+    "bebee7e7e7c7c787",
+    "5f5f5bf3f3e3e3c3",
+    "5757d73db878f8f0",
+    "75b567ce2e3e7c78",
+    "5455dd31eba79fdf",
+    "a5abaa6e9875834f",
+    "d6b5ab2bde5cd74b",
+    "72ddb5cb55535e30",
+    "38aaaaba561c171c",
+    "ac4a6a6c1b160907",
+    "5627a92a2c030505",
+    "ab12d415860b0382",
+    "554d2d8a438581c0",
+    "aaa6054543c1c1e1",
+    "d59202262160c180",
+    "e1c202202160e081",
+    "6acb8302a1a0e1e0",
+    "74e9c181c0d0f0c0",
+    "7565c0c1c0d0f0e0",
+    "3564c0c1c0e87060",
+    "35ecc0c0e0e87068",
+    "69c8c4e1e0e87878",
+    "ead884c1e8e0f8f0",
+    "d695312d8189c9d0",
+    "c5494a5a138389c0",
+    "8e51467a03a3e1f0",
+    "9591545bc3423978",
+    "2a55a99496c17278",
+    "acca56492d8b6170",
+    "a9bc0ab5490b8360",
+    "99ac5ab65d4dc3f0",
+    "592ad7575aa6a658",
+    "ea5955d55896939c",
+    "abaaaa6bcfa9a7ff",
+    "a259adeb4de9879f",
+    "48b656d6a2aaafbe",
+    "adadaabd4ad64f3e",
+    "535864ad52555f3e",
+    "525864ad4a524b1e",
+    "525864b5aa52534f",
+    "5a586db5aa52138f",
+    "5a6cab9529a8879f",
+    "5a6cad94aaabcfdf",
+    "5a6cadd6a8c34f7f",
+    "58285ed549574f7f",
+    "b25ad545516f7fff"
+   ],
+   "a": "ddGLRHL8LY9CX/agtZhK46JMFRe1qFs1TlqaeW2O6pTI7lW5qlFVZnK7pbGpk1ZqKpJVbbXNTqhNRqQbligqWtXSqsWrLMQJeLeVdjLFzpK5LYraTZHqLuWRRss1OmLpkpb5NUVtKt0H2uzmys03tru4VoqpVhccVbmLUsqjtThiXaimVitJQVrUnmShXsVrVqAqxqRT01hZSMoWt6qVtVqNqmvqWkn3tqhXk+j9R3KlTFCRisd0PVuUMHtlHrhUJinLMBVzpM4NGTMsTHOjxE69NkPdKmqVtaNSaaqUTXe52MapOmZN26Yk1QQq3tVpFDaZWSZFiamz0kVlQskrK5bVVSqrlCq/HUvS7BO2VHkqQ5UXz+A3l3ToRX4xIxdY1NrKpLG5NKNbOUpttmKFnq0rO5PWKCpXa+2VaTWn5lWJkiorGux1S9Ruy9SuybImVWcpDpZk6doqpYVRmtlJKqx1IqtVmdXWz7mFWkosIpY="
   }
  ],
  "short": [

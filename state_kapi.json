@@ -100,7 +100,8 @@
   "ig/krugooc/18048710336834347",
   "ig/wedmydblya/18090174968711274",
   "ig/krugooc/18347879704260550",
-  "ig/wedmydblya/18096370451231196"
+  "ig/wedmydblya/18096370451231196",
+  "ig/smeshnyavki.01/18099932078156682"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -203,7 +204,8 @@
   "cc8e8e1e968e96ec",
   "4fadac28eeb32f1f",
   "98ac1c1e0b2bb4f0",
-  "61e6b6b636366327"
+  "61e6b6b636366327",
+  "f0f0cecdce968ee4"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -888,9 +890,15 @@
    "media_id": "18135533815759709",
    "link": "https://www.instagram.com/reel/DhDvUlGgxt_/",
    "time": "2026-12-17 18:40"
+  },
+  {
+   "post": "ig/wedmydblya/18096370451231196",
+   "media_id": "18115775513523999",
+   "link": "https://www.instagram.com/reel/DhD2OB9ho92/",
+   "time": "2026-12-17 19:40"
   }
  ],
- "runs": 96,
+ "runs": 97,
  "token_checked": "2026-12-17",
  "frames": [
   {
@@ -5375,13 +5383,67 @@
     "0020c93c249964c8"
    ],
    "a": "mjZMpauUURiZUFY32pSorHdtrcJcNDLX24vNbrcaqOQaJ5VKVMWmut1kTdGxOm/kmbAsD6I6nUocNWtKVbwqo8tSU7q1Zm1HlpwtEx3JWrhGU6nF9bKmDZrWVrMjbCya1uGWHG2WW3gMl7OdTmqaWjXFrbQzslLrqVTWzB1xYqpdwtqRUi80Vay3k5VbaqVuVMmucUu67EYTaVYzqczRmkYtKsHUSqm1JlUxN85alg5JcL2tZG0zstwWkfhMJjrFY6SdyGo7SteSUFVuxpYqORXLuKJsVY1pUlQzqmeVTlq4fYymMWkhwzpbWLXa7DXlSruJSg=="
+  },
+  {
+   "post": "ig/smeshnyavki.01/18099932078156682",
+   "h": [
+    "dc9c1e3e361a1c4c",
+    "e09f9b9b8ccece8b",
+    "e0b29f0787879e9b",
+    "e6c789cec78b9d9f",
+    "cc9f9e87c7cfcfcf",
+    "f8fc989e878f8e83",
+    "e8c2c38b9e9f86c6",
+    "f0f487cdcecbc9c7",
+    "f0e4878b91818fcf",
+    "f0e4878b89c9ccc7",
+    "e8f283cdc8c8c6e2",
+    "e1e1a4844486c3f0",
+    "f0f8f0e0e0c2e5e5",
+    "b0b1f3ae32121812",
+    "f1e0b0e8d098c8f0",
+    "cece0e9cc046fef8",
+    "a6c6c6cae0e0f8d8",
+    "c2c2c2e6c2c2961e",
+    "c6c6cf0f4c6c0e0b",
+    "606272b38aa26171",
+    "c6cce120650d0c80",
+    "dcf3c30902333100",
+    "9c9cacc0d5470221",
+    "6c47cfaee6760c88",
+    "9c94908821454425",
+    "3c3c581a36f8c8f2",
+    "4e0e0c0c181e9687",
+    "d31707060c8e8b81",
+    "656303464c8e8381",
+    "c6c686063c383cec",
+    "181838b888ceece0",
+    "c6cc8c0c3832b8f8",
+    "cccc8c8c98989ce6",
+    "d47773d282098933",
+    "1e7c308084f0f2e2",
+    "981e67cfcc8787b7",
+    "e1e787a7a787e6e1",
+    "f1c38f4c0c0cccc3",
+    "9e37793333292716",
+    "1f25893373512117",
+    "1512192991968ec0",
+    "8f37333333271c84",
+    "73734f2c2c80c0f0",
+    "6371712d0c8180e0",
+    "9c98101b0383c0f0",
+    "3f3d777363030f88",
+    "1c7ff9e9cd63c381",
+    "182edff9f9ddcbc9"
+   ],
+   "a": "tMoba0nSVN6tnForpMlNZtOWWgNt968odu+SnOgRM+PcYma16cqlMtM9SP+vuTVi0kApn9Yw9PCsYlPNQJo2r8ZwEdOsrFsPsjJKwWslrSZWnKS9CVtY1SekpJqzdMrc3B0j1dhiTiUnyimx2VhsJ7C6R8mzoly8Kg7Q8aRNTQZbaanQVmna+rQEpMlqU1MyKW2nYyokllZVkxlKxh0vs5VVYymuph04Sw9d5Kk2s0tSlj6pLE2KItpU9Rho1Yd2rQ50m2JUtSXHOkNmPMtbzaTH5iWZ90VSPo/BtHwksoFeoiu7rNlrspAMGLltUtYitk3Smi1jcyBa12Wxuk7ZSSvi1J6sOCpa2461YcSdeo51S4ontfSteC6LSNK2uFttXRkeQ240qRFRqTZmtJlqLqtnk7V5i8pRq6okZZVF07JsXdOozIwrZ9GKRFrWU+VIWj61pW6oGdJkXPckCVuuTNdTOLt3yuZJ0tEhLdy+rNpIZVpVtS6yIjK1XNlOp3RbrDUk5Um6Mx+0zm1hTqKNRTUVzoRjOIbyXEQ11jqH86lF86xQnMJpbZa0c/OkWrNmkKJYXUudKOa1RNPitipuPdnLabm2HJTisgIpGtZN"
   }
  ],
  "ready": {
-  "cid": "17957388747085116",
-  "post": "ig/wedmydblya/18096370451231196",
-  "caption": "POV: ты на пляже",
-  "at": 1797532952.4309733
+  "cid": "17957399202085116",
+  "post": "ig/smeshnyavki.01/18099932078156682",
+  "caption": "POV: муж купил носки фирмы Следственный комитет",
+  "at": 1797536627.071983
  },
  "short": [
   "ig/lampkrug/18179101348457238",
