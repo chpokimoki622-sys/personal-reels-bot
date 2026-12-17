@@ -89,7 +89,8 @@
   "ig/tapoch_kaa/18392192422235686",
   "ig/funasta02/17898274143618267",
   "ig/kloperisos/18144477451715386",
-  "ig/kloperisos/18081433952765493"
+  "ig/kloperisos/18081433952765493",
+  "ig/kloperisos/18148993132511717"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -181,7 +182,8 @@
   "8f69f0f8f8f06848",
   "e0ca9b3139317176",
   "2c1dc56669092117",
-  "8d843830789887c7"
+  "8d843830789887c7",
+  "3d6d6d6cfcf68fe7"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -288,7 +290,13 @@
   "ig/kloperisos/17923343328536063",
   "ig/kloperisos/18444981553199325",
   "ig/kloperisos/18133513018798760",
-  "ig/kloperisos/18136299637830081"
+  "ig/kloperisos/18136299637830081",
+  "ig/kloperisos/18119455895622205",
+  "ig/kloperisos/17914632063670107",
+  "ig/kloperisos/18124260844969124",
+  "ig/kloperisos/18134598427856374",
+  "ig/kloperisos/17970081995981454",
+  "ig/kloperisos/18002249481021352"
  ],
  "posted": [
   {
@@ -770,9 +778,15 @@
    "media_id": "18113417489209504",
    "link": "https://www.instagram.com/reel/DhCjzlgMW3I/",
    "time": "2026-12-17 07:40"
+  },
+  {
+   "post": "ig/kloperisos/18081433952765493",
+   "media_id": "18457124101121158",
+   "link": "https://www.instagram.com/reel/DhCqvrJMpWY/",
+   "time": "2026-12-17 08:40"
   }
  ],
- "runs": 85,
+ "runs": 86,
  "token_checked": "2026-12-17",
  "frames": [
   {
@@ -4837,13 +4851,50 @@
     "f8707470666466c6"
    ],
    "a": "h6JrPbEe2cuFUk6iYzWZOE7Nbao3dZjuypFkI1slJtO3DBnl0+O0eU0eUsyjklZxt07ZDG7gtjFLnS3jk8dSm1Qxacym5FtXkcpnDayerTK2zVtwifbkRUixU56x6nklztojt5hVbAqkojZ1W3upxie1kArecm1FV2HO5r2cHtpTMqpkq1/U4YWzs5xI5Uhlph6miVM2s4jNLmXVGtljZo2aeHVX/tLdpFKRokyNSFNZZaY6dvLW3KuebKOz3KQpceHY1kn7SI20ZrJi"
+  },
+  {
+   "post": "ig/kloperisos/18148993132511717",
+   "h": [
+    "7878fc7cb8b1dcc8",
+    "c64ceceefffa870d",
+    "6366e6eefff7c626",
+    "1899f93ef6e6038b",
+    "51d91b31b5678726",
+    "1898b998d8be9f6f",
+    "9b193a3a3a15131e",
+    "cd0c1d9e1e0c0b86",
+    "cd0c1d9e1e0e0a86",
+    "cd0c1d9c1c0c0486",
+    "cd1c0c1c1c0c0c86",
+    "5256b58b1a18521e",
+    "576dad0d1f1172bc",
+    "59669a9d3363b336",
+    "ed7cd7f3ce46cec6",
+    "c0941c92828f858f",
+    "1e1cb0b233438fc7",
+    "1d3d1d3d0f233030",
+    "5c1d191d2f3ab030",
+    "5d1d191d2f38b038",
+    "5d3d191f2d30b038",
+    "1d39190f2d30b838",
+    "3919190f38b0f818",
+    "19391b1930f07018",
+    "38093078f1f03820",
+    "38f07417ffe5c1d2",
+    "1cfc3816fdc5d1c3",
+    "2c5a180e68e4e1c0",
+    "e4251f0eb7270078",
+    "83004e1e8c2e0b01",
+    "7068fc78b0ac8e86"
+   ],
+   "a": "AAAAAJ++BfF5K29UJxrc2rGt1HQCambT1da4kgxJSywxqZoaKe0VVkyuJXVvQdKqKfbqJMMZVGiknk4ZGcU7BbVoS1fIOmb5C5ppZ9a8vFdzsl1dtqNGxLEFN8WYclk9Zi6ywqStSlVzmo2plpaS+k11PYVrlbIqVEqJlYoxrLQmzXPqspGxNtmUTU12KiTTWXbNYLWoTkpOtlAladmqg5ZubWZW2Vmho9eUTM4qYrN1BamFrDYSeNLCZUfeKr2VpKhx/ttarLVnLZpeM7Xe7pQ6acknTdW2TGopQdZeoaY8tlMtKlkl99lKkrYYhVZmLTOxtpbZ"
   }
  ],
  "ready": {
-  "cid": "17957241861085116",
-  "post": "ig/kloperisos/18081433952765493",
-  "caption": "POV: когда остановил ДПС",
-  "at": 1797493379.2749145
+  "cid": "17957248971085116",
+  "post": "ig/kloperisos/18148993132511717",
+  "caption": "Когда решил помочь другу с разбега",
+  "at": 1797496944.0591335
  },
  "short": [
   "ig/lampkrug/18179101348457238",

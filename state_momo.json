@@ -221,7 +221,9 @@
   "ig/kloperisos/18440817625198249",
   "ig/kloperisos/18097908617699747",
   "ig/kloperisos/18112335344369186",
-  "ig/kloperisos/17917874508575451"
+  "ig/kloperisos/17917874508575451",
+  "ig/kloperisos/17932791792184166",
+  "ig/kloperisos/18358694653271737"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -446,7 +448,9 @@
   "63e3e7e7e7f7331b",
   "31159d8c8f0f0d0c",
   "78e091171e9cf1f1",
-  "637369f1f1614d47"
+  "637369f1f1614d47",
+  "1f3b5acead89591f",
+  "31313d3312969f8f"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -602,7 +606,10 @@
   "ig/tein.444k/18032668241867793",
   "ig/kloperisos/18440817625198249",
   "ig/kloperisos/17943357246124088",
-  "ig/kloperisos/18112335344369186"
+  "ig/kloperisos/18112335344369186",
+  "ig/kloperisos/17932791792184166",
+  "ig/kloperisos/18499013683104457",
+  "ig/kloperisos/17991909995881231"
  ],
  "posted": [
   {
@@ -1833,15 +1840,21 @@
    "media_id": "18139553674832283",
    "link": "https://www.instagram.com/reel/DhCkkgGsg0w/",
    "time": "2026-12-17 07:41"
+  },
+  {
+   "post": "ig/kloperisos/17917874508575451",
+   "media_id": "18021391280968600",
+   "link": "https://www.instagram.com/reel/DhCrK5YlXJY/",
+   "time": "2026-12-17 08:40"
   }
  ],
  "token_checked": "2026-12-17",
- "runs": 195,
+ "runs": 196,
  "ready": {
-  "cid": "17959052736055818",
-  "post": "ig/kloperisos/17917874508575451",
-  "caption": "POV: дошло до тебя",
-  "at": 1797493605.2618601
+  "cid": "17959062534055818",
+  "post": "ig/kloperisos/18358694653271737",
+  "caption": "POV: собрал пистолет из того, что было в рюкзаке",
+  "at": 1797497183.3800383
  },
  "frames": [
   {
@@ -8743,6 +8756,81 @@
     "f87878f8d88c9c88"
    ],
    "a": "286pB1Fzq5otyZbObD3ZAY4hK94pL9TUxMDeeSmz1gJUZtvNzxhy7WXmCnmS31kN9uYbY6mZbZxaOrNVxq6iebmsHNtSZKRHrQ7WGKuyVhykb1lVp7IMmd4Oq3VdFqnAVlJSZVKrrRgKztaTI+WtPlZg5r9YxKqL2h4pRVSexNh7YeZnhadIvJ2aJ5veNqttORZUyZa86UYWua6JUkRpvpQnkqN08yk50gWNil3UlcZm65mM7FVz8JvGrY9rPNZgFriJF6lKeuepPNTCK2nW3jS5U32tJTvMq/1O4tYHrZj2RVPjib10uC1JqY1DOp7FUDWRs6UYLa0="
+  },
+  {
+   "post": "ig/kloperisos/17932791792184166",
+   "h": [
+    "f878f5cccedc9c94",
+    "7ddd9b8fc64c0c3c",
+    "fddd9b8e4e4c8cbc",
+    "fdcd9bcee64c0cac",
+    "fdcd9bcec64c8cbc",
+    "fdcd9bcec64c8cac",
+    "fdcd9bcee64c0c9c",
+    "fdcd9bcee64c0c9c",
+    "82828286a2e1c1eb",
+    "8282c0a2a1e189e9",
+    "8282c2b2a1e18be9",
+    "8282c2a2a1210ff3",
+    "8282c0a2a1e18f6b",
+    "71f6a44ec92dbb33",
+    "73f4ad9d9a693663",
+    "73f5ac8d99692633",
+    "73f4a6ccc96937d7",
+    "73f5a6cdcc6d3733",
+    "73f5a78dcc6d3793",
+    "582d3d9d3d791998",
+    "d92c3fbd3d791998",
+    "982d3fbd3d791998",
+    "99692dbf3d791999",
+    "992dad9d3d791998",
+    "192dad9d3d791998",
+    "f0d2fbfb6860e2c0",
+    "b1b0ba72c8c0c2b0",
+    "b2a80828aa248c72",
+    "78b8ececfcf99c3b",
+    "7878e8ecf8b9187e",
+    "e1e0c8d0d0c0c402",
+    "a1e0c8d8d0c0c402",
+    "a1e0c0d8d8c0c402",
+    "c183e8e0f064c202",
+    "f878f470b1a09c9a"
+   ],
+   "a": "zjS99XNKmLptXcqqnFRzC3WZjE3UsosnTJLG2ImzeE1HJkhVEg6rqIQrusQvJ5VaYqVMWHXXmqPDfC6zFamrUJF7Zz3M7qQyW8RZU6YNFzP6xlXKqHyH03OHQmOsTNOarWykuVnvWrepSaZOrORbg1I1rZ61WqaeViVWG624tEAptJcOWxGR7qTwXLNTyek6bU20J65k8phUnajcVjNWa2sWrNFS56mrzRQ2WEatKjZVWNXo5COmVVleqg1NKVX2kiXl3GjpupBKhhUp5NlK3TsVhmYVKSxV05Qp+aovR3M41EdGNaVarttKJdHtmGrnspJJaY2yFq3qlmmplF1dYtJWJYNSiQ50qmlPRLWmXLGuUwvM"
+  },
+  {
+   "post": "ig/kloperisos/18358694653271737",
+   "h": [
+    "78383cd9cbe1cdda",
+    "7e5e6e313965676e",
+    "e17e7a23bb34373e",
+    "9e8f476363323f2c",
+    "de1c181c1d2c2e3e",
+    "de993c38183a6e54",
+    "adb875747263e5e3",
+    "4d7af9d0ce8f8de7",
+    "73e9c9c3e663d2bb",
+    "8f27272e3c898379",
+    "88dd5d4d3666e49c",
+    "336967e6ec6ccc8c",
+    "9c8ecb6334bce4cc",
+    "8f0cb7d3f4acc494",
+    "a60e9db3747984a4",
+    "e62794b576c6a480",
+    "642e3cf16bc6a680",
+    "487c2d3f5ecea48c",
+    "62f0f2e7e4921b89",
+    "d7f37345cf8fcecf",
+    "6666397bd3d9b832",
+    "e19ccded6c67e2f8",
+    "e1cde9cd4ce7e0d2",
+    "f07c71f4fc6e65e1",
+    "636389acf2736d13",
+    "e5f39192e7cf1b8c",
+    "8ece476e9cce6729",
+    "7c7c74f4f0bcdcc3"
+   ],
+   "a": "ZcKaGm3k66SeSWRGWNfDtDlTRBpTrpoVxyQ0i5VOqCxWKasRVdIpKbSW1tRrLZZmjzNswi0117WUqyqtSmmWliVfa9jUqi5lmV4WwqQ5RVWxzsop8rUClVtqtc6jNQpGZdLQqbOl3WFEWhqp65ZGmVZFrapTHaLOZFi9sVLGVcYaKbbVSp4tsdGZpjwdRuI1WjXIrbdaNU1NkgqtMqFrffYW9VjLSjwnNPlkRssqnqEjl3Vw9JlLPR1GmUKGKWm9MoFouilp1pYrvTV5lmJLDjLC1ZdSNSuZflI="
   }
  ],
  "short": [

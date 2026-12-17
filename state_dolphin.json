@@ -201,7 +201,8 @@
   "ig/kloperisos/18116830994462356",
   "ig/playr.ok/18119647160593368",
   "ig/kloperisos/18118233671231756",
-  "ig/kloperisos/18115922495522431"
+  "ig/kloperisos/18115922495522431",
+  "ig/kloperisos/17956740909342171"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -405,7 +406,8 @@
   "2b0f873ee4e94787",
   "e9d8d1e1d3d793f2",
   "213c393a4c343232",
-  "2501957e8a29391e"
+  "2501957e8a29391e",
+  "64708e9e9e989b8f"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -560,7 +562,12 @@
   "ig/kazinak2026/18079070795733676",
   "ig/kazinak2026/18230713585327287",
   "ig/kloperisos/17917214916588717",
-  "ig/kloperisos/17884866804546784"
+  "ig/kloperisos/17884866804546784",
+  "ig/kloperisos/18137436244775031",
+  "ig/kloperisos/18078659312760133",
+  "ig/kloperisos/18279870157306020",
+  "ig/kloperisos/17902798305682368",
+  "ig/kloperisos/18096920741682114"
  ],
  "posted": [
   {
@@ -1684,19 +1691,25 @@
    "media_id": "17910080766350581",
    "link": "https://www.instagram.com/reel/DhCkp5bM2Qh/",
    "time": "2026-12-17 07:41"
+  },
+  {
+   "post": "ig/kloperisos/18115922495522431",
+   "media_id": "17910185541350503",
+   "link": "https://www.instagram.com/reel/DhCrVGzFNh8/",
+   "time": "2026-12-17 08:41"
   }
  ],
- "runs": 194,
+ "runs": 195,
  "token_checked": "2026-12-17",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118209139946617",
-  "post": "ig/kloperisos/18115922495522431",
-  "caption": "POV: пришел в автомагазин",
-  "at": 1797493681.8844194
+  "cid": "18118218241946617",
+  "post": "ig/kloperisos/17956740909342171",
+  "caption": "POV: Батя заходит в комнату",
+  "at": 1797497323.4201741
  },
  "frames": [
   {
@@ -8440,6 +8453,60 @@
     "5486b6d8d8f2e070"
    ],
    "a": "VOepuCpR0L5r39U9SN6mNZuKNeRS80qqPp0zN6hVTTqsjiwpWxPVzVNJtrKrRVu1tGYzqoxdLPLmDhFLqs1NdyoaU+XRtkzjp0pq2pUkItmVapk2ZaxaC6Uh0tmtZZ6kaRJVz1Wtq1jqmVpmuqSlJktQWs2pIp2YRlVw6qe1VSo7Da1bjAJ5tVBtnLIoS2eMrnad9UUpspqnljrLcqph8YoKVTVVTaPqXDqptUJqlpKttlGLmmxmlZh0slVmXKqjnUrFJSS4rcZQqQI360wWq01Zo7VNU5s0ZkVUGqTDorxZVaZCUral9SQoW+KZaEuWWS3oNraZR9Y+5XAaok3VqhpGe2XL2A=="
+  },
+  {
+   "post": "ig/kloperisos/17956740909342171",
+   "h": [
+    "d8c85431119b8f8c",
+    "f18e0e3e3c30391f",
+    "9fccc2a3276463e1",
+    "783ab20b9d71e585",
+    "c54d7ffc1f171fdc",
+    "dcc5e7c2c989d9dc",
+    "dcc5c7c683829313",
+    "dcc5e7c683829353",
+    "9ccce7c683839313",
+    "b4d9cbcf870707a3",
+    "6db5968f030d2527",
+    "7d35968f072d2566",
+    "69319e9f09290d67",
+    "69339e9f09090d47",
+    "69339e9f0b2d0f67",
+    "7173969b0d2d0f27",
+    "7133969b0b0d0f67",
+    "7133869d030d0727",
+    "06326dcc372717cf",
+    "4a19256e3633331b",
+    "ae0e071b9b9d9c1e",
+    "0eb83ccc2c9f9b93",
+    "c7c7657f31b97d2d",
+    "cf6f474e263597cf",
+    "baa7a7a7ae8ec3c3",
+    "b6b7a6ae8e9dc7c3",
+    "66754f4c6d759f8f",
+    "a7b3b97979b59d8f",
+    "9bdbbc3cbcdacee7",
+    "9d9dde7f2e9bcee3",
+    "ceccecefefefed73",
+    "c7c6e6ffa777ce73",
+    "c7e7d7b79f9b5b67",
+    "c3e7d757371f1bdb",
+    "69f9b1ada7c6c676",
+    "f1fb2babaf8e6c7d",
+    "f3e33b2baf8ced7b",
+    "f3f33b2f2f8eec7d",
+    "939333f7971b1bb7",
+    "3737f7377777b7b7",
+    "d7d727efdbd97df5",
+    "cbeb93e3fbf97979",
+    "7074cc39343e1e1e",
+    "ccccacecf5f57575",
+    "c646e67a7a2a2cae",
+    "93b2b2e2b232f6d2",
+    "92f2de8ecccccccc",
+    "646c7323337272f6"
+   ],
+   "a": "T0ouMmpO7JZLOY48tLOrblrppcpIiXU2Mlq5tJTFarOUs2xJpJxb5lojU4qlVU3ZklpuZbpa1YXMtGlOwo0RqfYypPlW01tOrZZYjBPb7iCmnBPqSD2Qki1Ip+dTSymdrbLWOUmSUq60Dh1TqCRrrGaUUFPUWqsrWV2kPpOhPFKxOtPnbi1EgrFjmUWsHkahU9EqVFybUAmpVFauqvpMFeTZmZazKlk1ksMjnSp/pbCWwvmobEVbr05L9lSk7KlAWcKTtE1Jk7Zsq6ZaLR+pLlHhVoubSq1Vo2maNmWF0nI0VRqLiTxyZVVRmirmWpXsqjSx1G3TSlWYr1ea6hgg5kzJkazucuQzWowNUaia5LSH+pWxWk8rRjE5yIZuxrlxGDidhwen5EwxWbMyXrfnhRx55uwc09VVK3mYqWZGiqpXVG3NucqOpLWVWlVlWdquNHKqaUKq7GXK1hU9s47SijepaXbUsctOUbFMmqWck/JsbbaQW77NWTLcyTZrg5TG6jZFGzbSvc3CMhd5LkQVj9KV7HqtxJGVFG0qoVeVxUbWSmtqe1PGuC3RqCn8FvdKyyxpU50rWpW2lEZuaam4q6fSFK3MRbVYljRKUmMpdS0xMJZtbKqT2W08"
   }
  ],
  "short": [

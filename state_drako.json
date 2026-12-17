@@ -145,7 +145,8 @@
   "ig/bersokrug/18648532507053214",
   "ig/lampkrug/18110248672998453",
   "ig/kloperisos/18083433266425974",
-  "ig/kloperisos/17992017320882299"
+  "ig/kloperisos/17992017320882299",
+  "ig/kloperisos/17927247666219949"
  ],
  "hashes": [
   "181c181818183c30",
@@ -293,7 +294,8 @@
   "9991d2f464b4f6f2",
   "d9e1d8f4f1b3e0cb",
   "e1613c3e31717366",
-  "37428dcccedc9d1f"
+  "37428dcccedc9d1f",
+  "1c2c0e0e0c2c0cc7"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -432,7 +434,10 @@
   "ig/tein.444k/17978449500188746",
   "ig/tein.444k/18086007770753189",
   "ig/kloperisos/17988386141902272",
-  "ig/kloperisos/17980135770177906"
+  "ig/kloperisos/17980135770177906",
+  "ig/kloperisos/18163916326512788",
+  "ig/kloperisos/18026905757929023",
+  "ig/kloperisos/18116900327604900"
  ],
  "posted": [
   {
@@ -1250,15 +1255,21 @@
    "media_id": "18217645543364088",
    "link": "https://www.instagram.com/reel/DhCkzcmM4E8/",
    "time": "2026-12-17 07:41"
+  },
+  {
+   "post": "ig/kloperisos/17992017320882299",
+   "media_id": "17997740628078679",
+   "link": "https://www.instagram.com/reel/DhCrZQCB8oY/",
+   "time": "2026-12-17 08:41"
   }
  ],
- "runs": 168,
+ "runs": 169,
  "token_checked": "2026-12-17",
  "ready": {
-  "cid": "18005497460840354",
-  "post": "ig/kloperisos/17992017320882299",
-  "caption": "POV: когда пробуешь вино в первый раз",
-  "at": 1797493722.4229877
+  "cid": "18005509436840354",
+  "post": "ig/kloperisos/17927247666219949",
+  "caption": "POV: эскалатор сильнее тебя",
+  "at": 1797497384.2782109
  },
  "frames": [
   {
@@ -6912,6 +6923,50 @@
     "411d656161c3c3e3"
    ],
    "a": "4pv3uUdSYVnYppKorLJTyS1MtlZgNJuJOZZYsSa4rG6TKWqSx3ESl8wIK1+sIlGJM36mVN3IX9MzqsGuFxZK2dVgbiaHV4WcWsl8Ii/D2b3nThVzeqho2Vpe5iGrLfX2vtEYK2Gkh8meU7NBzJQZ0VouNFnzCmnZzC7lRjMRLO2X9dGSZyrO6nexqMxNdWs1kEyPjaW6Wb1a9s4it8yxSk6xuqYXGQxNc6vH1HEKSpqv0tCsYlstpZJlVJqjNG11k8dMmqEVK8pLapYmJN1Ll5xKtZVKumOttcbcUuaZ"
+  },
+  {
+   "post": "ig/kloperisos/17927247666219949",
+   "h": [
+    "e8ec72f470e0f1d0",
+    "e8e4e27030b07170",
+    "8e9e8ece8e8e8f87",
+    "0e8e8e8eaeaebf9f",
+    "0eaebba3a7ce8ecf",
+    "cf0d1c1c1c1c1c4a",
+    "3a3a39b8bab8b8b8",
+    "f632bb39b8b8b838",
+    "36babbb9b8b8b898",
+    "b3777a3b79383818",
+    "b7f7fa59d91cdc1c",
+    "b7b63abb793878d8",
+    "a7aeb4bab9baf838",
+    "6e7e4e767e76776f",
+    "4e6e6e565e3e377f",
+    "939b9b8b938f9f8f",
+    "9b9f838d9d979b87",
+    "9b9f939d9d8d1d1f",
+    "9f9797978d8d9d5d",
+    "9b9b8787859ddddd",
+    "cbc7c7c5cdcdcdcd",
+    "cfcf8d8f8d8d8ddd",
+    "7b6b3d0e2e2e0e6e",
+    "6dcdcdcfcdcfc6ce",
+    "3e363f3777674f17",
+    "7e7676577757373f",
+    "6e767e7677773737",
+    "6e765e1677775777",
+    "4e561e56577f6f7f",
+    "7e363e365f776f2f",
+    "4e4e6e7f67272f5f",
+    "5e5e6e3f27275f57",
+    "c1c1c5cdc6c2cece",
+    "c3c1c8c0ccc8ceca",
+    "c3c1c1c0cececece",
+    "c9c9cccecececece",
+    "c9c9cfcdcecccece",
+    "fce8f8f4c889818c"
+   ],
+   "a": "WLWkqaOeZl3dymC528YqLRIdreJbDbawLDLi1J3KdribR0iqM3Klp1ZQ24ptpa7aN02lmlqXaVW1qctsKDtTleYsVM07U7ZSq1ZUqaVWWy2I0iu1TpPpLnRpJY3RmaxWU81doqx2U5dZzJtWJe+WyFKYxBiJNH7ClUqKVT1NjrtppSSzWIunXVKxq0KsrlpRt7JaHafOgql6UiRtwxjpkly3gqYs1iUt0vNNSio+ldQiNZPoSUNLNbTqpDJTN17JpqrLUakrNpXVwnJxjK4kX9MISbPM6kpe9a3JXVK0rLJU3a4uV5ErbSBMtBnJEtNpdtaYlmYvmUmt0l+tksptLKTiWRVTqSxO2zXmYhVKIT1ytNtarbl8Rlltmhpz8SV9qqDZZhaVm9U="
   }
  ],
  "short": [
