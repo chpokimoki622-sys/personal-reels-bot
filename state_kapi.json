@@ -90,7 +90,8 @@
   "ig/funasta02/17898274143618267",
   "ig/kloperisos/18144477451715386",
   "ig/kloperisos/18081433952765493",
-  "ig/kloperisos/18148993132511717"
+  "ig/kloperisos/18148993132511717",
+  "ig/kloperisos/17917831416596694"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -183,7 +184,8 @@
   "e0ca9b3139317176",
   "2c1dc56669092117",
   "8d843830789887c7",
-  "3d6d6d6cfcf68fe7"
+  "3d6d6d6cfcf68fe7",
+  "383e7571f5cb4f87"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -296,7 +298,9 @@
   "ig/kloperisos/18124260844969124",
   "ig/kloperisos/18134598427856374",
   "ig/kloperisos/17970081995981454",
-  "ig/kloperisos/18002249481021352"
+  "ig/kloperisos/18002249481021352",
+  "ig/kloperisos/17929061181446226",
+  "ig/kloperisos/17958894243324136"
  ],
  "posted": [
   {
@@ -784,9 +788,15 @@
    "media_id": "18457124101121158",
    "link": "https://www.instagram.com/reel/DhCqvrJMpWY/",
    "time": "2026-12-17 08:40"
+  },
+  {
+   "post": "ig/kloperisos/18148993132511717",
+   "media_id": "18665405485061063",
+   "link": "https://www.instagram.com/reel/DhCxifJx2Xd/",
+   "time": "2026-12-17 09:40"
   }
  ],
- "runs": 86,
+ "runs": 87,
  "token_checked": "2026-12-17",
  "frames": [
   {
@@ -4888,13 +4898,59 @@
     "7068fc78b0ac8e86"
    ],
    "a": "AAAAAJ++BfF5K29UJxrc2rGt1HQCambT1da4kgxJSywxqZoaKe0VVkyuJXVvQdKqKfbqJMMZVGiknk4ZGcU7BbVoS1fIOmb5C5ppZ9a8vFdzsl1dtqNGxLEFN8WYclk9Zi6ywqStSlVzmo2plpaS+k11PYVrlbIqVEqJlYoxrLQmzXPqspGxNtmUTU12KiTTWXbNYLWoTkpOtlAladmqg5ZubWZW2Vmho9eUTM4qYrN1BamFrDYSeNLCZUfeKr2VpKhx/ttarLVnLZpeM7Xe7pQ6acknTdW2TGopQdZeoaY8tlMtKlkl99lKkrYYhVZmLTOxtpbZ"
+  },
+  {
+   "post": "ig/kloperisos/17917831416596694",
+   "h": [
+    "7c787c74e6968cce",
+    "eff7e3f6e6962cce",
+    "eff6e2f6e6926ddf",
+    "eff6e2f6f69a2dcd",
+    "eff6e2f674922dcf",
+    "eff6e2f664922dcf",
+    "eff6e2f6e4922dcf",
+    "eff6e2f6e6922dce",
+    "eff7e3f6e6962cce",
+    "eff7e3f6e6966cde",
+    "eff7e3f6e6966cde",
+    "eff7e3f6e6966cde",
+    "efe7e3f6e6962cce",
+    "efe7e0f6e6962cce",
+    "efe7e0f6e6962cce",
+    "eff7e0f6e6962dce",
+    "eff7e0f6e6962dce",
+    "eff7e0f6e6962dce",
+    "eff7e0f6e6b66dce",
+    "eff7e0f6e6966d9e",
+    "eff7e0f6e6942dce",
+    "eff7e0f676943d4f",
+    "eff5e1e537c39967",
+    "eff7e0f666939967",
+    "eff7e0f2669339cf",
+    "eff7e1f3e79369dc",
+    "eff7c5ede5992dce",
+    "efe7edef3c6f8f91",
+    "efe7e5cfe43d0773",
+    "ebe7d3d32bc6b281",
+    "eeefe7d7ebab9d8d",
+    "e4e266edeffbf6d6",
+    "b6d2d98dcce1b1c7",
+    "64a2e1e965319718",
+    "b4d2797135191f98",
+    "f472b9399998cf4d",
+    "f4b2b9999d8dcf4d",
+    "f4b2b9999dcc4f88",
+    "f4f2b9b99d9c874c",
+    "74f0f0b1b9b987ca"
+   ],
+   "a": "2NslZdIpqkpSlbXi60gsOCSMNQeIMlthk5ZtqaRmWnMWS+6yVqOr1CmlqWrUOFRR0lNstjCFNLFWaalelh0qkXUCZHqSzZ0ANG5Vmyq1y4BZQI44NnMJ3KaGey3Ta+039Ix1Pkq7q7dSo6lkLdpuGBD1tyCNVcaKKU5Gh6ss1BmTxtJS7bxpdS1rfaJWudVDLLdSk61s6ShYFVGOpHDb01vVtiq1rKR4Cd2KolJLtnzlslaZmY+pZsyctjNWYNvPBd8rMlYkenEpj9S2ilmrilTFJnqTlSpmdNRJM2nDSkW0DlOhqV5WnK20DGv7aRWXOrGkrNJaWU7qmI1zlFxLLTecykrxs5TWZ86aphRhyjHLmHBUZm0xtGjL1lKIqXNSLKlPqTQtGMuUXMt0TyOHtsmaks9iBcnyBGV52A=="
   }
  ],
  "ready": {
-  "cid": "17957248971085116",
-  "post": "ig/kloperisos/18148993132511717",
-  "caption": "Когда решил помочь другу с разбега",
-  "at": 1797496944.0591335
+  "cid": "17957257164085116",
+  "post": "ig/kloperisos/17917831416596694",
+  "caption": "POV: спалил типка, который говорит по видеосвязи из машины",
+  "at": 1797500538.581463
  },
  "short": [
   "ig/lampkrug/18179101348457238",

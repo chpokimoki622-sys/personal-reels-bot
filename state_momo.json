@@ -223,7 +223,8 @@
   "ig/kloperisos/18112335344369186",
   "ig/kloperisos/17917874508575451",
   "ig/kloperisos/17932791792184166",
-  "ig/kloperisos/18358694653271737"
+  "ig/kloperisos/18358694653271737",
+  "ig/kloperisos/18122798597076058"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -450,7 +451,8 @@
   "78e091171e9cf1f1",
   "637369f1f1614d47",
   "1f3b5acead89591f",
-  "31313d3312969f8f"
+  "31313d3312969f8f",
+  "6f5fded9e9735107"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1846,15 +1848,21 @@
    "media_id": "18021391280968600",
    "link": "https://www.instagram.com/reel/DhCrK5YlXJY/",
    "time": "2026-12-17 08:40"
+  },
+  {
+   "post": "ig/kloperisos/18358694653271737",
+   "media_id": "18112151552366740",
+   "link": "https://www.instagram.com/reel/DhCx_dfhLq6/",
+   "time": "2026-12-17 09:41"
   }
  ],
  "token_checked": "2026-12-17",
- "runs": 196,
+ "runs": 197,
  "ready": {
-  "cid": "17959062534055818",
-  "post": "ig/kloperisos/18358694653271737",
-  "caption": "POV: собрал пистолет из того, что было в рюкзаке",
-  "at": 1797497183.3800383
+  "cid": "17959071378055818",
+  "post": "ig/kloperisos/18122798597076058",
+  "caption": "POV: решил выспаться",
+  "at": 1797500734.860943
  },
  "frames": [
   {
@@ -8831,6 +8839,37 @@
     "7c7c74f4f0bcdcc3"
    ],
    "a": "ZcKaGm3k66SeSWRGWNfDtDlTRBpTrpoVxyQ0i5VOqCxWKasRVdIpKbSW1tRrLZZmjzNswi0117WUqyqtSmmWliVfa9jUqi5lmV4WwqQ5RVWxzsop8rUClVtqtc6jNQpGZdLQqbOl3WFEWhqp65ZGmVZFrapTHaLOZFi9sVLGVcYaKbbVSp4tsdGZpjwdRuI1WjXIrbdaNU1NkgqtMqFrffYW9VjLSjwnNPlkRssqnqEjl3Vw9JlLPR1GmUKGKWm9MoFouilp1pYrvTV5lmJLDjLC1ZdSNSuZflI="
+  },
+  {
+   "post": "ig/kloperisos/18122798597076058",
+   "h": [
+    "7c74301993b3d4e8",
+    "b21e988dc9fb7039",
+    "0386848ccd727461",
+    "87c7c3622636387c",
+    "ec6163231286e47b",
+    "8c060e1b3372606c",
+    "4683230b1b292066",
+    "363c3313a7e7c919",
+    "161999cbd3f769c8",
+    "9b9e0ca9e9f371cc",
+    "92989ce979335cd8",
+    "8dccf6f27c399ac8",
+    "3e020d59c380f2f4",
+    "3e000d4943c0f2f2",
+    "f1c03eecec6571f3",
+    "b1c03eecec6534e2",
+    "361c19d9dbf3e018",
+    "2c203153b3e7c868",
+    "f6969193b36768c8",
+    "262009cbf3e76c68",
+    "c9c49439f9732c90",
+    "3634b129dbf3e038",
+    "96a6881c393f1b7d",
+    "96a68c1c193f1b3d",
+    "78787470918c9c9a"
+   ],
+   "a": "ObUmnjtOxjAttFJuqE/ls99GKoEl8ZRciupciWUwKuMenuVIeqWpnFS6umeRiWWwkg5LzyCvSuilQqoVU+rGxC08Mcte46FVGF5ag6qzVUzVkHohSs+lOQqmVnml9FtL6kScEmXx8bna4p5Ojdl1JTZOSzpJ72HEiggYc2ct866UcqyKqdWqIESeEk7V2K1jKiVFH7LhyhhVSlxnVYWrmlpFJ8q1nnExBo1c42vgpdKspaS0E2tCqKZMHTJjc7O1"
   }
  ],
  "short": [

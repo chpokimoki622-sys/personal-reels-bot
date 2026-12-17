@@ -202,7 +202,8 @@
   "ig/playr.ok/18119647160593368",
   "ig/kloperisos/18118233671231756",
   "ig/kloperisos/18115922495522431",
-  "ig/kloperisos/17956740909342171"
+  "ig/kloperisos/17956740909342171",
+  "ig/kloperisos/18124336891980449"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -407,7 +408,8 @@
   "e9d8d1e1d3d793f2",
   "213c393a4c343232",
   "2501957e8a29391e",
-  "64708e9e9e989b8f"
+  "64708e9e9e989b8f",
+  "037b8cb4674f591f"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1697,19 +1699,25 @@
    "media_id": "17910185541350503",
    "link": "https://www.instagram.com/reel/DhCrVGzFNh8/",
    "time": "2026-12-17 08:41"
+  },
+  {
+   "post": "ig/kloperisos/17956740909342171",
+   "media_id": "18112585391258407",
+   "link": "https://www.instagram.com/reel/DhCyQ7jhb9b/",
+   "time": "2026-12-17 09:41"
   }
  ],
- "runs": 195,
+ "runs": 196,
  "token_checked": "2026-12-17",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118218241946617",
-  "post": "ig/kloperisos/17956740909342171",
-  "caption": "POV: Батя заходит в комнату",
-  "at": 1797497323.4201741
+  "cid": "18118228900946617",
+  "post": "ig/kloperisos/18124336891980449",
+  "caption": "POV: автошкола не помогла",
+  "at": 1797500908.156361
  },
  "frames": [
   {
@@ -8507,6 +8515,47 @@
     "646c7323337272f6"
    ],
    "a": "T0ouMmpO7JZLOY48tLOrblrppcpIiXU2Mlq5tJTFarOUs2xJpJxb5lojU4qlVU3ZklpuZbpa1YXMtGlOwo0RqfYypPlW01tOrZZYjBPb7iCmnBPqSD2Qki1Ip+dTSymdrbLWOUmSUq60Dh1TqCRrrGaUUFPUWqsrWV2kPpOhPFKxOtPnbi1EgrFjmUWsHkahU9EqVFybUAmpVFauqvpMFeTZmZazKlk1ksMjnSp/pbCWwvmobEVbr05L9lSk7KlAWcKTtE1Jk7Zsq6ZaLR+pLlHhVoubSq1Vo2maNmWF0nI0VRqLiTxyZVVRmirmWpXsqjSx1G3TSlWYr1ea6hgg5kzJkazucuQzWowNUaia5LSH+pWxWk8rRjE5yIZuxrlxGDidhwen5EwxWbMyXrfnhRx55uwc09VVK3mYqWZGiqpXVG3NucqOpLWVWlVlWdquNHKqaUKq7GXK1hU9s47SijepaXbUsctOUbFMmqWck/JsbbaQW77NWTLcyTZrg5TG6jZFGzbSvc3CMhd5LkQVj9KV7HqtxJGVFG0qoVeVxUbWSmtqe1PGuC3RqCn8FvdKyyxpU50rWpW2lEZuaam4q6fSFK3MRbVYljRKUmMpdS0xMJZtbKqT2W08"
+  },
+  {
+   "post": "ig/kloperisos/18124336891980449",
+   "h": [
+    "78787c70b1838f8c",
+    "f9221e62f1cb8f8c",
+    "fd222e6271cb8f8c",
+    "fd224e6271cf8f8c",
+    "fd220e6271cf8f8c",
+    "f9224e62b1878f0c",
+    "bf2e0a3e718f8f0c",
+    "f9220e62b18f8f0c",
+    "fd220e6271cf8f8c",
+    "f9220a62f1cf8f0c",
+    "f9224e62b1878f0c",
+    "f9220a62b1878f0c",
+    "fb222a62b18f8f0c",
+    "f9624e62b1878f0c",
+    "f9220e62b18f8f0c",
+    "f9220e62b18f8e0c",
+    "f9220d60b1878e0c",
+    "f9220b60b1878e0c",
+    "e762526091878e0c",
+    "f9220f62b1878e0c",
+    "f9220e62b1878f0c",
+    "f9621b52b1878f0c",
+    "fd620a62b1878f0c",
+    "f1620b62b1878f0c",
+    "f9624b62b1838e0c",
+    "f9624672b1838e0c",
+    "ff624b62b1838e8c",
+    "fe624b6291838f9c",
+    "ff628a22b1838f8c",
+    "fa620b60f1838f8c",
+    "79220e6071c78f8c",
+    "f8264e72b1c38f8c",
+    "fc222b62b1878e8e",
+    "f8224b62b1878e0e",
+    "70687c70b1838e8e"
+   ],
+   "a": "Srk6Ja5baae1eaTGKt3VIEpJqvWweFvPhbSqMnHdy/JFh5J+Tb1qWaNs8cTmPghnKzRUoZpcJ5u8IinR1l6FzTsTaKao/Nm5ekUZ7q1SSq3k5ieVWU2n6E17khWtRlaZGr2lNKl2WkvsRRe65KirnBtHXMOZNqwKpDaWcZycScITQ8aplvRjUiBlV62zWWrGymuVG2W3JVPSnFoqk0QKx32QJWnJzg4ZtrLUGWVtpDFSPFKKqWMthYfmUk2t29I3K6C4jrV4TvFiLdKahyV4xqgfyZw+c6UsVUO7ceQmU7FKXaWycNuaRbRqa9ezfFLlrcOKqlTlJRhJuaFltlK1Ai5+bZmoxdEp7JIWb5vdZTOZzGJZ"
   }
  ],
  "short": [
