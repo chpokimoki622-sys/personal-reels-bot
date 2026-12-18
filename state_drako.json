@@ -168,7 +168,8 @@
   "ig/bersokrug/18158297806542338",
   "ig/bersokrug/17925446466521715",
   "ig/tapoch_kaa/18113773403263743",
-  "ig/bersokrug/18059329763588800"
+  "ig/bersokrug/18059329763588800",
+  "ig/tapoch_kaa/17991976076881417"
  ],
  "hashes": [
   "181c181818183c30",
@@ -339,7 +340,8 @@
   "e09c6236726682e8",
   "f0c4981936b6a4e0",
   "5b7fececec6b6161",
-  "f4d4c4cdcccccc4c"
+  "f4d4c4cdcccccc4c",
+  "e5e6b6b6f2f272d2"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1474,15 +1476,21 @@
    "media_id": "18085204862754086",
    "link": "https://www.instagram.com/reel/DhGAVGjJeun/",
    "time": "2026-12-18 15:41"
+  },
+  {
+   "post": "ig/bersokrug/18059329763588800",
+   "media_id": "18123887000320738",
+   "link": "https://www.instagram.com/reel/DhGHfG4OcoJ/",
+   "time": "2026-12-18 16:41"
   }
  ],
- "runs": 191,
+ "runs": 192,
  "token_checked": "2026-12-18",
  "ready": {
-  "cid": "18005952983840354",
-  "post": "ig/bersokrug/18059329763588800",
-  "caption": "POV: когда купила пиво в пакете",
-  "at": 1797609111.470554
+  "cid": "18005965307840354",
+  "post": "ig/tapoch_kaa/17991976076881417",
+  "caption": "Когда попугай решил проверить терпение кота",
+  "at": 1797612421.5517933
  },
  "frames": [
   {
@@ -8068,6 +8076,49 @@
     "9abee7e5c5c74b67"
    ],
    "a": "Q2JO1bGqb8W1WNhybo2n0lktSpW3rs6gYH25CszVPOFjrcpCazfWmpxkIR1aSzumtdHGbai6sWhOlSFCXp7CurllOUW32jPrThYjNdKqnBSxFUzPb61Dmp1EkqrYeFrUNc2SOk3lbomzkolshpmclGduGGM4mcdWY6mxXZYynchGTQvWJEsyFar6FDPboByDkHBnKRndjuDuB//RLGKTMkxNVvLbDCXlMjvOiMbGMWqHWc+mzrSh4XlLJtWOuhRF"
+  },
+  {
+   "post": "ig/tapoch_kaa/17991976076881417",
+   "h": [
+    "39393139393939b1",
+    "6363737373736373",
+    "e36363331b2332b3",
+    "676766363b2f67a7",
+    "436326bbbea7b3b3",
+    "63622635b6a3b3b3",
+    "676766361f27a7b3",
+    "e7e666355d66a7e3",
+    "e72626662627a7e6",
+    "cd6c6e666767a7e7",
+    "6767276e3863a78b",
+    "4e466c7c2b4e068a",
+    "4f464e684c5b3c8c",
+    "a726242834189c9a",
+    "67638898b4b8989c",
+    "23a3acac9c9c988a",
+    "b3a1a4b89e9c98ca",
+    "7363643a3e3c288a",
+    "e361527a3e7c48ca",
+    "39313b3c1f3caca5",
+    "717152141f3c6c65",
+    "70317a1a1d3c2465",
+    "30393a1c1d38b6b7",
+    "3031383a3d9cbcb9",
+    "30313a3a1d3c3ca5",
+    "713132381d3c3c25",
+    "7131301e1d183a27",
+    "313030141a1c3ca5",
+    "3030321c1fbcb5a5",
+    "3032341c3fbca5a5",
+    "38b2bc9ebfbcb4a5",
+    "3834aa9bbebca6a6",
+    "bcbcb08e8e9eb697",
+    "bcbcbc8c9c9e9796",
+    "bcbca89b839c989e",
+    "9cbca4828c969e9e",
+    "989cc4c6cad8d9cc"
+   ],
+   "a": "VyaWnl7JymI1HYnKNkleY5WWrWtKlJyQlRJ+mWlKamxjraWh2lINpWksJLYRUsmtWnmhchsL9iRIqU1dkltVlj3UUUqqnlOl1RKqbVU7y40+QUW2V3HKl81qI9VsSoeyMubVHaQKkvNZ1aKIQTPcq8mqs0iOxVKl1FQrikmtzdwWUZWOa3li5M0SrUmyPNom9TJZaxa1qFJ0pVvTqIxbCSROi9FWpWW6l8rVWbbVSEtNNeQqO6VOVbkaTKM1q9p1LFuXqMW0i4VNdhar5ZirZUTbyrI0RVKxpYJNYdJJ1Z4qk+1sNAXKKkjn5dxJmpRVSpKlaVa1rApS5NtaTJW51ELLpSxK1ZbqTBQhrVcNqvpU55WiVU0so9LaGnkGRvlxJJs="
   }
  ],
  "short": [

@@ -227,7 +227,8 @@
   "ig/bersokrug/17897101383444475",
   "ig/bersokrug/18153242023610886",
   "ig/bersokrug/18134556235890944",
-  "ig/moatdipamir/17980443878939200"
+  "ig/moatdipamir/17980443878939200",
+  "ig/reel_flux/18195717910404573"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -457,7 +458,8 @@
   "c8ced5e07bbabce0",
   "e490e525cd8d8c64",
   "c4ce9e1f4f9edcf8",
-  "4369e1664c85c763"
+  "4369e1664c85c763",
+  "3431399990921117"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -655,7 +657,8 @@
   "ig/krugooc/18124430923979827",
   "ig/krugooc/18206224435389305",
   "ig/bersokrug/17978652722947665",
-  "ig/moatdipamir/18122025253796455"
+  "ig/moatdipamir/18122025253796455",
+  "ig/bersokrug/17947025364401184"
  ],
  "posted": [
   {
@@ -1917,19 +1920,25 @@
    "media_id": "18026145212945015",
    "link": "https://www.instagram.com/reel/DhGAKfEJfxR/",
    "time": "2026-12-18 15:41"
+  },
+  {
+   "post": "ig/moatdipamir/17980443878939200",
+   "media_id": "18018341012968652",
+   "link": "https://www.instagram.com/reel/DhGHW9VOcA2/",
+   "time": "2026-12-18 16:41"
   }
  ],
- "runs": 217,
+ "runs": 218,
  "token_checked": "2026-12-18",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118583488946617",
-  "post": "ig/moatdipamir/17980443878939200",
-  "caption": "Когда поцеловал не ту девушку",
-  "at": 1797609056.1563282
+  "cid": "18118601860946617",
+  "post": "ig/reel_flux/18195717910404573",
+  "caption": "POV: ты перепутал роли с батей",
+  "at": 1797612360.7252138
  },
  "frames": [
   {
@@ -9778,6 +9787,52 @@
     "3f1f9f9f43c8d89a"
    ],
    "a": "HVXe6mOHq7mVCD6sWcEvTpvTnC3ivOXS0iGlPFatizZuyc0cskKE9VHqqqdUVCKu3aleVjSYM2bOceHWFK8qjU3Z0lRuKzEj8vCFaxCvWtm4T1e4RjaFS6pM2bR2Doa2Z12WfOmAlts5RV6qoe032FJHTyMrkNJsvUqNqXLXWaqeEejuBaqWVq6BYWdqYZVaHT0qJsLORTfIMW7nGo4crWY5wWI8lvFoTDMjz1w23KEOXJabIW9M/Okjt6KjW5iWbkmZc8zEOYLCpQwrnVp42Md0MKfLkm53zipx1CqzZWw5U5bSyLk="
+  },
+  {
+   "post": "ig/reel_flux/18195717910404573",
+   "h": [
+    "e0381c989a129011",
+    "603818989a121314",
+    "643818989b121313",
+    "64701898eb129333",
+    "64381c989b121333",
+    "e4381c989b121213",
+    "e4381c989b121333",
+    "e038189812121313",
+    "e838189812161131",
+    "e978189812163430",
+    "e978189812161732",
+    "c1731b991e1a181e",
+    "e2721a981c15383c",
+    "c4f43038b9393933",
+    "c9f0303012323135",
+    "c47038999992b3b0",
+    "e6743c989999b8ba",
+    "62741c989999989a",
+    "64741c9899999898",
+    "64741c9899999898",
+    "8f83232343a3a3a3",
+    "c765991111515183",
+    "1c0e2606c6868faf",
+    "f038d85858b8b8b0",
+    "f03898d8d8b8b8b0",
+    "86c466e4e068c969",
+    "82c466646068e9e9",
+    "82c2666464646478",
+    "83c2666664646474",
+    "0c0c0c1c99199993",
+    "10101022868ca4a4",
+    "181838b9b09293a2",
+    "0e0c1e1c19199991",
+    "08181c11121293a1",
+    "84c4646869697172",
+    "84c46c6861627074",
+    "84c46c6869697272",
+    "82c2666c64686970",
+    "3878f0e3cfca8892",
+    "3657a363c3c3c343"
+   ],
+   "a": "1YQqkk0vtBorSdJwzYpcedVz1FonayvkslRqmZXWfjbTai2FalbVWkyJlDorpRKHabikYTnWVnHKWq21dWZSJO3cLcditMEt1VtUC0JLW4LWWtmqxqYrtLP2rIVTZSszVlxUzCvK1BH2Nku5Fi+0UkTp6sJvtd+Mq6S0tLOpa8uzqpZxSFVuVU7K2kqQeXm9KRVwqzyJcqnTVpFWUFKltKylr2haSi1VWrJRS1WkqHHRWtappetrRbbm0pxwLsorGVsqLaWqUju1drRUVDJd1SvrUNL31tS2762kpivL2/lEHFoqpDVbRpm25tmzsUwuS3G24olNaOO3XLwcYkpEZEWp6azqpNTFklrQ1F0FJQs+82Rl1FbZFq1t7q2qZNep01raGU3byAlV5yn3s55sSV5I1qHq2OVOJbU4JQ=="
   }
  ],
  "short": [

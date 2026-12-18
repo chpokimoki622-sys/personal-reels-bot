@@ -247,7 +247,8 @@
   "ig/bersokrug/18010093038033777",
   "ig/bersokrug/17874607809658946",
   "ig/bersokrug/18081555851735058",
-  "ig/moatdipamir/18139561255670015"
+  "ig/moatdipamir/18139561255670015",
+  "ig/bersokrug/18002505066026722"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -498,7 +499,8 @@
   "dcbaaa365d91b6e0",
   "f88e2749e68f8ce0",
   "f8bc9e9f1c9ca434",
-  "072787c66cf6f167"
+  "072787c66cf6f167",
+  "ada566c6090d98f8"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -698,7 +700,8 @@
   "ig/moatdipamir/17966604899998162",
   "ig/menbomz67/18100383641138739",
   "ig/menbomz67/18038511491886865",
-  "ig/bersokrug/18011281121991172"
+  "ig/bersokrug/18011281121991172",
+  "ig/miko_mka/18457394062130745"
  ],
  "posted": [
   {
@@ -2067,15 +2070,21 @@
    "media_id": "18111799723982888",
    "link": "https://www.instagram.com/reel/DhGAE7UJSUG/",
    "time": "2026-12-18 15:41"
+  },
+  {
+   "post": "ig/moatdipamir/18139561255670015",
+   "media_id": "18147658612624999",
+   "link": "https://www.instagram.com/reel/DhGGoZgOiRR/",
+   "time": "2026-12-18 16:41"
   }
  ],
  "token_checked": "2026-12-18",
- "runs": 218,
+ "runs": 219,
  "ready": {
-  "cid": "17959416219055818",
-  "post": "ig/moatdipamir/18139561255670015",
-  "caption": "POV: У тебя умный протез",
-  "at": 1797608675.5400267
+  "cid": "17959431210055818",
+  "post": "ig/bersokrug/18002505066026722",
+  "caption": "POV: когда полез сам чинить машину",
+  "at": 1797612256.120219
  },
  "frames": [
   {
@@ -10045,6 +10054,42 @@
     "8673a1978f88e183"
    ],
    "a": "yyuKRnHsVhm5zKqjdRonX9SIiOD8laK3Toh9UhQGq4nZ/GaetOVJkrZpChqXhWFYSse3JpbJKizVswtOSqm01YtYZcaay92nZdoSXCSDNa5YVWB6l87KQUqfwzS1Ye00It2cSsclW1KGq2m1HWrwpbrUtUqoZFsLZgaWpJOcTaO5dWyTM03GnG1iOd3FopIZEOdlMpGKxlTpinq1FRWCXsuyNG5q0qXwa03y6JyZEyGVymt1Fq9kXFWSi2EpPFWZZgBg94VuIltZ6YNRHKarrFRREq7VZJzRww61sarIy4YTZ6zKQaaM3DJZ15YmLuWxumaTS20Q2lLjtoydZGdLyLZmM9HpmgZlqovdlFVPZ4JqKaJdbopdOUMytNu5/E0nKU3WspRtqV5wsu6HS7sq3BVvsR5qitfUbWO4+9Vc"
+  },
+  {
+   "post": "ig/bersokrug/18002505066026722",
+   "h": [
+    "33f2b033257c367d",
+    "56f183070c0c0e8d",
+    "76e186870c0c0e1d",
+    "6ff1e08186c62e0d",
+    "3cf1c0c1c246262c",
+    "4646d6363606064e",
+    "d5d1c18585858d8d",
+    "4246d6dafa1d0e07",
+    "5e4eea9c8c0f2f80",
+    "5e4eea9c8c0f2f80",
+    "6e16038526134018",
+    "6eccd0e133737737",
+    "6e7cded60c8c0e4f",
+    "6e78dcf60c8c564f",
+    "4646d65c0d05074f",
+    "c3c3c585858d8d8d",
+    "4246d6fafa1d0e07",
+    "1311911149892f4f",
+    "abb732033b191e1f",
+    "beba76461b191e1e",
+    "f802061919130345",
+    "b802061919130245",
+    "3c3c5c8f4149c9c9",
+    "b636760f19959989",
+    "cc682431190806a6",
+    "1139d979d9b13161",
+    "9faefe5f1b9b9fac",
+    "bcf8f8c0c171781e",
+    "e0e0808861c1f032",
+    "23f1e9b87970e0f8"
+   ],
+   "a": "qmaVsXrtgUqzK0l2pW1OHjhyIZJnd1LteBITUYXJNjZYp70SpggViVVsirNU+d1mKiRb2Y7ONS/bcrZJCdVKVrSo9KrO/KvTM5o6K+7pOVKkZVCZztAHKVhn2TTHKzOGbqkCWFRnuZZv3FJreJa3UYbJfS7Zp60Wp01SiVVuyr2qEzeSMWxOqUrQjVVDRXyrt16q0tavXa0xU8poK6U2Rr2lWnvVqqmSwmqbkrPSCS0tc1uMBiuZlCv2UlkkZcqMBEvIqJ2WdEUKMzzNyoarUTSaiHb3zSRqaZmaUliDZm2kuFXKaWSWuENb"
   }
  ],
  "short": [

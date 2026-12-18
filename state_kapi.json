@@ -113,7 +113,8 @@
   "ig/bersokrug/18141276049647857",
   "ig/moatdipamir/18351663919255931",
   "ig/bersokrug/17870374074680037",
-  "ig/moatdipamir/18142156921657439"
+  "ig/moatdipamir/18142156921657439",
+  "ig/playr.ok/18004656567047795"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -229,7 +230,8 @@
   "ccb434ae0101b430",
   "9e9bef3474687872",
   "e4c28631631bd2c0",
-  "630b0179e2214317"
+  "630b0179e2214317",
+  "c3526765b4e46561"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1000,9 +1002,15 @@
    "media_id": "18045418892847131",
    "link": "https://www.instagram.com/reel/DhF__fyJ-sF/",
    "time": "2026-12-18 15:41"
+  },
+  {
+   "post": "ig/moatdipamir/18142156921657439",
+   "media_id": "17998739484069638",
+   "link": "https://www.instagram.com/reel/DhGGdW4Ouwr/",
+   "time": "2026-12-18 16:40"
   }
  ],
- "runs": 108,
+ "runs": 109,
  "token_checked": "2026-12-18",
  "frames": [
   {
@@ -6037,13 +6045,44 @@
     "00000983075f3d72"
    ],
    "a": "JFvboij1FptZxLQka1qJ5Va3x7KJTR5lxLYplTZKWwpxid76J9VpNZAcJGncwrmOKxqmmkllt2qLmHVFUodtdLdJaqWWOulSLcbIcx5tcYhnJtWYqm1c422XYxHcqi910IvyKpetTO5/1BOLcRgqFdTaTr6hbZqTNad8zMNhcHt7yeLkENiMGJ60YSukZ05M89KkuQm1VUsjtcxG2oqKSySu01BcxfI6uEKtskOFrU2WGgQ/yVZ3yFswOeZYXaGEkjolI0Ib5GWOzRiq4RTe+zxF16YhvVtsTpsZYYyW90axa3mZaluEK9mGP1Gu7ddELC54m8NMh/B9sq50MSs+yVFRqq5ou5LRtM7BFlaRq2w8tt9LsdNdk7Jt5qRJ7zzRQxu94WzolhRxi2qL1mq5ns418YpK6ZFWJG/PmaMEGlinMketiGo31UKaaDSpZVayMUuMdTOCuHY+zEep2VaDA/2xquZRFUbOmOWsmrLkTkmbkhmnJmft3vG5GmkGWJSWkeVoCSqdlpRG2oV1+aozrkZuKdXbhoXzcyqs8jVRGuZKao3zcCmMtA2E1lplKQ=="
+  },
+  {
+   "post": "ig/playr.ok/18004656567047795",
+   "h": [
+    "e0d0981180c0c0f0",
+    "33a2c6cd66e6e662",
+    "d9d1e766a3f3f3e3",
+    "cbc3e3626373b3f1",
+    "c3c1c1e66363b1b1",
+    "61e1e2e6e6e2f171",
+    "cc868f8a92838c44",
+    "255c3c34343c5a4e",
+    "db73b2b698b0e46c",
+    "c25afacccdc3c343",
+    "83d1bdaea62463c5",
+    "0e8ea67a1c591b15",
+    "353c98da741c1915",
+    "3f3cb89a643c1911",
+    "2a7c3892f43c9891",
+    "3d2e9c98e29c1859",
+    "0f1fceccd1de4c4d",
+    "0f4ecec4dbce4c47",
+    "0e4eced4dbccccc7",
+    "151e9ce9f65c588a",
+    "666c3899d26c3c11",
+    "35369edde9361c98",
+    "070dcfd6dacfc6e4",
+    "01f1e16d666b6b63",
+    "1306860d08c9d991"
+   ],
+   "a": "lVGmJOm8Elox3FRVq6rCOlSlVDHKMjLaC6ekcV9LSZ2zytUqtpRCVrWJ0zhpx6Y52ybV8aQdW8aqsn1toxGaRk0tKRuksglf5hZWsSvjLRdWQJWvaTzpTdZzCr5zP7XQ6rPOraZVWw4pm1Sm69zGKxRptpiOliWaVmItlctpziY5m9RRVnbrqKmlVU0K8+t6JQ3i2BmMbrBKRtAIrfKq4fpUDdvSHPXJjiYHI/zQGbhlC5Re5bEqR6m61PE1ZcqyKk+0HKiZ"
   }
  ],
  "ready": {
-  "cid": "17957612628085116",
-  "post": "ig/moatdipamir/18142156921657439",
-  "caption": "POV: решили сократить путь",
-  "at": 1797608575.3052278
+  "cid": "17957626509085116",
+  "post": "ig/playr.ok/18004656567047795",
+  "caption": "Когда сомневаешься в происходящем",
+  "at": 1797612142.7693717
  },
  "short": [
   "ig/lampkrug/18179101348457238",
