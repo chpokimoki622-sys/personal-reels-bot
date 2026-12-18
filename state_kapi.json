@@ -106,7 +106,8 @@
   "ig/tapoch_kaa/18425817175152614",
   "ig/moatdipamir/18109517861643099",
   "ig/vikushii66/18424052056081089",
-  "ig/playr.ok/18003928823822629"
+  "ig/playr.ok/18003928823822629",
+  "ig/vikushii66/18133932139891600"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -215,7 +216,8 @@
   "9f9f33b797961e7c",
   "a7870e382d317133",
   "d01c3c3031e1e46e",
-  "d9989b19c1c092e8"
+  "d9989b19c1c092e8",
+  "ecac8cce7b662cd4"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -359,7 +361,8 @@
   "ig/lampkrug/17918431083283410",
   "ig/lampkrug/18124696636960860",
   "ig/lampkrug/18031981841703960",
-  "ig/playr.ok/17990626604898478"
+  "ig/playr.ok/17990626604898478",
+  "ig/tein.444k/18119113979125612"
  ],
  "posted": [
   {
@@ -943,9 +946,15 @@
    "media_id": "17930061612447452",
    "link": "https://www.instagram.com/reel/DhFWYthPLmy/",
    "time": "2026-12-18 09:40"
+  },
+  {
+   "post": "ig/playr.ok/18003928823822629",
+   "media_id": "18444955609194684",
+   "link": "https://www.instagram.com/reel/DhFdNZxSUxw/",
+   "time": "2026-12-18 10:40"
   }
  ],
- "runs": 102,
+ "runs": 103,
  "token_checked": "2026-12-18",
  "frames": [
   {
@@ -5689,13 +5698,48 @@
     "c0988c64c8ece4f4"
    ],
    "a": "WmWunsQwM+lJhdTyLUerSKt4VLFoThgR1vYlD5S9qgpdRvSon9UUb8qqyhBIU7ZpWbXZuCFOlonvMimzMs3VPInCZFJbIarZVO3RdKhp9JIHZVarhlBqS1yVlbuEVDMva0ypu5Jclad1GatKpDWlxN4OWZvp8cI2NQna8nGkJk3b6uzaylxcolXSq65SnSVFW7PEXq0yWqQ1i2q6lfmW1mtotMJLmnKlFWblG9pAnoRqSqk94mJWVRGsqRpVo6R10mttwlqttURjtZ6qkmUtq1SUqepVduLZLaWaeyWF2V45w2optVlCIrUUkYNsKGwYMrJr3lQxWsY7VenPWaYzWcwmdONpOdNUNUKXLSt25ZnNaFyjOtSstqUsCvNmbNoyBU7rqvWxNcZMsrNlDrXaWo3MPOuzzG1KUqvhVNam"
+  },
+  {
+   "post": "ig/vikushii66/18133932139891600",
+   "h": [
+    "af8fc2e67f7c7838",
+    "6fae868ede706167",
+    "2d4c0e9fbef0c345",
+    "0d4e463fbef0c3d3",
+    "2d0e443fbef0e1c3",
+    "2d0f079ffef8e1c2",
+    "090d074e5ce1c2ce",
+    "0949273efce1c2ca",
+    "090947bfba860e0a",
+    "098d873d3d63869a",
+    "090f07beb1e3c696",
+    "090706d9d1e3c3c3",
+    "89070f5f5cf9fefe",
+    "89070f6ffefefefe",
+    "0d73333ffefefefe",
+    "0d7b197ffefefefe",
+    "0d79197ffefefefe",
+    "0d79197ffefefefe",
+    "0d79197ffefefefe",
+    "0d79197efefefefe",
+    "347b3973fafae6c7",
+    "8d69292bcecefefe",
+    "85253c5fdfff7ffe",
+    "84243c4d5f7f7f7f",
+    "05a4271fdf5f7eff",
+    "0d31333ffffe7efe",
+    "0dad393ffffe7efe",
+    "4d8d9c3fff7e7e7e",
+    "0dc5d89dbfbebefe"
+   ],
+   "a": "pLo5VqRUVi5LD7WgrN62ZFlTrZmsjNZsWilSU62mW1O1rFbDKVbbLNZuW/GtglvTEh3JDrRCYvldiqzkEwxt9a5cUbuTp2cZrlySlkyFbK21C5FK7jB7yU7XrF3VlqoL2SOT4EgZk/amjlFjbrCWz1kfJ8VbIrxUZbWeGtPqbqeYtZPUTEulbEpVbpuxJmejbEUtPbVuLxVI0ci6BlofZTpdaSPNI/a0rJRrjEpaWaWmcaRakGxsjRczhWpyhUg4bYa2c5fhUmqx06MEec2msrPcTK0lclMNkKqnkkmlKuNSZEE8"
   }
  ],
  "ready": {
-  "cid": "17957529537085116",
-  "post": "ig/playr.ok/18003928823822629",
-  "caption": "POV: решил проверить китайский голосовой помощник",
-  "at": 1797586949.293627
+  "cid": "17957540568085116",
+  "post": "ig/vikushii66/18133932139891600",
+  "caption": "POV: когда недооценил соперника",
+  "at": 1797590552.5698762
  },
  "short": [
   "ig/lampkrug/18179101348457238",

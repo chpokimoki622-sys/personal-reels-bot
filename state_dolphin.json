@@ -221,7 +221,8 @@
   "ig/wedmydblya/18119776100182205",
   "ig/yavkruge/17968948716249952",
   "ig/moatdipamir/18099898808167681",
-  "ig/moatdipamir/18023906609739527"
+  "ig/moatdipamir/18023906609739527",
+  "ig/moatdipamir/18104413418393133"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -445,7 +446,8 @@
   "9c8ecf87a6322d27",
   "4c6c4cb5a3368df1",
   "8ba3a1a31b9199d9",
-  "c684852e07c9c767"
+  "c684852e07c9c767",
+  "87e7c39303b69263"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1859,19 +1861,25 @@
    "media_id": "17907396804371753",
    "link": "https://www.instagram.com/reel/DhFWny2n5Ba/",
    "time": "2026-12-18 09:41"
+  },
+  {
+   "post": "ig/moatdipamir/18023906609739527",
+   "media_id": "18131273450477678",
+   "link": "https://www.instagram.com/reel/DhFeLqJymRZ/",
+   "time": "2026-12-18 10:41"
   }
  ],
- "runs": 211,
+ "runs": 212,
  "token_checked": "2026-12-18",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118500847946617",
-  "post": "ig/moatdipamir/18023906609739527",
-  "caption": "Когда занял чужое место",
-  "at": 1797587466.1481922
+  "cid": "18118512817946617",
+  "post": "ig/moatdipamir/18104413418393133",
+  "caption": "Когда продал коня",
+  "at": 1797590924.4257338
  },
  "frames": [
   {
@@ -9480,6 +9488,60 @@
     "e4f3f3d041d1888c"
    ],
    "a": "0OItXk3eEKmKi3do6aXlGZXMdnWaMqmzBk7qbJWz5titc1Rn6oVJtadaYFhK450lJV5K3Vl6p0GtG9iiVpWbXC1f0aXWQie9sWBvBdxy7mBZSab0NI1SlYluOPk+AlZlq5gVz6pszQI9fgcRiiplNVRViTtTqizWE6uFXG2yyuVZVrSesorMdC11U+toj1NQpAqk8FYlWwupvZZma9JVbWq66ljUFeuzOOTGDlHYLtHbpFhOaSlRcQrZWq0="
+  },
+  {
+   "post": "ig/moatdipamir/18104413418393133",
+   "h": [
+    "746626a30913b2b6",
+    "426624f10183f351",
+    "e6e4600101e33313",
+    "75362c61c9e35313",
+    "1919010202272606",
+    "e908484302060686",
+    "61e1c183822686e2",
+    "f07062c2c0414303",
+    "9818323200432103",
+    "31b0260600032723",
+    "5223048401072323",
+    "2464404a83070786",
+    "e0604416860e4e4e",
+    "c9ecc4148e0c4ccc",
+    "64624686ce4e06c6",
+    "2c624e460c0c8ccc",
+    "7ce94d4e0e0c8ccc",
+    "062e6360685d4c8d",
+    "0c1e6b60e05d588d",
+    "0d0c5e63c0d95919",
+    "0d0c5c62c0c0d998",
+    "0c0d1c6ec2c1d998",
+    "040d0c5c66c0c159",
+    "0c0d0c5c66c0d159",
+    "0c0d1c6662c15959",
+    "0c0d0c0d25219b9b",
+    "838d8d8d33738b8b",
+    "93dfc6c7cfc7c7cf",
+    "f4c4546c646e6e2e",
+    "f4c45464606c6e2e",
+    "1118581993264220",
+    "63233039f133362c",
+    "241010981c5c3909",
+    "470c143090189c5c",
+    "9a18c80c4e2e1c8c",
+    "829b7389434bd2b1",
+    "9173c393332b91c3",
+    "6164feec2c391980",
+    "707766f4941d1980",
+    "716566f8b41599c0",
+    "703566f8b4b495c0",
+    "7872627df4949280",
+    "3018727b74b49280",
+    "6078346ef0309284",
+    "03623253d98c86e0",
+    "03026662c3a13c88",
+    "0103266664e3a09d",
+    "03032664c4a299c1"
+   ],
+   "a": "USquxekwqAzVZmqDtZxSNxVnqrhLaKiMNUPbuFlnY3pSTK2jxbXjUguslEWMYnqdcJOb5rQJa3aKmZWS1pxrz5RRuLBmTWrNjKNTtChWrdG0pEqeozF1WlVOWoekcVVmCgtbqKAFdWc2mslcRWuqsdUmNk3akDqiI02N8/Qc13LNYSoOSc7UkCsj1NyyIS7cNjNJp9nQqto1BlCvrmpOtSFf+Y5rWJYhRt2rUmsvJGektNvdWRtCLihTdWo6v+uc1PALZ0UeYpqYzyqr1RRuIUmbyDu29KTWVilb3FU3qq5Pc2nhiQumunNVmWtUNaau6C4T1f/gpJ9Sk6tYqUmtN1To2rArbWXuidqWJDUdasm1UcqGSmy0C1+jVJqb4a5PNHdJKZTeoaSWY7rQwc00NsqIsVVFqWqAqn5RFS1iws2wTU26dXuepWmZskYpFStp1NjGKxpvnaB2fiuG0RyV4U5mdbVqarqU7FWVujpp8XJGtfI6HsbLMJVGNNlLPvUd9eWqk4Xmaila7dhSpoy3Umbmmzk9XF2rSkm0toUdaYPVcLq7knNMhCqcm8ZVS0WlYpYra77Tybw="
   }
  ],
  "short": [
