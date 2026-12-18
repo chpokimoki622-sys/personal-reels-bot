@@ -165,7 +165,8 @@
   "ig/lampkrug/18088736111737351",
   "ig/menbomz67/18123940256044717",
   "ig/bersokrug/18125794847598247",
-  "ig/bersokrug/18158297806542338"
+  "ig/bersokrug/18158297806542338",
+  "ig/bersokrug/17925446466521715"
  ],
  "hashes": [
   "181c181818183c30",
@@ -333,7 +334,8 @@
   "e8c8a8201080c8f0",
   "9261e0f2e2ea38bd",
   "f0948c0c0409c1e0",
-  "e09c6236726682e8"
+  "e09c6236726682e8",
+  "f0c4981936b6a4e0"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1447,15 +1449,21 @@
    "media_id": "18237078583325016",
    "link": "https://www.instagram.com/reel/DhFrYumguSj/",
    "time": "2026-12-18 12:41"
+  },
+  {
+   "post": "ig/bersokrug/18158297806542338",
+   "media_id": "18109845314528432",
+   "link": "https://www.instagram.com/reel/DhFyM6wB2xP/",
+   "time": "2026-12-18 13:41"
   }
  ],
- "runs": 188,
+ "runs": 189,
  "token_checked": "2026-12-18",
  "ready": {
-  "cid": "18005888192840354",
-  "post": "ig/bersokrug/18158297806542338",
-  "caption": "Когда всё делал правильно, но...",
-  "at": 1797597954.9386392
+  "cid": "18005902898840354",
+  "post": "ig/bersokrug/17925446466521715",
+  "caption": "POV: едешь отдыхать на Алтай в 2026",
+  "at": 1797601616.6166863
  },
  "frames": [
   {
@@ -7933,6 +7941,44 @@
     "0567c69b9b0627d2"
    ],
    "a": "/IDrXMJ5maZsAf3W6MMWT1ORmzbpeRKdpMLgctWnRylsTDWG38Aqd8ZMqbNWerr4B0/TPu3hNaOpH1Zgl7FqcrBP4pnFZV5CPbgRR+qiQ0SHufhsq5PshlS2UspGka1kdLtLT9VioL3ezJljMtbxeMYjroZQdSvLxTiKr1rG5XGdhVR2opJbzXQjRM5hOaqFVcJZS6q4F1UqkVVnrqDBMUVcPXuamOpmFSI1QZeMWGMqUyaOgnP1OOxnGZjiW4a1aOQeCsbx+ohFBbSa1U6qV3SpnJDgyrJlYbqONm1uV1VLpbM6qIHKbGFc"
+  },
+  {
+   "post": "ig/bersokrug/17925446466521715",
+   "h": [
+    "f0323032232631e4",
+    "21081c34b5352225",
+    "21881a3c3525232a",
+    "13c0183c2c2e272b",
+    "0300641f1db7b737",
+    "0705640f1f1b5313",
+    "2320e40f1f1b5313",
+    "2b000c1f3e272627",
+    "230060e6b1989dad",
+    "028300443d8bc363",
+    "2008190e2402ed73",
+    "37e912840b77f1e2",
+    "0eccb73174b632f2",
+    "03318c76c68e26ce",
+    "3ce1d62107bef882",
+    "b8bf6710348d5962",
+    "db03202a60868931",
+    "0fd0e4c6c13196de",
+    "c38a1e388a994632",
+    "c6061e1a76566c13",
+    "e1061b1b92529aa6",
+    "801339b93bf3bbaa",
+    "0f717d692da9a129",
+    "0f546c686c696535",
+    "637468686c696555",
+    "72546a686c696555",
+    "715c686c6d692575",
+    "317d6969a9a1396b",
+    "33392929a3aa2a6a",
+    "073bbb32a2bb664e",
+    "061212f657ac6c33",
+    "041616555c6c165e"
+   ],
+   "a": "3cyVLWs4qlfVKGvRUketHgypYaWVMav4ScNq1rTFlTjKoVFepQ3ivM3RqttTvZVmKl3qsFU6mk2lOxKrap5llK14ZktTJ15Dmk2TvC2Z68SWGq10lDRq6+a0k1vBJi3TYq6Kw5V8Upk9Y4LUxUtrJdraep212bUMXneqalaprHYzc+WweccT3aauTRK1xdY5Kc6UL/v4LkaKvfW4JVHKY1fLqpD1ATVOqGlMilU+jaSlYO5GSbHWeiwrKQ2aRU271t4ZsSxFUKyKVnUDSeyV1iwDmsxCV7UpqQtYnBJmpTGrWr4pSPXVXC6z3qJ5jF1dgiN63OszVSe1VSxRs8o="
   }
  ],
  "short": [

@@ -244,7 +244,8 @@
   "ig/moatdipamir/17991163262932974",
   "ig/moatdipamir/18140770972669977",
   "ig/menbomz67/18145901740622052",
-  "ig/bersokrug/18010093038033777"
+  "ig/bersokrug/18010093038033777",
+  "ig/bersokrug/17874607809658946"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -492,7 +493,8 @@
   "4f63f3e3655b9a6c",
   "585a7adc998b8d17",
   "c2d393c9dc9a9cf1",
-  "dcbaaa365d91b6e0"
+  "dcbaaa365d91b6e0",
+  "f88e2749e68f8ce0"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2042,15 +2044,21 @@
    "media_id": "18104626826411536",
    "link": "https://www.instagram.com/reel/DhFrFk4gze6/",
    "time": "2026-12-18 12:41"
+  },
+  {
+   "post": "ig/bersokrug/18010093038033777",
+   "media_id": "18000032202064339",
+   "link": "https://www.instagram.com/reel/DhFyAHXhOF9/",
+   "time": "2026-12-18 13:41"
   }
  ],
  "token_checked": "2026-12-18",
- "runs": 215,
+ "runs": 216,
  "ready": {
-  "cid": "17959366818055818",
-  "post": "ig/bersokrug/18010093038033777",
-  "caption": "POV: когда зашел в магазин с 300 рублями",
-  "at": 1797597849.3702629
+  "cid": "17959385454055818",
+  "post": "ig/bersokrug/17874607809658946",
+  "caption": "POV: ты послушал бачок унитаза",
+  "at": 1797601509.0821164
  },
  "frames": [
   {
@@ -9907,6 +9915,40 @@
     "9d8d8d8d8dcd4d1d"
    ],
    "a": "OuvnMhW92Hi1yEu/slOmFcukpXk8R8ul1Z2sUiOrS/jqar0Vyea1GnzTk+FLxI69brY8esaVoU/Or61TVXhrzJ3HV9WosWdoc2ve0melIU6OsSlaVZZrr6MlnlW12EorsaqqtZWKmtVJqlpLCmumllmzVemEVKUWU0rVlWprG+uEVLO6ZkWM1HcrlKerIpRSr/VNpnIradempFuLXGVFaaUWLFQzyQk7UirjlU6V10JT7iwLlsWT+JS6SZVHbZOqY9aotESBU2uv0l16c5Utpcp2Na1aat2rfZOKZrP0fAu11VjiZYqSyEw9KWOGlZZqrVW5rEwjVcpzMgzVx+hTq6hUlVQqK1WL6i2y1TSz"
+  },
+  {
+   "post": "ig/bersokrug/17874607809658946",
+   "h": [
+    "3731347343041603",
+    "8f2399cccb4b0486",
+    "8f2799cccb4b0486",
+    "0f67318c4edb050c",
+    "0f2731cccedb050c",
+    "0f2399ccca4b0406",
+    "8733c966eb4b0606",
+    "87339964ca4b0506",
+    "8f2731ccca4b0504",
+    "8fa7b18c4acb0504",
+    "1f4f67999c96970d",
+    "0f4f3399ccd6530d",
+    "0f8733994c4f4b05",
+    "0fc733d8466b0b06",
+    "1f8f63b95c4f5304",
+    "1f0f6771bc56530c",
+    "1f0f67b19c4f530c",
+    "3f1f4f23b0de970d",
+    "7f1f0f67319cd617",
+    "7f1f8f63b15c5753",
+    "7f1f0f6731989617",
+    "3f0f4f73b8dc970f",
+    "fd1f1f4773389697",
+    "ff3f0f4773389c97",
+    "ff3f1f4f63311c97",
+    "7d0f0f6733980e4b",
+    "e5f9fd1f0fc77338",
+    "edf1fd5f1fcf6331"
+   ],
+   "a": "Yal5a1Kr9tZVFqWpSXXK6ZxKnLUlhdWSZG5t2qlMUqU1m8ZZCuMtDZSW0hhXpWjD266pUeVyOlehjKxrUpaVKjIVtOqLlXU6qobVuSJvrMxRUzaK7DmThjI1JSpTaooXVb1rxLwtS9I0beubVjYtbZFVY6osSVbWq1nZxVKYvS5T0WkWq2TGcpZJVpVKxtYyVKElVU7KolaNaGqUrHpIWXyzS1/Z7iqV1TL2oq6xUU7mXbeaSas1duIhXVuWbEoToKRVS4GoaiO12lp0qKmk0qvsSVmil1F56qwlVbtq"
   }
  ],
  "short": [

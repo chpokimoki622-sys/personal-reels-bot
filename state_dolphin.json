@@ -224,7 +224,8 @@
   "ig/moatdipamir/18023906609739527",
   "ig/moatdipamir/18104413418393133",
   "ig/bersokrug/18349114441252230",
-  "ig/bersokrug/17897101383444475"
+  "ig/bersokrug/17897101383444475",
+  "ig/bersokrug/18153242023610886"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -451,7 +452,8 @@
   "c684852e07c9c767",
   "87e7c39303b69263",
   "f8fc16948a87c3c8",
-  "c8ced5e07bbabce0"
+  "c8ced5e07bbabce0",
+  "e490e525cd8d8c64"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1888,19 +1890,25 @@
    "media_id": "17915699379308057",
    "link": "https://www.instagram.com/reel/DhFrSKeAPTm/",
    "time": "2026-12-18 12:41"
+  },
+  {
+   "post": "ig/bersokrug/17897101383444475",
+   "media_id": "18112295231197780",
+   "link": "https://www.instagram.com/reel/DhFyGNphsQy/",
+   "time": "2026-12-18 13:41"
   }
  ],
- "runs": 214,
+ "runs": 215,
  "token_checked": "2026-12-18",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118538071946617",
-  "post": "ig/bersokrug/17897101383444475",
-  "caption": "POV: ты пытаешься уехать домой в пятницу вечером",
-  "at": 1797597904.9340506
+  "cid": "18118553275946617",
+  "post": "ig/bersokrug/18153242023610886",
+  "caption": "POV: сессия всё ближе",
+  "at": 1797601565.966771
  },
  "frames": [
   {
@@ -9636,6 +9644,47 @@
     "34740da9dfe5e4f7"
    ],
    "a": "GpWnylhWyyuxRkUyrrUpynRbmiRMWZMOJLXVSmqdupWZDmXphk11s9UrmnYrzbU+ioNn7MvhxViG1nR0m7jnYjIVnRxkxiotSlbF27WoKprbXPWlMsvVlKpYeq3RTiXpijBO5KJ9pXJKz7FsVRAt07asqm9qelULM1G6rmnCppVcyqtlpFbKkxWpNRfW62sY6m1dpNVZS+Nqr5lUlqopPaviVFyuRjUaS3LKqqkQqnlVRBWL1my586pNpaMSo9PsNlVNibrxWldDqtoGdMRBZZyxqVJSpjCTKG3VdK67JbZsXbONiiJZzGw70x0y4utqrRQEvVxqe5KKVWV1V44ta5uUdG/Zy0elSnKnyou2"
+  },
+  {
+   "post": "ig/bersokrug/18153242023610886",
+   "h": [
+    "b33292b33037b19f",
+    "b39a977397a7c51f",
+    "a9cdc5d3bc943ddc",
+    "373d2c65fcbc9f93",
+    "838de0ba9d3cb3bc",
+    "81781bc0af400107",
+    "1f21a0bb5d47ade8",
+    "96dada3512830802",
+    "596d6d7500070000",
+    "6c24367402870001",
+    "9949495d01003000",
+    "a0d2535789000004",
+    "05dd4804af073df2",
+    "ef8ce36e2776376f",
+    "2c4763604e411aaf",
+    "f9e3e3dac0e1d326",
+    "e78f8e6c1fba0cec",
+    "f0f66781d56a6b67",
+    "c63e1db994741d1b",
+    "9016130b2e1d134e",
+    "6ed333b2a6232b19",
+    "93d3391842212109",
+    "0454631326273313",
+    "1824b7a347073319",
+    "8e88474727a58296",
+    "6567c5ca8e030c0f",
+    "0b0d0dacae4e3687",
+    "c461b5b599383c9d",
+    "33b381b51dada85a",
+    "cc76743471d79b4e",
+    "6ecedcd6d8dbcb83",
+    "4f6d68e5e9f1d68a",
+    "60e6e6c6cef6311f",
+    "e1e5b5b1b0b8989d",
+    "af0218af38aea3e9"
+   ],
+   "a": "Ni8uhUpbVZWi7FmtLVFJqdbWKzJVLLSaciqTWEvntGRnld5iI9mZJiTZWSHqEJXiJbMOXdKqk2ZtKVGSLM+SUkqutQ5Lcd3kaR0qxazUFQvzHhszrahWZ8uVpml1NVcqMrqVRkn6phbWaTq1Vc21de+iFjmqktJO1fKqjskZZfOQ6dZlb6VMFptocdratqZYSSuMVWnFl9qJukblNWWZO+TEC5PUbFpatvrFNnXZq77aoCU1TlrUEmXtqjPzzkw5q9TUahq3ayWU1yXG+0nmMhWt0pQkKcoGV5tqzWtVt9RJaWLspJUx82tt2q61amqTlnoYW5Ss1SIq29VgqtbJrZbKuXFNr3R+0lwthNM5tNI="
   }
  ],
  "short": [
