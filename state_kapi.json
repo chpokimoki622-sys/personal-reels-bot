@@ -101,7 +101,8 @@
   "ig/wedmydblya/18090174968711274",
   "ig/krugooc/18347879704260550",
   "ig/wedmydblya/18096370451231196",
-  "ig/smeshnyavki.01/18099932078156682"
+  "ig/smeshnyavki.01/18099932078156682",
+  "ig/reelvaultru/18134185429863031"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -205,7 +206,8 @@
   "4fadac28eeb32f1f",
   "98ac1c1e0b2bb4f0",
   "61e6b6b636366327",
-  "f0f0cecdce968ee4"
+  "f0f0cecdce968ee4",
+  "1f6666ab8b9c6233"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -896,10 +898,16 @@
    "media_id": "18115775513523999",
    "link": "https://www.instagram.com/reel/DhD2OB9ho92/",
    "time": "2026-12-17 19:40"
+  },
+  {
+   "post": "ig/smeshnyavki.01/18099932078156682",
+   "media_id": "18173455843471748",
+   "link": "https://www.instagram.com/reel/DhD9OUUocg4/",
+   "time": "2026-12-18 05:40"
   }
  ],
- "runs": 97,
- "token_checked": "2026-12-17",
+ "runs": 98,
+ "token_checked": "2026-12-18",
  "frames": [
   {
    "post": "ig/krugly.prikol/18128039548903219",
@@ -5437,13 +5445,49 @@
     "182edff9f9ddcbc9"
    ],
    "a": "tMoba0nSVN6tnForpMlNZtOWWgNt968odu+SnOgRM+PcYma16cqlMtM9SP+vuTVi0kApn9Yw9PCsYlPNQJo2r8ZwEdOsrFsPsjJKwWslrSZWnKS9CVtY1SekpJqzdMrc3B0j1dhiTiUnyimx2VhsJ7C6R8mzoly8Kg7Q8aRNTQZbaanQVmna+rQEpMlqU1MyKW2nYyokllZVkxlKxh0vs5VVYymuph04Sw9d5Kk2s0tSlj6pLE2KItpU9Rho1Yd2rQ50m2JUtSXHOkNmPMtbzaTH5iWZ90VSPo/BtHwksoFeoiu7rNlrspAMGLltUtYitk3Smi1jcyBa12Wxuk7ZSSvi1J6sOCpa2461YcSdeo51S4ontfSteC6LSNK2uFttXRkeQ240qRFRqTZmtJlqLqtnk7V5i8pRq6okZZVF07JsXdOozIwrZ9GKRFrWU+VIWj61pW6oGdJkXPckCVuuTNdTOLt3yuZJ0tEhLdy+rNpIZVpVtS6yIjK1XNlOp3RbrDUk5Um6Mx+0zm1hTqKNRTUVzoRjOIbyXEQ11jqH86lF86xQnMJpbZa0c/OkWrNmkKJYXUudKOa1RNPitipuPdnLabm2HJTisgIpGtZN"
+  },
+  {
+   "post": "ig/reelvaultru/18134185429863031",
+   "h": [
+    "e7c34d4d49961a1b",
+    "e3eb6d69499a1a83",
+    "e3e165650d1a0fc1",
+    "e3a56505490c8fc1",
+    "73e524342c0e8fc9",
+    "e3a5240c488e8f69",
+    "63a536240c0e8fe9",
+    "73a5b6340cce8fc9",
+    "33e1a534044c8f8d",
+    "77d3334bcf8e1c18",
+    "3b1b2c8d53c58ff8",
+    "c00cc3210c8e1c9d",
+    "fcb4d7d3175475bf",
+    "f8b59d937b557d9f",
+    "c0d5d5db19757d1f",
+    "c0f4f5d35b95753f",
+    "c0ded5d3cbc4b5bf",
+    "c2fcd4fde1c696bf",
+    "fa6878f1c6c0c1c0",
+    "b4646d6d49c9db93",
+    "b4b4a4a424242424",
+    "5252d2d2d2d2929a",
+    "4a4b4a5a5bdbdbdb",
+    "2d2d696969694949",
+    "fada92343424eded",
+    "cf4e1e3929ca4a67",
+    "140e3b71929284a4",
+    "0c0e31719292a4c4",
+    "1c1e73b5b484cc8d",
+    "1c3e73b5b585c98d"
+   ],
+   "a": "wbQ8Slglp5LV/ep1ahO99VIr5caWuaOeFnJLIbjTlchZN2qMFCuuR24Q0dri7T1mmku99tU1Yd06bJ0DaqJ1UuLQFQnCLnhmaZtWtb2fanydwTUHThSZsNSuYsXL40vNGS+2tFhnSdO/hPVxzqFw3MImqlEVJ7GQIDUqzVQmpZtKdFJLd5GthpJ1d/vsmEkiqhlVx9TYKGamU7LuUcmno2ljlsntIMkwVoo83600mk9GscOwclbMqjGtaU7WAURUqimrWmjtkqZGeWntli4pPh2C6hgVpTVDk8lOuOUcJbFaxrXvWhBKQ3W6"
   }
  ],
  "ready": {
-  "cid": "17957399202085116",
-  "post": "ig/smeshnyavki.01/18099932078156682",
-  "caption": "POV: муж купил носки фирмы Следственный комитет",
-  "at": 1797536627.071983
+  "cid": "17957488752085116",
+  "post": "ig/reelvaultru/18134185429863031",
+  "caption": "Когда цель миллиард долларов",
+  "at": 1797572588.014486
  },
  "short": [
   "ig/lampkrug/18179101348457238",

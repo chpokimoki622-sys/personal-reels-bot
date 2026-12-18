@@ -157,7 +157,8 @@
   "ig/lampkrug/18124422565951702",
   "ig/lampkrug/17882207871566737",
   "ig/lampkrug/17974402484965376",
-  "ig/krugooc/18149412118590264"
+  "ig/krugooc/18149412118590264",
+  "ig/tapoch_kaa/17915713455303786"
  ],
  "hashes": [
   "181c181818183c30",
@@ -317,7 +318,8 @@
   "d4dc9d9d4362c8e8",
   "eca6a63693b7bc3c",
   "dc9e5e3e3e8eaef0",
-  "f89cbe76e7c6c6c4"
+  "f89cbe76e7c6c6c4",
+  "3b716875352f3579"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -482,7 +484,9 @@
   "ig/playr.ok/17912395587601180",
   "ig/tein.444k/18167268676435951",
   "ig/cool_kryg/17924430288464387",
-  "ig/lampkrug/18367300261219745"
+  "ig/lampkrug/18367300261219745",
+  "ig/tapoch_kaa/17920007082657909",
+  "ig/krugooc/17885123490547143"
  ],
  "posted": [
   {
@@ -1372,15 +1376,21 @@
    "media_id": "18000624293838449",
    "link": "https://www.instagram.com/reel/DhD2mKjhJXl/",
    "time": "2026-12-17 19:41"
+  },
+  {
+   "post": "ig/krugooc/18149412118590264",
+   "media_id": "18112464059346113",
+   "link": "https://www.instagram.com/reel/DhD9nFPo7z9/",
+   "time": "2026-12-18 05:41"
   }
  ],
- "runs": 180,
- "token_checked": "2026-12-17",
+ "runs": 181,
+ "token_checked": "2026-12-18",
  "ready": {
-  "cid": "18005689223840354",
-  "post": "ig/krugooc/18149412118590264",
-  "caption": "POV: ты старался для мамы",
-  "at": 1797536829.4151154
+  "cid": "18005787794840354",
+  "post": "ig/tapoch_kaa/17915713455303786",
+  "caption": "Когда сдать зачёт не получилось",
+  "at": 1797572790.9169168
  },
  "frames": [
   {
@@ -7502,6 +7512,60 @@
     "b25ad545516f7fff"
    ],
    "a": "ddGLRHL8LY9CX/agtZhK46JMFRe1qFs1TlqaeW2O6pTI7lW5qlFVZnK7pbGpk1ZqKpJVbbXNTqhNRqQbligqWtXSqsWrLMQJeLeVdjLFzpK5LYraTZHqLuWRRss1OmLpkpb5NUVtKt0H2uzmys03tru4VoqpVhccVbmLUsqjtThiXaimVitJQVrUnmShXsVrVqAqxqRT01hZSMoWt6qVtVqNqmvqWkn3tqhXk+j9R3KlTFCRisd0PVuUMHtlHrhUJinLMBVzpM4NGTMsTHOjxE69NkPdKmqVtaNSaaqUTXe52MapOmZN26Yk1QQq3tVpFDaZWSZFiamz0kVlQskrK5bVVSqrlCq/HUvS7BO2VHkqQ5UXz+A3l3ToRX4xIxdY1NrKpLG5NKNbOUpttmKFnq0rO5PWKCpXa+2VaTWn5lWJkiorGux1S9Ruy9SuybImVWcpDpZk6doqpYVRmtlJKqx1IqtVmdXWz7mFWkosIpY="
+  },
+  {
+   "post": "ig/tapoch_kaa/17915713455303786",
+   "h": [
+    "f2cadcf6f66be664",
+    "f8cadcf6f26be664",
+    "f8eaeaf6f26bee66",
+    "2c4d883226322f39",
+    "2d49783626362f39",
+    "a4adb83232322f3d",
+    "b4acb93233123d1d",
+    "b6a498931b031d1c",
+    "a6bcb2931b031d19",
+    "92a6a4b93313271d",
+    "62ca30388c4e37df",
+    "797c58f09c1e5c43",
+    "fad2dee6e67b666c",
+    "f3e1f4f4ce7b362e",
+    "f3f3cce9fa7b363e",
+    "e2f2cee9fafa363e",
+    "f2f2ccb8fa7b363e",
+    "f2eaecf0db7b263e",
+    "f2e2ecf0da7b363e",
+    "f2e2ecf2db7b363e",
+    "f2eaecf0dbfb363e",
+    "f2caecf0cbfb363e",
+    "f3eeecf1edfb363e",
+    "f3eefcf5ed7b363e",
+    "f3eefcf7e9db363e",
+    "eaee72f3b5b7363a",
+    "96a4a499931b171c",
+    "bcada99033132d1d",
+    "367d7936b3333234",
+    "caf6f27a6f666c74",
+    "e49cace6e65e4c78",
+    "587cdcdca69df9f9",
+    "f4bcb8e1f33838e1",
+    "e49c387cfcfcfcfc",
+    "2c4d893226362f19",
+    "2c8da93226372d1d",
+    "b4a4a9913313351d",
+    "b4ada9912713151c",
+    "2c49a93626333d1d",
+    "bcad89902733251d",
+    "b4ac8991a713171d",
+    "b4ac8991a713171d",
+    "b4aca991a713171d",
+    "b4a5a9b2321a273d",
+    "72d094b86626363f",
+    "6449686626362f3d",
+    "da7cee6d3be62674",
+    "cb6cee3d3b662634"
+   ],
+   "a": "1CtavCRmpdNeMYrNoceeclGMtTlKufaRaUZb9lVLirWtR6TgUztK3SvJSyu3F0nFtGyzOkrJbDWmljVNUvHphqZgUfU1DM1YvDJT0VLeLa2W1lsRLCTVqq2Zmg1j2kxVba4xnZVUki4zS9UkZHWti0ZAqcxCG6wa/OoxNc2261LBahQtPVQasbRRySZOMqKqx6692kalOU2WuDhlNeraeaGWUc0jRU8qkpNlhEqy5enSjQ1lTpyxR1ByLq20XBNyWp3Mo2lbVok9Lyq1pVSSjykeefxKI9HaZkuWtK2IZ26aJLDTraNaSEFsmtZV40qSNqs+bYo2oVAtyhYtTq7M/LIod1MqpRVvpYBKXBXTjSlcYGtP6LHH1nIITktitpbMw9dkapzrkxQt7EmbldJmG61MtWZK3aS5WE+ptBecYU12DXQIXdPaUDqbyhNy5rZpzFZp2ZauqSQ3vSXd1TKrYillVpaRrdyS62vOUW9VNa2QWkhFE82sYrYu8eXD2VlqKsqMNA=="
   }
  ],
  "short": [

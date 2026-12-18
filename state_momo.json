@@ -234,7 +234,8 @@
   "ig/funasta02/17961400470335113",
   "ig/reel_flux/18140626633565077",
   "ig/tein.444k/18093298067281149",
-  "ig/krugooc/18066880325564750"
+  "ig/krugooc/18066880325564750",
+  "ig/tapoch_kaa/18198258385401315"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -472,7 +473,8 @@
   "fc70346d79d93bbe",
   "098d0d9f66765666",
   "e0c532f3921133f3",
-  "d88c9697972f4cb8"
+  "d88c9697972f4cb8",
+  "9fce5e17c38646e0"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -647,7 +649,9 @@
   "ig/cool_kryg/18104575751540621",
   "ig/vikushii66/18344201086279257",
   "ig/reel_flux/18122297279101478",
-  "ig/cool_kryg/18295212046292498"
+  "ig/cool_kryg/18295212046292498",
+  "ig/tapoch_kaa/18244120879319499",
+  "ig/tapoch_kaa/18154177492487841"
  ],
  "posted": [
   {
@@ -1950,15 +1954,21 @@
    "media_id": "18162722698523036",
    "link": "https://www.instagram.com/reel/DhD2XOihsfO/",
    "time": "2026-12-17 19:41"
+  },
+  {
+   "post": "ig/krugooc/18066880325564750",
+   "media_id": "17919613941561296",
+   "link": "https://www.instagram.com/reel/DhD9UiII834/",
+   "time": "2026-12-18 05:41"
   }
  ],
- "token_checked": "2026-12-17",
- "runs": 207,
+ "token_checked": "2026-12-18",
+ "runs": 208,
  "ready": {
-  "cid": "17959205886055818",
-  "post": "ig/krugooc/18066880325564750",
-  "caption": "POV: откопали деда",
-  "at": 1797536675.6702127
+  "cid": "17959285605055818",
+  "post": "ig/tapoch_kaa/18198258385401315",
+  "caption": "Когда графика в новой игре слишком реалистичная",
+  "at": 1797572640.6344137
  },
  "frames": [
   {
@@ -9370,6 +9380,41 @@
     "f6e4e4e6ee7386cc"
    ],
    "a": "bSYlhKkLppFTQlpGmrlp6dy9RCSdQCbKTDckNbbAU2yW9OEJNYoac+tx6hxVqbumK9ZF35pZduRWyd9E9CApm07uDcUpTJU8NkJRO+KzKSqL5hUYSU90KfEQbUmUzta0lmS5oWZT0hpttp2ZcnJZzq64G7erSkWN1GO6oG2estIkbdueLb/UYqo66bGZ7SVa5lUvJBGvRjyy9pusR/KtiqolFT2p0lJ75eYcc6WYWx/k4aas31Q5e1Ar7ZSqkxVMVOchPsJUqWSTkXYrtVRaranbXKuyQtsldZKnc06ZDczWNjFHik1FyCoyoTWG1FSlYzo5Ws4lkJQ5W0921HqqNJRaUYeoiqrFSjqthzOZJaxqXaqnlVpzomq1cl6V5nEdjiCGERl1piq0WXHCeqLLPFLNNOJOnaW54lJa1ptsIaVfc5hZxptbVD1nnNXLUsfKM4hgmTlpXBYZ2a7s1hQzSkTJaTbObA=="
+  },
+  {
+   "post": "ig/tapoch_kaa/18198258385401315",
+   "h": [
+    "7038381c3ebcfcd7",
+    "81b0a0c0c0307078",
+    "c2d2e0e8fe393878",
+    "4fe5c6d9f0f1943e",
+    "060e0d9c1d0ec88c",
+    "1616060d8cd60e8d",
+    "151123238bc94d26",
+    "534d4dcd4d874b29",
+    "4d4d4da7568c0d61",
+    "5b7371797058cc0f",
+    "8b9e4cccccc3234e",
+    "3265466666635323",
+    "634c4dc56373e60c",
+    "465a5b4949692508",
+    "43c1cb8b8b050110",
+    "a4c165e4c40740c1",
+    "c2016131e5c642e8",
+    "a98971b1e3c6e8a5",
+    "a1812333e3c668e5",
+    "91a38333d1e640f4",
+    "e3a343b3b3f3e278",
+    "e7c34392b2d3f3e4",
+    "cfcf478636d3f361",
+    "bc9f8f0e969af3e3",
+    "9e9f8f8b88cdd9f3",
+    "decdcfc9cccc7c79",
+    "9f1e2c258683f9ef",
+    "767062a78310f8fe",
+    "f874b3c388fc7ef3"
+   ],
+   "a": "OfvIXmOtgtccO3ta1CiVxZqNQwo09SjTNUpXJ0q4pPidZg61oiZayRmTYV7utd9qZEaqOBvHVJqTV6ocXKX/y2JsRRGhmj6lylglx0byWrqhuFtVlm+uEXEdxOQjo2yb2WRWrLIXrXNV5Wqq180tVb6LFUnSNs1asKFNWjJ37e0yiyl33t50Cpv1aviHRtURe42+cHxfgojtN96cIkmVvDqrJtJZaKycyAQ209ZpiVJVjGprZeXaFq2mRlm7phRFVR/q7TSzYY/qcMLsNZdJKsaFqm4+1kw5aJW3SlMBhax+s8ld"
   }
  ],
  "short": [
