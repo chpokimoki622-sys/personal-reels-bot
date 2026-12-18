@@ -115,7 +115,8 @@
   "ig/bersokrug/17870374074680037",
   "ig/moatdipamir/18142156921657439",
   "ig/playr.ok/18004656567047795",
-  "ig/tapoch_kaa/18139874176672587"
+  "ig/tapoch_kaa/18139874176672587",
+  "ig/wedmydblya/18081721574445618"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -233,7 +234,8 @@
   "e4c28631631bd2c0",
   "630b0179e2214317",
   "c3526765b4e46561",
-  "07c5a494c0e0e534"
+  "07c5a494c0e0e534",
+  "691c8b66380f331f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -384,7 +386,10 @@
   "ig/bersokrug/17896268490653313",
   "ig/tein.444k/18147636985611306",
   "ig/cool_kryg/17981178281935136",
-  "ig/moatdipamir/17976283428172002"
+  "ig/moatdipamir/17976283428172002",
+  "ig/menbomz67/18136502335748614",
+  "ig/spider_mem_fun/18403454665161062",
+  "ig/wedmydblya/17905029066387534"
  ],
  "posted": [
   {
@@ -1016,9 +1021,15 @@
    "media_id": "17997568386116630",
    "link": "https://www.instagram.com/reel/DhGNQyQz3bS/",
    "time": "2026-12-18 17:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18139874176672587",
+   "media_id": "18150153964588849",
+   "link": "https://www.instagram.com/reel/DhGUJGhNlmu/",
+   "time": "2026-12-18 18:41"
   }
  ],
- "runs": 110,
+ "runs": 111,
  "token_checked": "2026-12-18",
  "frames": [
   {
@@ -6119,13 +6130,54 @@
     "49cdceecf5d9f206"
    ],
    "a": "azlUpxLaU0mtJn3yqutLnJU7FpwtTuqENSvP0wYsSluodVG418Io03ihhmz7h23Z1oaSaikRye4lFWwPvbvWxctuKqVWi6VUyXISj1ZuSbWX1HV3ytpLqtVZNVYpJS21NbuQUk6rKbnE5DtJkrphF07duugX8+SUWgpTBYfQsmptt7KGSW9NfdqDMjZh6ev4k9ZMKar2JfeS2nKtTKExW75iVpon+VgFsyuWyyk24q3iF1KsrVrdgiRLWjWgqbI7J4VUUqu+0OtGlGKlWl6duq1NED5qyWqyhKhJUja1jto="
+  },
+  {
+   "post": "ig/wedmydblya/18081721574445618",
+   "h": [
+    "4a290a5e16e48183",
+    "7e2c0bc7f03c07b5",
+    "3e8418ef646e1e2a",
+    "5e249340703c0e9f",
+    "3e8716e4607c0e2e",
+    "3e8e1ce171780e7a",
+    "bc6b6e9cc3f03c74",
+    "bce9462ec3f1393c",
+    "bcfc491a8ef93c94",
+    "bc7c519ecc791cba",
+    "bc7843129ae379bb",
+    "3978438d81e33773",
+    "bc784392c3e36b67",
+    "bcfc61188deb6d79",
+    "7cbc81988d470c38",
+    "be3c21389dc7cc98",
+    "c98fcfcd8f4fcf0e",
+    "333b37252677f373",
+    "cf6f138f6fb2d9c6",
+    "b3d38f953478e5e7",
+    "6bab0b2e7643e7b7",
+    "7ece1e4e69a08e4f",
+    "ecacac28b1d3392d",
+    "39307066263b3031",
+    "848489e5e5896dc5",
+    "b12404348c9b3ed4",
+    "a3a1accc8cb471c1",
+    "f090e84a183960db",
+    "0949432966cccc46",
+    "037347666cf475bd",
+    "09e8c9496de8ec4e",
+    "31b033b1a97baac8",
+    "436044e6e3f2f634",
+    "9a9998d2f2f1f1f8",
+    "03e2c222c18d0100"
+   ],
+   "a": "UpdW0KNPq7q4jAklRWKoacgVdU3uY6hiVp+bl6tgVJ+rZq3hVD2q5jnF0g+lZ63MqVxWsyFF3A4WohtfraBbcqzOVjdb1JRzpK5bYdTZ66ku1cZuUpu9azOJbUDKdN0pSMa2ukkstmAZF6KRJcuU5GZRWy33nMiSpjRRQ6qsnERCGy2RFoVZSZqmpC2dK1S9S1GkNWXuNNbqqrcUlcpK0UiZtyaUkqdaSGVqYbWqttpqVUi15r6nTTqzQrJltslNnmpr9XH1xJp1QVnGsLJuOWrtk8aUNUg5tdYt45lNtcLyFLVqWdUkay49Sk4lu9i1WsFLHVh3Wo6n8JVGqtVRuko9uKS3QrbmbGslrbK9uGpaW6d9"
   }
  ],
  "ready": {
-  "cid": "17957638830085116",
-  "post": "ig/tapoch_kaa/18139874176672587",
-  "caption": "Как я отвлекаю других, когда братан пошёл в туалет",
-  "at": 1797615749.355001
+  "cid": "17957651325085116",
+  "post": "ig/wedmydblya/18081721574445618",
+  "caption": "POV: друг после расставания",
+  "at": 1797619382.7358024
  },
  "short": [
   "ig/lampkrug/18179101348457238",

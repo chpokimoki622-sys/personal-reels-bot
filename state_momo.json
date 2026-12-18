@@ -249,7 +249,8 @@
   "ig/bersokrug/18081555851735058",
   "ig/moatdipamir/18139561255670015",
   "ig/bersokrug/18002505066026722",
-  "ig/tapoch_kaa/17887665996527214"
+  "ig/tapoch_kaa/17887665996527214",
+  "ig/moatdipamir/17924902800465276"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -502,7 +503,8 @@
   "f8bc9e9f1c9ca434",
   "072787c66cf6f167",
   "ada566c6090d98f8",
-  "a379487c78f57430"
+  "a379487c78f57430",
+  "9b9b5b3b3d5f7f1f"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2084,15 +2086,21 @@
    "media_id": "17936669823430044",
    "link": "https://www.instagram.com/reel/DhGNe3Yzove/",
    "time": "2026-12-18 17:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/17887665996527214",
+   "media_id": "18120341327012412",
+   "link": "https://www.instagram.com/reel/DhGUPv0NqnV/",
+   "time": "2026-12-18 18:41"
   }
  ],
  "token_checked": "2026-12-18",
- "runs": 220,
+ "runs": 221,
  "ready": {
-  "cid": "17959442958055818",
-  "post": "ig/tapoch_kaa/17887665996527214",
-  "caption": "Когда фокус удался",
-  "at": 1797615808.4550178
+  "cid": "17959454832055818",
+  "post": "ig/moatdipamir/17924902800465276",
+  "caption": "POV: ты дома один и тебе скучно",
+  "at": 1797619469.783526
  },
  "frames": [
   {
@@ -10130,6 +10138,38 @@
     "e8da9ae8e8a4a6ae"
    ],
    "a": "aA6t4Y6VVDxR5y5qgxe2qEoTFf2miEnSknFdtMrLtkbhP9UsVHGtw1ayYr3BjJatOWIvT1QjxbQrmuZGEpwROWrgKcujDkSaelEU7mjxB0b2tq2AW3O0yO6mW423W1Pk2wYhcMUIsbOsbqQaVqUpRmnrUnvVpSpSbA2bpIZ4QZ6Wsb3FGlmiLlpkbWem2F2VW6qV6Wpsx0NVqKnRUpiXTiyjYJzT2qW0jbVJ6apRvkESD5aydZg5bWnuUjON5rLZQnQsO7PRH1RqoQ=="
+  },
+  {
+   "post": "ig/moatdipamir/17924902800465276",
+   "h": [
+    "b99959bfbcf4cddc",
+    "38bc7976b76fdfbf",
+    "bc9c3c7bbbbbffff",
+    "bc9c98715bb3f7ff",
+    "38bc19731bb7e7ff",
+    "38bc39633f379f9f",
+    "583839e33fb7bfbf",
+    "583839e33f37efff",
+    "bc9859633777efff",
+    "9c9c697bb78bf3f0",
+    "9c9c2971ad98faf7",
+    "9c9c9c3a766c7d9b",
+    "9c9c8c3b776e7d7b",
+    "38bc9975ff7fe3f3",
+    "9c9c397f7ddfdfe7",
+    "9c9c3c7f7fffcff7",
+    "9c9c3c7f7fdfe7b3",
+    "9c9c397fffdff73b",
+    "9c9c197fefeff3ff",
+    "9c9c197fdfcfe77f",
+    "9c9c1b7fefc7ffff",
+    "9c9c137fefe77fff",
+    "9c9c397fffe7a37f",
+    "9c9c1b7fffe7737f",
+    "9c9c1d7bffefe37f",
+    "9c9c197f7feff7bf"
+   ],
+   "a": "ZNnLVpbmVBlVXpVn6bQVSqq5quVaSsq5dbHBZkWTmxVa+armxR7TSL+kSZOwXsJpJrddsGlOlrG7tqWZYuxHzboWTFpVJyYZ2zmq1lWmrNvXKSuk2VrmVSurLUuV1VK6qE521UE0lcwyN2tPoqjZc1Wl6sqSGiyx4UwDJRYZFIcpqsrshWcrO1sH8JGXR0/tPrisltLNa/PxHK3nWnBpnZbYg2/BWiqu0JRW+xkhrpSpaoZl7PJxrzjJNTkKJmufacYec9asolg="
   }
  ],
  "short": [

@@ -229,7 +229,8 @@
   "ig/bersokrug/18134556235890944",
   "ig/moatdipamir/17980443878939200",
   "ig/reel_flux/18195717910404573",
-  "ig/krugooc/18184375078438420"
+  "ig/krugooc/18184375078438420",
+  "ig/tein.444k/17971124742235666"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -461,7 +462,8 @@
   "c4ce9e1f4f9edcf8",
   "4369e1664c85c763",
   "3431399990921117",
-  "c8ce86c6c6c6d29b"
+  "c8ce86c6c6c6d29b",
+  "c4aa185cace8e4f4"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1938,19 +1940,25 @@
    "media_id": "18138554857740774",
    "link": "https://www.instagram.com/reel/DhGNrb-TUCT/",
    "time": "2026-12-18 17:41"
+  },
+  {
+   "post": "ig/krugooc/18184375078438420",
+   "media_id": "17998910840848811",
+   "link": "https://www.instagram.com/reel/DhGUWoPtzOg/",
+   "time": "2026-12-18 18:41"
   }
  ],
- "runs": 219,
+ "runs": 220,
  "token_checked": "2026-12-18",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118618657946617",
-  "post": "ig/krugooc/18184375078438420",
-  "caption": "POV: сорян, случайно",
-  "at": 1797615856.1827366
+  "cid": "18118631203946617",
+  "post": "ig/tein.444k/17971124742235666",
+  "caption": "Когда зашел в аптеку за презервативами",
+  "at": 1797619567.610636
  },
  "frames": [
   {
@@ -9875,6 +9883,40 @@
     "0f0e1f1b1f5f4dcd"
    ],
    "a": "2KCFSkidtXBKWbKqTM8njdg6TlNZk2yym25OzSQT20wso6dMUtXs062aU21oLfKWM+LNNJyQKY9Tzewjt1pXzrK0qzDV45SqSlnulKVyFc/aaiq9JoiYbNJW06Ut01uatLVa6k0XW6iWXbOmS2vVuSwjZVmW2mPl3eoqtmwLWefN1kMfuJm2ZpKaSD3lVrasHeHTrG4clVtpqTOT3OCcuoXf9Tq7dLOpjEYmzZAoWtPtUlGzrmpa7SWZ"
+  },
+  {
+   "post": "ig/tein.444k/17971124742235666",
+   "h": [
+    "4e76773570f05844",
+    "6c9caeaf2f6beb77",
+    "d198385e4eaeeaea",
+    "6df0fc9c4c49c9e1",
+    "d3d2f233b2b3b2c6",
+    "2e26e5e7e463470e",
+    "6ea0e7e768474f8c",
+    "fc6cf4f4b0d99a1e",
+    "918b45091706ae41",
+    "9383019117ae68c4",
+    "c9c941c9078e68c4",
+    "c02e2b2a27a69496",
+    "cf686f6b4246a49c",
+    "f2b6fab8fce484c4",
+    "9694697a31d1c9d9",
+    "2d2dd1f0e2921352",
+    "5b7b82e4c5a63634",
+    "5b5ba2e4c5a33335",
+    "5b5ba3e485a33124",
+    "a4ec8d93428dcbc3",
+    "4f7e4e1672666745",
+    "894f6b2a2786d6ac",
+    "c10f0faba7a65a46",
+    "a7e4c7cc93d3cac9",
+    "a7a4c3c5c5d3c9c9",
+    "e9c4c3c5cdccccec",
+    "cb999389cb989cc8",
+    "4fa08788aba3c25a"
+   ],
+   "a": "Sq2y0k1ZxcwfN+OOauu0UFuhmS7TSTSf63Hlpgrd6kJRXLMyVmFJXVXKq2omIcm+HVVLrbJitUJana5wWTGmUrUoUlWOamWrnVVN6TxNdCqLzVo6cJSz2lVhKiQFe6bWOmrNhDRZapNWpNEuqG3tUbOjbsRnPWl1WeqUiovip8+c1UordDfPYpjZdXIwtMtLJ490japhrEOVGFJ1qsIhJw0cbZWyY1iKVhrTx61tamtENp2kNMnIrXqa1XIrTFSBFmGpdhkpZFrWtrFW0sStMTa2S806msoipaZGxwM5"
   }
  ],
  "short": [
