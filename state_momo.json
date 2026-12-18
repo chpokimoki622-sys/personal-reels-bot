@@ -248,7 +248,8 @@
   "ig/bersokrug/17874607809658946",
   "ig/bersokrug/18081555851735058",
   "ig/moatdipamir/18139561255670015",
-  "ig/bersokrug/18002505066026722"
+  "ig/bersokrug/18002505066026722",
+  "ig/tapoch_kaa/17887665996527214"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -500,7 +501,8 @@
   "f88e2749e68f8ce0",
   "f8bc9e9f1c9ca434",
   "072787c66cf6f167",
-  "ada566c6090d98f8"
+  "ada566c6090d98f8",
+  "a379487c78f57430"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2076,15 +2078,21 @@
    "media_id": "18147658612624999",
    "link": "https://www.instagram.com/reel/DhGGoZgOiRR/",
    "time": "2026-12-18 16:41"
+  },
+  {
+   "post": "ig/bersokrug/18002505066026722",
+   "media_id": "17936669823430044",
+   "link": "https://www.instagram.com/reel/DhGNe3Yzove/",
+   "time": "2026-12-18 17:41"
   }
  ],
  "token_checked": "2026-12-18",
- "runs": 219,
+ "runs": 220,
  "ready": {
-  "cid": "17959431210055818",
-  "post": "ig/bersokrug/18002505066026722",
-  "caption": "POV: когда полез сам чинить машину",
-  "at": 1797612256.120219
+  "cid": "17959442958055818",
+  "post": "ig/tapoch_kaa/17887665996527214",
+  "caption": "Когда фокус удался",
+  "at": 1797615808.4550178
  },
  "frames": [
   {
@@ -10090,6 +10098,38 @@
     "23f1e9b87970e0f8"
    ],
    "a": "qmaVsXrtgUqzK0l2pW1OHjhyIZJnd1LteBITUYXJNjZYp70SpggViVVsirNU+d1mKiRb2Y7ONS/bcrZJCdVKVrSo9KrO/KvTM5o6K+7pOVKkZVCZztAHKVhn2TTHKzOGbqkCWFRnuZZv3FJreJa3UYbJfS7Zp60Wp01SiVVuyr2qEzeSMWxOqUrQjVVDRXyrt16q0tavXa0xU8poK6U2Rr2lWnvVqqmSwmqbkrPSCS0tc1uMBiuZlCv2UlkkZcqMBEvIqJ2WdEUKMzzNyoarUTSaiHb3zSRqaZmaUliDZm2kuFXKaWSWuENb"
+  },
+  {
+   "post": "ig/tapoch_kaa/17887665996527214",
+   "h": [
+    "e888cdecaaa5a5a2",
+    "f888cdaca4a5a6a2",
+    "e88cc9eeacada4a6",
+    "e888cdeeabada4a2",
+    "e88ccfefacaca4a2",
+    "e898d8e8e8aaa7a7",
+    "e89ad8e8e8a4b2b3",
+    "e89adae8e8a6b2b3",
+    "9e8adaf8e8a8b292",
+    "8c9cdaf8e8a8b292",
+    "9c9cdafae8a8b492",
+    "8e9cdafaa8a8b096",
+    "8e8ed8f8a8a8b296",
+    "8e8ec8f8a8b4b2da",
+    "8ecee8bcb4b4b2da",
+    "60e8eabcb4b6b293",
+    "e0aadaeca4b69693",
+    "e8a89aeca4a6a697",
+    "e8d8dae8e4e6c6d7",
+    "e8f89ae8a4aeb2b3",
+    "ececb4a8a0a9b0b2",
+    "e8ace4fca4a5b4da",
+    "ecacf4fca4b5b09a",
+    "e4a8faf4b4b4b3d9",
+    "e8a89ae4b4b69697",
+    "e8da9ae8e8a4a6ae"
+   ],
+   "a": "aA6t4Y6VVDxR5y5qgxe2qEoTFf2miEnSknFdtMrLtkbhP9UsVHGtw1ayYr3BjJatOWIvT1QjxbQrmuZGEpwROWrgKcujDkSaelEU7mjxB0b2tq2AW3O0yO6mW423W1Pk2wYhcMUIsbOsbqQaVqUpRmnrUnvVpSpSbA2bpIZ4QZ6Wsb3FGlmiLlpkbWem2F2VW6qV6Wpsx0NVqKnRUpiXTiyjYJzT2qW0jbVJ6apRvkESD5aydZg5bWnuUjON5rLZQnQsO7PRH1RqoQ=="
   }
  ],
  "short": [
