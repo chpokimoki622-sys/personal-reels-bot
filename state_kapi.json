@@ -103,7 +103,8 @@
   "ig/wedmydblya/18096370451231196",
   "ig/smeshnyavki.01/18099932078156682",
   "ig/reelvaultru/18134185429863031",
-  "ig/tapoch_kaa/18425817175152614"
+  "ig/tapoch_kaa/18425817175152614",
+  "ig/moatdipamir/18109517861643099"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -209,7 +210,8 @@
   "61e6b6b636366327",
   "f0f0cecdce968ee4",
   "1f6666ab8b9c6233",
-  "9f9f33b797961e7c"
+  "9f9f33b797961e7c",
+  "a7870e382d317133"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -346,7 +348,9 @@
   "ig/wedmydblya/18125909341953923",
   "ig/funasta02/18119044085112146",
   "ig/cool_kryg/17916177192589094",
-  "ig/reelvaultru/18117993509140460"
+  "ig/reelvaultru/18117993509140460",
+  "ig/kloperisos/18183826852446073",
+  "ig/cool_kryg/18149435362595181"
  ],
  "posted": [
   {
@@ -912,9 +916,15 @@
    "media_id": "18100288265695012",
    "link": "https://www.instagram.com/reel/DhFB0XMzDKL/",
    "time": "2026-12-18 06:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18425817175152614",
+   "media_id": "18110896205457729",
+   "link": "https://www.instagram.com/reel/DhFIpnCqN87/",
+   "time": "2026-12-18 07:40"
   }
  ],
- "runs": 99,
+ "runs": 100,
  "token_checked": "2026-12-18",
  "frames": [
   {
@@ -5524,13 +5534,48 @@
     "31771696b39bda3d"
    ],
    "a": "q/XUw65KGbWT1o52Vimr7i1XqpzVMFKkkl9UT6kgqcVpYtW1JhoqS1vro3xUR6+w20ipjwll1FS2iWpSo7VVql5GpJEZK2vYhSbqYRU60PIV2UQlddiSJ136q+OaXHSyi0wUb22MKvN1wasv1dZ2lLOUXDWMG7cqMDUj18ih21zMS6tWc82lPFqbLS+hJUrYpPa2s1NFO9VFupVZ2hWxYnac1RplXFrYviPLDDWDLVUkKVdDrPcqI/Ok0hwkYjRSys2sbEmDpHK3eFLHrQ/pOI4h0duxTZTazsYJtWxS0shKJywl"
+  },
+  {
+   "post": "ig/moatdipamir/18109517861643099",
+   "h": [
+    "6f67cbc9c3cc94ac",
+    "1af2c8e3c2e161e0",
+    "31678d38ce4e72f2",
+    "f1270e7ace8a9989",
+    "674e98d99b10911d",
+    "674edcd419d09292",
+    "2e4c4aca3666e2e1",
+    "ce5b4b1bd9d8bddc",
+    "01090006849881be",
+    "61e838706ad0f2b3",
+    "b43034343d3011c7",
+    "94323034341c1d13",
+    "e044644c4c4e4e1e",
+    "454052584143073d",
+    "322e3535232b3b2c",
+    "2034322a250b191c",
+    "2ab928242227073d",
+    "3f7264242c242626",
+    "c6e46c894913c4fc",
+    "6dcd83e2fa9f2731",
+    "d8bac7e37bdf1738",
+    "8e8bc3a3c1f33ecf",
+    "d0181d369387c703",
+    "7c6f3038e4760b1b",
+    "38bc336324040707",
+    "6636868183012dc1",
+    "7018858341092903",
+    "f030098381210525",
+    "d171190383422004"
+   ],
+   "a": "d4QdU+gslbEdV182Rs2qMjXNFaJNKZWpqijJVqu9VuzS5JUiatGWp20NVc/MMhLbxSgtWKGz2lnCFDUmDG9miIlHdoqW0Ts8rdgzrk1Sk7Gygml9WOynR1yZt3FoLs/JsbLmUkqtasyZkr1l0tEqvSUzlUla0mmtRWuVYlWHMhacaletjnaqMkvVMcpkyeu5FVYqbVWzRU66R9s4raFSGytNXbjW0Lak2iZlUaqRJy3rW1W1jWyySmiVlaBecyon0dqUXO+rq45alVryswYty2VKVKTWcFqVxa7lXaIbmtteyyJlyyI="
   }
  ],
  "ready": {
-  "cid": "17957497179085116",
-  "post": "ig/tapoch_kaa/18425817175152614",
-  "caption": "POV: готовишься к выходу на улицу",
-  "at": 1797576171.8800838
+  "cid": "17957507427085116",
+  "post": "ig/moatdipamir/18109517861643099",
+  "caption": "POV: решил починить телефон сам",
+  "at": 1797579836.575633
  },
  "short": [
   "ig/lampkrug/18179101348457238",

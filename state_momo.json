@@ -236,7 +236,8 @@
   "ig/tein.444k/18093298067281149",
   "ig/krugooc/18066880325564750",
   "ig/tapoch_kaa/18198258385401315",
-  "ig/tapoch_kaa/18151815619584210"
+  "ig/tapoch_kaa/18151815619584210",
+  "ig/wedmydblya/17942381628126399"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -476,7 +477,8 @@
   "e0c532f3921133f3",
   "d88c9697972f4cb8",
   "9fce5e17c38646e0",
-  "93a0c289879386d4"
+  "93a0c289879386d4",
+  "5b4b1b9e1e7b3b1f"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -653,7 +655,8 @@
   "ig/reel_flux/18122297279101478",
   "ig/cool_kryg/18295212046292498",
   "ig/tapoch_kaa/18244120879319499",
-  "ig/tapoch_kaa/18154177492487841"
+  "ig/tapoch_kaa/18154177492487841",
+  "ig/wedmydblya/17982117435161779"
  ],
  "posted": [
   {
@@ -1968,15 +1971,21 @@
    "media_id": "18448903195182539",
    "link": "https://www.instagram.com/reel/DhFB7SmJdDw/",
    "time": "2026-12-18 06:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18151815619584210",
+   "media_id": "17919483864595340",
+   "link": "https://www.instagram.com/reel/DhFI6kKKWUQ/",
+   "time": "2026-12-18 07:41"
   }
  ],
  "token_checked": "2026-12-18",
- "runs": 209,
+ "runs": 210,
  "ready": {
-  "cid": "17959295436055818",
-  "post": "ig/tapoch_kaa/18151815619584210",
-  "caption": "Когда плохо себя вел",
-  "at": 1797576308.974339
+  "cid": "17959304214055818",
+  "post": "ig/wedmydblya/17942381628126399",
+  "caption": "POV: Встретил друга после тяжёлой недели",
+  "at": 1797579954.3849607
  },
  "frames": [
   {
@@ -9453,6 +9462,60 @@
     "70c01c2e0b193800"
    ],
    "a": "Re2+Wun51g1Rpr5EruwVO1EaU/2sLd7SnE1zIkW/KmC1scgQUnaLkqFubmsqGJUsaxewHoZs26G6WQ3HWJ2kjllwYo2mGJXKKiS2/F1XSqy9YnMXtFloqrNGm+ZN9lXnGsistJRPSagKNWQbDeyytllBrNJTmaSKO6XMctJSLcmohbVbSuxNFpPZpLSqelSL6YUyEXatzVRpa5o8lQTVHEibNHClJYazw00+ylFtaH81PsrYJWeaqU4qNN7TdcJGPS0Ysaqb7vRVelFcIJ/SMc3TvUY="
+  },
+  {
+   "post": "ig/wedmydblya/17942381628126399",
+   "h": [
+    "5828321aa6e08183",
+    "c91b391e5b3b3c3d",
+    "1b1b193b1b9dfdbc",
+    "59cfcd1c3d3dfd6f",
+    "1c3c66e3fbdedefe",
+    "f8d8cee5f1b3bbbb",
+    "9f1a99cda61e1e36",
+    "343c8c9c1a7c6c2e",
+    "cc69767e7cde1911",
+    "7e6e4e1e1c191919",
+    "3f4ece8eae9c9d99",
+    "d69e1c1c5c5cd99b",
+    "33737ede9c1818d8",
+    "c786706c687030b2",
+    "9e9cd090a0e0c0c0",
+    "e1e696ff7751d030",
+    "c789d9efbe43e161",
+    "9b99c9bc4641c1c1",
+    "0399dbc9cbcace6e",
+    "06ac9a5f3672d308",
+    "0e1d9fdccc45c1d1",
+    "6767bf2360a02020",
+    "4d6f3e2621202060",
+    "9e9e585c47c3d3d3",
+    "7c7cb01d1e0686c7",
+    "32273e1c0f070707",
+    "33333edcdc0f0b02",
+    "3b3b3cb88c0f0302",
+    "702973735c3c38b8",
+    "9e3c38b2b0982c93",
+    "9e3b9690e8e2e262",
+    "8f9f9dc9f8f0f078",
+    "32870d8dcececf86",
+    "13a6656070707e7c",
+    "120e8c508183873e",
+    "35371d183a383123",
+    "dcd8d858d1f0f038",
+    "01809e060000c0f8",
+    "587cbf9ffefbfbae",
+    "33050d0d8f878f2b",
+    "1b83060e07c3c3c3",
+    "604e4f3f4fe9e403",
+    "93030dfb00081808",
+    "c2cf8e8f9793d6d4",
+    "8c841615333e5e5a",
+    "212652494d7e7ccc",
+    "8e31131819096f33",
+    "1e1b9294b5b3b7b3"
+   ],
+   "a": "iipWr6RSrZylLFJRW+KrRa2YVkol1VPLUixlJZpYkqh0VumxSmVps1TISzYW6aRWVYrJZKILyyWVEKLqXNWwHZWxrlbAi64z0vJNB71NFTPkkpvE0gZSqpZZJZQpDdrjeNCmHSki1nmszFO9kWIp8ULvWB2kWMkm0lk7QqWkieY0i+dGyjAxpGGWnFpayackHNOjtIQJ8yaO21mJdq3FZZxRSyqxlTosbNcXFIpqlFFLrRPT6bg2RZSYJk1r1tpiOSnWlirqo2FhDJaSTOOhrsvJHN9vcOMiVNtW0YavqWBbZRVja94cmaWwVk5b2pQybi2dY1LeGM2tilMm21ZOraVYSNIyMamOVkFSarnXoCyZolzNJRnOYvMkMV5U68+cvXJMjMOXKbW1kNlKZmlPSjKlubpzhs57cI2bh4YySq+pXJv1rZJjqfJSR56YSmMljKVxundEDrXnyqwKlpkx2W+tWnTUmivV02rcpE4mG6shlbFZ1KqbVGylbm8KliXBlEqbNCEVzFRaqlyra5rWqmlHy52+yNCybm3W4geVLEaRbi1xOJVTbLRSSbVsaaqWE0vKtFkrtNRLKg=="
   }
  ],
  "short": [

@@ -159,7 +159,8 @@
   "ig/lampkrug/17974402484965376",
   "ig/krugooc/18149412118590264",
   "ig/tapoch_kaa/17915713455303786",
-  "ig/krugooc/18129583052297467"
+  "ig/krugooc/18129583052297467",
+  "ig/vikushii66/18019410302968428"
  ],
  "hashes": [
   "181c181818183c30",
@@ -321,7 +322,8 @@
   "dc9e5e3e3e8eaef0",
   "f89cbe76e7c6c6c4",
   "3b716875352f3579",
-  "c68c2c3c3982c4e0"
+  "c68c2c3c3982c4e0",
+  "cccc4e64c6a7e2e0"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1394,15 +1396,21 @@
    "media_id": "18111031258986464",
    "link": "https://www.instagram.com/reel/DhFCNGPJMes/",
    "time": "2026-12-18 06:41"
+  },
+  {
+   "post": "ig/krugooc/18129583052297467",
+   "media_id": "18113603699323355",
+   "link": "https://www.instagram.com/reel/DhFJunZqP3r/",
+   "time": "2026-12-18 07:41"
   }
  ],
- "runs": 182,
+ "runs": 183,
  "token_checked": "2026-12-18",
  "ready": {
-  "cid": "18005803550840354",
-  "post": "ig/krugooc/18129583052297467",
-  "caption": "POV: впервые на сноуборде",
-  "at": 1797576739.041934
+  "cid": "18005817032840354",
+  "post": "ig/vikushii66/18019410302968428",
+  "caption": "POV: ты играешь в Subway Surfers в реальной жизни",
+  "at": 1797580258.7346978
  },
  "frames": [
   {
@@ -7618,6 +7626,44 @@
     "1215939fbccbf236"
    ],
    "a": "VKKpFakaLqdTyZVpspaKH2pMtfBdQUqaVWbT0qRNVJuUZSomixPlbOQZSOMaznUPmvqe8cvBFcrqNquyZVK6tUUaMw2KIqx4ccwq4y8ezSEmTpGzImlVnaoeZaWdR0peVbRp3rRBTa+pcZIyJY5K4bVimz10x6kdqory1FVeK2EcrsqW9XGwZxSc60Z63pehqawiW8WmRgu3VFMN3JpnhprxDU5nLcxZlW5qdJmNsmOdlmtpaLITL+U/OuTMQrCconVXOrSP21QsYzXx0lYp63Vm7qjU1Fm5jo49a7HS8h3MthFqupXqzhXJCDVLcrGOvkvjNFWLCzXO1pWadjWOQ2S0G171ACsN"
+  },
+  {
+   "post": "ig/vikushii66/18019410302968428",
+   "h": [
+    "c6df99e0e24351c0",
+    "d6df81f6e643c3c2",
+    "965f81e6a6236362",
+    "9e1f83a4266767e2",
+    "9e1f83d4666767c3",
+    "961f83a4264b63e2",
+    "961f81a4226349cd",
+    "9e1ff3e0626349cd",
+    "9663e3e2226349cd",
+    "9661e9e9606349cd",
+    "cef3f0f4b43341cd",
+    "9660e8e86063c9c9",
+    "d660ecec6443cdcc",
+    "f3f0f4b43361456d",
+    "733034743441cdcc",
+    "f3f0f4b43749cdc8",
+    "b661e9e86243c9c8",
+    "e6e2e26466c38b99",
+    "9ef2e2e466c3cbc9",
+    "9e9a83e46643c9c9",
+    "9e9f83e4626363c4",
+    "9e1b83a6266361c0",
+    "9e9bc1a6266363ea",
+    "9e9b83e426276162",
+    "9e9a83e4c6e7e7c2",
+    "beba87e4f2ebf5c6",
+    "be32c6fceeeba50e",
+    "3e06e4fccef38d0e",
+    "3c36c4fceef3cd0f",
+    "3c06f0f8dee38d0d",
+    "3c06f0f8dee10d0d",
+    "3c06f8f8dee38d1d"
+   ],
+   "a": "lVVkqllXltOtKEvWpHZxKOLiHR2jPqXCtK4fTW1dayXc0baRUU2MylbVTxWTrV1GpVq6seMp6ytsOhVr27LaVIxpdp2tSVUTsow9s2ZNCT1FWnDGijYlsUoKfUG5LJL2Dp3j7nckjFO51aTak26z2qIUTDX+IVZym6WtTVREpJrPtVRLKnaFyiZZ2JREiqcd2Wmpxlac2FIlL52zZ2QKmeTqQ6KxXBrRjKYyu6dlyUgx9cSWKVFSbqzBazx3SpGxrso9o8s1gk2bmiyps3aCU5eI3KRqakJ6Pa3W0kyPY7OYWqSVM1nJpJGrxkqsFVNVpRKchWpqW5M="
   }
  ],
  "short": [
