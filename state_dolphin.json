@@ -223,7 +223,8 @@
   "ig/moatdipamir/18099898808167681",
   "ig/moatdipamir/18023906609739527",
   "ig/moatdipamir/18104413418393133",
-  "ig/bersokrug/18349114441252230"
+  "ig/bersokrug/18349114441252230",
+  "ig/bersokrug/17897101383444475"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -449,7 +450,8 @@
   "8ba3a1a31b9199d9",
   "c684852e07c9c767",
   "87e7c39303b69263",
-  "f8fc16948a87c3c8"
+  "f8fc16948a87c3c8",
+  "c8ced5e07bbabce0"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1880,19 +1882,25 @@
    "media_id": "18662769799023367",
    "link": "https://www.instagram.com/reel/DhFkyasllVr/",
    "time": "2026-12-18 11:41"
+  },
+  {
+   "post": "ig/bersokrug/18349114441252230",
+   "media_id": "17915699379308057",
+   "link": "https://www.instagram.com/reel/DhFrSKeAPTm/",
+   "time": "2026-12-18 12:41"
   }
  ],
- "runs": 213,
+ "runs": 214,
  "token_checked": "2026-12-18",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118524844946617",
-  "post": "ig/bersokrug/18349114441252230",
-  "caption": "POV: зашли в автосервис",
-  "at": 1797594335.030471
+  "cid": "18118538071946617",
+  "post": "ig/bersokrug/17897101383444475",
+  "caption": "POV: ты пытаешься уехать домой в пятницу вечером",
+  "at": 1797597904.9340506
  },
  "frames": [
   {
@@ -9587,6 +9595,47 @@
     "519b9a6d25535326"
    ],
    "a": "ZmmYVmxpSrWlNbbK2crELUlaSrImrZlcurbsHDVtltKjVG+NkvLacE2ldomO8jXr2op22aVtsa3dcryVWrJjWrTNsJZNaUJdvZK3zQxp5rZxqsOyLY06q0qSlE3GkkaSsw2hlUxlNGrypLdTKVuS1swjLV3WOGsd0SSSilVRSquFbTqazJZrabMXXKs5qYVUSppjy7xVkiqtRlM1xMq6nkrqIjW1TajaMynMlDnqIymYVrOWTGkxTVXSyrKcbWsStY1KtrHJWKu21p1t0pI="
+  },
+  {
+   "post": "ig/bersokrug/17897101383444475",
+   "h": [
+    "723231303730b3e7",
+    "e329a5f0fe62379f",
+    "7bdb4a02f7db72f8",
+    "616454d4796b1c38",
+    "d37e364a8327872f",
+    "e9d2da4a4a6062e0",
+    "c4342e2cb244c487",
+    "2929e763646ccc00",
+    "81cc5e486be69111",
+    "8b1373d0cbe3b6f2",
+    "ecdb7a26fdf8a4b4",
+    "207a5127ffc980a3",
+    "60d0534dff910066",
+    "7bf8e14d0d2defed",
+    "f0c38b996bdfd98f",
+    "61063636be38a7fc",
+    "c10c6c2c2e713ff8",
+    "a920cbdeb830fc4f",
+    "c4b5e6fedcd7129b",
+    "64d0e47ff2726063",
+    "60d2757ffe7820e3",
+    "227a73bfffb8b0f1",
+    "993599dfffdc58f9",
+    "e6e5a7977f77d6de",
+    "2c5e56535f9c9b9b",
+    "868969e5857979f1",
+    "62d696b4b3f68081",
+    "221aacacaccc1000",
+    "8ca4540484c98ccd",
+    "63e3b7f6c64020c6",
+    "c5450da185e5c6ce",
+    "349bd7f23074c113",
+    "ed64a309d56ee1f1",
+    "e6bb2da47ebf119f",
+    "34740da9dfe5e4f7"
+   ],
+   "a": "GpWnylhWyyuxRkUyrrUpynRbmiRMWZMOJLXVSmqdupWZDmXphk11s9UrmnYrzbU+ioNn7MvhxViG1nR0m7jnYjIVnRxkxiotSlbF27WoKprbXPWlMsvVlKpYeq3RTiXpijBO5KJ9pXJKz7FsVRAt07asqm9qelULM1G6rmnCppVcyqtlpFbKkxWpNRfW62sY6m1dpNVZS+Nqr5lUlqopPaviVFyuRjUaS3LKqqkQqnlVRBWL1my586pNpaMSo9PsNlVNibrxWldDqtoGdMRBZZyxqVJSpjCTKG3VdK67JbZsXbONiiJZzGw70x0y4utqrRQEvVxqe5KKVWV1V44ta5uUdG/Zy0elSnKnyou2"
   }
  ],
  "short": [

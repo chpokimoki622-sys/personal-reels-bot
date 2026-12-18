@@ -108,7 +108,8 @@
   "ig/vikushii66/18424052056081089",
   "ig/playr.ok/18003928823822629",
   "ig/vikushii66/18133932139891600",
-  "ig/menbomz67/18662186284024076"
+  "ig/menbomz67/18662186284024076",
+  "ig/bersokrug/18031224623936966"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -219,7 +220,8 @@
   "d01c3c3031e1e46e",
   "d9989b19c1c092e8",
   "ecac8cce7b662cd4",
-  "e8cada9e9f969696"
+  "e8cada9e9f969696",
+  "e0e6e2e3e2cedc78"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -960,9 +962,15 @@
    "media_id": "18610011379071893",
    "link": "https://www.instagram.com/reel/DhFkFQnh-or/",
    "time": "2026-12-18 11:40"
+  },
+  {
+   "post": "ig/menbomz67/18662186284024076",
+   "media_id": "18077390882496321",
+   "link": "https://www.instagram.com/reel/DhFq79TALkx/",
+   "time": "2026-12-18 12:40"
   }
  ],
- "runs": 104,
+ "runs": 105,
  "token_checked": "2026-12-18",
  "frames": [
   {
@@ -5776,13 +5784,48 @@
     "390f0fb6b8f8b0e2"
    ],
    "a": "/Q2kTVkSSLQTfsSho0hWu6Qxr5ZJTVR0qpotvWOHymqcvZDkOyuFVWPqspVpJSfJsuK9ks6SymM7nTVnzkreo1qlaYXhGZo2Jo1Gcp5tcersil/dszuSRmRhizZV6YveKaqZl0kZtmS4HEwSjOBxS3JxU7apmSl31M4KY4ZKVupv87WV4gR7arOVY9WSavSxzhqY62Xy22Q4D2OakMKb65CwSt1RqaVXys4zSWR5G6bxSJz1Sgs3mtinPGWNtFaa4VU5ZXPlTomZitZyd4VrJiet1lIpezkpx5ZjkZRsLI1aaw=="
+  },
+  {
+   "post": "ig/bersokrug/18031224623936966",
+   "h": [
+    "343030307070b0e1",
+    "8f878787001e5fdf",
+    "b931f1f1f8f0e3c7",
+    "1b3f1e1e3e7e7cb8",
+    "fcfcec78f1c8f8f2",
+    "23672f0f2f0f879f",
+    "bcbcbe78f8f8f0f0",
+    "f7f77e5a747c7cf8",
+    "eefcb478f8f0e2e6",
+    "fc7c7078f0f0e2c6",
+    "c5e5e3f3e3c4e6c7",
+    "e1f1f161e1e0e2c3",
+    "6373f37161e0e0c7",
+    "65f1f0706060e0c7",
+    "317070707060e0e2",
+    "c9e1e1c1c1c1808c",
+    "787870303070f0e0",
+    "787032f070e0e0c0",
+    "1278787878b07270",
+    "f9f9f9793173f0f0",
+    "bcbcfcd831f0f072",
+    "e5d0b0e0c4c4c4c0",
+    "b9f8ecf87071f2e2",
+    "def6fa5c30f9d161",
+    "f3b3f2c2c78c8e02",
+    "63f1f9c1c2c68601",
+    "2c7c7e3830f0f0e0",
+    "71f0e14bdad3c281",
+    "6070f16948d9e1c1"
+   ],
+   "a": "vZXdiKLSuWUms1bdJVZaKZZEJDetS9vYInW9q6oQlKVsytO5iVNyNtvOVJUsNVPKjcps63qopWaplVIinN1pvNJypE6rutVZHpUmb/OqGlXXMizMU+3LmpoxUuIZzWW1UlLppKTtm9qMASJ1qbqMelFnuhqcnORm0/Ec22kk9qQQKUyUqmIT224t1mC6qglVZSXSWi3LUrkqmpU2rFVyiA2lduPbbCpe8EWtIdZL1ZZLaXrbpiatnNOZy7qWYjaqSZW3M0nOZU+2sHnNrBtV5m6DsxgkrVtTkmwkt2dx28ott6olNRs="
   }
  ],
  "ready": {
-  "cid": "17957555619085116",
-  "post": "ig/menbomz67/18662186284024076",
-  "caption": "Когда играете в угадайку",
-  "at": 1797594145.389937
+  "cid": "17957567598085116",
+  "post": "ig/bersokrug/18031224623936966",
+  "caption": "POV: я в клубе",
+  "at": 1797597751.784476
  },
  "short": [
   "ig/lampkrug/18179101348457238",

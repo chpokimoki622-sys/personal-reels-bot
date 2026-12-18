@@ -10,7 +10,8 @@
   "ig/lampkrug/17984730618153590",
   "ig/tapoch_kaa/18151815619584210",
   "ig/moatdipamir/18099898808167681",
-  "ig/moatdipamir/17991163262932974"
+  "ig/moatdipamir/17991163262932974",
+  "ig/bersokrug/18158297806542338"
  ],
  "hashes": [],
  "rejected": [],
@@ -102,7 +103,15 @@
    "from": "Момо",
    "time": "2026-12-18 10:50",
    "qday": "2026-12-18"
+  },
+  {
+   "post": "ig/bersokrug/18158297806542338",
+   "media_id": "I8PIzt7CDCc",
+   "link": "https://youtube.com/shorts/I8PIzt7CDCc",
+   "from": "Дракоша",
+   "time": "2026-12-18 12:46",
+   "qday": "2026-12-18"
   }
  ],
- "runs": 11
+ "runs": 12
 }

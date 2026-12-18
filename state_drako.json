@@ -164,7 +164,8 @@
   "ig/playr.ok/18225545704345542",
   "ig/lampkrug/18088736111737351",
   "ig/menbomz67/18123940256044717",
-  "ig/bersokrug/18125794847598247"
+  "ig/bersokrug/18125794847598247",
+  "ig/bersokrug/18158297806542338"
  ],
  "hashes": [
   "181c181818183c30",
@@ -331,7 +332,8 @@
   "9dba3e1ebe3232f0",
   "e8c8a8201080c8f0",
   "9261e0f2e2ea38bd",
-  "f0948c0c0409c1e0"
+  "f0948c0c0409c1e0",
+  "e09c6236726682e8"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1439,15 +1441,21 @@
    "media_id": "18145684588620055",
    "link": "https://www.instagram.com/reel/DhFk6e9hGyz/",
    "time": "2026-12-18 11:41"
+  },
+  {
+   "post": "ig/bersokrug/18125794847598247",
+   "media_id": "18237078583325016",
+   "link": "https://www.instagram.com/reel/DhFrYumguSj/",
+   "time": "2026-12-18 12:41"
   }
  ],
- "runs": 187,
+ "runs": 188,
  "token_checked": "2026-12-18",
  "ready": {
-  "cid": "18005872550840354",
-  "post": "ig/bersokrug/18125794847598247",
-  "caption": "POV: объясняешь базу про машины",
-  "at": 1797594382.358703
+  "cid": "18005888192840354",
+  "post": "ig/bersokrug/18158297806542338",
+  "caption": "Когда всё делал правильно, но...",
+  "at": 1797597954.9386392
  },
  "frames": [
   {
@@ -7889,6 +7897,42 @@
     "ac0f89cc7b9fccf9"
    ],
    "a": "nNfrKjnVdF6ysYUGur5RRSpQFqd0cqqZnWtP1NIxkv4sq1FMT0OiEHbxlSRLElVJiqaohRPebWFDkqpZdY8r99ZoNbAqXtG5S3Ocpyo2VRkPZrXKNrXLcPtIZTWeinS5nUZKQ6qYFSS1n2ozleBdBVr6kdZPDbTSebmQJ835LrCpulZOguNV32lwrSWHTiqmNbPWWWMmVrHrnKVmDi+Yum1ZdJGKLrRiK5lU5otMDb5HZrMTnsFVkGG50rMNTkdbk+1YUeeaFkhbZDKfdZal2cpiqmZVVcu4pvrNihIl5lKpZV3WZjmSbNW0"
+  },
+  {
+   "post": "ig/bersokrug/18158297806542338",
+   "h": [
+    "33b1723373b19249",
+    "20cccc6070f0c194",
+    "20cccb6060e0c792",
+    "38e4e56060e0d0cb",
+    "36e8696460e0d0cb",
+    "31e4e66160e0c984",
+    "20e4e06160e0c429",
+    "60c8c46160e0c52a",
+    "40c8c26060e0c528",
+    "60c8c26060e0cdd6",
+    "62c8c46060e0c9d2",
+    "38280e063e7e1e59",
+    "e3e32b0f8f97139f",
+    "8c940e0f8783cbcb",
+    "0c63719313511380",
+    "0cf3719b53593180",
+    "0ccb61935359a359",
+    "09e1719b51513386",
+    "0bd351135151748a",
+    "09e1719351547689",
+    "c62131915a59728c",
+    "d62931115a597285",
+    "b429311952592a4c",
+    "b129204958562644",
+    "b92120095a562644",
+    "0422c69a9b0c64d6",
+    "0527469b9b062796",
+    "0427c69b9b0627d2",
+    "0427469b9b0627d2",
+    "0567c69b9b0627d2"
+   ],
+   "a": "/IDrXMJ5maZsAf3W6MMWT1ORmzbpeRKdpMLgctWnRylsTDWG38Aqd8ZMqbNWerr4B0/TPu3hNaOpH1Zgl7FqcrBP4pnFZV5CPbgRR+qiQ0SHufhsq5PshlS2UspGka1kdLtLT9VioL3ezJljMtbxeMYjroZQdSvLxTiKr1rG5XGdhVR2opJbzXQjRM5hOaqFVcJZS6q4F1UqkVVnrqDBMUVcPXuamOpmFSI1QZeMWGMqUyaOgnP1OOxnGZjiW4a1aOQeCsbx+ohFBbSa1U6qV3SpnJDgyrJlYbqONm1uV1VLpbM6qIHKbGFc"
   }
  ],
  "short": [
