@@ -250,7 +250,8 @@
   "ig/moatdipamir/18139561255670015",
   "ig/bersokrug/18002505066026722",
   "ig/tapoch_kaa/17887665996527214",
-  "ig/moatdipamir/17924902800465276"
+  "ig/moatdipamir/17924902800465276",
+  "ig/lampkrug/17993357802089109"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -504,7 +505,8 @@
   "072787c66cf6f167",
   "ada566c6090d98f8",
   "a379487c78f57430",
-  "9b9b5b3b3d5f7f1f"
+  "9b9b5b3b3d5f7f1f",
+  "cf8f9e5f7ffeecf8"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -705,7 +707,9 @@
   "ig/menbomz67/18100383641138739",
   "ig/menbomz67/18038511491886865",
   "ig/bersokrug/18011281121991172",
-  "ig/miko_mka/18457394062130745"
+  "ig/miko_mka/18457394062130745",
+  "ig/playr.ok/18124148708597521",
+  "ig/wedmydblya/17901532671417938"
  ],
  "posted": [
   {
@@ -2092,15 +2096,21 @@
    "media_id": "18120341327012412",
    "link": "https://www.instagram.com/reel/DhGUPv0NqnV/",
    "time": "2026-12-18 18:41"
+  },
+  {
+   "post": "ig/moatdipamir/17924902800465276",
+   "media_id": "18034322402693156",
+   "link": "https://www.instagram.com/reel/DhGbPY3CZjI/",
+   "time": "2026-12-18 19:41"
   }
  ],
  "token_checked": "2026-12-18",
- "runs": 221,
+ "runs": 222,
  "ready": {
-  "cid": "17959454832055818",
-  "post": "ig/moatdipamir/17924902800465276",
-  "caption": "POV: ты дома один и тебе скучно",
-  "at": 1797619469.783526
+  "cid": "17959464687055818",
+  "post": "ig/lampkrug/17993357802089109",
+  "caption": "Когда ночью опять зовут пить чай",
+  "at": 1797623182.307956
  },
  "frames": [
   {
@@ -10170,6 +10180,58 @@
     "9c9c197f7feff7bf"
    ],
    "a": "ZNnLVpbmVBlVXpVn6bQVSqq5quVaSsq5dbHBZkWTmxVa+armxR7TSL+kSZOwXsJpJrddsGlOlrG7tqWZYuxHzboWTFpVJyYZ2zmq1lWmrNvXKSuk2VrmVSurLUuV1VK6qE521UE0lcwyN2tPoqjZc1Wl6sqSGiyx4UwDJRYZFIcpqsrshWcrO1sH8JGXR0/tPrisltLNa/PxHK3nWnBpnZbYg2/BWiqu0JRW+xkhrpSpaoZl7PJxrzjJNTkKJmufacYec9asolg="
+  },
+  {
+   "post": "ig/lampkrug/17993357802089109",
+   "h": [
+    "ebf9191a7877b79a",
+    "e9dadccc8f900026",
+    "fe3f7f1f7f7f8efc",
+    "3c3c3d1d9931334d",
+    "0f0761cfe7d9cfdc",
+    "f6e2e37161450339",
+    "185874e262734343",
+    "cea4ba7131383101",
+    "9c4974e262704323",
+    "f9a86cdad8183c3f",
+    "1f4f4db3b2828989",
+    "1f0f4da6a4818821",
+    "1f1f4b26a4848a09",
+    "3c7efe666f2f0f8f",
+    "98185894e4e3f0c3",
+    "31b0e9c5c5c68766",
+    "67626093838c0d8c",
+    "6662e013838d1f9c",
+    "66626093830d1f9c",
+    "626280938b8e0f8c",
+    "6260918b8b0e0fcc",
+    "6262938b8b0f8fcc",
+    "6262938b8b0f8fcc",
+    "ff0f3f03839f8f73",
+    "39b9fdf7661c1913",
+    "9ddd7f7b2c981108",
+    "039f3fe3838fcff9",
+    "c363619089890d0f",
+    "8342cae210131b1f",
+    "028292423133333f",
+    "6262e098898b0fe7",
+    "b8b1073fffffffff",
+    "36171f0f43266403",
+    "797c7c2387062052",
+    "f9f0f2f2e2c0083d",
+    "f8e573d9ee0e2c0e",
+    "ffefcfcfc7e7dfb7",
+    "e070eee7c3c3b333",
+    "9090908080808001",
+    "706068686c0c0c0c",
+    "f8ccece7e76767d3",
+    "dd3f3733b3b31313",
+    "1f10169e9ec0c5f1",
+    "c6662627373e77f7",
+    "646636331f3bf33b",
+    "622632131b7bf339"
+   ],
+   "a": "3LBTZi1J2W2mgm7wKXWwJpjKZx2M59mGdjqpWlP3bQoWTdXGsjlKViW5mkyw2SK/FkZKpD0rjpt0gLtYYjUN762cY1OUxqhtWiVrlKteVdK26bQxWrLI3rnvZ3GlFNu4NcdVrStH7riU5rU4WpnTRm6ywR2V3iqltpppZtLZqj7R+2yMNaWRSGmmXd0kM5JN2piNIy6GwvEVNs2Z2u6xXCcusVHambTOSvaViTaSrQZaWFGqhtetVXW1kpmuklGkWkod71KnKR2t1cwoOkhWKDHerVeklTipUFpSbCspJdlOiPJkDUcdnaqwVevCXK2dDUOy5NWkalurq5RdIevK9mVFdTnSltZWjBQxi24KsV1U1ENo2rOlFJ5KRaUoS1+mMVnC0BVza84t26S20iXmnS3KK1bXrdKYbPMrKjUl1ps19awWS6vbSTQRaaamhZpaVU5hplSly1qLUrSmui1IUTPssdSkq451"
   }
  ],
  "short": [

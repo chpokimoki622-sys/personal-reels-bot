@@ -116,7 +116,8 @@
   "ig/moatdipamir/18142156921657439",
   "ig/playr.ok/18004656567047795",
   "ig/tapoch_kaa/18139874176672587",
-  "ig/wedmydblya/18081721574445618"
+  "ig/wedmydblya/18081721574445618",
+  "ig/lampkrug/18031016762951713"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -235,7 +236,8 @@
   "630b0179e2214317",
   "c3526765b4e46561",
   "07c5a494c0e0e534",
-  "691c8b66380f331f"
+  "691c8b66380f331f",
+  "f9d8c987b0c2e6f8"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1027,9 +1029,15 @@
    "media_id": "18150153964588849",
    "link": "https://www.instagram.com/reel/DhGUJGhNlmu/",
    "time": "2026-12-18 18:41"
+  },
+  {
+   "post": "ig/wedmydblya/18081721574445618",
+   "media_id": "18002198145106413",
+   "link": "https://www.instagram.com/reel/DhGbEBairj9/",
+   "time": "2026-12-18 19:40"
   }
  ],
- "runs": 111,
+ "runs": 112,
  "token_checked": "2026-12-18",
  "frames": [
   {
@@ -6171,13 +6179,46 @@
     "03e2c222c18d0100"
    ],
    "a": "UpdW0KNPq7q4jAklRWKoacgVdU3uY6hiVp+bl6tgVJ+rZq3hVD2q5jnF0g+lZ63MqVxWsyFF3A4WohtfraBbcqzOVjdb1JRzpK5bYdTZ66ku1cZuUpu9azOJbUDKdN0pSMa2ukkstmAZF6KRJcuU5GZRWy33nMiSpjRRQ6qsnERCGy2RFoVZSZqmpC2dK1S9S1GkNWXuNNbqqrcUlcpK0UiZtyaUkqdaSGVqYbWqttpqVUi15r6nTTqzQrJltslNnmpr9XH1xJp1QVnGsLJuOWrtk8aUNUg5tdYt45lNtcLyFLVqWdUkay49Sk4lu9i1WsFLHVh3Wo6n8JVGqtVRuko9uKS3QrbmbGslrbK9uGpaW6d9"
+  },
+  {
+   "post": "ig/lampkrug/18031016762951713",
+   "h": [
+    "b93b2709f0d60e8c",
+    "bc8c9c23722147c5",
+    "9c8c0433332523c7",
+    "8998013323a5c5e1",
+    "b99901223205c7c3",
+    "cc8c13322563c1f0",
+    "848c0c333321c7c1",
+    "646707cdc80f8e86",
+    "981c3e333c3d1b00",
+    "187c25265c791900",
+    "8c1e93930f1e0c88",
+    "987c27a71c391980",
+    "8c1eb7b34e1e0c8c",
+    "7032328ecc061e06",
+    "e6c9f3e0c46c60c0",
+    "e3f3f8f9f066b490",
+    "f17133078f8c1e1f",
+    "f08387c68c8f8763",
+    "e3e38c1c98383c9d",
+    "f2d387a4a48f4763",
+    "ecec859392836163",
+    "f0d3b327ac0b4663",
+    "f8d99187a4896733",
+    "dcc8c983b283c162",
+    "d8d8c983a6874361",
+    "e48e8f9db68e4070",
+    "ec9c1c181e8fc561"
+   ],
+   "a": "Ja4rNZbFwsKxqJg0TJlK4bnGpzxtHlthtxzow3ZrppZJe7c1046pmbWUGlXmarcymJ2m7JOeWZNs5aROMzRWWUkhVh7piBNXNmlCkpyqMVVm652zclZOrZVct5Iza0s2ll25CdZakYZnYU6WzqqeSrOUqTpvjc6FGHlYK+fGvJRr0ldKuczNPiOhk0dOuBwLxpZDN/VF1Dpr0jMVIeXM8pFLmLJMGDnNUymPnKV0U6uO1GcruU6zwtiyTpsnRZgv2eRm4KyEx9pQKyN76jRZZxGP"
   }
  ],
  "ready": {
-  "cid": "17957651325085116",
-  "post": "ig/wedmydblya/18081721574445618",
-  "caption": "POV: друг после расставания",
-  "at": 1797619382.7358024
+  "cid": "17957661873085116",
+  "post": "ig/lampkrug/18031016762951713",
+  "caption": "POV: едешь по лужам на джипе",
+  "at": 1797622934.9667575
  },
  "short": [
   "ig/lampkrug/18179101348457238",

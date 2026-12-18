@@ -171,7 +171,8 @@
   "ig/bersokrug/18059329763588800",
   "ig/tapoch_kaa/17991976076881417",
   "ig/tapoch_kaa/18124584139980038",
-  "ig/lampkrug/18122578463107685"
+  "ig/lampkrug/18122578463107685",
+  "ig/wedmydblya/18113862986620214"
  ],
  "hashes": [
   "181c181818183c30",
@@ -345,7 +346,8 @@
   "f4d4c4cdcccccc4c",
   "e5e6b6b6f2f272d2",
   "23e9e0c0c0d0d584",
-  "e6e3b930398982e2"
+  "e6e3b930398982e2",
+  "4b66647060633307"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1499,15 +1501,21 @@
    "media_id": "17979335889179221",
    "link": "https://www.instagram.com/reel/DhGUc_2tX3n/",
    "time": "2026-12-18 18:41"
+  },
+  {
+   "post": "ig/lampkrug/18122578463107685",
+   "media_id": "17943457518124903",
+   "link": "https://www.instagram.com/reel/DhGbgPkijbP/",
+   "time": "2026-12-18 19:41"
   }
  ],
- "runs": 194,
+ "runs": 195,
  "token_checked": "2026-12-18",
  "ready": {
-  "cid": "18005990774840354",
-  "post": "ig/lampkrug/18122578463107685",
-  "caption": "POV: переписываешься с парнем, который стоит рядом",
-  "at": 1797619612.9809499
+  "cid": "18006002894840354",
+  "post": "ig/wedmydblya/18113862986620214",
+  "caption": "POV: попробовал слишком острое блюдо",
+  "at": 1797623406.3675153
  },
  "frames": [
   {
@@ -8213,6 +8221,44 @@
     "b79bcfee1c3c1cfc"
    ],
    "a": "dRhvlmNllEow4pimTp2wYq2fZ6XcmrtaWiOVjFj+Sl2llqYiW7WnTtfHo81ItO5KlPqzVVj5NWMsJk1Ppr6s1b+j00Q5PZ4rx+oqlTM1zGUxNZKKbWqNVnKxGF0uW3Y42ca2NCdq2IrQ1id5TKOxTGXlylGri6U+zIU7kVxLtGRra5i81LUrKjRGqeGivdVGWupsl7UZDbl0DvNlk5LsbCOnSpq5ZTRiVm2aWqmReF5Gpa2uVlUXS4Vzaz2aStaKmPU5KfZm"
+  },
+  {
+   "post": "ig/wedmydblya/18113862986620214",
+   "h": [
+    "4868705a66e08183",
+    "99c7c6e2f2e0e8cb",
+    "c2e7f3f9e1e44951",
+    "e3e2d3c3e1e05859",
+    "c5c4c6d6c2068283",
+    "a4a4a4860a040522",
+    "96c39fb4f93e0cc0",
+    "148182800983cc48",
+    "3f00b8f3ce4ecccd",
+    "37078038aba666e2",
+    "2e7436397f170d0e",
+    "c787078706028680",
+    "1ede92b092d37177",
+    "e5e7eced6c30b9d9",
+    "8ecfd8dac96172bb",
+    "a6c6c6c39facf91e",
+    "fcb89d9fcbe09218",
+    "c3f3723cbc900137",
+    "185989103074e121",
+    "68514954d6ce7366",
+    "cdcfdacb62f2db8c",
+    "51797276329a9e7e",
+    "74e3f3f365c5e465",
+    "e6c6c3e3e3740c1c",
+    "ce87e5e3e32d2c0d",
+    "6c27234303818160",
+    "60600113e36313c7",
+    "f3e4ebc7cee0b276",
+    "30481838c0c4e486",
+    "98a48c9ce0f8c283",
+    "c4f1e3cff17c74c0",
+    "1838b899c0f4a405"
+   ],
+   "a": "qN5Rp2NSflKhrKVkVtNoq7NEvLPLdfNWRs96qClb2qSOUCGNVaipQi1fMqJVEj/tyrGRbmlTlqZRJ+hRC9u32KCdVnYNo4CS5uxrbJQGKogN92ehRFMrXG3hk16scVUL4hD5ThfqDbWyamKdwXUclIah+YtTWCyOU2jdMCLlSZuUSF5VsbKwTSubzHUrqkS3s05a5VIZdRfNdSrLNFTJP7fEVoAcMYquymk5oS7bokVc8uNYEp6tsdWockyMMYXaaG0TVW3uVuopJZdIW9UmqbxC3tAxqSoy1UdZvqVs2nmnXHDXzrEVRq9JYqzLizEqFxWuq9NRfcYnPw=="
   }
  ],
  "short": [

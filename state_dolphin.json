@@ -230,7 +230,8 @@
   "ig/moatdipamir/17980443878939200",
   "ig/reel_flux/18195717910404573",
   "ig/krugooc/18184375078438420",
-  "ig/tein.444k/17971124742235666"
+  "ig/tein.444k/17971124742235666",
+  "ig/wedmydblya/18662953435006224"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -463,7 +464,8 @@
   "4369e1664c85c763",
   "3431399990921117",
   "c8ce86c6c6c6d29b",
-  "c4aa185cace8e4f4"
+  "c4aa185cace8e4f4",
+  "0181f91d1612710f"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1946,19 +1948,25 @@
    "media_id": "17998910840848811",
    "link": "https://www.instagram.com/reel/DhGUWoPtzOg/",
    "time": "2026-12-18 18:41"
+  },
+  {
+   "post": "ig/tein.444k/17971124742235666",
+   "media_id": "17925446181531856",
+   "link": "https://www.instagram.com/reel/DhGbapeC2bT/",
+   "time": "2026-12-18 19:41"
   }
  ],
- "runs": 220,
+ "runs": 221,
  "token_checked": "2026-12-18",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118631203946617",
-  "post": "ig/tein.444k/17971124742235666",
-  "caption": "Когда зашел в аптеку за презервативами",
-  "at": 1797619567.610636
+  "cid": "18118644682946617",
+  "post": "ig/wedmydblya/18662953435006224",
+  "caption": "Когда кот опять хочет насрать в тапки",
+  "at": 1797623365.6643965
  },
  "frames": [
   {
@@ -9917,6 +9925,59 @@
     "4fa08788aba3c25a"
    ],
    "a": "Sq2y0k1ZxcwfN+OOauu0UFuhmS7TSTSf63Hlpgrd6kJRXLMyVmFJXVXKq2omIcm+HVVLrbJitUJana5wWTGmUrUoUlWOamWrnVVN6TxNdCqLzVo6cJSz2lVhKiQFe6bWOmrNhDRZapNWpNEuqG3tUbOjbsRnPWl1WeqUiovip8+c1UordDfPYpjZdXIwtMtLJ490japhrEOVGFJ1qsIhJw0cbZWyY1iKVhrTx61tamtENp2kNMnIrXqa1XIrTFSBFmGpdhkpZFrWtrFW0sStMTa2S806msoipaZGxwM5"
+  },
+  {
+   "post": "ig/wedmydblya/18662953435006224",
+   "h": [
+    "c828380aa6e08187",
+    "1c18181838180c8c",
+    "3e0800000016393f",
+    "5a787060d0b080c1",
+    "f2befdfbfafac8f9",
+    "861c0d0f4e3e7ee7",
+    "f071f1f0e0c0c049",
+    "1d2c3472333d7c7c",
+    "0121a08282808181",
+    "1b3c3e0b180c0683",
+    "60c4c0e0e0f071b0",
+    "4445030789190f0b",
+    "2f27a7b232341444",
+    "971737b3fb3b3232",
+    "d79f5b535b93393a",
+    "4657175357d3bb3a",
+    "d40616143d6cce0c",
+    "b505140c3d7cde8c",
+    "7737f7f33b3a3c66",
+    "37b7d7637238785c",
+    "53739399c0c06070",
+    "53b7f3393430787c",
+    "df9ecee4e9ced696",
+    "3f3898d0d6862667",
+    "4f4fcee6f4656bcb",
+    "d4861a16163f2766",
+    "646504050d0f1333",
+    "e90b0b1e166ecf8e",
+    "632b2b7b5bf33b3b",
+    "7a0a1a163c5c8e8c",
+    "3434040f0f032343",
+    "b672020607c78919",
+    "01010171c3830607",
+    "63685c9ae93b1918",
+    "676565c7c3d29caa",
+    "af979793131f1b0b",
+    "cfcdc5e9c9870705",
+    "1f8d89d8990d0f0d",
+    "bbfebcd8f9bf8fc7",
+    "49e7376e745fcfc7",
+    "343a666c6c7f9f9f",
+    "d3536959f1f9bd3d",
+    "434b2b7b5b4bedbd",
+    "43432b7b7b49edbd",
+    "47532b737369adbd",
+    "430b2b7b7b69adbd",
+    "8f4e4e9e1e1c9c98"
+   ],
+   "a": "a+qCjbRUmn51g7PzTsrIOiFVq8RVGFIttWaYmqIT2FZOjQlHUFjGuC1GEpG8WkZulLVpRjRgK1tkaZpkOxPI0+X0E+wqYuWd+UhYpmZJrroVnRFXbr0TYalSY41msJF6SO1UMpKbZFVYp+ecO63kJtVlothIr60Spm5Xkua5UgupxDdjWJ+pIHOFjVKsptJhpJpbpVvqKVkpL1YVrcxu8JmiRRX3TKi2Vl3TalKXqWas2NJwaxMpv5Up1rDX2CsnHPr0o6IDW0W1nkizake93EoLqx1Wbm2yneFrRjZ3lipq25suFU31I6rmlhlLUfgEtP5bGttlpp81ACX1Nf02K8vWM9tiKp3p8D5WRavwZM3SuqthLY6qc9skNJPFZWqheybVeUXPqpdMvDRLs8mC/UwjOKbHrJhbeLZ1C7aRW+DHQJpbyW2UtmVYqxk2tUpmVE2VMquhlia0G1TN27Dle64m+u2ldNiuNFVlTeqqu9CMCnrNVTacGclOUrM="
   }
  ],
  "short": [
