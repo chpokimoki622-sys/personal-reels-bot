@@ -107,7 +107,8 @@
   "ig/moatdipamir/18109517861643099",
   "ig/vikushii66/18424052056081089",
   "ig/playr.ok/18003928823822629",
-  "ig/vikushii66/18133932139891600"
+  "ig/vikushii66/18133932139891600",
+  "ig/menbomz67/18662186284024076"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -217,7 +218,8 @@
   "a7870e382d317133",
   "d01c3c3031e1e46e",
   "d9989b19c1c092e8",
-  "ecac8cce7b662cd4"
+  "ecac8cce7b662cd4",
+  "e8cada9e9f969696"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -952,9 +954,15 @@
    "media_id": "18444955609194684",
    "link": "https://www.instagram.com/reel/DhFdNZxSUxw/",
    "time": "2026-12-18 10:40"
+  },
+  {
+   "post": "ig/vikushii66/18133932139891600",
+   "media_id": "18610011379071893",
+   "link": "https://www.instagram.com/reel/DhFkFQnh-or/",
+   "time": "2026-12-18 11:40"
   }
  ],
- "runs": 103,
+ "runs": 104,
  "token_checked": "2026-12-18",
  "frames": [
   {
@@ -5733,13 +5741,48 @@
     "0dc5d89dbfbebefe"
    ],
    "a": "pLo5VqRUVi5LD7WgrN62ZFlTrZmsjNZsWilSU62mW1O1rFbDKVbbLNZuW/GtglvTEh3JDrRCYvldiqzkEwxt9a5cUbuTp2cZrlySlkyFbK21C5FK7jB7yU7XrF3VlqoL2SOT4EgZk/amjlFjbrCWz1kfJ8VbIrxUZbWeGtPqbqeYtZPUTEulbEpVbpuxJmejbEUtPbVuLxVI0ci6BlofZTpdaSPNI/a0rJRrjEpaWaWmcaRakGxsjRczhWpyhUg4bYa2c5fhUmqx06MEec2msrPcTK0lclMNkKqnkkmlKuNSZEE8"
+  },
+  {
+   "post": "ig/menbomz67/18662186284024076",
+   "h": [
+    "2c1e1d9889b1be87",
+    "dc9c191d9e3e1b1b",
+    "9b9bbb2a3e3e3636",
+    "d8f9d090a1a34311",
+    "b8f9d1b1a5070393",
+    "270f1c1cfdc24c74",
+    "b236127c5c5ced6c",
+    "9b9b9bba2e3e7636",
+    "db9b9bba2e3e3636",
+    "d98d8d460f2e3617",
+    "cdc5475707171b1b",
+    "cdc54757071f1b13",
+    "9a9a2eac3c7d362e",
+    "03020e0ef4c58b32",
+    "f8e88df111204848",
+    "f111316363833322",
+    "f1b1336746072362",
+    "e3a323474607634a",
+    "e3a167474e07234a",
+    "e3a125474e07232a",
+    "f150356447839320",
+    "606061c16ff8d0c7",
+    "e1e1e5591f1d9e1e",
+    "d964e6e61eda363e",
+    "10596dbd0e3ebdbe",
+    "91b1b1b939191c1c",
+    "8080c2c2c3c2da4f",
+    "47063416bce00966",
+    "390f0fb6b8f8b0e2"
+   ],
+   "a": "/Q2kTVkSSLQTfsSho0hWu6Qxr5ZJTVR0qpotvWOHymqcvZDkOyuFVWPqspVpJSfJsuK9ks6SymM7nTVnzkreo1qlaYXhGZo2Jo1Gcp5tcersil/dszuSRmRhizZV6YveKaqZl0kZtmS4HEwSjOBxS3JxU7apmSl31M4KY4ZKVupv87WV4gR7arOVY9WSavSxzhqY62Xy22Q4D2OakMKb65CwSt1RqaVXys4zSWR5G6bxSJz1Sgs3mtinPGWNtFaa4VU5ZXPlTomZitZyd4VrJiet1lIpezkpx5ZjkZRsLI1aaw=="
   }
  ],
  "ready": {
-  "cid": "17957540568085116",
-  "post": "ig/vikushii66/18133932139891600",
-  "caption": "POV: когда недооценил соперника",
-  "at": 1797590552.5698762
+  "cid": "17957555619085116",
+  "post": "ig/menbomz67/18662186284024076",
+  "caption": "Когда играете в угадайку",
+  "at": 1797594145.389937
  },
  "short": [
   "ig/lampkrug/18179101348457238",

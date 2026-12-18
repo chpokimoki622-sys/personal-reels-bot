@@ -163,7 +163,8 @@
   "ig/vikushii66/18019410302968428",
   "ig/playr.ok/18225545704345542",
   "ig/lampkrug/18088736111737351",
-  "ig/menbomz67/18123940256044717"
+  "ig/menbomz67/18123940256044717",
+  "ig/bersokrug/18125794847598247"
  ],
  "hashes": [
   "181c181818183c30",
@@ -329,7 +330,8 @@
   "cccc4e64c6a7e2e0",
   "9dba3e1ebe3232f0",
   "e8c8a8201080c8f0",
-  "9261e0f2e2ea38bd"
+  "9261e0f2e2ea38bd",
+  "f0948c0c0409c1e0"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -504,7 +506,8 @@
   "ig/moatdipamir/17887599669535494",
   "ig/moatdipamir/17970840824979564",
   "ig/menbomz67/18119662478621933",
-  "ig/tapoch_kaa/18139191739671135"
+  "ig/tapoch_kaa/18139191739671135",
+  "ig/bersokrug/18101526065654421"
  ],
  "posted": [
   {
@@ -1430,15 +1433,21 @@
    "media_id": "18020592914976351",
    "link": "https://www.instagram.com/reel/DhFeS9mygkV/",
    "time": "2026-12-18 10:41"
+  },
+  {
+   "post": "ig/menbomz67/18123940256044717",
+   "media_id": "18145684588620055",
+   "link": "https://www.instagram.com/reel/DhFk6e9hGyz/",
+   "time": "2026-12-18 11:41"
   }
  ],
- "runs": 186,
+ "runs": 187,
  "token_checked": "2026-12-18",
  "ready": {
-  "cid": "18005862161840354",
-  "post": "ig/menbomz67/18123940256044717",
-  "caption": "POV: принесли счет в ресторане",
-  "at": 1797590988.7777495
+  "cid": "18005872550840354",
+  "post": "ig/bersokrug/18125794847598247",
+  "caption": "POV: объясняешь базу про машины",
+  "at": 1797594382.358703
  },
  "frames": [
   {
@@ -7844,6 +7853,42 @@
     "04456f0630313173"
    ],
    "a": "VoxbZ6lxaSaNWtbNa7S2U6msqtLRVQynM7ldwmJdmqQnGb1txvJUpqklt8hSK62wkssrn1HQjmWVinYftNBLLU1Hpk5btSX6lianUEl/26tidHEJi4JLdrSJapIavcVyPE2qOcPONWW4E+rgNZsklhMhamDVnh/n8CIJXNShckyVM+jqZ6CxWamcSeOUuLBabmXcgqh8U86sG1K1qeItWlZFqqxPh7JiJj9rVqqDRazWuZkfc/StslMOXOO2Uk085YuWeFuW4p5Us43JaHqWRWyb1HRTUamtpLZTAdlSpK5T8GlNVrw0MwvatYKaVVQr7HILy7411q4FFaZ7Zca1GUqnCUzeIqTVSxk84tIdpStu0RW3zAppcaaYUyYp39Q1qtJVPJ0yNo6rXPUzLebbpFZPJbGKVqsx9G76sBRPo9KULSuL6sYR2OUhq5xVJ6oq0lOtrGrzlUa5rmRJxDW0cLmtZlba4SlbVphKZjaL2bAXXma6OKOndAhr01ikpkxp15gqh8Yh5VxKqrXVKr/psZZiZUyWs5JbK7PtRJioV1+6vXdmSSPa1jfhqQrmsjFVeWpkaoqW1aiZoXtLfWg="
+  },
+  {
+   "post": "ig/bersokrug/18125794847598247",
+   "h": [
+    "5019333323233301",
+    "32364c4e4f050001",
+    "5973666747020801",
+    "92e6c7c70f012343",
+    "595267630b012303",
+    "9999a7e7070f3303",
+    "3226282820030810",
+    "3824647171010631",
+    "c78c989893960319",
+    "3c4dccd9a3830747",
+    "591999d7870f1f9f",
+    "33faccfcf0dfb39a",
+    "d8d9d977eef8fef5",
+    "2d0c030383030900",
+    "1b11060707051001",
+    "9b92c6478f071181",
+    "34262c31f1730b86",
+    "b52c2c3333231f87",
+    "9c96969199311703",
+    "386a49596666677f",
+    "78da9b99c6e7cf7f",
+    "7c49596766e76f17",
+    "3c6d4d6673636f17",
+    "3c2d4c73f3737707",
+    "3c2d4d6cf3736717",
+    "3c2d4d6cf363638f",
+    "7992b39bcdcfdf3f",
+    "dc1f3e1d1d0d89fc",
+    "c7d4a785e879b98f",
+    "ac0f89cc7b9fccf9"
+   ],
+   "a": "nNfrKjnVdF6ysYUGur5RRSpQFqd0cqqZnWtP1NIxkv4sq1FMT0OiEHbxlSRLElVJiqaohRPebWFDkqpZdY8r99ZoNbAqXtG5S3Ocpyo2VRkPZrXKNrXLcPtIZTWeinS5nUZKQ6qYFSS1n2ozleBdBVr6kdZPDbTSebmQJ835LrCpulZOguNV32lwrSWHTiqmNbPWWWMmVrHrnKVmDi+Yum1ZdJGKLrRiK5lU5otMDb5HZrMTnsFVkGG50rMNTkdbk+1YUeeaFkhbZDKfdZal2cpiqmZVVcu4pvrNihIl5lKpZV3WZjmSbNW0"
   }
  ],
  "short": [

@@ -242,7 +242,8 @@
   "ig/moatdipamir/17894313681689905",
   "ig/moatdipamir/18658375672056692",
   "ig/moatdipamir/17991163262932974",
-  "ig/moatdipamir/18140770972669977"
+  "ig/moatdipamir/18140770972669977",
+  "ig/menbomz67/18145901740622052"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -488,7 +489,8 @@
   "979313121c1c9e7c",
   "e4c2d9d99999232f",
   "4f63f3e3655b9a6c",
-  "585a7adc998b8d17"
+  "585a7adc998b8d17",
+  "c2d393c9dc9a9cf1"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -681,7 +683,13 @@
   "ig/tein.444k/17947582653095493",
   "ig/cool_kryg/18102980765673767",
   "ig/moatdipamir/18658375672056692",
-  "ig/lampkrug/17938945989144128"
+  "ig/lampkrug/17938945989144128",
+  "ig/menbomz67/18147441916626021",
+  "ig/moatdipamir/18119950523019242",
+  "ig/moatdipamir/18351178864287442",
+  "ig/moatdipamir/17966604899998162",
+  "ig/menbomz67/18100383641138739",
+  "ig/menbomz67/18038511491886865"
  ],
  "posted": [
   {
@@ -2020,15 +2028,21 @@
    "media_id": "17895953199457656",
    "link": "https://www.instagram.com/reel/DhFkZIEF0Ww/",
    "time": "2026-12-18 10:45"
+  },
+  {
+   "post": "ig/moatdipamir/18140770972669977",
+   "media_id": "18422045731082634",
+   "link": "https://www.instagram.com/reel/DhFkgieFUy_/",
+   "time": "2026-12-18 11:41"
   }
  ],
  "token_checked": "2026-12-18",
- "runs": 213,
+ "runs": 214,
  "ready": {
-  "cid": "17959343151055818",
-  "post": "ig/moatdipamir/18140770972669977",
-  "caption": "Когда уступил место бабушке в автобусе",
-  "at": 1797590772.3713214
+  "cid": "17959354659055818",
+  "post": "ig/menbomz67/18145901740622052",
+  "caption": "Когда объясняешь строителю",
+  "at": 1797594225.1343408
  },
  "frames": [
   {
@@ -9791,6 +9805,60 @@
     "3d1d3ba1e4646461"
    ],
    "a": "W0q3FIPMcKdvWBg0xNklI7bsWo4ti9Jq7NSbuaZkijJhjZ1b0uN89OL+MUMRKgzVRyWkitPcorq0beuWJFnRqitWSqmVkiZVmAFnLmVllOoQv6eUtyjYci1dtmRbcu11UtZMqCZLmVjdpTJsG2vGnhwUZROczNKyaZW7wcYyoTFOW55kPdV6K0eCyhoh5bWl3NpKHZ3JQ/baMa6KJYWUSkqZZyu5UkK2nO2YW8mrpVOkvDNLWs4jZdzy2SIm0s5qmDVm2tK0RGs7zazTU83+KoplHjOUy60cI5OGVI20cyvcSWJ03Kot1ZGoZqfVaWrXOaKyhtVdqXKzRky5oQRMu6RoUsetnZZSKWthcpybcxIu4cXkorlpVtz2Yy2d3LJyjehK0WdGWC4zmc3GSke1OFuLp20="
+  },
+  {
+   "post": "ig/menbomz67/18145901740622052",
+   "h": [
+    "a11796d0e9f0b653",
+    "2123222b999f9b39",
+    "71210151106e7233",
+    "1971212990487836",
+    "081c19062d53575f",
+    "3572be2573f6dc99",
+    "7ae47ccaa66d3933",
+    "6a7874ce4cc9f3a7",
+    "f2b3f99893b7e737",
+    "b1e3f9989b196f2f",
+    "f1e1f9b8b7a76f4f",
+    "e1c3b832276f4f6f",
+    "e3b9b0276f4f7b7b",
+    "f1b89bb7676f3b4f",
+    "e9f899937363bbbf",
+    "70f8d89337673fbf",
+    "716cdcdb93b7379b",
+    "7c7aa6a64c49194f",
+    "baa4e644ada93b1f",
+    "c467316c4edede56",
+    "eed33326a7ce6f3d",
+    "f0699cda5377779f",
+    "f878dc93b7676f3e",
+    "f861d89b97a73f9f",
+    "808463690999393b",
+    "a656639b9839312d",
+    "8b6222899938242d",
+    "9929a989c9383635",
+    "712da1c9695d1c1e",
+    "712da1c96c6c1c19",
+    "795139b9adcc3c29",
+    "5151593929983839",
+    "ab4969a989cc3816",
+    "4d4d212daccc648e",
+    "4dcd652c2c94de8e",
+    "65791893d7577b4f",
+    "5c3d73524cddd607",
+    "30c6ece9b3b3a90f",
+    "d2b8b2a7efcfb7b7",
+    "d6f1b026efcfa737",
+    "e9ecccc9d397cf5f",
+    "70744cdbd3d75f1f",
+    "d1d8dab6a79f9f8f",
+    "46266292f1f171d3",
+    "ce8646c7a785c5a7",
+    "62828627254d35a7",
+    "a1a1a3b3b39d999a",
+    "a11696d0e9f2b6d3"
+   ],
+   "a": "mKgjU0zmbKQVUdPemHJnBQB9zEp1xjpn3NLkOkjtlyIr1WNp0NoutluhjVtkWZFUOoLnVqStSCM3jVLLrUSHvUKzlWNMUitLOcUpLqF4VUvU136D136pJGmNHseUcKkKc4KzfEw/yNJZLdIZT7e0QqJ0hTWr3D0u1Xgqx6JZXwJhPTaNmaFGXptGqYbFOHZK3ZFJOoftNleNdNmp4DDi4qTFWRlqMuHdhT4VxmuO1tlW5j2T6WyLT2W1luLIUJN6by0St6ynU8s4cNVQPeMnDEe50jCEmStJ2dI0dkup91YYMgW90tzmiuopVm4VVuSQSfOThBsvZZ1u8bNa3G6ejmmBmlJFL2iBStGm1rSuUx1JY7NZDMk1tsL69yQz2+txVt25BmvGVot8ZdpGMpBNuta7qa6taDZNW0rtsCNh3BoaF6zVxVwpcVbJVEYqixZD4TBqvBpLmUF1vhzZNKdak0upi9RxYGXOao1bMZXCKpePcWvhlRj6m21vhSyqYlTkgtjz1yvrVsmpNi2r10Y1vCazCkbTlC0gnTlT19UuK9U="
   }
  ],
  "short": [

@@ -222,7 +222,8 @@
   "ig/yavkruge/17968948716249952",
   "ig/moatdipamir/18099898808167681",
   "ig/moatdipamir/18023906609739527",
-  "ig/moatdipamir/18104413418393133"
+  "ig/moatdipamir/18104413418393133",
+  "ig/bersokrug/18349114441252230"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -447,7 +448,8 @@
   "4c6c4cb5a3368df1",
   "8ba3a1a31b9199d9",
   "c684852e07c9c767",
-  "87e7c39303b69263"
+  "87e7c39303b69263",
+  "f8fc16948a87c3c8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -635,7 +637,12 @@
   "ig/wedmydblya/18051534896828155",
   "ig/wedmydblya/18119776100182205",
   "ig/wedmydblya/17969201916236233",
-  "ig/lampkrug/18109753856372711"
+  "ig/lampkrug/18109753856372711",
+  "ig/moatdipamir/18174826294477333",
+  "ig/moatdipamir/17997225270096810",
+  "ig/bersokrug/17923598691526761",
+  "ig/bersokrug/17908856634655864",
+  "ig/bersokrug/17982410541176928"
  ],
  "posted": [
   {
@@ -1867,19 +1874,25 @@
    "media_id": "18131273450477678",
    "link": "https://www.instagram.com/reel/DhFeLqJymRZ/",
    "time": "2026-12-18 10:41"
+  },
+  {
+   "post": "ig/moatdipamir/18104413418393133",
+   "media_id": "18662769799023367",
+   "link": "https://www.instagram.com/reel/DhFkyasllVr/",
+   "time": "2026-12-18 11:41"
   }
  ],
- "runs": 212,
+ "runs": 213,
  "token_checked": "2026-12-18",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118512817946617",
-  "post": "ig/moatdipamir/18104413418393133",
-  "caption": "Когда продал коня",
-  "at": 1797590924.4257338
+  "cid": "18118524844946617",
+  "post": "ig/bersokrug/18349114441252230",
+  "caption": "POV: зашли в автосервис",
+  "at": 1797594335.030471
  },
  "frames": [
   {
@@ -9542,6 +9555,38 @@
     "03032664c4a299c1"
    ],
    "a": "USquxekwqAzVZmqDtZxSNxVnqrhLaKiMNUPbuFlnY3pSTK2jxbXjUguslEWMYnqdcJOb5rQJa3aKmZWS1pxrz5RRuLBmTWrNjKNTtChWrdG0pEqeozF1WlVOWoekcVVmCgtbqKAFdWc2mslcRWuqsdUmNk3akDqiI02N8/Qc13LNYSoOSc7UkCsj1NyyIS7cNjNJp9nQqto1BlCvrmpOtSFf+Y5rWJYhRt2rUmsvJGektNvdWRtCLihTdWo6v+uc1PALZ0UeYpqYzyqr1RRuIUmbyDu29KTWVilb3FU3qq5Pc2nhiQumunNVmWtUNaau6C4T1f/gpJ9Sk6tYqUmtN1To2rArbWXuidqWJDUdasm1UcqGSmy0C1+jVJqb4a5PNHdJKZTeoaSWY7rQwc00NsqIsVVFqWqAqn5RFS1iws2wTU26dXuepWmZskYpFStp1NjGKxpvnaB2fiuG0RyV4U5mdbVqarqU7FWVujpp8XJGtfI6HsbLMJVGNNlLPvUd9eWqk4Xmaila7dhSpoy3Umbmmzk9XF2rSkm0toUdaYPVcLq7knNMhCqcm8ZVS0WlYpYra77Tybw="
+  },
+  {
+   "post": "ig/bersokrug/18349114441252230",
+   "h": [
+    "fb3333332526b240",
+    "fa7333130d0643e1",
+    "7b333346490d45e3",
+    "3b333325254de5c3",
+    "bb3b332b0d95c3cb",
+    "3b3b3125244ce1c1",
+    "7b3b00121b87f0c0",
+    "f77741c4960e1181",
+    "a6e781959446c581",
+    "e6662426f2b63677",
+    "1b9b392cb455cd8d",
+    "0e2494749eea2646",
+    "2d2db4345c45454e",
+    "3d19317525dcd869",
+    "f6766652dbd998f3",
+    "d9c82a5969699933",
+    "9b9d1c1a53503133",
+    "d999183a1b490833",
+    "eccdcfade4267261",
+    "f6e6e5c49293d1d0",
+    "ac6c6c6d6c58cc98",
+    "58d9ca2d24175167",
+    "d19b9c237436d6c0",
+    "d0bb9c6825378b8b",
+    "59db986a69715073",
+    "519b9a6d25535326"
+   ],
+   "a": "ZmmYVmxpSrWlNbbK2crELUlaSrImrZlcurbsHDVtltKjVG+NkvLacE2ldomO8jXr2op22aVtsa3dcryVWrJjWrTNsJZNaUJdvZK3zQxp5rZxqsOyLY06q0qSlE3GkkaSsw2hlUxlNGrypLdTKVuS1swjLV3WOGsd0SSSilVRSquFbTqazJZrabMXXKs5qYVUSppjy7xVkiqtRlM1xMq6nkrqIjW1TajaMynMlDnqIymYVrOWTGkxTVXSyrKcbWsStY1KtrHJWKu21p1t0pI="
   }
  ],
  "short": [
