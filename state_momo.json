@@ -235,7 +235,8 @@
   "ig/reel_flux/18140626633565077",
   "ig/tein.444k/18093298067281149",
   "ig/krugooc/18066880325564750",
-  "ig/tapoch_kaa/18198258385401315"
+  "ig/tapoch_kaa/18198258385401315",
+  "ig/tapoch_kaa/18151815619584210"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -474,7 +475,8 @@
   "098d0d9f66765666",
   "e0c532f3921133f3",
   "d88c9697972f4cb8",
-  "9fce5e17c38646e0"
+  "9fce5e17c38646e0",
+  "93a0c289879386d4"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1960,15 +1962,21 @@
    "media_id": "17919613941561296",
    "link": "https://www.instagram.com/reel/DhD9UiII834/",
    "time": "2026-12-18 05:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18198258385401315",
+   "media_id": "18448903195182539",
+   "link": "https://www.instagram.com/reel/DhFB7SmJdDw/",
+   "time": "2026-12-18 06:41"
   }
  ],
  "token_checked": "2026-12-18",
- "runs": 208,
+ "runs": 209,
  "ready": {
-  "cid": "17959285605055818",
-  "post": "ig/tapoch_kaa/18198258385401315",
-  "caption": "Когда графика в новой игре слишком реалистичная",
-  "at": 1797572640.6344137
+  "cid": "17959295436055818",
+  "post": "ig/tapoch_kaa/18151815619584210",
+  "caption": "Когда плохо себя вел",
+  "at": 1797576308.974339
  },
  "frames": [
   {
@@ -9415,6 +9423,36 @@
     "f874b3c388fc7ef3"
    ],
    "a": "OfvIXmOtgtccO3ta1CiVxZqNQwo09SjTNUpXJ0q4pPidZg61oiZayRmTYV7utd9qZEaqOBvHVJqTV6ocXKX/y2JsRRGhmj6lylglx0byWrqhuFtVlm+uEXEdxOQjo2yb2WRWrLIXrXNV5Wqq180tVb6LFUnSNs1asKFNWjJ37e0yiyl33t50Cpv1aviHRtURe42+cHxfgojtN96cIkmVvDqrJtJZaKycyAQ209ZpiVJVjGprZeXaFq2mRlm7phRFVR/q7TSzYY/qcMLsNZdJKsaFqm4+1kw5aJW3SlMBhax+s8ld"
+  },
+  {
+   "post": "ig/tapoch_kaa/18151815619584210",
+   "h": [
+    "58e2c1980a1b3105",
+    "f0c3181c06317515",
+    "e8e3893c0e133101",
+    "70c1980e0b312505",
+    "f4e380bc0f8b3801",
+    "e281180e03311105",
+    "e3983c0b11350523",
+    "e3982e0b19340593",
+    "f0fcb870e3c1d0d0",
+    "c0808060e0c0ccfe",
+    "80808060e000e4e4",
+    "00c0806060800301",
+    "40c00060e003010c",
+    "40808060e0010186",
+    "00c00060e0010086",
+    "80800060e0010086",
+    "40c00060e0010086",
+    "40808060e0010006",
+    "00000060e010e101",
+    "40400060e010c787",
+    "40808060e0004c78",
+    "80808070e0878711",
+    "58f0c1828b192485",
+    "70c01c2e0b193800"
+   ],
+   "a": "Re2+Wun51g1Rpr5EruwVO1EaU/2sLd7SnE1zIkW/KmC1scgQUnaLkqFubmsqGJUsaxewHoZs26G6WQ3HWJ2kjllwYo2mGJXKKiS2/F1XSqy9YnMXtFloqrNGm+ZN9lXnGsistJRPSagKNWQbDeyytllBrNJTmaSKO6XMctJSLcmohbVbSuxNFpPZpLSqelSL6YUyEXatzVRpa5o8lQTVHEibNHClJYazw00+ylFtaH81PsrYJWeaqU4qNN7TdcJGPS0Ysaqb7vRVelFcIJ/SMc3TvUY="
   }
  ],
  "short": [

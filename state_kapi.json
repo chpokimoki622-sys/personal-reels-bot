@@ -102,7 +102,8 @@
   "ig/krugooc/18347879704260550",
   "ig/wedmydblya/18096370451231196",
   "ig/smeshnyavki.01/18099932078156682",
-  "ig/reelvaultru/18134185429863031"
+  "ig/reelvaultru/18134185429863031",
+  "ig/tapoch_kaa/18425817175152614"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -207,7 +208,8 @@
   "98ac1c1e0b2bb4f0",
   "61e6b6b636366327",
   "f0f0cecdce968ee4",
-  "1f6666ab8b9c6233"
+  "1f6666ab8b9c6233",
+  "9f9f33b797961e7c"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -904,9 +906,15 @@
    "media_id": "18173455843471748",
    "link": "https://www.instagram.com/reel/DhD9OUUocg4/",
    "time": "2026-12-18 05:40"
+  },
+  {
+   "post": "ig/reelvaultru/18134185429863031",
+   "media_id": "18100288265695012",
+   "link": "https://www.instagram.com/reel/DhFB0XMzDKL/",
+   "time": "2026-12-18 06:41"
   }
  ],
- "runs": 98,
+ "runs": 99,
  "token_checked": "2026-12-18",
  "frames": [
   {
@@ -5481,13 +5489,48 @@
     "1c3e73b5b585c98d"
    ],
    "a": "wbQ8Slglp5LV/ep1ahO99VIr5caWuaOeFnJLIbjTlchZN2qMFCuuR24Q0dri7T1mmku99tU1Yd06bJ0DaqJ1UuLQFQnCLnhmaZtWtb2fanydwTUHThSZsNSuYsXL40vNGS+2tFhnSdO/hPVxzqFw3MImqlEVJ7GQIDUqzVQmpZtKdFJLd5GthpJ1d/vsmEkiqhlVx9TYKGamU7LuUcmno2ljlsntIMkwVoo83600mk9GscOwclbMqjGtaU7WAURUqimrWmjtkqZGeWntli4pPh2C6hgVpTVDk8lOuOUcJbFaxrXvWhBKQ3W6"
+  },
+  {
+   "post": "ig/tapoch_kaa/18425817175152614",
+   "h": [
+    "e6f66e2a662e6c78",
+    "2575757537270b2e",
+    "2775757537370b2f",
+    "273571753737032f",
+    "350d612d95674b1b",
+    "361332644373bbe7",
+    "82931a141b191f1f",
+    "3f3b6a6a6d2d971f",
+    "0d3b6a696d2d9f1f",
+    "1b3b7e79690d1f1f",
+    "19313f55531b1f1f",
+    "91311d15391d9f9f",
+    "831135351b199f9f",
+    "03153d35373b1b1f",
+    "01071d37371f1f1e",
+    "18392a292d8f9f9f",
+    "181f4f1a0d8d8f9f",
+    "7c71335c551b1b5c",
+    "cec6e6e6de76d6cc",
+    "f9b1f59db5dbdb3c",
+    "66f3e3cb93dbda7e",
+    "e6f2e79bae9edcbc",
+    "66f3a3cbab9ed2fe",
+    "2673fbf3cdd7dbda",
+    "fc30739e95b39bd8",
+    "f9ebef396b6634f1",
+    "fdb1579eb7b79ab9",
+    "74f35696b7939ab9",
+    "31771696b39bda3d"
+   ],
+   "a": "q/XUw65KGbWT1o52Vimr7i1XqpzVMFKkkl9UT6kgqcVpYtW1JhoqS1vro3xUR6+w20ipjwll1FS2iWpSo7VVql5GpJEZK2vYhSbqYRU60PIV2UQlddiSJ136q+OaXHSyi0wUb22MKvN1wasv1dZ2lLOUXDWMG7cqMDUj18ih21zMS6tWc82lPFqbLS+hJUrYpPa2s1NFO9VFupVZ2hWxYnac1RplXFrYviPLDDWDLVUkKVdDrPcqI/Ok0hwkYjRSys2sbEmDpHK3eFLHrQ/pOI4h0duxTZTazsYJtWxS0shKJywl"
   }
  ],
  "ready": {
-  "cid": "17957488752085116",
-  "post": "ig/reelvaultru/18134185429863031",
-  "caption": "Когда цель миллиард долларов",
-  "at": 1797572588.014486
+  "cid": "17957497179085116",
+  "post": "ig/tapoch_kaa/18425817175152614",
+  "caption": "POV: готовишься к выходу на улицу",
+  "at": 1797576171.8800838
  },
  "short": [
   "ig/lampkrug/18179101348457238",

@@ -216,7 +216,8 @@
   "ig/funasta02/18114115748242138",
   "ig/lampkrug/17984730618153590",
   "ig/lampkrug/18119931599624612",
-  "ig/tapoch_kaa/18154281688589324"
+  "ig/tapoch_kaa/18154281688589324",
+  "ig/wedmydblya/18084457055401346"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -435,7 +436,8 @@
   "e6b5b492909194e4",
   "f9f9b8b9999a9ee8",
   "79cad965e186c8e8",
-  "797c6b63c3c3f078"
+  "797c6b63c3c3f078",
+  "4d3cb73773e3691f"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -617,7 +619,10 @@
   "ig/gus_krug/17970872118252875",
   "ig/lampkrug/18179101348457238",
   "ig/wedmydblya/18129469555915249",
-  "ig/smeshnyavki.01/17950978164366482"
+  "ig/smeshnyavki.01/17950978164366482",
+  "ig/wedmydblya/18125914382000038",
+  "ig/wedmydblya/18115655183253563",
+  "ig/wedmydblya/18051534896828155"
  ],
  "posted": [
   {
@@ -1819,19 +1824,25 @@
    "media_id": "18096559574695350",
    "link": "https://www.instagram.com/reel/DhD9gGcIoB5/",
    "time": "2026-12-18 05:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18154281688589324",
+   "media_id": "18144915490620707",
+   "link": "https://www.instagram.com/reel/DhFCF8Ep_MS/",
+   "time": "2026-12-18 06:41"
   }
  ],
- "runs": 207,
+ "runs": 208,
  "token_checked": "2026-12-18",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118462570946617",
-  "post": "ig/tapoch_kaa/18154281688589324",
-  "caption": "POV: решил доебаться до взрослого",
-  "at": 1797572727.8838274
+  "cid": "18118471633946617",
+  "post": "ig/wedmydblya/18084457055401346",
+  "caption": "POV: исторический мем",
+  "at": 1797576554.9770854
  },
  "frames": [
   {
@@ -9227,6 +9238,41 @@
     "18b0f19ddddb6fb5"
    ],
    "a": "Vomtqsx5MsZJ6bIUqqbUEUtJqaLClWv7HCwUD2tkllJFiaaU0ZYqaksxtZVwQ5u6VM3VfStDKzpw1kuptmaanWVSta4brS118g5J2jaXm6BJD7RQVGuizCa+VZXt4oIdctKt7Vtqy45t1bYqM8Sa1fWZSzSWymzJkbalPF6rfmWtuPqRTS/WdC2rWV+mnlNjHCjENWrelSrWywlUjM3yuil9hSJHE7Vt0lYt01qxuW5qoFdJ5RR6qo9GUSWe2udqiV1Yq6ZW3PRTTMWpcs+UlK3iW1tqdlqbrWyxEJrLRCKx2VhAtz0jsdwOaxWV/DZq"
+  },
+  {
+   "post": "ig/wedmydblya/18084457055401346",
+   "h": [
+    "5849383254e4c183",
+    "3e3b73f3e3f1c1d9",
+    "3e39f97972f0e0ec",
+    "3f1efe5e303cf873",
+    "00020265256b6f63",
+    "2030323336333363",
+    "050505047e20c180",
+    "30e964624e1e3c98",
+    "fc1e59d888574f87",
+    "ae1a9990ccdbc703",
+    "b0c8c5813656ce85",
+    "602410c6f438180c",
+    "8a5441f0961e0e06",
+    "c85071f8765e0e26",
+    "4c5114b6f4f3f06a",
+    "40280970c5e3f190",
+    "0c4841c1b0010008",
+    "9d8f4bf49ff1b0eb",
+    "f1bdd2c7438e2e0e",
+    "f6474b07171d1d1d",
+    "e6469b0b2b273f1d",
+    "e6879b9b13276d2d",
+    "23725a7832312187",
+    "67e3033336783832",
+    "63e3232326787830",
+    "faf3f3c39d89c927",
+    "7e3e3dbc90422439",
+    "8c830f1f61779898",
+    "8797031393c36929"
+   ],
+   "a": "3bomibBSZafOKrFVTpqpdWbtm7ZUGtixkSZuVVnppHbSkm7l01pJHVbILLPSLC1HtthLOabQuxdMztOkxVs5T3pAjObXmoe1Y2s+lc1qY72ctmsrZU2pibSqTtFMarIinGpmqjFVtVqYLm+VWKon5bcEmdrc2iM3YZGxRdj0V9OzqSlVZ1VDpbkKjhpGddoKHfypgVR2a5natLQVxUtrwr0gpIdTLlObqdVltaraNEutvFu5NtNbZCqTxQ6ihSnP1CCqHk3TM5vGdCYpWaLXWCwFc4uE9DMMQpItJZCsSN0="
   }
  ],
  "short": [

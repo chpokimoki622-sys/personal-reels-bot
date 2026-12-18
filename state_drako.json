@@ -158,7 +158,8 @@
   "ig/lampkrug/17882207871566737",
   "ig/lampkrug/17974402484965376",
   "ig/krugooc/18149412118590264",
-  "ig/tapoch_kaa/17915713455303786"
+  "ig/tapoch_kaa/17915713455303786",
+  "ig/krugooc/18129583052297467"
  ],
  "hashes": [
   "181c181818183c30",
@@ -319,7 +320,8 @@
   "eca6a63693b7bc3c",
   "dc9e5e3e3e8eaef0",
   "f89cbe76e7c6c6c4",
-  "3b716875352f3579"
+  "3b716875352f3579",
+  "c68c2c3c3982c4e0"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -486,7 +488,11 @@
   "ig/cool_kryg/17924430288464387",
   "ig/lampkrug/18367300261219745",
   "ig/tapoch_kaa/17920007082657909",
-  "ig/krugooc/17885123490547143"
+  "ig/krugooc/17885123490547143",
+  "ig/funasta02/17894978253653110",
+  "ig/smeshnyavki.01/18397897210229445",
+  "ig/wedmydblya/18125955707071436",
+  "ig/wedmydblya/18144276841729475"
  ],
  "posted": [
   {
@@ -1382,15 +1388,21 @@
    "media_id": "18112464059346113",
    "link": "https://www.instagram.com/reel/DhD9nFPo7z9/",
    "time": "2026-12-18 05:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/17915713455303786",
+   "media_id": "18111031258986464",
+   "link": "https://www.instagram.com/reel/DhFCNGPJMes/",
+   "time": "2026-12-18 06:41"
   }
  ],
- "runs": 181,
+ "runs": 182,
  "token_checked": "2026-12-18",
  "ready": {
-  "cid": "18005787794840354",
-  "post": "ig/tapoch_kaa/17915713455303786",
-  "caption": "Когда сдать зачёт не получилось",
-  "at": 1797572790.9169168
+  "cid": "18005803550840354",
+  "post": "ig/krugooc/18129583052297467",
+  "caption": "POV: впервые на сноуборде",
+  "at": 1797576739.041934
  },
  "frames": [
   {
@@ -7566,6 +7578,46 @@
     "cb6cee3d3b662634"
    ],
    "a": "1CtavCRmpdNeMYrNoceeclGMtTlKufaRaUZb9lVLirWtR6TgUztK3SvJSyu3F0nFtGyzOkrJbDWmljVNUvHphqZgUfU1DM1YvDJT0VLeLa2W1lsRLCTVqq2Zmg1j2kxVba4xnZVUki4zS9UkZHWti0ZAqcxCG6wa/OoxNc2261LBahQtPVQasbRRySZOMqKqx6692kalOU2WuDhlNeraeaGWUc0jRU8qkpNlhEqy5enSjQ1lTpyxR1ByLq20XBNyWp3Mo2lbVok9Lyq1pVSSjykeefxKI9HaZkuWtK2IZ26aJLDTraNaSEFsmtZV40qSNqs+bYo2oVAtyhYtTq7M/LIod1MqpRVvpYBKXBXTjSlcYGtP6LHH1nIITktitpbMw9dkapzrkxQt7EmbldJmG61MtWZK3aS5WE+ptBecYU12DXQIXdPaUDqbyhNy5rZpzFZp2ZauqSQ3vSXd1TKrYillVpaRrdyS62vOUW9VNa2QWkhFE82sYrYu8eXD2VlqKsqMNA=="
+  },
+  {
+   "post": "ig/krugooc/18129583052297467",
+   "h": [
+    "76fcf1723cb5654c",
+    "18181878e3122323",
+    "0327632f38629444",
+    "c080cd838f1c0409",
+    "c0c5ccc78f0c020a",
+    "c0c4ccc3870e11b1",
+    "c0c4cec387865f8f",
+    "6044e663c7260f00",
+    "68e2e66383070006",
+    "60606663c7870104",
+    "c0c5ccc5c7071104",
+    "8089998f0e0b2910",
+    "8089998f0e1b2109",
+    "808b988f1e180115",
+    "8103988f1e182515",
+    "8003988f0e180111",
+    "8103998f1e180515",
+    "819b998f1e180114",
+    "808b998f0e1c2105",
+    "064b673e784a0450",
+    "1138587862368262",
+    "10305838f2c65242",
+    "d6ce5cd71848a0a6",
+    "8caee5e646104c44",
+    "c4b41b9d4e851884",
+    "c7e1f878715a5c5d",
+    "c4ecf3b8ffc77078",
+    "0f0c000004941545",
+    "dae3ced6c2c9e189",
+    "240c58b870e19c18",
+    "8f978f9dbd73efe6",
+    "79f1627179998f8f",
+    "3f3ff3ece8686cf4",
+    "1215939fbccbf236"
+   ],
+   "a": "VKKpFakaLqdTyZVpspaKH2pMtfBdQUqaVWbT0qRNVJuUZSomixPlbOQZSOMaznUPmvqe8cvBFcrqNquyZVK6tUUaMw2KIqx4ccwq4y8ezSEmTpGzImlVnaoeZaWdR0peVbRp3rRBTa+pcZIyJY5K4bVimz10x6kdqory1FVeK2EcrsqW9XGwZxSc60Z63pehqawiW8WmRgu3VFMN3JpnhprxDU5nLcxZlW5qdJmNsmOdlmtpaLITL+U/OuTMQrCconVXOrSP21QsYzXx0lYp63Vm7qjU1Fm5jo49a7HS8h3MthFqupXqzhXJCDVLcrGOvkvjNFWLCzXO1pWadjWOQ2S0G171ACsN"
   }
  ],
  "short": [
