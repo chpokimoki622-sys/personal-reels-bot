@@ -104,7 +104,8 @@
   "ig/smeshnyavki.01/18099932078156682",
   "ig/reelvaultru/18134185429863031",
   "ig/tapoch_kaa/18425817175152614",
-  "ig/moatdipamir/18109517861643099"
+  "ig/moatdipamir/18109517861643099",
+  "ig/vikushii66/18424052056081089"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -211,7 +212,8 @@
   "f0f0cecdce968ee4",
   "1f6666ab8b9c6233",
   "9f9f33b797961e7c",
-  "a7870e382d317133"
+  "a7870e382d317133",
+  "d01c3c3031e1e46e"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -350,7 +352,11 @@
   "ig/cool_kryg/17916177192589094",
   "ig/reelvaultru/18117993509140460",
   "ig/kloperisos/18183826852446073",
-  "ig/cool_kryg/18149435362595181"
+  "ig/cool_kryg/18149435362595181",
+  "ig/lampkrug/18135394690699056",
+  "ig/lampkrug/17918431083283410",
+  "ig/lampkrug/18124696636960860",
+  "ig/lampkrug/18031981841703960"
  ],
  "posted": [
   {
@@ -922,9 +928,15 @@
    "media_id": "18110896205457729",
    "link": "https://www.instagram.com/reel/DhFIpnCqN87/",
    "time": "2026-12-18 07:40"
+  },
+  {
+   "post": "ig/moatdipamir/18109517861643099",
+   "media_id": "18113839157363165",
+   "link": "https://www.instagram.com/reel/DhFPpP-xur4/",
+   "time": "2026-12-18 08:40"
   }
  ],
- "runs": 100,
+ "runs": 101,
  "token_checked": "2026-12-18",
  "frames": [
   {
@@ -5569,13 +5581,67 @@
     "d171190383422004"
    ],
    "a": "d4QdU+gslbEdV182Rs2qMjXNFaJNKZWpqijJVqu9VuzS5JUiatGWp20NVc/MMhLbxSgtWKGz2lnCFDUmDG9miIlHdoqW0Ts8rdgzrk1Sk7Gygml9WOynR1yZt3FoLs/JsbLmUkqtasyZkr1l0tEqvSUzlUla0mmtRWuVYlWHMhacaletjnaqMkvVMcpkyeu5FVYqbVWzRU66R9s4raFSGytNXbjW0Lak2iZlUaqRJy3rW1W1jWyySmiVlaBecyon0dqUXO+rq45alVryswYty2VKVKTWcFqVxa7lXaIbmtteyyJlyyI="
+  },
+  {
+   "post": "ig/vikushii66/18424052056081089",
+   "h": [
+    "fa7a78f0e4f07166",
+    "347a71f1f1ec616b",
+    "3c3a7bf2f06d6868",
+    "3c327bf2f0e86c61",
+    "3c3a7bf2f2e46464",
+    "3c3a7bf1f16464e7",
+    "b436f4f4b0e8686b",
+    "1e3b3ab830642027",
+    "c6cfcb6e4e6d6c6d",
+    "4b6fef6f6c6c2cac",
+    "8e9e0e2c29596938",
+    "1d3d3d3872727251",
+    "f6f6f06149494e67",
+    "e8ece8c183828d8b",
+    "f3f2337373733331",
+    "072f1f56763656d6",
+    "495d39b8b0703333",
+    "6cece0c6939a9e9e",
+    "49c9c9c393a58c8a",
+    "d9d9c587b3a5bcba",
+    "d959c983a3819cae",
+    "d9d9d1d3b3939c9a",
+    "93d3d1c727272c3e",
+    "b3b383830747291c",
+    "b3b3a3a34b4a5954",
+    "26260e0ecfca5879",
+    "8ecced45ce9b2672",
+    "464cec372d9e2e66",
+    "0e9c989818393c3e",
+    "0c1939393339d5d1",
+    "981c7e2e3630684c",
+    "3061e36775e0d766",
+    "f0e8ede84225262c",
+    "3c34b6b661d8d9d3",
+    "3c34b2f034c9c8cb",
+    "9c9b5b58b0ec6949",
+    "9a9b7bf8f8646465",
+    "5a5b697abaa46465",
+    "5a5b6afaa4e46467",
+    "5d5d5d3936b4b4b4",
+    "2e4e5e9c9a9adada",
+    "e7c7e76746e6c4c4",
+    "23276767367634b4",
+    "171e2e3c1c1a5a1a",
+    "372d2d3d3d327632",
+    "4f4f7d6c7c3272d3",
+    "4a4a7a667e3979c9",
+    "232b6b723e3d7979"
+   ],
+   "a": "3Bq2FksbsqZtSK3GurGIl4rpQdUyryUUWVTqsjaJ8ArVTCdjMJZJbUstouKhVVgqrtdjPIinWJ3OamVSQ2mpWJHJpyRcnUqy/O7RJyTfWt22YqbcoyqcuF5Bp5lJJNbFbWI6SVmplJXIHqlgYuprETnZpaZOajlVsjncsqdiSmkNU3KJt1TWajtr1ZSDnSZqkaxYFaS7R9Za6XRVLiJbLTJL7XZci6M1E9GU5sjRaqub0kxt1ca33BspSGK2vWjWoadLLSTTk5QhS6Vq2tXEKUuSW3YlMyRN26k6dTXC1MQqO2UzlM6NMUppddaIOWvG1VZLGZqjqw50FiXpukqjufWUnRo1alOXTsjxMmMYbNVUqTgOCn2X2mwFsWsT1L7W6FUnqztQSov1RoV2OqEMFefKcFKkpFvtrDm2ylNqsZpeFaaJybRUVmOzZaV6SSplpZLSqDUZzbSpMsQ2Ms1pWrKqz0bV3hu1oulZfRvfzFYZsVWPpMpjRTqjlh5VImpJlJauNS1Ts3xMxWsz3CxlKyLklVRIt2Uru1rKfNRbpNabrVpjDKmlWPKGVS/MmLNRVImlKg3n0lhKteuMN3PkolArSmeVXnQFWzPVLK2YtGo4tWtK0WpnlQ=="
   }
  ],
  "ready": {
-  "cid": "17957507427085116",
-  "post": "ig/moatdipamir/18109517861643099",
-  "caption": "POV: решил починить телефон сам",
-  "at": 1797579836.575633
+  "cid": "17957519367085116",
+  "post": "ig/vikushii66/18424052056081089",
+  "caption": "Когда танцуешь лучше всех на тусе",
+  "at": 1797583371.4686947
  },
  "short": [
   "ig/lampkrug/18179101348457238",

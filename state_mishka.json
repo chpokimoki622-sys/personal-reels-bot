@@ -8,7 +8,8 @@
   "ig/reel_flux/18068435228703748",
   "ig/tapoch_kaa/17922285090515585",
   "ig/lampkrug/17984730618153590",
-  "ig/tapoch_kaa/18151815619584210"
+  "ig/tapoch_kaa/18151815619584210",
+  "ig/moatdipamir/18099898808167681"
  ],
  "hashes": [],
  "rejected": [],
@@ -84,7 +85,15 @@
    "from": "Момо",
    "time": "2026-12-18 06:52",
    "qday": "2026-12-17"
+  },
+  {
+   "post": "ig/moatdipamir/18099898808167681",
+   "media_id": "oocELLsuqRk",
+   "link": "https://youtube.com/shorts/oocELLsuqRk",
+   "from": "Дельфи",
+   "time": "2026-12-18 08:46",
+   "qday": "2026-12-18"
   }
  ],
- "runs": 9
+ "runs": 10
 }

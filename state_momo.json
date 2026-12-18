@@ -237,7 +237,8 @@
   "ig/krugooc/18066880325564750",
   "ig/tapoch_kaa/18198258385401315",
   "ig/tapoch_kaa/18151815619584210",
-  "ig/wedmydblya/17942381628126399"
+  "ig/wedmydblya/17942381628126399",
+  "ig/moatdipamir/17918579067564771"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -478,7 +479,8 @@
   "d88c9697972f4cb8",
   "9fce5e17c38646e0",
   "93a0c289879386d4",
-  "5b4b1b9e1e7b3b1f"
+  "5b4b1b9e1e7b3b1f",
+  "4b59d8603870c464"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -656,7 +658,10 @@
   "ig/cool_kryg/18295212046292498",
   "ig/tapoch_kaa/18244120879319499",
   "ig/tapoch_kaa/18154177492487841",
-  "ig/wedmydblya/17982117435161779"
+  "ig/wedmydblya/17982117435161779",
+  "ig/cool_kryg/17942802363408870",
+  "ig/menbomz67/18098235629187967",
+  "ig/playr.ok/18187218067437920"
  ],
  "posted": [
   {
@@ -1977,15 +1982,21 @@
    "media_id": "17919483864595340",
    "link": "https://www.instagram.com/reel/DhFI6kKKWUQ/",
    "time": "2026-12-18 07:41"
+  },
+  {
+   "post": "ig/wedmydblya/17942381628126399",
+   "media_id": "18445884076197958",
+   "link": "https://www.instagram.com/reel/DhFP2m0xtcf/",
+   "time": "2026-12-18 08:41"
   }
  ],
  "token_checked": "2026-12-18",
- "runs": 210,
+ "runs": 211,
  "ready": {
-  "cid": "17959304214055818",
-  "post": "ig/wedmydblya/17942381628126399",
-  "caption": "POV: Встретил друга после тяжёлой недели",
-  "at": 1797579954.3849607
+  "cid": "17959313550055818",
+  "post": "ig/moatdipamir/17918579067564771",
+  "caption": "POV: оставил кота на 5 минут",
+  "at": 1797583444.9620001
  },
  "frames": [
   {
@@ -9516,6 +9527,39 @@
     "1e1b9294b5b3b7b3"
    ],
    "a": "iipWr6RSrZylLFJRW+KrRa2YVkol1VPLUixlJZpYkqh0VumxSmVps1TISzYW6aRWVYrJZKILyyWVEKLqXNWwHZWxrlbAi64z0vJNB71NFTPkkpvE0gZSqpZZJZQpDdrjeNCmHSki1nmszFO9kWIp8ULvWB2kWMkm0lk7QqWkieY0i+dGyjAxpGGWnFpayackHNOjtIQJ8yaO21mJdq3FZZxRSyqxlTosbNcXFIpqlFFLrRPT6bg2RZSYJk1r1tpiOSnWlirqo2FhDJaSTOOhrsvJHN9vcOMiVNtW0YavqWBbZRVja94cmaWwVk5b2pQybi2dY1LeGM2tilMm21ZOraVYSNIyMamOVkFSarnXoCyZolzNJRnOYvMkMV5U68+cvXJMjMOXKbW1kNlKZmlPSjKlubpzhs57cI2bh4YySq+pXJv1rZJjqfJSR56YSmMljKVxundEDrXnyqwKlpkx2W+tWnTUmivV02rcpE4mG6shlbFZ1KqbVGylbm8KliXBlEqbNCEVzFRaqlyra5rWqmlHy52+yNCybm3W4geVLEaRbi1xOJVTbLRSSbVsaaqWE0vKtFkrtNRLKg=="
+  },
+  {
+   "post": "ig/moatdipamir/17918579067564771",
+   "h": [
+    "9c1f59405e7ce4c4",
+    "9e9a89c05c75e596",
+    "3a3a9bc2cdfdeda6",
+    "e8e424007afada4c",
+    "d1c1411174d5b40a",
+    "83931371e5b4251a",
+    "93931361c5b4289b",
+    "c9093872da924d58",
+    "20283b72cb894c5c",
+    "20283b72cb894c5c",
+    "090932e29a954d1c",
+    "d15351e5b4349a91",
+    "c1411174c5b41a9b",
+    "7414843aeaca2d0d",
+    "9dc5616e7a72d3c2",
+    "33198cac892e5e3b",
+    "c58595353165cd83",
+    "f13125654d8c3973",
+    "781c0c191133c784",
+    "9a1e0f0726840599",
+    "8d8f0f0783396202",
+    "8e8e8d270f013c39",
+    "0585878613070430",
+    "0404870332250306",
+    "1d1d0d060287c75f",
+    "391d4c26054587af",
+    "bd1c06060547871f"
+   ],
+   "a": "NrlZj5NZpqLsZVZJLJLBPlOZK6VVcsZaKMeotVGrk1paLaSeW9e9ctTgJUGyxm22SjuzSU4AOZ1Yy7aVszxJSaSWU0+rOE3AgWdmtbNWSbFWnlbbobCuDElrUn2z8EynPEpZsbaoo83UftU6GkXoSr4qSJ21VqSmVmHLUlNDJs3ZvFITrDG+SqlatbJJzV41NkY5qalylc2u1EmNbWKyQl6YpSWUuE6eIYncdiaE2YJJnawytthRELN91XRKo6ziEw2SblmfrsKkPgi1pix5Uw=="
   }
  ],
  "short": [

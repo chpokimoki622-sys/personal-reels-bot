@@ -219,7 +219,8 @@
   "ig/tapoch_kaa/18154281688589324",
   "ig/wedmydblya/18084457055401346",
   "ig/wedmydblya/18119776100182205",
-  "ig/yavkruge/17968948716249952"
+  "ig/yavkruge/17968948716249952",
+  "ig/moatdipamir/18099898808167681"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -441,7 +442,8 @@
   "797c6b63c3c3f078",
   "4d3cb73773e3691f",
   "9c8ecf87a6322d27",
-  "4c6c4cb5a3368df1"
+  "4c6c4cb5a3368df1",
+  "8ba3a1a31b9199d9"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -628,7 +630,8 @@
   "ig/wedmydblya/18115655183253563",
   "ig/wedmydblya/18051534896828155",
   "ig/wedmydblya/18119776100182205",
-  "ig/wedmydblya/17969201916236233"
+  "ig/wedmydblya/17969201916236233",
+  "ig/lampkrug/18109753856372711"
  ],
  "posted": [
   {
@@ -1842,19 +1845,25 @@
    "media_id": "18098614364323845",
    "link": "https://www.instagram.com/reel/DhFJXviqtNz/",
    "time": "2026-12-18 07:41"
+  },
+  {
+   "post": "ig/yavkruge/17968948716249952",
+   "media_id": "18107044751535123",
+   "link": "https://www.instagram.com/reel/DhFQXNlR2u2/",
+   "time": "2026-12-18 08:41"
   }
  ],
- "runs": 209,
+ "runs": 210,
  "token_checked": "2026-12-18",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118481509946617",
-  "post": "ig/yavkruge/17968948716249952",
-  "caption": "Когда записался на борьбу",
-  "at": 1797580217.1118348
+  "cid": "18118488436946617",
+  "post": "ig/moatdipamir/18099898808167681",
+  "caption": "Когда парень полностью погрузился в игру",
+  "at": 1797583499.784987
  },
  "frames": [
   {
@@ -9391,6 +9400,48 @@
     "4e8e60e6cc4e064f"
    ],
    "a": "odmWs7Vya4VSJCvNPAo1c9KELV3Wg6tJLblCJjjfjZXGmDHNqUxCtTVSqmklxlYqOpasUaO7itNkD1gnFRuK5VJGrZqnqVT1uSqrWEFmVNVrL7KsXhHS5m0flDaq6ceBIXNzZL3oV8QqPsKTdOwpZpo8VeEnX4yiUqyy8G/LSTWkkEVam6Mkr0NavuUWlbF6aiXkpD1bmxNA246No1TWqk5quJWV1KWZaXY3KbDWWEWl2lQ/lDZuSUs5ra5IY1Mdtpaxz7MkTtNP0k7yu64wOa2cNlKVJWnICjCWTq3ZFKcpdEaT15hSratSLXZSmGVVj+Kwva2OKRk2LFJEx/PO+jnFI0/UFuYgEt6kYYlsaVu2klR2rTni1VgpCoaqyLaWWSRIkiGtKSGzQlKcLaHWUrJ+7akpLVZS07Sty2ZdrYBawqS3W2avw5LxlJgWf6lqVNW1KkqrcjWkottVW0MUjqm1cqJVK5tesKs="
+  },
+  {
+   "post": "ig/moatdipamir/18099898808167681",
+   "h": [
+    "e665614a3bb4ace6",
+    "6220e1d35b081938",
+    "313460e92918199c",
+    "c9c4c1292db4d4ce",
+    "c9cc88ecfef6f6fe",
+    "a39040ccced6b6b6",
+    "e33464695c7efeee",
+    "71044c4d0cc64606",
+    "7106646d0cc70606",
+    "70e2666406c26206",
+    "b025252c6090c9c9",
+    "b0a36d80b088c8b0",
+    "62ca5904e19991b1",
+    "808ad950029c9667",
+    "828a5910858c8e47",
+    "828a4910048cce67",
+    "828a6918048cce47",
+    "808a6918008cce47",
+    "808ae9080286ce47",
+    "828be90c18829ec7",
+    "222a692c189c9d87",
+    "e2ea692c181c9d85",
+    "94236d2c189c8c85",
+    "91932d2c188cca87",
+    "8695a52c188ccac7",
+    "9595252c188ccac7",
+    "9235750c81c14da9",
+    "f3669c96e6cc0c24",
+    "e3622a12c69e1e36",
+    "37f67212c6612484",
+    "9cc5cfcac2e63683",
+    "9cc5cfcac2e63683",
+    "98ba34348c9c1c1c",
+    "9cf9f89aca983636",
+    "a47c18cacaec3a3e",
+    "e3e2f0a1c9e9188c"
+   ],
+   "a": "tWxKsSqjkVaWljZp8pblrBdbq7KYTaVSlWhLVDypW1KNqRNWZC2vldVqaq2qqnI3WFqqqZGqpbFOTSpV1TnVJXJTYEzPSaul3VtFW0m2l7WzZiW0SUnUMktJMrbZdExJJ66FWVq1Emu0tGrJxNq3UlWVqyYqle3qWrIlZVqzsJxqbVKWtTaWOGarh0xNbZqqJUlKWtKUJWm7ti6l0kjFkmG3jdlbMzvPjaShWDZnbrax1HKuVmo7TfWyMyXuCMrMOtNVUirplRZtt5YSZe0qcrSsVShKpchJEXdqKAdR2aSmrdtbVVaqpJxbNbetsEol9tpeI2uUtlINZcGTpupydZjuZmpSNcxJWVulpNpaK+uXsmmZcmuQs56lUhWtyQ=="
   }
  ],
  "short": [
