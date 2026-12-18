@@ -166,7 +166,8 @@
   "ig/menbomz67/18123940256044717",
   "ig/bersokrug/18125794847598247",
   "ig/bersokrug/18158297806542338",
-  "ig/bersokrug/17925446466521715"
+  "ig/bersokrug/17925446466521715",
+  "ig/tapoch_kaa/18113773403263743"
  ],
  "hashes": [
   "181c181818183c30",
@@ -335,7 +336,8 @@
   "9261e0f2e2ea38bd",
   "f0948c0c0409c1e0",
   "e09c6236726682e8",
-  "f0c4981936b6a4e0"
+  "f0c4981936b6a4e0",
+  "5b7fececec6b6161"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -511,7 +513,10 @@
   "ig/moatdipamir/17970840824979564",
   "ig/menbomz67/18119662478621933",
   "ig/tapoch_kaa/18139191739671135",
-  "ig/bersokrug/18101526065654421"
+  "ig/bersokrug/18101526065654421",
+  "ig/moatdipamir/18477514438188702",
+  "ig/moatdipamir/18087809060708649",
+  "ig/tapoch_kaa/17963911362279812"
  ],
  "posted": [
   {
@@ -1455,15 +1460,21 @@
    "media_id": "18109845314528432",
    "link": "https://www.instagram.com/reel/DhFyM6wB2xP/",
    "time": "2026-12-18 13:41"
+  },
+  {
+   "post": "ig/bersokrug/17925446466521715",
+   "media_id": "18032639639871156",
+   "link": "https://www.instagram.com/reel/DhF5LlvoaUw/",
+   "time": "2026-12-18 14:41"
   }
  ],
- "runs": 189,
+ "runs": 190,
  "token_checked": "2026-12-18",
  "ready": {
-  "cid": "18005902898840354",
-  "post": "ig/bersokrug/17925446466521715",
-  "caption": "POV: едешь отдыхать на Алтай в 2026",
-  "at": 1797601616.6166863
+  "cid": "18005930615840354",
+  "post": "ig/tapoch_kaa/18113773403263743",
+  "caption": "POV: занимаешься йогой в поезде",
+  "at": 1797605356.264638
  },
  "frames": [
   {
@@ -7979,6 +7990,45 @@
     "041616555c6c165e"
    ],
    "a": "3cyVLWs4qlfVKGvRUketHgypYaWVMav4ScNq1rTFlTjKoVFepQ3ivM3RqttTvZVmKl3qsFU6mk2lOxKrap5llK14ZktTJ15Dmk2TvC2Z68SWGq10lDRq6+a0k1vBJi3TYq6Kw5V8Upk9Y4LUxUtrJdraep212bUMXneqalaprHYzc+WweccT3aauTRK1xdY5Kc6UL/v4LkaKvfW4JVHKY1fLqpD1ATVOqGlMilU+jaSlYO5GSbHWeiwrKQ2aRU271t4ZsSxFUKyKVnUDSeyV1iwDmsxCV7UpqQtYnBJmpTGrWr4pSPXVXC6z3qJ5jF1dgiN63OszVSe1VSxRs8o="
+  },
+  {
+   "post": "ig/tapoch_kaa/18113773403263743",
+   "h": [
+    "cbcfcecfcf69c1d0",
+    "ebcfcedecfd9d1d0",
+    "fcfcfedecefd74f2",
+    "e6c7c6cbcbfd6c78",
+    "d8d1c7c6cef975ec",
+    "d8d8d6c7c6f970ee",
+    "d8dcd4d7c6f273ff",
+    "d8dcd6d3c7f67beb",
+    "dcdcd8dbd3f27beb",
+    "dcdcd8dbd2f26be3",
+    "dcdcd0d3d3f673f3",
+    "dcdcd2dbc7f673f3",
+    "d8dadbcfcbf273f1",
+    "d8dadbddc3f27bf3",
+    "d8dadbdfc3f276f6",
+    "d8dacad3d3fd7cf4",
+    "d8cececfcffc78f8",
+    "ccd9d99bfbfe7eec",
+    "f8d999bbbbfe7efc",
+    "f8999939ebec76fc",
+    "f89a9b39abec7efc",
+    "f89a9bbbabfc7efc",
+    "f8da9bbbabfc7efc",
+    "fad39bbbbbec7efc",
+    "f9db9bbbabfc7efc",
+    "fcd898b9acec7ffc",
+    "fcd898b8bcec7ffc",
+    "dcd898b8bcec7ffc",
+    "dcd898b8bcec7ffc",
+    "fcd898b8bcec7fec",
+    "dcd898b8bcec7ffc",
+    "f9d999b9bdee7bec",
+    "fc9c9cb5acfc7dfc"
+   ],
+   "a": "kgu0jnJJZDbZmHYrDmtrNvWtOt916coStRYpza2yck1VsptJ4UsaHRaz3cxxOHWqJgXZdgrvfQjqUIMCRahLVmW5xmCxVo6sy1Imt2Gt3lOay1qdrTa2yMtClKMlQmKdnWnaHETtpnZ+iZ1mU7hSSmlb1LWGOjvU1T65U0qmpAkdQkvMcJO1yccqMBEMqY1U5pRz4s5xYls6z0hIl6UtpjWVyknM7DUXpqzTUoybVuVdeIoqUzXqijJbVQ1sYpOU+lvp1kZ6ksppNbWVvQZIq8kWtDZKQ7K5k05tOWt1LXXQiiM11uJOadycbmMp9dEaIqoPVZ1qtqe1mktFLOKTBg=="
   }
  ],
  "short": [

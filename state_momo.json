@@ -245,7 +245,8 @@
   "ig/moatdipamir/18140770972669977",
   "ig/menbomz67/18145901740622052",
   "ig/bersokrug/18010093038033777",
-  "ig/bersokrug/17874607809658946"
+  "ig/bersokrug/17874607809658946",
+  "ig/bersokrug/18081555851735058"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -494,7 +495,8 @@
   "585a7adc998b8d17",
   "c2d393c9dc9a9cf1",
   "dcbaaa365d91b6e0",
-  "f88e2749e68f8ce0"
+  "f88e2749e68f8ce0",
+  "f8bc9e9f1c9ca434"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -693,7 +695,8 @@
   "ig/moatdipamir/18351178864287442",
   "ig/moatdipamir/17966604899998162",
   "ig/menbomz67/18100383641138739",
-  "ig/menbomz67/18038511491886865"
+  "ig/menbomz67/18038511491886865",
+  "ig/bersokrug/18011281121991172"
  ],
  "posted": [
   {
@@ -2050,15 +2053,21 @@
    "media_id": "18000032202064339",
    "link": "https://www.instagram.com/reel/DhFyAHXhOF9/",
    "time": "2026-12-18 13:41"
+  },
+  {
+   "post": "ig/bersokrug/17874607809658946",
+   "media_id": "18175213276483827",
+   "link": "https://www.instagram.com/reel/DhF4-sHIs6K/",
+   "time": "2026-12-18 14:41"
   }
  ],
  "token_checked": "2026-12-18",
- "runs": 216,
+ "runs": 217,
  "ready": {
-  "cid": "17959385454055818",
-  "post": "ig/bersokrug/17874607809658946",
-  "caption": "POV: ты послушал бачок унитаза",
-  "at": 1797601509.0821164
+  "cid": "17959402638055818",
+  "post": "ig/bersokrug/18081555851735058",
+  "caption": "Когда читаешь новый трудовой договор",
+  "at": 1797605229.4384983
  },
  "frames": [
   {
@@ -9949,6 +9958,38 @@
     "edf1fd5f1fcf6331"
    ],
    "a": "Yal5a1Kr9tZVFqWpSXXK6ZxKnLUlhdWSZG5t2qlMUqU1m8ZZCuMtDZSW0hhXpWjD266pUeVyOlehjKxrUpaVKjIVtOqLlXU6qobVuSJvrMxRUzaK7DmThjI1JSpTaooXVb1rxLwtS9I0beubVjYtbZFVY6osSVbWq1nZxVKYvS5T0WkWq2TGcpZJVpVKxtYyVKElVU7KolaNaGqUrHpIWXyzS1/Z7iqV1TL2oq6xUU7mXbeaSas1duIhXVuWbEoToKRVS4GoaiO12lp0qKmk0qvsSVmil1F56qwlVbtq"
+  },
+  {
+   "post": "ig/bersokrug/18081555851735058",
+   "h": [
+    "f737373737373743",
+    "fe7f3f1f3f3f6e4a",
+    "7f7f3f1f1f3e2e6a",
+    "3f3f3f9f1e1cac66",
+    "3e3f3e9f9e1c2c75",
+    "989e9e1fde99b935",
+    "9c9e9e1f5e99b937",
+    "9c9e9e1fde99b935",
+    "9c9e9e1e5e99b935",
+    "9c9e9e1e5e99b935",
+    "9c9e9e1e5f99b935",
+    "9c9e9e1e5e99b935",
+    "9c9e9e1e5e99b935",
+    "9c9e9e1e5e99b935",
+    "989e9e1e5e99b935",
+    "989e9e1e5e99a937",
+    "989e9e1e5e99a937",
+    "989e9e1ede99a9b6",
+    "9c9e9e1ede99a9b6",
+    "9c9e9e1ede99a9b6",
+    "9c9e9e9e9e396db7",
+    "9c9e9e9e9e3969b7",
+    "9c9e9e9e9e3969b7",
+    "828c8ca1c819092a",
+    "c3cccc61c8190928",
+    "c3cccc61e8190928"
+   ],
+   "a": "rnMyi9mwJebBPB1HLsCVuKrRS0eivOM5tcappYq89WAUntCdPnGtw8fNJKMJ0P6OFTfJuOpQFWapRRYnLTFSPqxObckttAJu2p6kts5BykuljFoykjllk14j100ttMHe8p5d8VpNbLC1Sii9F0dqIeheQn3JUjzTJKqac/yVtQxrTjUh2vRlaaqYKt9NcbZWTe2aIRqP5ZxVYyktVvylshqdxct8KJqmktHpuC3FUlNp0DZhUrp2DKdnTPOZrK1aWv2lkqVUGy1PQw=="
   }
  ],
  "short": [

@@ -225,7 +225,8 @@
   "ig/moatdipamir/18104413418393133",
   "ig/bersokrug/18349114441252230",
   "ig/bersokrug/17897101383444475",
-  "ig/bersokrug/18153242023610886"
+  "ig/bersokrug/18153242023610886",
+  "ig/bersokrug/18134556235890944"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -453,7 +454,8 @@
   "87e7c39303b69263",
   "f8fc16948a87c3c8",
   "c8ced5e07bbabce0",
-  "e490e525cd8d8c64"
+  "e490e525cd8d8c64",
+  "c4ce9e1f4f9edcf8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1896,19 +1898,25 @@
    "media_id": "18112295231197780",
    "link": "https://www.instagram.com/reel/DhFyGNphsQy/",
    "time": "2026-12-18 13:41"
+  },
+  {
+   "post": "ig/bersokrug/18153242023610886",
+   "media_id": "18176181439479770",
+   "link": "https://www.instagram.com/reel/DhF5FBYo7Rs/",
+   "time": "2026-12-18 14:41"
   }
  ],
- "runs": 215,
+ "runs": 216,
  "token_checked": "2026-12-18",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118553275946617",
-  "post": "ig/bersokrug/18153242023610886",
-  "caption": "POV: сессия всё ближе",
-  "at": 1797601565.966771
+  "cid": "18118569496946617",
+  "post": "ig/bersokrug/18134556235890944",
+  "caption": "Не сдавайся, братуха",
+  "at": 1797605275.8205779
  },
  "frames": [
   {
@@ -9685,6 +9693,43 @@
     "af0218af38aea3e9"
    ],
    "a": "Ni8uhUpbVZWi7FmtLVFJqdbWKzJVLLSaciqTWEvntGRnld5iI9mZJiTZWSHqEJXiJbMOXdKqk2ZtKVGSLM+SUkqutQ5Lcd3kaR0qxazUFQvzHhszrahWZ8uVpml1NVcqMrqVRkn6phbWaTq1Vc21de+iFjmqktJO1fKqjskZZfOQ6dZlb6VMFptocdratqZYSSuMVWnFl9qJukblNWWZO+TEC5PUbFpatvrFNnXZq77aoCU1TlrUEmXtqjPzzkw5q9TUahq3ayWU1yXG+0nmMhWt0pQkKcoGV5tqzWtVt9RJaWLspJUx82tt2q61amqTlnoYW5Ss1SIq29VgqtbJrZbKuXFNr3R+0lwthNM5tNI="
+  },
+  {
+   "post": "ig/bersokrug/18134556235890944",
+   "h": [
+    "73333332332733d3",
+    "3f3f3f1f87473f3f",
+    "0f1f3f1f8f0f3f3f",
+    "073f3f1f8f0f3f3f",
+    "1f0e1616a4e747c4",
+    "070f070b0b232323",
+    "0d191b0b47472723",
+    "133333970f0f4fc6",
+    "b3376373271f1f9f",
+    "bb31656363271f1f",
+    "8c83030767c3d145",
+    "9111202011060607",
+    "092303130d190949",
+    "238313651d090989",
+    "230b5367cdcbc949",
+    "238b1347cdc9c949",
+    "17070e8e8e0d1d9d",
+    "1989870747c7460e",
+    "362d8c1f1f9b1b3f",
+    "1d1b3d3f3736be1d",
+    "0e8eccce2733382e",
+    "9c994e26b89e8fa7",
+    "11b40938988ec7c1",
+    "80e8d7ff08c9e369",
+    "0a0fc0fef57f5993",
+    "0fa0f8f67f59d3eb",
+    "70feff2c29713531",
+    "fd2d696135398bc7",
+    "ff3b636b32c6c364",
+    "f636cfdee4cfccc9",
+    "f337afd7cc491fc1"
+   ],
+   "a": "pFVbaVufhKihZFozkLprjaduhZHYtkwVJ0u3pVixyp6xu2ZGSXaGt71EtoRra5DSuYpOZW3dTN+zMKQIU+WMooVNLExSdFuy2Vi1Jy1JzNh42z1bslYYqa0ty9Y1uc7Gp6wLU8QpmKz0NT1lx5pXVZtCsbRuG0gaprRTZSWMzlVZQ9CiJb1CxtpavSWwylgttmpOl7Vls4hZlya9W8itR5Qq7ExVlqoaLvVVpsvdLqGkU1OsZJOR6ienkkZtuWq92AJuvadNZM6WWEtmTQGs77a2m3ksiUaSK7W8ZpxQOalG8iidV2KsVUcqns4hNyHN6Ko8VA=="
   }
  ],
  "short": [
