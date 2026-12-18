@@ -226,7 +226,8 @@
   "ig/bersokrug/18349114441252230",
   "ig/bersokrug/17897101383444475",
   "ig/bersokrug/18153242023610886",
-  "ig/bersokrug/18134556235890944"
+  "ig/bersokrug/18134556235890944",
+  "ig/moatdipamir/17980443878939200"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -455,7 +456,8 @@
   "f8fc16948a87c3c8",
   "c8ced5e07bbabce0",
   "e490e525cd8d8c64",
-  "c4ce9e1f4f9edcf8"
+  "c4ce9e1f4f9edcf8",
+  "4369e1664c85c763"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -648,7 +650,12 @@
   "ig/moatdipamir/17997225270096810",
   "ig/bersokrug/17923598691526761",
   "ig/bersokrug/17908856634655864",
-  "ig/bersokrug/17982410541176928"
+  "ig/bersokrug/17982410541176928",
+  "ig/moatdipamir/17909116023604008",
+  "ig/krugooc/18124430923979827",
+  "ig/krugooc/18206224435389305",
+  "ig/bersokrug/17978652722947665",
+  "ig/moatdipamir/18122025253796455"
  ],
  "posted": [
   {
@@ -1904,19 +1911,25 @@
    "media_id": "18176181439479770",
    "link": "https://www.instagram.com/reel/DhF5FBYo7Rs/",
    "time": "2026-12-18 14:41"
+  },
+  {
+   "post": "ig/bersokrug/18134556235890944",
+   "media_id": "18026145212945015",
+   "link": "https://www.instagram.com/reel/DhGAKfEJfxR/",
+   "time": "2026-12-18 15:41"
   }
  ],
- "runs": 216,
+ "runs": 217,
  "token_checked": "2026-12-18",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118569496946617",
-  "post": "ig/bersokrug/18134556235890944",
-  "caption": "Не сдавайся, братуха",
-  "at": 1797605275.8205779
+  "cid": "18118583488946617",
+  "post": "ig/moatdipamir/17980443878939200",
+  "caption": "Когда поцеловал не ту девушку",
+  "at": 1797609056.1563282
  },
  "frames": [
   {
@@ -9730,6 +9743,41 @@
     "f337afd7cc491fc1"
    ],
    "a": "pFVbaVufhKihZFozkLprjaduhZHYtkwVJ0u3pVixyp6xu2ZGSXaGt71EtoRra5DSuYpOZW3dTN+zMKQIU+WMooVNLExSdFuy2Vi1Jy1JzNh42z1bslYYqa0ty9Y1uc7Gp6wLU8QpmKz0NT1lx5pXVZtCsbRuG0gaprRTZSWMzlVZQ9CiJb1CxtpavSWwylgttmpOl7Vls4hZlya9W8itR5Qq7ExVlqoaLvVVpsvdLqGkU1OsZJOR6ienkkZtuWq92AJuvadNZM6WWEtmTQGs77a2m3ksiUaSK7W8ZpxQOalG8iidV2KsVUcqns4hNyHN6Ko8VA=="
+  },
+  {
+   "post": "ig/moatdipamir/17980443878939200",
+   "h": [
+    "f3fbd78f596b96ac",
+    "e9c9c3868cd56583",
+    "f6e3e4e1df974343",
+    "f9f4f0f1ccc7c360",
+    "e0e1b0b09b8f86c3",
+    "e1c193339b898686",
+    "f1e0b11b8f85c2c2",
+    "e2e1c38783c324ac",
+    "c5c4492a86499998",
+    "848919260f5b91a8",
+    "c2c8002286490d86",
+    "c2c3c60407834486",
+    "c2c3ce4c040a0544",
+    "8282ce0c04060909",
+    "868a8c28860a498c",
+    "828e8c0c060a4986",
+    "c3c606060a054483",
+    "8e8e0c16060d4486",
+    "868e24160645c383",
+    "87c646129e0d0c86",
+    "868c4c260e8f8582",
+    "10c931a60e470482",
+    "8e4d1c9e178d8c86",
+    "9353a5531c8d8d86",
+    "71e9f18d093b3771",
+    "156848c385991110",
+    "656c7eee4f4fc6c3",
+    "7f7f1f67f3e0f9c8",
+    "3f1f9f9f43c8d89a"
+   ],
+   "a": "HVXe6mOHq7mVCD6sWcEvTpvTnC3ivOXS0iGlPFatizZuyc0cskKE9VHqqqdUVCKu3aleVjSYM2bOceHWFK8qjU3Z0lRuKzEj8vCFaxCvWtm4T1e4RjaFS6pM2bR2Doa2Z12WfOmAlts5RV6qoe032FJHTyMrkNJsvUqNqXLXWaqeEejuBaqWVq6BYWdqYZVaHT0qJsLORTfIMW7nGo4crWY5wWI8lvFoTDMjz1w23KEOXJabIW9M/Okjt6KjW5iWbkmZc8zEOYLCpQwrnVp42Md0MKfLkm53zipx1CqzZWw5U5bSyLk="
   }
  ],
  "short": [

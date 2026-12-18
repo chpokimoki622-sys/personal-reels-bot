@@ -112,7 +112,8 @@
   "ig/bersokrug/18031224623936966",
   "ig/bersokrug/18141276049647857",
   "ig/moatdipamir/18351663919255931",
-  "ig/bersokrug/17870374074680037"
+  "ig/bersokrug/17870374074680037",
+  "ig/moatdipamir/18142156921657439"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -227,7 +228,8 @@
   "e0e6e2e3e2cedc78",
   "ccb434ae0101b430",
   "9e9bef3474687872",
-  "e4c28631631bd2c0"
+  "e4c28631631bd2c0",
+  "630b0179e2214317"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -375,7 +377,10 @@
   "ig/tein.444k/18119113979125612",
   "ig/moatdipamir/17896074888458673",
   "ig/moatdipamir/18351663919255931",
-  "ig/bersokrug/17896268490653313"
+  "ig/bersokrug/17896268490653313",
+  "ig/tein.444k/18147636985611306",
+  "ig/cool_kryg/17981178281935136",
+  "ig/moatdipamir/17976283428172002"
  ],
  "posted": [
   {
@@ -989,9 +994,15 @@
    "media_id": "18133385458876464",
    "link": "https://www.instagram.com/reel/DhF4uluoDno/",
    "time": "2026-12-18 14:40"
+  },
+  {
+   "post": "ig/bersokrug/17870374074680037",
+   "media_id": "18045418892847131",
+   "link": "https://www.instagram.com/reel/DhF__fyJ-sF/",
+   "time": "2026-12-18 15:41"
   }
  ],
- "runs": 107,
+ "runs": 108,
  "token_checked": "2026-12-18",
  "frames": [
   {
@@ -5972,13 +5983,67 @@
     "63105a888cc45042"
    ],
    "a": "SJW3IrLth00rHpXQIiuRssglbM1s3rZp0nSVshpVauVMDEpNraI483Yj09xtqbZ207AtTDiylafiU6+0UagIj2J1nHjLwwvGtIxNWVE5tkQri9YmOCbLGnDF7+qcKeNEk5o8tUdrDs+JK8IcYdpwZp6n5qYl3chIlzWNk2FvEtN3bqVqK6Xcsq1VmC5ms6oswTmOktFJDLelaB5sa+4uM53KqUmUts6qa+3mlKUUSau3ZNYu1ZXCyBls7DmxpuIZOqVcW5spd9WMElJqa5o="
+  },
+  {
+   "post": "ig/moatdipamir/18142156921657439",
+   "h": [
+    "fcf63e73495cb2ac",
+    "000016704048e040",
+    "84260644c649910b",
+    "046577336773899d",
+    "119119999924262f",
+    "5b191d918826260d",
+    "539919919926260f",
+    "db191dd99822260f",
+    "129999911924060d",
+    "424a19991825440e",
+    "08cb09d89824260e",
+    "898949c89422060e",
+    "da1b999924660f0d",
+    "4909988cb226060e",
+    "d919989822260f0d",
+    "0c888c32270e0c1c",
+    "3723235189d99932",
+    "373333314dcd5e5a",
+    "2133233351cd5d1a",
+    "353323314d8d1d1a",
+    "636361dd8d1d3c32",
+    "67676361991b3d36",
+    "652763215d8d1b3a",
+    "22333131304c0f1c",
+    "b91991102a460d0d",
+    "b3313130444e1c19",
+    "1131310a460e1c1b",
+    "c6c7639b1b377464",
+    "21252763354dcd1e",
+    "d020333321504d1d",
+    "c01419999826260e",
+    "884909d89822260e",
+    "2686e4cc48110307",
+    "49d99822660e0d19",
+    "939331548d1d1a32",
+    "b33333548d9d1832",
+    "13e6b69ec7073f73",
+    "73593b538f1d3a32",
+    "0e0f21730e0d1d38",
+    "a18988810383860c",
+    "9b87cf1c3a3377e2",
+    "2ddfff3d7464cccc",
+    "381d33576e6c3c5a",
+    "8c9b3fbf77f8c9ba",
+    "6ce63950c01031c1",
+    "71c29832e4c08080",
+    "e0d8902008020123",
+    "00000983075f3d72"
+   ],
+   "a": "JFvboij1FptZxLQka1qJ5Va3x7KJTR5lxLYplTZKWwpxid76J9VpNZAcJGncwrmOKxqmmkllt2qLmHVFUodtdLdJaqWWOulSLcbIcx5tcYhnJtWYqm1c422XYxHcqi910IvyKpetTO5/1BOLcRgqFdTaTr6hbZqTNad8zMNhcHt7yeLkENiMGJ60YSukZ05M89KkuQm1VUsjtcxG2oqKSySu01BcxfI6uEKtskOFrU2WGgQ/yVZ3yFswOeZYXaGEkjolI0Ib5GWOzRiq4RTe+zxF16YhvVtsTpsZYYyW90axa3mZaluEK9mGP1Gu7ddELC54m8NMh/B9sq50MSs+yVFRqq5ou5LRtM7BFlaRq2w8tt9LsdNdk7Jt5qRJ7zzRQxu94WzolhRxi2qL1mq5ns418YpK6ZFWJG/PmaMEGlinMketiGo31UKaaDSpZVayMUuMdTOCuHY+zEep2VaDA/2xquZRFUbOmOWsmrLkTkmbkhmnJmft3vG5GmkGWJSWkeVoCSqdlpRG2oV1+aozrkZuKdXbhoXzcyqs8jVRGuZKao3zcCmMtA2E1lplKQ=="
   }
  ],
  "ready": {
-  "cid": "17957597664085116",
-  "post": "ig/bersokrug/17870374074680037",
-  "caption": "Когда завёл машину в мороз",
-  "at": 1797605184.766453
+  "cid": "17957612628085116",
+  "post": "ig/moatdipamir/18142156921657439",
+  "caption": "POV: решили сократить путь",
+  "at": 1797608575.3052278
  },
  "short": [
   "ig/lampkrug/18179101348457238",

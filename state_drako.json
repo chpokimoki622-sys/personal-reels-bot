@@ -167,7 +167,8 @@
   "ig/bersokrug/18125794847598247",
   "ig/bersokrug/18158297806542338",
   "ig/bersokrug/17925446466521715",
-  "ig/tapoch_kaa/18113773403263743"
+  "ig/tapoch_kaa/18113773403263743",
+  "ig/bersokrug/18059329763588800"
  ],
  "hashes": [
   "181c181818183c30",
@@ -337,7 +338,8 @@
   "f0948c0c0409c1e0",
   "e09c6236726682e8",
   "f0c4981936b6a4e0",
-  "5b7fececec6b6161"
+  "5b7fececec6b6161",
+  "f4d4c4cdcccccc4c"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1466,15 +1468,21 @@
    "media_id": "18032639639871156",
    "link": "https://www.instagram.com/reel/DhF5LlvoaUw/",
    "time": "2026-12-18 14:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18113773403263743",
+   "media_id": "18085204862754086",
+   "link": "https://www.instagram.com/reel/DhGAVGjJeun/",
+   "time": "2026-12-18 15:41"
   }
  ],
- "runs": 190,
+ "runs": 191,
  "token_checked": "2026-12-18",
  "ready": {
-  "cid": "18005930615840354",
-  "post": "ig/tapoch_kaa/18113773403263743",
-  "caption": "POV: занимаешься йогой в поезде",
-  "at": 1797605356.264638
+  "cid": "18005952983840354",
+  "post": "ig/bersokrug/18059329763588800",
+  "caption": "POV: когда купила пиво в пакете",
+  "at": 1797609111.470554
  },
  "frames": [
   {
@@ -8029,6 +8037,37 @@
     "fc9c9cb5acfc7dfc"
    ],
    "a": "kgu0jnJJZDbZmHYrDmtrNvWtOt916coStRYpza2yck1VsptJ4UsaHRaz3cxxOHWqJgXZdgrvfQjqUIMCRahLVmW5xmCxVo6sy1Imt2Gt3lOay1qdrTa2yMtClKMlQmKdnWnaHETtpnZ+iZ1mU7hSSmlb1LWGOjvU1T65U0qmpAkdQkvMcJO1yccqMBEMqY1U5pRz4s5xYls6z0hIl6UtpjWVyknM7DUXpqzTUoybVuVdeIoqUzXqijJbVQ1sYpOU+lvp1kZ6ksppNbWVvQZIq8kWtDZKQ7K5k05tOWt1LXXQiiM11uJOadycbmMp9dEaIqoPVZ1qtqe1mktFLOKTBg=="
+  },
+  {
+   "post": "ig/bersokrug/18059329763588800",
+   "h": [
+    "3333323616149484",
+    "33329686849c8c8c",
+    "939684844d1e8e9e",
+    "868c8c8c4c0e5ede",
+    "a7260c9c9c8e8c8c",
+    "66869ecece4c8ccc",
+    "765696cccc8ccccc",
+    "b6b42c9c9c9c8c4c",
+    "b6342c9d9c1c9cc8",
+    "f22e0c8b889cdc4c",
+    "726c8c898ccc8c8c",
+    "666c89898ccccc8c",
+    "646a8a8a9c9ccc8d",
+    "64689a9a98988cad",
+    "64689b9898988cad",
+    "64682b9a9898988d",
+    "6664229a98981c4d",
+    "e4ec321699981959",
+    "e4d412103939995b",
+    "91a169216766676f",
+    "9f9d9b9f8c0b1012",
+    "b89896e7c5c76b67",
+    "9a9cd6e7c5c7436f",
+    "9a9ec7e5c5c74b65",
+    "9abee7e5c5c74b67"
+   ],
+   "a": "Q2JO1bGqb8W1WNhybo2n0lktSpW3rs6gYH25CszVPOFjrcpCazfWmpxkIR1aSzumtdHGbai6sWhOlSFCXp7CurllOUW32jPrThYjNdKqnBSxFUzPb61Dmp1EkqrYeFrUNc2SOk3lbomzkolshpmclGduGGM4mcdWY6mxXZYynchGTQvWJEsyFar6FDPboByDkHBnKRndjuDuB//RLGKTMkxNVvLbDCXlMjvOiMbGMWqHWc+mzrSh4XlLJtWOuhRF"
   }
  ],
  "short": [
