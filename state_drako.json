@@ -161,7 +161,8 @@
   "ig/tapoch_kaa/17915713455303786",
   "ig/krugooc/18129583052297467",
   "ig/vikushii66/18019410302968428",
-  "ig/playr.ok/18225545704345542"
+  "ig/playr.ok/18225545704345542",
+  "ig/lampkrug/18088736111737351"
  ],
  "hashes": [
   "181c181818183c30",
@@ -325,7 +326,8 @@
   "3b716875352f3579",
   "c68c2c3c3982c4e0",
   "cccc4e64c6a7e2e0",
-  "9dba3e1ebe3232f0"
+  "9dba3e1ebe3232f0",
+  "e8c8a8201080c8f0"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1413,15 +1415,21 @@
    "media_id": "18115619729339512",
    "link": "https://www.instagram.com/reel/DhFQcukx-RS/",
    "time": "2026-12-18 08:41"
+  },
+  {
+   "post": "ig/playr.ok/18225545704345542",
+   "media_id": "18133998185316661",
+   "link": "https://www.instagram.com/reel/DhFWvY6wdbk/",
+   "time": "2026-12-18 09:41"
   }
  ],
- "runs": 184,
+ "runs": 185,
  "token_checked": "2026-12-18",
  "ready": {
-  "cid": "18005828579840354",
-  "post": "ig/playr.ok/18225545704345542",
-  "caption": "POV: Бариста с юмором",
-  "at": 1797583557.5608547
+  "cid": "18005848826840354",
+  "post": "ig/lampkrug/18088736111737351",
+  "caption": "POV: Перепутал маму в поезде",
+  "at": 1797587518.2876272
  },
  "frames": [
   {
@@ -7719,6 +7727,60 @@
     "e9114845addac2a0"
    ],
    "a": "WmRKarUabgUhzVjZTBa0qrtR7EoSHa1yW7lTza4qrQOx8BqVrcnlVhorjUZLk1bLkSBqpDxLtlPKlHlblmRY465vsZJMqhfVbFq0sWmOWqV9TBJjaqUCuzWEzjnDRqLntCYUVFnbC4+Mqc9U1opT9qhM1kmathXkzFIkH+usFUXcUiOdhaxxM5DcTlwvyZQzteqrlVibXCXGGuQspqRRYyPb27XSyi3N2bRKJbea9FntdFwrss551o4pXVtY0qut1nOERKuz2oylVFk5ckmxJgr1jdPV3DewsMpnZWwWqLRaSLIj5j09lg1jyThV77YRymZtkioVuRNmLckiUouy5JfEpjZpmdnuvBvZ1FPKJylIkpqs5WVCsynp11aWIeOcTuqa1LGSRkk0p6mk"
+  },
+  {
+   "post": "ig/lampkrug/18088736111737351",
+   "h": [
+    "9b0d050939371bd6",
+    "6d49c11012102458",
+    "cdcd19501231b12c",
+    "f99b90307332a282",
+    "f3e261f8f4f1e2f2",
+    "3b7830f8f6faeac8",
+    "ebd8c0f8faeee4c2",
+    "af9c9970e6e0ece8",
+    "c98b809892822108",
+    "afaebed7d8d2d756",
+    "6c4c7c248a98b9a9",
+    "9cbc941c0be3a484",
+    "4c4ccc805273d205",
+    "acacacaeaf3f3fcf",
+    "9c7c74f878f8f0f0",
+    "ec6c6cc8c0e1e5d0",
+    "4f2f8ec7d054a5a5",
+    "4c0c0c0012884858",
+    "923290a8b6bc54e1",
+    "b272f1f8feef65eb",
+    "d3f3c1f07a98878f",
+    "72f2e1c1c649e0f2",
+    "cc80818c868584c6",
+    "ecce0e890d146424",
+    "c1e2e1c48c962323",
+    "4cc693913d2d6d86",
+    "0c470918282c6e87",
+    "1c171138584cce27",
+    "a8ef43c26b39399a",
+    "989711305a4a4ecf",
+    "c80f09182d6d6767",
+    "98971938584a4ecf",
+    "385761e1e1b9b99d",
+    "f053d984d7d37370",
+    "3a6f48e36b3b399e",
+    "0b0e18286c6c2447",
+    "0d3e7456dbcb4d4d",
+    "7fbfbc9cdad898b8",
+    "0c7dbe0383101012",
+    "b3b2f0e80eb9f976",
+    "7d6d2e36975f0b0f",
+    "1010900c82208002",
+    "ff7c1e4663636361",
+    "0f8e8ee6cc8c6840",
+    "1313510806084024",
+    "f85019387e5efebc",
+    "accc6cd8d86767e9",
+    "e8942000932216c7"
+   ],
+   "a": "XS6SIiie9UykY2ualH3bEDXT6SAmaFCcqRpWY9WNrthbNalx1s8r17RB25xmLmg4klUt1xqjfbrxUFJutZ0KC6V1WqrHUM4iyxs0IZveUtekqek8kiIubRXf4lyVs4YXu6pVe4LcUjfJyulIZDc12P1mmhukPE3mFcmijmkatLFLDulRNvdLXPptrIMxSCW15siXZr6TSFtVlq5LGyVskqVN2qlqxpUw1FmzpuTzylobicEy5ERCKbc2tIZLakzVUz6peZqHrFpULltqJbVSdqxRaq/HbVEi5Zya1FOZStblKrzBjScyy9m2sk6tHc6hYtlOLpFWFc5aNmVZrOlqvoVNFZqrZKaL2Gb1moxlap7TaA4lpahUU7q+7fRzSZkxYybV0NopKbN0dYjTU2fULOtR27ln5rUEmpRtiSZ0cQTeuzhrMVJSlKK0xqZJrXJWCamc289EeYpnNA4r1nLjSjAVaalipJ1TQ/udB3jgcHLHDRibzqw55kRZkvLGpCGVlOqWStaSamXlybK2HmlJxSTF1nI4mce9MlbnaQ=="
   }
  ],
  "short": [
