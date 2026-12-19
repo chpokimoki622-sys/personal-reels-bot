@@ -129,7 +129,8 @@
   "ig/tapoch_kaa/18660403063018132",
   "ig/reel_flux/17895833091686785",
   "ig/lampkrug/18147821578722681",
-  "ig/bersokrug/18237558766325913"
+  "ig/bersokrug/18237558766325913",
+  "ig/lampkrug/18111603886964232"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -261,7 +262,8 @@
   "9b99d9ccc8d8dc1c",
   "381880c6c6da342c",
   "c7a1f170201958da",
-  "e0dcb9cd2d898e70"
+  "e0dcb9cd2d898e70",
+  "c9a9293939189c9c"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -425,7 +427,12 @@
   "ig/moatdipamir/17980552761177329",
   "ig/reel_flux/18104404331645646",
   "ig/wedmydblya/17973587999963606",
-  "ig/playr.ok/17966070870249147"
+  "ig/playr.ok/17966070870249147",
+  "ig/menbomz67/18506666488098980",
+  "ig/menbomz67/18103452764406277",
+  "ig/menbomz67/18357662362270056",
+  "ig/menbomz67/17917985073493404",
+  "ig/reel_flux/18115894556241306"
  ],
  "posted": [
   {
@@ -1141,9 +1148,15 @@
    "media_id": "18129010942938670",
    "link": "https://www.instagram.com/reel/DhIrKlbTEuo/",
    "time": "2026-12-19 16:40"
+  },
+  {
+   "post": "ig/bersokrug/18237558766325913",
+   "media_id": "18142420060678594",
+   "link": "https://www.instagram.com/reel/DhIyAw1uIOU/",
+   "time": "2026-12-19 17:41"
   }
  ],
- "runs": 124,
+ "runs": 125,
  "token_checked": "2026-12-19",
  "frames": [
   {
@@ -6779,13 +6792,49 @@
     "e646d7d3a3a78787"
    ],
    "a": "mupsnNVt20Y9mqepBbNMUjWJY9UzaqdumLpYBZPSbH1Lbcy8lobJeWxlHqqsmqTCx8+KVDwtU7qMMmtzsRyyznlTTZkjPbKwTMtGU1KNuXhqRa1qt+islg2FpFpZLyfN3DZWAinQdOCKOVoq51VER7M2WbXNOypd9SYUSfJuSXushOZDk8ouZi45zMmxj7IFq1JMpSlp1pJabW2uq1ulVCPlVrUYS8Ra1pTSSm+JjbYhheUyRgVt1mrrWium3JRwaw4onVFLpZTKMDSLsUaNvEqVvmJEL1MarUisVVarUL5bba9ba8ASJkeYvSW0NipijrzbUnNqQZFCUqeyaJXPSrEsvW5ym1YZtezEUmqrcUk1rZhWrvY="
+  },
+  {
+   "post": "ig/lampkrug/18111603886964232",
+   "h": [
+    "eb673e3971fdf8f0",
+    "c5fcfc697b7b73b6",
+    "86878e43470c8c88",
+    "212323230f333132",
+    "3191312719b8b999",
+    "2022220f1b38195b",
+    "1010232d8c9c8cab",
+    "3111c3c9c987c787",
+    "616464626262e6e4",
+    "d093d9d0d898b8f8",
+    "e3e263b332226233",
+    "f8988ce4e6c4cc89",
+    "302000a0a0292b69",
+    "b1b8f971c991d111",
+    "c8e062466268b0d6",
+    "6b2307cd191b1959",
+    "29591b5e5a1a1a1a",
+    "2e6edddfcf6d2d3c",
+    "4dcc6fad3b2debcb",
+    "c7ced5f4b9b8b89a",
+    "c7c6cfd7fdbdbcb2",
+    "c3c7ced3b2aa2aaa",
+    "43c7c6ced0b939b8",
+    "dac7c6ee919b99a9",
+    "fac6cece222b2b2b",
+    "fac6ce8ea22a6a2a",
+    "dac7cecea2aa2b2a",
+    "c2c68ece222a6a2a",
+    "0c1c383cc8a9a9a9",
+    "e0e0d2f1e1f0f8cc"
+   ],
+   "a": "0TxZow4eqWnW8mpZdKdpjZbVi3BVY6ucYpu11U2uUnFUkjWPqmHLEDSMn+N1Zb26EkoPfWmk2qdGarndTb62MiI9Z3XMwr0KRz2R6kStOZlrbGzS/aDKGJPYlEQqjgXnMU5psjZll14a+XlZrc/GWFu0lUMpFdbbVrlURaKmSvnEKspNPeJFt6itMHPipJ1KDmVx24S0RmPYsaMZ8NgyLoWzc0owNw1NsuKGnuGhYJPQbE7ahDSchDlJWWvHqjqVMcdprZJSxaQsKWedRkqcpkaqaZOSLbFFGFl7smirs1bGbM+MjKBjabgY"
   }
  ],
  "ready": {
-  "cid": "17957942139085116",
-  "post": "ig/bersokrug/18237558766325913",
-  "caption": "POV: ты включил трек для зумеров перед бабушками",
-  "at": 1797698515.133755
+  "cid": "17957955048085116",
+  "post": "ig/lampkrug/18111603886964232",
+  "caption": "Когда перепутал друга с кем-то другим",
+  "at": 1797702192.6412258
  },
  "short": [
   "ig/lampkrug/18179101348457238",

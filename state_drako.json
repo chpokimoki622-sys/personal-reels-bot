@@ -184,7 +184,8 @@
   "ig/lampkrug/18445581091180782",
   "ig/wedmydblya/17929741392205852",
   "ig/reel_flux/17902629366399221",
-  "ig/reel_flux/18124859635938061"
+  "ig/reel_flux/18124859635938061",
+  "ig/tapoch_kaa/18122978396016669"
  ],
  "hashes": [
   "181c181818183c30",
@@ -371,7 +372,8 @@
   "e8ec3e7c2c2caca4",
   "33616b338fd1150f",
   "7975157c7c7c3c18",
-  "070f078585912127"
+  "070f078585912127",
+  "e7edc5d9c838da26"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1619,15 +1621,21 @@
    "media_id": "17883575556563539",
    "link": "https://www.instagram.com/reel/DhIsM5IhjBy/",
    "time": "2026-12-19 16:41"
+  },
+  {
+   "post": "ig/reel_flux/18124859635938061",
+   "media_id": "17896173528453777",
+   "link": "https://www.instagram.com/reel/DhIyuSdOqY4/",
+   "time": "2026-12-19 17:41"
   }
  ],
- "runs": 207,
+ "runs": 208,
  "token_checked": "2026-12-19",
  "ready": {
-  "cid": "18006286328840354",
-  "post": "ig/reel_flux/18124859635938061",
-  "caption": "POV: знакомишься с девушкой",
-  "at": 1797698891.652768
+  "cid": "18006300275840354",
+  "post": "ig/tapoch_kaa/18122978396016669",
+  "caption": "Когда показал фокус брату",
+  "at": 1797702417.9554274
  },
  "frames": [
   {
@@ -8862,6 +8870,39 @@
     "038393878fc7c727"
    ],
    "a": "2bjtSiajpuZbSZuQrqzVmBzTooRaJ6npVFZyqcRYH6dcL4nSKUkajAa2tdpKNdNse9ItT1rF7bKzWBUHSc23OrYqbdXMMFN1kqv61BUb4rnlsMo1Xk8Vd0+psoAusdGc0UweY2iqIlVIJlXdqastEtNis6yb6XZRycxUrs7U4Yq2qZtUpJ5JcHMzG06lo6SYW3SWU2KNDXJvOd7qSL22YtKeKemW5iNSbRqbDbaidcMLX+qYqYhUTtLRPWdrUJoORbkbrrZgp6M5SkhRtp2zqdumpk5ZsQ29qujwTKizlbtqLHLFloHZpEtapK2KRmWxGJoHT9GYKnY0s+Q8T4MbbsXkQFdX2D5L6aRYDbRGrJpT4VpBU7dsq6tcttJS8ylulfHjUqw0VK2b6mRVUoHis61LWl2jvLRRWyboXVeyKVSUTMOsq4kn1lxrtlKZ2lilTGksWtO9U5kPZiZ+lFaMNXOKSdWmorXISncVTo4vxdoutQ=="
+  },
+  {
+   "post": "ig/tapoch_kaa/18122978396016669",
+   "h": [
+    "cec6969a9c486ebd",
+    "cec6969acc683eb5",
+    "cec6969ef4985eb5",
+    "c6e79692b8d8dab5",
+    "e7e7949098d866c5",
+    "e3e3d09898f860e8",
+    "e1b19898d8d060e9",
+    "e3b1d992f3dbd8bc",
+    "f0e072e2faf89cec",
+    "e1c0c4c4b4e078d8",
+    "e060e2e6d6f4f4b8",
+    "c1c0c48cb4c0f838",
+    "c080cca4f0e878b0",
+    "8080cccc60c87830",
+    "80848888e8e0f272",
+    "8fcfdfbf9f9bbd9c",
+    "cfcfdfbf9f9bbd9c",
+    "cfcf9f3f1f93bd9c",
+    "cfcf9f3f1f97bd9c",
+    "cfcf9fbf9f97bd9c",
+    "cfcfdfbf9f933d9c",
+    "cfcf9fbf9f8bbd9c",
+    "cfcfdfbf1e87bd9c",
+    "cfcfdfbf9e07399e",
+    "cfcf9fbf9e47399c",
+    "cfcfdf3f3e47390e",
+    "cf4f7f3f1ed7b91c"
+   ],
+   "a": "ylYUI2OMmOqfF0k/5MQ2G4uRVWbKMZW4aj+rzFU5Rkaj5pTSajG2rc16tYjaNEvjpjpNVaPrVU3dpoL2Wd1qVWNiGQn0tFNoLMdKyd0WpCdVaEo1rRZ1CxJ3bhe9zRGapidt4/bRVHqahYouYHN7sa6MU6ddXoKCLXGZsSbLcG4yComFZkw9tVK2nUF2Rm+90No5ZcaqQHoahZU3b538mqbWJKPbbG3IxWWTD7a6UtdpsJVYdm9bpFKvyU3jXKmxrZIWT6ttuZ1EeFabsrAoZQ=="
   }
  ],
  "short": [
