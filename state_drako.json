@@ -183,7 +183,8 @@
   "ig/wedmydblya/18139106179735726",
   "ig/lampkrug/18445581091180782",
   "ig/wedmydblya/17929741392205852",
-  "ig/reel_flux/17902629366399221"
+  "ig/reel_flux/17902629366399221",
+  "ig/reel_flux/18124859635938061"
  ],
  "hashes": [
   "181c181818183c30",
@@ -369,7 +370,8 @@
   "b33333d696233113",
   "e8ec3e7c2c2caca4",
   "33616b338fd1150f",
-  "7975157c7c7c3c18"
+  "7975157c7c7c3c18",
+  "070f078585912127"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -564,7 +566,8 @@
   "ig/wedmydblya/18002909157040342",
   "ig/wedmydblya/18133205818646042",
   "ig/spider_mem_fun/18148036795612702",
-  "ig/krugooc/18108707354530987"
+  "ig/krugooc/18108707354530987",
+  "ig/reel_flux/17909611317355046"
  ],
  "posted": [
   {
@@ -1610,15 +1613,21 @@
    "media_id": "18007495074044411",
    "link": "https://www.instagram.com/reel/DhIlr0GIiye/",
    "time": "2026-12-19 15:41"
+  },
+  {
+   "post": "ig/reel_flux/17902629366399221",
+   "media_id": "17883575556563539",
+   "link": "https://www.instagram.com/reel/DhIsM5IhjBy/",
+   "time": "2026-12-19 16:41"
   }
  ],
- "runs": 206,
+ "runs": 207,
  "token_checked": "2026-12-19",
  "ready": {
-  "cid": "18006270071840354",
-  "post": "ig/reel_flux/17902629366399221",
-  "caption": "Когда приехал в автосервис",
-  "at": 1797695472.8229356
+  "cid": "18006286328840354",
+  "post": "ig/reel_flux/18124859635938061",
+  "caption": "POV: знакомишься с девушкой",
+  "at": 1797698891.652768
  },
  "frames": [
   {
@@ -8800,6 +8809,59 @@
     "cfe76167e3636763"
    ],
    "a": "MlYnW0qlZmSZrvUNzFmQs2wO8NGN7rIss1peRU3q6zFapQ0yvJQyaUSjnKf0XOmsPjOma1uNaZ7UMSlVNSZiTZlA2Kuskqe8UmHbWk03Uql2IE6Xu4otdciclbGhgo55XGfI7DdS1JFrollP0rapmVQthx7WdJjztaVKmmtZdYVuL4uq1empXLYYbcZKtbc6YolMqrYnN9mpSuxEU6qek2llVQ4am6Fy10l6pAQeGqmM1uEwUp4s1ZEqk85odUyc06GtYl61ZN5tU8rSsikDmZwcZWNSroxVmH0jSjnLljxOw6bB"
+  },
+  {
+   "post": "ig/reel_flux/18124859635938061",
+   "h": [
+    "e0f0b0acbcbcbcb8",
+    "38f3f3fbfffffeff",
+    "2f19410603038181",
+    "e6c78f2ead1e371f",
+    "8e4f5f6e7e3e1e9f",
+    "9e8e6e67363f3638",
+    "75dfce2f2b3f9f9d",
+    "775b4fc717191fdf",
+    "67775bc7c7cb1b9f",
+    "b133baafa3e36547",
+    "d53bbdc5c3634a0f",
+    "d1999d9591880e27",
+    "d1b98dc5c1480e07",
+    "d4b99da4b1a90a0e",
+    "d539b9a5b5c1490c",
+    "d131b9adb5b1490d",
+    "9175b9ada5e14d0e",
+    "a3a9713373d35126",
+    "635767a7e7e7eb6d",
+    "4747c7e59e943d1d",
+    "c3c5c7e3a3b1f970",
+    "d3c7c7c667335347",
+    "d3c6c6c7e7b383c7",
+    "93c5a5c7e7b191ca",
+    "af8e0e8fcf6e0f1f",
+    "1c183cbc993c3c7c",
+    "0e1e1a9adc5e5e1e",
+    "035e0e0f4d272737",
+    "8b4b0f4e4f373317",
+    "870b0f0f46273717",
+    "87898f8787a39b19",
+    "8781afc7c7233335",
+    "97838dc7c7233333",
+    "879783a6c666272f",
+    "9787838fadcd4e4e",
+    "968e878e8eda5a1c",
+    "868e878caeda4e1e",
+    "8797878e8ecf6e0e",
+    "878787898dcf4727",
+    "0727071b89997971",
+    "2f2f271bcbcecec7",
+    "0f0f071f5b8ecf4f",
+    "0f0f07175b868f4f",
+    "2f0f0f17578f8d4f",
+    "0f0f0f1f171f8dce",
+    "5f4f4e3e960e9a9e",
+    "038393878fc7c727"
+   ],
+   "a": "2bjtSiajpuZbSZuQrqzVmBzTooRaJ6npVFZyqcRYH6dcL4nSKUkajAa2tdpKNdNse9ItT1rF7bKzWBUHSc23OrYqbdXMMFN1kqv61BUb4rnlsMo1Xk8Vd0+psoAusdGc0UweY2iqIlVIJlXdqastEtNis6yb6XZRycxUrs7U4Yq2qZtUpJ5JcHMzG06lo6SYW3SWU2KNDXJvOd7qSL22YtKeKemW5iNSbRqbDbaidcMLX+qYqYhUTtLRPWdrUJoORbkbrrZgp6M5SkhRtp2zqdumpk5ZsQ29qujwTKizlbtqLHLFloHZpEtapK2KRmWxGJoHT9GYKnY0s+Q8T4MbbsXkQFdX2D5L6aRYDbRGrJpT4VpBU7dsq6tcttJS8ylulfHjUqw0VK2b6mRVUoHis61LWl2jvLRRWyboXVeyKVSUTMOsq4kn1lxrtlKZ2lilTGksWtO9U5kPZiZ+lFaMNXOKSdWmorXISncVTo4vxdoutQ=="
   }
  ],
  "short": [

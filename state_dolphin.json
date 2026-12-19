@@ -243,7 +243,8 @@
   "ig/spider_mem_fun/18235755370329205",
   "ig/wedmydblya/18114931814232093",
   "ig/wedmydblya/18123063110323415",
-  "ig/reel_flux/18223250824348669"
+  "ig/reel_flux/18223250824348669",
+  "ig/spider_mem_fun/18122080630815186"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -489,7 +490,8 @@
   "181b9b9b1b999cc9",
   "6343f2e333373317",
   "29392cac98093107",
-  "03f0e0f0f3f0f103"
+  "03f0e0f0f3f0f103",
+  "c0b2cccccea4cce8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -701,7 +703,8 @@
   "ig/cool_kryg/18138393463666913",
   "ig/wedmydblya/18114931814232093",
   "ig/spider_mem_fun/18068062475549339",
-  "ig/moatdipamir/18114737213616685"
+  "ig/moatdipamir/18114737213616685",
+  "ig/menbomz67/18101300522148941"
  ],
  "posted": [
   {
@@ -2053,41 +2056,27 @@
    "media_id": "18103944161649924",
    "link": "https://www.instagram.com/reel/DhIlOHFo_sL/",
    "time": "2026-12-19 15:41"
+  },
+  {
+   "post": "ig/reel_flux/18223250824348669",
+   "media_id": "18024554882957185",
+   "link": "https://www.instagram.com/reel/DhIsHf7TrMR/",
+   "time": "2026-12-19 16:40"
   }
  ],
- "runs": 232,
+ "runs": 233,
  "token_checked": "2026-12-19",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118875703946617",
-  "post": "ig/reel_flux/18223250824348669",
-  "caption": "POV: заказал такси, а едешь с собакой",
-  "at": 1797695432.848967
+  "cid": "18118889347946617",
+  "post": "ig/spider_mem_fun/18122080630815186",
+  "caption": "Когда сделал вид, что все понял",
+  "at": 1797698846.9140086
  },
  "frames": [
-  {
-   "post": "ig/bino.reels/18120608420079587",
-   "h": [
-    "eefcf86331b1b3f9",
-    "e3af3871e9e2e684",
-    "7fff3de7d5d5a34c",
-    "0b07070f1f3a79f7",
-    "58c6c29224018387",
-    "02c74ec8c3f3330d",
-    "10a40c4404441001",
-    "44161c4c4f5e0446",
-    "2820345d9719b377",
-    "99180c0d075173a7",
-    "8d09280d07476327",
-    "19194f0fce466e8e",
-    "0407032333b371d3",
-    "8f0e1e1c7af8f2d0"
-   ],
-   "a": "tdJKrbM2Le2KkWFoylJ5rVZ1mkajS01dVrKZHW5LlVRSqimbl7TcuqrRJakyJtR2jm40ccmqQhnc4kQvgRF4pCtlt145MdWiSpOETVoqaZW41WaqRxqctL2LYCtjletmnGKcOCOdZ42sJJNbRqs="
-  },
   {
    "post": "ig/dragonvkruge/18122169512085236",
    "h": [
@@ -10205,6 +10194,47 @@
     "cd0ec647c33f3f00"
    ],
    "a": "WvEpapSdVM/X1qlZlif2OmnRa9zcJ65iM1Uds5TYTaK2HKL2TwVMS7IkNVKwtc3wK8mTBlTXsopOcEoNlVhqIjRHtRw6jomD3RmWtivh5UCacmyekSOr3TJqGzquaVWiVVVopc9mtSVK2ZVSdclVJsxOadA6KeuMZGcoW1Sus2jMJcnzZl48s5pEwiHtom7LrF3SUltnm9ipR1S6VKF2trpZiMyqplWzdWhXVakMHvnr8FZP1bGED1usJbe68Z5AdaWKWmisy2ZlU1U5LKeaECJbqcWMtHFOVEpis13Nja2yWJpWhbFSOljVpSWmpV8RwfprszTJiUSjuJg0TG0j+Va/3FajtkjKtGdLjZRmmhgjmw=="
+  },
+  {
+   "post": "ig/spider_mem_fun/18122080630815186",
+   "h": [
+    "70e546878f07b2c7",
+    "504c4c878f06b68e",
+    "904d4c878f8ef68e",
+    "10ac44878f87f6c7",
+    "5804a6878797d3c7",
+    "0884a6c3c74bdbc3",
+    "0896a2cbc3cbc9c3",
+    "0886e3c3c3cbe9c3",
+    "4e97b32349d199cf",
+    "0c82a3cbc34b49c3",
+    "182623cbd3d359c3",
+    "9467a34b539319d3",
+    "9423434bd79399d3",
+    "4c87a38333710b8e",
+    "c3c382e061613013",
+    "c1c1d1d17171381b",
+    "30202838b8d81c05",
+    "88424c33373fde18",
+    "32b0f5e97070eedc",
+    "6068666747d3bb3a",
+    "a3c6d698d8d171d2",
+    "c8a6234bc79359c3",
+    "d886a3cbc78359e3",
+    "4886a3cbc7c3d9e3",
+    "236184989113131c",
+    "23218588999b838c",
+    "2321a588988b0904",
+    "20c6489031245414",
+    "32b2e4607178340c",
+    "78b95a5c19101488",
+    "1e9e9786860645e1",
+    "8182c2c9e9e1e1f1",
+    "92a28a89c9d1e1f1",
+    "82c6ca69e9e1e191",
+    "02060889d1e1a131"
+   ],
+   "a": "lGm8MimMK9ttlVXqmjmS9rEzKq3ITFXetaS2zq1rWjTWSZQyaZwZW9XbpaRqlGoulEKYsUmdSlmqa6yMVRXRp85GZp3MbbMYNbNFTdpssWLe0tSxKT1uddzSlCKZrm3RttVCbmPPjE1xs9RaW42mcnZK0qWpnRMyTlOcmSpPobSypZbMZvJJelVWqq0rrXELXla1sSyjUm+EUdurK0xUoKmSVEdFScnPqirSVFanZFikKVuG2bSorXZCo6xMdpJRzl5sy1M9F3a36pM3GmWmza0NSVrSrGIxp8VFabCGS5e5UtYmrWyUVaVxYzVaK/jUpyxpsQ2jSydWTNnaZl24ljXY1DI5p6xa17SMOzlJzkZxscqd"
   }
  ],
  "short": [

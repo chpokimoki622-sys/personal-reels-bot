@@ -19,7 +19,8 @@
   "ig/moatdipamir/18400473700166589",
   "ig/spider_mem_fun/18292380721290498",
   "ig/wedmydblya/18032268173864179",
-  "ig/wedmydblya/17929741392205852"
+  "ig/wedmydblya/17929741392205852",
+  "ig/reel_flux/18124859635938061"
  ],
  "hashes": [],
  "rejected": [],
@@ -183,7 +184,15 @@
    "from": "Дракоша",
    "time": "2026-12-19 14:54",
    "qday": "2026-12-19"
+  },
+  {
+   "post": "ig/reel_flux/18124859635938061",
+   "media_id": "nUIlS5tEMxM",
+   "link": "https://youtube.com/shorts/nUIlS5tEMxM",
+   "from": "Дракоша",
+   "time": "2026-12-19 16:48",
+   "qday": "2026-12-19"
   }
  ],
- "runs": 20
+ "runs": 21
 }

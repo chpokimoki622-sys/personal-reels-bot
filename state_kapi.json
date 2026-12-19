@@ -128,7 +128,8 @@
   "ig/tapoch_kaa/18133747520489442",
   "ig/tapoch_kaa/18660403063018132",
   "ig/reel_flux/17895833091686785",
-  "ig/lampkrug/18147821578722681"
+  "ig/lampkrug/18147821578722681",
+  "ig/bersokrug/18237558766325913"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -259,7 +260,8 @@
   "3775f4e86de5f1f0",
   "9b99d9ccc8d8dc1c",
   "381880c6c6da342c",
-  "c7a1f170201958da"
+  "c7a1f170201958da",
+  "e0dcb9cd2d898e70"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -420,7 +422,10 @@
   "ig/lampkrug/18120114176142529",
   "ig/wedmydblya/17897087952686259",
   "ig/cool_kryg/17989267416130308",
-  "ig/moatdipamir/17980552761177329"
+  "ig/moatdipamir/17980552761177329",
+  "ig/reel_flux/18104404331645646",
+  "ig/wedmydblya/17973587999963606",
+  "ig/playr.ok/17966070870249147"
  ],
  "posted": [
   {
@@ -1130,9 +1135,15 @@
    "media_id": "18186098182428064",
    "link": "https://www.instagram.com/reel/DhIkUqaob5R/",
    "time": "2026-12-19 15:40"
+  },
+  {
+   "post": "ig/lampkrug/18147821578722681",
+   "media_id": "18129010942938670",
+   "link": "https://www.instagram.com/reel/DhIrKlbTEuo/",
+   "time": "2026-12-19 16:40"
   }
  ],
- "runs": 123,
+ "runs": 124,
  "token_checked": "2026-12-19",
  "frames": [
   {
@@ -6727,13 +6738,54 @@
     "ccc6c785b0a183e7"
    ],
    "a": "1laTPZxKrspztFlTdq1xi8eUS3OUJI7NU5IpSVvlaxJm1olMlKuuNWOqe3hlrluJS3M13qTkjjkzCmjFc1JumVKkSW2MV5ajK5z0ZEuqcUp6ZaQ8jJu2pVMbydJbpSU5xlBhprTNhitr3EunUSk0rQirtlTb1MQ8Y9I5E0sW88hwM5fEtFaOqUuFeXphTDiznmnLntduFOmrMmurKVWwYtLK1B1sNbbuqKpb2VtAU+tnrvPknNCWQ3MqSFSRvVNTOmugtp3NjmGlVNWVQyo5y7bISeaWvQ=="
+  },
+  {
+   "post": "ig/bersokrug/18237558766325913",
+   "h": [
+    "13170703030393c3",
+    "b22c489a9e8c4d4f",
+    "9b342ccb4f442d2b",
+    "7e71e16171737151",
+    "7671f17163737163",
+    "75c1ed6363e3e343",
+    "f3cbcb63e7e3e3c3",
+    "6e8bd22626a393ca",
+    "33c66559c9c84575",
+    "5d71baa4e4f47219",
+    "a6384c0bf9b9a8ae",
+    "3820646171736131",
+    "3a32303939393931",
+    "3a32343939393931",
+    "3ab2b43839393939",
+    "3ab2b43838393930",
+    "d31ce7543c5eee43",
+    "e5af71299fa775b1",
+    "720718c8c74bbf5a",
+    "39c58ee563350e24",
+    "9ae26732399b175b",
+    "e731b19c5cc48985",
+    "3318c8eea7a3a0e3",
+    "998e3633c3515471",
+    "cec39bd9a4ac2a18",
+    "67614c6cd2d69cce",
+    "e3d3ebe9e1e3e3e3",
+    "e3e3e7e1f5e3e3a3",
+    "e2c3c3d3e3e7a7a5",
+    "e6a6e6a7878f8787",
+    "c6c6d3d38387a7c7",
+    "d3737373e3e3e3c3",
+    "f1b171736365c153",
+    "f3d373f3e3e3e3c3",
+    "e646d7d3a3a78787"
+   ],
+   "a": "mupsnNVt20Y9mqepBbNMUjWJY9UzaqdumLpYBZPSbH1Lbcy8lobJeWxlHqqsmqTCx8+KVDwtU7qMMmtzsRyyznlTTZkjPbKwTMtGU1KNuXhqRa1qt+islg2FpFpZLyfN3DZWAinQdOCKOVoq51VER7M2WbXNOypd9SYUSfJuSXushOZDk8ouZi45zMmxj7IFq1JMpSlp1pJabW2uq1ulVCPlVrUYS8Ra1pTSSm+JjbYhheUyRgVt1mrrWium3JRwaw4onVFLpZTKMDSLsUaNvEqVvmJEL1MarUisVVarUL5bba9ba8ASJkeYvSW0NipijrzbUnNqQZFCUqeyaJXPSrEsvW5ym1YZtezEUmqrcUk1rZhWrvY="
   }
  ],
  "ready": {
-  "cid": "17957921538085116",
-  "post": "ig/lampkrug/18147821578722681",
-  "caption": "POV: собака при виде меня",
-  "at": 1797694929.7495494
+  "cid": "17957942139085116",
+  "post": "ig/bersokrug/18237558766325913",
+  "caption": "POV: ты включил трек для зумеров перед бабушками",
+  "at": 1797698515.133755
  },
  "short": [
   "ig/lampkrug/18179101348457238",
