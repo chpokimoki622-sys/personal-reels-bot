@@ -120,7 +120,8 @@
   "ig/lampkrug/18031016762951713",
   "ig/wedmydblya/17949432891391119",
   "ig/reelvaultru/18156349204542016",
-  "ig/krugooc/18040342013890406"
+  "ig/krugooc/18040342013890406",
+  "ig/moatdipamir/18400473700166589"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -243,7 +244,8 @@
   "f9d8c987b0c2e6f8",
   "696939894969191f",
   "61c0e4f4eeaeae41",
-  "e67243f6e336a6d3"
+  "e67243f6e336a6d3",
+  "f1e0f91081f19c44"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1062,9 +1064,15 @@
    "media_id": "17961791526298987",
    "link": "https://www.instagram.com/reel/DhHtXTlNv5z/",
    "time": "2026-12-19 07:40"
+  },
+  {
+   "post": "ig/krugooc/18040342013890406",
+   "media_id": "18025730498731382",
+   "link": "https://www.instagram.com/reel/DhH0SQMMMJN/",
+   "time": "2026-12-19 08:40"
   }
  ],
- "runs": 115,
+ "runs": 116,
  "token_checked": "2026-12-19",
  "frames": [
   {
@@ -6372,13 +6380,46 @@
     "e3f3239d36ba597c"
    ],
    "a": "gcbsaGuRUmqxpVjcZmq1UMxAe9lttbNKzmohlZlSnOgNn5BONuFpXLyuciVZZ8/cmlx2q4ZTOTvDBFz6oNWpJlJbnRXJqiohM+XIScq+NkVN9aYyaJ8hxy61sUqx0txhbqOkndM2adzWUzza0y6lZSZcWKsQsuNsSTWoUqysFmlLtMTKvdWSE7GadqVSkoldvaKalmdN2qq1iU51symZ3lohZbJMZbMKRHwxdcOH2sI8JCibW1W0TrNSKbgqmyJt2dJcNaSWJymz2tx0Sj2mLrOXSXPOOXPXqaZUKE3ZRlI5pSeRWlLGrCpTlHJHi2zMvTVTSsoyNc0NBLuZlTZ7ykrXacexhVFrWb2ktmxN05aJem5pcl22qk1tJ5WaUkojdNM="
+  },
+  {
+   "post": "ig/moatdipamir/18400473700166589",
+   "h": [
+    "f26cd27816b0b4f4",
+    "ece890300a70f09c",
+    "e4ec90300a30f01c",
+    "e8b8302010f0d03c",
+    "e8b0600820f0183c",
+    "e8b0640ce1f0183c",
+    "e4b4240434f0181e",
+    "e4b6240424f0589e",
+    "e4b6360424e0409c",
+    "f4b6260424e0501c",
+    "f0ba260424e0189e",
+    "f0b2260624e0189e",
+    "f4b2240624e0189e",
+    "f4b22404a0e09c9e",
+    "f4b22406e0e09c9e",
+    "f6ba2404e0c89c8e",
+    "f6b22404e0481c0e",
+    "fab62606e0c01c1e",
+    "400000903c7c1f0f",
+    "8080c0387fbd3e03",
+    "008080803c7e1f3c",
+    "9000c0803cfe3d0c",
+    "12e08cc0983e7f1b",
+    "0cc31840fc1e1b14",
+    "3404c188387d0784",
+    "f0f8b42404c11820",
+    "9c9880f1794818ca"
+   ],
+   "a": "obaWMKSxadpq5rnVKTpWDTRuW+PbWAhP1DDtpbVxKdtWLYL2ao6V22qw61Sl6SpOthJMJYR3a+yWHHGAyvFV4zZNjrAJHSmuhkcykDWQa/5mZ8pgNXfJmaU4WsNotB1ORo4WPbkyNNvM4IleGgAjbMw5qrEXR3Vc6eOzM83ualmVV8oOBP2V0mocLLBW4+tKNd2LJlS9dGGs8VfMSl8p+dpcNZPU7uagK2/6qNWV6WpaKpJS5aQam7VWHJlJ2zYtCSm31Ylp1paKVHqrZGq7lQ=="
   }
  ],
  "ready": {
-  "cid": "17957799720085116",
-  "post": "ig/krugooc/18040342013890406",
-  "caption": "Когда дернул не тот ручник",
-  "at": 1797666153.2429552
+  "cid": "17957812638085116",
+  "post": "ig/moatdipamir/18400473700166589",
+  "caption": "Когда кружка с приколом",
+  "at": 1797669727.2059464
  },
  "short": [
   "ig/lampkrug/18179101348457238",

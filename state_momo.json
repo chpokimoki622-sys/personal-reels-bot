@@ -254,7 +254,8 @@
   "ig/lampkrug/17993357802089109",
   "ig/tapoch_kaa/18116504450635258",
   "ig/tapoch_kaa/18125727721985793",
-  "ig/krugooc/18105951689396970"
+  "ig/krugooc/18105951689396970",
+  "ig/moatdipamir/17887322010535066"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -512,7 +513,8 @@
   "cf8f9e5f7ffeecf8",
   "3362a6dec9c06261",
   "8f25418889c1c7cc",
-  "ccc1c1201038cce8"
+  "ccc1c1201038cce8",
+  "9c9cfcdcfc8c1c5d"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2127,50 +2129,23 @@
    "media_id": "18042596036887511",
    "link": "https://www.instagram.com/reel/DhHtdVjlM5N/",
    "time": "2026-12-19 07:41"
+  },
+  {
+   "post": "ig/krugooc/18105951689396970",
+   "media_id": "18149550566503168",
+   "link": "https://www.instagram.com/reel/DhH0j4bMjUm/",
+   "time": "2026-12-19 08:41"
   }
  ],
  "token_checked": "2026-12-19",
- "runs": 225,
+ "runs": 226,
  "ready": {
-  "cid": "17959581789055818",
-  "post": "ig/krugooc/18105951689396970",
-  "caption": "Когда купил новое белье",
-  "at": 1797666296.9757426
+  "cid": "17959595001055818",
+  "post": "ig/moatdipamir/17887322010535066",
+  "caption": "Когда пришел за заказом",
+  "at": 1797669762.9802754
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18077808374778841",
-   "h": [
-    "7078f03030b09cc8",
-    "d0d0985058581838",
-    "99cdd88121099898",
-    "b191b99b10110103",
-    "b1912d89bb100000",
-    "6c6666cb66cec2e3",
-    "99b9f39299c130e2",
-    "9e7be28c8cd8f838",
-    "ce82e63efabe4760",
-    "f88e06cf1ff2be87",
-    "f8f9999b93e0b131",
-    "d884989393920e0f",
-    "9a988c9097a7a40e",
-    "d8dccc9a93d2960f",
-    "e4e2e6cdc9e982c7",
-    "6ee2cee1e96106c7",
-    "9c849cc3d3c6068e",
-    "b8881887878a8c8e",
-    "105014070518181c",
-    "1a581607940c0c8c",
-    "888cab13938e0c8e",
-    "e2caca89b1290263",
-    "72723b3a3030f0c3",
-    "7272f2faf2f07053",
-    "3979f9f9f87878e9",
-    "9c9cfc7cfc3cbc90",
-    "70787c7c389a9cca"
-   ],
-   "a": "R1LcGi+tsCVKxW1ysY5KNbW6TeVJmas5qzBUR0fGrTTWqlGlJ16RmtopJtllonhV0x5lyydybbWcLHPr2k6xwaxlm7MkkIpNtIpZdaSaKmmWJWGyxU20XGu72iSp26THWAxs46+yUponaW91nh7KjMGzUyocKTkpx9ZzKrHtsarYulxVTKusXbdG254rUc21szJuT829a7uS8bRkpZpKobVnzhqebRFrx5YoZXOi2x4snVbjiRKpZGht9ZkpdUoSlMmz7UwnphHbrLUK4xBM3Q=="
-  },
   {
    "post": "ig/cool_kryg/17930528622438847",
    "h": [
@@ -10293,6 +10268,35 @@
     "42c08070189a7cac"
    ],
    "a": "s2yaJ5BeScluspNcUolYfQ0jbNKk4LsGquzTKWqVWCKkRCW5Wx+e9GOrmQQmGaTclmVSe1lTbampLm2pkZ5NZGZlVdeq+mk5sRpSxq3h9IZkLVlXkkLcqa1SqYBG75W+Kn2rRmupVNJUNE5js45WMqXHqa0OSKmHM3hkJlvesiUYW5uw2t9tL5ZpamYVi5Z0amKqqbF8ncaielaJrRc0JKhzwUxzrExy84was+1JsaUqZ5BSWelsgqey"
+  },
+  {
+   "post": "ig/moatdipamir/17887322010535066",
+   "h": [
+    "9ef5d9dc969e968e",
+    "3eaf7e7e6a0e1e1e",
+    "7fb7b73f7f6f1e6e",
+    "dfd33b3f3f751c4c",
+    "7ff7ff3f7f6f3c5c",
+    "5fd73f3f7f6d3c5c",
+    "dfd73f3f7f6d7c5c",
+    "57f73f3f776c3cdc",
+    "f7f73f7f67fcfcdc",
+    "d7f7bf3f677c7c99",
+    "5fd33f3f77b83899",
+    "fff73f3f6f583898",
+    "313919191d3d3979",
+    "93d9e1c9c8c0ffff",
+    "179e8c0c04e1d0bb",
+    "d74b7e3939391971",
+    "9395ddfab4f4787c",
+    "76312d79db7676ee",
+    "e6276969ba57f076",
+    "76323025789a7568",
+    "6c72322d6d9a556a",
+    "6c723235255a777a",
+    "6c76372d399b7674"
+   ],
+   "a": "GQpZrZ0UpsqspFJlpznp4qyiU0UkmZuKZc1bpqm6TUU0/lZT3BSioZVIU7ttJUqltgqt2FO1eWooY6ncVE1UjtuTPGWV7laca0MpNdL+pCEp6laaEW2sYos4FEZCvWW8BHOzPG1zaybG2brMpWRaW2Mt9LSO6tMkNFtHjTqi1US5u6UdSr4tld5iqsMR2nJNoLI+nS2L9Dan8UKjUxxfAyi+2mCTmFRGpmNRaNYcqcZV1aTpTuSqMhe7U7E="
   }
  ],
  "short": [
