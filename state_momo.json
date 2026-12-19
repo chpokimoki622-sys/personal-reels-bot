@@ -257,7 +257,8 @@
   "ig/krugooc/18105951689396970",
   "ig/moatdipamir/17887322010535066",
   "ig/lampkrug/17898401826437266",
-  "ig/spider_mem_fun/18292380721290498"
+  "ig/spider_mem_fun/18292380721290498",
+  "ig/tein.444k/18119445395135584"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -518,7 +519,8 @@
   "ccc1c1201038cce8",
   "9c9cfcdcfc8c1c5d",
   "dcbe37b99989d8e8",
-  "66571b1b160e8ecc"
+  "66571b1b160e8ecc",
+  "92dca4217cdcdee2"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2152,37 +2154,23 @@
    "media_id": "18183084520393137",
    "link": "https://www.instagram.com/reel/DhICPt6zqwF/",
    "time": "2026-12-19 10:41"
+  },
+  {
+   "post": "ig/spider_mem_fun/18292380721290498",
+   "media_id": "17972266392198957",
+   "link": "https://www.instagram.com/reel/DhII_yqhO6P/",
+   "time": "2026-12-19 11:41"
   }
  ],
  "token_checked": "2026-12-19",
- "runs": 228,
+ "runs": 229,
  "ready": {
-  "cid": "17959617783055818",
-  "post": "ig/spider_mem_fun/18292380721290498",
-  "caption": "POV: вышел из тюрьмы",
-  "at": 1797677012.639221
+  "cid": "17959632645055818",
+  "post": "ig/tein.444k/18119445395135584",
+  "caption": "POV: ты сел на свежеокрашенную лавочку",
+  "at": 1797680578.9511178
  },
  "frames": [
-  {
-   "post": "ig/bino.reels/18116483144602796",
-   "h": [
-    "cbdc9892c1c7ee64",
-    "d14123a3838707ef",
-    "18101404d581030f",
-    "f1f3e2e4edf9b90e",
-    "63c3c38b960f0b27",
-    "8e4d654b02f31307",
-    "63e68c3862c7c30f",
-    "61e163266743e34f",
-    "c3e386260ec75347",
-    "a103464686d35787",
-    "cd8d989a1e4fc313",
-    "01098ecf1d0f0e2c",
-    "f9dd66e9732f9cd1",
-    "f27f3b8f6c118181"
-   ],
-   "a": "1TU0++uAtDRivsscL2GVmxRPJbHaaH3xkJ6SzzW0TU6i4eoi0dKuSBcdaR7C8DThSQpanbWUlhvZ5DbMqaJqnKx+Fq1acpTirZ1SRqkVWsqtM+Qctc0rNpqqVOObm0VeqaHWsjtsjc6H3w=="
-  },
   {
    "post": "ig/kloperisos/18148335244611276",
    "h": [
@@ -10289,6 +10277,44 @@
     "21311a3f3f193978"
    ],
    "a": "oSpdMkuBtjSToqaSbE1ZQ7bMScmlOkhLWzW1orZGUpFJSEvJ7TS2TKkOJUfW7Fq9SXm2ZqVc9oxbMy1r1pyLmTXHUa0qE0m7pc6Tdm0rapVt69ZcS420WaVSp7JarVmTdlzJDFKFrVI35q1otrTJxjIyt6HdTnJdW6kU30lVurmV1uVWqqVMUzOepwxa0y1KrCa1efKE2NFKMyypt0wzTa2mNs3eIaSwU2VLkmWZmk4FLJnL1tZaOZdspdbrRWuTVE5ZXak5aQsbptSslB/YynKmLV22XS3CVHSqtulZFNmUdvKKT0daJKURrKuXbU2a03JUWjhVYqKo1W/SzTgSm61ksqoaF9jUJk+1NElRVOw="
+  },
+  {
+   "post": "ig/tein.444k/18119445395135584",
+   "h": [
+    "96366624e85e5e4f",
+    "861624217c9ece4f",
+    "16e46c58dcbe9f9f",
+    "274c4dc8bebebf3b",
+    "45cdc9cc3e3e3f3b",
+    "cfc9c1dc2e3e3f29",
+    "dbd9d9cc3e7e7f69",
+    "9293d84c6e3e7b61",
+    "96939ccccedf7b66",
+    "b61318ceee7f7963",
+    "969398aeef7f7961",
+    "9683882e6f6f7d64",
+    "86838c2e6f6f7f64",
+    "84838c8e6f7f7f69",
+    "8c035c8e6f7f7f69",
+    "2c039c8e4f6f7f6c",
+    "2c270c0ec7dfe7e5",
+    "6c4e5c0e87dfe7cd",
+    "589a0c5e17b7e7cd",
+    "70385a373fefc74f",
+    "c6e6a69f373f3f1b",
+    "268e878f8f9d1b33",
+    "0c66f6af1d199b3b",
+    "6b66e6af1f191b33",
+    "e4e66f5f3d5b3739",
+    "4ee7cf1f993b3739",
+    "c6efcd3d9c393136",
+    "e5e7d7169c3d351e",
+    "cdc7d716bc3d311e",
+    "c987c73e3c79733f",
+    "988faf2d3c79733f",
+    "99afcf6d5879733d"
+   ],
+   "a": "qyNUaxZdT7xU0qsnJeXpOHTvHuXSEvwo1xij1iklVJvroBKLLTbaZZKybU3a0mWJKk9NM9KaqbVGbzlVpE3aqqmydIwWRRrzKv8qPfXC9EDbaUm9sUCmSliy7OK3nVltbHOSRpO6bT1bQ1o1bYu8NaZ61mGsHlNrW9eNefxzirxColbBSZOkbLNIpazKVKNDWaMnFJ7qwR1q9SoohrSVQ2SKQ5W8ripFUVIpSpWVXui2klfprYSm9KlcWoFXo9RZKnMJDiTJmbnScmJGqT2tlVZjCcaWKESaXnWYrKaTWyIzzWzzloZTT+1oM61JPdPybGWnmrauWWc="
   }
  ],
  "short": [

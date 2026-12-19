@@ -237,7 +237,8 @@
   "ig/wedmydblya/18120165407030003",
   "ig/lampkrug/18478556434184566",
   "ig/wedmydblya/18119368706146856",
-  "ig/playr.ok/18130184345294189"
+  "ig/playr.ok/18130184345294189",
+  "ig/tapoch_kaa/18293902969289987"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -477,7 +478,8 @@
   "d6a636363c3c370f",
   "f4a99a1a4533ade0",
   "014707227beb6323",
-  "b03446c7c3939b9b"
+  "b03446c7c3939b9b",
+  "e1b1f2e060e4cd0c"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2008,42 +2010,27 @@
    "media_id": "17884776981554760",
    "link": "https://www.instagram.com/reel/DhICabyzdQW/",
    "time": "2026-12-19 10:41"
+  },
+  {
+   "post": "ig/playr.ok/18130184345294189",
+   "media_id": "18108407756048002",
+   "link": "https://www.instagram.com/reel/DhIJFS5hwAy/",
+   "time": "2026-12-19 11:41"
   }
  ],
- "runs": 227,
+ "runs": 228,
  "token_checked": "2026-12-19",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118802029946617",
-  "post": "ig/playr.ok/18130184345294189",
-  "caption": "POV: ты дал младшему брату порулить",
-  "at": 1797677068.6108623
+  "cid": "18118813936946617",
+  "post": "ig/tapoch_kaa/18293902969289987",
+  "caption": "Когда пришел на укола ради водички",
+  "at": 1797680663.5573049
  },
  "frames": [
-  {
-   "post": "ig/cool_kryg/18058777301661697",
-   "h": [
-    "92191bc4e8d6f4c8",
-    "9a9919c4e8daf4e8",
-    "9a991944ecfaf4ec",
-    "96191bc4ecd2a4c8",
-    "839919c5e4daf4ec",
-    "83991945e4fab464",
-    "83991945e4fab46c",
-    "be94929595f0d080",
-    "b6b6b6ba1ae09080",
-    "a6a2278591e0a000",
-    "a6a4eac994e0e090",
-    "cce16646c060e050",
-    "6f7373726270b090",
-    "4d41d17371307890",
-    "c2e6e4e0f0f0e2e0"
-   ],
-   "a": "JCWU1Z1Za6uay21FyqaXlGxbaYuKdrauGRVsa1OGtUkitsqYZE1IS5GtqbTZOjO1bVm6cpSosiptRUVZjba2qhGt5mRMk1u9ey2yM+VWVFKcqrI2U6SojVZSu52cJfZqYrVt2RUqkaquNJOWWW2lWE6lZjo="
-  },
   {
    "post": "ig/bino.reels/18126065816029096",
    "h": [
@@ -10105,6 +10092,45 @@
     "3b29efeac8e02184"
    ],
    "a": "tamtEpm1xlRzypSsKRlS1mJrLZKx0lYtjW1SSyXn+y3EtE7tkXm9Anf1SrVWSuyKStJDY7QlWkptmZ0HpjIVXWqymnjlojZ8xkXJvrbBbZNSzKU9VqrJftbMQ5pOdSEV2kpnqyGFMZWccpVKrZGYzcemOdnTYjWzGMu3JKHSTS1yJV1T01KJrfZUqp42oZkJaOnnVlKzzM22dca255Zza32jvsrD7B3/6j+0kpeZaquhTFIUlrYpc3HMNpbbBm4pbfm0bqnr0pZ1NS5H2bpKVnVNtNUpi8p2VM2WqlQRrebbRKQ7i6VpsCc0WEsoLaWwc2xS2pXq7jfYci3NYlMxpRiq1u6lVWOiY4ZpdZSKvdRCantLlCpGVSklasqkolUjKlkTMlqlpZXJSnmiFtU="
+  },
+  {
+   "post": "ig/tapoch_kaa/18293902969289987",
+   "h": [
+    "323371e0e0e88a9e",
+    "3273e1e0e0e8d29e",
+    "327161e060e8c29e",
+    "3271616060e8c39e",
+    "3273616060e8c31e",
+    "3271e1e0e0e8c39e",
+    "3271616060e8d39e",
+    "3231716060e0ce9f",
+    "3271e1e062ecd81f",
+    "3271e1e062e4c21e",
+    "7271e1f060e4c21e",
+    "d2d36160e0e4c29e",
+    "ccc6c602020a0e0e",
+    "8c848606060a464e",
+    "9c8c8686160e1a82",
+    "988c8686060e1286",
+    "8c969606060a0206",
+    "c6c20313030a0e06",
+    "0804442202023230",
+    "0004442202023226",
+    "8426060202023206",
+    "8426060202023206",
+    "9e9e86222a3e3696",
+    "cece9682839e9e8e",
+    "cec682838686868e",
+    "02480c02041c92a2",
+    "124a0c0808118ca6",
+    "0a080c02021a8ca4",
+    "1a080c0202188ca6",
+    "1a084c0202188ca6",
+    "1a08440202188ca4",
+    "1a084c0202128ca4",
+    "1a084c0202128ca4"
+   ],
+   "a": "x2JWOZg8pZYhQyY92IokfUk6U0O2jidVTKWsnlbHUpmtwyphkJ5szaxtUxFZybeyZKG7dqCWTSFYSrv0TUgqy1suToi1ND0Px7BKq6pWpe5aU5YGWyWtvW4qqqCRKdbcDSK50VuBJjQRx5CqVTqQLNdjyZWsTlJoRrq51VSPu0BpVsb6U5cZpyorlFbHrMixNVpMkTW0NubYqaNcjpbsAqvpU2Mpn1Y9xkwmQZJz6bRZ7JOyZkm9NjUBSi0MupVBUnynnxaHtApySEbzTU5atI2xtpJRTWxtSkvaWjVtItW1ppI0B4fJLm21KqhKYykUqfCURVroV55pHbSayjU="
   }
  ],
  "short": [
