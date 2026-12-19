@@ -182,7 +182,8 @@
   "ig/tapoch_kaa/17881246446637342",
   "ig/wedmydblya/18139106179735726",
   "ig/lampkrug/18445581091180782",
-  "ig/wedmydblya/17929741392205852"
+  "ig/wedmydblya/17929741392205852",
+  "ig/reel_flux/17902629366399221"
  ],
  "hashes": [
   "181c181818183c30",
@@ -367,7 +368,8 @@
   "b1b19190d0c1e1e4",
   "b33333d696233113",
   "e8ec3e7c2c2caca4",
-  "33616b338fd1150f"
+  "33616b338fd1150f",
+  "7975157c7c7c3c18"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1602,15 +1604,21 @@
    "media_id": "18092390258309682",
    "link": "https://www.instagram.com/reel/DhId8yRqXra/",
    "time": "2026-12-19 14:41"
+  },
+  {
+   "post": "ig/wedmydblya/17929741392205852",
+   "media_id": "18007495074044411",
+   "link": "https://www.instagram.com/reel/DhIlr0GIiye/",
+   "time": "2026-12-19 15:41"
   }
  ],
- "runs": 205,
+ "runs": 206,
  "token_checked": "2026-12-19",
  "ready": {
-  "cid": "18006254534840354",
-  "post": "ig/wedmydblya/17929741392205852",
-  "caption": "Когда учишь кота разговаривать",
-  "at": 1797692057.7810493
+  "cid": "18006270071840354",
+  "post": "ig/reel_flux/17902629366399221",
+  "caption": "Когда приехал в автосервис",
+  "at": 1797695472.8229356
  },
  "frames": [
   {
@@ -8757,6 +8765,41 @@
     "d3de6fcd93a7535f"
    ],
    "a": "alpukbXDyWaTPmY5LtPZsHBWkVbmpFeqjanNSUulro1NS/pZIrOSZu5HRaWHudZkJMnbFyxS1Umq7F+Sdbosu8peVcc19coR2u7VJmlNl6FWrDhbJbPYbMNabM2l7dpSUlNpuKamtaR6jZnX1pIZWQziOzV11pQ6KqRE7CtakdmCJ9IuaTZEybHUozUMVWMWtqalrcvdTFePG5pjWoWjdhW7twyauM9CG8/IqeYkOHsykoctF2XMjPdZy4embNskJNdpu/xSK61SIapOVVfkhpqpdWVNWqkmFcm6Imqe11nD2DyvIrU5pu7WdC/VcKvJrNZ6IWFy20w="
+  },
+  {
+   "post": "ig/reel_flux/17902629366399221",
+   "h": [
+    "97d7173e0f66398f",
+    "d3531b838366b88e",
+    "93135bdbdbde7c7e",
+    "931b5b5bdbce7c7e",
+    "cfcf170287868686",
+    "d353130313868686",
+    "246c7e7633030c0d",
+    "e2b6deecec2e6f29",
+    "f4e7e5e6e3c78f8d",
+    "e4e6cac6c6cf8b8b",
+    "c8cc9ccc8f8f9706",
+    "aced7733333b0a09",
+    "98731d191d0d0504",
+    "74e74b2370300000",
+    "c7d7168305868686",
+    "d3d39b83a786c786",
+    "341c0c8ccccc6830",
+    "6c6c6c3cbcb87870",
+    "c7c525062f0d84a4",
+    "8683090909090303",
+    "07cd9f9f17060e1f",
+    "8e1e30312706060b",
+    "1b5b5a7e3e3e3e64",
+    "c757130386868496",
+    "c35313a186c7c796",
+    "c75713238786c686",
+    "cfcf97223734eb8f",
+    "8fc76367e7636773",
+    "cfe76167e3636763"
+   ],
+   "a": "MlYnW0qlZmSZrvUNzFmQs2wO8NGN7rIss1peRU3q6zFapQ0yvJQyaUSjnKf0XOmsPjOma1uNaZ7UMSlVNSZiTZlA2Kuskqe8UmHbWk03Uql2IE6Xu4otdciclbGhgo55XGfI7DdS1JFrollP0rapmVQthx7WdJjztaVKmmtZdYVuL4uq1empXLYYbcZKtbc6YolMqrYnN9mpSuxEU6qek2llVQ4am6Fy10l6pAQeGqmM1uEwUp4s1ZEqk85odUyc06GtYl61ZN5tU8rSsikDmZwcZWNSroxVmH0jSjnLljxOw6bB"
   }
  ],
  "short": [

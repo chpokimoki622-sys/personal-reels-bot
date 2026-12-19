@@ -127,7 +127,8 @@
   "ig/miko_mka/17938906077421200",
   "ig/tapoch_kaa/18133747520489442",
   "ig/tapoch_kaa/18660403063018132",
-  "ig/reel_flux/17895833091686785"
+  "ig/reel_flux/17895833091686785",
+  "ig/lampkrug/18147821578722681"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -257,7 +258,8 @@
   "b0988b030797cec0",
   "3775f4e86de5f1f0",
   "9b99d9ccc8d8dc1c",
-  "381880c6c6da342c"
+  "381880c6c6da342c",
+  "c7a1f170201958da"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1122,9 +1124,15 @@
    "media_id": "17987936769134334",
    "link": "https://www.instagram.com/reel/DhIddgIKKDs/",
    "time": "2026-12-19 14:40"
+  },
+  {
+   "post": "ig/reel_flux/17895833091686785",
+   "media_id": "18186098182428064",
+   "link": "https://www.instagram.com/reel/DhIkUqaob5R/",
+   "time": "2026-12-19 15:40"
   }
  ],
- "runs": 122,
+ "runs": 123,
  "token_checked": "2026-12-19",
  "frames": [
   {
@@ -6686,13 +6694,46 @@
     "000040a0c1456529"
    ],
    "a": "W1alqcaMW2ZKY7UgNedK2bVYarZLk2Xly2UiTJSPSiO1WHiWlUfIEDatnnJd1et4ydJhrJpTdO3bmriW6mo1zSzXdQyrU1JKreh2WS2vltRLY5WxtZWObanZ0sJSp4Ysadu9RCUrllNL8KVnJbvRvJpmtElrmtRNj5ZKo2EZjYwjbm1XltGWLMnDlKzqGY0mWPOhp5pLTdyUG7JCVAWJlm1RKbXWrkJfRw+sMFOFa70tZpKIJXeWp2tcFc+e6g=="
+  },
+  {
+   "post": "ig/lampkrug/18147821578722681",
+   "h": [
+    "8f253079f28b5a12",
+    "6460f0f02848d859",
+    "2070d0f028c84c4c",
+    "b070d9d8744c064e",
+    "b874cccc50546621",
+    "b86cccbab0922321",
+    "b26cccbab2162603",
+    "b96cccbe3a266203",
+    "396cccb2aa362205",
+    "3a6eccb2aa123323",
+    "366eccb3aa122323",
+    "b266ccb3bb1b2323",
+    "b2e6cdb1b98b2323",
+    "36c68cb32a0a2343",
+    "c2393dccf42e8c0c",
+    "e398b864c6254686",
+    "34fcceb5218a3361",
+    "587a79dadac18cbc",
+    "63f13c7626837282",
+    "f0f41c6a6a0a64c2",
+    "62f93c76648b32b2",
+    "30fc9a77270dc3e3",
+    "3e6dc5d2b4841171",
+    "b86c36ded363cec6",
+    "78dc6ce6b2698b0e",
+    "391998f1c20862c3",
+    "ccc6c785b0a183e7"
+   ],
+   "a": "1laTPZxKrspztFlTdq1xi8eUS3OUJI7NU5IpSVvlaxJm1olMlKuuNWOqe3hlrluJS3M13qTkjjkzCmjFc1JumVKkSW2MV5ajK5z0ZEuqcUp6ZaQ8jJu2pVMbydJbpSU5xlBhprTNhitr3EunUSk0rQirtlTb1MQ8Y9I5E0sW88hwM5fEtFaOqUuFeXphTDiznmnLntduFOmrMmurKVWwYtLK1B1sNbbuqKpb2VtAU+tnrvPknNCWQ3MqSFSRvVNTOmugtp3NjmGlVNWVQyo5y7bISeaWvQ=="
   }
  ],
  "ready": {
-  "cid": "17957903133085116",
-  "post": "ig/reel_flux/17895833091686785",
-  "caption": "Когда кот опять устроил сюрприз на кровати",
-  "at": 1797691343.911927
+  "cid": "17957921538085116",
+  "post": "ig/lampkrug/18147821578722681",
+  "caption": "POV: собака при виде меня",
+  "at": 1797694929.7495494
  },
  "short": [
   "ig/lampkrug/18179101348457238",
