@@ -130,7 +130,8 @@
   "ig/reel_flux/17895833091686785",
   "ig/lampkrug/18147821578722681",
   "ig/bersokrug/18237558766325913",
-  "ig/lampkrug/18111603886964232"
+  "ig/lampkrug/18111603886964232",
+  "ig/tapoch_kaa/18103997030204154"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -263,7 +264,8 @@
   "381880c6c6da342c",
   "c7a1f170201958da",
   "e0dcb9cd2d898e70",
-  "c9a9293939189c9c"
+  "c9a9293939189c9c",
+  "cb090b0b0f0e8ac8"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1154,9 +1156,15 @@
    "media_id": "18142420060678594",
    "link": "https://www.instagram.com/reel/DhIyAw1uIOU/",
    "time": "2026-12-19 17:41"
+  },
+  {
+   "post": "ig/lampkrug/18111603886964232",
+   "media_id": "18139124581782293",
+   "link": "https://www.instagram.com/reel/DhI5A9HqR0E/",
+   "time": "2026-12-19 18:41"
   }
  ],
- "runs": 125,
+ "runs": 126,
  "token_checked": "2026-12-19",
  "frames": [
   {
@@ -6828,13 +6836,43 @@
     "e0e0d2f1e1f0f8cc"
    ],
    "a": "0TxZow4eqWnW8mpZdKdpjZbVi3BVY6ucYpu11U2uUnFUkjWPqmHLEDSMn+N1Zb26EkoPfWmk2qdGarndTb62MiI9Z3XMwr0KRz2R6kStOZlrbGzS/aDKGJPYlEQqjgXnMU5psjZll14a+XlZrc/GWFu0lUMpFdbbVrlURaKmSvnEKspNPeJFt6itMHPipJ1KDmVx24S0RmPYsaMZ8NgyLoWzc0owNw1NsuKGnuGhYJPQbE7ahDSchDlJWWvHqjqVMcdprZJSxaQsKWedRkqcpkaqaZOSLbFFGFl7smirs1bGbM+MjKBjabgY"
+  },
+  {
+   "post": "ig/tapoch_kaa/18103997030204154",
+   "h": [
+    "0c2d4d0d0d0e0d8d",
+    "2c2d8d8d0d0f0f89",
+    "4d6d9d1d1d1e1b99",
+    "b1f575333f3753cb",
+    "7b3b5b5d1b5bc9c9",
+    "68c8ecfd596d6d25",
+    "b5b5647c6c6c64e4",
+    "2d8d0f0f0f0f8d29",
+    "59191d1b3ba9b9ac",
+    "1c7eec6eaceecece",
+    "c7d7f7f7d7b7a7a7",
+    "f1f17b7d6d555953",
+    "71717d3d5d4d4953",
+    "960e2e0646d69280",
+    "c686062727cacae0",
+    "8626879fa564746c",
+    "535353f2323232b2",
+    "4343434363272733",
+    "960e178796941414",
+    "3d3e1b19292c2c2c",
+    "91010383e3e7a783",
+    "e3c30b1103e3e3d2",
+    "8c4c26670723a7e5",
+    "b2ba5a8ec646c6ce"
+   ],
+   "a": "1k6pmmROWpapJc25LpOTRS0pnJS6o2gpQWrmlKNKFq9tlSbam7Rp2ibnbSy1jtbSOOeltdJSZ8q5pFuttmJNaS4pFN1roDYNnBLT4IrCnFYt6qbWUVXqWlGrqbSUxJI4VVVquW1lTiuM2FLboUrKok5RVI3K7Vh3KpOs6ipVNJXSVi2aVqqa1NZetbmstSm3aWyOK1VqarErzUNxqbGZTJq2Hd2leFOXpqqa1ryOpbJVVKpmYrmxtJTUk6Q="
   }
  ],
  "ready": {
-  "cid": "17957955048085116",
-  "post": "ig/lampkrug/18111603886964232",
-  "caption": "Когда перепутал друга с кем-то другим",
-  "at": 1797702192.6412258
+  "cid": "17957966739085116",
+  "post": "ig/tapoch_kaa/18103997030204154",
+  "caption": "POV: идешь на важную встречу",
+  "at": 1797705739.68941
  },
  "short": [
   "ig/lampkrug/18179101348457238",
