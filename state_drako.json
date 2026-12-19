@@ -177,7 +177,8 @@
   "ig/playr.ok/18112886972564311",
   "ig/wedmydblya/18158561488533630",
   "ig/lampkrug/17993060414882149",
-  "ig/lampkrug/18135746620772928"
+  "ig/lampkrug/18135746620772928",
+  "ig/lampkrug/18001941227834919"
  ],
  "hashes": [
   "181c181818183c30",
@@ -357,7 +358,8 @@
   "b29e9e3c3e77e6f4",
   "7dedcf8e7cc2610f",
   "f0c06a7ed0f2fee8",
-  "c7c6c66226c6e6f4"
+  "c7c6c66226c6e6f4",
+  "f194e42d91b29ee8"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -541,7 +543,10 @@
   "ig/krugooc/17960662338275756",
   "ig/wedmydblya/18232488256339988",
   "ig/wedmydblya/17893060359624826",
-  "ig/funasta02/18116954207263191"
+  "ig/funasta02/18116954207263191",
+  "ig/playr.ok/18022664546989833",
+  "ig/funasta02/18362599114169911",
+  "ig/menbomz67/18024842885973277"
  ],
  "posted": [
   {
@@ -1551,15 +1556,21 @@
    "media_id": "18131044978900509",
    "link": "https://www.instagram.com/reel/DhH7X1oTin1/",
    "time": "2026-12-19 09:41"
+  },
+  {
+   "post": "ig/lampkrug/18135746620772928",
+   "media_id": "18122520038613100",
+   "link": "https://www.instagram.com/reel/DhICjhcTAYz/",
+   "time": "2026-12-19 10:41"
   }
  ],
- "runs": 200,
+ "runs": 201,
  "token_checked": "2026-12-19",
  "ready": {
-  "cid": "18006169556840354",
-  "post": "ig/lampkrug/18135746620772928",
-  "caption": "POV: прищемили палец",
-  "at": 1797673638.1471732
+  "cid": "18006184700840354",
+  "post": "ig/lampkrug/18001941227834919",
+  "caption": "Когда навалил кринжа",
+  "at": 1797677133.3041584
  },
  "frames": [
   {
@@ -8512,6 +8523,49 @@
     "8a981298201c84e8"
    ],
    "a": "IT2xDcuyTBeb6tSuSm1XtWxatWpSuWkVuewWLlLyrY3IeWxtlZJapSyqZbPWKZlYyjZlS5uE9U3Qs6kwNl5qNa1RdAhXZjSbruQLXVS7tHZKyFgmqmlHl8li04quVCs7RcLsmjI1xXhdk6UOSbEyQQW1no7xDm/xblW0q+sUTcWUahsVcuWenlju7UBudKUcU/O34koNZ7WxStlCFrPlTpLWTL1qYtusJ+ErmdpaJTX98kcVmNpISzam0SSp5ZGaTgVvkSF1sgq8vlxDZb01cVrCsGpOuWRfa0tcJbOe1KJMebWGZM4adadWTIiSbUkyKV2WoqootVZKHU1ZpaK7T7mm55RYKDuTU02sOlU2pclZFrZVqill5bSWWkqSYd6IRRErJqnOSmVU2eemtSRW2aTOWZPToVZMraNrWVZmm7ZsSYkhVNKlTLFOaRNWNK9alc26Uiet2lJvhEyLuhxn85ysSZHUWCol65KRXORiSNkVNIvH8snngEgr7ZiWZyVLycmTvO6aPWdYTQuWpLKyCUlMrWassyRgkxlb7lqtKZqSec2ELM5RaSbznmVCsbVYpcSKM6QSSYWmeQ=="
+  },
+  {
+   "post": "ig/lampkrug/18001941227834919",
+   "h": [
+    "9b1d1f19f1b38a07",
+    "53c6c634303a2b5b",
+    "13c6c6363838215b",
+    "c6c6743038637bdb",
+    "cec43431706373d9",
+    "c6c4343832635bd9",
+    "c45430306073db59",
+    "c67430706773db59",
+    "c46431706773db59",
+    "cccc34707463b3d9",
+    "cccc60717463b39b",
+    "cc8c60717463b79b",
+    "c6cc7430306573db",
+    "1be3e23a18183139",
+    "e6663a183a31696c",
+    "cccc7430706373db",
+    "8c8868706443b79b",
+    "9c386060c9c7b6b3",
+    "98686060c7e7b6b3",
+    "98e86061c7e7b3b3",
+    "32d1e1e9c7673733",
+    "1498e1e1c7673633",
+    "1818e1e1cf6f2637",
+    "1959e1e9876f3637",
+    "1c1de3e8c7673633",
+    "18d9e3e9c76f3623",
+    "38c1e1c9c76d3623",
+    "38c1e1c9c76d3723",
+    "1c61e0cfe7b6b3a3",
+    "38e1e18fe76537a3",
+    "3969e1e9c76f3627",
+    "98982ce1e0cfe737",
+    "9c90346071c3e7b2",
+    "429a607175c3b793",
+    "8e9a6071c5e7b793",
+    "e7c570383a215b4d",
+    "2071321c8c9d182c"
+   ],
+   "a": "HLnqZeW6dxUYq5FtQlK1vOjpViZz3atc1KqteSXVagaAYZ22fp5sppJuW7drmb2qeFXNZSsZclyds3O2LWNWelqUio1W6pJmbZVrmYXa1F6lNVWpS1JWETOqrqnhVnnLllSlrGkiqnFUyjjt0jaWZm2ZK9nQitxWJZV9QUqKjGGrmVXUhWJyldo9KVLWrJzokm5HV7JubZGpSZS+TKMtudpEiSu3VHjwLnHVjGZwWQkkxpb3YyO4qVI2k2ZrUamgtFzF71rRKON0ZPMcdRyqFicq9Y4jffzskn5ZlaXmqmRt2a1ElJhJw2RrVi3aRyWBC/L0HCI90Ra8SVK2k3aSJlvZFHnltm/Vo2okjNm2TGEcu7zjWaIumfHWPiwiCojV"
   }
  ],
  "short": [

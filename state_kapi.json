@@ -122,7 +122,8 @@
   "ig/reelvaultru/18156349204542016",
   "ig/krugooc/18040342013890406",
   "ig/moatdipamir/18400473700166589",
-  "ig/lampkrug/18053010035830022"
+  "ig/lampkrug/18053010035830022",
+  "ig/wedmydblya/18138989960500126"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -247,7 +248,8 @@
   "61c0e4f4eeaeae41",
   "e67243f6e336a6d3",
   "f1e0f91081f19c44",
-  "e49293131313b6f0"
+  "e49293131313b6f0",
+  "1b8bcfce8e28691f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -404,7 +406,10 @@
   "ig/wedmydblya/17905029066387534",
   "ig/cool_kryg/18206021833386399",
   "ig/moatdipamir/17917472874595123",
-  "ig/moatdipamir/18118790360132637"
+  "ig/moatdipamir/18118790360132637",
+  "ig/lampkrug/18120114176142529",
+  "ig/wedmydblya/17897087952686259",
+  "ig/cool_kryg/17989267416130308"
  ],
  "posted": [
   {
@@ -1078,9 +1083,15 @@
    "media_id": "18247313416316429",
    "link": "https://www.instagram.com/reel/DhH7GHuzcYa/",
    "time": "2026-12-19 09:40"
+  },
+  {
+   "post": "ig/lampkrug/18053010035830022",
+   "media_id": "18132663461005325",
+   "link": "https://www.instagram.com/reel/DhIB_rYzVn6/",
+   "time": "2026-12-19 10:40"
   }
  ],
- "runs": 117,
+ "runs": 118,
  "token_checked": "2026-12-19",
  "frames": [
   {
@@ -6452,13 +6463,67 @@
     "c6e2e6e6e6e6e6a6"
    ],
    "a": "uJVnayl0Bk7YqLE9acSsVFszpNK3VFjKrD5Trdaic+G4wmx1pYyuylk9p/lWzamyL2HaRtA8LC3mdhjZZ8zYmrQKb2Uo28dUpTLSzay0Sqq5SpVZbY1aakzqrGQzU6WVc7KtxbcOUzFu+sCMGcWnN1g8bJOoTKRyU+PM5nOzGR2s/luhrJhWXLIyR43M8plBVE3puqvFtCWzmlglJ7VqzUJibJixDEq3x/KtNBNFY3GMvEmbtqyWYak41pWa6jRNS9g="
+  },
+  {
+   "post": "ig/wedmydblya/18138989960500126",
+   "h": [
+    "c828300e64c08187",
+    "0c8c8f8f8b4ccccc",
+    "888c8f8f8f48ccc8",
+    "8c8c8f8f8f48c8cc",
+    "8c8c8f8f8f4cebcc",
+    "8c8c8f8f8f4ceacc",
+    "8c8c8f8f8f4ccce0",
+    "8c8c8f8f8b4cc8cc",
+    "8c8c8f8f8b4cc8cc",
+    "888c8f8f8f4cc8d0",
+    "8c8c8f8f8f48c9e8",
+    "888c8f8f8f48c9e8",
+    "8c8c8f8f8f4cc8e4",
+    "8c8c8f8f8f4ceec8",
+    "8c8c8f8f8f4ce1c8",
+    "8c8c8f8f8b44ebcc",
+    "8c8c8f8f8b646768",
+    "8f8f8f4eecccb0b8",
+    "8f8f8fccccccb1b4",
+    "878b8c4861c0b2b3",
+    "8c8f0eccc8ccb090",
+    "8f8f8fccccc8b0b8",
+    "8f8fcfcccdb038b0",
+    "8f8fcbcccde830b8",
+    "8f8f0fc8c8cc3038",
+    "878f09c8c9c93170",
+    "878f0dc8c9c933f0",
+    "838b0ac8c8c83132",
+    "8f8f0fcccccc30f0",
+    "8f8fcbcccd7038f8",
+    "8f8fccccc8301838",
+    "8f0fccccc8703868",
+    "8f0a8ccccc703979",
+    "8d0889c849733320",
+    "8588c9c871331270",
+    "8c80c9c861731278",
+    "8b0e8ccc48703172",
+    "8d0e8ccc48703939",
+    "8f0b4c8cc8f03070",
+    "88084ccccc7033d2",
+    "8e0e4c4cccf0b072",
+    "8f8f0bc4cd70386c",
+    "8f8f0f4e6c7c989c",
+    "8e8f8f0b4c6d3098",
+    "8e8f8f0f4c0c38f0",
+    "8e8f8f0f0c4c78f0",
+    "8e8f8f0f4ccc18b8",
+    "e8f0f0f0f0f8f8f8"
+   ],
+   "a": "Vl2pq5xGXJ2mO7fhkZraGm3lJ01u1TGlnlodpXNKY1XOMknbhE5KR3Yzu8jtY5ReorIpbZRXQzyqqV3jy0SSVkmpVrmrdI1Hrae6Cd3SNcZFuZIm8lRTKw05Wo2k0ielUmnaWklzWrUbSbqipza9ytj5bZFtjqa5pn7tsihLtj5bdTZhy5o+tbNkTyvZ2LHeXCFukObClllbLqtp1VpljWKxSt6YEJrmTWkkp1JLJ9eYnBQjatzTZ5yZdLOUiGp+c2teDavedGFTva0BqeIpmVZmdQ4dCZdlad6G24thGtN6mtRYltgtpbKkaprNmptHRkPSqDqxNdgql3UmcVmR2BMnVG3k2mtRabWWyllJpDZWjbN7krpMxTGrR2qsWhLHbYWgYsqtVjS8x1lbi3JlMd6EQ+YqjLVg2bxu41M6rFi0pUnaqiMUl6otymJVnetwq0MUuQrdNWbqqKTSWblYQbs0Qtu3rEh5tcQ562MyrhhD5U0Jvh4Qy2tk7ElZpZNappJ5BWzVfRCvJh6OWTms4jcdllTSaCSliV6l6ItyW7GDWlklNC5a16ObtXRKIZFOI3tuiZjac+H3RsyxdjMZ6uwctIRSucuq5UKOQhllsNQZFWmprjrJtXLO"
   }
  ],
  "ready": {
-  "cid": "17957825994085116",
-  "post": "ig/lampkrug/18053010035830022",
-  "caption": "Когда подруга знакомит со своим парнем",
-  "at": 1797673344.1609812
+  "cid": "17957837673085116",
+  "post": "ig/wedmydblya/18138989960500126",
+  "caption": "Когда запретили десерт до супа",
+  "at": 1797676966.3137498
  },
  "short": [
   "ig/lampkrug/18179101348457238",
