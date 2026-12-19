@@ -118,7 +118,8 @@
   "ig/tapoch_kaa/18139874176672587",
   "ig/wedmydblya/18081721574445618",
   "ig/lampkrug/18031016762951713",
-  "ig/wedmydblya/17949432891391119"
+  "ig/wedmydblya/17949432891391119",
+  "ig/reelvaultru/18156349204542016"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -239,7 +240,8 @@
   "07c5a494c0e0e534",
   "691c8b66380f331f",
   "f9d8c987b0c2e6f8",
-  "696939894969191f"
+  "696939894969191f",
+  "61c0e4f4eeaeae41"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1043,9 +1045,15 @@
    "media_id": "17949000807394010",
    "link": "https://www.instagram.com/reel/DhGh2NGRVt7/",
    "time": "2026-12-19 05:41"
+  },
+  {
+   "post": "ig/wedmydblya/17949432891391119",
+   "media_id": "17899706004618294",
+   "link": "https://www.instagram.com/reel/DhHmlpxv-iu/",
+   "time": "2026-12-19 06:40"
   }
  ],
- "runs": 113,
+ "runs": 114,
  "token_checked": "2026-12-19",
  "frames": [
   {
@@ -6274,13 +6282,49 @@
     "3a91317271383436"
    ],
    "a": "pFBbrSyht8VSGqlGpNTCT8m4WdysM1MzvMzNq1Jin5FhFuouFJZ5YyoeVeGYVWPO1Xm8lkJGoOsDvHheIjOVo8lMEqs5sF1cpZHLSx62JLqaUWoMFbZt7OTcGmvLVqm1rHF1m1dDq7NRvNLiCEnJiywbllapBgTgSNrDLLe8nYVT2eWmSEhbnDRzvsKTqWP5Bn8fj7G8aLmmQhtFpJkSN8b5ZlDZCLO0WlZsy9Tpb1A0MkitrvK5Qrefa9SWccilWkq3pVE+phpuNZXsSJlKbbTSU0JnvEgXRcaz8pxFLjyF0ljFsUquskwvU52j8H1ImySkRVurRlitRUgqEh1M1bnUTi27wVYdaXqn0tMJNj3bcM3CGk0ZzaYyy8ipZeSShm26tnwEsUresmwvE13emSvK5dF4RrEHEtxLKC8lZLK3wJHkTrtNnrZQpEFJtac2uFc23LcgW0NZB+XytqYTbyuYV5NFZ+mYbGBaTqyPtqRzWKxH2nhIvZq1ZkYxSqa1hYxqlkqsy+xHNXSVPVo="
+  },
+  {
+   "post": "ig/reelvaultru/18156349204542016",
+   "h": [
+    "23424d62c086af93",
+    "c270d13dbdd39313",
+    "e0c166f6ef6f6e4f",
+    "2001b2bc7c797b7f",
+    "860694b0e3cbdbda",
+    "b02803107496f597",
+    "f0360f415858dc5c",
+    "d0c93b0c60605071",
+    "ce4c1f86b0b0a8b9",
+    "3cb80f113456d5d6",
+    "6ff80f0374b6a4ad",
+    "390d01083a5ad6db",
+    "c580f1e5ededfd6d",
+    "c0c8f1e5e5ff6d27",
+    "6068f1f2f67eb619",
+    "31b0f23c797b7fd3",
+    "8190e3cbdbda9bde",
+    "418c29696bed6898",
+    "1081c1a1e561198c",
+    "77084160c2703408",
+    "0f01983a6b72fb79",
+    "333b03883a4b52db",
+    "4308b8b91e84a232",
+    "0248581a42f2f048",
+    "0044781a42f2d0c8",
+    "2060780e62f2d04c",
+    "00a8701ce2e2d0d8",
+    "0088703cc4e4a191",
+    "202044073879f466",
+    "848cc1e0cedf7d9c"
+   ],
+   "a": "DFNsT/SA3KArmaNyTEWY1GcqY7mOVpRKsaBanY1YQiOlxLa7UZzrYQ5NtLdKB7Wxg0tN3SlU9KpatWG7S0+NZraoMSPm1EyGU4m2FG7JVa6MN1OQpOlXZqpLo7Q0Q6i9lWXURsoeeSk1xduyjITlknNa5KmMZVqLRSusxNrU1lZ4qXFW50iMaSoNxNZztsY6PSm6xDTcpB1bI1LOm3mpRm290qtHYstalSVmUYqrtOyK6re1TVkbJa62M2TVKWrNNtGVtqokWIlvpZlcOE9tsBZlsIvVPCuzlMmz0WksMrCtQj2wmq5hjklpkho="
   }
  ],
  "ready": {
-  "cid": "17957775333085116",
-  "post": "ig/wedmydblya/17949432891391119",
-  "caption": "POV: отгадываешь слова",
-  "at": 1797658975.1215703
+  "cid": "17957789328085116",
+  "post": "ig/reelvaultru/18156349204542016",
+  "caption": "Главное, чтобы самогонка не сгорела",
+  "at": 1797662527.0950162
  },
  "short": [
   "ig/lampkrug/18179101348457238",

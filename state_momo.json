@@ -252,7 +252,8 @@
   "ig/tapoch_kaa/17887665996527214",
   "ig/moatdipamir/17924902800465276",
   "ig/lampkrug/17993357802089109",
-  "ig/tapoch_kaa/18116504450635258"
+  "ig/tapoch_kaa/18116504450635258",
+  "ig/tapoch_kaa/18125727721985793"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -508,7 +509,8 @@
   "a379487c78f57430",
   "9b9b5b3b3d5f7f1f",
   "cf8f9e5f7ffeecf8",
-  "3362a6dec9c06261"
+  "3362a6dec9c06261",
+  "8f25418889c1c7cc"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -711,7 +713,8 @@
   "ig/bersokrug/18011281121991172",
   "ig/miko_mka/18457394062130745",
   "ig/playr.ok/18124148708597521",
-  "ig/wedmydblya/17901532671417938"
+  "ig/wedmydblya/17901532671417938",
+  "ig/tapoch_kaa/18121183507831523"
  ],
  "posted": [
   {
@@ -2110,43 +2113,23 @@
    "media_id": "18039119531673211",
    "link": "https://www.instagram.com/reel/DhGiT8fROjm/",
    "time": "2026-12-19 05:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18116504450635258",
+   "media_id": "18187971490378957",
+   "link": "https://www.instagram.com/reel/DhHmy6qh23A/",
+   "time": "2026-12-19 06:41"
   }
  ],
  "token_checked": "2026-12-19",
- "runs": 223,
+ "runs": 224,
  "ready": {
-  "cid": "17959560696055818",
-  "post": "ig/tapoch_kaa/18116504450635258",
-  "caption": "POV: друг застрял в текстурах",
-  "at": 1797659089.9391987
+  "cid": "17959571013055818",
+  "post": "ig/tapoch_kaa/18125727721985793",
+  "caption": "Мужики я смог!",
+  "at": 1797662573.2490916
  },
  "frames": [
-  {
-   "post": "ig/bino.reels/18081542981425596",
-   "h": [
-    "62464f8f4e060648",
-    "a5a7df9e98181c9c",
-    "6158981818485878",
-    "420f0c1c0e0e1533",
-    "83276e64041c3032",
-    "c00332084ce14040",
-    "e06c6563e3e3b0d1",
-    "4438a74383cf83b1",
-    "606c9e2f6f6f47e7",
-    "1f1e3949483c31c9",
-    "b93fb7e165861e58",
-    "59bcb3d1e9e3e3f8",
-    "8b96d6675fdfc7c7",
-    "f1303a8ac9333f39",
-    "244713139692d84a",
-    "03010d0958788c84",
-    "3b810984140c2c83",
-    "e4e3313d8f667f73",
-    "164dcfef7f66464c",
-    "96ec6fa73e7e1e8e"
-   ],
-   "a": "mKgxkU5CmiZZmSVnr4lslVUp2k6ysITDuTRvaqJVKcWWK1m9wlY+t8nJc6TVUrIitCxLXZgybu3G81vEdtO5PYkmXpk0SWn2lVprrcpItbpGTFixtkSqq1FXS612Zp2JtrZDdX3qgsWqmjGtSq1W3bVSHlLDECmi9l1U25oia5hVca6rrWYqRTUqSpnuxhUl8DCN3bsiRtWjCnap"
-  },
   {
    "post": "ig/kloperisos/18135758671813067",
    "h": [
@@ -10294,6 +10277,37 @@
     "85c57199838766a6"
    ],
    "a": "au3rxF9dwA4k9dm6NW3aksJONeM68aoqXZtpqJZ2y/tS2V7xrSbKFib9G27kyRtSdhWjraxS2cc0Omqtywg11A1rGJJJOTZHlUTqMnWt1VZJtarGtoigKZXVZkPJtTJLa5Y0QqZN9TTK6LUuKxNG1TS5q1zSU5QybkRTuakWqW4xc05l1oqtqdRUJakrba3W1lKWSsnxa7VVxqSaTERmajLdSqqmcWVC2blmTatiq44n21WgWUqWpKqzU713w2oImXZKsbJZbKwVbaWiQ5F7wax5Wq+lUtXvZaVqWqor2VVptbVajplptathUq+UmlTGmlE18iYdSq6qyq6VVd6naarSSq+KCKQGtEdToVsqypiT2LVspZxSw22X5bhaJe1bo87SNma1kUrYzOJpFZZ1UZqqquxVtSpKHSVDo1dLabVK2bZqVlblXda2qsNNY6yuiYlu3aJm4akc26gtLrOp1lVdEqplTKthWnrKoNVVtZNqLIMk9drlzQ=="
+  },
+  {
+   "post": "ig/tapoch_kaa/18125727721985793",
+   "h": [
+    "a8f0e1415862c1c3",
+    "a0c0ca8c1c0cc281",
+    "8e804a1919010186",
+    "8ec2c1c979e1e1e7",
+    "82210c8c848080c3",
+    "a2408646060e48f0",
+    "a2008646060cc081",
+    "82408606865ed881",
+    "82008686834e38f1",
+    "82000424c6cc8503",
+    "e6f0c161079cd8e1",
+    "e6e8c061118ed8d1",
+    "c6d0c17101c6d8d1",
+    "82d0f18347ccd1e3",
+    "8290c3e3e3c0c1c0",
+    "82b0d286828686c0",
+    "8230d3c3c3c282c0",
+    "82b0c24666c0c0c1",
+    "82a083e3038e9083",
+    "82208282c3473cb0",
+    "8220c2866666c040",
+    "8220c6c636a0c083",
+    "8220c44436a080c3",
+    "82608486468084c1",
+    "c230060686848899"
+   ],
+   "a": "tR4KLWl2tZIMu94ZRWiqp1Kc7XIkhV08tFs6VsnrS8+eYCmzhlx1ZNSbabUwKy2Sk6gkl0lr7khKFjVqaDVfqqqVFRjQ2S81uW1KY3nEla1KSjIlbLSVqmrXPGWhMlLJ6LU14tg4gcdazo25aVkSYig2UZWWmmtEnIlne0+1jmpxmXkvxLWOWrDSX52lqkoVrFFWDOXJOT22kt7LayaVVWFJXJfqarGbVrZHbZrG0+opRm2iUL1rZdZTuqisFI9aUys="
   }
  ],
  "short": [

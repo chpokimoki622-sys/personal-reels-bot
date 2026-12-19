@@ -14,7 +14,8 @@
   "ig/bersokrug/18158297806542338",
   "ig/tapoch_kaa/18113773403263743",
   "ig/tapoch_kaa/17991976076881417",
-  "ig/lampkrug/18122578463107685"
+  "ig/lampkrug/18122578463107685",
+  "ig/tapoch_kaa/18135863938877701"
  ],
  "hashes": [],
  "rejected": [],
@@ -138,7 +139,15 @@
    "from": "Дракоша",
    "time": "2026-12-18 18:47",
    "qday": "2026-12-18"
+  },
+  {
+   "post": "ig/tapoch_kaa/18135863938877701",
+   "media_id": "Mt6jCSUcy68",
+   "link": "https://youtube.com/shorts/Mt6jCSUcy68",
+   "from": "Дельфи",
+   "time": "2026-12-19 06:45",
+   "qday": "2026-12-18"
   }
  ],
- "runs": 15
+ "runs": 16
 }

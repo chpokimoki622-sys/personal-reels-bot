@@ -173,7 +173,8 @@
   "ig/tapoch_kaa/18124584139980038",
   "ig/lampkrug/18122578463107685",
   "ig/wedmydblya/18113862986620214",
-  "ig/tapoch_kaa/18619813756070275"
+  "ig/tapoch_kaa/18619813756070275",
+  "ig/playr.ok/18112886972564311"
  ],
  "hashes": [
   "181c181818183c30",
@@ -349,7 +350,8 @@
   "23e9e0c0c0d0d584",
   "e6e3b930398982e2",
   "4b66647060633307",
-  "3361c3e3c1652334"
+  "3361c3e3c1652334",
+  "b29e9e3c3e77e6f4"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -529,7 +531,11 @@
   "ig/moatdipamir/18477514438188702",
   "ig/moatdipamir/18087809060708649",
   "ig/tapoch_kaa/17963911362279812",
-  "ig/moatdipamir/18227687029352142"
+  "ig/moatdipamir/18227687029352142",
+  "ig/krugooc/17960662338275756",
+  "ig/wedmydblya/18232488256339988",
+  "ig/wedmydblya/17893060359624826",
+  "ig/funasta02/18116954207263191"
  ],
  "posted": [
   {
@@ -1515,15 +1521,21 @@
    "media_id": "17918751666287410",
    "link": "https://www.instagram.com/reel/DhGivtNRQSn/",
    "time": "2026-12-19 05:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18619813756070275",
+   "media_id": "18135279619697431",
+   "link": "https://www.instagram.com/reel/DhHnPJauJgN/",
+   "time": "2026-12-19 06:41"
   }
  ],
- "runs": 196,
+ "runs": 197,
  "token_checked": "2026-12-19",
  "ready": {
-  "cid": "18006113018840354",
-  "post": "ig/tapoch_kaa/18619813756070275",
-  "caption": "Когда решил очистить этот город",
-  "at": 1797659315.7115366
+  "cid": "18006131996840354",
+  "post": "ig/playr.ok/18112886972564311",
+  "caption": "Когда домашняя овца решила показать характер",
+  "at": 1797662687.8733919
  },
  "frames": [
   {
@@ -8321,6 +8333,37 @@
     "a793870667636734"
    ],
    "a": "Wml1likJnfAq5FUj6hizvErntR910OJyGaxKzpUFomtdMO3ZGq6UR+tzmalt+P3MlyFK96P4fY10LlYyr91VbMrDtJFbM+2rEk2l2jpstNLLlTV5ZCeaMWktxjrR6AmRlOZnTLhMtZmOUlvMUrMtWbSvNJvNZMoTFWyrkVenIm/duStFcrrMQkm0bY1WW2s1la3UMjfb6cxaVJW5oim55k1TTbWi5mVclJwphiTiljVrqxZv6Vg0rVLHrbiC11Z4lcNqIMlcULsqH51GlWHqoQne05GTJaRmb6pRUarn7QoVN1LIy6HLQ61qNeQmO9pQqaBV8VKurRBW47wDqVysuVpr1KER3qezeqHvStjnkbIuSUgdUNKsmqYxUS+2sExG6NDbOp2KKiMdRBqspjFSw22ISdlUsrYKk3Js/aM5LE4dzDYx85pTzKxnW1rpqFzjwLg3DbahX8OpWNtiskRSr60fYqLkvbNcHG4jNe2p5LOVWmrGmhgtN9LF3TosrVKqlTeq2VFtWNgWsjK5U0atWjPtW2Sk41u5ZSnS2i2P5GCaQ0Vv"
+  },
+  {
+   "post": "ig/playr.ok/18112886972564311",
+   "h": [
+    "76737073737078f1",
+    "3b793e7f5efeffef",
+    "3b333e5f5ff3f7f7",
+    "9d9d3c3f2f77f3e2",
+    "f8313135373f3eff",
+    "18b82573773f7c7e",
+    "4c5eb765676f7f7e",
+    "664fcda666e5e7cf",
+    "6c4c4ccca77271f7",
+    "28db189cb9393838",
+    "d89f968e2c397172",
+    "99981e3c7969a1f3",
+    "cc9c9a367445f1f3",
+    "8e9d9fb232607979",
+    "2e3e59616646f5f3",
+    "4dedeebce46627a6",
+    "e3c3e3fbdb6ee3c3",
+    "2b313939383c182e",
+    "c3b098d8d9e2647c",
+    "b4bec0cce4c8d0e8",
+    "6de5c7c7c6e78324",
+    "9e97df9d3c8fc7c7",
+    "7cfcbc931b8b1307",
+    "18383e0d1f1b0f0f",
+    "1656def633323e37"
+   ],
+   "a": "MEu1AWyWyHhSzauaTwpizLGVTldCbrkhhCRGHCWtSVkSdpiThZQ5QWJ7ID2VvttSTCnnZJS5GdMCrlRdDTe2YUmssbpObFFaqdYcq84d9RR5YpXubjnLqWBOp6UQpJFSM/OW2khbrW3TajVRnNs7qcJULAnzpCrbmGvPFlydc2qpNIarXdx5pEZJmdO2dJitjkNj6rwl10o0yclXihdbrGdxpJUyzjekWlvlqI7ZMqUZW2JYT0txs8+sOOfVUuaUnGnLFw=="
   }
  ],
  "short": [
