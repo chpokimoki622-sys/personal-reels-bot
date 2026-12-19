@@ -180,7 +180,8 @@
   "ig/lampkrug/18135746620772928",
   "ig/lampkrug/18001941227834919",
   "ig/tapoch_kaa/17881246446637342",
-  "ig/wedmydblya/18139106179735726"
+  "ig/wedmydblya/18139106179735726",
+  "ig/lampkrug/18445581091180782"
  ],
  "hashes": [
   "181c181818183c30",
@@ -363,7 +364,8 @@
   "c7c6c66226c6e6f4",
   "f194e42d91b29ee8",
   "b1b19190d0c1e1e4",
-  "b33333d696233113"
+  "b33333d696233113",
+  "e8ec3e7c2c2caca4"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -554,7 +556,11 @@
   "ig/tapoch_kaa/18080921513743191",
   "ig/bersokrug/18127706843057091",
   "ig/tapoch_kaa/18123067502048620",
-  "ig/wedmydblya/18078596219770451"
+  "ig/wedmydblya/18078596219770451",
+  "ig/wedmydblya/18002909157040342",
+  "ig/wedmydblya/18133205818646042",
+  "ig/spider_mem_fun/18148036795612702",
+  "ig/krugooc/18108707354530987"
  ],
  "posted": [
   {
@@ -1582,15 +1588,21 @@
    "media_id": "18194392768418571",
    "link": "https://www.instagram.com/reel/DhIQDA5Bjet/",
    "time": "2026-12-19 12:41"
+  },
+  {
+   "post": "ig/wedmydblya/18139106179735726",
+   "media_id": "18133927258847930",
+   "link": "https://www.instagram.com/reel/DhIXfxAps49/",
+   "time": "2026-12-19 13:41"
   }
  ],
- "runs": 203,
+ "runs": 204,
  "token_checked": "2026-12-19",
  "ready": {
-  "cid": "18006218975840354",
-  "post": "ig/wedmydblya/18139106179735726",
-  "caption": "Когда объясняешь мем на пальцах",
-  "at": 1797684613.8810167
+  "cid": "18006234011840354",
+  "post": "ig/lampkrug/18445581091180782",
+  "caption": "POV: решил проверить у всех телефон",
+  "at": 1797688003.6904688
  },
  "frames": [
   {
@@ -8658,6 +8670,47 @@
     "9c9c88cccedc9c38"
    ],
    "a": "I6orWKTj0gSqjqVZbbHWqFZKTWfRXgqZNvLm3il91zI9j1ItkWiaFKK5balt4y3S1axWecpHomqLxqQ2TuHRnU4iPeZaEiPV0itWTuupiRKtoFSWiq8qRynelRlVoJBYS60WD3UV8Zzs5r0xK97UnV7Z6q4raQ9XaZmpodPCll7WZbYyWtyhyaYxbTOSYkierXYJS8ZVVm2RjtK2KbTVWC2j3RSyr1ocxSRVWSrqUhWlYTlyZlqdla5KYbXaTpEsVfMkj5ZY6dFp2NFGVE/sLMrwMqq3Sj19ximaY802a79C3zPfqNL9OadX0m5a8hjPcY5plI6YRmZrIZW36icq0JTJTSSWWEZhcZrxvOcp"
+  },
+  {
+   "post": "ig/lampkrug/18445581091180782",
+   "h": [
+    "cb5f7f1b795f4f86",
+    "e6b6b7b76f666e2e",
+    "6c6e6e6efe6ece17",
+    "cd6e6e566ebc9e1e",
+    "6d6e2eeedc6c2d3c",
+    "6e6e2eeedc6c7c3c",
+    "6c6e6eeedc6c6c3c",
+    "e4e4a77e7e2c3c3c",
+    "6ee4a7a67f2e3c34",
+    "e6a6a7f7373c3c3c",
+    "e6a7b6773cb63e1e",
+    "868a0b0f8f0f0f0f",
+    "c68e8b8b0f8e0e0e",
+    "eec2838f8b8b8b91",
+    "e64b8a828383979d",
+    "e64b0b8b8383a399",
+    "e64b0f0b4b4b5f1d",
+    "66cb8b8b9b8b8f8f",
+    "63c3c58787cf4f07",
+    "670597d7cfcece6e",
+    "8d1111131393991a",
+    "8d1d153634141e1e",
+    "392f393f272f3e3e",
+    "392d29371b1f1f1d",
+    "2d291d373f3f5d5d",
+    "1b7b573f1d797f77",
+    "b7f7b72e664e4e4d",
+    "cd4e4ece4e4e5e9f",
+    "999b9c9c9cbd993e",
+    "3131791c8cb4846f",
+    "9898d8c86c6c6767",
+    "b3fb998da5846464",
+    "b39c9fe76389c993",
+    "323fe3f1d656174e",
+    "0f7f7f7f7f2e2c3c"
+   ],
+   "a": "plhTJbEqY8OMPLBU3ipjxTWd6yn4lkNqxmo5lZwJYwacJGR3sWvcxm6NU8lvddbqSpmtZfPGQ5ycihFq45XOYjl9Od3lk9goTHWmNFvqK8itne2s6hKxH0d6nOQ9lTipEcnnVNtcLrLENJFib5LSaphNhZ1aozm100pZpaV2p5rb2VxDtjkTuktEDe/UNip56oHQi4QVM3XMsmIKYVXe6inVkoqxYFqdJvZcNZJd43zM4rzVmdVba6acOAtjqsa8p5OMHTNmVHK3TSmxzsKYSsqyJ2WzT2lZnNVSsokpSCK2WFPhbsbI9h7o5WPDDprgnawiU1YtOdLKqGTNlSaq0Uo+cVhWbco6QyI91b2nquo="
   }
  ],
  "short": [

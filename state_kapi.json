@@ -125,7 +125,8 @@
   "ig/lampkrug/18053010035830022",
   "ig/wedmydblya/18138989960500126",
   "ig/miko_mka/17938906077421200",
-  "ig/tapoch_kaa/18133747520489442"
+  "ig/tapoch_kaa/18133747520489442",
+  "ig/tapoch_kaa/18660403063018132"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -253,7 +254,8 @@
   "e49293131313b6f0",
   "1b8bcfce8e28691f",
   "b0988b030797cec0",
-  "3775f4e86de5f1f0"
+  "3775f4e86de5f1f0",
+  "9b99d9ccc8d8dc1c"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -413,7 +415,8 @@
   "ig/moatdipamir/18118790360132637",
   "ig/lampkrug/18120114176142529",
   "ig/wedmydblya/17897087952686259",
-  "ig/cool_kryg/17989267416130308"
+  "ig/cool_kryg/17989267416130308",
+  "ig/moatdipamir/17980552761177329"
  ],
  "posted": [
   {
@@ -1105,9 +1108,15 @@
    "media_id": "18085108886746431",
    "link": "https://www.instagram.com/reel/DhIPtXcBy5K/",
    "time": "2026-12-19 12:40"
+  },
+  {
+   "post": "ig/tapoch_kaa/18133747520489442",
+   "media_id": "17939302248141953",
+   "link": "https://www.instagram.com/reel/DhIWlp5BCIG/",
+   "time": "2026-12-19 13:40"
   }
  ],
- "runs": 120,
+ "runs": 121,
  "token_checked": "2026-12-19",
  "frames": [
   {
@@ -6604,13 +6613,48 @@
     "b1b0bc382864e2b2"
    ],
    "a": "iyUZKl6KkrRxW4oMpPJ5q7JKIlRN2RCrZJIraZJGTTRTzavOWDOkVrNOUqVMgbZaSeVatqOWtwhM47a6WU1ZFcfyJly2iLaDWfWjOA7Nw5Y2ZaubVHRu3ajQ81NdiZa8Skdvq7x5UEnXtqFNYxlZtqRLmLxXOEtiqzVWNVLupN65KSmpxlSoxjIZW+bHvGgyUlOlrK6USipSWSmtpZJcb7M6TMQtO69W14miFpCsW1VNUhJlpLUJa1GWvNNbwHPJxlQ4Z9d4T6ox1ZBuOYPOIZRY7O6mVUnCyTYiGZY0zdZtKlLrqEzYFLOKaWU="
+  },
+  {
+   "post": "ig/tapoch_kaa/18660403063018132",
+   "h": [
+    "2e3c16ac8c8898be",
+    "2e3c16ac8c88989e",
+    "2e3c16ac8c88989e",
+    "2e3c168e8c88989e",
+    "3e3c16ae8c88989e",
+    "3e3c168e8c88989e",
+    "3e3c12ae8c888c9e",
+    "9d1e32f3e4c8c95a",
+    "9d0e626be8c8d95a",
+    "9d1e72e3ecc0e95a",
+    "9d1e76b32000d11b",
+    "9d0e62038090317b",
+    "9d1e06033070616b",
+    "9d1e268360e2e16a",
+    "9d0e26c30800c1e3",
+    "9d1e52d3f8c84862",
+    "9d0e6e5be4642462",
+    "9d0e1aa3b060f0fa",
+    "9d0e1ec3c0307172",
+    "9d0e0e83c0883172",
+    "9d1e06c3c0b03072",
+    "9d0e06c380b0707a",
+    "9d0e06a388b8387a",
+    "9d1e064310187372",
+    "9d1e26032010f173",
+    "9d0e363300207173",
+    "9d1e522380086462",
+    "9d0e2293986ee6c3",
+    "9d1e26a39038c663"
+   ],
+   "a": "o9Raw6RWpqUZKkrhaanWkmltpVDmqlvtXRIjiLNkVFNiPWmtmlKVW+q0xmpZ2rYUleHV0TJvLdQ7Kpq2rcnUqzXZKHWKYloWYl+WqcWhSs1q2jS1mYZnITaqQ1QY271w06Ylxcyqu1PBJUrAOgxFr4rQoapO5dQWRGWrmIxqcpUFYdqeK+lNUlla15ElVd6i1Fy7X0zoJ2ZDo5WNqpJGtzFlZjpVlQldurTlagiV7NYzS5liYpSVaU6r0dg2zSM3zMqxJFYha8k0VYqqtWp5lZ5rIZfeeiWlGp2pZFZbjb9lwKpU"
   }
  ],
  "ready": {
-  "cid": "17957869128085116",
-  "post": "ig/tapoch_kaa/18133747520489442",
-  "caption": "Когда вампир пришел в ресторан",
-  "at": 1797684141.1272898
+  "cid": "17957885961085116",
+  "post": "ig/tapoch_kaa/18660403063018132",
+  "caption": "POV: ты разговариваешь во сне",
+  "at": 1797687747.0463872
  },
  "short": [
   "ig/lampkrug/18179101348457238",
