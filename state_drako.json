@@ -181,7 +181,8 @@
   "ig/lampkrug/18001941227834919",
   "ig/tapoch_kaa/17881246446637342",
   "ig/wedmydblya/18139106179735726",
-  "ig/lampkrug/18445581091180782"
+  "ig/lampkrug/18445581091180782",
+  "ig/wedmydblya/17929741392205852"
  ],
  "hashes": [
   "181c181818183c30",
@@ -365,7 +366,8 @@
   "f194e42d91b29ee8",
   "b1b19190d0c1e1e4",
   "b33333d696233113",
-  "e8ec3e7c2c2caca4"
+  "e8ec3e7c2c2caca4",
+  "33616b338fd1150f"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1594,15 +1596,21 @@
    "media_id": "18133927258847930",
    "link": "https://www.instagram.com/reel/DhIXfxAps49/",
    "time": "2026-12-19 13:41"
+  },
+  {
+   "post": "ig/lampkrug/18445581091180782",
+   "media_id": "18092390258309682",
+   "link": "https://www.instagram.com/reel/DhId8yRqXra/",
+   "time": "2026-12-19 14:41"
   }
  ],
- "runs": 204,
+ "runs": 205,
  "token_checked": "2026-12-19",
  "ready": {
-  "cid": "18006234011840354",
-  "post": "ig/lampkrug/18445581091180782",
-  "caption": "POV: решил проверить у всех телефон",
-  "at": 1797688003.6904688
+  "cid": "18006254534840354",
+  "post": "ig/wedmydblya/17929741392205852",
+  "caption": "Когда учишь кота разговаривать",
+  "at": 1797692057.7810493
  },
  "frames": [
   {
@@ -8711,6 +8719,44 @@
     "0f7f7f7f7f2e2c3c"
    ],
    "a": "plhTJbEqY8OMPLBU3ipjxTWd6yn4lkNqxmo5lZwJYwacJGR3sWvcxm6NU8lvddbqSpmtZfPGQ5ycihFq45XOYjl9Od3lk9goTHWmNFvqK8itne2s6hKxH0d6nOQ9lTipEcnnVNtcLrLENJFib5LSaphNhZ1aozm100pZpaV2p5rb2VxDtjkTuktEDe/UNip56oHQi4QVM3XMsmIKYVXe6inVkoqxYFqdJvZcNZJd43zM4rzVmdVba6acOAtjqsa8p5OMHTNmVHK3TSmxzsKYSsqyJ2WzT2lZnNVSsokpSCK2WFPhbsbI9h7o5WPDDprgnawiU1YtOdLKqGTNlSaq0Uo+cVhWbco6QyI91b2nquo="
+  },
+  {
+   "post": "ig/wedmydblya/17929741392205852",
+   "h": [
+    "5a68282a1ea08183",
+    "d0d5b733a6c69961",
+    "694c7937ac9a124f",
+    "a1a73326c6992148",
+    "696a674e943163da",
+    "94b733b3e6c8b165",
+    "54d39991f36c5810",
+    "81509795b3b3ee4c",
+    "81e3df97973332a6",
+    "862e39ad9e3b77c7",
+    "9a9236b6ddcba2b6",
+    "5435646c2d9bd64d",
+    "d51566243c9bc62c",
+    "a05b9b99d3652c9a",
+    "a35197b3b3e65811",
+    "a279afa333a6ceb9",
+    "aa59b7b533b7ee4c",
+    "68d7b531b3e74c18",
+    "e82e6b6766deb961",
+    "798303a2beafad8d",
+    "3e9786144c4d6533",
+    "b5cce1a9ae23674c",
+    "aacaf15e56cf9d29",
+    "e1594fd3c7cc8d31",
+    "d39339b1b3cddcb0",
+    "499cd8d972664cb3",
+    "9d8cd9f8634f4c39",
+    "cc783527869c1c1f",
+    "dc792727ae989c9e",
+    "acb9f246cc583131",
+    "79332e9c991d47e3",
+    "d3de6fcd93a7535f"
+   ],
+   "a": "alpukbXDyWaTPmY5LtPZsHBWkVbmpFeqjanNSUulro1NS/pZIrOSZu5HRaWHudZkJMnbFyxS1Umq7F+Sdbosu8peVcc19coR2u7VJmlNl6FWrDhbJbPYbMNabM2l7dpSUlNpuKamtaR6jZnX1pIZWQziOzV11pQ6KqRE7CtakdmCJ9IuaTZEybHUozUMVWMWtqalrcvdTFePG5pjWoWjdhW7twyauM9CG8/IqeYkOHsykoctF2XMjPdZy4embNskJNdpu/xSK61SIapOVVfkhpqpdWVNWqkmFcm6Imqe11nD2DyvIrU5pu7WdC/VcKvJrNZ6IWFy20w="
   }
  ],
  "short": [

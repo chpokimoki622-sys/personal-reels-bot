@@ -18,7 +18,8 @@
   "ig/tapoch_kaa/18135863938877701",
   "ig/moatdipamir/18400473700166589",
   "ig/spider_mem_fun/18292380721290498",
-  "ig/wedmydblya/18032268173864179"
+  "ig/wedmydblya/18032268173864179",
+  "ig/wedmydblya/17929741392205852"
  ],
  "hashes": [],
  "rejected": [],
@@ -174,7 +175,15 @@
    "from": "Дельфи",
    "time": "2026-12-19 12:50",
    "qday": "2026-12-19"
+  },
+  {
+   "post": "ig/wedmydblya/17929741392205852",
+   "media_id": "Gtt_Nt35h-w",
+   "link": "https://youtube.com/shorts/Gtt_Nt35h-w",
+   "from": "Дракоша",
+   "time": "2026-12-19 14:54",
+   "qday": "2026-12-19"
   }
  ],
- "runs": 19
+ "runs": 20
 }
