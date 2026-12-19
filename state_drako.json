@@ -179,7 +179,8 @@
   "ig/lampkrug/17993060414882149",
   "ig/lampkrug/18135746620772928",
   "ig/lampkrug/18001941227834919",
-  "ig/tapoch_kaa/17881246446637342"
+  "ig/tapoch_kaa/17881246446637342",
+  "ig/wedmydblya/18139106179735726"
  ],
  "hashes": [
   "181c181818183c30",
@@ -361,7 +362,8 @@
   "f0c06a7ed0f2fee8",
   "c7c6c66226c6e6f4",
   "f194e42d91b29ee8",
-  "b1b19190d0c1e1e4"
+  "b1b19190d0c1e1e4",
+  "b33333d696233113"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -551,7 +553,8 @@
   "ig/menbomz67/18024842885973277",
   "ig/tapoch_kaa/18080921513743191",
   "ig/bersokrug/18127706843057091",
-  "ig/tapoch_kaa/18123067502048620"
+  "ig/tapoch_kaa/18123067502048620",
+  "ig/wedmydblya/18078596219770451"
  ],
  "posted": [
   {
@@ -1573,15 +1576,21 @@
    "media_id": "17973570819192175",
    "link": "https://www.instagram.com/reel/DhIJOJhPIf4/",
    "time": "2026-12-19 11:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/17881246446637342",
+   "media_id": "18194392768418571",
+   "link": "https://www.instagram.com/reel/DhIQDA5Bjet/",
+   "time": "2026-12-19 12:41"
   }
  ],
- "runs": 202,
+ "runs": 203,
  "token_checked": "2026-12-19",
  "ready": {
-  "cid": "18006198554840354",
-  "post": "ig/tapoch_kaa/17881246446637342",
-  "caption": "POV: отпросилась с ночевкой",
-  "at": 1797680710.800119
+  "cid": "18006218975840354",
+  "post": "ig/wedmydblya/18139106179735726",
+  "caption": "Когда объясняешь мем на пальцах",
+  "at": 1797684613.8810167
  },
  "frames": [
   {
@@ -8609,6 +8618,46 @@
     "5a382e76564e0e3b"
    ],
    "a": "jqhpWLSfSyFSRBWSKo2FfvMuTpF6kpVK1UUq8np4NR5q08XsF8nDcoU9WIWVR7KLaL63YkNznSU203Q65eaKkQJbJY9jpYsSzluYtDoFZoplPRZiCUf6sGdbRrVD1r1LI62Mahidc8HiiIWbDkf8ZNpKZ3FZlKVqMZGqlEqmhdl3Xd0i7RTy2hInTyy33Yw1nOpZdGPaGclN8o4VVHWqydu41dK2bC6xKmrJyTLNZybd0enoFbXZFrG56qq34BqzZB7eMc1clRZe02ls"
+  },
+  {
+   "post": "ig/wedmydblya/18139106179735726",
+   "h": [
+    "59682c1666e08183",
+    "7373f317336544f0",
+    "7373f39333656cf0",
+    "7171f393336560f0",
+    "73719313336568f0",
+    "73719313316548f0",
+    "73719313316558f0",
+    "737197137145d0f0",
+    "ce8edcf9e4ccc89c",
+    "c6ce8cf8e6eecccb",
+    "3919197854d2d5dd",
+    "381919387ac2d9dd",
+    "381b19387acad9bd",
+    "381b19387acad9fd",
+    "181b19387acad9fd",
+    "181b19385bccded5",
+    "3809183878e8f0f0",
+    "3909183878e8f0f2",
+    "39309b11586ce4f0",
+    "3938929b1d7070e8",
+    "18189b9b30787278",
+    "39113065f3d9f0f0",
+    "1a080832d9e8f4f8",
+    "8c9c0dd399d9b4ee",
+    "8c9c84ccc5949c3c",
+    "3331307070d4f4f0",
+    "31313070f0f6f2f0",
+    "181838c3cd98b838",
+    "1818328b99983878",
+    "9818968b99983078",
+    "9818968b89981878",
+    "981c18cf8d913878",
+    "18180989982e2624",
+    "9c9c88cccedc9c38"
+   ],
+   "a": "I6orWKTj0gSqjqVZbbHWqFZKTWfRXgqZNvLm3il91zI9j1ItkWiaFKK5balt4y3S1axWecpHomqLxqQ2TuHRnU4iPeZaEiPV0itWTuupiRKtoFSWiq8qRynelRlVoJBYS60WD3UV8Zzs5r0xK97UnV7Z6q4raQ9XaZmpodPCll7WZbYyWtyhyaYxbTOSYkierXYJS8ZVVm2RjtK2KbTVWC2j3RSyr1ocxSRVWSrqUhWlYTlyZlqdla5KYbXaTpEsVfMkj5ZY6dFp2NFGVE/sLMrwMqq3Sj19ximaY802a79C3zPfqNL9OadX0m5a8hjPcY5plI6YRmZrIZW36icq0JTJTSSWWEZhcZrxvOcp"
   }
  ],
  "short": [

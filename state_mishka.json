@@ -17,7 +17,8 @@
   "ig/lampkrug/18122578463107685",
   "ig/tapoch_kaa/18135863938877701",
   "ig/moatdipamir/18400473700166589",
-  "ig/spider_mem_fun/18292380721290498"
+  "ig/spider_mem_fun/18292380721290498",
+  "ig/wedmydblya/18032268173864179"
  ],
  "hashes": [],
  "rejected": [],
@@ -165,7 +166,15 @@
    "from": "Момо",
    "time": "2026-12-19 10:45",
    "qday": "2026-12-19"
+  },
+  {
+   "post": "ig/wedmydblya/18032268173864179",
+   "media_id": "_mXJINJe8nA",
+   "link": "https://youtube.com/shorts/_mXJINJe8nA",
+   "from": "Дельфи",
+   "time": "2026-12-19 12:50",
+   "qday": "2026-12-19"
   }
  ],
- "runs": 18
+ "runs": 19
 }
