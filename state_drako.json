@@ -172,7 +172,8 @@
   "ig/tapoch_kaa/17991976076881417",
   "ig/tapoch_kaa/18124584139980038",
   "ig/lampkrug/18122578463107685",
-  "ig/wedmydblya/18113862986620214"
+  "ig/wedmydblya/18113862986620214",
+  "ig/tapoch_kaa/18619813756070275"
  ],
  "hashes": [
   "181c181818183c30",
@@ -347,7 +348,8 @@
   "e5e6b6b6f2f272d2",
   "23e9e0c0c0d0d584",
   "e6e3b930398982e2",
-  "4b66647060633307"
+  "4b66647060633307",
+  "3361c3e3c1652334"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1507,15 +1509,21 @@
    "media_id": "17943457518124903",
    "link": "https://www.instagram.com/reel/DhGbgPkijbP/",
    "time": "2026-12-18 19:41"
+  },
+  {
+   "post": "ig/wedmydblya/18113862986620214",
+   "media_id": "17918751666287410",
+   "link": "https://www.instagram.com/reel/DhGivtNRQSn/",
+   "time": "2026-12-19 05:41"
   }
  ],
- "runs": 195,
- "token_checked": "2026-12-18",
+ "runs": 196,
+ "token_checked": "2026-12-19",
  "ready": {
-  "cid": "18006002894840354",
-  "post": "ig/wedmydblya/18113862986620214",
-  "caption": "POV: попробовал слишком острое блюдо",
-  "at": 1797623406.3675153
+  "cid": "18006113018840354",
+  "post": "ig/tapoch_kaa/18619813756070275",
+  "caption": "Когда решил очистить этот город",
+  "at": 1797659315.7115366
  },
  "frames": [
   {
@@ -8259,6 +8267,60 @@
     "1838b899c0f4a405"
    ],
    "a": "qN5Rp2NSflKhrKVkVtNoq7NEvLPLdfNWRs96qClb2qSOUCGNVaipQi1fMqJVEj/tyrGRbmlTlqZRJ+hRC9u32KCdVnYNo4CS5uxrbJQGKogN92ehRFMrXG3hk16scVUL4hD5ThfqDbWyamKdwXUclIah+YtTWCyOU2jdMCLlSZuUSF5VsbKwTSubzHUrqkS3s05a5VIZdRfNdSrLNFTJP7fEVoAcMYquymk5oS7bokVc8uNYEp6tsdWockyMMYXaaG0TVW3uVuopJZdIW9UmqbxC3tAxqSoy1UdZvqVs2nmnXHDXzrEVRq9JYqzLizEqFxWuq9NRfcYnPw=="
+  },
+  {
+   "post": "ig/tapoch_kaa/18619813756070275",
+   "h": [
+    "a10849e1c0c0c2e8",
+    "20c841d180c2c2e8",
+    "20c865c180c6c2e8",
+    "30c844c1c2c2c268",
+    "b0cce48180c6c6e8",
+    "91c0ccc0c1c26264",
+    "98c8e6d2c0c2e268",
+    "0ed6f2d0c0c2c268",
+    "a6d6f0d0c0c2e268",
+    "a6d6f0d0c8c2e268",
+    "2ef6f0d0c8c3e268",
+    "2ef6f0d0c8c2c268",
+    "2ee6f0d0c8c2c2e8",
+    "31c44cc1c1c2c2e8",
+    "318048c4c1c6c2e8",
+    "90ccc8c080c2c2e8",
+    "8884f1d190c2c2e8",
+    "0ca4f1d190c6c6e8",
+    "a692f0d092c6c6e8",
+    "8490f1f192c2c2e8",
+    "84b0f1f1d2c2c6e8",
+    "8acc61a180c6c4c0",
+    "2198c981818785d1",
+    "724305918387c5d0",
+    "4111c3c3a1888a83",
+    "e32199838784c4d1",
+    "a158c983c4c4c4e9",
+    "2108898184c4c4e9",
+    "2381d983c5c5c4c9",
+    "0193838480c4c16d",
+    "a3a1c9c3036220a1",
+    "93c38680446560e2",
+    "8fa3070d89c0c141",
+    "47838707cdc040e1",
+    "c7a3870f88c141e1",
+    "86878f088ac141e1",
+    "c7a78705cc4065e1",
+    "478787054d6061e1",
+    "47938785456161e1",
+    "471387874d456161",
+    "4f8387860d4161e1",
+    "4793c787446161e1",
+    "d38b63c3a3317373",
+    "b3c9c38363736232",
+    "d349c3c363632236",
+    "d389c3c323733232",
+    "87c3874663676594",
+    "a793870667636734"
+   ],
+   "a": "Wml1likJnfAq5FUj6hizvErntR910OJyGaxKzpUFomtdMO3ZGq6UR+tzmalt+P3MlyFK96P4fY10LlYyr91VbMrDtJFbM+2rEk2l2jpstNLLlTV5ZCeaMWktxjrR6AmRlOZnTLhMtZmOUlvMUrMtWbSvNJvNZMoTFWyrkVenIm/duStFcrrMQkm0bY1WW2s1la3UMjfb6cxaVJW5oim55k1TTbWi5mVclJwphiTiljVrqxZv6Vg0rVLHrbiC11Z4lcNqIMlcULsqH51GlWHqoQne05GTJaRmb6pRUarn7QoVN1LIy6HLQ61qNeQmO9pQqaBV8VKurRBW47wDqVysuVpr1KER3qezeqHvStjnkbIuSUgdUNKsmqYxUS+2sExG6NDbOp2KKiMdRBqspjFSw22ISdlUsrYKk3Js/aM5LE4dzDYx85pTzKxnW1rpqFzjwLg3DbahX8OpWNtiskRSr60fYqLkvbNcHG4jNe2p5LOVWmrGmhgtN9LF3TosrVKqlTeq2VFtWNgWsjK5U0atWjPtW2Sk41u5ZSnS2i2P5GCaQ0Vv"
   }
  ],
  "short": [
