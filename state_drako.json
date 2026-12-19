@@ -186,7 +186,8 @@
   "ig/reel_flux/17902629366399221",
   "ig/reel_flux/18124859635938061",
   "ig/tapoch_kaa/18122978396016669",
-  "ig/tapoch_kaa/18381313954215863"
+  "ig/tapoch_kaa/18381313954215863",
+  "ig/lampkrug/18121021901109036"
  ],
  "hashes": [
   "181c181818183c30",
@@ -375,7 +376,8 @@
   "7975157c7c7c3c18",
   "070f078585912127",
   "e7edc5d9c838da26",
-  "c7c443c3c3e34290"
+  "c7c443c3c3e34290",
+  "d4d5d6e3e38fdef8"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1636,15 +1638,21 @@
    "media_id": "18151641049600244",
    "link": "https://www.instagram.com/reel/DhI5cbTqIU5/",
    "time": "2026-12-19 18:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18381313954215863",
+   "media_id": "18032593160875842",
+   "link": "https://www.instagram.com/reel/DhJAp3asCwH/",
+   "time": "2026-12-19 19:41"
   }
  ],
- "runs": 209,
+ "runs": 210,
  "token_checked": "2026-12-19",
  "ready": {
-  "cid": "18006313481840354",
-  "post": "ig/tapoch_kaa/18381313954215863",
-  "caption": "Когда играешь в симулятор уборщика",
-  "at": 1797706194.9503272
+  "cid": "18006324776840354",
+  "post": "ig/lampkrug/18121021901109036",
+  "caption": "POV: ультразвуковое УЗИ дома",
+  "at": 1797709967.7352564
  },
  "frames": [
   {
@@ -8965,6 +8973,60 @@
     "0c1d8c0c1d2c2632"
    ],
    "a": "V7OzpJaUS1u05JUSa2m0xscaOd9rHVJiFZvthpQmtpp2UyoWa6vR1RRi7bpUXVG4yq6paEuVp1updElrtkxttdHsHtdhspkxSpVWWXOtVFmUJmvDDjXCWjmkh8xE+btqrqTZtVfKrazymJpK2bFL1JJqVKe0mSoNZkHtojQ13dnTqmZstCZrk7PCplQp5Zc6Ld1TdbYpal1TyTLSV7WWYkyPvWPKfFWWrig5m7JUhKpJUWfcmDI7NLGDI1w5086SVmorLWTJVWpQk6ltrqbU1NkqIVcsqIvTkiw0V8GjTlq8RNV5KbWquVpSVmpWRq3lSYyUspk7KlVKK9TY09usZMVprZJq15bNU+e2WLWrqVVWZ7bqy3JjjbUZJVOTq8nSs1lmp2k0FUPc5pcWs2Rc3XQpqqmdYWOTumbtGlrbvXSGy/suqm3Yo5VsVXKplXLRpkZ3SaukJIrJ0pXNlNvbAldlaLfuUrEddaNcU1qKNZiqpg=="
+  },
+  {
+   "post": "ig/lampkrug/18121021901109036",
+   "h": [
+    "db5b5119f172c3de",
+    "92d3d1f0a2078fbf",
+    "25242f27a1c55b0f",
+    "2e252c27a3a1cf0f",
+    "36252427a3a1474f",
+    "362524a7a361c78f",
+    "2f272527a1e3cf8f",
+    "2d252425a3a74f0b",
+    "2e2c232169e8f01d",
+    "2e2d28218587d333",
+    "2e2d3313a5a3ce0c",
+    "2c2c2927a3a34e0c",
+    "2c2c2127a3a34f0c",
+    "2c2c2927a7a34f0c",
+    "2c2c2927a7a14f0c",
+    "2c2c2d27a7e14f0c",
+    "2c2c2927a7e14f0c",
+    "2c2c2927a7e14f0c",
+    "2c2c2529ad6b978c",
+    "2caca5a5ad6f474c",
+    "2caca5adadcf4f4c",
+    "2daca5a9ade7cf0c",
+    "2d2ca5a9a9e7cf8c",
+    "2d2c2529a9ebe7cc",
+    "2dacada7697b378c",
+    "2d2c65632d3f170c",
+    "2c2d254fcf8f8f8c",
+    "2e223135a567c684",
+    "2c25264cd9968e8c",
+    "2c252f4dd99b8f8c",
+    "3625244ec34f5f0e",
+    "099199199986cebc",
+    "c2828393939b8c98",
+    "61692925a246cc8f",
+    "2b2f2624ac6e2f86",
+    "2f262626a6662fa6",
+    "292e2524a227ae9c",
+    "292e2626a327ae9c",
+    "292b2426a323ae98",
+    "30222c26a627ae8c",
+    "242e2627a327a3a7",
+    "2f2f2f27a323afac",
+    "2c2c2d272727aba1",
+    "2c2c2d27a323a9a1",
+    "2c242427a327aea3",
+    "b62524a7a0818405",
+    "c8ffd3f3ffd93cf5",
+    "43f1e1c93161e1f4"
+   ],
+   "a": "JY6e5X6tyVCiLmXWq1/UgWLUtTrlObYxSUZsO5elSVGTHmYtDMM9nLdiEdxtrdhiltM3mqxa6ThXRXbJar/LNSb4uFItg9VxAmPtPLZcJS3aYlmzLmWis1OeK42pyasmdI0TR0omnXjQMCyTVS21o+tInKMmFPSMxfObeqBTEldPX3WkmqmiGB3rWeekI1rUCVe2rMg4tE1Tq0t6R5q9xTh1izq1qWMHnNSknFvKa9U9wJEzSHssjZbUh5qyd3n6Z0RYcpqKRxVlPIjrf8UmtJjJxVpOKYO8WvRpLEjLxkxtIq6m0dlVcngpG6vEtQ1tUsLRU8Wc7Raslcbmc1thms5YzVgdtzTs2tQxY8cprK44cTTbi8wjnsrLaU0SOIq1fVOnLlJR9TrLxzD5nD0Kq8NSHHyWVozVQuqMtqwg1itoGrGdIZMpZdZqYzUs1TipQ2mWluVVh+p7q2ovtyBHqzrw0NqgEXUvyhS9J8yEOkmndcakWasu9bZWxiprW5xUYmtx1byVuKRrYgwjkUVGmtignnCoRxKaROU5qLfWs6z4eQ=="
   }
  ],
  "short": [

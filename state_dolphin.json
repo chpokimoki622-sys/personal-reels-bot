@@ -246,7 +246,8 @@
   "ig/reel_flux/18223250824348669",
   "ig/spider_mem_fun/18122080630815186",
   "ig/tapoch_kaa/18137260609813813",
-  "ig/tapoch_kaa/18258403732311109"
+  "ig/tapoch_kaa/18258403732311109",
+  "ig/playr.ok/18049117271846685"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -495,7 +496,8 @@
   "03f0e0f0f3f0f103",
   "c0b2cccccea4cce8",
   "1fd988c48b475248",
-  "5b59e3a282808142"
+  "5b59e3a282808142",
+  "a323fbe9d942f1f9"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -708,7 +710,8 @@
   "ig/wedmydblya/18114931814232093",
   "ig/spider_mem_fun/18068062475549339",
   "ig/moatdipamir/18114737213616685",
-  "ig/menbomz67/18101300522148941"
+  "ig/menbomz67/18101300522148941",
+  "ig/cool_kryg/18171865885438472"
  ],
  "posted": [
   {
@@ -2078,57 +2081,27 @@
    "media_id": "18006615693043491",
    "link": "https://www.instagram.com/reel/DhI5RD5qugu/",
    "time": "2026-12-19 18:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18258403732311109",
+   "media_id": "17969424126211686",
+   "link": "https://www.instagram.com/reel/DhJAjj1MirK/",
+   "time": "2026-12-19 19:41"
   }
  ],
- "runs": 235,
+ "runs": 236,
  "token_checked": "2026-12-19",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18118919698946617",
-  "post": "ig/tapoch_kaa/18258403732311109",
-  "caption": "Когда посоветовал кенту добавить флирта",
-  "at": 1797706137.3682234
+  "cid": "18118930876946617",
+  "post": "ig/playr.ok/18049117271846685",
+  "caption": "Когда друг отказался идти за едой",
+  "at": 1797709859.3681269
  },
  "frames": [
-  {
-   "post": "ig/dragonvkruge/18093665525693631",
-   "h": [
-    "4fc6c6cccd33534e",
-    "4e46c5cdcd3b5373",
-    "fc5c6d6d3939b19b",
-    "fc6e6e7c3939919f",
-    "4d6d2d0f0f8e8281",
-    "6d6d2f8f868691a0",
-    "3333318183e3e3e2",
-    "3333338383b3e3e2",
-    "133333018393e3e2",
-    "033333338393e3e3",
-    "1692b1f131133d1c",
-    "9e92d0f131333d1c",
-    "8e9292f171332d14",
-    "8281131389c1c3e3",
-    "83811b1189c1c3e3",
-    "8011333181c3e3e3",
-    "803333118183e3e7",
-    "dbdb5b7b1e1e0c0a",
-    "dfbb5b7f1e0e8c0e",
-    "febbdb733e1e0c08",
-    "1e2c65e3e3677a39",
-    "1e2c65e3e3673839",
-    "9e6c65e36366b8b9",
-    "9e2666642425b9a8",
-    "8f9773e33323cdc4",
-    "8d3773e3272380c3",
-    "ce5371f03301c070",
-    "1a2de1e466038383",
-    "4f92f073130d6403",
-    "227b4307c182c7d1"
-   ],
-   "a": "tFxI1aludprLtbbuLU61nFrxpC7acVOHVePNWCpZCcdVaN7ht06IFZM6YWON0nQtQumZLNWDa9y0FhRpUoep+CkOUnmUxa2XnWHWoSEZBHVmyNjgNduUNcpKqr5VQd2qihckn1Zs00MtNQnP87pC5bHonxOksFJLqwylZlVRHMijNqllkrlR1l2WpmBryREb0G2kngtpSrat1lZdySnq1DZbVtKJs9Is1bFGpSpOSD7ynGXTimFizp6z+vKlGdE7DkYauythchFK3rVh2KxnUajSZSql2VLnsjxSEi3tJodzYqR9W1ZSouzANxzNaw=="
-  },
   {
    "post": "ig/dragonvkruge/18154454521534376",
    "h": [
@@ -10265,6 +10238,44 @@
     "1c1e0e0d0f8f8f8f"
    ],
    "a": "KV1lA1NCkhzOqq2dQ0kbEuS0s/XVVlSRqy6T5YbtSBczUVkqstVJrSxGprk1hlJbyqRtTZW2KgkWx9s2qukZle0oNNemMVvq2ui0JhZRqanK3C3TEoreLOLRzXMVNV6aUs65Z22RUuFTG91sv35U1q0KWkdSYqmdXkpVHGWeVdTuwQpkuQnO8rWspFlIpmtrW1VW7sUuLVe6ocqwOU2ttxNK5fU3hcaaqHyOZWmzKVWaTFZOtbVTvQq6lIkxVvV8uqRK+dWxxUoK54jZ1QYqXNWhYtlhXJ5DUlRfJxkwor4US7WhGeZLF4xVZqkqHOpgdgGZhtXwCX/sK9aVFByjSKu+VNHNYrpHoTqrTFXSVi2qjKvTloNhcmmdjLHUQjYlKxnVNNSosuQ="
+  },
+  {
+   "post": "ig/playr.ok/18049117271846685",
+   "h": [
+    "300302c4e2f0b2da",
+    "2511a704ac8991c1",
+    "25c8aed4f49891d0",
+    "25d89f9ed69891d0",
+    "25d8afe6de9891c2",
+    "25d89fcede9891c0",
+    "25d89fcefe9891d0",
+    "2598dfced69899d0",
+    "25d8dfced69890d1",
+    "25d89eccd4989150",
+    "25d8dfceae9891d0",
+    "25d89fceb6989150",
+    "25d89fcef69891d0",
+    "25f89fceb69891c0",
+    "25d89fcef69899d0",
+    "25d89fced6989950",
+    "25d89fcef6989950",
+    "25d8afdede989950",
+    "25d8afdede989050",
+    "25d88ebefe9891d0",
+    "25d9aedebe989150",
+    "25d9aedcfc9891d1",
+    "25d98edcdc98d141",
+    "25d9eebe3ed8c1e0",
+    "2598de6eb63861e0",
+    "05283e369ef869e0",
+    "98c9c91819313371",
+    "ba7ebc1c6802021c",
+    "25d8fefcfcb8d1d1",
+    "25dcfefefef8d1c1",
+    "7e7f5c193c1e8e87",
+    "180206c4e6f6729a"
+   ],
+   "a": "cZIabQQ1ldoqaVPja6UUX+TZyxA1u1ZOq28+Hs2hMj6Uh2uoa1q7CHy5FaasH8JBlXwtsVrDrSydxyYy0tmko8scUlM/oLVPlZzqKhhe7WOy+VUPSL2lhra6QXWoUzY+U0irsVawqWVGy7hke7EyGtTgaFidpVqMrTJG1edjahU9cbO4Qo/XJjzZlubKmqlMlS4ql8lilblK0ctTNMfcMIeBazGZbGBUNQ/TNS6yVWpGjqgJyWfHihV9KnO2kMaG4TqPY1qF0lAtr8RotbBaVVUuS8VZrLZSRMvblkRomVUmOTrXyVrVMLQgU/KkzsqUsXGqTB2Vcs9WYg=="
   }
  ],
  "short": [
