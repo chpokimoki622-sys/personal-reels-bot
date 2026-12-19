@@ -176,7 +176,8 @@
   "ig/tapoch_kaa/18619813756070275",
   "ig/playr.ok/18112886972564311",
   "ig/wedmydblya/18158561488533630",
-  "ig/lampkrug/17993060414882149"
+  "ig/lampkrug/17993060414882149",
+  "ig/lampkrug/18135746620772928"
  ],
  "hashes": [
   "181c181818183c30",
@@ -355,7 +356,8 @@
   "3361c3e3c1652334",
   "b29e9e3c3e77e6f4",
   "7dedcf8e7cc2610f",
-  "f0c06a7ed0f2fee8"
+  "f0c06a7ed0f2fee8",
+  "c7c6c66226c6e6f4"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1543,15 +1545,21 @@
    "media_id": "18091501628713286",
    "link": "https://www.instagram.com/reel/DhH1JJUsqAy/",
    "time": "2026-12-19 08:41"
+  },
+  {
+   "post": "ig/lampkrug/17993060414882149",
+   "media_id": "18131044978900509",
+   "link": "https://www.instagram.com/reel/DhH7X1oTin1/",
+   "time": "2026-12-19 09:41"
   }
  ],
- "runs": 199,
+ "runs": 200,
  "token_checked": "2026-12-19",
  "ready": {
-  "cid": "18006157940840354",
-  "post": "ig/lampkrug/17993060414882149",
-  "caption": "POV: занял парковку первым",
-  "at": 1797669872.8536594
+  "cid": "18006169556840354",
+  "post": "ig/lampkrug/18135746620772928",
+  "caption": "POV: прищемили палец",
+  "at": 1797673638.1471732
  },
  "frames": [
   {
@@ -8450,6 +8458,60 @@
     "6d671f8202439995"
    ],
    "a": "qKmqXFYsOFrPU/O0DkeUQEqrYLc3/ammk1FvShWVlihsVYv3T6v0kA1MqL1TQzOpXFfWOK1jW6wmV72hVuisn61maJpTZVkErlJXZZVEW7SlaTpS27PP1ahMEbbnqmmEWEOkPOA5W+MoV6uK12Q8Q6Syal2n8lNHzWw1k1oqpc1tGrelUpupZlKjTvoWRmRv05FbOq5FaZqlva0ESjkyxN1blz1MZEuGfXmUVWpqK8/W3gku8ZHWCyl0FmZXuy0hhl0TL87rstHEpq2RalGVqqpM1qqyl1jViVI1iUx1io0="
+  },
+  {
+   "post": "ig/lampkrug/18135746620772928",
+   "h": [
+    "d9e96111b9b2d8f4",
+    "999b226367e63797",
+    "8fb3b3856767a7c5",
+    "060fa3e2e68e8fc3",
+    "cfcf94949c1d9ec4",
+    "cfce84849c1c96c2",
+    "9c3b29383a3a2c21",
+    "d4def8e1e7e3f6be",
+    "d2050983c6c38383",
+    "cd48bc767ec7c64e",
+    "7b60c3d2f26b49ea",
+    "c5cd99d0b0f0783c",
+    "1b3359d97969eccc",
+    "b626e26a74eceece",
+    "6c639369f8b6deda",
+    "3c189224888fd7b2",
+    "3c69cbde3aba9c8c",
+    "e4e44af9fbc9c9e9",
+    "c2c1f0f1f89abbb3",
+    "98991c3c3cf6f67d",
+    "cccccecece8e8e0f",
+    "b4b339337b33313e",
+    "b3b1b23631333d3e",
+    "b3b1b13b3b3b3536",
+    "cec3c3eecfefd2fa",
+    "b6c6d7a62e7c7282",
+    "472b0b533f3b7949",
+    "0c4cccde3a391999",
+    "0c6c4ede1b181899",
+    "2c6c4ede1b191899",
+    "58d89cbc32313338",
+    "d898b83c73333330",
+    "b0b83875793b3b98",
+    "b438606763733798",
+    "2478616763527690",
+    "6571e3cbc7f6fe90",
+    "161393b3373c49c1",
+    "9e12d317361cc1c2",
+    "33337377767cb081",
+    "b667c4a490e6f4f6",
+    "8f4cdd0de2e0e6f9",
+    "3e3d32727813074f",
+    "47c7cd0c409c8631",
+    "70f2fce8c4070f3b",
+    "978787064ecfcfcd",
+    "843c5a706078e9cc",
+    "fcd4ccc060520acc",
+    "8a981298201c84e8"
+   ],
+   "a": "IT2xDcuyTBeb6tSuSm1XtWxatWpSuWkVuewWLlLyrY3IeWxtlZJapSyqZbPWKZlYyjZlS5uE9U3Qs6kwNl5qNa1RdAhXZjSbruQLXVS7tHZKyFgmqmlHl8li04quVCs7RcLsmjI1xXhdk6UOSbEyQQW1no7xDm/xblW0q+sUTcWUahsVcuWenlju7UBudKUcU/O34koNZ7WxStlCFrPlTpLWTL1qYtusJ+ErmdpaJTX98kcVmNpISzam0SSp5ZGaTgVvkSF1sgq8vlxDZb01cVrCsGpOuWRfa0tcJbOe1KJMebWGZM4adadWTIiSbUkyKV2WoqootVZKHU1ZpaK7T7mm55RYKDuTU02sOlU2pclZFrZVqill5bSWWkqSYd6IRRErJqnOSmVU2eemtSRW2aTOWZPToVZMraNrWVZmm7ZsSYkhVNKlTLFOaRNWNK9alc26Uiet2lJvhEyLuhxn85ysSZHUWCol65KRXORiSNkVNIvH8snngEgr7ZiWZyVLycmTvO6aPWdYTQuWpLKyCUlMrWassyRgkxlb7lqtKZqSec2ELM5RaSbznmVCsbVYpcSKM6QSSYWmeQ=="
   }
  ],
  "short": [

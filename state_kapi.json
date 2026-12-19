@@ -121,7 +121,8 @@
   "ig/wedmydblya/17949432891391119",
   "ig/reelvaultru/18156349204542016",
   "ig/krugooc/18040342013890406",
-  "ig/moatdipamir/18400473700166589"
+  "ig/moatdipamir/18400473700166589",
+  "ig/lampkrug/18053010035830022"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -245,7 +246,8 @@
   "696939894969191f",
   "61c0e4f4eeaeae41",
   "e67243f6e336a6d3",
-  "f1e0f91081f19c44"
+  "f1e0f91081f19c44",
+  "e49293131313b6f0"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1070,9 +1072,15 @@
    "media_id": "18025730498731382",
    "link": "https://www.instagram.com/reel/DhH0SQMMMJN/",
    "time": "2026-12-19 08:40"
+  },
+  {
+   "post": "ig/moatdipamir/18400473700166589",
+   "media_id": "18247313416316429",
+   "link": "https://www.instagram.com/reel/DhH7GHuzcYa/",
+   "time": "2026-12-19 09:40"
   }
  ],
- "runs": 116,
+ "runs": 117,
  "token_checked": "2026-12-19",
  "frames": [
   {
@@ -6413,13 +6421,44 @@
     "9c9880f1794818ca"
    ],
    "a": "obaWMKSxadpq5rnVKTpWDTRuW+PbWAhP1DDtpbVxKdtWLYL2ao6V22qw61Sl6SpOthJMJYR3a+yWHHGAyvFV4zZNjrAJHSmuhkcykDWQa/5mZ8pgNXfJmaU4WsNotB1ORo4WPbkyNNvM4IleGgAjbMw5qrEXR3Vc6eOzM83ualmVV8oOBP2V0mocLLBW4+tKNd2LJlS9dGGs8VfMSl8p+dpcNZPU7uagK2/6qNWV6WpaKpJS5aQam7VWHJlJ2zYtCSm31Ylp1paKVHqrZGq7lQ=="
+  },
+  {
+   "post": "ig/lampkrug/18053010035830022",
+   "h": [
+    "d9c26747f3f3c3c9",
+    "4959941419191939",
+    "b331393932393333",
+    "f8f8e8b0b0b2b2bb",
+    "f1f1f1a0a424b6a6",
+    "f1f1f0a0a4a4b6ae",
+    "9999b9b8981c989c",
+    "b1b9b9b999189c9c",
+    "b3333939b9199834",
+    "256363713931193c",
+    "f8f4e4f0b0982663",
+    "f0e4e4b0b0992763",
+    "f0e4ecb0b1992363",
+    "f0c8e8b0b1392363",
+    "b3b1b9b119b8999b",
+    "93b3b1b119983819",
+    "93b1b9b91998b819",
+    "93b139b81918b8b8",
+    "f1f1f0d094a4b4b6",
+    "d1e1a1b4a4b4bcb6",
+    "b331393830383931",
+    "b339b93919183838",
+    "d1e1e1246c642e26",
+    "d1e1e0646c646c2e",
+    "c6e2e6e6e6e6e6a6"
+   ],
+   "a": "uJVnayl0Bk7YqLE9acSsVFszpNK3VFjKrD5Trdaic+G4wmx1pYyuylk9p/lWzamyL2HaRtA8LC3mdhjZZ8zYmrQKb2Uo28dUpTLSzay0Sqq5SpVZbY1aakzqrGQzU6WVc7KtxbcOUzFu+sCMGcWnN1g8bJOoTKRyU+PM5nOzGR2s/luhrJhWXLIyR43M8plBVE3puqvFtCWzmlglJ7VqzUJibJixDEq3x/KtNBNFY3GMvEmbtqyWYak41pWa6jRNS9g="
   }
  ],
  "ready": {
-  "cid": "17957812638085116",
-  "post": "ig/moatdipamir/18400473700166589",
-  "caption": "Когда кружка с приколом",
-  "at": 1797669727.2059464
+  "cid": "17957825994085116",
+  "post": "ig/lampkrug/18053010035830022",
+  "caption": "Когда подруга знакомит со своим парнем",
+  "at": 1797673344.1609812
  },
  "short": [
   "ig/lampkrug/18179101348457238",
