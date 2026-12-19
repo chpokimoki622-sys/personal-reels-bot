@@ -119,7 +119,8 @@
   "ig/wedmydblya/18081721574445618",
   "ig/lampkrug/18031016762951713",
   "ig/wedmydblya/17949432891391119",
-  "ig/reelvaultru/18156349204542016"
+  "ig/reelvaultru/18156349204542016",
+  "ig/krugooc/18040342013890406"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -241,7 +242,8 @@
   "691c8b66380f331f",
   "f9d8c987b0c2e6f8",
   "696939894969191f",
-  "61c0e4f4eeaeae41"
+  "61c0e4f4eeaeae41",
+  "e67243f6e336a6d3"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -395,7 +397,10 @@
   "ig/moatdipamir/17976283428172002",
   "ig/menbomz67/18136502335748614",
   "ig/spider_mem_fun/18403454665161062",
-  "ig/wedmydblya/17905029066387534"
+  "ig/wedmydblya/17905029066387534",
+  "ig/cool_kryg/18206021833386399",
+  "ig/moatdipamir/17917472874595123",
+  "ig/moatdipamir/18118790360132637"
  ],
  "posted": [
   {
@@ -1051,9 +1056,15 @@
    "media_id": "17899706004618294",
    "link": "https://www.instagram.com/reel/DhHmlpxv-iu/",
    "time": "2026-12-19 06:40"
+  },
+  {
+   "post": "ig/reelvaultru/18156349204542016",
+   "media_id": "17961791526298987",
+   "link": "https://www.instagram.com/reel/DhHtXTlNv5z/",
+   "time": "2026-12-19 07:40"
   }
  ],
- "runs": 114,
+ "runs": 115,
  "token_checked": "2026-12-19",
  "frames": [
   {
@@ -6318,13 +6329,56 @@
     "848cc1e0cedf7d9c"
    ],
    "a": "DFNsT/SA3KArmaNyTEWY1GcqY7mOVpRKsaBanY1YQiOlxLa7UZzrYQ5NtLdKB7Wxg0tN3SlU9KpatWG7S0+NZraoMSPm1EyGU4m2FG7JVa6MN1OQpOlXZqpLo7Q0Q6i9lWXURsoeeSk1xduyjITlknNa5KmMZVqLRSusxNrU1lZ4qXFW50iMaSoNxNZztsY6PSm6xDTcpB1bI1LOm3mpRm290qtHYstalSVmUYqrtOyK6re1TVkbJa62M2TVKWrNNtGVtqokWIlvpZlcOE9tsBZlsIvVPCuzlMmz0WksMrCtQj2wmq5hjklpkho="
+  },
+  {
+   "post": "ig/krugooc/18040342013890406",
+   "h": [
+    "72dcf1723cb53564",
+    "d9c0b3e365e52567",
+    "b381b3e6e5ed6747",
+    "f180f3e3e5e56747",
+    "f0c073e3e5652767",
+    "938bb939f67ec9ec",
+    "9b8bb979f66ec9ed",
+    "f113337bf9e5d6db",
+    "3666e6f3dbab27b3",
+    "16b6f6d3db2b37b2",
+    "171ffbebe995b3f3",
+    "8b4ff975e5c3dbf9",
+    "f383c1e6e76b6e4e",
+    "f3c341e3e761666f",
+    "c1c061f371353737",
+    "4337bdbdf39bf978",
+    "bb7b797d69fbe9ea",
+    "f979f4e6eae1787e",
+    "f9fcece6caedec7c",
+    "f9fde4eeeaedecfb",
+    "f9f9ece6cae9f47b",
+    "e704cdcccb4c5ccc",
+    "e704c6c4cd4654ce",
+    "a386c2c6cd666ece",
+    "9382c2e6e7676aee",
+    "d383e3e6e6272a67",
+    "d382e3e566666ae7",
+    "f382e2e3672a6aa7",
+    "a382f2e2672a2e77",
+    "a284f6e4672a6e27",
+    "c363b3a53c16969e",
+    "3773f3f5edcae9f1",
+    "273673f3edddcae9",
+    "2373f9f1e4def1fc",
+    "63f3f9f0e6dae9fc",
+    "e3e3e3a79c9299d8",
+    "e3f3239d36ba597c"
+   ],
+   "a": "gcbsaGuRUmqxpVjcZmq1UMxAe9lttbNKzmohlZlSnOgNn5BONuFpXLyuciVZZ8/cmlx2q4ZTOTvDBFz6oNWpJlJbnRXJqiohM+XIScq+NkVN9aYyaJ8hxy61sUqx0txhbqOkndM2adzWUzza0y6lZSZcWKsQsuNsSTWoUqysFmlLtMTKvdWSE7GadqVSkoldvaKalmdN2qq1iU51symZ3lohZbJMZbMKRHwxdcOH2sI8JCibW1W0TrNSKbgqmyJt2dJcNaSWJymz2tx0Sj2mLrOXSXPOOXPXqaZUKE3ZRlI5pSeRWlLGrCpTlHJHi2zMvTVTSsoyNc0NBLuZlTZ7ykrXacexhVFrWb2ktmxN05aJem5pcl22qk1tJ5WaUkojdNM="
   }
  ],
  "ready": {
-  "cid": "17957789328085116",
-  "post": "ig/reelvaultru/18156349204542016",
-  "caption": "Главное, чтобы самогонка не сгорела",
-  "at": 1797662527.0950162
+  "cid": "17957799720085116",
+  "post": "ig/krugooc/18040342013890406",
+  "caption": "Когда дернул не тот ручник",
+  "at": 1797666153.2429552
  },
  "short": [
   "ig/lampkrug/18179101348457238",
