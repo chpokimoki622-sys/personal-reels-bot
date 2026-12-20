@@ -272,7 +272,8 @@
   "ig/tapoch_kaa/18018369224760735",
   "ig/tapoch_kaa/18119164598139870",
   "ig/moatdipamir/18127774321936980",
-  "ig/tapoch_kaa/18082085105450403"
+  "ig/tapoch_kaa/18082085105450403",
+  "ig/moatdipamir/18109320221629548"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -548,7 +549,8 @@
   "e9a7a36141051f6c",
   "6f64f6b70b5beb69",
   "0f1d981c26331d37",
-  "8c8c263373334a8a"
+  "8c8c263373334a8a",
+  "2f6c0c8df12f0f0f"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2275,44 +2277,23 @@
    "media_id": "17890996071625302",
    "link": "https://www.instagram.com/reel/DhKLjjXAH7_/",
    "time": "2026-12-20 06:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18082085105450403",
+   "media_id": "18140347753754232",
+   "link": "https://www.instagram.com/reel/DhKSTodRNWP/",
+   "time": "2026-12-20 07:41"
   }
  ],
  "token_checked": "2026-12-20",
- "runs": 239,
+ "runs": 240,
  "ready": {
-  "cid": "17959864575055818",
-  "post": "ig/tapoch_kaa/18082085105450403",
-  "caption": "POV: твой кот строит планы по твоему захвату",
-  "at": 1797749002.4396548
+  "cid": "17959875384055818",
+  "post": "ig/moatdipamir/18109320221629548",
+  "caption": "POV: ты играешь всю ночь",
+  "at": 1797752604.23354
  },
  "frames": [
-  {
-   "post": "ig/smeh.ko/17912401194670377",
-   "h": [
-    "020a0b4b0e0e0f3f",
-    "648a1b1b4f07464e",
-    "64aa1e9e4b8b8706",
-    "e68a9e4b098b8307",
-    "7245cfaf8445c383",
-    "89aae7d2c2c2e1c3",
-    "4545726961697061",
-    "a2e2989898181a28",
-    "c3cdcc8c8c0c0c1c",
-    "53d7c7c6c6c6c684",
-    "694be3e3c3e7c686",
-    "286969696163e3c3",
-    "3435717272736343",
-    "3434707266676307",
-    "3434706466676746",
-    "3522606646476746",
-    "3533322212530306",
-    "3535313033312123",
-    "1434343034707165",
-    "34343434747026c4",
-    "6969696449414c08"
-   ],
-   "a": "qon1tEHGiZm0MSlKzMGymk7FR2m0ZDiyqdxOJjJf1ZjKYiUvc4yp+U63Vm6LmdLQqStU+cuerSOZsa/WUM+OuBJVpVwvo4wWpN1zo7NVSYraFBbfJdHI6ls1spK1+EoFpEXsOhvp0tpVRZK6TM2KmkHnrJybuUhNU9ql4dmcpjSryFTjWZ/JsVpeJ6PYyk3OqLaRdbOeWkWtOeeqMueZmZYwjWU="
-  },
   {
    "post": "ig/cool_kryg/17921846778464722",
    "h": [
@@ -10493,6 +10474,45 @@
     "e730b1e3a7efece9"
    ],
    "a": "YE5TKSvHrFzMuVRscFqq4dW02Eetja65SWNjbFs1NKnmWLOWbOlrQ6R0k0iRNiTxrIxbWVlXpuZTbacYmFpMj67l0vCppWROVoW7dNAjiya3GrK6XFVsgaW8tnJTY1rB0SqrFKzyMj1RTyOVzAGkdlsNW5OkfFfGVjtZwqZ6tqVaUVkLs1hG/a2KrbZSQUBzipFLZbaZUkalrctCViupcousFhep4hxySfn2xJydIXaWNEvqe5NzWyHlmVpMhZZFS3KLuXRoQ1e5rQy2ZywxPU71WcluNd7K56qcNGHbY/1S2pQiIbk19ZtqTmKcwvNEI5Uxa5aGSz1G8pjK7Jw2Zlk5QpLg9bU8I6lm1bLm2Spdm6zUt+o7jVuXkgltL7PSGHVaPWy9g5K2YmxZrmKlvVaVqUpVhMkukKalZGoNSdlXcWyqlzKreTnN7ETCyi2Tk5SpaHYqi7WtkblVRkpjL7CVZG2kWd9aK6W9JuzDWiGG3mUYO5i2xlsxtMpJjqqlAGNwdYx6Sa24lUdaWb7gjIaTeU7AMR628Wyvsg=="
+  },
+  {
+   "post": "ig/moatdipamir/18109320221629548",
+   "h": [
+    "317713d8d7bcb4f4",
+    "ec1484f03d070d9f",
+    "4c4c7c04c0f03dc7",
+    "18d8fc1ca0e05fc7",
+    "e0e0f37141c38e8f",
+    "e1e36343850f1f8f",
+    "fc3820e1c7c7c7c7",
+    "fcfa9e89f072e363",
+    "1f3e27a47c1cfcdc",
+    "3ebe5d24fc3af1fc",
+    "7c7c9a48f870e1b9",
+    "7c7cdd4ed87871b9",
+    "5d3cfc5c24e2fc1c",
+    "e3e7e66450b1f5cb",
+    "eceee7e66151a0e1",
+    "79f99b44f87a71f0",
+    "7af99a44f87af1f0",
+    "16bc7cf99a44f87a",
+    "6c7dfcfa9ac8f872",
+    "367cfcfabada4cf8",
+    "3c7cf9bb44ccfa71",
+    "1ebe79f9f9f1f377",
+    "2c7cfbfbf3f1f1f0",
+    "58f8f6f6e6c7c6e2",
+    "3878faf3e7e3e3f3",
+    "3878faf3e3e3e3f3",
+    "7af8f8f2f6e7c7e7",
+    "78f8f8faf2e7e7e3",
+    "7dfcfafbf3e7e7f3",
+    "7ffbfbfbf3f3f9f9",
+    "7efbf3f3f9f9f3f9",
+    "3efffbfa783071f1",
+    "fcfafafaf1907179"
+   ],
+   "a": "RmQZNabqWcmltnMmYi4Yy4mtplZZ154h5hRRtWzJkXijqqbCsdJcNVttptNMjViGNHlTI+Ikxa4qiUy5mFLf6aO11porTaKiVJ+pJkbLIXlctls5pN5W2VuBLTamzLGkJaVueVlb61qSoCmlsNOYiedGE4LM5TaZ6XSSaNOmLU7svJaWqApRQSrlZj9S1+3IrWpXRbgSXi1n4rNp3FZjjanV1KyZkudOd4WjY7F6kppYlW5JBrOblOmMxUkmY11H2rQKuekylWVk5u1KWRVtPQhppsqoNBdHXVm2yFaPW3QpKTRSx23KWHYqErVpqlqiddU1pKelsVqYWk63xgZzI5lNSNW5Yg=="
   }
  ],
  "short": [

@@ -189,7 +189,8 @@
   "ig/tapoch_kaa/18381313954215863",
   "ig/lampkrug/18121021901109036",
   "ig/wedmydblya/18133157854907283",
-  "ig/krugooc/18110564810177875"
+  "ig/krugooc/18110564810177875",
+  "ig/moatdipamir/17906068563609564"
  ],
  "hashes": [
   "181c181818183c30",
@@ -381,7 +382,8 @@
   "c7c443c3c3e34290",
   "d4d5d6e3e38fdef8",
   "71f294f8b8fc4d0f",
-  "f3e1e1e09899d9f1"
+  "f3e1e1e09899d9f1",
+  "5cfaf6f6f6e2c979"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1663,15 +1665,21 @@
    "media_id": "18121651136278992",
    "link": "https://www.instagram.com/reel/DhKLvYGA3Px/",
    "time": "2026-12-20 06:41"
+  },
+  {
+   "post": "ig/krugooc/18110564810177875",
+   "media_id": "17985489978130629",
+   "link": "https://www.instagram.com/reel/DhKS6FgRDkF/",
+   "time": "2026-12-20 07:41"
   }
  ],
- "runs": 212,
+ "runs": 213,
  "token_checked": "2026-12-20",
  "ready": {
-  "cid": "18006454217840354",
-  "post": "ig/krugooc/18110564810177875",
-  "caption": "POV: у него немытая фамилия",
-  "at": 1797749320.3731964
+  "cid": "18006466856840354",
+  "post": "ig/moatdipamir/17906068563609564",
+  "caption": "Когда решила тоже подарить ему айфон",
+  "at": 1797752899.9799478
  },
  "frames": [
   {
@@ -9124,6 +9132,44 @@
     "e060e0b03c383c2c"
    ],
    "a": "u6ZM2zYfyXgnh32HtkimuKlmkdxIh6ZLFreseknFUTy0SWoAorVO7vzSrD1zdUqSTEOublO1tsi5LhZeIwxmMZjGXOgiw9U0r51a0ZUoysU5o1WaqXac4arReawmK1hep+DrUpxs3rkxm0tocbNZdG4xpoZyW5m0Y+1GcrYfmeilxU56HJUzaszN62AXOd48dN2Ld5tmZuqslXODMc1O6vSCuZVMcmaNGCnnxsyUsdhza8ieIWG7osza"
+  },
+  {
+   "post": "ig/moatdipamir/17906068563609564",
+   "h": [
+    "ed3ff77bf7e6f8f5",
+    "ed9db3fb7bf3c1cc",
+    "bb67f7b7e7c39994",
+    "3fe3cbc9f1d88c9d",
+    "e799d4f3f7786a67",
+    "13e998f3f377fd37",
+    "5ec399f5f7f6ba6e",
+    "e0d8d8f878383829",
+    "c5e5e6e6fcb8f0e0",
+    "000001820dd9c3c7",
+    "34f49120305be9c7",
+    "c060e1f090c9b93f",
+    "e0f0f098c8c8313f",
+    "f0f0d84662723333",
+    "e0f0f3c393315013",
+    "20e0f0e090192e0e",
+    "a0f0f1d9b13c2e37",
+    "e0f0f1f1d13c3c1f",
+    "c8e0e0f1d392383c",
+    "3233c1e0e4e6c430",
+    "a42864838168ecac",
+    "c9db4d5163a3c1c8",
+    "efcbde8f414b0781",
+    "0f4bda8e871106a2",
+    "0f435a9e87110e83",
+    "0f4b5b9e87110f87",
+    "0f4b5b9e8f030186",
+    "6767539e8f070386",
+    "6747529e0f8f07ce",
+    "6757529e1f070726",
+    "4757d29e1b072e27",
+    "4b47d69e8e060e07"
+   ],
+   "a": "RLe5XaUZq/orLlUxylWU4qlHO5nFYBKvTvjUgkMnrfKTmFA3u0ZkvUOPlBhy0xPJtLpKRe0ockYplhRhYo2pNhVsK3Grpdba2szpJi1hlJ5ORyupvxxaotRwKz90wF3HbTiS05VFCnfpxBeetCFqVbR6vKRqHEnL1dCKwlQesyFlQpVwKw0Vw26bz522lMp6bcG5hylx1MApPpaGW5XF5GhVkhuaxFbCreX7GqOLq8ZWbKU46xKW5yvHVF7eWLTBKScm+Vua8kx+x4O8DceWPXXj2pqpIVbKpdSbbqWrdlWPMmJZUGUMzFW17iO1Zqtietu9DVI+RpuYFWkD"
   }
  ],
  "short": [

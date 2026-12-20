@@ -134,7 +134,8 @@
   "ig/tapoch_kaa/18103997030204154",
   "ig/tapoch_kaa/18104934842402116",
   "ig/wedmydblya/18173474980483983",
-  "ig/krugooc/17946331572393650"
+  "ig/krugooc/17946331572393650",
+  "ig/funasta02/18233794957330140"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -271,7 +272,8 @@
   "cb090b0b0f0e8ac8",
   "9b1f8c8408084c86",
   "c9d85c1c9c8c6f13",
-  "9eac646b27763387"
+  "9eac646b27763387",
+  "f4e8c0d09894e4f0"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -441,7 +443,8 @@
   "ig/menbomz67/18357662362270056",
   "ig/menbomz67/17917985073493404",
   "ig/reel_flux/18115894556241306",
-  "ig/wedmydblya/18421585939095461"
+  "ig/wedmydblya/18421585939095461",
+  "ig/krugooc/17921983257265592"
  ],
  "posted": [
   {
@@ -1187,9 +1190,15 @@
    "media_id": "17887536108629442",
    "link": "https://www.instagram.com/reel/DhKLTXsgNN7/",
    "time": "2026-12-20 06:41"
+  },
+  {
+   "post": "ig/krugooc/17946331572393650",
+   "media_id": "18097438127503028",
+   "link": "https://www.instagram.com/reel/DhKSMmQxS_7/",
+   "time": "2026-12-20 07:41"
   }
  ],
- "runs": 129,
+ "runs": 130,
  "token_checked": "2026-12-20",
  "frames": [
   {
@@ -7012,13 +7021,54 @@
     "c118369091c06072"
    ],
    "a": "tBhM1alOdObbsabulk4knltxpA7ScduHV6PtXGpZCcdFPNzhd06aHaWWQXMoFCO5UqWP1tWra1m01CRpUie72KkOUn3Uxa2W7WHc4Wc6WVISfeSxFNmtNZpYql73aF2DyhYklUZu02PLMQzX0oZL7fPpmxKksFLrmwqvBlV5HkiypqnkknnSx02WtmHrwks9URuk1CnhUzAISIu2UAmx0n7LxtE9MFatgTtVpKpOCX7SnGXxmnFiDjuF/vKl2xG7Tk6zSahJUpWxHpu0ZU3KcNmWJiul2VPnoi1Qki0tJodTSq19WlPStunJNhTDaWyl"
+  },
+  {
+   "post": "ig/funasta02/18233794957330140",
+   "h": [
+    "c1c1c8c85c40432b",
+    "cccc9c902021264c",
+    "94d8d9d81c1e36b6",
+    "e48c260e0f1d9ab0",
+    "e7c7632383078692",
+    "f9d971316163c1c4",
+    "7336764e4e464656",
+    "360e262606461616",
+    "968b2a3626660e9e",
+    "cc8e0c05958383d6",
+    "e8e851f173336b4d",
+    "f8ca73f1e32743db",
+    "f8c3e3e3e7679b5b",
+    "f8e3f1f1275b5b37",
+    "f86171f1376b4b2b",
+    "968eb62666464e3e",
+    "939397979fbf3d35",
+    "86161e3636b69e1c",
+    "0c2c2c2e3e2c2e39",
+    "8686868f8b939f9d",
+    "2c0c065e1e361686",
+    "4c0c8cbceccc4e5c",
+    "1c1cac5e43599898",
+    "e6e14112324bcfcf",
+    "9c8eaa634d4c4c0c",
+    "2a1e575bd544242c",
+    "5c3c3c5c4c8c9cdc",
+    "3c3e1c1c3c8c6c56",
+    "9f8fc71383a7253d",
+    "ae9e8e3e660b1918",
+    "ccc1933a3bddddcf",
+    "8785810163838786",
+    "8686064c0c3c0c0c",
+    "0f1f0f0f373d2c78",
+    "c98bc64e1e16170f"
+   ],
+   "a": "p2fQ3HQxq4fWWCqh1IYvM1vu7JCKTysmaIuVoG1tMFZr3NRRmrPVYGblzNo5JXGiqmRU20ddXpy9GmtllKUxU8qqZ2vW0KmhskzUkx5vpt6tMkqmq9BULWdPE7TWacxLOi7q1TKslWJUndNopHldismmVtUaQ6smbHzT3OK7lHEriJA3ykQ90VWoKJbVUmptjZkzkepSleUzKVzq6MTJMcsDNe9ZDqIx14Ctzei6xZWSay23q12W4CqvVulNV6vXLSjW0DIjVEsr9qsYjs5pt+p8OhO1PNXgFY9pZbHzBhqNpWqP2mG1HHDYpmKkrVsNncF6maRiJy3VxGqdmdFXqoFWaycE01naquWEitVsaZWyJllYno0="
   }
  ],
  "ready": {
-  "cid": "17958129723085116",
-  "post": "ig/krugooc/17946331572393650",
-  "caption": "POV: пытаешься не засмеяться",
-  "at": 1797748946.955318
+  "cid": "17958138291085116",
+  "post": "ig/funasta02/18233794957330140",
+  "caption": "POV: пытаешься дрессировать собаку",
+  "at": 1797752556.8356776
  },
  "short": [
   "ig/lampkrug/18179101348457238",
