@@ -193,7 +193,8 @@
   "ig/moatdipamir/17906068563609564",
   "ig/wedmydblya/18087627464400450",
   "ig/funasta02/18007104887809228",
-  "ig/moatdipamir/18336113761262994"
+  "ig/moatdipamir/18336113761262994",
+  "ig/menbomz67/17881532763636045"
  ],
  "hashes": [
   "181c181818183c30",
@@ -389,7 +390,8 @@
   "5cfaf6f6f6e2c979",
   "830b0b0307878787",
   "f0f27369c9c0c5ca",
-  "f9ae978db4fb5b5e"
+  "f9ae978db4fb5b5e",
+  "8c88dc875e1e1c95"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1696,15 +1698,21 @@
    "media_id": "18099138107173986",
    "link": "https://www.instagram.com/reel/DhKnIyji1Vg/",
    "time": "2026-12-20 10:41"
+  },
+  {
+   "post": "ig/moatdipamir/18336113761262994",
+   "media_id": "18138151627813652",
+   "link": "https://www.instagram.com/reel/DhKuFbOzAbk/",
+   "time": "2026-12-20 11:42"
   }
  ],
- "runs": 216,
+ "runs": 217,
  "token_checked": "2026-12-20",
  "ready": {
-  "cid": "18006510821840354",
-  "post": "ig/moatdipamir/18336113761262994",
-  "caption": "POV: тебе выключили интернет",
-  "at": 1797763568.7287216
+  "cid": "18006525323840354",
+  "post": "ig/menbomz67/17881532763636045",
+  "caption": "POV: ты решил поиграть на трубе в майнкрафте",
+  "at": 1797767109.6278384
  },
  "frames": [
   {
@@ -9333,6 +9341,55 @@
     "791f3e7defed6daf"
    ],
    "a": "ojzGpI5TGS/G1DCq56yNUTgHGivn9MoelPRr6S1fczqELVrKY5p8KbDGarImYrGsThMx2vbWza2KeTWWHMsK45m1amOVulUNPG/GmJy0KenL8pUW9oSpmGNr3noprXHBxHa1ZKqSahlZT6exDMhYqY10xlZjK6nl2MrGHhmtdELmFhhp58anvV46kG1OzjmptVKsJeUW0orMc1KqHOUxUi2p5lSWlk2rpC5zakaKkHVxUhip5JVzSqytz6QzGw=="
+  },
+  {
+   "post": "ig/menbomz67/17881532763636045",
+   "h": [
+    "9d3699dd8966b6b5",
+    "5c3ce624ab1b3636",
+    "2c9e1792cd1d1b1b",
+    "8eeb83514e8f0d59",
+    "ce7b8179660f0dca",
+    "c67981a826078cab",
+    "e73dc0889387cee5",
+    "28b21424c8b09084",
+    "3726c489a1300242",
+    "e6082c60700dd3c3",
+    "9a9ab294e4a07085",
+    "98839b9ce4e030c4",
+    "98829297ec6070c4",
+    "9c8092d6e64c50c0",
+    "9d8199c2e05148c3",
+    "22237878c380c4b0",
+    "bd91d1c2e0c05842",
+    "d591c9c260d04822",
+    "dc99c9c260d08822",
+    "d491dbc8e0306842",
+    "9d8091c7fa983002",
+    "98a29284c0639185",
+    "9a2eb214c0a0b185",
+    "43e455912766c694",
+    "abe288c9118242c6",
+    "54511165a8c9d1c1",
+    "a6a8949ac2e6e060",
+    "6d25b0f0d25a4862",
+    "d9c9e4acecb49191",
+    "3c26222b37727948",
+    "1a9b991e57169899",
+    "8d85e48585ad6c4c",
+    "c642e2c242d426a6",
+    "617141e1a94293c3",
+    "212961f1a1a999d9",
+    "292970c5a189e9c8",
+    "2961f1e5a989c9c9",
+    "51c1a1ca52d3d3d9",
+    "a6864694a4a6e6a3",
+    "4c8dad29484cd44c",
+    "191e5b179e989b86",
+    "332da72f32313716",
+    "4456568ae94f971f"
+   ],
+   "a": "UZk+RZOpqdJEJ7KlTGqpVTaVy4wtq5HObolIWpSkI1u8lUdrcyrGJs6mlKVhW2PFTXramr1luXV0uuaOSqG5dZh7JW1a1reGWFmbpiaTTtuUpDlZrFSElWkxlJRjKjJqQ/ucpLQ1Y8lr1dqa3uqxbWGVzqq5dRl1neIu08qw1VGyri3beGKyHG0rnNUZa3Oqt9b1VJJSjqlNrTiT01aPbYyVOSlaK+fW9lRGqrlVnHslbVpCNc2ZLe5Wba3wVBRSs1INqcJqUa2JieaktbM1zlptJTFRq7MEnlQIi+f0aKWQSkjNbzzqonVUSV6UqVPR4aIWX3swXGuapdNeMeEtO1JIKIelVFyzWG2HEnc0fmtJX1yhs0qcn15Ua6k1VS6qlb5ORXlSnCnAfpszpqFVXcoqa6u3VWs1WMiHJmwVFmtJnLWj1uizyss1Java1CYtTSenmOpc"
   }
  ],
  "short": [

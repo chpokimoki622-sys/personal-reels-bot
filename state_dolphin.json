@@ -254,7 +254,8 @@
   "ig/tapoch_kaa/18158640487534656",
   "ig/wedmydblya/18138454042768355",
   "ig/krugooc/18138872024501227",
-  "ig/tapoch_kaa/18366233953220998"
+  "ig/tapoch_kaa/18366233953220998",
+  "ig/lampkrug/17892941754479558"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -511,7 +512,8 @@
   "8f962e171f4f9e9c",
   "5fcec46179b0791b",
   "8e3676766a7331f1",
-  "bf252d4d6c2d4ece"
+  "bf252d4d6c2d4ece",
+  "f0c8885cd996c2d2"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2144,55 +2146,27 @@
    "media_id": "18589895656077015",
    "link": "https://www.instagram.com/reel/DhKnCBgC9un/",
    "time": "2026-12-20 10:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18366233953220998",
+   "media_id": "17901660684414736",
+   "link": "https://www.instagram.com/reel/DhKt-VrzPhC/",
+   "time": "2026-12-20 11:41"
   }
  ],
- "runs": 242,
+ "runs": 243,
  "token_checked": "2026-12-20",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18119101501946617",
-  "post": "ig/tapoch_kaa/18366233953220998",
-  "caption": "Когда тестируешь новую технику",
-  "at": 1797763520.124065
+  "cid": "18119114068946617",
+  "post": "ig/lampkrug/17892941754479558",
+  "caption": "POV: нашел идеальный кусок дерьма",
+  "at": 1797767060.464828
  },
  "frames": [
-  {
-   "post": "ig/smeh.ko/18146364607615538",
-   "h": [
-    "b19cdeda67262474",
-    "e3c3cfc9edb7b4da",
-    "c38293c3eb8f3676",
-    "e383c1c5e587363a",
-    "c1c3e1f1f3132fe6",
-    "e1e0e6f2eb8e1ce4",
-    "e4f2f9f3870f7273",
-    "e0e4f3f986167272",
-    "f4f3f987133bb999",
-    "f2f992977a33bbb9",
-    "f0f38e2676727379",
-    "e5f32766f6767273",
-    "c9e71fd8ecedeee6",
-    "986c26169e9e9e7c",
-    "9caaee66269e9e98",
-    "8cbcbaec26349e9e",
-    "c787c5e164339b9d",
-    "e38c96169793cbcd",
-    "c3c6ab99cbcbe3e5",
-    "c7ce932b97d2ceed",
-    "ce86132d969ed8d9",
-    "8d8c8e266ea69c98",
-    "9f8fb834782a3c99",
-    "8fc7ce1e1c0e66f6",
-    "c6c3840e1cc68e9e",
-    "63c1c39b8d891d3b",
-    "c0c1c3c7c0999dce",
-    "c3c3c1c2e3e5eece"
-   ],
-   "a": "vv1HCyoxlRtXpq5JUhXNrVWiUhKsmTHWbqG1abISWJxKVaemmCq+adpUZJPLNpbpa6IxmEJKuaWHU1NpbpJxjEJyNaWTomJinC1jUpZuXEyxMU7iqVVTiBx3t03060kZtIbL5gsdAlrWJDPLKfW5SYy0M3NpjUqqEFSkJK1lWrppy9MSF9OtJSLbTkqxzS01lkpoFxvMSJumotVVsuxN5tsZrKI20clu5jIlDpA1q8ur7NWRRpvUosuTRqozXc5qNZW4TEy6Mh1PwiWlsuneWpXS0L4vXfSN2uo="
-  },
   {
    "post": "ig/bino.reels/18128251051858031",
    "h": [
@@ -10330,6 +10304,36 @@
     "0144c8306868f470"
    ],
    "a": "7dhW0SkLtjR7y+VUqWnFk3T2q1FyrJJjbUa7UCWdRLJWScRTqax1OIr1NU5WetSdqSBOYUSda8GrelStNc5UGFXRq4mRZ2qetaOoFOYUsqAdT8gqJBVL19mtstpVJml1q9JwqBcdlqJZrOnKxW4qPVWTqmpXnZ22HQTS5NtEOZvyaBvEKJmqjIM1VqdW7uFZmtUlZ0hVhaVFbnpG4Hhsj7flSx6WC9fXXaIrjZpWbKvQGDUJyvOJrVYyq+0bllaJiWJmMrAMqdYla5yVZSmqjKRYWcestlJZjaXn1poIpLlTaqt0dRlKSZzmsgxN9/YMTeIzSWQ1mNxiycm35iodxfIYv6ZUdTbF2XirO1b/q5BkzlQB"
+  },
+  {
+   "post": "ig/lampkrug/17892941754479558",
+   "h": [
+    "1b351c99f2c348ca",
+    "d172f66643030301",
+    "8c30343456e78743",
+    "c9ca127b1343c101",
+    "c56a4a7367630109",
+    "d6d626737777e3c1",
+    "5a596ceef3e3c3c1",
+    "737b780c37c38139",
+    "c0c2e7ccbc96fcee",
+    "69a478387cf8fcec",
+    "4e4bb996c3d1f0f0",
+    "d6d3b395e3e2f0f4",
+    "c3f55696b1f32120",
+    "c0cdd693e5f1e0b0",
+    "78649713337be3c1",
+    "070b931a3b3bbb93",
+    "f4f6b3ddf1fcfbf9",
+    "1c8e9393503cbcf8",
+    "389999317c7d7efd",
+    "c2825353c393b3fe",
+    "070f0f0f0f0eb330",
+    "2173ec6c2d465213",
+    "783cb4150f0c0603",
+    "8e9818349a0f0f47"
+   ],
+   "a": "KVbGk1OmqUjtpVbytVZKVRaPqoGlskNdfE6Cp2RsWR2eI8xhY7nkoF5KoV00W0+nmtylAntHqaxcMa7jX3RBuXJOLNGqh8VwUCouV5WZ53pYzqUpmIUra+eUqTweQ8myLWziuIXzdCZrGAzCcUviNY1iGN0S529ypqxqMdVaF6NKXnBkz7GoeEFunrH510ZeuuVFihxYsqOFS09csnIlJe7SUw9OKUnYmASsUVePcOhVR23IurbVA2swlqNbXC070wBaoax6I0/HcHyNDJUcnWN2td20NXFS"
   }
  ],
  "short": [
