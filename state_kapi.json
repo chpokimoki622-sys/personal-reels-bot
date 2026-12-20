@@ -137,7 +137,8 @@
   "ig/krugooc/17946331572393650",
   "ig/funasta02/18233794957330140",
   "ig/moatdipamir/17969415825231821",
-  "ig/wedmydblya/18134562691837307"
+  "ig/wedmydblya/18134562691837307",
+  "ig/wedmydblya/18016016645770802"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -277,7 +278,8 @@
   "9eac646b27763387",
   "f4e8c0d09894e4f0",
   "e8923726c4c3c319",
-  "4b5c79120430611f"
+  "4b5c79120430611f",
+  "4539f9ed4e4e2717"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1212,9 +1214,15 @@
    "media_id": "18154892785560899",
    "link": "https://www.instagram.com/reel/DhKf5hNJVCH/",
    "time": "2026-12-20 09:40"
+  },
+  {
+   "post": "ig/wedmydblya/18134562691837307",
+   "media_id": "18005635409817425",
+   "link": "https://www.instagram.com/reel/DhKm05si07N/",
+   "time": "2026-12-20 10:40"
   }
  ],
- "runs": 132,
+ "runs": 133,
  "token_checked": "2026-12-20",
  "frames": [
   {
@@ -7164,13 +7172,67 @@
     "783874707070f0f8"
    ],
    "a": "tI6hvrNpUtkt9jYw06AMTW0CklbJ8VOcViebbKma1GZmmVtGo3StmnQjmsap1WRA1p9bJqSz06mrZBYaq7lWxnyYq0elpKL5K0rSNVaEpGlcdsnjNyYqR7M03G1tW9WkKGlTkjRkWUnLyjK2zlqkzEopyfHnnDxTpk6lpVuiLVxcu9JckkutNiRP22BpsVY8rMISp61cCq8pX9Zoq0A2irS1TQvbXOshKfSSnG1DVmMZta2sFl5pF1bgraASXlJ5bfOaqWaVrySpC1ax29qPXWWTjmRZT7lK4rE0oxVPFV1upKtOa6na0lqhnFZ4D6Z5t+aiYaTZWyYtHCmu1jGXmVJOq5BEoyk7s0xbyVNmKb1WXKyjUR2qvFvprUyuTlJaKabWddT5HgIq2odsWYfSidLUbCxW15O6LUGYk201qV0tJlZIlatonNtabCMyi81mUIqt9ZoYVPxJXaYiUmZT261xUruXxCwY2yKrRJS5WwYtDKsEVrl7uuk8VMa64VPxrWTC0iQuSdsyJemZHFShKMtjFI/zuKlCVizj2zwm3ibSWqsVLbqy0Upe1alqMamiV05CXSWtZWWSmgmtIlWUaiqH2WbWlrQsabO2zstrpVRSO2nNNjWlmkqV"
+  },
+  {
+   "post": "ig/wedmydblya/18016016645770802",
+   "h": [
+    "5818302ae6c08187",
+    "e9d8bce6c6cecfe7",
+    "e7e3e731393d3d7d",
+    "e7c7c64f7b733bfc",
+    "5b7171b3dc9e8e9f",
+    "597070dcccce8e9e",
+    "147c78e8e6c68fcf",
+    "63b170f0dc9c9e1f",
+    "f27361f1bc981e3e",
+    "197870fcccbf4f1f",
+    "99d9d833bf6c6fdf",
+    "8f4951b36cdccece",
+    "67a992f1d3dc9c9b",
+    "67b892f0f178381f",
+    "399c8cd0c1ced898",
+    "918083a6c70301c0",
+    "261d33f2cff73d17",
+    "01050160227c3cc6",
+    "cec5b393990342d2",
+    "3359e7e3e3e3f172",
+    "6260e6e6e2d17931",
+    "6167667371e978fc",
+    "6167627371e978dc",
+    "716763737363b332",
+    "317773737162b332",
+    "1333717978782370",
+    "9087e3d349c4c784",
+    "91333379f9f8f2f3",
+    "713772717978f95b",
+    "103379393870f979",
+    "123379397878f37b",
+    "8a59787e7c7c30b9",
+    "c087a2b1b99c0c01",
+    "12313870e261e1d0",
+    "a1d783a7c3793839",
+    "61c1ca464261a89c",
+    "8e1a06460f0f1b10",
+    "8c14cd453359880a",
+    "636167e1d8b8e4e6",
+    "48cac0ccb866a3b1",
+    "06968ecc99b8f6f6",
+    "a463699c988c8c0e",
+    "040018040c0c5c04",
+    "cb01014082a242c0",
+    "c311206133717171",
+    "f1942c6ae2d3d3e9",
+    "1e76bdbdfcb8326c",
+    "59d91bfeff1fde5c"
+   ],
+   "a": "nzVijKmqbCGvZlqYUlm19kwBZvKWJOtQlpypoRVHbJqknG5BVs9bRqmgLKakHFNTVE6RsXrn7IlagqF81WYslal4Un0UoolSSakVTbJWjuRxG61ct0HaBluztKFJXJMGZOG2elKbq1xW463HGc4qH8gppSFiLacyW82dTMrGc7BZeayapkRbA1n5pnakndehpXJTpVZbrIRNh1uzdEtJVaV1trpTS/TkpEVSYyt2Dbztw0phE71uHpFrpNhmJdvKTf1YnaRGkqRqYrTNUxZtOdU6m8JUy6k0ljgLrVXzrJRC6Y0kaVNYIaq6WLEXz+pWedhWuY2ms0ZtIYo+xUE1mosne6hoWpVdy4YpU5KucV0O0/5AY3lh25akzQ9y2uAtHNLKzVNWjadmrtsNbJpls7YOu5xRo2Zq7XFzmhrFq4tGVtQBaHiUOCoUauLVHGPhNLHbEKuCVHOB7ZVuapmyVK2mylxVo0g5qlY1mUSyS4lwctiFpnKpTTY4qcak0DNwU+tarDWRZOWrsBzO4iIMFavoi5h043oVQdo3R9AjojHe5GpLRZHkZjnOZGx2kwN70iK71cxpOLPXtCPqbHQXTbIyY+dEH7jSyKjUImvxMQ/FtKVlnrlxVEbL"
   }
  ],
  "ready": {
-  "cid": "17958162300085116",
-  "post": "ig/wedmydblya/18134562691837307",
-  "caption": "Когда меняешь мнение о сопернике",
-  "at": 1797759767.5379171
+  "cid": "17958175350085116",
+  "post": "ig/wedmydblya/18016016645770802",
+  "caption": "POV: женская энергия на минималках",
+  "at": 1797763368.6218126
  },
  "short": [
   "ig/lampkrug/18179101348457238",

@@ -192,7 +192,8 @@
   "ig/krugooc/18110564810177875",
   "ig/moatdipamir/17906068563609564",
   "ig/wedmydblya/18087627464400450",
-  "ig/funasta02/18007104887809228"
+  "ig/funasta02/18007104887809228",
+  "ig/moatdipamir/18336113761262994"
  ],
  "hashes": [
   "181c181818183c30",
@@ -387,7 +388,8 @@
   "f3e1e1e09899d9f1",
   "5cfaf6f6f6e2c979",
   "830b0b0307878787",
-  "f0f27369c9c0c5ca"
+  "f0f27369c9c0c5ca",
+  "f9ae978db4fb5b5e"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -587,7 +589,8 @@
   "ig/tapoch_kaa/18113390249196012",
   "ig/wedmydblya/18173880253464882",
   "ig/wedmydblya/18660719641019637",
-  "ig/funasta02/18142819264630583"
+  "ig/funasta02/18142819264630583",
+  "ig/cool_kryg/17891608431624799"
  ],
  "posted": [
   {
@@ -1687,15 +1690,21 @@
    "media_id": "18176620069466406",
    "link": "https://www.instagram.com/reel/DhKgaaQpJlI/",
    "time": "2026-12-20 09:41"
+  },
+  {
+   "post": "ig/funasta02/18007104887809228",
+   "media_id": "18099138107173986",
+   "link": "https://www.instagram.com/reel/DhKnIyji1Vg/",
+   "time": "2026-12-20 10:41"
   }
  ],
- "runs": 215,
+ "runs": 216,
  "token_checked": "2026-12-20",
  "ready": {
-  "cid": "18006496268840354",
-  "post": "ig/funasta02/18007104887809228",
-  "caption": "POV: твоя первая рыбалка",
-  "at": 1797759930.3103223
+  "cid": "18006510821840354",
+  "post": "ig/moatdipamir/18336113761262994",
+  "caption": "POV: тебе выключили интернет",
+  "at": 1797763568.7287216
  },
  "frames": [
   {
@@ -9294,6 +9303,36 @@
     "f3f3e1c9c4c54830"
    ],
    "a": "ecLmZpcJxh5rcb2l2jJlsZnsCWnGljBYVq9pZpace9B1T1Tz6ygxZ9RYi6EUXmupqmfUlIqjWUzVUIWlYm4L8/GZSSEP5sqVrkpYn9Vw4ZMHbQtUsB5Uqo1OvNW9Vc6seWtJq9KUI2n21uOkjGnI1nXLYlS0NjW6S0RWmyqWlU6ptUyJskrU9Ktde2vGlBJ1xqq1UTEdSmrOQjK1JaXLRRrppdTMZ3uKrWnSlSG2wqppKKZSEbknJbuNJDOGdFL0rZVbr0NreZWkZbJ43BpWiXHdTiaSECXl2rBxVpKkLa1YS9UUpmTGrDg751IVrCipxw2ZI3JWFK3t/NZGfDOpFEmZpWYqlZZq2exyUpeyeEcWUy30SKm5qdNWDqnOSbWVeWuS1Kd2z5tqarTUabGXajm1rlpXUpHMKqRZmznStGmNpfMaMFKOreuAcyKmVWHmnlsb0yFWta0bqURyh13HBXIqHL8hxNJal1blrS6mWVtN25Tk83Ssqe0J6DRTmzJ2ZeQ="
+  },
+  {
+   "post": "ig/moatdipamir/18336113761262994",
+   "h": [
+    "0d1b1a5dbdac7d6e",
+    "0f1b1a5eeef57b37",
+    "3f27124ee6f1d931",
+    "3f37124aeef3f933",
+    "3f36124ef6f1fb71",
+    "6f360cccf4f3f367",
+    "4e2d1dc9e6e6e6ee",
+    "0c32317cfe3e3f7e",
+    "0c2e07060a2327a7",
+    "6f3327271f3f367e",
+    "4f1f1f5efcd8f879",
+    "3f3f3d79b1f1b2f3",
+    "7f3f3f7160e3e6e7",
+    "7f3f3361cfcdcde7",
+    "7f3f2e47cfcdcdcf",
+    "7f3f3e4fdbc9ddcf",
+    "793f1c16b31beb97",
+    "7f260769c5e9d7c7",
+    "7e38356c69f8e5c7",
+    "7f31216b69ebe7e7",
+    "7d3e3b6bf9edfdcb",
+    "793f3f31e1f3f5e7",
+    "393f3e67edfdedef",
+    "791f3e7defed6daf"
+   ],
+   "a": "ojzGpI5TGS/G1DCq56yNUTgHGivn9MoelPRr6S1fczqELVrKY5p8KbDGarImYrGsThMx2vbWza2KeTWWHMsK45m1amOVulUNPG/GmJy0KenL8pUW9oSpmGNr3noprXHBxHa1ZKqSahlZT6exDMhYqY10xlZjK6nl2MrGHhmtdELmFhhp58anvV46kG1OzjmptVKsJeUW0orMc1KqHOUxUi2p5lSWlk2rpC5zakaKkHVxUhip5JVzSqytz6QzGw=="
   }
  ],
  "short": [
