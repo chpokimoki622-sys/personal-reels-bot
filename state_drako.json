@@ -190,7 +190,8 @@
   "ig/lampkrug/18121021901109036",
   "ig/wedmydblya/18133157854907283",
   "ig/krugooc/18110564810177875",
-  "ig/moatdipamir/17906068563609564"
+  "ig/moatdipamir/17906068563609564",
+  "ig/wedmydblya/18087627464400450"
  ],
  "hashes": [
   "181c181818183c30",
@@ -383,7 +384,8 @@
   "d4d5d6e3e38fdef8",
   "71f294f8b8fc4d0f",
   "f3e1e1e09899d9f1",
-  "5cfaf6f6f6e2c979"
+  "5cfaf6f6f6e2c979",
+  "830b0b0307878787"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1671,15 +1673,21 @@
    "media_id": "17985489978130629",
    "link": "https://www.instagram.com/reel/DhKS6FgRDkF/",
    "time": "2026-12-20 07:41"
+  },
+  {
+   "post": "ig/moatdipamir/17906068563609564",
+   "media_id": "17896224768453619",
+   "link": "https://www.instagram.com/reel/DhKZvEzTfm9/",
+   "time": "2026-12-20 08:41"
   }
  ],
- "runs": 213,
+ "runs": 214,
  "token_checked": "2026-12-20",
  "ready": {
-  "cid": "18006466856840354",
-  "post": "ig/moatdipamir/17906068563609564",
-  "caption": "Когда решила тоже подарить ему айфон",
-  "at": 1797752899.9799478
+  "cid": "18006482150840354",
+  "post": "ig/wedmydblya/18087627464400450",
+  "caption": "POV: приехал в другой город и не понимаешь как",
+  "at": 1797756398.3365204
  },
  "frames": [
   {
@@ -9170,6 +9178,60 @@
     "4b47d69e8e060e07"
    ],
    "a": "RLe5XaUZq/orLlUxylWU4qlHO5nFYBKvTvjUgkMnrfKTmFA3u0ZkvUOPlBhy0xPJtLpKRe0ockYplhRhYo2pNhVsK3Grpdba2szpJi1hlJ5ORyupvxxaotRwKz90wF3HbTiS05VFCnfpxBeetCFqVbR6vKRqHEnL1dCKwlQesyFlQpVwKw0Vw26bz522lMp6bcG5hylx1MApPpaGW5XF5GhVkhuaxFbCreX7GqOLq8ZWbKU46xKW5yvHVF7eWLTBKScm+Vua8kx+x4O8DceWPXXj2pqpIVbKpdSbbqWrdlWPMmJZUGUMzFW17iO1Zqtietu9DVI+RpuYFWkD"
+  },
+  {
+   "post": "ig/wedmydblya/18087627464400450",
+   "h": [
+    "08481a0a84c08187",
+    "0b09090313038183",
+    "0b09190b12130183",
+    "131b120626050307",
+    "d89838363f6f1f0f",
+    "194626270b878707",
+    "1923123301834383",
+    "04ac31198301c383",
+    "0b09196332138d87",
+    "5713360e6d250f87",
+    "5b191b4626270f87",
+    "27666c19995b1f0f",
+    "2908190b26368787",
+    "06164e661191898b",
+    "190918c923231207",
+    "090d18c923331217",
+    "1949199b52262605",
+    "1949199942263605",
+    "3164466000908081",
+    "22284c60819001c1",
+    "0c43594141018303",
+    "444149c141018103",
+    "17378525871b0707",
+    "4e6c581a5b170f0f",
+    "6c581a1e1f1f0f8f",
+    "0c4d1f0f0f0f0f0e",
+    "2431190184030303",
+    "4c6433138b838303",
+    "250c4d2313128783",
+    "2d0c4d6933128387",
+    "290c4d6313128783",
+    "194b432636078787",
+    "4461711901848383",
+    "60505c4001918081",
+    "c058c04201908183",
+    "1111440301818383",
+    "4683238583030303",
+    "4686278b83170307",
+    "768607078b070307",
+    "3736360d45250f07",
+    "2525050c8485c4c0",
+    "45412121a0217038",
+    "d9b5636349b22230",
+    "24212121b131301c",
+    "252123a3b3340c9c",
+    "b5b1a3a3b3168c8c",
+    "138687c640c0c4e0",
+    "4b2d2d8c08050888"
+   ],
+   "a": "o1Ss6owhWlkt5rTKdVvKhipx1Q6eoO1iUj+wkYdNR7eVLVqaqkbZabKDQla1uk7J9AxrF1GzikYzU2SE7Po1OeHcpSwat3qKcT2NIuXdav51YVfe6mgNk7L5Ek41h/Y0yuu9Idg0Jd1KSJWHfCBKTrWRWlEsn8VMZ0Kx8TQOSnPAPZ3OZoDlO1pWMrltZ9KStXSNI03VypvtdhU6JtXaGqmlrViprVHXFW02s+lWHnPV2qwwUy+90kZUsVRlqqkpEp9Sqo5ZeuyFq7Wl6lR1hIVToqx1njUjqmwqWRWT6mAVnXXaubHSXk6xtWxVYopf2qqljfVkSjPyeEXPGilxuJcPrVHKIlesOE3j1hwra9Cll5pP2qBtaZWaIZ/JdEc0Yj2XpdtoMJqqT0XpmNJVJx4qj/Qwo8lMtLN+S6oh09zimBQzR6Ypa1ybggRZY6/VTaK6FdR6TBS7bW29lmpQxas31GhzUq7uTc67YUS9NNLJsiLlVnq2jBkWueVRSiaXsN2YVk87qTWUSEpSxKmppr66nldpzVO1rLk="
   }
  ],
  "short": [

@@ -135,7 +135,8 @@
   "ig/tapoch_kaa/18104934842402116",
   "ig/wedmydblya/18173474980483983",
   "ig/krugooc/17946331572393650",
-  "ig/funasta02/18233794957330140"
+  "ig/funasta02/18233794957330140",
+  "ig/moatdipamir/17969415825231821"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -273,7 +274,8 @@
   "9b1f8c8408084c86",
   "c9d85c1c9c8c6f13",
   "9eac646b27763387",
-  "f4e8c0d09894e4f0"
+  "f4e8c0d09894e4f0",
+  "e8923726c4c3c319"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1196,9 +1198,15 @@
    "media_id": "18097438127503028",
    "link": "https://www.instagram.com/reel/DhKSMmQxS_7/",
    "time": "2026-12-20 07:41"
+  },
+  {
+   "post": "ig/funasta02/18233794957330140",
+   "media_id": "18120167333273838",
+   "link": "https://www.instagram.com/reel/DhKZF1qz9OT/",
+   "time": "2026-12-20 08:40"
   }
  ],
- "runs": 130,
+ "runs": 131,
  "token_checked": "2026-12-20",
  "frames": [
   {
@@ -7062,13 +7070,45 @@
     "c98bc64e1e16170f"
    ],
    "a": "p2fQ3HQxq4fWWCqh1IYvM1vu7JCKTysmaIuVoG1tMFZr3NRRmrPVYGblzNo5JXGiqmRU20ddXpy9GmtllKUxU8qqZ2vW0KmhskzUkx5vpt6tMkqmq9BULWdPE7TWacxLOi7q1TKslWJUndNopHldismmVtUaQ6smbHzT3OK7lHEriJA3ykQ90VWoKJbVUmptjZkzkepSleUzKVzq6MTJMcsDNe9ZDqIx14Ctzei6xZWSay23q12W4CqvVulNV6vXLSjW0DIjVEsr9qsYjs5pt+p8OhO1PNXgFY9pZbHzBhqNpWqP2mG1HHDYpmKkrVsNncF6maRiJy3VxGqdmdFXqoFWaycE01naquWEitVsaZWyJllYno0="
+  },
+  {
+   "post": "ig/moatdipamir/17969415825231821",
+   "h": [
+    "3633674dd6bfb4f4",
+    "9a317566d8a0f687",
+    "3e1e3e32b1c68988",
+    "1f1f1c9dc6c38389",
+    "1f0f1f92c2c3cb89",
+    "1f3b3e97d3e3c58d",
+    "1f133a1c90e0fafe",
+    "3d075e38b0e0fcfc",
+    "0c0e1fb89edcf8f0",
+    "07630bc7ececf8f0",
+    "0767633ffcf8fcf0",
+    "0f010f1ef1f0fef8",
+    "c7073c3c1fe7f7f3",
+    "e7073c7c1fd7cbce",
+    "c707783717c787d3",
+    "c70e4e1f07a392d8",
+    "8719bb1fc5e0f8f1",
+    "a727767e6ffbfcfe",
+    "cf0f6c6667f8f8fc",
+    "f48f80e3e3ecf8f8",
+    "fa4720f1f3f4fcf8",
+    "f0c74071797e7cfc",
+    "f6c740713176f8fc",
+    "f8c7236133fef8fc",
+    "f8c709c94beef8f8",
+    "f8c7074107fcf8f8"
+   ],
+   "a": "zNBGwzlMgrZqMUoH9diVMTUiRu3qWoG0Se2T2y1i8EkOkrJp1bRLq7JQlUsrpklWLqnJGVn1lkXioeXSKw60+WpelSGVouudpkWbLlPjNYWsGsNQF2Vy4ugdN07MxZYsKVOVGNKwVa/RSepiKusVkZV3y1gbQWYzst5VzboCZTlTVi5plaVWdSvO2zA1T/qi7amtKWBe1jAORV3as6W1hmqTm0y2qmRlkbBtNogL2TCkyZeyacVtHpaiJmHaFWvo6tOXJ3ZqMVDFrQ=="
   }
  ],
  "ready": {
-  "cid": "17958138291085116",
-  "post": "ig/funasta02/18233794957330140",
-  "caption": "POV: пытаешься дрессировать собаку",
-  "at": 1797752556.8356776
+  "cid": "17958148722085116",
+  "post": "ig/moatdipamir/17969415825231821",
+  "caption": "POV: ты скидываешь коту на чай",
+  "at": 1797756131.0031023
  },
  "short": [
   "ig/lampkrug/18179101348457238",
