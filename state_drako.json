@@ -200,7 +200,8 @@
   "ig/menbomz67/18088218314706873",
   "ig/menbomz67/18140081872640491",
   "ig/krugo_dino/17892215901687637",
-  "ig/reelvaultru/18000638025098227"
+  "ig/reelvaultru/18000638025098227",
+  "ig/reel_flux/18132648859851135"
  ],
  "hashes": [
   "181c181818183c30",
@@ -403,7 +404,8 @@
   "f0d15170d0b070b3",
   "dcccbcbc58ccd191",
   "e8e6cc8e9b979ee8",
-  "23e1c080048c8d0f"
+  "23e1c080048c8d0f",
+  "3731686430200107"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1765,15 +1767,21 @@
    "media_id": "18345600901272404",
    "link": "https://www.instagram.com/reel/DhLZpWYpYmT/",
    "time": "2026-12-20 17:41"
+  },
+  {
+   "post": "ig/reelvaultru/18000638025098227",
+   "media_id": "18154549498563476",
+   "link": "https://www.instagram.com/reel/DhLeQF9MNEu/",
+   "time": "2026-12-20 18:41"
   }
  ],
- "runs": 223,
+ "runs": 224,
  "token_checked": "2026-12-20",
  "ready": {
-  "cid": "18006637280840354",
-  "post": "ig/reelvaultru/18000638025098227",
-  "caption": "Когда решил пообщаться с котом",
-  "at": 1797788821.1810386
+  "cid": "18006653174840354",
+  "post": "ig/reel_flux/18132648859851135",
+  "caption": "POV: ты едешь с пьяным батей",
+  "at": 1797792547.9605505
  },
  "frames": [
   {
@@ -9729,6 +9737,41 @@
     "0808004040e0f0d2"
    ],
    "a": "TKnjkBBlSJZlU78oRsadlmNp9TIKyZYWZevSKW1WGa1Et7V6GqapUerMFY4ou9J8J3XZyiaZz2qjNEnZPFfaqEzxcgY1W66tV1WKmmUjJO2STi6TVRXy4k2IlUlqU6WsmbFnROIR2SokoqZZ2jVVi2lUlqrp3e5qNcbT8deYLi+YUhMxZYaa+tdrZbCyylxH06kuttlWU6vmRLa6mqRtk/Cx6Uh2RZmWiadnyM0ZNqVqe6KoGbMlzutqdJm4wkssVtO1pw5WqL5RbemSNmxFW5qWiy3V4npY9NaPJWaa5WSavXUKZUVKVNMw"
+  },
+  {
+   "post": "ig/reel_flux/18132648859851135",
+   "h": [
+    "e098c62060600000",
+    "e098c64860600000",
+    "60d8c34820604080",
+    "60cce2e0a0204000",
+    "60cce160b0302000",
+    "60cce06010903000",
+    "70e6cce280909030",
+    "61e68ee060202020",
+    "e0e28ee0c0404060",
+    "f0828ce0c4404060",
+    "f8c082f160e04060",
+    "0c80e1f061e20880",
+    "1000c3e4e1e2c4e0",
+    "280087e4e1c2c438",
+    "3000c7e4e1c0c01c",
+    "300047e4e8c0c0ce",
+    "300943e7e0c1c2c4",
+    "301843a7e4c9c0c0",
+    "3431408fe4c180c0",
+    "3010408fc4c08080",
+    "34104087c4d08080",
+    "d050108ea6c4c9c2",
+    "6871008eccc18180",
+    "c863058cc8818088",
+    "60238dc8838488c0",
+    "049e988580008080",
+    "049cc18140404040",
+    "04c8c1b030302000",
+    "8ce1619890100000"
+   ],
+   "a": "rMPaSxY9q4IEvtpo0oVWYyU/VtipJCNxSzKc2vasUnaG5kqDTmohFb2FToqSS7M33Co1tSdVymoSfWmVNWWVioxP29JrNJZqnGpZlSOVKWVGmp2T0kq57Z6qmwlN69mVUm0lN6RY0o1Tpe+Sxmouat0oIdWUF+PsmLNrULXhXgsp1UY6luI1lVqqlEiwZW1SinRltblNJdWYOkY61spWK3s1LbehVVr1tyY0Cq2TrHg2PlqtWUdzsGc22pqQbGVNuFXKKjXdtTVlFUqauG3CcoZqXdshpSVlWRWQqpqWTC3L2ZI2bSlmUbXGpgY="
   }
  ],
  "short": [
@@ -9833,6 +9876,8 @@
   "ig/menbomz67/18026654366723759",
   "ig/menbomz67/18092885357694423",
   "ig/menbomz67/18064548539584465",
-  "ig/menbomz67/18122775053065748"
+  "ig/menbomz67/18122775053065748",
+  "ig/tapoch_kaa/18001775430117008",
+  "ig/reelvaultru/18158556784527996"
  ]
 }
