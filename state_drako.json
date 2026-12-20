@@ -188,7 +188,8 @@
   "ig/tapoch_kaa/18122978396016669",
   "ig/tapoch_kaa/18381313954215863",
   "ig/lampkrug/18121021901109036",
-  "ig/wedmydblya/18133157854907283"
+  "ig/wedmydblya/18133157854907283",
+  "ig/krugooc/18110564810177875"
  ],
  "hashes": [
   "181c181818183c30",
@@ -379,7 +380,8 @@
   "e7edc5d9c838da26",
   "c7c443c3c3e34290",
   "d4d5d6e3e38fdef8",
-  "71f294f8b8fc4d0f"
+  "71f294f8b8fc4d0f",
+  "f3e1e1e09899d9f1"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -578,7 +580,8 @@
   "ig/reel_flux/17909611317355046",
   "ig/tapoch_kaa/18113390249196012",
   "ig/wedmydblya/18173880253464882",
-  "ig/wedmydblya/18660719641019637"
+  "ig/wedmydblya/18660719641019637",
+  "ig/funasta02/18142819264630583"
  ],
  "posted": [
   {
@@ -1654,15 +1657,21 @@
    "media_id": "18131640598848798",
    "link": "https://www.instagram.com/reel/DhJH2TeBceA/",
    "time": "2026-12-20 05:41"
+  },
+  {
+   "post": "ig/wedmydblya/18133157854907283",
+   "media_id": "18121651136278992",
+   "link": "https://www.instagram.com/reel/DhKLvYGA3Px/",
+   "time": "2026-12-20 06:41"
   }
  ],
- "runs": 211,
+ "runs": 212,
  "token_checked": "2026-12-20",
  "ready": {
-  "cid": "18006443276840354",
-  "post": "ig/wedmydblya/18133157854907283",
-  "caption": "Когда не сошлись музыкальными вкусами",
-  "at": 1797745556.8102138
+  "cid": "18006454217840354",
+  "post": "ig/krugooc/18110564810177875",
+  "caption": "POV: у него немытая фамилия",
+  "at": 1797749320.3731964
  },
  "frames": [
   {
@@ -9085,6 +9094,36 @@
     "331616cc18b03736"
    ],
    "a": "k1ZonGdLY7WasxcqQ/e4ZC2L2NrQyzU3L0nUsq20mMqU1FhpJjfZ6jENoRSP6mhVV4Kyskpq1goK6Sw1UfcpeFaKREzY6KsIrZV1Yc1GGWm3hLGSSlmaMi1rVpYUTbS8q8SKY1brjrk0nK2s2JZbytc1rGssaaOWWOotJKVaRsE7LNdKdour1pDp7LZRRXIejSCShuuxad2XZmailQxRGqontfGU2vNYKRXORzWvYNhVMotsJbNyTknJjBVV666YS4e2WmVikpk1NNvtltJta5S14FpqrRkjiq/0VGeejSRqW1omWqplIVarodC1GU4atWyU1EtrwrhlUr1lFFtLjLkObUGWFtb2Umst1K2VtSVbarQUJdXaytZqUmrL1LUeJa2SalJWW6quVMtobZo8CXmjY7Ozi9xUtOVlIWsrI5NWzbZM0bJuTq2V"
+  },
+  {
+   "post": "ig/krugooc/18110564810177875",
+   "h": [
+    "3ca0e2f26c69cc0c",
+    "60e0f0b8ac9c2c2c",
+    "e064e0b02c3c3c28",
+    "c86064f0b82cbc3c",
+    "e064f0f03cacbc6e",
+    "e064e0f03c2cbc6c",
+    "f070f0d89c9e9eae",
+    "f4b0f270989e9e96",
+    "e860e4e0382c3cd6",
+    "c860e4f0382c3ed6",
+    "7cf6cbc7e2f1f3d4",
+    "f8fcd386c6e0e3e4",
+    "f8ec978ee4e0e7e4",
+    "f8ef87c6e4e0e7e4",
+    "f0b0b270889e9e4e",
+    "e0e064e0b02c2c1c",
+    "f8e860e4f0382c3e",
+    "f8f8f8f879889e53",
+    "f8f860e4e0302ca8",
+    "f8e860f0f09cb42c",
+    "f0d0e4e0a03c2c2a",
+    "fac066e3b13c2e2a",
+    "f0dac266e3333c6e",
+    "e060e0b03c383c2c"
+   ],
+   "a": "u6ZM2zYfyXgnh32HtkimuKlmkdxIh6ZLFreseknFUTy0SWoAorVO7vzSrD1zdUqSTEOublO1tsi5LhZeIwxmMZjGXOgiw9U0r51a0ZUoysU5o1WaqXac4arReawmK1hep+DrUpxs3rkxm0tocbNZdG4xpoZyW5m0Y+1GcrYfmeilxU56HJUzaszN62AXOd48dN2Ld5tmZuqslXODMc1O6vSCuZVMcmaNGCnnxsyUsdhza8ieIWG7osza"
   }
  ],
  "short": [

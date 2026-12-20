@@ -133,7 +133,8 @@
   "ig/lampkrug/18111603886964232",
   "ig/tapoch_kaa/18103997030204154",
   "ig/tapoch_kaa/18104934842402116",
-  "ig/wedmydblya/18173474980483983"
+  "ig/wedmydblya/18173474980483983",
+  "ig/krugooc/17946331572393650"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -269,7 +270,8 @@
   "c9a9293939189c9c",
   "cb090b0b0f0e8ac8",
   "9b1f8c8408084c86",
-  "c9d85c1c9c8c6f13"
+  "c9d85c1c9c8c6f13",
+  "9eac646b27763387"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1179,9 +1181,15 @@
    "media_id": "18170934739491740",
    "link": "https://www.instagram.com/reel/DhJGpnQhg3f/",
    "time": "2026-12-20 05:40"
+  },
+  {
+   "post": "ig/wedmydblya/18173474980483983",
+   "media_id": "17887536108629442",
+   "link": "https://www.instagram.com/reel/DhKLTXsgNN7/",
+   "time": "2026-12-20 06:41"
   }
  ],
- "runs": 128,
+ "runs": 129,
  "token_checked": "2026-12-20",
  "frames": [
   {
@@ -6967,13 +6975,50 @@
     "989a9c9a1bdf4c1c"
    ],
    "a": "W4ZoFJHyLI5WSds2rWBpo4UdokYVo8NV6is8pNVYQyeM1K+K/kKhtrfySG2mRJPeSSP1nJjxlZpqYWrx1Q5uzkm1ptTjOlw/Wym3xinhTGEtWlktxrRZybZeWyIkJ6uY0HJhJ6Fkjt/hLSCYSquT1lULtmPspKMUGQnmSkbiGSunfcekWNprq7XGSjWOJLHVrtfHdnPNNCvDmpRay4S9G5LkaB0l5sjJXGtni7J1xyqJsQwhYkx2TLCmnltjd2ncnEXWqkvKNRVoyrE2Vt5DnakjLGHm3KcMW9FpZZw0pJRSK2nmsWqOWsm0J8UnS8wiZLNWXalm1txDoIkz7KURnCc9TlIWjZhqY4qxZcy8Ux89c7ZoX5Ms7fNaDOqUrvOWJS5WkZm5mlE="
+  },
+  {
+   "post": "ig/krugooc/17946331572393650",
+   "h": [
+    "76dce1f03cb5654c",
+    "4ec6c5cdcd3b5373",
+    "fcdc6d6d3939311b",
+    "fc6e6e6c3939b19f",
+    "6d6d2d0f0f8e8291",
+    "6d6d2f8f86861190",
+    "3333318183a3e3e2",
+    "3333318183b3e3e2",
+    "333333018393e3e3",
+    "033333338393e3e3",
+    "1692b0f131332d14",
+    "9692b0f171336f1c",
+    "9e92b2f071336d14",
+    "8291133389c1c3e3",
+    "8189111189c1c3e3",
+    "8011333189c3e3e3",
+    "003333118183e3e7",
+    "dbfb5b7b1e1e0c0a",
+    "fbbb5b7f1e1e0c08",
+    "ffbbfb773e1e9c08",
+    "1e2c65e1e3673a39",
+    "1e6c65e3e367ba39",
+    "1c6c65e36367b8b9",
+    "1e6666e46465b9a8",
+    "8fb773e32323cdcc",
+    "8d3363e127238081",
+    "4e5371b03341c070",
+    "1a65e1e466438383",
+    "4eb3f1f3330d6423",
+    "227b0307c182c6d1",
+    "c118369091c06072"
+   ],
+   "a": "tBhM1alOdObbsabulk4knltxpA7ScduHV6PtXGpZCcdFPNzhd06aHaWWQXMoFCO5UqWP1tWra1m01CRpUie72KkOUn3Uxa2W7WHc4Wc6WVISfeSxFNmtNZpYql73aF2DyhYklUZu02PLMQzX0oZL7fPpmxKksFLrmwqvBlV5HkiypqnkknnSx02WtmHrwks9URuk1CnhUzAISIu2UAmx0n7LxtE9MFatgTtVpKpOCX7SnGXxmnFiDjuF/vKl2xG7Tk6zSahJUpWxHpu0ZU3KcNmWJiul2VPnoi1Qki0tJodTSq19WlPStunJNhTDaWyl"
   }
  ],
  "ready": {
-  "cid": "17958118092085116",
-  "post": "ig/wedmydblya/18173474980483983",
-  "caption": "POV: ты подкаблучник",
-  "at": 1797745332.6488035
+  "cid": "17958129723085116",
+  "post": "ig/krugooc/17946331572393650",
+  "caption": "POV: пытаешься не засмеяться",
+  "at": 1797748946.955318
  },
  "short": [
   "ig/lampkrug/18179101348457238",

@@ -21,7 +21,8 @@
   "ig/wedmydblya/18032268173864179",
   "ig/wedmydblya/17929741392205852",
   "ig/reel_flux/18124859635938061",
-  "ig/tapoch_kaa/18018369224760735"
+  "ig/tapoch_kaa/18018369224760735",
+  "ig/krugooc/18110564810177875"
  ],
  "hashes": [],
  "rejected": [],
@@ -201,7 +202,15 @@
    "from": "Момо",
    "time": "2026-12-19 18:50",
    "qday": "2026-12-19"
+  },
+  {
+   "post": "ig/krugooc/18110564810177875",
+   "media_id": "PClgWJzn8BA",
+   "link": "https://youtube.com/shorts/PClgWJzn8BA",
+   "from": "Дракоша",
+   "time": "2026-12-20 06:48",
+   "qday": "2026-12-19"
   }
  ],
- "runs": 22
+ "runs": 23
 }
