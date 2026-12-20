@@ -187,7 +187,8 @@
   "ig/reel_flux/18124859635938061",
   "ig/tapoch_kaa/18122978396016669",
   "ig/tapoch_kaa/18381313954215863",
-  "ig/lampkrug/18121021901109036"
+  "ig/lampkrug/18121021901109036",
+  "ig/wedmydblya/18133157854907283"
  ],
  "hashes": [
   "181c181818183c30",
@@ -377,7 +378,8 @@
   "070f078585912127",
   "e7edc5d9c838da26",
   "c7c443c3c3e34290",
-  "d4d5d6e3e38fdef8"
+  "d4d5d6e3e38fdef8",
+  "71f294f8b8fc4d0f"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -574,7 +576,9 @@
   "ig/spider_mem_fun/18148036795612702",
   "ig/krugooc/18108707354530987",
   "ig/reel_flux/17909611317355046",
-  "ig/tapoch_kaa/18113390249196012"
+  "ig/tapoch_kaa/18113390249196012",
+  "ig/wedmydblya/18173880253464882",
+  "ig/wedmydblya/18660719641019637"
  ],
  "posted": [
   {
@@ -1644,15 +1648,21 @@
    "media_id": "18032593160875842",
    "link": "https://www.instagram.com/reel/DhJAp3asCwH/",
    "time": "2026-12-19 19:41"
+  },
+  {
+   "post": "ig/lampkrug/18121021901109036",
+   "media_id": "18131640598848798",
+   "link": "https://www.instagram.com/reel/DhJH2TeBceA/",
+   "time": "2026-12-20 05:41"
   }
  ],
- "runs": 210,
- "token_checked": "2026-12-19",
+ "runs": 211,
+ "token_checked": "2026-12-20",
  "ready": {
-  "cid": "18006324776840354",
-  "post": "ig/lampkrug/18121021901109036",
-  "caption": "POV: ультразвуковое УЗИ дома",
-  "at": 1797709967.7352564
+  "cid": "18006443276840354",
+  "post": "ig/wedmydblya/18133157854907283",
+  "caption": "Когда не сошлись музыкальными вкусами",
+  "at": 1797745556.8102138
  },
  "frames": [
   {
@@ -9027,6 +9037,54 @@
     "43f1e1c93161e1f4"
    ],
    "a": "JY6e5X6tyVCiLmXWq1/UgWLUtTrlObYxSUZsO5elSVGTHmYtDMM9nLdiEdxtrdhiltM3mqxa6ThXRXbJar/LNSb4uFItg9VxAmPtPLZcJS3aYlmzLmWis1OeK42pyasmdI0TR0omnXjQMCyTVS21o+tInKMmFPSMxfObeqBTEldPX3WkmqmiGB3rWeekI1rUCVe2rMg4tE1Tq0t6R5q9xTh1izq1qWMHnNSknFvKa9U9wJEzSHssjZbUh5qyd3n6Z0RYcpqKRxVlPIjrf8UmtJjJxVpOKYO8WvRpLEjLxkxtIq6m0dlVcngpG6vEtQ1tUsLRU8Wc7Raslcbmc1thms5YzVgdtzTs2tQxY8cprK44cTTbi8wjnsrLaU0SOIq1fVOnLlJR9TrLxzD5nD0Kq8NSHHyWVozVQuqMtqwg1itoGrGdIZMpZdZqYzUs1TipQ2mWluVVh+p7q2ovtyBHqzrw0NqgEXUvyhS9J8yEOkmndcakWasu9bZWxiprW5xUYmtx1byVuKRrYgwjkUVGmtignnCoRxKaROU5qLfWs6z4eQ=="
+  },
+  {
+   "post": "ig/wedmydblya/18133157854907283",
+   "h": [
+    "4808784ce6e08183",
+    "b0b232ac3c395b0c",
+    "f0b232ac7c395a8c",
+    "f03232acfc797ac6",
+    "f03232acf8717ac4",
+    "f09232acf8797bcc",
+    "b0d2ba2cf8317acc",
+    "b0d2fa2c7871db0c",
+    "b0d2ea2cfc397b8c",
+    "b0d2e66c7cb93acc",
+    "f092a6ec7c392acc",
+    "b1946ca8fcf112f2",
+    "b1146cacf871f3d3",
+    "b1142cecf87577d3",
+    "b194b4ecfc7176d3",
+    "f194b4ecf83072d3",
+    "b194a4ecfc3072d3",
+    "b1d6a4ecfc3172d3",
+    "b1d4a0e8f83172f2",
+    "b199a0e8f83176f2",
+    "f184a0e8f83172d6",
+    "f184b0ecf83172d2",
+    "f194a4e8f83132d2",
+    "f184b4ecf83032d2",
+    "655454c9d9f0f5e6",
+    "645454c9d9f475e6",
+    "645454c9d8f475e6",
+    "71c6c6ec9875b7b7",
+    "71c6c6ecf8159bbb",
+    "32c386ecf81597a7",
+    "f0c3a76c3c39cf86",
+    "70c286ecf830e7e6",
+    "71c686ecf830b6e6",
+    "31c686ecf8f097a6",
+    "b29393ecbc3d8797",
+    "72c3c3ecf83297e7",
+    "32c3c3ecfc3297a7",
+    "309397ec7a919737",
+    "321317cc5a34378e",
+    "329696ccd836260e",
+    "3196968dd874261e",
+    "331616cc18b03736"
+   ],
+   "a": "k1ZonGdLY7WasxcqQ/e4ZC2L2NrQyzU3L0nUsq20mMqU1FhpJjfZ6jENoRSP6mhVV4Kyskpq1goK6Sw1UfcpeFaKREzY6KsIrZV1Yc1GGWm3hLGSSlmaMi1rVpYUTbS8q8SKY1brjrk0nK2s2JZbytc1rGssaaOWWOotJKVaRsE7LNdKdour1pDp7LZRRXIejSCShuuxad2XZmailQxRGqontfGU2vNYKRXORzWvYNhVMotsJbNyTknJjBVV666YS4e2WmVikpk1NNvtltJta5S14FpqrRkjiq/0VGeejSRqW1omWqplIVarodC1GU4atWyU1EtrwrhlUr1lFFtLjLkObUGWFtb2Umst1K2VtSVbarQUJdXaytZqUmrL1LUeJa2SalJWW6quVMtobZo8CXmjY7Ozi9xUtOVlIWsrI5NWzbZM0bJuTq2V"
   }
  ],
  "short": [

@@ -132,7 +132,8 @@
   "ig/bersokrug/18237558766325913",
   "ig/lampkrug/18111603886964232",
   "ig/tapoch_kaa/18103997030204154",
-  "ig/tapoch_kaa/18104934842402116"
+  "ig/tapoch_kaa/18104934842402116",
+  "ig/wedmydblya/18173474980483983"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -267,7 +268,8 @@
   "e0dcb9cd2d898e70",
   "c9a9293939189c9c",
   "cb090b0b0f0e8ac8",
-  "9b1f8c8408084c86"
+  "9b1f8c8408084c86",
+  "c9d85c1c9c8c6f13"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -436,7 +438,8 @@
   "ig/menbomz67/18103452764406277",
   "ig/menbomz67/18357662362270056",
   "ig/menbomz67/17917985073493404",
-  "ig/reel_flux/18115894556241306"
+  "ig/reel_flux/18115894556241306",
+  "ig/wedmydblya/18421585939095461"
  ],
  "posted": [
   {
@@ -1170,10 +1173,16 @@
    "media_id": "18124525126953776",
    "link": "https://www.instagram.com/reel/DhI_ySbMRjK/",
    "time": "2026-12-19 19:40"
+  },
+  {
+   "post": "ig/tapoch_kaa/18104934842402116",
+   "media_id": "18170934739491740",
+   "link": "https://www.instagram.com/reel/DhJGpnQhg3f/",
+   "time": "2026-12-20 05:40"
   }
  ],
- "runs": 127,
- "token_checked": "2026-12-19",
+ "runs": 128,
+ "token_checked": "2026-12-20",
  "frames": [
   {
    "post": "ig/krugly.prikol/18128039548903219",
@@ -6914,13 +6923,57 @@
     "c06246048d484ccc"
    ],
    "a": "nFVS6lvK+7KttCrBSsu1NTLGWiuPJGF2hHlLmCZSt6Y4NFrT5Cktk9Ltapxmps1ZHKPjpKV+jclV5lpUlFPVM9nGa1YWrTa1lBhp5ZklSpqlJGZba6W0dJraM1ISdiqpGamGdKV026aVpDnbS1LGanGbyVRK9FprtbImDEpzkdhuXbfSIS1OwspSt+soLdLUtSJdzWpdjKaTadCSb8PIfESVZiuTO0nFtHonLcrWXqqtlY10lDQpy9YVyYZxazEtjuIxabYaSMNWPVniiTRnU9sWqK6VxSQ5p9ZTVW7YzXqRp19ZiHXZjle3MHrmpHcXmttJD/SkJ7spcZbGjd5isbVNST5JqXJn"
+  },
+  {
+   "post": "ig/wedmydblya/18173474980483983",
+   "h": [
+    "c8287212e6e08187",
+    "111f42b3d1b1181c",
+    "1c997c3c1c1c1c9e",
+    "a40e6c0c0e168e4d",
+    "363c4e1f3c734492",
+    "69ced7a52fbffcd8",
+    "49cfd3953f5e5855",
+    "db9da62b7f7c9927",
+    "529bbd465b7f6c66",
+    "35d9dd872b6d3ff2",
+    "b1cdcec79537ffec",
+    "33999e232bffbe90",
+    "92bb4e56db7d71e5",
+    "d39b9e276bff7c31",
+    "21d9ccd7272d3f72",
+    "72636373c2c0d9eb",
+    "72696933c240c9e1",
+    "716929636250cded",
+    "39e9b96160c8e4e9",
+    "38e9b971e060e4c5",
+    "b9b5b49965b0e472",
+    "3920a1b161e0e4e2",
+    "39b5b49975b0e672",
+    "88b0a4cc3b63c282",
+    "9939270701a1a063",
+    "2e6bdf7e3c9964d8",
+    "7377444f31973594",
+    "e1cdde4de9d599c4",
+    "e188142d41d494a4",
+    "6c3426369606a6ae",
+    "cac2dde73167bc6b",
+    "2dfc002df0f889b6",
+    "4b49cc86868686c7",
+    "930f07e363f3a7e6",
+    "e6c6d83ee305fcf8",
+    "b0b6b5989798cc97",
+    "a8313632bcb73158",
+    "989a9c9a1bdf4c1c"
+   ],
+   "a": "W4ZoFJHyLI5WSds2rWBpo4UdokYVo8NV6is8pNVYQyeM1K+K/kKhtrfySG2mRJPeSSP1nJjxlZpqYWrx1Q5uzkm1ptTjOlw/Wym3xinhTGEtWlktxrRZybZeWyIkJ6uY0HJhJ6Fkjt/hLSCYSquT1lULtmPspKMUGQnmSkbiGSunfcekWNprq7XGSjWOJLHVrtfHdnPNNCvDmpRay4S9G5LkaB0l5sjJXGtni7J1xyqJsQwhYkx2TLCmnltjd2ncnEXWqkvKNRVoyrE2Vt5DnakjLGHm3KcMW9FpZZw0pJRSK2nmsWqOWsm0J8UnS8wiZLNWXalm1txDoIkz7KURnCc9TlIWjZhqY4qxZcy8Ux89c7ZoX5Ms7fNaDOqUrvOWJS5WkZm5mlE="
   }
  ],
  "ready": {
-  "cid": "17957989506085116",
-  "post": "ig/tapoch_kaa/18104934842402116",
-  "caption": "Когда приручил дикого волка в майнкрафте",
-  "at": 1797709339.1639385
+  "cid": "17958118092085116",
+  "post": "ig/wedmydblya/18173474980483983",
+  "caption": "POV: ты подкаблучник",
+  "at": 1797745332.6488035
  },
  "short": [
   "ig/lampkrug/18179101348457238",
