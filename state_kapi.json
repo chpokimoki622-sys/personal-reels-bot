@@ -143,7 +143,8 @@
   "ig/reel_flux/18092172431321718",
   "ig/lampkrug/18110451620623735",
   "ig/playr.ok/18042816950893414",
-  "ig/playr.ok/18156441187552298"
+  "ig/playr.ok/18156441187552298",
+  "ig/reelvaultru/18027981782717055"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -289,7 +290,8 @@
   "296870304c55392b",
   "042c98f26468c1c3",
   "838f8647471f3e70",
-  "f99b93136707c6e4"
+  "f99b93136707c6e4",
+  "07a54b5ee8889b9a"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -471,7 +473,9 @@
   "ig/krugooc/17951591274070998",
   "ig/playr.ok/18142695901714402",
   "ig/spider_mem_fun/17998291593025847",
-  "ig/playr.ok/18177798586398702"
+  "ig/playr.ok/18177798586398702",
+  "ig/playr.ok/18172426225473699",
+  "ig/lampkrug/17967166800213393"
  ],
  "posted": [
   {
@@ -1271,9 +1275,15 @@
    "media_id": "17917205694578181",
    "link": "https://www.instagram.com/reel/DhLJKH5Sz6i/",
    "time": "2026-12-20 15:40"
+  },
+  {
+   "post": "ig/playr.ok/18156441187552298",
+   "media_id": "18007224722801521",
+   "link": "https://www.instagram.com/reel/DhLQBa6uWUU/",
+   "time": "2026-12-20 16:58"
   }
  ],
- "runs": 138,
+ "runs": 139,
  "token_checked": "2026-12-20",
  "frames": [
   {
@@ -7484,13 +7494,43 @@
     "9a93c0e1e296733a"
    ],
    "a": "RVTyOmW3a22mTJK7S1VRi4pK5W46iUoVrVpaUdSlvSZTlbIOW8nNJrLURTNVmaqEFXIqa0WzqlJWmKVtSiV1bnvZrORFqtojltQraawk+YJSuqttbZkGV5Jt3Zo6qlJO6pWtQ0WjnFzbJHeEymoV17UseldXKiGlzVNJITZDkZhi7ArZtLYyWl2lx0JjlaQhtarLWlWViq4t21p0s6Qolg7ZVyatu9PU1KovTZlyVt1ZqilFvaxUWooTRqu09EVbKqqdRHKv1JiNcTTe8khL1pS1aWoWqe2KGl0cuZY0aWtYk25JnqXFFmOtKWXmkmPjvMM0xdG6SiXakEntplYnV02LcuqrZOkow1e0Kg=="
+  },
+  {
+   "post": "ig/reelvaultru/18027981782717055",
+   "h": [
+    "fcf9fb7f3c9c4663",
+    "77981819333e38a9",
+    "991b5363ecaa3030",
+    "8c999998694b8681",
+    "18333230d2920d03",
+    "324e6662a3255b27",
+    "98b1b371694b0409",
+    "1316f4eccdc9e1e2",
+    "46a69795d9fbd818",
+    "a282db5f5de9ac1c",
+    "d3d38bcb2cadec76",
+    "e0939b3838a8bbe1",
+    "e0939b3838a8bbe1",
+    "e0939b383828bbe1",
+    "e1939b3838a8bbe1",
+    "e0939b3838a8bbe1",
+    "e0939b3838a8bbe1",
+    "e0939b3838a8bbe1",
+    "e0939b3838a8bbe1",
+    "e0939b3838a8bbe1",
+    "e0939b3838a8bbe1",
+    "e1939b3838a8bbe1",
+    "e0939b3838a8bbe1",
+    "81939b3838b89be1"
+   ],
+   "a": "TeCymdQ3FO8rHFbdq2OqgcNdSSa1k+tsqqXqUEqZtTaFL2pSUmzsUVGruVQqIcNWl6JNSDYc6IOTj+s8RUmVtlKoOXN3leyiG52BLiIZZUxW55nqtizU1SgNk2rHfNaWSRlmZa2uu0oa24ZZtRQVJ6nWKxncJtbpQ5up1qZrEz3JVeVGRkoUr1rNktZtHa/okOYLtW17t5iS5kkvbAm0skm4tkGs1KOqUxtYqaSwlu4a2mWp221VGatm8mY="
   }
  ],
  "ready": {
-  "cid": "17958246300085116",
-  "post": "ig/playr.ok/18156441187552298",
-  "caption": "POV: забыл пристегнуться",
-  "at": 1797781360.9449499
+  "cid": "17958268980085116",
+  "post": "ig/reelvaultru/18027981782717055",
+  "caption": "Когда бариста улетел в другую реальность",
+  "at": 1797786000.75659
  },
  "short": [
   "ig/lampkrug/18179101348457238",
