@@ -146,7 +146,8 @@
   "ig/playr.ok/18156441187552298",
   "ig/reelvaultru/18027981782717055",
   "ig/krugooc/18150600808608758",
-  "ig/tapoch_kaa/18138789784776116"
+  "ig/tapoch_kaa/18138789784776116",
+  "ig/tapoch_kaa/18001775430117008"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -295,7 +296,8 @@
   "f99b93136707c6e4",
   "07a54b5ee8889b9a",
   "b0e4c4d0b2c2c6c4",
-  "1f7cc30b0f47b786"
+  "1f7cc30b0f47b786",
+  "2d0657763331318a"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1299,9 +1301,15 @@
    "media_id": "18004967043045744",
    "link": "https://www.instagram.com/reel/DhLdy2SM-12/",
    "time": "2026-12-20 18:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18138789784776116",
+   "media_id": "18106764329421850",
+   "link": "https://www.instagram.com/reel/DhLkqY_uNkL/",
+   "time": "2026-12-20 19:40"
   }
  ],
- "runs": 141,
+ "runs": 142,
  "token_checked": "2026-12-20",
  "frames": [
   {
@@ -7627,13 +7635,45 @@
     "ff8725656d4bcae2"
    ],
    "a": "QiGp3Nmyyj40i4vkZLuWVuhNW6u2llrpjTNyzcWymBa5TEasaVNk5slNdI5JMLYCfp1papL1U6uoWtmyFC2uEmmnxmg5nIWxVBmrwhrnJ86EJ3JTyVCrksY4MO1mlNnmMomZcmHNVrOkPEutlVJpp9Y5ataroCuf1GLGWjmd3HDJkqBNW+dHS1t2qSoqkUnPhKRVm7ZKTaey0m0pY8uyfI2m+1gcp/DUplprqRiTWUy2scvWWG2mKmWlljaaMxkNTOWGGa1cSkmJ1riDSwgRpUrZrFrTTEpZpaY3c6YsbDEzrpjaXEVjoZhSWY2OTnYzsuJJVW4Ll5baZC3LNSKn7LW0lFLbjW6N5SgitlhVrboV62Epu1VWoqUymtpPNXCKpmFSpuRcWGU="
+  },
+  {
+   "post": "ig/tapoch_kaa/18001775430117008",
+   "h": [
+    "27675b3272723031",
+    "078f93b373707032",
+    "0f8fd3b333307430",
+    "160f93b333717070",
+    "dcd61637879b393c",
+    "6c266f0f1339397c",
+    "6637270d1b39b838",
+    "6636270d1b19b8b8",
+    "6e666f0d1b39b838",
+    "cec7cf5513397cfa",
+    "ec87c385828c8cce",
+    "0e0e13363c383e3e",
+    "1b332731273e38be",
+    "1c36262c39303c3e",
+    "383c3c3c3c2c1830",
+    "3c2e3e2666585064",
+    "e448963686c3d359",
+    "c8e07a1afee4487c",
+    "9098989ad272697c",
+    "60e4e5da6272b8b4",
+    "30f0e1eaf2fad874",
+    "e08098fafafa787c",
+    "c0c0883afaf2f07c",
+    "101c1cd89bd2a0ac",
+    "d8d8dc9c991ba18c",
+    "3838109109199b01"
+   ],
+   "a": "cbaPddN6Lr0HiZ1CMrN5plZIUZeiOEmX5o7bTGRbmrx6orUoa5J99G6K0SGw5G/LrRZWSoq4ZFObl+DdW/Kkrow2M2OJmFtRZQ2mNhdjrcydR1hRhuhRoydTzKanhdQQNdqsVcuqtq3rXFI2DMsNMWeQyKIZURKnrXhSrcGSjZJxbM6SudLaLWxUotmVCep0beqkkslcVomcGy9VUa7Pl7FWWm2qJKOjXFXVLLLnhpQpLVZapQdYaquVVSrqZi0eVIuyNQ3P3B1j4q1a"
   }
  ],
  "ready": {
-  "cid": "17958294594085116",
-  "post": "ig/tapoch_kaa/18138789784776116",
-  "caption": "Когда не туда свернул",
-  "at": 1797792183.3332891
+  "cid": "17958307245085116",
+  "post": "ig/tapoch_kaa/18001775430117008",
+  "caption": "Когда купил новую тачку",
+  "at": 1797795735.1348004
  },
  "short": [
   "ig/lampkrug/18179101348457238",

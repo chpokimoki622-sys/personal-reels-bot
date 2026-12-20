@@ -284,7 +284,8 @@
   "ig/lampkrug/18653083213028505",
   "ig/krugooc/18404099413205711",
   "ig/krugooc/18094508294242640",
-  "ig/tapoch_kaa/18129751237924614"
+  "ig/tapoch_kaa/18129751237924614",
+  "ig/reelvaultru/18095213411288476"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -572,7 +573,8 @@
   "f898f8b323b8fcf0",
   "860713f543039cd8",
   "9a1a29a5beb492d8",
-  "adcc1c30e0ce1e78"
+  "adcc1c30e0ce1e78",
+  "1c069eb27cfcdc87"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -826,7 +828,11 @@
   "ig/krugooc/17929602555437797",
   "ig/reelvaultru/18118624847040182",
   "ig/tapoch_kaa/18005962131044436",
-  "ig/tapoch_kaa/18195542506408017"
+  "ig/tapoch_kaa/18195542506408017",
+  "ig/reelvaultru/18158556784527996",
+  "ig/menbomz67/18122775053065748",
+  "ig/reel_flux/18103729310420834",
+  "ig/krugooc/17883063798632058"
  ],
  "posted": [
   {
@@ -2393,68 +2399,23 @@
    "media_id": "18161971747526413",
    "link": "https://www.instagram.com/reel/DhLd9E4MLkk/",
    "time": "2026-12-20 18:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18129751237924614",
+   "media_id": "18121017766830476",
+   "link": "https://www.instagram.com/reel/DhLk-baukO5/",
+   "time": "2026-12-20 19:41"
   }
  ],
  "token_checked": "2026-12-20",
- "runs": 251,
+ "runs": 252,
  "ready": {
-  "cid": "17960025354055818",
-  "post": "ig/tapoch_kaa/18129751237924614",
-  "caption": "Когда убираешь пылесосом в реальной жизни",
-  "at": 1797792345.1437368
+  "cid": "17960040519055818",
+  "post": "ig/reelvaultru/18095213411288476",
+  "caption": "POV: сбылась мечта жить с другом",
+  "at": 1797795889.2720225
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18109775414258088",
-   "h": [
-    "ddf223880d491e1e",
-    "ca8e238cccc93647",
-    "cb8e238cccc93647",
-    "d19e230cccc93607",
-    "d18e230c4cc93646",
-    "d18e2308cccb2606",
-    "db9e2388c8c92616",
-    "da9e2388ccc92606",
-    "ca9e2388ccc92606",
-    "ca9ea38ccce93617",
-    "ca8ea38ccc6d3606",
-    "c88fa38cec6d1617",
-    "c88fa38ccc6d3617",
-    "c88fa38ccc6d2616",
-    "c88f2389cc492c06",
-    "c89f2189c8492c26",
-    "c88fa38dcc692c06",
-    "c88e2389cc496c26",
-    "c89e27898c496c36",
-    "ca9e238988c92c26",
-    "c98e2388ccc92c26",
-    "d19e2388ccc92c06",
-    "d19e2308cccb2c2e",
-    "919e230848cb2c0e",
-    "999e2388cccb2c06",
-    "ca0e2388ccc92c16",
-    "ca0e2388ccc92e06",
-    "ca0fa38cccc92606",
-    "c807a38ccce92606",
-    "c81fa188cc492606",
-    "c89fa388ccc92c46",
-    "ca1fa388ccc93e46",
-    "ca0ea38cece93646",
-    "ca46b384cce93446",
-    "ca8e238ccce93e4e",
-    "da9e238cccc93646",
-    "da9e2b0cccc93646",
-    "da8e2b8cccc93646",
-    "da862b8c4ce93646",
-    "ca86a38ceced3646",
-    "ca1e238cccc93606",
-    "ca4691a4ece92406",
-    "c88fa38cccc92406",
-    "c80fa188c8492c0e",
-    "c833018848491e5e"
-   ],
-   "a": "WKGpuqzedjBbxam0VU7WaatSVUWivEzTNg2LvqnRVm+kIFmO1FHLPy3slpf6QJ1aJjUbTqmLVSmE9io7yq0ZwFZKo71MdsUqrp5Rcyel2UIovtZBVscrvzQ9aWaeQ1OhDT6yXH1Cwrq1mFwFqzBA/7cZKcq0VdanqVxVuEqvsBTXeJPGbblVfCVHupNvsWPVlGrVHCqnXWKRwmwdl7gpUURKWIWn+tuVZLiRpGxLpzhXRaSipLRbSUkPlrqWdCvcbcAWe4WU/kJlsWGlkRraam3lWFuWuFaPq0AtvEmRts1XtttcJHdMC7ekiz+tUlTIpARRmQ43UhJN4eR/W7q1xDlAthoDdWosrdLSFDPiyt9eHmXZzurSqDlVfRBWz5tgrf6RqGtDXr27/ERGWammE9Z7KfS5nxZ475rBY4ZuW521xYi8UydspadSMpW6Ym1NBX5aqRm19kApgWP1kEpmvWG9"
-  },
   {
    "post": "ig/krasnaya.panda77/18080104169758436",
    "h": [
@@ -10627,6 +10588,60 @@
     "6744068a999f0e12"
    ],
    "a": "uzKm7S3N02pNtZqGSlqLqFATuaUjufTGS5zM0hafWpY8adVq6jSbIiTbnixL5HWTylrViWuTuC3VjQpyU52marlabSWKTdq6ly9qYcTUlTtYzYMedVSqri1jLcHaFKV5bMK6KVsZqcU6slGJp5bHPcVJUhOMshknFMV4jOk5TFy2JEelqpLWWSVqSheRXcygortWbClXtKxa0WQKq1UWpe1OVqUqW1qUbVoWJUmSpGyRs0pPpiaTLFnQrmnZKlN1UoqNomtaFGWMsmNVVZ2onGaLqaqVle5KUTlslaGqnmSm1EkWJmmKdVucsZooJ0aVrMJVGRpZaip5rJZ1cZnGVtq6a8m2h0ipkTxEug3VE3VxV6aKTNmx5001ko20cqtzqapkTDmdDjOVWPRVSuqS0km/JCVs2tmdhWa6juIoLCNxVKylUt6NellFiKN36WtZliY9vUxSUsmoJrl2VtHmuhO78+SNS2KrdUXRkFqlrLLaTDXKrKxbGoZsVtWrIlxV4inV3Cm7RHKqFl2JNbUd2c1KUj2LUtY6K4409YUqckbXjaQD"
+  },
+  {
+   "post": "ig/reelvaultru/18095213411288476",
+   "h": [
+    "01018dbf79e63337",
+    "230b3a7a6f7bde9e",
+    "27233b726efe9c0e",
+    "1666363774cebebc",
+    "c141c59c1df36fce",
+    "60343c330e3f6cfb",
+    "4149642433073f6e",
+    "8b93c44ce68e4ffc",
+    "589e060713707eef",
+    "93c3c1c1d918f7b9",
+    "643838381e0e7b6e",
+    "4303030f0786c6c6",
+    "fc3e7f7fb9e1f1fe",
+    "643293c1c180c1f1",
+    "d9a9fdc1c1787c6f",
+    "ecc4d37e6c4fbe9f",
+    "84cc04476773338a",
+    "facce849a9f171d8",
+    "f81c1f3d3c7024cc",
+    "c7f41c9748ccd923",
+    "33332323e349e323",
+    "f9b99959d899f0c8",
+    "fcac2c2cec98a626",
+    "7f3d64667d797760",
+    "1f99991d9c1832f2",
+    "0c8e4f987060c9f1",
+    "0c18ccc606662466",
+    "6b33a3f2662767b4",
+    "b1a3b3b5acf171cc",
+    "796a697d7971f56a",
+    "b9bdbeba3b7fb9fc",
+    "1e1a3cb9b3636fa4",
+    "43e1d1d1f4f3f0cc",
+    "0901010101003139",
+    "1c0c2c2c4c54bbbe",
+    "313932f2f8ffb9b1",
+    "18002024767630b0",
+    "2e26262e2e2e2e26",
+    "7879f9717372f2f2",
+    "38b16167a5993e67",
+    "3f3edddcdcdcccfc",
+    "c5cfcfcfc70068ac",
+    "2221e0cc4ccacbf9",
+    "6c6c19d979991d5a",
+    "916466e56537abf3",
+    "6f998f663e3ee7cd",
+    "ff72d3f2b6975884",
+    "1cb43c2d4596e1e1"
+   ],
+   "a": "M3i2sptMbSdguZK7qU+bLmTx1OFryw7UtCVbnttIVrEsZ/TYE63KSyO1VsKsT6m+U5GrnpZpVqep8dSOSwmrcLJ+Vp6pB43Mq+kUwqo1ddhUMCtiMoyL5Wzbq/ykXqUxWyJcoaucUiFUnqxNjRIeYVavmUDqpimex0uiExKtbZSutXtLqxkld1TOi5hWdaTEpZ7LQkssFt2pKmcCFuVDtDGKLNlW3qyws0ldJi7dSkdJcrWwUt1Sl61gqMZXMotNqbxTL1aikkSpui0NVIOshZLaU0cpY6yqUdGWzmVdbJqkrrI8SWH3WFPTScZVH9oL5dKkpUlJNpwzEcuyVpdWV6apyapT07VFVkSbumlhFlmr21UnViVUWYu0ZuLtzampaHQUXkuRqTNUxqtMKfcpWcYmVtrWkJ2pac6SxrpqU1e0oay1WdKWTmzRViGp+VP8u8ZUjRLKrMylcJtN2zIkB9K4q9gtZVZHqbItK91gGk12y6k9pLR2X9uyKS+pOVaikVmrtavn3VxUikzf66U="
   }
  ],
  "short": [

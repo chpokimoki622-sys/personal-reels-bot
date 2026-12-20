@@ -201,7 +201,8 @@
   "ig/menbomz67/18140081872640491",
   "ig/krugo_dino/17892215901687637",
   "ig/reelvaultru/18000638025098227",
-  "ig/reel_flux/18132648859851135"
+  "ig/reel_flux/18132648859851135",
+  "ig/lampkrug/18102285044136550"
  ],
  "hashes": [
   "181c181818183c30",
@@ -405,7 +406,8 @@
   "dcccbcbc58ccd191",
   "e8e6cc8e9b979ee8",
   "23e1c080048c8d0f",
-  "3731686430200107"
+  "3731686430200107",
+  "eae2981989e7c6c4"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -619,7 +621,8 @@
   "ig/menbomz67/17957711622303074",
   "ig/menbomz67/17939394168406931",
   "ig/krugo_dino/18494899198104046",
-  "ig/menbomz67/18177242341457265"
+  "ig/menbomz67/18177242341457265",
+  "ig/lampkrug/18115506392349926"
  ],
  "posted": [
   {
@@ -1773,15 +1776,21 @@
    "media_id": "18154549498563476",
    "link": "https://www.instagram.com/reel/DhLeQF9MNEu/",
    "time": "2026-12-20 18:41"
+  },
+  {
+   "post": "ig/reel_flux/18132648859851135",
+   "media_id": "18144528031725523",
+   "link": "https://www.instagram.com/reel/DhLlW-mu_6S/",
+   "time": "2026-12-20 19:41"
   }
  ],
- "runs": 224,
+ "runs": 225,
  "token_checked": "2026-12-20",
  "ready": {
-  "cid": "18006653174840354",
-  "post": "ig/reel_flux/18132648859851135",
-  "caption": "POV: ты едешь с пьяным батей",
-  "at": 1797792547.9605505
+  "cid": "18006667250840354",
+  "post": "ig/lampkrug/18102285044136550",
+  "caption": "POV: застрял в тележках",
+  "at": 1797796178.8632293
  },
  "frames": [
   {
@@ -9772,6 +9781,48 @@
     "8ce1619890100000"
    ],
    "a": "rMPaSxY9q4IEvtpo0oVWYyU/VtipJCNxSzKc2vasUnaG5kqDTmohFb2FToqSS7M33Co1tSdVymoSfWmVNWWVioxP29JrNJZqnGpZlSOVKWVGmp2T0kq57Z6qmwlN69mVUm0lN6RY0o1Tpe+Sxmouat0oIdWUF+PsmLNrULXhXgsp1UY6luI1lVqqlEiwZW1SinRltblNJdWYOkY61spWK3s1LbehVVr1tyY0Cq2TrHg2PlqtWUdzsGc22pqQbGVNuFXKKjXdtTVlFUqauG3CcoZqXdshpSVlWRWQqpqWTC3L2ZI2bSlmUbXGpgY="
+  },
+  {
+   "post": "ig/lampkrug/18102285044136550",
+   "h": [
+    "9b971602eccf4c1e",
+    "22713133a38f1f1f",
+    "454460666363235b",
+    "4646446273653131",
+    "23a3a33179309292",
+    "2521a13178329288",
+    "d0d8983c0c4844c4",
+    "8484c2e363413525",
+    "8484c4e6431b2361",
+    "51c0cd6159d97efc",
+    "731bb8a692db7f07",
+    "395636265bdb5bd1",
+    "45b364e466bbb39b",
+    "3159176b8908584a",
+    "b434242424261e0f",
+    "3737373b6b3d9efe",
+    "cfcf67e77b747463",
+    "e7a7f7fb2da6e3c3",
+    "a7b7f3fd2472e367",
+    "73d33b797636f971",
+    "6262c6ca4ee26b0b",
+    "1d299830606666c6",
+    "6d6de9eeedb8f0ce",
+    "876562666766066e",
+    "60393c0c858d8c4c",
+    "b0a82223c3a3e766",
+    "c79c584819efdebe",
+    "9c7c6761c11d9f0d",
+    "9c8ce7a4a155192f",
+    "46266b1918001e1b",
+    "200b3ba22667ccf4",
+    "03eeec9b913031e5",
+    "4148cac28809054a",
+    "be28a99898914100",
+    "3c783bbb30238300",
+    "9caed2989c5e6778"
+   ],
+   "a": "xVyqMmPtupmHJqjaYd1aJ+UISqq7x2ZLDUWqpNfJLhYYuWW1rBphjpZY2WKsPalMf4xqGJfjZCZLaZXRVVNq3rU5VLu7dG7Z1o69bIe1WspkGzF1KeLWOjXF6mEVnaDVXE5bvaerE5nkVj0STjyZRdZeRrs4qqU11URjSbxWzOMxGodtc8DVtPReb2XXqPoy5CmWxrzVSqtZK2bWjC2VFmvK+lJoicZ/uZFJjrViMjHUiktNMrllQ9WJja1KUecaF9nVJWtGG/OlZFTOqrA53VZKlRAaqVdS1tTqLVFNqUF6rZhEJVvOrOuirVXq2po9dIuRpChT5mlS7i2TRKuaVE1LEKtrNZUky1wk63ZSSq2lPZNsa1bXsc5xta8="
   }
  ],
  "short": [
