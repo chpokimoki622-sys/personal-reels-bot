@@ -277,7 +277,8 @@
   "ig/wedmydblya/18097638272696024",
   "ig/playr.ok/18452978371132669",
   "ig/tapoch_kaa/18153132949532362",
-  "ig/lampkrug/17924310522530176"
+  "ig/lampkrug/17924310522530176",
+  "ig/menbomz67/18121658504068036"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -558,7 +559,8 @@
   "45d37179d4dc4f97",
   "c0800808103092f0",
   "8f0b4b17378e8ea4",
-  "d89e961d0d86cce8"
+  "d89e961d0d86cce8",
+  "3333335313332333"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -801,7 +803,8 @@
   "ig/tapoch_kaa/18355558936265226",
   "ig/tapoch_kaa/18112948349221129",
   "ig/menbomz67/18102230450661835",
-  "ig/reelvaultru/18144314737541693"
+  "ig/reelvaultru/18144314737541693",
+  "ig/menbomz67/18109400558561140"
  ],
  "posted": [
   {
@@ -2326,46 +2329,23 @@
    "media_id": "18188051416437139",
    "link": "https://www.instagram.com/reel/DhKt4DrTt-c/",
    "time": "2026-12-20 11:41"
+  },
+  {
+   "post": "ig/lampkrug/17924310522530176",
+   "media_id": "18587243536076918",
+   "link": "https://www.instagram.com/reel/DhK0reCMPZS/",
+   "time": "2026-12-20 12:41"
   }
  ],
  "token_checked": "2026-12-20",
- "runs": 244,
+ "runs": 245,
  "ready": {
-  "cid": "17959922442055818",
-  "post": "ig/lampkrug/17924310522530176",
-  "caption": "Когда поймал волну",
-  "at": 1797767017.4995646
+  "cid": "17959935198055818",
+  "post": "ig/menbomz67/18121658504068036",
+  "caption": "Когда пришел домой с пацанами",
+  "at": 1797770784.6870582
  },
  "frames": [
-  {
-   "post": "ig/memiquality/18085165328343539",
-   "h": [
-    "c1e34e7232e2f27a",
-    "c3e3ca6a36e2e2fa",
-    "e08486b061d3e0e1",
-    "2415aaeae1f941e4",
-    "36176b6864c839c0",
-    "0e85b3b6b5e59e60",
-    "858151d9b3f1c7b1",
-    "1b032365a161e1cf",
-    "1743cfc3c2c3c73d",
-    "0161e763d4c4c28f",
-    "cfccd9da9292167c",
-    "23e3b471e3cb0eec",
-    "5ab8fdf6f0e4e47e",
-    "7ce8c9ced9939233",
-    "f372f4f3e4c8d99b",
-    "f37366e2e8e39fd8",
-    "46cee6e0a8a6b774",
-    "18183870c1a83413",
-    "363c1c9c94851819",
-    "3c1c0c9485b0191b",
-    "810008d8b8a1909a",
-    "fa0f0f0367c7810d",
-    "6060303c3d3e1c8c"
-   ],
-   "a": "sqiYXlWprTBQTWWzrqSqXEijduuNzFA5gkKaxqW4raPaRdpKLbFIuXKMK6eWltbMa1EYo+1R07Uqa5eobEfGvIXSMYI5xG6141y0I1uN2d22vmthsrlbXa+ySM2l2jdmVZllHZpOZWFKZlRc8SAq0TK8xnb7c5pMxQslR+mhkrUyC2Z2JhmdSqHUkDpLYVz1ikpIqVhjpsbTsJxUWaoWljF2bumOxIsNpNogpU1X0qSMmoym"
-  },
   {
    "post": "ig/kloperisos/18051679730827745",
    "h": [
@@ -10579,6 +10559,36 @@
     "7cbc1c7e7e3f0546"
    ],
    "a": "Uzmnx9ptplZd1FszJoyhxK5aW7E2D8RJsKRne9iOFRxmc2jNm+Sl1KcuJGVYV1lTTqlNXRZWrbpIxqYUN+6yVtudtZdUaUvFqGIUlZFjbhbLmqRDe2RKKBUpZ7daVa2a2mklkZSkKyujyFVVSq4NZ3Bbz2C0Vm7SpTnahqwaY9WhLDSqVTVKZmXdncWWinmkMpgoa8Un2pRmSrSxM51PRsXmaJlTdZrCvNyTPmWJu+NIdwWb0lRom9VqK7E="
+  },
+  {
+   "post": "ig/menbomz67/18121658504068036",
+   "h": [
+    "34b0f0f9f0b6d1b8",
+    "9e0e0e0e0e0e0e0e",
+    "3c3c6c6c2c2c1c38",
+    "9fa7b73393a6be13",
+    "9e0c4c0c2c083816",
+    "646444444464480c",
+    "7531919191391119",
+    "d7470f3737676777",
+    "9d8f8f8d878f9d9d",
+    "d252d2d29292b272",
+    "79b9b9b9f9b93179",
+    "dcdcdc5c9c9cbcb9",
+    "9c9cdcdc3cbc9c39",
+    "dededc7cbcdcdc98",
+    "cece6ede9e4e9c9c",
+    "cece6e7e9e4ece9c",
+    "cece4e6ebecece9c",
+    "9c9c9cdc7cbc9c18",
+    "71717173f3f37173",
+    "3139c999e9c9c989",
+    "e89470b4e6e49c58",
+    "71717170707171f1",
+    "8e9e8ece4eaebe4e",
+    "34b0f0f9f2b6d7d8"
+   ],
+   "a": "RlpUSjNliSoh1amVbpuWRM9ktZ0Z7Wqr21CNpkaONVpaBjVdYiu76qy1kyeq1e1tNQzJ0nJuvfNYjKptRcmzKr42JcFbVu1KRrm4xnrNmbWlWCI93NbV8l2ujkNpkdaqN1K0icP2NF2nb2BWsrYZUo6tZ2lzpbib3IiY2nBmh6nORpV1r6s4G1Fq55QxYeY+pPPrrVFzztrG2p10YWs5HWLH2mixcmfNIz1cwZwikqhZWo7uxnI5Xe/C"
   }
  ],
  "short": [

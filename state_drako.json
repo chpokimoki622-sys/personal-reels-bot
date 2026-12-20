@@ -194,7 +194,8 @@
   "ig/wedmydblya/18087627464400450",
   "ig/funasta02/18007104887809228",
   "ig/moatdipamir/18336113761262994",
-  "ig/menbomz67/17881532763636045"
+  "ig/menbomz67/17881532763636045",
+  "ig/menbomz67/18149520259596807"
  ],
  "hashes": [
   "181c181818183c30",
@@ -391,7 +392,8 @@
   "830b0b0307878787",
   "f0f27369c9c0c5ca",
   "f9ae978db4fb5b5e",
-  "8c88dc875e1e1c95"
+  "8c88dc875e1e1c95",
+  "3227e6f0ec8f8525"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -592,7 +594,10 @@
   "ig/wedmydblya/18173880253464882",
   "ig/wedmydblya/18660719641019637",
   "ig/funasta02/18142819264630583",
-  "ig/cool_kryg/17891608431624799"
+  "ig/cool_kryg/17891608431624799",
+  "ig/krugo_dino/17954878008056501",
+  "ig/krugo_dino/18122215562104443",
+  "ig/menbomz67/18115772567212871"
  ],
  "posted": [
   {
@@ -1704,15 +1709,21 @@
    "media_id": "18138151627813652",
    "link": "https://www.instagram.com/reel/DhKuFbOzAbk/",
    "time": "2026-12-20 11:42"
+  },
+  {
+   "post": "ig/menbomz67/17881532763636045",
+   "media_id": "18103149131553493",
+   "link": "https://www.instagram.com/reel/DhK01ubMrL-/",
+   "time": "2026-12-20 12:41"
   }
  ],
- "runs": 217,
+ "runs": 218,
  "token_checked": "2026-12-20",
  "ready": {
-  "cid": "18006525323840354",
-  "post": "ig/menbomz67/17881532763636045",
-  "caption": "POV: ты решил поиграть на трубе в майнкрафте",
-  "at": 1797767109.6278384
+  "cid": "18006546770840354",
+  "post": "ig/menbomz67/18149520259596807",
+  "caption": "POV: пришел в аптеку с рентгеном",
+  "at": 1797771037.177495
  },
  "frames": [
   {
@@ -9390,6 +9401,60 @@
     "4456568ae94f971f"
    ],
    "a": "UZk+RZOpqdJEJ7KlTGqpVTaVy4wtq5HObolIWpSkI1u8lUdrcyrGJs6mlKVhW2PFTXramr1luXV0uuaOSqG5dZh7JW1a1reGWFmbpiaTTtuUpDlZrFSElWkxlJRjKjJqQ/ucpLQ1Y8lr1dqa3uqxbWGVzqq5dRl1neIu08qw1VGyri3beGKyHG0rnNUZa3Oqt9b1VJJSjqlNrTiT01aPbYyVOSlaK+fW9lRGqrlVnHslbVpCNc2ZLe5Wba3wVBRSs1INqcJqUa2JieaktbM1zlptJTFRq7MEnlQIi+f0aKWQSkjNbzzqonVUSV6UqVPR4aIWX3swXGuapdNeMeEtO1JIKIelVFyzWG2HEnc0fmtJX1yhs0qcn15Ua6k1VS6qlb5ORXlSnCnAfpszpqFVXcoqa6u3VWs1WMiHJmwVFmtJnLWj1uizyss1Java1CYtTSenmOpc"
+  },
+  {
+   "post": "ig/menbomz67/18149520259596807",
+   "h": [
+    "8137bfb3f1d1d383",
+    "63c3fafee6a29293",
+    "72e615fccccd4d45",
+    "3658597330e08434",
+    "67771737171c78d0",
+    "bcbbb3228e0fdbde",
+    "b2f2faea768e9c72",
+    "5acede9d42d6be38",
+    "bc2c0d6828a52ab2",
+    "595879e9791b1a32",
+    "8e9e9a8c66ec0d2e",
+    "474f4d4ed2c632fd",
+    "2c3c1cb43c194549",
+    "9a5959396969f98b",
+    "ab5878387c6d6989",
+    "348c169e9e8c8c1c",
+    "a119183919183838",
+    "d339187b39383070",
+    "19383b39307070c0",
+    "9202043c9e6d3818",
+    "c9826266afda7636",
+    "28690909d47c87f0",
+    "692838386969998b",
+    "4ecb41e7e66666e4",
+    "9fbc6ecc886d2d64",
+    "b9bc91b1b1e4e4e5",
+    "a11341c48432222c",
+    "8c6c2484849c8614",
+    "3030707070309070",
+    "ac6c6c646c2484cd",
+    "33135363e3d7e373",
+    "cde4e498292160c0",
+    "98989898183a1a18",
+    "1911113032723672",
+    "6064646464e46c64",
+    "4c6c2c84cc4d0ecc",
+    "93db4b3333133323",
+    "d3c96931132391b3",
+    "c9eda59999899991",
+    "e4e4d4dcc9d14859",
+    "c9c9a9b1999191b1",
+    "26b696d666664666",
+    "1046fbcacbd3cbfb",
+    "3cbc3d3d3d3d7d7d",
+    "06961e5a56666766",
+    "e2486121c9e1a1c1",
+    "9e965053b3f37363",
+    "959796d3d9f0b6f1"
+   ],
+   "a": "RKXSWEyzOm4xzcxypJKrDimrktqyQqpmOnmullPlSDenXDUazmoUtbXNKTm17WpTCgaqolVdS5MrtpRxFk3lqZVbCjZF2cpKtBVrYUQem7I2nCUFb72xxNq2WFrStaSmRpmrRX08I/3WmqZmWJYQsqVbyc52M5KtbUq0ZXaXplIpWErljUZmpbNMcbJaW4wt16axeVmSLQ3aYrMyitLUDClWWpu1smlvjwkqLpvW1aGtJGaR3eYpbeqYUpytV9isRdOquhJOIk/VEe1sUuMJT6aaSTmzUkx1dYRN5spSsylMxaXKAie60nUyCE2zqiUV2B2UwmW5MhlrzTBiykZJsaQ6pQ1dRZX2irR6S9bosS7FdmlZokJUyaSkcyFtxehaKzVKyqc1tCqdrKK8VdNaI3WZZWyOty1N2jpSR6Us0dOp0ZLUZSqpqmXVSUKyGLql0lq0ek7xN65rHViijtO2vHpL2bQuimx608XCOSW1umbI2Bcbpb1KRjGBZ6TadkjZtIK1vEtOVZMvIMpQcqWVrRJOLVuq2qbt"
   }
  ],
  "short": [
@@ -9480,6 +9545,8 @@
   "ig/kazinak2026/17948824716345823",
   "ig/kazinak2026/18156051493518479",
   "ig/kazinak2026/18133548682761916",
-  "ig/kazinak2026/18149224954482968"
+  "ig/kazinak2026/18149224954482968",
+  "ig/menbomz67/18122849764991710",
+  "ig/menbomz67/18386497855240385"
  ]
 }
