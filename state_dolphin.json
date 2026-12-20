@@ -256,7 +256,8 @@
   "ig/krugooc/18138872024501227",
   "ig/tapoch_kaa/18366233953220998",
   "ig/lampkrug/17892941754479558",
-  "ig/krugo_dino/17908673163656003"
+  "ig/krugo_dino/17908673163656003",
+  "ig/lampkrug/17892692151478161"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -515,7 +516,8 @@
   "8e3676766a7331f1",
   "bf252d4d6c2d4ece",
   "f0c8885cd996c2d2",
-  "e0c4a42644a181e3"
+  "e0c4a42644a181e3",
+  "38484f46381e8cc8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2168,46 +2170,27 @@
    "media_id": "18028285385714827",
    "link": "https://www.instagram.com/reel/DhK0vJWseXt/",
    "time": "2026-12-20 12:41"
+  },
+  {
+   "post": "ig/krugo_dino/17908673163656003",
+   "media_id": "18125075522064302",
+   "link": "https://www.instagram.com/reel/DhK8DnwlJQd/",
+   "time": "2026-12-20 13:41"
   }
  ],
- "runs": 244,
+ "runs": 245,
  "token_checked": "2026-12-20",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18119138449946617",
-  "post": "ig/krugo_dino/17908673163656003",
-  "caption": "Когда в лифт зашла красивая девушка",
-  "at": 1797770896.6718123
+  "cid": "18119158324946617",
+  "post": "ig/lampkrug/17892692151478161",
+  "caption": "POV: решил сделать химический опыт с папой",
+  "at": 1797774261.2586713
  },
  "frames": [
-  {
-   "post": "ig/chamel1x/17931050754224944",
-   "h": [
-    "e40e3a3a1b3af105",
-    "b4061a3a1b3bf045",
-    "f5be0e3a293bbaf1",
-    "e5d9ccd89c9c1693",
-    "e4d1c8d89c9c9692",
-    "e4d8c8d89c9c9692",
-    "e4d8d8d89c9c9692",
-    "b452123cfb5e7157",
-    "f58c2e3878bea5c3",
-    "e4820a3c3f3fa1c7",
-    "c4d4d8d89c9c1692",
-    "e4c9d8d8989c1692",
-    "e5c5c9d89c9c9616",
-    "e4c9c9d99c9c9693",
-    "a42c30b1b0b2b6a6",
-    "a42c2d71b2f6c4dc",
-    "a40c0d65a2eeccec",
-    "a40c0d6da24ee8f8",
-    "a42c0d6da24ef8f0"
-   ],
-   "a": "y0qktiml0nsrjCSn1KwzUtVSK6XKqoZatKbqSJQV11NKmnkjqEymVUlVxXY3mWpXlHrbK+VNWpAcrYRW1MWioyxWSqmpVmqlWSVai7o2UlVZHSnK4jV2NR+alinnSGU3FWmVdK4olNVzKnGHIpPVVC2tltXpGC3VNu+pkaiaVXWbbFmXpuixUlKkRVkn5do6WMY="
-  },
   {
    "post": "ig/memiquality/18095040878694595",
    "h": [
@@ -10359,6 +10342,42 @@
     "b9b939323a3a3878"
    ],
    "a": "zsSZnsaxo+w9mmO5kXTYjCZjHnRrs7SqSlf2jJNSRaSpejVey4cyu5Vmrc7W0Km0UEkSoaXG2iRJcu2MMhtVdqVpQrWJqibTmaTWW2UhlFVqrpLAWM23dHYuKnHB0tErSOlTlq4UlDhWlaEOfmVp7rWVznAK2QLJ2jIqJXpr5SibjHifkVBESjqnZNykuQsDqpKWlFRLrSoVmupES2MqkcU4Vce+KuqVmxpFTbuidnmiThV1Src1W6usVWpi11kI07y8UWVvm7JOyoHVNim5XlqzKCfVnNHZrionF7IucpQdZ9Bq1a3qctaUB19qI7F064pclpcplEoq2aEt3JZuZpPYM6WMEaNytM3LvcwCZqfbNCTOU7M="
+  },
+  {
+   "post": "ig/lampkrug/17892692151478161",
+   "h": [
+    "440787f778902fa4",
+    "8c8d8736389c1f2e",
+    "eccd87b630583f2e",
+    "adc74ebc7079b706",
+    "cc8da7b638581f0e",
+    "8d87ae2c7078b726",
+    "ccce4791985cdbcc",
+    "ccce4792385cdbcc",
+    "cd8d47a39838e998",
+    "8c8ca5b23303859c",
+    "cc8ea771384ea709",
+    "8e8ea7f138468789",
+    "ce8ea7c138468785",
+    "ce8ea7c13806970d",
+    "ce8ea7c83606b30f",
+    "ce8ea8f0360cfd0c",
+    "ce8f9cf0304cfd4c",
+    "3070a06434785c4c",
+    "113130c4e4b08848",
+    "e0c0e0f07074f8c8",
+    "3130a0c024e7cb48",
+    "113130c4e6b0c848",
+    "113131c4e4b08848",
+    "32312144e4b08848",
+    "11318144e4b08859",
+    "9939b06666f0c848",
+    "838787c7666cd959",
+    "848486e06467d898",
+    "840c86e07467c0d8",
+    "8c0ca4a75047e158"
+   ],
+   "a": "89AcdTd62IxtR7JyWA9Y+WwVtyaj+tjUXqssy1tZprwpa9iMbdM2hvJV+iBrmZVW1u9MSqWRGn8NLtQ+iqWx6VpEJjOow+1kMhnVsK3eWHO2hVMPrWopoavOTJ6UdEib+Gyy3c66tcpDN4qMdXlXD41mcO1eHiqHlVfdDcJLxS+0pFnRVkq5tKldYayy8kgH1AkkO3F1Itz7JpRpa9pqdZXuZpoZ9FjTTA2lScymU8lnHRx3qCG3+Gy/qtRVsqYceWNC0h6tLHt9gYJ8dI0ZR1hfrRKW72q0j2nzFCjJzYaacQi557a6Q1hPppI="
   }
  ],
  "short": [

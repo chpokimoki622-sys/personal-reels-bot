@@ -195,7 +195,8 @@
   "ig/funasta02/18007104887809228",
   "ig/moatdipamir/18336113761262994",
   "ig/menbomz67/17881532763636045",
-  "ig/menbomz67/18149520259596807"
+  "ig/menbomz67/18149520259596807",
+  "ig/menbomz67/18122452061090737"
  ],
  "hashes": [
   "181c181818183c30",
@@ -393,7 +394,8 @@
   "f0f27369c9c0c5ca",
   "f9ae978db4fb5b5e",
   "8c88dc875e1e1c95",
-  "3227e6f0ec8f8525"
+  "3227e6f0ec8f8525",
+  "e8acb17111a3b3e2"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -597,7 +599,9 @@
   "ig/cool_kryg/17891608431624799",
   "ig/krugo_dino/17954878008056501",
   "ig/krugo_dino/18122215562104443",
-  "ig/menbomz67/18115772567212871"
+  "ig/menbomz67/18115772567212871",
+  "ig/menbomz67/18001998150050372",
+  "ig/menbomz67/18643843561033918"
  ],
  "posted": [
   {
@@ -1715,15 +1719,21 @@
    "media_id": "18103149131553493",
    "link": "https://www.instagram.com/reel/DhK01ubMrL-/",
    "time": "2026-12-20 12:41"
+  },
+  {
+   "post": "ig/menbomz67/18149520259596807",
+   "media_id": "18199428745406420",
+   "link": "https://www.instagram.com/reel/DhK8VJRMgR7/",
+   "time": "2026-12-20 13:41"
   }
  ],
- "runs": 218,
+ "runs": 219,
  "token_checked": "2026-12-20",
  "ready": {
-  "cid": "18006546770840354",
-  "post": "ig/menbomz67/18149520259596807",
-  "caption": "POV: пришел в аптеку с рентгеном",
-  "at": 1797771037.177495
+  "cid": "18006560099840354",
+  "post": "ig/menbomz67/18122452061090737",
+  "caption": "POV: покупаешь айфон по акции",
+  "at": 1797774315.7799387
  },
  "frames": [
   {
@@ -9455,6 +9465,43 @@
     "959796d3d9f0b6f1"
    ],
    "a": "RKXSWEyzOm4xzcxypJKrDimrktqyQqpmOnmullPlSDenXDUazmoUtbXNKTm17WpTCgaqolVdS5MrtpRxFk3lqZVbCjZF2cpKtBVrYUQem7I2nCUFb72xxNq2WFrStaSmRpmrRX08I/3WmqZmWJYQsqVbyc52M5KtbUq0ZXaXplIpWErljUZmpbNMcbJaW4wt16axeVmSLQ3aYrMyitLUDClWWpu1smlvjwkqLpvW1aGtJGaR3eYpbeqYUpytV9isRdOquhJOIk/VEe1sUuMJT6aaSTmzUkx1dYRN5spSsylMxaXKAie60nUyCE2zqiUV2B2UwmW5MhlrzTBiykZJsaQ6pQ1dRZX2irR6S9bosS7FdmlZokJUyaSkcyFtxehaKzVKyqc1tCqdrKK8VdNaI3WZZWyOty1N2jpSR6Us0dOp0ZLUZSqpqmXVSUKyGLql0lq0ek7xN65rHViijtO2vHpL2bQuimx608XCOSW1umbI2Bcbpb1KRjGBZ6TadkjZtIK1vEtOVZMvIMpQcqWVrRJOLVuq2qbt"
+  },
+  {
+   "post": "ig/menbomz67/18122452061090737",
+   "h": [
+    "9431161690b17172",
+    "0e72b0d888132371",
+    "2e4ad0f0b8124371",
+    "3622243430325353",
+    "3622246570327373",
+    "36b2647550125353",
+    "1e92544558125353",
+    "1e92d4d558125353",
+    "1e529094a8022353",
+    "666234e5d8025351",
+    "664274d4d8125371",
+    "2622346470935371",
+    "1692e4a490337373",
+    "5edaf4f5d0135353",
+    "1e9234d4d0137773",
+    "363214d4d0726773",
+    "1e9214d4d0526773",
+    "1e9214d4d0527373",
+    "1e9214d4d0525373",
+    "1e92d4d4d0525753",
+    "5e9a959410125753",
+    "6662757560c2c753",
+    "9ad2d583c1098f0f",
+    "e9a32f6571311be3",
+    "d0c3276cfb613313",
+    "e0d3336cd3f13303",
+    "e75e8a23642d23d1",
+    "92109d3810435129",
+    "25253513db6e6a6b",
+    "c60cf8c0840c0c17",
+    "c707fbc08768f082"
+   ],
+   "a": "01pcsZhJsd5brWsXpzDY6idVlZpuZWt1kaqc8GrS5omTZdoeVsGpc8m5pJg5Ra62U544IgZdtbZdrataUU3WtisWqWQU/dYY6kYOoUkyxEyjLnSTsajY9kxNpl5XIZvdT6DoSqNds6ZVcMK6S5kyRZVqShF1Q4sqsNBvrZkHTnKksFtNkkwHZ/F0qdJWDcYxpOEzkGhntdrHGFYluaZaXqdBmpacvWir51F3Qsiwpi8RVqxzSGu2nKRSufJZyawO0zIrYKqY3GCkplvJXTUinFDaqdNVTpasTbtVTEKepC1Z+Tfzrk6ZyWQ+mTFWaVi/pKC3Vuqp"
   }
  ],
  "short": [
@@ -9547,6 +9594,7 @@
   "ig/kazinak2026/18133548682761916",
   "ig/kazinak2026/18149224954482968",
   "ig/menbomz67/18122849764991710",
-  "ig/menbomz67/18386497855240385"
+  "ig/menbomz67/18386497855240385",
+  "ig/menbomz67/18361633207172717"
  ]
 }

@@ -140,7 +140,8 @@
   "ig/wedmydblya/18134562691837307",
   "ig/wedmydblya/18016016645770802",
   "ig/wedmydblya/18017526872764361",
-  "ig/reel_flux/18092172431321718"
+  "ig/reel_flux/18092172431321718",
+  "ig/lampkrug/18110451620623735"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -283,7 +284,8 @@
   "4b5c79120430611f",
   "4539f9ed4e4e2717",
   "3133333129cc310f",
-  "296870304c55392b"
+  "296870304c55392b",
+  "042c98f26468c1c3"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1241,9 +1243,15 @@
    "media_id": "17890914015502720",
    "link": "https://www.instagram.com/reel/DhK0mCNsQ9V/",
    "time": "2026-12-20 12:41"
+  },
+  {
+   "post": "ig/reel_flux/18092172431321718",
+   "media_id": "18089297243711261",
+   "link": "https://www.instagram.com/reel/DhK7wfRvsxa/",
+   "time": "2026-12-20 13:40"
   }
  ],
- "runs": 135,
+ "runs": 136,
  "token_checked": "2026-12-20",
  "frames": [
   {
@@ -7326,13 +7334,55 @@
     "1cf2b671f49eb3f0"
    ],
    "a": "VilkVJTVDSlqkxWP6LgqnJVVd1uppNqxVUGUZrIeC8cqeNUxWaYkn+pM1XGt6wKeFQ9p2XpllKgzomxVEbSmMJVyK01Wxo3joRpSG4R90g6tYyTISjm3ctuIG7jldoqbU04sleebMx7y5kVZmpkT/C2O7qJmW+hhTckyFe7acb6OnetWQyxUobImStnlWmz6uSWVmavs3UZWHrhjlLJj8LNmBp1MRHs2qmkrn1VipTQKjZ9TJDzqwLSCSnnNHCXJ2nQ1h8rCLT3VWkatbauqVXP4RTuSpN3KK9vRSmedy2q0JL7kY3GRrh+eZDUmw9nIZXpKZBaLNoVKXqk4g3P0nhWManfFijdPWkIVKXGW6sTMhKrMFW2ztmlBlZbWOE7buJSkpw=="
+  },
+  {
+   "post": "ig/lampkrug/18110451620623735",
+   "h": [
+    "200143273b1d0c1e",
+    "333737278e1e0e5c",
+    "72fefc8dc5e4dc32",
+    "b2a7479939ecc482",
+    "c3133175c7a6242c",
+    "93918a1a1e4fc8a6",
+    "76b191981a3ef467",
+    "d1552434386c64cf",
+    "274b29c3962ccc5d",
+    "069253c397345898",
+    "cccc1336eedef47c",
+    "311353032b7969e9",
+    "1b1ab264493f7ede",
+    "0872b676f6f99ad8",
+    "62e2f3f7e7d93c7c",
+    "9d0de68d87f8f8e1",
+    "6e34f6b19c5e72dc",
+    "944678d0615151dc",
+    "0001586673f26261",
+    "ccc8849299e9f1f9",
+    "c1c4c6dcfcccace0",
+    "2d0b83d129317192",
+    "06041741e4cc74f0",
+    "cecccd9cda98dccc",
+    "0f1b30bcb8b89137",
+    "8f1c34343a9cb889",
+    "c0c2cdcd488ecfee",
+    "808f9e9e98294dce",
+    "838f191b1b78dc99",
+    "03050435393b73da",
+    "c382474e9e1c2d6f",
+    "404e7b6ec9cde7e6",
+    "1c381959e3fbfbbc",
+    "fbe97972a0cc9db4",
+    "e7f2e7c9193969e9",
+    "cd86963353639392"
+   ],
+   "a": "p9ZGK7+oLDVTW6oN1bak2qttnLwZM3NSnKlPLebkOLPesoxMOJljK3OS11a2bk2pE1ZZm4wp7mlastTW78S9pWoLmnbnqjHFzpVje9s0Zl255kSznliUTGfBSgqZVdSGsmrqpW9zzrykumsLnHQ5ZYOz1xSOzHObjLRjQ1qqtVvZFbFZJXVn0LWtlppKZc7iMx1tErBdmaI4xsSdhPZTa3MKTnVo2BmL51UYJqyljFFzK8i17FiR5E4aY4u9HXPieYPGvJxlc2IlnPIVi2t+lJllWqmX9klZbU6s05cktJiT1XImGKupU89t1rY4GUlbU2KnNBnW1b1cYrPsTIXtRiRm27Fq2a6cKCvWVClMpNrSYlsqrJEp1k6Vzg25eg=="
   }
  ],
  "ready": {
-  "cid": "17958201951085116",
-  "post": "ig/reel_flux/18092172431321718",
-  "caption": "Искренняя реакция на окрошку",
-  "at": 1797770737.3285558
+  "cid": "17958214977085116",
+  "post": "ig/lampkrug/18110451620623735",
+  "caption": "POV: звонишь маме после неудачного дня",
+  "at": 1797774130.5514655
  },
  "short": [
   "ig/lampkrug/18179101348457238",

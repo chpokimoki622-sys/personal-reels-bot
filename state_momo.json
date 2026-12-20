@@ -278,7 +278,8 @@
   "ig/playr.ok/18452978371132669",
   "ig/tapoch_kaa/18153132949532362",
   "ig/lampkrug/17924310522530176",
-  "ig/menbomz67/18121658504068036"
+  "ig/menbomz67/18121658504068036",
+  "ig/lampkrug/18005937267033941"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -560,7 +561,8 @@
   "c0800808103092f0",
   "8f0b4b17378e8ea4",
   "d89e961d0d86cce8",
-  "3333335313332333"
+  "3333335313332333",
+  "102228253828bcf0"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2335,52 +2337,23 @@
    "media_id": "18587243536076918",
    "link": "https://www.instagram.com/reel/DhK0reCMPZS/",
    "time": "2026-12-20 12:41"
+  },
+  {
+   "post": "ig/menbomz67/18121658504068036",
+   "media_id": "18206673295379019",
+   "link": "https://www.instagram.com/reel/DhK72E5lRRF/",
+   "time": "2026-12-20 13:41"
   }
  ],
  "token_checked": "2026-12-20",
- "runs": 245,
+ "runs": 246,
  "ready": {
-  "cid": "17959935198055818",
-  "post": "ig/menbomz67/18121658504068036",
-  "caption": "Когда пришел домой с пацанами",
-  "at": 1797770784.6870582
+  "cid": "17959952757055818",
+  "post": "ig/lampkrug/18005937267033941",
+  "caption": "Когда поехал на шашлыки",
+  "at": 1797774219.2780275
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18051679730827745",
-   "h": [
-    "11396d3509b0b0b1",
-    "d39dcd6538203033",
-    "c90d6d75354ac1c3",
-    "c36d2d6554c880c3",
-    "4dc47c3dcdc980e3",
-    "4d653d29999901c7",
-    "71fd6d6d951009e3",
-    "e16d6c64c909c063",
-    "213c3c64ca0990c7",
-    "110d2c140a091007",
-    "030d1d151a1a1003",
-    "070b190d16000103",
-    "072b090d06000123",
-    "91238d8c97972800",
-    "9123848e97970800",
-    "d7cd878e8fcd8995",
-    "c6c5858783819131",
-    "cdc5870711312306",
-    "cfcd8f9f1327672d",
-    "142c0c0c0c082a20",
-    "0f06062313674b0f",
-    "7fbdbd272fe76707",
-    "e7f62727270f8e91",
-    "1f1d0d1f0f271633",
-    "17270707071b1e13",
-    "3842871c39380000",
-    "3846871539330000",
-    "3806478591310000",
-    "70783c19a1c5ccca"
-   ],
-   "a": "dYM1amPHmzQ80IpzkRxtb6+4Qli54+WwDC/KKSa/1dQqM/tiWLUsSbfQsrudaVmxqpZRSawi04vmjDnFZDgGhx0SmzpMRVeXibR2q1pYWGdZ47eamXRKpRFPZrpunXiMpUYeI5USo/bZRcq9LNGYpXYpw27V3jZFMSMxUmqsl2OtdVraQYsVvTlyjlh0Scsi6zZazcqmJKs1WZZlzcRMGtVmKpmUKV2Nu1WqZK1jlKw722vCxqY1WzpRsqxlE4pvKUomu8hk1XR7iWdli8tU3Hyrsxiha6dcjtVzWlanaVY="
-  },
   {
    "post": "ig/kloperisos/18080460464442421",
    "h": [
@@ -10589,6 +10562,42 @@
     "34b0f0f9f2b6d7d8"
    ],
    "a": "RlpUSjNliSoh1amVbpuWRM9ktZ0Z7Wqr21CNpkaONVpaBjVdYiu76qy1kyeq1e1tNQzJ0nJuvfNYjKptRcmzKr42JcFbVu1KRrm4xnrNmbWlWCI93NbV8l2ujkNpkdaqN1K0icP2NF2nb2BWsrYZUo6tZ2lzpbib3IiY2nBmh6nORpV1r6s4G1Fq55QxYeY+pPPrrVFzztrG2p10YWs5HWLH2mixcmfNIz1cwZwikqhZWo7uxnI5Xe/C"
+  },
+  {
+   "post": "ig/lampkrug/18005937267033941",
+   "h": [
+    "24250d27a8888cc4",
+    "d4f4aca6a88daccc",
+    "1c1c436030be3fbf",
+    "b73b3f373338be9f",
+    "7e277968687c7e77",
+    "c0e0b2b0b0f4dcfe",
+    "e0b0b2f2b0ecee67",
+    "c080c076e38883a1",
+    "2612430424656040",
+    "151113d360808948",
+    "1d5dd999b9bbbbba",
+    "3931313333336367",
+    "3e3c3c3d797b7b77",
+    "32038c8db1fde000",
+    "033203608e83e6fc",
+    "94013201648e83e7",
+    "9154031380628d85",
+    "b6d711133490678e",
+    "b7d7111314906786",
+    "f757910b108873a7",
+    "dbdb888998c0b953",
+    "7b6b848cc0a89163",
+    "5bc98909c8b9c343",
+    "f715191180638795",
+    "af2b122200e40d0c",
+    "ef26242501c49e19",
+    "5f56246501c49a19",
+    "9dcd4947409a1947",
+    "7b1b9a24981a43c6",
+    "7f139684983a47c6"
+   ],
+   "a": "xlorraxK/qxVWQHqWBmyZoU2a5ksHU0hp1K6kUzuRGOnuLLdbTmWZ/OWDZ14Wq3ZUwfZiCd9zPKSvXFH1nmtnpJpKQMrvVStpFa3otPCfJ0nY2xxUqxJHlh9xqtMwKxJ0/WzvkwarSSzUKv1TN/WrtZprRENLPKdWeNlurtOkyon9wpdhMrbsOzipOa3vFtJ0jBtTUqd0zotS7PmWMVIuayat0TKjlzVtiJA+a9SWQu056a6NL2kVttgW5ppVZ7KYTGypSm4nJpHZcvVLaqWODRGSeNsMtsVt25NiaxGp3IavVnFUxoqJbzSpGSvBlL7UjZc4Q=="
   }
  ],
  "short": [
