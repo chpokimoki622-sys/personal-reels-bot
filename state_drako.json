@@ -197,7 +197,8 @@
   "ig/menbomz67/17881532763636045",
   "ig/menbomz67/18149520259596807",
   "ig/menbomz67/18122452061090737",
-  "ig/menbomz67/18088218314706873"
+  "ig/menbomz67/18088218314706873",
+  "ig/menbomz67/18140081872640491"
  ],
  "hashes": [
   "181c181818183c30",
@@ -397,7 +398,8 @@
   "8c88dc875e1e1c95",
   "3227e6f0ec8f8525",
   "e8acb17111a3b3e2",
-  "f0d15170d0b070b3"
+  "f0d15170d0b070b3",
+  "dcccbcbc58ccd191"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -608,7 +610,9 @@
   "ig/reelvaultru/18117840131145881",
   "ig/menbomz67/18129825130853777",
   "ig/menbomz67/17910208479602516",
-  "ig/menbomz67/17957711622303074"
+  "ig/menbomz67/17957711622303074",
+  "ig/menbomz67/17939394168406931",
+  "ig/krugo_dino/18494899198104046"
  ],
  "posted": [
   {
@@ -1738,15 +1742,21 @@
    "media_id": "17911071474655779",
    "link": "https://www.instagram.com/reel/DhLClY5NTd_/",
    "time": "2026-12-20 14:41"
+  },
+  {
+   "post": "ig/menbomz67/18088218314706873",
+   "media_id": "17912919786355857",
+   "link": "https://www.instagram.com/reel/DhLJiU7SX6B/",
+   "time": "2026-12-20 15:41"
   }
  ],
- "runs": 220,
+ "runs": 221,
  "token_checked": "2026-12-20",
  "ready": {
-  "cid": "18006579263840354",
-  "post": "ig/menbomz67/18088218314706873",
-  "caption": "POV: угадываешь персонажа по описанию",
-  "at": 1797777960.990796
+  "cid": "18006600128840354",
+  "post": "ig/menbomz67/18140081872640491",
+  "caption": "Когда в доме завёлся вредитель",
+  "at": 1797781663.5874584
  },
  "frames": [
   {
@@ -9558,6 +9568,60 @@
     "23676523221e3766"
    ],
    "a": "a2Kok5ZrIbla1qzhUht9zjlu8qmjs0kkpJ5YWabEqQyb8lZRi6ZciyFnm3iLA1XnVLx1euml0ksnLb04mlCljlJ4YYtVzcujqoFbaopeSlRLpSVVdK1aW6M0rPWssXMMEe4qVuOpbeUcUhob2adYX6SsbEiTdTC+5RmewUhNp+JWPYqYeW2hWpwiJ97nlJ6hZDEpTMs+lzJvzJY2lWp6VIypemqptFPhohxcQ2W6qbeWR0xa65yWZtPtdpKagGnNCae281JrbC6TUEluprzbUiqtVpOB2dnydAdI36Zat6VKTnW4y8FkbCpTtIRbc1Z8OJ6lK4xzSSu2JttBKY62PvJRd7GLoERVwk0hLSl01hRUa8m00ETu+eUZZUes1lcrlsSLVHA8Z7I="
+  },
+  {
+   "post": "ig/menbomz67/18140081872640491",
+   "h": [
+    "731353f06870737f",
+    "a8ac68683298b9e3",
+    "9393d1d1d0d0d4d8",
+    "1c9c9c9c5d59dcdc",
+    "1e1f1919a3711838",
+    "1e1e0b532391949b",
+    "929a12424a3ee048",
+    "2d2525a5a535c595",
+    "122a8b8dc8cb8edc",
+    "dbdbc9496c2f3e7d",
+    "73f3717161636e7c",
+    "d3d3d1f1e1e3cefc",
+    "9393d1f1e1e1c3be",
+    "9199d9d1e5f0e1cf",
+    "f5e57575f6776767",
+    "f5f5f575f6737373",
+    "b5b135399e1e3c3c",
+    "959919199e1e1e1c",
+    "c7e7cb0f8e0e4642",
+    "c7c1c78382124262",
+    "d9d9494d4d5d494d",
+    "e7e6d792babab39f",
+    "c9c8c383e739f1d9",
+    "8b83969a36e786a2",
+    "9890727b234c1c3d",
+    "cc99b9bc9a078e8e",
+    "7d4c9ce8dc1f0b02",
+    "3dbce4240ccecfb2",
+    "2aeacacac38eccd9",
+    "bd3d111f3cb13b3e",
+    "909f1bde9e1f8dcf",
+    "1c3c1c1e9b8793d9",
+    "9c1c36d6cfe7f1f9",
+    "ce4e6e766fe5f1f8",
+    "e1eb63238fc9e7f3",
+    "f4b0502193cbe2f3",
+    "a3a6e6c6a1846731",
+    "4e4e4e8d61408f41",
+    "c1d1c3e1e1361e36",
+    "d2d3e7e5e6353d3c",
+    "c1c3d3c562363e3e",
+    "c1d3c0e566343d3b",
+    "a587cf93a3617965",
+    "4f9f9f270f928b89",
+    "0f1f1f0f0f1c94b6",
+    "1f1f3e0e0f5db494",
+    "1f1b2f3f4f7cd8ac",
+    "0b0f0d0eaeac94d2"
+   ],
+   "a": "2NLY46we06gtc+tEtNt5KizJM1ZSqeepofacOewIIxfYsGZNsxrIraZ5SafZQqfe2LJutUkMVt+pRET4qbWbRka5rEITtRoeKRtUZWEYp+2SW2mX31umq1ByL5WxJ9S8KxvV4hZn6pDrd54IJBpZqToz1azoRZMFdqvJMZU6bsVIyrNx7QYnXV6SNjbZ5uRZijIVThqx5Si14WjdKc6RE6tVZwbWyonyaDe2zhfJSQpSOalyrMxZCW29lkIrVRmqjt/TiKswUAxxZ8QKnJUzP2tolbJOLa5cq7RlQ5daqLAUr4xTW6qnlV2rOUywNkZNpRQTsqetXcv0MIucMUtLw7QQTTW2yslot85+GykXZZN6yqWVXjLZScvkkiqnt6I4m1VVzVTyTAyrlcYtKOrXUyoL5VIUt6VJb4qSJcXSoKwadUm4hENW3PYyKUqbpZ2GRnqpmVppu7dlypY2N5XYXYwGN6POTqW12ekWKxuFs1xtUjaFaRZOubuClWlnssxZOztR0uPcrCVKwpVt7JZo0zc5kZNsdLawpEFbvJDGbrmVLGpnlU9LWiS9qkbWZAi2baiSUlKJrVZRbzQta1Li6RK22WWmmQHkdAu01ictTjdI+bYCK2Z0oKuZ"
   }
  ],
  "short": [
