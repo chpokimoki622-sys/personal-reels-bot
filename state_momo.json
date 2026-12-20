@@ -279,7 +279,8 @@
   "ig/tapoch_kaa/18153132949532362",
   "ig/lampkrug/17924310522530176",
   "ig/menbomz67/18121658504068036",
-  "ig/lampkrug/18005937267033941"
+  "ig/lampkrug/18005937267033941",
+  "ig/lampkrug/18371779786301529"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -562,7 +563,8 @@
   "8f0b4b17378e8ea4",
   "d89e961d0d86cce8",
   "3333335313332333",
-  "102228253828bcf0"
+  "102228253828bcf0",
+  "f0fccefc5ffadcf8"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -806,7 +808,9 @@
   "ig/tapoch_kaa/18112948349221129",
   "ig/menbomz67/18102230450661835",
   "ig/reelvaultru/18144314737541693",
-  "ig/menbomz67/18109400558561140"
+  "ig/menbomz67/18109400558561140",
+  "ig/menbomz67/18386497855240385",
+  "ig/spider_mem_fun/18064402754645713"
  ],
  "posted": [
   {
@@ -2343,60 +2347,23 @@
    "media_id": "18206673295379019",
    "link": "https://www.instagram.com/reel/DhK72E5lRRF/",
    "time": "2026-12-20 13:41"
+  },
+  {
+   "post": "ig/lampkrug/18005937267033941",
+   "media_id": "18144803191623338",
+   "link": "https://www.instagram.com/reel/DhLCZBDtoWS/",
+   "time": "2026-12-20 14:41"
   }
  ],
  "token_checked": "2026-12-20",
- "runs": 246,
+ "runs": 247,
  "ready": {
-  "cid": "17959952757055818",
-  "post": "ig/lampkrug/18005937267033941",
-  "caption": "Когда поехал на шашлыки",
-  "at": 1797774219.2780275
+  "cid": "17959967415055818",
+  "post": "ig/lampkrug/18371779786301529",
+  "caption": "Когда проверяешь камеру перед звонком",
+  "at": 1797777817.213999
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18080460464442421",
-   "h": [
-    "7878f8989ee688c8",
-    "e9d1bd9e9ee6acec",
-    "ecddd99e9ee6bcec",
-    "ecdc7ddaded6acec",
-    "ecf47d9adee6bcec",
-    "e9f03d9a9ee6bcec",
-    "e8f03d9a9ee6b8e8",
-    "ecf43d9a9ee6acec",
-    "ecf47dbe9ee4acc8",
-    "ccf47dbe9ea6b8c8",
-    "c8f57dbe9ca6b8c8",
-    "ccf57dbe9ca6b8c8",
-    "c8f57dbe9ca6b8c8",
-    "ccf57dbe9ea4b8c8",
-    "ccf43d9e9ee4a8c8",
-    "ecf43d9e9ee4b8c8",
-    "ecf43dbe9eaea8c8",
-    "ecf47dbe9ea6accc",
-    "ecf47dbe9ea6accc",
-    "ecf47dbe9ea6acc8",
-    "ccf87dbebea6acc8",
-    "ecfc3dbe9ea6acc8",
-    "ccfd39be9ca6acc8",
-    "ccfd39be9ca6a8c8",
-    "ccfc39be9ca6a8c8",
-    "ccfdbdbe9ca6a8c8",
-    "ecdcbdbe9ea6a8c8",
-    "ecddbdbe9ea6b8c8",
-    "ecfcbdbe9ea6acc8",
-    "ecddbdbe9ea6acc8",
-    "ecfcbdba9ea6bccc",
-    "ccf93dba9ea6bccc",
-    "ccfc3dba9ea6bccc",
-    "1c167b3393969617",
-    "1c1e7b5b93969ed7",
-    "1c1c7b7bcb8e9ecf",
-    "7c78795bdb9e9ec7"
-   ],
-   "a": "ijHVkll16lokG7IOrOfWpfaCWvGRmExGZsnGeGnXtatdOknHKg7WoMJeddGqrlJRiVGKLXXZr4dKOspshZdipSoa2XVVmarNKpKzUGzp1bGbLgtOEuWROmwNU6upqVROSsmeJxUcqmNJzqIwdVmSLk3TmhbXr6lJZGjSttTZLTeFUVrL8ia1aUvTtlOrpG1SVotT6a00baojlZAKbGX2jFu+rVtTLGvCNbdam92glfgCX+QiOZdx0E3hihxSayJzrUpWYQiRaSYmxt7asehIM64d16JbJdxMmdhrsZUtUl60ta4iqWpTHUYo3Mq4lZVl1FZqgzWwtS2y42xGomlL1OqoV9fgPoqiV8GsLRfi4XqKtX2qpFQYK2M2lJUwym51JFs="
-  },
   {
    "post": "ig/krasnaya.panda77/18137361877741150",
    "h": [
@@ -10598,6 +10565,33 @@
     "7f139684983a47c6"
    ],
    "a": "xlorraxK/qxVWQHqWBmyZoU2a5ksHU0hp1K6kUzuRGOnuLLdbTmWZ/OWDZ14Wq3ZUwfZiCd9zPKSvXFH1nmtnpJpKQMrvVStpFa3otPCfJ0nY2xxUqxJHlh9xqtMwKxJ0/WzvkwarSSzUKv1TN/WrtZprRENLPKdWeNlurtOkyon9wpdhMrbsOzipOa3vFtJ0jBtTUqd0zotS7PmWMVIuayat0TKjlzVtiJA+a9SWQu056a6NL2kVttgW5ppVZ7KYTGypSm4nJpHZcvVLaqWODRGSeNsMtsVt25NiaxGp3IavVnFUxoqJbzSpGSvBlL7UjZc4Q=="
+  },
+  {
+   "post": "ig/lampkrug/18371779786301529",
+   "h": [
+    "f21beeedbdafb9b5",
+    "ba9beeedadbdb89d",
+    "fa9beeedbdbdb8de",
+    "f29beeedbcbdbada",
+    "fa9beeedbcadb8da",
+    "f29befedbdadb89a",
+    "f299efedbcadb89a",
+    "f21befedacadb8ba",
+    "fa1befedccbdb89a",
+    "e2e0d0d098604043",
+    "938b382d75556c65",
+    "b13dcef6dbbb6b6c",
+    "39cef6dbbb6b6e6c",
+    "eb3db9d577f7e36a",
+    "77b4dcdaf6f77a7e",
+    "e5359c5af87b73bd",
+    "dcf6f6fedebeeae8",
+    "cb6bb4ddd876f773",
+    "df6b39bdf4f7eef2",
+    "da6db9b5f7ffeafe",
+    "eb3794dc5ff6f36a"
+   ],
+   "a": "t01SU52mJalq29JUNyOnWggqcWnahlzRztQnxbBOpbR5aqala2V1qYakKdplKbC0WWkVtrpaSjk1VmeheZy6bpLWSymVUA6j4ZhSyaxItWR280op0iWrGnVOFuWlHTNCqbUWaaxWZbWRSmc53oCbUUylvShpxydwUpqqbZSSzCYvDSaH6Vmypx11+sZ1Ok9CKbXiXCapHUNCy4ulsta8LVNbrVpUWaMvcaHqxr2yW3YXMVhJrKVF2O5YMaWJqle2lkmtxlkdFOtiY5ec"
   }
  ],
  "short": [

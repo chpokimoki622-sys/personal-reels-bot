@@ -141,7 +141,8 @@
   "ig/wedmydblya/18016016645770802",
   "ig/wedmydblya/18017526872764361",
   "ig/reel_flux/18092172431321718",
-  "ig/lampkrug/18110451620623735"
+  "ig/lampkrug/18110451620623735",
+  "ig/playr.ok/18042816950893414"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -285,7 +286,8 @@
   "4539f9ed4e4e2717",
   "3133333129cc310f",
   "296870304c55392b",
-  "042c98f26468c1c3"
+  "042c98f26468c1c3",
+  "838f8647471f3e70"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -461,7 +463,11 @@
   "ig/wedmydblya/17929545903450418",
   "ig/wedmydblya/17952316389070944",
   "ig/menbomz67/18164974177502433",
-  "ig/menbomz67/18193392991413190"
+  "ig/menbomz67/18193392991413190",
+  "ig/menbomz67/18122849764991710",
+  "ig/krugooc/18117294470147610",
+  "ig/krugooc/17951591274070998",
+  "ig/playr.ok/18142695901714402"
  ],
  "posted": [
   {
@@ -1249,9 +1255,15 @@
    "media_id": "18089297243711261",
    "link": "https://www.instagram.com/reel/DhK7wfRvsxa/",
    "time": "2026-12-20 13:40"
+  },
+  {
+   "post": "ig/lampkrug/18110451620623735",
+   "media_id": "18133097629896773",
+   "link": "https://www.instagram.com/reel/DhLCOwxtVWJ/",
+   "time": "2026-12-20 14:40"
   }
  ],
- "runs": 136,
+ "runs": 137,
  "token_checked": "2026-12-20",
  "frames": [
   {
@@ -7376,13 +7388,59 @@
     "cd86963353639392"
    ],
    "a": "p9ZGK7+oLDVTW6oN1bak2qttnLwZM3NSnKlPLebkOLPesoxMOJljK3OS11a2bk2pE1ZZm4wp7mlastTW78S9pWoLmnbnqjHFzpVje9s0Zl255kSznliUTGfBSgqZVdSGsmrqpW9zzrykumsLnHQ5ZYOz1xSOzHObjLRjQ1qqtVvZFbFZJXVn0LWtlppKZc7iMx1tErBdmaI4xsSdhPZTa3MKTnVo2BmL51UYJqyljFFzK8i17FiR5E4aY4u9HXPieYPGvJxlc2IlnPIVi2t+lJllWqmX9klZbU6s05cktJiT1XImGKupU89t1rY4GUlbU2KnNBnW1b1cYrPsTIXtRiRm27Fq2a6cKCvWVClMpNrSYlsqrJEp1k6Vzg25eg=="
+  },
+  {
+   "post": "ig/playr.ok/18042816950893414",
+   "h": [
+    "602c074dc5cbb577",
+    "056161c74b9b1e36",
+    "0c83438f93923d7e",
+    "ec98ba9e9e9f37b7",
+    "1d9194831b9b3b76",
+    "0c0ccf848c8a1071",
+    "264625642e185dc9",
+    "6c4c4f4d5c1c1a9a",
+    "5b584a4b58393034",
+    "58185adbd8393034",
+    "b1109496b1397574",
+    "b1b0acb631736564",
+    "33202e3e7173e960",
+    "31302c2e7173e9e9",
+    "31342e3f797be5e5",
+    "31a46c6e7b7bebe7",
+    "3030662e7579ede5",
+    "3130762e3579e565",
+    "33307c2e397bede5",
+    "72207c2e7b73ebe9",
+    "3f31343e3779f961",
+    "2e32303c7cfbf3eb",
+    "7a2621206cfad3d3",
+    "7a1a002469f9fce6",
+    "7a1e100c71f0e8f2",
+    "fa16160c11f0e8f2",
+    "7614140831f0e8f2",
+    "74303419e1e8f8d6",
+    "74383411ebe8d8f2",
+    "74383410ebe8d8f2",
+    "7438340999f0e8fa",
+    "7438342889f9f0e8",
+    "761c1404c8c9b1f4",
+    "761c10004ccdb1f4",
+    "3a1a981046d1f8f4",
+    "1fc5c488a3686cfc",
+    "170e464440312c3c",
+    "6071a3838b800516",
+    "da9a92c4c468b023",
+    "f0584000c0f0f070"
+   ],
+   "a": "59ZzCizN1rNSZilJqbhW49TsdasyV4xNaZBpcqYvk9RVW2JWqqTOSEm1s1vO0KYde3pXSW6iWfXTkmw6OTCTom9Vs77cqm1RRmecW7fFISGYklodreKmuhZHtD5bkTRvjbGmbnpFUmgl8y51nop0rY1RmczSSmYVY1zKqtdiKl53tcTiOVXSSim1nKq3k3xNpmubh6aUTWlLMrPFZTWpU1dimcqcqraUVb2Ka1bnRnqj0UiVtoutpHU1mjLUSnSzSkypkokaYhne4jE1rV3aorFasWpMpbeKpb5kXJQFXRK72jdNjrOolVloUbK2jkktiVxKo25LpuSVXHNSEylnLZnWSB5KRSVp2rJI3VKmiXS1w5QobNVTPmhSl5W5yUa1Ukq9sj3BSo2ytklC7Dx1yYp2WIljZ53M"
   }
  ],
  "ready": {
-  "cid": "17958214977085116",
-  "post": "ig/lampkrug/18110451620623735",
-  "caption": "POV: звонишь маме после неудачного дня",
-  "at": 1797774130.5514655
+  "cid": "17958231279085116",
+  "post": "ig/playr.ok/18042816950893414",
+  "caption": "POV: ты едешь в маршрутке",
+  "at": 1797777757.5113127
  },
  "short": [
   "ig/lampkrug/18179101348457238",
