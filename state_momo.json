@@ -282,7 +282,8 @@
   "ig/lampkrug/18005937267033941",
   "ig/lampkrug/18371779786301529",
   "ig/lampkrug/18653083213028505",
-  "ig/krugooc/18404099413205711"
+  "ig/krugooc/18404099413205711",
+  "ig/krugooc/18094508294242640"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -568,7 +569,8 @@
   "102228253828bcf0",
   "f0fccefc5ffadcf8",
   "f898f8b323b8fcf0",
-  "860713f543039cd8"
+  "860713f543039cd8",
+  "9a1a29a5beb492d8"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2375,58 +2377,23 @@
    "media_id": "18022084034973218",
    "link": "https://www.instagram.com/reel/DhLQHRzupAF/",
    "time": "2026-12-20 16:58"
+  },
+  {
+   "post": "ig/krugooc/18404099413205711",
+   "media_id": "18163339279442955",
+   "link": "https://www.instagram.com/reel/DhLZDxtJW4F/",
+   "time": "2026-12-20 17:41"
   }
  ],
  "token_checked": "2026-12-20",
- "runs": 249,
+ "runs": 250,
  "ready": {
-  "cid": "17959999092055818",
-  "post": "ig/krugooc/18404099413205711",
-  "caption": "Когда решил покататься на велосипеде",
-  "at": 1797786108.4278164
+  "cid": "17960009874055818",
+  "post": "ig/krugooc/18094508294242640",
+  "caption": "Когда случайно написал долбоёб",
+  "at": 1797788667.0529437
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18140624350654281",
-   "h": [
-    "7878701483839ca2",
-    "5e06ae0c0c126448",
-    "182e1c191d266849",
-    "38183b303c4c8ca6",
-    "c85067663c9e93c3",
-    "70f0f2735f3260e5",
-    "c2b291b1f0626060",
-    "423291b164a481c8",
-    "423291a9e4e46169",
-    "42329399c4e46161",
-    "c2d293b168647199",
-    "0210107076e26169",
-    "423190b0e4e482c1",
-    "42868e8725b19387",
-    "42a68687b1b19387",
-    "4286868621310307",
-    "4286868621310307",
-    "4286c6c631310307",
-    "426666a231910b87",
-    "42a6363231918bc7",
-    "42a6b68231918b87",
-    "42a6a6a631110b07",
-    "42a66737b1310b07",
-    "a6a7663531130707",
-    "46a273d3b1910b07",
-    "42a2339391110b07",
-    "42a2d29290190347",
-    "46a2f25211190347",
-    "42b129a9888c0101",
-    "423235adac303038",
-    "c6b28489d8f8f050",
-    "43a3939885e6ced8",
-    "c687870587dcdcca",
-    "40f0c4cc62e36366",
-    "50f0747632e6b276"
-   ],
-   "a": "NkybmqUl0us2XK125qhLkZYczHyV1Gt7mQ5ana36tmHtFiadtinJirVz2pnKtsmYMrfsrGVtVp0Oiy0lmtZjarxVY6u6+cWSsq1iR93GpTGrqj1N0paro0vnpRJxyUmUhr2oYtPpNCdF2TsWtGottZjaXrUylinJTWRmrvCwjEPeOqtbyS4i1V4yoW5NtbVKijXrSlYzKabsMBNh0PKt6RbKSq0nXMZambU5a1PWOGnmnpNqlRRra0gFEtlJsy3NknDdSqtlarIUkqk0qkt3nWeRyki1Rsm0YpQzeSpL2bauRFFtg7slpFxXhrmcdnPBak6FupJ3MUlbLqXWSjGSCU3mtJyMaXmbRmaZtNNia12unZFeVms="
-  },
   {
    "post": "ig/kloperisos/17899508037417869",
    "h": [
@@ -10619,6 +10586,37 @@
     "2e86c646e67c3ebf"
    ],
    "a": "ItuvmtekWuOknJVYtKQsSQWXc2hFuqllJMxT64p3ynkpsE5LlzI41fJsGbLi3I3lEWtYRuKwjbH8Wm6sS8uVmOKk9LarpC1NjC5DGCObTVYUQ9F4K0y0pZOubDNaDrfcbfXKiZRa68VK6/EpZGWY3Hea2qkk1ZE2h1qXeZKqLV1rtdjqJ59kU9qmbaYyTZqYcVEn5W2pkirlWbmRyESVYke9kQ4v5dYWqqrMnsvqWaklU8q2uqpq2rT1XQ9pdbHJVCOs1NZccapLeSuFUhLBU7yihX11nKpLMVJcrWWWt7ZSytJLSCs4lbd5"
+  },
+  {
+   "post": "ig/krugooc/18094508294242640",
+   "h": [
+    "bed0f1787435640c",
+    "39ec646674733231",
+    "296c646676333238",
+    "39a8646666733230",
+    "19a8c46666733238",
+    "19a9c46676333238",
+    "1939cc6476713230",
+    "3b39e84466657232",
+    "76337989ccc56572",
+    "7c76327389cdcde2",
+    "3d3f1b1b191d9d4e",
+    "3f0d8f06989b8b4e",
+    "8a0e02868ec6cece",
+    "e06220a1c4c0c0c0",
+    "c0c06000008090dc",
+    "d2d8cc26229294d8",
+    "d2c84466029094e8",
+    "d2d8cc44349090c9",
+    "90dc4c64241090e9",
+    "90dccc24141090e9",
+    "90dccc24141090e9",
+    "9098cc04141090d9",
+    "9498cc44243030d0",
+    "203099c8492120e0",
+    "29313199c9426060"
+   ],
+   "a": "EVRHHczrUmathi9rzBQYmdWmzkpnGmF1KBWuytYKsS0sjUp1s+2d6ifbsyzcGsbRe/YsjdMHS22mUm4Shpp65TmlN6bLVcxKmtJtKnAVSdqcrKw1Z2k7zdUdYzXUutJKaZx3J5nqLvXFWLWVew5n7d6SkSZG8mPFuSXcHS8TNKTMI8p6JdUj5a1UQLGxgo4aXK23kkZNZ2GMmpzU2qJnVXNOobmZwlgVrG+lvpN1bauxzdp2cZupZR1RxuCT1CovTZM="
   }
  ],
  "short": [

@@ -144,7 +144,8 @@
   "ig/lampkrug/18110451620623735",
   "ig/playr.ok/18042816950893414",
   "ig/playr.ok/18156441187552298",
-  "ig/reelvaultru/18027981782717055"
+  "ig/reelvaultru/18027981782717055",
+  "ig/krugooc/18150600808608758"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -291,7 +292,8 @@
   "042c98f26468c1c3",
   "838f8647471f3e70",
   "f99b93136707c6e4",
-  "07a54b5ee8889b9a"
+  "07a54b5ee8889b9a",
+  "b0e4c4d0b2c2c6c4"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1281,9 +1283,15 @@
    "media_id": "18007224722801521",
    "link": "https://www.instagram.com/reel/DhLQBa6uWUU/",
    "time": "2026-12-20 16:58"
+  },
+  {
+   "post": "ig/reelvaultru/18027981782717055",
+   "media_id": "18490744063117884",
+   "link": "https://www.instagram.com/reel/DhLY3xsNrSw/",
+   "time": "2026-12-20 17:40"
   }
  ],
- "runs": 139,
+ "runs": 140,
  "token_checked": "2026-12-20",
  "frames": [
   {
@@ -7524,13 +7532,54 @@
     "81939b3838b89be1"
    ],
    "a": "TeCymdQ3FO8rHFbdq2OqgcNdSSa1k+tsqqXqUEqZtTaFL2pSUmzsUVGruVQqIcNWl6JNSDYc6IOTj+s8RUmVtlKoOXN3leyiG52BLiIZZUxW55nqtizU1SgNk2rHfNaWSRlmZa2uu0oa24ZZtRQVJ6nWKxncJtbpQ5up1qZrEz3JVeVGRkoUr1rNktZtHa/okOYLtW17t5iS5kkvbAm0skm4tkGs1KOqUxtYqaSwlu4a2mWp221VGatm8mY="
+  },
+  {
+   "post": "ig/krugooc/18150600808608758",
+   "h": [
+    "bec0f1393435640c",
+    "a7a6a2b270718103",
+    "a7a3b3b070b18185",
+    "e6a2b0b131810785",
+    "e4a2a123a3878591",
+    "e4a481a323830785",
+    "cca481e323830785",
+    "e4a480a123830785",
+    "cccc85e323820f8d",
+    "e684c031b1830795",
+    "e686e0b1d3838791",
+    "f0f1e0c10f4b678f",
+    "31f3f1f2e1c31979",
+    "c8c818d8f0b0343e",
+    "34e0c91b1b191d0e",
+    "e3e1f0903030bc9d",
+    "f97838fe761eccfc",
+    "4cc8d8b06060f0f8",
+    "80800006070080c1",
+    "0c04060201327270",
+    "0c04060206667070",
+    "0c04060226567470",
+    "0c04060226667078",
+    "0c0406022e666c78",
+    "0c04060226567c78",
+    "0c04060214567c78",
+    "0c0406020c526878",
+    "0c0406020c606868",
+    "0c0406024c34180c",
+    "0c341e0e8cac9cac",
+    "0c141c0c444cdc4c",
+    "0c040602007070f0",
+    "0c04060204427070",
+    "0c04060201527070",
+    "0c04060211305878"
+   ],
+   "a": "O+rFlWac3RjPajUP6aRetLpLTFvZtpNubZVuM7aq4vhbZ5ZUrKJm2dtilkdVsSmOWna25KlYVmtTnqcnrXGtmTJdckmNtlvqdSgpMNamLGzSlcvfI7JSqKkVKcsGVVKurcWJchlFZ6bWU62jyqh0uYlSZDKyrVedWW1ZkKRiV92sLlNSrAlS7SvTyayuYnO+XV2ImmaVi68UQjO1UprT1GprhZR4YXep5lqOt1qIqmSSW1nKpzUjREUanSRyazW5yu9My8uyOc2aq7ZWZaQOW8opFHK3tNLMrZWalDhLiS1llrZkTXhWiZyaKTdxTDKlWJhNlrp2cypFbEoBuoMyaqXWrClZW2lVl5a7ao3tIRJhZFdSuvrZVkVa6q0="
   }
  ],
  "ready": {
-  "cid": "17958268980085116",
-  "post": "ig/reelvaultru/18027981782717055",
-  "caption": "Когда бариста улетел в другую реальность",
-  "at": 1797786000.75659
+  "cid": "17958280800085116",
+  "post": "ig/krugooc/18150600808608758",
+  "caption": "POV: ты ждешь курьера",
+  "at": 1797788579.108114
  },
  "short": [
   "ig/lampkrug/18179101348457238",

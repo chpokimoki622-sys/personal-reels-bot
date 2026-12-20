@@ -199,7 +199,8 @@
   "ig/menbomz67/18122452061090737",
   "ig/menbomz67/18088218314706873",
   "ig/menbomz67/18140081872640491",
-  "ig/krugo_dino/17892215901687637"
+  "ig/krugo_dino/17892215901687637",
+  "ig/reelvaultru/18000638025098227"
  ],
  "hashes": [
   "181c181818183c30",
@@ -401,7 +402,8 @@
   "e8acb17111a3b3e2",
   "f0d15170d0b070b3",
   "dcccbcbc58ccd191",
-  "e8e6cc8e9b979ee8"
+  "e8e6cc8e9b979ee8",
+  "23e1c080048c8d0f"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1757,15 +1759,21 @@
    "media_id": "18013317258008360",
    "link": "https://www.instagram.com/reel/DhLQmV9OGvn/",
    "time": "2026-12-20 16:59"
+  },
+  {
+   "post": "ig/krugo_dino/17892215901687637",
+   "media_id": "18345600901272404",
+   "link": "https://www.instagram.com/reel/DhLZpWYpYmT/",
+   "time": "2026-12-20 17:41"
   }
  ],
- "runs": 222,
+ "runs": 223,
  "token_checked": "2026-12-20",
  "ready": {
-  "cid": "18006625709840354",
-  "post": "ig/krugo_dino/17892215901687637",
-  "caption": "POV: мама узнала, что твой парень русский",
-  "at": 1797786405.3128498
+  "cid": "18006637280840354",
+  "post": "ig/reelvaultru/18000638025098227",
+  "caption": "Когда решил пообщаться с котом",
+  "at": 1797788821.1810386
  },
  "frames": [
   {
@@ -9685,6 +9693,42 @@
     "274ee6870c204c49"
    ],
    "a": "Jk9YFXOKGWmWlIxhwjpr0TWlFSme3NS2Z2txoaqGzHqUJZbqzUQxmZ4kV0pza7rVpJR8slPSvTUk82vJBXzaYubU1opO6p0wMZWwFLDzKX2EilxxTrLold5KZgshrJ1qVdOsNZKmWcuzuaVVyrZj67xRoXBNqEiJkpxZZrU2Ul+NFI60K+lzqa1amFrcpkIqaZk5tSwknMq09c4mZKu7SFPKclm57c4GU5O9NbT2Q2lqyc4q1XorNSGFvVpLrVtTrKS17UYeMVWtpZEaXrFKYbWOph7VyrYFS7su9VR1sVXPymUrkabe2ikVRqnJVHI2l2vGrLaXXCZJwVtli8mklq2qEt6la9phTHamkKlBhnuUGFaVVM3Jpiw6t4WMNoreS6uVleSqUpazaKaWSWmu3FI2lKgJ+lqxbUqHtL2OpE9T06R40sBZl1qZU2WmeKS6rtQTS2nFNFfZqqx1U0tbZUh1uoq2silrlra0plNdzJpa1V1x0iVMiaeas37c5p6XbWqngSmpqmxW9XhJWaakhqfCWGVrelhXnbWl6lpVZ81Solcj0o5bNKTUqf6kL0t5rLpbg1MFjJZokVNtpmhSl6WKs+USLqXl29WtUCvKVDipTSpOVYZakw=="
+  },
+  {
+   "post": "ig/reelvaultru/18000638025098227",
+   "h": [
+    "c0a0208000860606",
+    "c0a0208001860606",
+    "c0a0208001860607",
+    "c020208001860607",
+    "c020880403860607",
+    "c00004040206070e",
+    "0804048406878a1a",
+    "080c040486cb1a32",
+    "080c0cc04293b9ea",
+    "080c006043717862",
+    "0c04003022323264",
+    "0c04003022242c61",
+    "0c04003020313169",
+    "0030302020217c7c",
+    "0020306021237a79",
+    "e0303020a9af7e7e",
+    "3030e070683e7e7c",
+    "3030b0c06c3a7e7c",
+    "781898e0e42a3e7e",
+    "3818d8c0eeaf3f7e",
+    "781c8cf8e4fceb6f",
+    "0450f010206977cd",
+    "4c4c040404e1395e",
+    "189ccc0c0c0dcf3e",
+    "206040c08180a492",
+    "c0e0a0c48a80f092",
+    "e0e0a0808080d1d1",
+    "080c0c080019b1f3",
+    "008008082061c9c7",
+    "0808004040e0f0d2"
+   ],
+   "a": "TKnjkBBlSJZlU78oRsadlmNp9TIKyZYWZevSKW1WGa1Et7V6GqapUerMFY4ou9J8J3XZyiaZz2qjNEnZPFfaqEzxcgY1W66tV1WKmmUjJO2STi6TVRXy4k2IlUlqU6WsmbFnROIR2SokoqZZ2jVVi2lUlqrp3e5qNcbT8deYLi+YUhMxZYaa+tdrZbCyylxH06kuttlWU6vmRLa6mqRtk/Cx6Uh2RZmWiadnyM0ZNqVqe6KoGbMlzutqdJm4wkssVtO1pw5WqL5RbemSNmxFW5qWiy3V4npY9NaPJWaa5WSavXUKZUVKVNMw"
   }
  ],
  "short": [

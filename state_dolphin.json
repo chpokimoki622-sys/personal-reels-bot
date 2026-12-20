@@ -261,7 +261,8 @@
   "ig/playr.ok/18122250916807602",
   "ig/lampkrug/18349855363189256",
   "ig/krugooc/18000742785109513",
-  "ig/krugooc/18111154904263242"
+  "ig/krugooc/18111154904263242",
+  "ig/menbomz67/18064548539584465"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -525,7 +526,8 @@
   "fce67a8ec76bb9e8",
   "e0d0bc3cb79dd8d0",
   "a6a23233b39b81cc",
-  "9e9c9616b1b78eb8"
+  "9e9c9616b1b78eb8",
+  "9858387973327363"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -770,7 +772,9 @@
   "ig/menbomz67/18124942100585110",
   "ig/menbomz67/18001076529104410",
   "ig/krugooc/18652331821054223",
-  "ig/krugooc/17952650286357565"
+  "ig/krugooc/17952650286357565",
+  "ig/menbomz67/18026654366723759",
+  "ig/menbomz67/18092885357694423"
  ],
  "posted": [
   {
@@ -2218,47 +2222,27 @@
    "media_id": "18664841770061126",
    "link": "https://www.instagram.com/reel/DhLQVmzuiTm/",
    "time": "2026-12-20 16:59"
+  },
+  {
+   "post": "ig/krugooc/18111154904263242",
+   "media_id": "18140630863737580",
+   "link": "https://www.instagram.com/reel/DhLZhqupGyu/",
+   "time": "2026-12-20 17:41"
   }
  ],
- "runs": 248,
+ "runs": 249,
  "token_checked": "2026-12-20",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18119213980946617",
-  "post": "ig/krugooc/18111154904263242",
-  "caption": "Когда доверился друзьям",
-  "at": 1797786347.1594744
+  "cid": "18119220361946617",
+  "post": "ig/menbomz67/18064548539584465",
+  "caption": "POV: та самая гениальная речь",
+  "at": 1797788763.518798
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18391653646237449",
-   "h": [
-    "70707061e1a2b0dc",
-    "35646065a7023054",
-    "3d746465273290d4",
-    "3574646567223054",
-    "3d74646567321055",
-    "357464e5e7327258",
-    "357460e7a69634d4",
-    "3d746067a686b4dc",
-    "3d746067a6e434dc",
-    "3d74e0e0610293d3",
-    "3d6460e0639373d4",
-    "3d74e4e0e3e2f0dc",
-    "3d6c4c48d47270b4",
-    "3d754c6ce4f2f0dc",
-    "3d656cd0a4f2f0d4",
-    "3564eccc96f2f0dc",
-    "3d756ce0a4f2f094",
-    "3d756c4c56f2f0d4",
-    "35656c4c747270d4",
-    "35656c58d4f2f0d4"
-   ],
-   "a": "Z6XeSp2lXulzlphqZ5VrPZjKyvS3Smw9LVvbiZWtJXKWbVsbraKp1tkBLE3a8FWGI7XEKqhx0+exHsw8k8JrxSa9iRIT6x0F7oXRWlUq2vVstbcKsBoM9bUMUoYjJdjqbtUzt01stxWMFErrM5tZbLYSSsmMhY1UVINjUzNr2MJJP7eSjpUJm1Nt9sJ1YUqt+d5eOSlGza4iVR6j/djB2pok"
-  },
   {
    "post": "ig/cool_kryg/18069636851793698",
    "h": [
@@ -10421,6 +10405,36 @@
     "2f476c0d1e0f0c06"
    ],
    "a": "TAo2jcsxaho0JVnXtejWpm1dXPZJie4xpQoGWpLTeSxYwkZDNbHrODjGEdW1KW75kBZrqgzGpWnmISOtGs2hWe8bfDKRrFc5Wc7j0eahrCUfMrPJnKShXmp1RKKITRxpZ9JTmkYx2ZSyKg1XrMBzo6VwDs9FqCtZgsd1Opo99Bxu4jEyIUfJbHXZHrYat5GMa1EcatSUM721EieNTnG0YkixaOe2UPXKC69sTHoml9ohfG/hTpoqhYmkk2y9kkqVpEoZdamG9Mwsck8pOZOzLHbWxKklTXqylUoo0dZpb7WMSnrlW8ont5V+2yJyT0hwEyxio6TcXjMyNF0Pqirl9A=="
+  },
+  {
+   "post": "ig/menbomz67/18064548539584465",
+   "h": [
+    "391c1cb8e8f170b5",
+    "f8fcfc7ce8e131f0",
+    "f8f6f879f9e052d2",
+    "f8dc9e948e8e9e36",
+    "f8fc3c38f8b8f872",
+    "bc3e367777b333b3",
+    "f8f9f965656666a6",
+    "f8fcfc7869313070",
+    "d8fcfc7869317170",
+    "d8fcfc7c68707070",
+    "d8fcfc7c78707070",
+    "d8fcfc7878707070",
+    "d8fcfc7878707070",
+    "d8fcfc7878707070",
+    "d8fcfc7878707070",
+    "d8fcfc7878707070",
+    "f8fcfc7868717170",
+    "d8fcfc797973d1f1",
+    "d9dcfc797373d1f3",
+    "f9fcf87b7373d3d3",
+    "d8dcf87b7373d3d3",
+    "f9fcfa7b7373d3d3",
+    "f9fcfa7b73e3d3f2",
+    "79dcfa7b73f25272"
+   ],
+   "a": "tlZKyUkzPopL0bIk7XJKc1HIp5ZDZzN5nNxMpJOKbVmqolJNmRZ0caumyxp5b0Sas2Rv9dA6XMmStm64MZaWKWvVT56kLknZU4O3okpVbE2muFNH05Nn5LjKTD3YfKOdJpfWPLY5raRa29sUtaqmElPhJPyWm63hSUO2vFlck5ZZq+ZaJW0x5qyZTWaG4rFZVmlJm6x52h11klsorUpStee2kkm8LjaUKEVLKjOQ0rStaFanzlJBoyObjxTp6g=="
   }
  ],
  "short": [
