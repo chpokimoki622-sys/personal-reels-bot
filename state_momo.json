@@ -301,7 +301,8 @@
   "ig/spider_mem_fun/18144291088624691",
   "ig/krugooc/18122133695006228",
   "ig/playr.ok/18121713326078112",
-  "ig/krugooc/17915199705482312"
+  "ig/krugooc/17915199705482312",
+  "ig/tapoch_kaa/18449753725194034"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -606,7 +607,8 @@
   "f83e6d3737f6fad6",
   "be3270795079a8c8",
   "e4ce9bb4b78782d2",
-  "ccccccfcfccee8e4"
+  "ccccccfcfccee8e4",
+  "cd1e33333737ae32"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2552,46 +2554,23 @@
    "media_id": "18152270167575030",
    "link": "https://www.instagram.com/reel/DhN75Kshh5g/",
    "time": "2026-12-21 17:41"
+  },
+  {
+   "post": "ig/krugooc/17915199705482312",
+   "media_id": "18131164591700050",
+   "link": "https://www.instagram.com/reel/DhOCnSaxIjG/",
+   "time": "2026-12-21 18:41"
   }
  ],
  "token_checked": "2026-12-21",
- "runs": 265,
+ "runs": 266,
  "ready": {
-  "cid": "17960286420055818",
-  "post": "ig/krugooc/17915199705482312",
-  "caption": "POV: живое общение",
-  "at": 1797875001.0394714
+  "cid": "17960301099055818",
+  "post": "ig/tapoch_kaa/18449753725194034",
+  "caption": "Когда телефон упал лицом вниз",
+  "at": 1797878758.975597
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/17981654799143932",
-   "h": [
-    "705870f4b0a0aa98",
-    "59492baba3c795b5",
-    "0ad3d094a3616c48",
-    "90d595a661a9a846",
-    "2ea99acae6d450c4",
-    "d2560dc6a1b9a088",
-    "aaaa99d2e7e07154",
-    "9b9eae8372743464",
-    "65662485d5456e7a",
-    "096a6aa8b4d13276",
-    "a7152590d2406575",
-    "adb5ca4ca434d31d",
-    "24e664329a88cf4e",
-    "6961b1b3692db446",
-    "99cba25133288100",
-    "f4f47471b9ecdc01",
-    "e195067168eaea05",
-    "e6f4edaab93d8cd8",
-    "eced4541aa9a5a52",
-    "5adb8a897460a8b9",
-    "49692bab23c795b5",
-    "5a53d094a2e16c48",
-    "7078787478a1a98c"
-   ],
-   "a": "s2mdpmqMLS2Sxu06b5X3WpLuSqqttbFlUNttmVrRlWMqva1GVTmqoWLLRVzWqbynYhxd6RTDqT/yuK1TVuoFV7PF6q51maokNeZKWCi3snw1LVrUippgXeWnHKOrFF1qUjZHmzxLszRKi1VfxSiqaVaRr9ayrUlqtXLW2WmlMCUSE2tVt8pcy6J13pjebjWXi2pjNbjOxdTKMy9lxkydkpWhLS2yct4MaZJslZJWqqI="
-  },
   {
    "post": "ig/bersokrug/18152289325560979",
    "h": [
@@ -10868,6 +10847,42 @@
     "2e0f0d0c848ccccc"
    ],
    "a": "GwqkdEnD0ihKhbQ8SS+2uFNxrK5JQZexd6LbTRWxDqViV7TqTYnKFFijSFm1pjuHTJm2M2nnJMubFLYKrFbLZVe6QaG61jZ53atWos7RWX2Tjm0hpjNSmk1xt0pZr6TzpnxZyVLhslZtk8K4t0Ybv2zitsxbGS3+ckNpVRqlzZpaZRNNpmKHujUYMxnMVJL2ETpqi2zDpWSmrlvhd7BTndRgbss2O6yuWhGR9k5Ja62RnqzwpU5S8XlDVnQpqGsVlqpG1mkM0ExaY6wytZojvdxjyLGWs2LmWxmtzDnLTjE="
+  },
+  {
+   "post": "ig/tapoch_kaa/18449753725194034",
+   "h": [
+    "31216161f7d65757",
+    "1931607053537b5f",
+    "1931607153d66b4f",
+    "19216071d7d66b5f",
+    "3321e1e1b7d7575f",
+    "39a161f5d7d74b5f",
+    "3361e1e5f7d74fdf",
+    "6361c1a7a7a517df",
+    "3363c3a7f7d5175b",
+    "7fe579df9ff6febe",
+    "fee7b6d3e3258910",
+    "feefe3b09aa3333c",
+    "fef6fbf1fefbb3fd",
+    "fdfff6f8feea1f17",
+    "fefefdf5fa1f0305",
+    "fefbfeec0f0f0002",
+    "fefdfbfa1f050100",
+    "fefff91f07020000",
+    "fffdfe0f03000000",
+    "fdfbdf0f00000000",
+    "fbf80f0700000002",
+    "fffc0f0300000280",
+    "fe0f010002829091",
+    "fffdfefff11f0f01",
+    "fff6f3ccf0fe9fb3",
+    "feebfbfdc61f191b",
+    "fefffefcfadd49ce",
+    "dd1e2773535f3f26",
+    "e3e3a3a7bfbff6f3",
+    "e3e1e5b797b7b7f3"
+   ],
+   "a": "k60qb1KdtWS7zCm6ll212khSgxWyTPWqysiBRxa0qokgegNJfCzroYaafWOLjSLfljDFmJq2OVamKTSGeGKrUcacuGBWJOnOFY1qqqN1TctQob5UAxVFCrbqiZVGXZlwpklrJrWZg+oct6davfVurpMx3Vol6Cp63bZWxY06iqljxdYNanbUKiKbnWtrgLQVlsqMdkv5tdVWJaq61VVq6Zy2snJJYDWaox2UwVoKox4ZwVYkKrykW9vOTbenYbZmXxrMxKWxPgfLyDIMRH83zLozWcK8hlFpZjSGh2zwE1uGMqKt1NIp6x8N"
   }
  ],
  "short": [
