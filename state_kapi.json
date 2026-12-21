@@ -151,7 +151,8 @@
   "ig/moatdipamir/18168712726499530",
   "ig/tapoch_kaa/18103846853106826",
   "ig/lampkrug/18151084546607365",
-  "ig/wedmydblya/18123108815094130"
+  "ig/wedmydblya/18123108815094130",
+  "ig/wedmydblya/18070255889624002"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -305,7 +306,8 @@
   "1761d67a1ad8c965",
   "6161616960607971",
   "78ecefe735b7eac8",
-  "d1f1d191c180590f"
+  "d1f1d191c180590f",
+  "3d26233372d86907"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -494,7 +496,10 @@
   "ig/tapoch_kaa/18087635807649619",
   "ig/tapoch_kaa/17940264051243113",
   "ig/lampkrug/18135339694831661",
-  "ig/lampkrug/18124482058975594"
+  "ig/lampkrug/18124482058975594",
+  "ig/lampkrug/17949496008382107",
+  "ig/wedmydblya/18116884982179978",
+  "ig/wedmydblya/18110295695635553"
  ],
  "posted": [
   {
@@ -1342,9 +1347,15 @@
    "media_id": "17982138030171537",
    "link": "https://www.instagram.com/reel/DhM964XIxSE/",
    "time": "2026-12-21 08:41"
+  },
+  {
+   "post": "ig/wedmydblya/18123108815094130",
+   "media_id": "18120898598035545",
+   "link": "https://www.instagram.com/reel/DhNEt1Gx7V5/",
+   "time": "2026-12-21 09:41"
   }
  ],
- "runs": 146,
+ "runs": 147,
  "token_checked": "2026-12-21",
  "frames": [
   {
@@ -7873,13 +7884,48 @@
     "fef0a00000277ce0"
    ],
    "a": "Q7WVU6pVpasY2tpktVYJqVIRso1ivofNfVNS3jW1nXiq8GJqFVWlbEEzVNA9mZKubGQqW8mVizZ0itFcQemn1xqSbSnF3gocpnHazWuKKlLdJdSpKlerZKtOiqV1S2yWmpvlZbiyVkkqXW3zlLmzpipFN0vXlanKJUNSNBqvaVmSjCfWWmtRYTpLlZRqXBW5Z8bZR6QjWZdGVJZ5q6JJSaKVK9ldXOYzNCZW68szt+5OOrdFuYZR+ephjKs00dlqo4pGhqc9U8qLtXXNpnovvQ=="
+  },
+  {
+   "post": "ig/wedmydblya/18070255889624002",
+   "h": [
+    "5858381a26c08183",
+    "65657999d15ab82c",
+    "65656999d15bb88c",
+    "65657999d15bb82c",
+    "c26764cedc38b0f4",
+    "caccdc38706860e0",
+    "9a9cb86060e8c8e8",
+    "9a9cb87060e8e8e8",
+    "cacc9c306868e060",
+    "c9ccdc307868e0e0",
+    "cbcc9c387868e8e0",
+    "8a9cbc7860e8e8e8",
+    "989cb86060e8c868",
+    "8c9cb86068e8e868",
+    "c89cb8706868e068",
+    "caccbc306868e8e8",
+    "9a9cb87860e8e8e8",
+    "94987860d0d0c0d2",
+    "343870c0c08090d0",
+    "3038f0c0c09090d0",
+    "903870e0d0d0d2f0",
+    "90987060d0d0c2f0",
+    "9a98f860d0d0c0e0",
+    "9298b860f0d0c0c8",
+    "9298b860f0d0c8c2",
+    "9298f860d0c0c0e8",
+    "98b87060d0c0c270",
+    "2f3333723031b070",
+    "cc1c9c793c8decf7"
+   ],
+   "a": "SoWlSrfwWqOXDKbdVm+pstRGVGnzVNKzLTi0pcoWCetZYXYepa45oZfYcuNyd1OKVnutshqNV2BdQ6ncUmezPa3CIj5Uia1eptd2KVsz29BurlqRrUWD6829PNjTclL16VQyrLDNXnPWODzKSUa2LHO4i2p0cYScqSJT4WNcOpSLK2RlXGCrtbIZdMLNrCtd1ga1rKxVWe+mmVNTKd3KuNWHowNk9JmeRNFJs1ZwUtOprKxJVUfSOjvNm6atIZI6zdKtHTxFc7e0Tkm31ss5XETiqem7yLsWROEpvfbssCQ1iWpa"
   }
  ],
  "ready": {
-  "cid": "17958441879085116",
-  "post": "ig/wedmydblya/18123108815094130",
-  "caption": "POV: кот испарился",
-  "at": 1797842542.6179347
+  "cid": "17958452106085116",
+  "post": "ig/wedmydblya/18070255889624002",
+  "caption": "POV: ты встал раньше всех в доме",
+  "at": 1797846181.6521823
  },
  "short": [
   "ig/lampkrug/18179101348457238",
