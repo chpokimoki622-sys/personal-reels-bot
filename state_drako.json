@@ -202,7 +202,8 @@
   "ig/krugo_dino/17892215901687637",
   "ig/reelvaultru/18000638025098227",
   "ig/reel_flux/18132648859851135",
-  "ig/lampkrug/18102285044136550"
+  "ig/lampkrug/18102285044136550",
+  "ig/moatdipamir/18144393748725780"
  ],
  "hashes": [
   "181c181818183c30",
@@ -407,7 +408,8 @@
   "e8e6cc8e9b979ee8",
   "23e1c080048c8d0f",
   "3731686430200107",
-  "eae2981989e7c6c4"
+  "eae2981989e7c6c4",
+  "272f0d2cedf2b070"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -622,7 +624,8 @@
   "ig/menbomz67/17939394168406931",
   "ig/krugo_dino/18494899198104046",
   "ig/menbomz67/18177242341457265",
-  "ig/lampkrug/18115506392349926"
+  "ig/lampkrug/18115506392349926",
+  "ig/wedmydblya/18117471602129372"
  ],
  "posted": [
   {
@@ -1782,15 +1785,21 @@
    "media_id": "18144528031725523",
    "link": "https://www.instagram.com/reel/DhLlW-mu_6S/",
    "time": "2026-12-20 19:41"
+  },
+  {
+   "post": "ig/lampkrug/18102285044136550",
+   "media_id": "18123889291785596",
+   "link": "https://www.instagram.com/reel/DhLsSgNhCDl/",
+   "time": "2026-12-21 05:41"
   }
  ],
- "runs": 225,
- "token_checked": "2026-12-20",
+ "runs": 226,
+ "token_checked": "2026-12-21",
  "ready": {
-  "cid": "18006667250840354",
-  "post": "ig/lampkrug/18102285044136550",
-  "caption": "POV: застрял в тележках",
-  "at": 1797796178.8632293
+  "cid": "18006769490840354",
+  "post": "ig/moatdipamir/18144393748725780",
+  "caption": "Когда Дед Мороз принес не тот подарок",
+  "at": 1797832106.5286193
  },
  "frames": [
   {
@@ -9823,6 +9832,60 @@
     "9caed2989c5e6778"
    ],
    "a": "xVyqMmPtupmHJqjaYd1aJ+UISqq7x2ZLDUWqpNfJLhYYuWW1rBphjpZY2WKsPalMf4xqGJfjZCZLaZXRVVNq3rU5VLu7dG7Z1o69bIe1WspkGzF1KeLWOjXF6mEVnaDVXE5bvaerE5nkVj0STjyZRdZeRrs4qqU11URjSbxWzOMxGodtc8DVtPReb2XXqPoy5CmWxrzVSqtZK2bWjC2VFmvK+lJoicZ/uZFJjrViMjHUiktNMrllQ9WJja1KUecaF9nVJWtGG/OlZFTOqrA53VZKlRAaqVdS1tTqLVFNqUF6rZhEJVvOrOuirVXq2po9dIuRpChT5mlS7i2TRKuaVE1LEKtrNZUky1wk63ZSSq2lPZNsa1bXsc5xta8="
+  },
+  {
+   "post": "ig/moatdipamir/18144393748725780",
+   "h": [
+    "1d8be1d89bbeb6e5",
+    "0f1e0e066e7b58d8",
+    "4e1f2c6e4ec26571",
+    "8f8f06766e61c6c8",
+    "4f4e66664ee3c4cc",
+    "8f0e26666ee3c4cc",
+    "8e0f26666eebc0cc",
+    "6e0f0e2666eac1c0",
+    "7b3f3d39d9b9af83",
+    "dedfbbe7cbd8c953",
+    "b6f7cdfff7c9c8c7",
+    "c5c7c71f737672f2",
+    "4e3ef0d0c5e1a3cb",
+    "5e3c3ce0c9b5a549",
+    "b0c8f1d90d2d0697",
+    "a91e4f99052bbfcc",
+    "fbf7df79f9e5878e",
+    "97b3f6fb6f6fe6c6",
+    "1d3db73637373373",
+    "1d313db73733bb72",
+    "5e3a7b1d1b393179",
+    "c5cd4d4d8d9c986f",
+    "71eaa2529693b762",
+    "69c8911261a9d1dd",
+    "3f3c0f1abc387b4c",
+    "31169e86cf879e99",
+    "6d3d5e8e0d2f2b23",
+    "64261f8d870d3333",
+    "ec661282c17c3c91",
+    "bd77d697e7f373bc",
+    "4f1f1f1610b6b6bc",
+    "240389c08b070f4e",
+    "e43120320d6d6d4e",
+    "0c16223726e496b2",
+    "27cb8f898861699d",
+    "8dd56e3b3a276561",
+    "c9c1682d39a9a515",
+    "8b83d1587b330a69",
+    "1706a3b3e5a68535",
+    "c161206c32624173",
+    "9b1911d34327c7d7",
+    "8594a4c16987c7e7",
+    "8fa971d2d21c3c20",
+    "d4ab6ccc9a1b1871",
+    "8fc7af9919335bc3",
+    "878e0c3e71b91919",
+    "fafc76e2c5c7462e",
+    "f0b033c180f07fff"
+   ],
+   "a": "tMUzFdEpO2Itree6WkmTlrTDy7lpaYhFVba2e+rU1w1EqD2ls0ra01GVqeRKReUSJcWeOlFdlEKY6GqzUF25R4JYSB03QrfyZ53OQpwyKRnntFaXy+KtbKX6WhPMxDnpxzbxSky+s5tWye86vWdE14vJUh11lPHqmlmtZmabi1CRunf5ylWGQzkc7bwbrMSrrlNMI1zoM20vlpyp8VhLp9xqqLdE36QyNslbZtMQ2VBIqrcGoitYnW3RtnEyRlq5wdItNFqVzYtfSiK0tZr3Sc6myjkxwwWVW6oo5e8CZYNaZczak8pmYmkQvaU2xbOsWFlsM7VVWmtuW1HuykUpvZOaTLq2ZN7clUsybMnil5Ghz1wSSyyxUdulRFsumIsttVAyuwmUyGp/yiKZ1aWWkdZUaWfIaheZZa30l4mGs7RMYUbyJp2cZldKnDRDwyO5mCowz8ekllqhWVSXOvmLOZguZ6lKKbkSnPaYzJdJ1cJKuitxzpS4VGmr1jSaZmUZucHOMqTdqbV6SzlZ1yBupso2dcszeVZFzJYpbSlrc9Scu2smDEnj3rUlmNxOqg=="
   }
  ],
  "short": [
