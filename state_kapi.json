@@ -149,7 +149,8 @@
   "ig/tapoch_kaa/18138789784776116",
   "ig/tapoch_kaa/18001775430117008",
   "ig/moatdipamir/18168712726499530",
-  "ig/tapoch_kaa/18103846853106826"
+  "ig/tapoch_kaa/18103846853106826",
+  "ig/lampkrug/18151084546607365"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -301,7 +302,8 @@
   "1f7cc30b0f47b786",
   "2d0657763331318a",
   "1761d67a1ad8c965",
-  "6161616960607971"
+  "6161616960607971",
+  "78ecefe735b7eac8"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -487,7 +489,10 @@
   "ig/playr.ok/18172426225473699",
   "ig/lampkrug/17967166800213393",
   "ig/tapoch_kaa/18111783251214413",
-  "ig/tapoch_kaa/18087635807649619"
+  "ig/tapoch_kaa/18087635807649619",
+  "ig/tapoch_kaa/17940264051243113",
+  "ig/lampkrug/18135339694831661",
+  "ig/lampkrug/18124482058975594"
  ],
  "posted": [
   {
@@ -1323,9 +1328,15 @@
    "media_id": "17969380287254708",
    "link": "https://www.instagram.com/reel/DhMwIbaSMUJ/",
    "time": "2026-12-21 06:40"
+  },
+  {
+   "post": "ig/tapoch_kaa/18103846853106826",
+   "media_id": "18104247071558998",
+   "link": "https://www.instagram.com/reel/DhM3BJKKOVe/",
+   "time": "2026-12-21 07:41"
   }
  ],
- "runs": 144,
+ "runs": 145,
  "token_checked": "2026-12-21",
  "frames": [
   {
@@ -7770,13 +7781,67 @@
     "9090818180800004"
    ],
    "a": "fd6GRXOwplUVrmTPSa2+cZs6iFVdri6XU1HyYK0sKp/J3dZ5nXAWF5sqbc0WY/KwtSspnkmctTl/YrZRnTYjby6j0tZdVCKKY0bdebW1UkarKgvN5JJZfLbLVdVjqs4Qu27BL02XctmYfpt/dpK5aks1yi28mvGQOmoksWoszVRwy2ihrrhTXa2GthJJaVuUtmpSUNHUrrszbtnUbSFNzeyytws6Tl2xkzxMTWays8atcnKdWnHN5jNNseNcuUmOs7rcJGpjsxlM1q2etCS1lVd5SNZS6W1GrlZTpeayt8PTLA0JwyYfrQ=="
+  },
+  {
+   "post": "ig/lampkrug/18151084546607365",
+   "h": [
+    "9b9f4fc9cdc7aba9",
+    "cc4cede56467e98d",
+    "8ce6e5e4f67765e4",
+    "cccd6df4f66761ed",
+    "e372b8fb3b3932f2",
+    "1e97e0cdcfc7d9d9",
+    "0e9ed0edcdcfc3d9",
+    "1e97c1ddcfcfd3db",
+    "1f37a1ddddcf9393",
+    "3b3b1b9bcfc79393",
+    "9cc9f1e5737787d7",
+    "fdb5cdcccfcfef1f",
+    "9f9f66767c78d99d",
+    "daff939b9e9cbc66",
+    "fe6f779b9e9e3c6c",
+    "8ecff7bb9f1e3c26",
+    "ceefbfdbcecc9d96",
+    "6af7ffdbeccccdd4",
+    "78f7e7ebedc5cdf5",
+    "3c7bd7f6e6e7e733",
+    "d4bfb71f1d1d2fc7",
+    "ddefff3f99993c0f",
+    "e9fffe1d9b993a8e",
+    "e9df9eb51d3e5e8f",
+    "e1df9eb69b9a3bdb",
+    "e1ffded69a9a1b4f",
+    "3c3bfbfaf3f3e9d1",
+    "1d3b7bfbf3f3c9d3",
+    "73ffdfe4e6cec2ab",
+    "cfeff3fb7d1d9db5",
+    "cfe7fb999d9dadb3",
+    "f3fddecccdd4f659",
+    "f1fddacdcdc45653",
+    "70fcddedecced65a",
+    "b9d1f272333d5e4e",
+    "e3fd18cccc9cfebf",
+    "74fc9f67e7cecfdb",
+    "f2fe3fedc7c7c793",
+    "5c4f8fa2f3e3e339",
+    "b8193cec8fcff6b3",
+    "f83c26c6c3c773b3",
+    "74dedc8e9b76b3b3",
+    "f474363e3f3b71e9",
+    "9e9e9ecfcf9d9a3a",
+    "66e6f7f7e7c7ddf8",
+    "d8cccccfcd19b9f1",
+    "b69a9e1f33ae5643",
+    "f96d2787cf4e8683"
+   ],
+   "a": "qsqcWhGVyuYxa8SGtb2q3krntTpGNa3K0pbLu5a0JHNTTquNldJJRqLplbRKRpW5qSJLS6a9S8o1hhF1boyTWbRFubJa1SeKXAfTMEqrtlVZVJSuyGvT0LPuNTlsVm+qplRTq5MCkjWmytnZZ1OpompVHKlCqfUmqjru5M6qUx3qUg5ZspZXC0Wl2VSrazySxUZZzbCio2tMjZJIbJSqRiWXepmQSoTz05wcs2ptHFa3aVh5h6saVDWW4SpGVY0iWsslpUgHWk6l2Ki0w1qUIi3tw5ILFtdF3Cijkm2bkq3tUmZ5SjWzypx0YYaEyyk5Xqoi1Ziqs1VTsqla7tMzq8lkWXm2na2qlqpbVaUuWolaV9Koqb6nQBbrqVhTp3Y6JM+k0FokVbmTTmlndKtZVqylU11KmMmepZlSMjVlsbmWSmYd0cTK7CeTqSapnFZTjKR1FSqDUnmdmqxGUzktpIpXwhpUdSvKbheUrlvFyhsdaaRuMp0JNunK0po="
   }
  ],
  "ready": {
-  "cid": "17958420903085116",
-  "post": "ig/tapoch_kaa/18103846853106826",
-  "caption": "POV: проиграл в камень-ножницы-бумагу",
-  "at": 1797835363.0111754
+  "cid": "17958430578085116",
+  "post": "ig/lampkrug/18151084546607365",
+  "caption": "Когда нашел общий язык",
+  "at": 1797838981.2249959
  },
  "short": [
   "ig/lampkrug/18179101348457238",

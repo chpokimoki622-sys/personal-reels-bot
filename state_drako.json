@@ -204,7 +204,8 @@
   "ig/reel_flux/18132648859851135",
   "ig/lampkrug/18102285044136550",
   "ig/moatdipamir/18144393748725780",
-  "ig/reelvaultru/17915729787307815"
+  "ig/reelvaultru/17915729787307815",
+  "ig/wedmydblya/18138204322774428"
  ],
  "hashes": [
   "181c181818183c30",
@@ -411,7 +412,8 @@
   "3731686430200107",
   "eae2981989e7c6c4",
   "272f0d2cedf2b070",
-  "43d1d86919b891c3"
+  "43d1d86919b891c3",
+  "71e979743c18391f"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -627,7 +629,8 @@
   "ig/krugo_dino/18494899198104046",
   "ig/menbomz67/18177242341457265",
   "ig/lampkrug/18115506392349926",
-  "ig/wedmydblya/18117471602129372"
+  "ig/wedmydblya/18117471602129372",
+  "ig/wedmydblya/17976054063193860"
  ],
  "posted": [
   {
@@ -1799,15 +1802,21 @@
    "media_id": "18024784499955408",
    "link": "https://www.instagram.com/reel/DhMwz9_BPLP/",
    "time": "2026-12-21 06:41"
+  },
+  {
+   "post": "ig/reelvaultru/17915729787307815",
+   "media_id": "17918082753581776",
+   "link": "https://www.instagram.com/reel/DhM3n8hKPIL/",
+   "time": "2026-12-21 07:41"
   }
  ],
- "runs": 227,
+ "runs": 228,
  "token_checked": "2026-12-21",
  "ready": {
-  "cid": "18006780161840354",
-  "post": "ig/reelvaultru/17915729787307815",
-  "caption": "POV: ребенок нарисовал родителей",
-  "at": 1797835677.923453
+  "cid": "18006795176840354",
+  "post": "ig/wedmydblya/18138204322774428",
+  "caption": "Когда сдал хату долбоёбам",
+  "at": 1797839647.428141
  },
  "frames": [
   {
@@ -9948,6 +9957,44 @@
     "80c0c07070088022"
    ],
    "a": "a9g0hkxxttjrsOBOHePF9wqtXki1nrJlbbNeLVBfoYATeTldWpykIilGRMubpONZSrM8bOuZVXaqoxXb6kfVKArNKkq0tceysc1bOqVy2uVUD0jxruRFr4oZrH5TA7KxNdrFbR0kVamqWcW2ulEVr56X5TCK3KxOIntUqO01OaIpzkrUlxGlaISRWCXzZUnKzLFbZbfqWA1J+aTGpzKkuz8PtNxTBzPlrzrMthtNo6tFHYa5OeZUWispVmaRQSfrzUlEmLOyrGZxDU6SHslVuqvkphfa8MVhK9iqDFLYJDZJgysXcV7I/LbBMrzNKZJHnVRnrczTNOxbCTqV7aKm3FtbuaayekZlhZtRNKzZrCNbSq/xLapWkaltSE21sBZxZo6J0Egpt1qrh/ZEyLlTiS1iSJ23VqpolM4tNFvbtJOjyJKyTC3ncEh/Ow+3yMSiLEVbtpOSbE1btpmgTE23VFmKFmOqJrMZTjRlj5i6I3WsyneWjnlxVi8p1OSnm1mE2lY0O2HVTWkQ7pKZraRrhavWVDoyG+lSsUVovspIp+Wc0qqRIW0="
+  },
+  {
+   "post": "ig/wedmydblya/18138204322774428",
+   "h": [
+    "4828180ae6e08183",
+    "ececf6f3774c1c1c",
+    "833373b89898b0f0",
+    "64323c3c3613838d",
+    "90c3c9e9f4f8f8ce",
+    "f9bdeca662c78707",
+    "3f3f5febfb6901f0",
+    "938f8f2fdafa3630",
+    "e4e6e6e56347ab61",
+    "1b1999911f1d2ded",
+    "87b7737971412d3d",
+    "f199bd7c7c791526",
+    "5e4acecefdf09dbd",
+    "3c9e97b636e3fbf6",
+    "4f2f79ed8df8fcfa",
+    "0f3871e37e4ef75c",
+    "9083870c1fc5b9bc",
+    "9cf8f834e6e8f3f6",
+    "9898f4f1f1f080c6",
+    "60e0ce4cf26868ec",
+    "e4e999252366e8e0",
+    "84e169619dede5c9",
+    "19193f3f40000000",
+    "c0a12840e0040603",
+    "44a16868c0c00e0c",
+    "4284686408a0400a",
+    "06c8604800c28002",
+    "98ca38200a804002",
+    "8c44751d18452160",
+    "d1498b1af3323032",
+    "b8fcc5e66e70c6f2",
+    "5f337155750cb1fc"
+   ],
+   "a": "zWtivpXTbQnyVVQuq4BJmZZ52kYtvVZu1cFtpKpgKPzUj2YYzWhRd9Txaytp45ZGtkg0ucIeC3Qrja0lVgK03dxS6yiz2l0vqZyWhkoxldHZKCvD1J8qQdWwtTMLZUKOptJNpZQMqVVOJpRKKnlikxsrpdxau6rE3WMxMTiKR+OCarbY5cwqS9mxtJQjScYeKLVPSpgzqm9VlqZO3bFi3k2qhD3bE/paDfW9uktElgtqpZVULgtaJrS2i1krJom4VmWp3im5VaaaZx+B5SSKWHfCyZUkPtJHYky9o0xqli4rYSGcPbZCGZxw1iNS1i2glRPK/+JI"
   }
  ],
  "short": [
@@ -10054,6 +10101,7 @@
   "ig/menbomz67/18064548539584465",
   "ig/menbomz67/18122775053065748",
   "ig/tapoch_kaa/18001775430117008",
-  "ig/reelvaultru/18158556784527996"
+  "ig/reelvaultru/18158556784527996",
+  "ig/wedmydblya/18123108815094130"
  ]
 }
