@@ -212,7 +212,8 @@
   "ig/reel_flux/18120060133816384",
   "ig/krugo_dino/18102586898638716",
   "ig/krugo_dino/18148589878578620",
-  "ig/menbomz67/17957658591339298"
+  "ig/menbomz67/17957658591339298",
+  "ig/menbomz67/17911260258329478"
  ],
  "hashes": [
   "181c181818183c30",
@@ -427,7 +428,8 @@
   "4ccc9c9e9e266539",
   "c2a2b6600f9ed4f4",
   "90f0d854446c7960",
-  "86968cd4d69aba9b"
+  "86968cd4d69aba9b",
+  "9cb91f5253535393"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -656,7 +658,10 @@
   "ig/menbomz67/18098698532667606",
   "ig/menbomz67/18118992608139571",
   "ig/reelvaultru/17910975357600098",
-  "ig/krugo_dino/18100831436690319"
+  "ig/krugo_dino/18100831436690319",
+  "ig/krugo_dino/18360190147172647",
+  "ig/mellv1ew/18065205614635612",
+  "ig/krugo_dino/18109763018459650"
  ],
  "posted": [
   {
@@ -1876,48 +1881,23 @@
    "media_id": "18131573029905954",
    "link": "https://www.instagram.com/reel/DhNn6TMwrE2/",
    "time": "2026-12-21 14:41"
+  },
+  {
+   "post": "ig/menbomz67/17957658591339298",
+   "media_id": "18124915327975478",
+   "link": "https://www.instagram.com/reel/DhNu4H_OAk3/",
+   "time": "2026-12-21 15:41"
   }
  ],
- "runs": 235,
+ "runs": 236,
  "token_checked": "2026-12-21",
  "ready": {
-  "cid": "18006907820840354",
-  "post": "ig/menbomz67/17957658591339298",
-  "caption": "POV: твоя девушка странно описывает прикосновения",
-  "at": 1797864647.792909
+  "cid": "18006926720840354",
+  "post": "ig/menbomz67/17911260258329478",
+  "caption": "Когда уходишь из дома после ссоры",
+  "at": 1797868127.7612581
  },
  "frames": [
-  {
-   "post": "ig/dragonvkruge/17890233936486306",
-   "h": [
-    "71e995a5e9cbe3c7",
-    "8331f195d1e949e3",
-    "8331f991d1e86963",
-    "83b1f898d3f86963",
-    "8391f89cd2f06963",
-    "8391f1dcd2f06c61",
-    "8391f9d8d2f0ec69",
-    "8399f9bcd2f06969",
-    "c389b0f8daf06421",
-    "c389b8f8cae86c31",
-    "c3c9b4f8cae0e43c",
-    "c1c8bcfcc8f8f4b4",
-    "e1c0d8ece9f0b4bc",
-    "e0ecfef4f4badabe",
-    "78e3c1c018ee6578",
-    "78f0e02e35b03674",
-    "bebcfe7e1a072c0c",
-    "bebc7e3e10222a0e",
-    "7c7c7610054c1383",
-    "73f0731a1e53321e",
-    "f437333333f39d8c",
-    "3c2d0c1c9cec3cca",
-    "1e36346c4c8cccec",
-    "e1c581878a3a64c4",
-    "70f1e1e2c0c7cd1a"
-   ],
-   "a": "TGpVs6Rtqki0LlLUWg9SmVa6qEKpzQu0q0KUamldjKZkm1ml4rJqnMvTtrFpbW2lW9u0atq0dW6rmZSktSRjW8qqaUUllWENsHJYNme1VtipTqksROVjcYnLEtLtLXwtMvWVIqmcSkNpKFZUZZpO9bFOsmJaS0m1tLIlLsnVqTAzFs6l0npJqSuL1FRznKWsGVIYX2V1RHH5hsxInrkxg5KiTFSl5kqdLilUVkqptVSNxfSWeQvPGR7GeamGVlKLtrVlTIX0"
-  },
   {
    "post": "ig/dragonvkruge/18107648237369266",
    "h": [
@@ -10173,6 +10153,51 @@
     "30301c38b8f0f0b8"
    ],
    "a": "XqxRUyc9zHKsjlNLlZaM7W+YkmVzG7XySSprVaw9lpuzgFwvy9xVUT6y1abLSSP9dnKsqZnWtSLcQma1PKlrawx/40SWvCy3S6z9JQlal1Ia13RSq6YUqdYyabWzmZKmbcVVV5JK3Km5YGqfRPqkkInkc65LU85iMfPWtCKKzUiobUZNI9f4qVKatbVNRmvUeck3Mq5KpiRRl27LpuBZlqZ4V5aRLauIWGXLWwVK4qSSMi1VUu22BkU7El5uZWmLs0RSsB2vpGyKcrVMQgn48ixWW8GdlpYoWkVtOtKatWVWHWHIVTaqkanqVjcp6I41UxNXZa3eFN/WMVMmkuWrYWVpxdiyNirr3dU6qndliJvjZHNjJ2fcmiNNnCatmrb1amtejZd820NEsTmMigKVfWK6K0GdwkoolEbhHfWiilSrqhZ3V1s8Q5iktTJq1UvttxosjYfxzmYQ297aykpaWzam7KhVVcWUsiQbVfUi2mylhUdrq6Q5XcfKz8pyarQrWk22Mvi0Q03NdHKztK2zsn1ViqQlW9Pa2tJsS5ItWEQkKtKoLDMrFcVia7NVXbezJC2J2sbKcGI9Nc7KaTV0I8a1q0pVtbLyyiwy1f1UB+u13daKWspU7fOS"
+  },
+  {
+   "post": "ig/menbomz67/17911260258329478",
+   "h": [
+    "301f39b1b1b9b0b3",
+    "3c5fb9b9b1b9b1b2",
+    "3c7fb9b1b1b9b1b2",
+    "3c7fbbb1b1b9b1b2",
+    "3c7fbbb1b1b9b1b2",
+    "3c7fb991b1b1b2b2",
+    "3c7fb993b2b696b2",
+    "3c7f9393b5a4a6a7",
+    "3c7f939bb5a481e7",
+    "3c5f9b91959490a7",
+    "3c5f9b939796c8a7",
+    "7c5f1b9b979688a5",
+    "7c779b9b979690a5",
+    "3c7f9b939596c8a5",
+    "7c7f9b99959488a5",
+    "7c7f999995948eaa",
+    "7c779999909696a2",
+    "7c7f9b9999969682",
+    "7c7f9d9d99999692",
+    "7c7f9d9d99999c99",
+    "7c779d9d9999999d",
+    "7c77999d99999999",
+    "7c77999d99999cb9",
+    "7c7fb18d9d989ab3",
+    "7c77b99d9d999998",
+    "7c77bd9dbd9d9c9c",
+    "7c77b99d9d9d9c9c",
+    "b1d9d9dbd8e8e8f0",
+    "11d1f9b8d8fcf0f2",
+    "31d1f1b1daf2f2f2",
+    "3c7fbd9d9d9899b9",
+    "3c77b999999899b9",
+    "3c77199999b9b0b9",
+    "3c7fbb9b99b9b2b2",
+    "745fbb8b9b99b1b8",
+    "744f1dd9ddaf2351",
+    "344b9d174b5959c1",
+    "34c3c70f8d0d0444",
+    "2017879e899b3337"
+   ],
+   "a": "vE1bkuSSEmUPJcTKng3vdRPzYVKsbJ+PVlLtrXOcUGuszFK+mTFhRLCkQ4mScq1ZTpOtDEtpMuHcSt4ukpatNCzPR7tmbAllla6k1hlN4jKIqdaWfCVnXapmgZl8aqMGAcV2qs1OWTvKtFTVnFxLtZYItypIacqWlVVzumYk6dmXWjWnwdKzbqRoaE21slef6m0+EiXV1anSWkqNLZW5ZaP6RKUMV1ktltQro0XLW9YsbaMplJTlkMraRUh0bLOkS1ldW1mjqjI1o6UUKaWmpltTWl+lMpYRU1Gr57fwWs7WnmSlpB1ZmpmwOBdiOtuo1nIZ1AorVE7rrDRVoSxGpV1COKKlSiUlgpKiWFVkCelSks+N9d6WMmvEBDnVUHpK50wxjYe0YegOqmElsmS52k7V"
   }
  ],
  "short": [
@@ -10289,6 +10314,8 @@
   "ig/tapoch_kaa/18105645101548700",
   "ig/menbomz67/17975355207188141",
   "ig/menbomz67/18103047749559748",
-  "ig/menbomz67/18144080053617821"
+  "ig/menbomz67/18144080053617821",
+  "ig/menbomz67/18192637225365009",
+  "ig/menbomz67/17995099689069373"
  ]
 }
