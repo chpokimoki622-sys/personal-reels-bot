@@ -155,7 +155,8 @@
   "ig/wedmydblya/18070255889624002",
   "ig/krugooc/18160294549538218",
   "ig/tapoch_kaa/18102341006116595",
-  "ig/playr.ok/17867537388696437"
+  "ig/playr.ok/17867537388696437",
+  "ig/menbomz67/18100384823435625"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -313,7 +314,8 @@
   "3d26233372d86907",
   "f6a292b2f2dc98b1",
   "035d9c6f6ad9fd3b",
-  "9c0c1d190d2449c3"
+  "9c0c1d190d2449c3",
+  "9d357130307031b1"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -508,7 +510,9 @@
   "ig/wedmydblya/18110295695635553",
   "ig/tapoch_kaa/17928083589222442",
   "ig/tapoch_kaa/18114341936113012",
-  "ig/cool_kryg/18137942740747228"
+  "ig/cool_kryg/18137942740747228",
+  "ig/krugo_dino/18189359167423429",
+  "ig/menbomz67/18122819350958525"
  ],
  "posted": [
   {
@@ -1380,9 +1384,15 @@
    "media_id": "18212357404390088",
    "link": "https://www.instagram.com/reel/DhNZUjYsaBf/",
    "time": "2026-12-21 12:40"
+  },
+  {
+   "post": "ig/playr.ok/17867537388696437",
+   "media_id": "18087125930586697",
+   "link": "https://www.instagram.com/reel/DhNgLUisRgw/",
+   "time": "2026-12-21 13:40"
   }
  ],
- "runs": 150,
+ "runs": 151,
  "token_checked": "2026-12-21",
  "frames": [
   {
@@ -8065,13 +8075,67 @@
     "f0f0567262a37272"
    ],
    "a": "NkybmqUl0us2XK125qhLkZYczHyV1Gt7mQ5ana36tmHtFiadtinJirVz2pnKtsmYMrfsrGVtVp0Oiy0lmtZjarxVY6u6+cWSsq1iR93GpTGrqj1N0paro0vnpRJxyUmUhr2oYtPpNCdF2TsWtGottZjaXrUylinJTWRmrvCwjEPeOqtbyS4i1V4yoW5NtbVKijXrSlYzKabsMBNh0PKt6RbKSq0nXMZambU5a1PWOGnmnpNqlRRra0gFEtlJsy3NknDdSqtlarIUkqk0qkt3nWeRyki1Rsm0YpQzeSpL2bauRFFtg7slpFxXhrmcdnPBak6FupJ3MUlbLqXWSjGSCU3mtJyMaXmbRmaZtNNia12unZFeVms="
+  },
+  {
+   "post": "ig/menbomz67/18100384823435625",
+   "h": [
+    "71159690b9fa7670",
+    "f3f0f86072f0e26a",
+    "e2f1f0e464e4e46c",
+    "d6f1f0e4e4c4cc68",
+    "f1f1f0e4e4e4e468",
+    "f1f8f0f2e0e2e460",
+    "f1f0e4e4ecf4ec68",
+    "c0f0f0e4ece46468",
+    "f0f8f87664747430",
+    "f8b0b4b4b4bc381e",
+    "07231d1d28282cd8",
+    "034e3c3c7ee6de9e",
+    "3db0f0e8fb9bfbfb",
+    "fd61d1d37276f6f6",
+    "8df0e1d1c372f6f2",
+    "bdbde1d1d36272f2",
+    "fdfc61d1d36272f2",
+    "bdfce1d1d36272f2",
+    "9cfc60d1d3a2f2f2",
+    "7cf470e0c1f3b2f2",
+    "7cbc60d1d1e272f2",
+    "7cd4f4e0c1c172f2",
+    "6cd4f4e0c9e133ba",
+    "5cdcf4e0d1c132b2",
+    "1dace0c1d18262b2",
+    "fada824044c9c8c8",
+    "d0f8f8884040c4c9",
+    "70f07000808092b2",
+    "eaeaf686464688c9",
+    "06aef8b874ecb8b8",
+    "809183565eeb6b6f",
+    "c85656d6cc3c3c3e",
+    "c1920a105949391b",
+    "32e6e2c242633538",
+    "0303071e1a198c0c",
+    "f8f8f0f0e5c5e3c1",
+    "fc7878b898984f74",
+    "2f3e9c3c380ca76e",
+    "f8f8f0f07131f5bf",
+    "78f0f0e0a1991b5e",
+    "f8f8f0b0a19d3b5f",
+    "78f0f0606161637e",
+    "0d18f3f1616163e6",
+    "0fe6ee4e66e7c3c3",
+    "383838727a303038",
+    "cde3e1c9c8c8c0e1",
+    "befadee6e3e1c9c8",
+    "f8703228a8b4aac0"
+   ],
+   "a": "9eTMpmrS6aOU05YqCU+mtGpY1SNWpSvaMQyqMlnNvLRqQy7D1ZxU0ZiOayG032vSFSOPomQVpuhbEHD3TmzJOheVNMm7abaaZSXa7ODQqiIWTfH8YbMsZxIZyVRWpqpM3aQyXmyX1aUrWWia1iXWSK2l4pkWsx9m4l1tlboqtAmI+Vtm7RiUliqnNDrbVGm5zEay1T2ztN0qOdTHjZqaM0fF0aq6RUwaSa6VsaYJW6a8Ugoud6HMzYWcS2M6U20j1tgCXZU6atVcqGlTVt2ZGZK8LaXWXD2zoc5WQpKrbdGVGppqPdbVZCviShniKoYpVdU2malGtBbV1cI5VsapYuycu0OUpEcYae0cUuuvlUYq+UdxtU5Kpbm2lGFqjVNZza6kVtSMqZk7I1LRpmKxmah8SwO3NVQ0FHGrplSdwxOk1FCOLUspcdYyqWxNS5KU5J1VtmtiqjBVk6R+qQ5e5VOpSd69UaknnGlPmsqtHFal2RWFdejCkq9ETD5SKeLzrZweTpQ5WY57RiknrCfU05s5V1I246mI4nzDL8K9vUJyIxTCy7GtKsZZi5g4bV3XVgir1jVrxpFKE2Pkllo5rY5DyahO85IeHyss2MalKRmE9nNVhqYxWVuW"
   }
  ],
  "ready": {
-  "cid": "17958489630085116",
-  "post": "ig/playr.ok/17867537388696437",
-  "caption": "POV: испугался рандомного мужика",
-  "at": 1797856940.2534213
+  "cid": "17958507432085116",
+  "post": "ig/menbomz67/18100384823435625",
+  "caption": "POV: решил пообщаться с иностранцем",
+  "at": 1797860618.8457348
  },
  "short": [
   "ig/lampkrug/18179101348457238",
