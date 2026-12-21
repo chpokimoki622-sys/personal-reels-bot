@@ -302,7 +302,8 @@
   "ig/krugooc/18122133695006228",
   "ig/playr.ok/18121713326078112",
   "ig/krugooc/17915199705482312",
-  "ig/tapoch_kaa/18449753725194034"
+  "ig/tapoch_kaa/18449753725194034",
+  "ig/menbomz67/18133431511846972"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -608,7 +609,8 @@
   "be3270795079a8c8",
   "e4ce9bb4b78782d2",
   "ccccccfcfccee8e4",
-  "cd1e33333737ae32"
+  "cd1e33333737ae32",
+  "8bcdd4d4cccf6db8"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -903,7 +905,10 @@
   "ig/playr.ok/18146759365717461",
   "ig/krugooc/18138131569664346",
   "ig/menbomz67/18192637225365009",
-  "ig/spider_mem_fun/17972599031964131"
+  "ig/spider_mem_fun/17972599031964131",
+  "ig/reel_flux/18097014449271916",
+  "ig/playr.ok/18113710454630099",
+  "ig/playr.ok/18222462952351606"
  ],
  "posted": [
   {
@@ -2560,49 +2565,23 @@
    "media_id": "18131164591700050",
    "link": "https://www.instagram.com/reel/DhOCnSaxIjG/",
    "time": "2026-12-21 18:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18449753725194034",
+   "media_id": "18139809967707954",
+   "link": "https://www.instagram.com/reel/DhOJzp-i_4X/",
+   "time": "2026-12-21 19:41"
   }
  ],
  "token_checked": "2026-12-21",
- "runs": 266,
+ "runs": 267,
  "ready": {
-  "cid": "17960301099055818",
-  "post": "ig/tapoch_kaa/18449753725194034",
-  "caption": "Когда телефон упал лицом вниз",
-  "at": 1797878758.975597
+  "cid": "17960314194055818",
+  "post": "ig/menbomz67/18133431511846972",
+  "caption": "Когда пробуешь себя на роль автомеханика",
+  "at": 1797882208.0568151
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18152289325560979",
-   "h": [
-    "5654b5d6473eb61f",
-    "4f4cc5dfcfbe0ebf",
-    "4f4cc5dece3e0eff",
-    "4f4cc7de4e3e0e8f",
-    "4744c7ce4f1e0e8e",
-    "4746c6cf4f1e4eff",
-    "4746c6cf4f0e6e5f",
-    "4746d6cfcf1e6f5f",
-    "4746d6decf3e6fdf",
-    "474696deee3e5f9b",
-    "474c869eee3e6fbb",
-    "4f4e869eef3e6fbb",
-    "4e4e869eae3e4e9f",
-    "0e8ea49eae3e6ebe",
-    "8e8ea49eae3e6ebe",
-    "8e8ea49eae3e6ebe",
-    "8e8ea4beae3e2ebe",
-    "ae8eacbeaefe2ebf",
-    "ae8eaebeaefe3ebb",
-    "ae8caebeae6c3a9e",
-    "aeaeaebeae3c729e",
-    "ae8eaebe8e6ebebb",
-    "ae8eaeaeaeae3eb7",
-    "ae8eaeafaebe3e9f",
-    "ae8eaeaeaf2e2e9f",
-    "646664e4e66aacd6"
-   ],
-   "a": "VZ65dSbZleE60kkNlbGtY0pb0voXdOvMKgW2qknNlCRLF7bM2DlZh2WbpiJZSdmOltlpYlqdxji349NSSg1M6yY2QwjRfCMlq+ZKE7X2TYvUM4ZBa/K1Tea2meXxHUJgnFfGqnMtmRSmVVNDVb6uVtNcqpJSy61tSaqV1Twi4o9IZrbQk8iRtU5Goy5vuJguMkm1selKzuwpFSuSVFGexXVVaqq1Kg2t5rkydk+xkClUtquqVKYsDWlE1XK6pU/CpSnLtkxbM9WqrFxaaa0="
-  },
   {
    "post": "ig/bersokrug/18157775098536923",
    "h": [
@@ -10883,6 +10862,44 @@
     "e3e1e5b797b7b7f3"
    ],
    "a": "k60qb1KdtWS7zCm6ll212khSgxWyTPWqysiBRxa0qokgegNJfCzroYaafWOLjSLfljDFmJq2OVamKTSGeGKrUcacuGBWJOnOFY1qqqN1TctQob5UAxVFCrbqiZVGXZlwpklrJrWZg+oct6davfVurpMx3Vol6Cp63bZWxY06iqljxdYNanbUKiKbnWtrgLQVlsqMdkv5tdVWJaq61VVq6Zy2snJJYDWaox2UwVoKox4ZwVYkKrykW9vOTbenYbZmXxrMxKWxPgfLyDIMRH83zLozWcK8hlFpZjSGh2zwE1uGMqKt1NIp6x8N"
+  },
+  {
+   "post": "ig/menbomz67/18133431511846972",
+   "h": [
+    "151626b0e9fa3ef7",
+    "8c26262496df9f9d",
+    "46c3d3d3cb8f8727",
+    "09cbc7c7c789894e",
+    "37e7c3c5c1c3a030",
+    "37c336349f9e8f13",
+    "37c366b4979e0b65",
+    "37c36694d79e8e9e",
+    "37e366b4979e1c4c",
+    "37c326d4d7de4c2c",
+    "37c3a6d4c7fe2e16",
+    "37c3a6d4c7fe2e16",
+    "37c3a6d4c7bc3e27",
+    "37c3a6d4c7be3e32",
+    "37c3a6d4c79e7f0b",
+    "37c3a6d4c78e2e07",
+    "37c3a6d4c7fc3616",
+    "37c3a6d4c7de3613",
+    "37c3a6d4c79c2e37",
+    "37c3a6d4c79e2e16",
+    "37c3a6d4c79e3e0e",
+    "37c3a6d4cfcc3e27",
+    "37c3a6d4c7de3e36",
+    "37c3a6d4c7fe3e36",
+    "37c3a6d4c77c3e07",
+    "37c3a6d4c7dc3e32",
+    "37c3a6d4cf9c3693",
+    "37c3a6cccf9e8626",
+    "37c3a6d4cf9acc0c",
+    "37c3a6cccf8e2e06",
+    "37c3a6d4c79e0e26",
+    "371fa690cdda3697"
+   ],
+   "a": "daGYTlIdpah5c+ewVEcuw+NwDQdKWJcvimXNjGmWZutavbJq5JWph3VmtgXLcrJ5y51UhnlNJrWaYveJQkGNTtq0pVLfJXIjrbmkTNDGJV62KUvdV3YsNylPQbVnpdx8Y6WQWpfTYqlZUpTK3lWZ0rMcXCubo6JMTHFMk0pvkTKxJG5bsZCxps5MlRlOC2Sl3dSz2FpvybSmUidtZkWXqpiK2PNc2aYmlytpUNbiRQ2nLmyncl6hGmeVbuUajZgilrqSOptydGVKxaUkSj1smajyrIWnPBXRWyIIr4ZOR6Msj1kdSyG1YrOidVxWUqWpq+YsWiGNtFrSnA=="
   }
  ],
  "short": [
