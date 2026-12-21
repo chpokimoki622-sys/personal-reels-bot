@@ -152,7 +152,8 @@
   "ig/tapoch_kaa/18103846853106826",
   "ig/lampkrug/18151084546607365",
   "ig/wedmydblya/18123108815094130",
-  "ig/wedmydblya/18070255889624002"
+  "ig/wedmydblya/18070255889624002",
+  "ig/krugooc/18160294549538218"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -307,7 +308,8 @@
   "6161616960607971",
   "78ecefe735b7eac8",
   "d1f1d191c180590f",
-  "3d26233372d86907"
+  "3d26233372d86907",
+  "f6a292b2f2dc98b1"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -499,7 +501,10 @@
   "ig/lampkrug/18124482058975594",
   "ig/lampkrug/17949496008382107",
   "ig/wedmydblya/18116884982179978",
-  "ig/wedmydblya/18110295695635553"
+  "ig/wedmydblya/18110295695635553",
+  "ig/tapoch_kaa/17928083589222442",
+  "ig/tapoch_kaa/18114341936113012",
+  "ig/cool_kryg/18137942740747228"
  ],
  "posted": [
   {
@@ -1353,9 +1358,15 @@
    "media_id": "18120898598035545",
    "link": "https://www.instagram.com/reel/DhNEt1Gx7V5/",
    "time": "2026-12-21 09:41"
+  },
+  {
+   "post": "ig/wedmydblya/18070255889624002",
+   "media_id": "17888324928529453",
+   "link": "https://www.instagram.com/reel/DhNLqn9seOU/",
+   "time": "2026-12-21 10:41"
   }
  ],
- "runs": 147,
+ "runs": 148,
  "token_checked": "2026-12-21",
  "frames": [
   {
@@ -7919,13 +7930,60 @@
     "cc1c9c793c8decf7"
    ],
    "a": "SoWlSrfwWqOXDKbdVm+pstRGVGnzVNKzLTi0pcoWCetZYXYepa45oZfYcuNyd1OKVnutshqNV2BdQ6ncUmezPa3CIj5Uia1eptd2KVsz29BurlqRrUWD6829PNjTclL16VQyrLDNXnPWODzKSUa2LHO4i2p0cYScqSJT4WNcOpSLK2RlXGCrtbIZdMLNrCtd1ga1rKxVWe+mmVNTKd3KuNWHowNk9JmeRNFJs1ZwUtOprKxJVUfSOjvNm6atIZI6zdKtHTxFc7e0Tkm31ss5XETiqem7yLsWROEpvfbssCQ1iWpa"
+  },
+  {
+   "post": "ig/krugooc/18160294549538218",
+   "h": [
+    "329cf17138b5354c",
+    "213373e1d1dc321e",
+    "11333373d3dc303e",
+    "676530c8cacb2732",
+    "676373d9cbcbb139",
+    "67653183c3c3d339",
+    "e3531419c7c7c6f1",
+    "e173733326ae3832",
+    "e173733127af3838",
+    "8fdfcf8bc3e42464",
+    "8fdfcf8bc3e42464",
+    "6363735399da06c2",
+    "e3672609834606ba",
+    "e367672707f6723c",
+    "e666664686d65678",
+    "ce4c648c0cb4d07c",
+    "c6ce668c0caca471",
+    "c6c62666a6a66670",
+    "76b6363666d2c214",
+    "72e63636363cec74",
+    "f6e6b6362626f4fc",
+    "f6f6b6b69694be7c",
+    "febef698948484f4",
+    "e4e4ec24240c0ca0",
+    "333333b2a5113233",
+    "2727252537b63c36",
+    "6464646c68397b66",
+    "6266666665256565",
+    "3333333337313131",
+    "3333313031313131",
+    "b23232b634323232",
+    "3236343636363636",
+    "7674346464242666",
+    "6161616167272666",
+    "7171313575353561",
+    "3131313433b6b6b6",
+    "3230d0b0b7d6e434",
+    "32323232b3b23272",
+    "32323232333232b2",
+    "3a3a3a3b3b1b32b2",
+    "1898383b9b9b1a12"
+   ],
+   "a": "HLyT005qOS/k1Ipqzapxc7FVWK1sZpPVaiGZooprZVUyiqS02sljEpzZLYVqKsbWKf2tLdPWTkMxq8b04oo9VbJ0UyKZlaYNrelUMuYyd+kJV+68lm5JsfOOWWul1sYkGSsKW0ultUamliZyzyRZ26Z5TnKcUzPNx8gpqTg1Y1LZ0gy+4SRvrSCxklKa0CUntBdZ0tmqJCWj5KR0TokqyJSGmWN0E66lFVIKLXIahe0W1pjJ6RZiqZ1bOOlrfERqqZ2mpVlqUhdVlqt6lZQihTSmTa2K+ptSNq/b1VvaZUZapDY9grqb0mUqYmZkjRpTykg3pNKXzQ0X5nyLx3kx9motRkm5tszbR1ZchaG13nsZHWfmlBNS6rwkY9ueNBnbtoJS+eUUSEM6hZK3EVKjrE3LdFalLBmrGtXKRinZodUcPw=="
   }
  ],
  "ready": {
-  "cid": "17958452106085116",
-  "post": "ig/wedmydblya/18070255889624002",
-  "caption": "POV: ты встал раньше всех в доме",
-  "at": 1797846181.6521823
+  "cid": "17958463479085116",
+  "post": "ig/krugooc/18160294549538218",
+  "caption": "POV: получила двойку по ИЗО",
+  "at": 1797849775.7588995
  },
  "short": [
   "ig/lampkrug/18179101348457238",
