@@ -154,7 +154,8 @@
   "ig/wedmydblya/18123108815094130",
   "ig/wedmydblya/18070255889624002",
   "ig/krugooc/18160294549538218",
-  "ig/tapoch_kaa/18102341006116595"
+  "ig/tapoch_kaa/18102341006116595",
+  "ig/playr.ok/17867537388696437"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -311,7 +312,8 @@
   "d1f1d191c180590f",
   "3d26233372d86907",
   "f6a292b2f2dc98b1",
-  "035d9c6f6ad9fd3b"
+  "035d9c6f6ad9fd3b",
+  "9c0c1d190d2449c3"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1372,9 +1374,15 @@
    "media_id": "17996297009902270",
    "link": "https://www.instagram.com/reel/DhNSgvcRqID/",
    "time": "2026-12-21 11:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18102341006116595",
+   "media_id": "18212357404390088",
+   "link": "https://www.instagram.com/reel/DhNZUjYsaBf/",
+   "time": "2026-12-21 12:40"
   }
  ],
- "runs": 149,
+ "runs": 150,
  "token_checked": "2026-12-21",
  "frames": [
   {
@@ -8016,13 +8024,54 @@
     "34bcd8603381cb1b"
    ],
    "a": "uvJJFyRqp2p0BUnS12gZjaZWrKpcZdHaSWWmFlFbKdXrZKaqHXOTVUyokmVlyiyl0ko61fWyXW2uKtlUVrpprRZlaFaksomJaEbLNJJrU5bsLTuViW7mVE7IGze2LJ1RKMtcXrKk7bxpdsTlnK1V26oS9WnWsiNViex0cJsULut1ZNqNqlpFbd0mRum6M9WYEjUtWEqqtQtzlW1Ktqa0VpOWSmmtp1O5sgLBaV5WOafkGh/lmZ5ValqVo7MubdIQ"
+  },
+  {
+   "post": "ig/playr.ok/17867537388696437",
+   "h": [
+    "5192520682a07072",
+    "06a70c4c0f3364ca",
+    "ac1c1d1d0e2648c8",
+    "5a19323c0ddca426",
+    "d843e32c9e9b93c3",
+    "b0f3717b7673606c",
+    "b391b1f1f2606064",
+    "b391b1a164a080c8",
+    "b391a1a5e4e06068",
+    "b39199c4c4c04169",
+    "b393b1a86c345999",
+    "32907072f2e34048",
+    "b090b0a4e4c68180",
+    "8786862525b18387",
+    "a78786a131318b87",
+    "8787862531310b07",
+    "a787862131310303",
+    "a7c7c62135310b03",
+    "e767e3b331190b83",
+    "a723333031990383",
+    "a7a3b33331190383",
+    "a7a7a23131110307",
+    "a766223131110307",
+    "23b2b235310b0783",
+    "a3f3d2b331110307",
+    "a333139110190303",
+    "a3d3939018090343",
+    "a3a3521410190303",
+    "b179a8a98c060121",
+    "b230bca424303028",
+    "b2160d89f8b870c0",
+    "a1911887c6468acc",
+    "a3830d8386dcdcca",
+    "b0c0c8c2e2e36167",
+    "f0f0567262a37272"
+   ],
+   "a": "NkybmqUl0us2XK125qhLkZYczHyV1Gt7mQ5ana36tmHtFiadtinJirVz2pnKtsmYMrfsrGVtVp0Oiy0lmtZjarxVY6u6+cWSsq1iR93GpTGrqj1N0paro0vnpRJxyUmUhr2oYtPpNCdF2TsWtGottZjaXrUylinJTWRmrvCwjEPeOqtbyS4i1V4yoW5NtbVKijXrSlYzKabsMBNh0PKt6RbKSq0nXMZambU5a1PWOGnmnpNqlRRra0gFEtlJsy3NknDdSqtlarIUkqk0qkt3nWeRyki1Rsm0YpQzeSpL2bauRFFtg7slpFxXhrmcdnPBak6FupJ3MUlbLqXWSjGSCU3mtJyMaXmbRmaZtNNia12unZFeVms="
   }
  ],
  "ready": {
-  "cid": "17958476400085116",
-  "post": "ig/tapoch_kaa/18102341006116595",
-  "caption": "Когда думал что это настоящая свечка",
-  "at": 1797853345.5359201
+  "cid": "17958489630085116",
+  "post": "ig/playr.ok/17867537388696437",
+  "caption": "POV: испугался рандомного мужика",
+  "at": 1797856940.2534213
  },
  "short": [
   "ig/lampkrug/18179101348457238",
