@@ -158,7 +158,8 @@
   "ig/playr.ok/17867537388696437",
   "ig/menbomz67/18100384823435625",
   "ig/menbomz67/18141837598649736",
-  "ig/reel_flux/18113006836930592"
+  "ig/reel_flux/18113006836930592",
+  "ig/menbomz67/18102329057543627"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -319,7 +320,8 @@
   "9c0c1d190d2449c3",
   "9d357130307031b1",
   "a6a2ba8989d4f2b8",
-  "038943131370690f"
+  "038943131370690f",
+  "610b075f6e0fce8e"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -518,7 +520,9 @@
   "ig/krugo_dino/18189359167423429",
   "ig/menbomz67/18122819350958525",
   "ig/reelvaultru/18117409739605765",
-  "ig/menbomz67/18197840944396465"
+  "ig/menbomz67/18197840944396465",
+  "ig/krugo_dino/17900490333410866",
+  "ig/reel_flux/17921519439466526"
  ],
  "posted": [
   {
@@ -1408,9 +1412,15 @@
    "media_id": "18158593468533634",
    "link": "https://www.instagram.com/reel/DhNt-LSOVSF/",
    "time": "2026-12-21 15:41"
+  },
+  {
+   "post": "ig/reel_flux/18113006836930592",
+   "media_id": "18145329010748977",
+   "link": "https://www.instagram.com/reel/DhN02AbRQl2/",
+   "time": "2026-12-21 16:41"
   }
  ],
- "runs": 153,
+ "runs": 154,
  "token_checked": "2026-12-21",
  "frames": [
   {
@@ -8233,13 +8243,61 @@
     "1607032928687060"
    ],
    "a": "IjOYKmfFuaX5mib8jGKTpllOJ9lqP2ZxlqMUCGmzCOa2n1LwzUAqq6um1FirJVTP65AKZk0bEo150q0m6iFbkK1nXByUV+u8buPKRlFeI1m1mNqcKbutrFZXdUrUNVpVS2MSsaVW7aiWxq0uU+fCuclmtsKynGu6Sn21cpfhlINz7rqihTU53LOKThepLE3h8kO0qra5UGPK1CvMai+D0+ujlEyxkpGwTi3LjqRxpjtZRoLX2k1nSlp2jJ0anSNm3brNYlRVo9uejG1wm81IWm02WmwToVYdo3jnqrd2TC89zcIWkqKf8FvEVR2lUtKqTq4tn9tklbhUwWvOsyl60MSPaSfWoRJ5Wsu7VLUqSV2e1owkiZmzkrNiSVFvjVzssPZG0UvJFG4Vg+o5pMuVx03SLKe1jVN4msJCOaN0Z0vFsg=="
+  },
+  {
+   "post": "ig/menbomz67/18102329057543627",
+   "h": [
+    "15071fa396ada7b6",
+    "0d070bcbe74f0f07",
+    "0d070bcbe74f0f07",
+    "0d27bbeb670f0f07",
+    "0d079b9b674f8f87",
+    "191b4743c50d4d27",
+    "111326a787270303",
+    "1907165b67ee6efa",
+    "0b0716dbcfce8e8e",
+    "0b0716dbcfcece8e",
+    "0b07d63b277e4e6e",
+    "0b0716939f7eaeae",
+    "0b071637464f8e8e",
+    "0b061677464f0f0e",
+    "0b069637460e8e8e",
+    "0b069657460f8e8e",
+    "0f069347460f8e8e",
+    "0f069347460f8e8e",
+    "0f069347460f8e8e",
+    "0f061347460e8e8e",
+    "0f061347460f8e8e",
+    "0f061347460e8ece",
+    "0f0613c7c60e8e8e",
+    "0f0613c7c60e0e0e",
+    "0f0617c7c60e0e2e",
+    "0f0612c6c60e8e8e",
+    "0f161bc7c78e8e8e",
+    "07161be7c70e0e0e",
+    "07171bc7470e0f07",
+    "071b9b67478f0f07",
+    "3327230b1b6f67e7",
+    "818585b1636b1b1b",
+    "f8f8f8f0f8f0f0f0",
+    "387c7270c04c7336",
+    "f8e6fd9ed8f19cc0",
+    "de78b0c24c3893e7",
+    "3612131c0cbc36b6",
+    "5d5d68c80c092d2d",
+    "da7050991a125a4b",
+    "5c4ccc9952ae2c0c",
+    "5c6cccdc18287949",
+    "34671ea390a9f0b6"
+   ],
+   "a": "3p0rqTfjRlO4OSU50bae0iSVk6heQ0ZqubVIs6IdTI25UGatuWCX0mklmHCl7CorVlz/o7hKazGk2naVydg0TZ3rdGuuWkaN6UyxNHIrjss3rEzp0pK2Vi2tU2pYFY8883E0pa3FW6pqVbU0nFO1ypqZshpNtclOOpGVZEgrpUpRSXIqsVVomdbUtJRd7kpJycq0N6OtVSqr3Wpm1VIOSlPJ+LWszjMxS5ecxN66LEm1xdI0QmqxtQxdKGrV2FslstpVq60UlrEoadlKbzW8KRAOodZaVV5KSyql0c5KbKVnI9wQY6cbK1VVpN5eq1PyuSvdlMoSpFRLqjBpbaJKyrXVMj9lpWqdxmqpnWxVs6LUGy1rmTWbTnRelrZHKizZayWlNpKTtxpTSPjDKTrTzbIPLTiSpmZVzAilYmqZ0JBVd5GaSGFljw=="
   }
  ],
  "ready": {
-  "cid": "17958547908085116",
-  "post": "ig/reel_flux/18113006836930592",
-  "caption": "Когда похитили коньяк за 300 рублей",
-  "at": 1797867774.1071265
+  "cid": "17958565200085116",
+  "post": "ig/menbomz67/18102329057543627",
+  "caption": "POV: ты лудоман с детской площадки",
+  "at": 1797871384.5851367
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -8391,6 +8449,8 @@
   "ig/tein.444k/18119445395135584",
   "ig/tapoch_kaa/18293902969289987",
   "ig/tapoch_kaa/18080921513743191",
-  "ig/reel_flux/18196919752397977"
+  "ig/reel_flux/18196919752397977",
+  "ig/mellv1ew/17997452109111127",
+  "ig/reelvaultru/18036862169895807"
  ]
 }
