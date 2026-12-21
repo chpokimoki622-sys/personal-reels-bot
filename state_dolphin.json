@@ -267,7 +267,8 @@
   "ig/menbomz67/18222370825343907",
   "ig/wedmydblya/18086082101365252",
   "ig/tapoch_kaa/18175046449470416",
-  "ig/moatdipamir/18093143297290165"
+  "ig/moatdipamir/18093143297290165",
+  "ig/krugooc/18087338990718720"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -537,7 +538,8 @@
   "c294393cacec6eac",
   "91834b1a4ee66f2f",
   "839b98aeaec2636a",
-  "197a7b6eccdac64c"
+  "197a7b6eccdac64c",
+  "e0cca6160fa6a6e8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2271,67 +2273,27 @@
    "media_id": "18105853055653850",
    "link": "https://www.instagram.com/reel/DhM3gu0qqZx/",
    "time": "2026-12-21 07:41"
+  },
+  {
+   "post": "ig/moatdipamir/18093143297290165",
+   "media_id": "18109243190361151",
+   "link": "https://www.instagram.com/reel/DhM_FkoINlk/",
+   "time": "2026-12-21 08:41"
   }
  ],
- "runs": 254,
+ "runs": 255,
  "token_checked": "2026-12-21",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18119385442946617",
-  "post": "ig/moatdipamir/18093143297290165",
-  "caption": "Когда думал что один дома",
-  "at": 1797839588.6554098
+  "cid": "18119393827946617",
+  "post": "ig/krugooc/18087338990718720",
+  "caption": "POV: та самая песня",
+  "at": 1797842610.2959003
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18112404710224673",
-   "h": [
-    "cefc8d8c0c1d1714",
-    "55e0d8d9c2c0c061",
-    "636d5c1d3318199b",
-    "23adec5d19181a9b",
-    "b393462d191c1e89",
-    "9bd35a272d1e9f8d",
-    "9bd35a672d1e9f8d",
-    "bafb733b3337acac",
-    "2afb732a3737ac8c",
-    "2a5bf36a2727ac8c",
-    "3060f636d69e9ccc",
-    "d8dcd899190d0381",
-    "b0bcfc9858a9e9a9",
-    "51465c5858d910be",
-    "303060c0c0f0c0c9",
-    "785878f4f0f03131",
-    "78787874f0e03131",
-    "6360b39be9cccc76",
-    "636263bbe9cc5c76",
-    "616dbbb9ed5c7c36",
-    "2935bb89ed5c6c36",
-    "6169b3bbe94c6c36",
-    "160e0c0c0c066a67",
-    "319387a3a3654858",
-    "29193b3070785848",
-    "4c0d11cb47cb0a0c",
-    "09158d6b938c8cac",
-    "49294dcf0bac94ac",
-    "09cb4daf979496ac",
-    "4c1509af660ebc0c",
-    "480d098f939a8c1c",
-    "29252dc79fdbc484",
-    "25250f4741462656",
-    "253507c783434346",
-    "052523e7e5b13231",
-    "252523e7a1b122b0",
-    "707070b038b0f0f0",
-    "707070f078b0f0f0",
-    "70f0b07830b0b0e1",
-    "f0f8987824b0b1e1"
-   ],
-   "a": "bPGbZZHqJp+VTkilJkyVI8q0VqpyWmvJLXS1TeJUe2JJsVeial2iuEVnHi2rWFSnWoes5ZFSFaiuRUhZkiPmqnEcyXGOxo09VCdWiqlZrWVRuMK6hLQxK1xq6QmatR1ES9u3o91ecatMs/JO2U0xtkwRoYk6QZ66R1rmrrHjsRRarSlBWFeOK6VAMSJOpaWcMH3egqllGWum2bIoRVNOh1JhuV62Om/FZK1Gld5qmNFOQkSeuXSZIW7S16UuTdnKKxc09cK8NQMtaTopW5LL6s6ltArVVrNWjDX0xU+rjFNLqnOLlXRKu4y0UsMsH9dgvUln01I6Y+ohVRwbp9TGSki6M1UxttwqIzWZwg2HRizO0rFlnk1juLm9lWZiNc5KsbkxveTOTkMgvbE6mIZvMZ1iTlXjZqWNmuHJLlI3CdP3aLasGdcqu1Z1optd1Q=="
-  },
   {
    "post": "ig/kloperisos/17923737744457100",
    "h": [
@@ -10519,6 +10481,39 @@
     "babdfefe7f3c1955"
    ],
    "a": "x6yI2TrnXl831sEomlPa2vXSZGxaSVNSO7OkNOWsjMka0xlLylulZJ8XjtIJoR3JG6pTSvNWrNTOvedqMUMxpKYlZlhPK61VN1lSopFWFFKzSi6dxqQpIrN6HJOIrWetTlrh7LS2cpatLbYtT6QMX9Ray7A41xhbDUmyqnAmYzSHpI7Jz6UwNppSWFfNaa3JM1JZu5bWp6TkJOqtrK2c1dhWDdtGOw25OWsIu9dU7oYWxbZ2S4o5qQyrwlTnRJlWRqqTdWu0UFDmaKBWzdlKWb6jO6Y4rd6Xx0jA2D+ngVJ+Ljdn"
+  },
+  {
+   "post": "ig/krugooc/18087338990718720",
+   "h": [
+    "36dcf1703cb5654c",
+    "04229b994f4d6765",
+    "581457b39b4b6361",
+    "0a0413b38b4b6321",
+    "3932c88e2c8ccc0e",
+    "30451c188e8ccc9c",
+    "6293181c8c8c4ccc",
+    "3064881ceccc4c6c",
+    "8686c6f286123b02",
+    "0686e2e212029b02",
+    "06c4f2e60652d302",
+    "520ce1e24202cb63",
+    "ca12305c9c9adc9c",
+    "ca18313c1c1a5c5c",
+    "ca18313c1c5aec5c",
+    "e3d3d0c6c69080b0",
+    "e3d3d0c6c6908070",
+    "e3d3d0c2c6948460",
+    "e3d3d0c6ce8484a0",
+    "258498a3c8cad55c",
+    "0c359183c8cad5dc",
+    "040c1523c8ca555c",
+    "a405012348cad55c",
+    "58c8cc98b078731e",
+    "b6bc8d07078fcc8e",
+    "84f333973ebc3f30",
+    "1f9d7d78f9f37bff"
+   ],
+   "a": "2holpZNfuepPZjeVkFprD05tT/W1uiplk5hsCxim4ci8V07rcZLDPYkpb6yUVmd5OS7OE1PsRpOcahmVc4olqc5VjlZxqghthdZjakKpsRpMbaOiXGlVTXizrs5/FVBybNimJUtLIZreZOe9YxqddBbNw4JQMa8udcWAO1zapmVTGkGWX6iW3WAqXaauTcFaUbhqpyflFFLIlK7NWjpgsp2mts1CMj10jqXnU1FKKlfVLSqsynIeB+lsZuo5kbDMDStrctWsplVRkSlnV0mqmlW6qqU="
   }
  ],
  "short": [

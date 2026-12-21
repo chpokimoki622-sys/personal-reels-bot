@@ -289,7 +289,8 @@
   "ig/wedmydblya/18120766457031429",
   "ig/reelvaultru/18421412419092611",
   "ig/lampkrug/18125667790944700",
-  "ig/tapoch_kaa/18144588103715731"
+  "ig/tapoch_kaa/18144588103715731",
+  "ig/krugooc/18113787334954348"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -582,7 +583,8 @@
   "3f5b3d270603070f",
   "3319ccd0e0e0e863",
   "4f6ead939794acec",
-  "175b9a9919c8e132"
+  "175b9a9919c8e132",
+  "98373f37303078f8"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2435,56 +2437,23 @@
    "media_id": "18121924244095977",
    "link": "https://www.instagram.com/reel/DhM3ICvKl8Z/",
    "time": "2026-12-21 07:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18144588103715731",
+   "media_id": "18102644393394155",
+   "link": "https://www.instagram.com/reel/DhM-uMSIumA/",
+   "time": "2026-12-21 08:41"
   }
  ],
  "token_checked": "2026-12-21",
- "runs": 255,
+ "runs": 256,
  "ready": {
-  "cid": "17960158014055818",
-  "post": "ig/tapoch_kaa/18144588103715731",
-  "caption": "POV: Джон Уик в России",
-  "at": 1797839397.3024175
+  "cid": "17960167146055818",
+  "post": "ig/krugooc/18113787334954348",
+  "caption": "POV: когда зашел не в тот биом",
+  "at": 1797842574.7782094
  },
  "frames": [
-  {
-   "post": "ig/krasnaya.panda77/17919964677264504",
-   "h": [
-    "f173737373731ab8",
-    "383838283939dece",
-    "840404002c2d919b",
-    "2114300980b41110",
-    "8641696969595266",
-    "c88696060687c486",
-    "e09098989c965e58",
-    "e0c04c4c4ccaca68",
-    "d0e8e6c6c6e5cdcd",
-    "e8e8f2e2e6f5e547",
-    "e8ecf2e3e6f6e5e7",
-    "e8f0f2e2e6f5e743",
-    "f0f6f6e6e7e5c6ce",
-    "f8f6e6c6e5e5c687",
-    "f8e4e6c6e5e5c68f",
-    "f8e4c6c6e5e5c6df",
-    "d8e4c6c6e5e5c69f",
-    "d8e4c6c6e5e5ce8f",
-    "f8e6c6c6e5e5c6cf",
-    "e4f6c6e6e5e7c69b",
-    "f6f6e6e5e5c68f93",
-    "f6f6e6e5e5c69bc1",
-    "f6e6e6f5e5c697c3",
-    "f6e6e7f5e5c69b83",
-    "f6e6e7f5e7cf93c1",
-    "f2e2e7f0e3c7cb91",
-    "f2e3e3f2e3c7c9d0",
-    "f2e3f3f2e3cb81d2",
-    "f3e3f2f2e7cb81d0",
-    "fbe3f2f2e38b9180",
-    "fb63f2f2c7cbd111",
-    "fbe3f2e2cf93d191",
-    "f363f2e28f938113"
-   ],
-   "a": "zvZrxrWYdXXGCk6NWmor1bNw3g7apSWpqlJpDWX1lKqYytg9uFqXYm+NXAvTpCwzawVU7Zg6asaJg7U5aoVIcbJGmYwWerW8SJtOa2/mwSQZq6yRUwe3xdpC2DhObpN+aoG3ctQuac1NcazKU72tbpNS0uNNBWwuUvmfJVkZQ+7TdayirAoS8rPcTLVhASbV2KoltZbOsSpc3pOMnLrYymJVbHGtxiKj0jq1lSsLWPK0lrFMWH/DrWh1pmKbDS9VlrWt2FpqZOV1LZpSzJKVLGrR6YpaRY46VXVJoaSal26S1s2tkUMnMnYtb42dU3Ky1d6aR5FasYBuLSUt2pI="
-  },
   {
    "post": "ig/kloperisos/18139593682732724",
    "h": [
@@ -10761,6 +10730,40 @@
     "f0e0e8e8b0326c6c"
    ],
    "a": "c4etewZ9WTBzC62QLrvVrlKWrVlm3VOnrhot09rsxBJWtblb6rRG6pwltzxrG1GUZzGMuJxENqZTs2tLqVvnplRrLVdWqLs10o4Z7Kxx5+B2GaGnTFlb5ZWcLRmynJlqTmUPk2qDlXpO5aS1WXZq/BX7KIfm2NlsNpeLs0mV1aR2pq1aRz3SUVYPLbisk1Wu2niNTTm8WodxNqV4lsTMKFanO3gqntVhrhm6uIsyZV2PsyynvtZjitVrlFTbapRUc6usmOJqWnWeNGPKMEs3s2ISXGm3LtvRbRI3btqqbTHWlJOIbFG3DmwyqmxVllJva6CtFXXuytaYUmktatpWxrIlrFtEedKR5IqSGjFtjDQp29NcrfG6ki1nqmKFmZbkaeqUnktzVhoh8c/gmx7h05QZaxi4bo7TNaVOWxmnxqK1NK1aBGk6cTWPy+YoUXW2kqRMaqaVU2otCca22mQky5eVi6QoW1dNKEua9CmKR4c="
+  },
+  {
+   "post": "ig/krugooc/18113787334954348",
+   "h": [
+    "36dcf1723cb57c4c",
+    "b5ff7770f0f0f0f0",
+    "b5be33727070f0f0",
+    "b9f37bbff8587070",
+    "b4b3b3b35c989838",
+    "3a333373cc8c1818",
+    "7b73b0999c8c8c38",
+    "d364676a6c7c1898",
+    "7eefcfffffb33070",
+    "61fcccf8f1707060",
+    "d7e5ecf8b830b0a0",
+    "ebf3f4b89898b0b0",
+    "ebb3b73818383060",
+    "f82d3d3c3c181830",
+    "7a6f4f8e87869636",
+    "ba6c69cf4746468c",
+    "f1d9db1a86868c9c",
+    "a333273c1c1c1838",
+    "e31b8fcc787898b0",
+    "f5cd6f7c5858b0b0",
+    "61772f2c185830f0",
+    "a3766f2c18303060",
+    "db677ecd58783070",
+    "c2633d2e6f6c18d8",
+    "c8cf6e66276c1858",
+    "c82776666c583830",
+    "5ee7cc9cf03060c0",
+    "e3e0f0b018000000"
+   ],
+   "a": "kWqmk9CsHlHprq3Uh1JYqzqV3CuzWC4p3MYjqXJWk10to3bWVqZpDrarR7VpyYR128hVU6W8VpcqCqmN03qzYG2bi4pWZHWWSuuVXJ40V6ngYljeMDVtr92t41Cka9ocVnZJw7C0VUmjQRqkympdF2ot1OrnrElrYlYl8doWFYopadRUTIXTrOFYWBozdQ/ZmZRSSavSRO3iNF0YlFM7UujtCpkVmudmD83KeOekNVZbVbaRDF6qMlVmC43+TUnd4hOY/Hcnm+vqLi2w2A1j1MML3TVWtIpL"
   }
  ],
  "short": [

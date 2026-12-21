@@ -150,7 +150,8 @@
   "ig/tapoch_kaa/18001775430117008",
   "ig/moatdipamir/18168712726499530",
   "ig/tapoch_kaa/18103846853106826",
-  "ig/lampkrug/18151084546607365"
+  "ig/lampkrug/18151084546607365",
+  "ig/wedmydblya/18123108815094130"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -303,7 +304,8 @@
   "2d0657763331318a",
   "1761d67a1ad8c965",
   "6161616960607971",
-  "78ecefe735b7eac8"
+  "78ecefe735b7eac8",
+  "d1f1d191c180590f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1334,9 +1336,15 @@
    "media_id": "18104247071558998",
    "link": "https://www.instagram.com/reel/DhM3BJKKOVe/",
    "time": "2026-12-21 07:41"
+  },
+  {
+   "post": "ig/lampkrug/18151084546607365",
+   "media_id": "17982138030171537",
+   "link": "https://www.instagram.com/reel/DhM964XIxSE/",
+   "time": "2026-12-21 08:41"
   }
  ],
- "runs": 145,
+ "runs": 146,
  "token_checked": "2026-12-21",
  "frames": [
   {
@@ -7835,13 +7843,43 @@
     "f96d2787cf4e8683"
    ],
    "a": "qsqcWhGVyuYxa8SGtb2q3krntTpGNa3K0pbLu5a0JHNTTquNldJJRqLplbRKRpW5qSJLS6a9S8o1hhF1boyTWbRFubJa1SeKXAfTMEqrtlVZVJSuyGvT0LPuNTlsVm+qplRTq5MCkjWmytnZZ1OpompVHKlCqfUmqjru5M6qUx3qUg5ZspZXC0Wl2VSrazySxUZZzbCio2tMjZJIbJSqRiWXepmQSoTz05wcs2ptHFa3aVh5h6saVDWW4SpGVY0iWsslpUgHWk6l2Ki0w1qUIi3tw5ILFtdF3Cijkm2bkq3tUmZ5SjWzypx0YYaEyyk5Xqoi1Ziqs1VTsqla7tMzq8lkWXm2na2qlqpbVaUuWolaV9Koqb6nQBbrqVhTp3Y6JM+k0FokVbmTTmlndKtZVqylU11KmMmepZlSMjVlsbmWSmYd0cTK7CeTqSapnFZTjKR1FSqDUnmdmqxGUzktpIpXwhpUdSvKbheUrlvFyhsdaaRuMp0JNunK0po="
+  },
+  {
+   "post": "ig/wedmydblya/18123108815094130",
+   "h": [
+    "8808200aa6c08183",
+    "90b081810078c0c0",
+    "80a84008f8983000",
+    "31919181034dc0c0",
+    "0707030700e4e464",
+    "261b091119414149",
+    "4e531b53331383cb",
+    "0d050fc303030707",
+    "07050f438303070f",
+    "0f0f0f030307072f",
+    "0f1d0b0b03030307",
+    "170f0f0303030307",
+    "0f07070313130307",
+    "0f06070111313101",
+    "1527071129313121",
+    "1b25070711292121",
+    "7118137ef0001f0e",
+    "19181c9daeb99ad8",
+    "094100840f1f9e1c",
+    "0000309080c0c060",
+    "4c0c0e0d1d0c141c",
+    "010cecc000404ff0",
+    "dcc6338800009830",
+    "fef0a00000277ce0"
+   ],
+   "a": "Q7WVU6pVpasY2tpktVYJqVIRso1ivofNfVNS3jW1nXiq8GJqFVWlbEEzVNA9mZKubGQqW8mVizZ0itFcQemn1xqSbSnF3gocpnHazWuKKlLdJdSpKlerZKtOiqV1S2yWmpvlZbiyVkkqXW3zlLmzpipFN0vXlanKJUNSNBqvaVmSjCfWWmtRYTpLlZRqXBW5Z8bZR6QjWZdGVJZ5q6JJSaKVK9ldXOYzNCZW68szt+5OOrdFuYZR+ephjKs00dlqo4pGhqc9U8qLtXXNpnovvQ=="
   }
  ],
  "ready": {
-  "cid": "17958430578085116",
-  "post": "ig/lampkrug/18151084546607365",
-  "caption": "Когда нашел общий язык",
-  "at": 1797838981.2249959
+  "cid": "17958441879085116",
+  "post": "ig/wedmydblya/18123108815094130",
+  "caption": "POV: кот испарился",
+  "at": 1797842542.6179347
  },
  "short": [
   "ig/lampkrug/18179101348457238",
