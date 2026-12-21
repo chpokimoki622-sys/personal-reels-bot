@@ -211,7 +211,8 @@
   "ig/playr.ok/18116031173238365",
   "ig/reel_flux/18120060133816384",
   "ig/krugo_dino/18102586898638716",
-  "ig/krugo_dino/18148589878578620"
+  "ig/krugo_dino/18148589878578620",
+  "ig/menbomz67/17957658591339298"
  ],
  "hashes": [
   "181c181818183c30",
@@ -425,7 +426,8 @@
   "63f4befebb1d9dda",
   "4ccc9c9e9e266539",
   "c2a2b6600f9ed4f4",
-  "90f0d854446c7960"
+  "90f0d854446c7960",
+  "86968cd4d69aba9b"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -653,7 +655,8 @@
   "ig/krugooc/18122127047121318",
   "ig/menbomz67/18098698532667606",
   "ig/menbomz67/18118992608139571",
-  "ig/reelvaultru/17910975357600098"
+  "ig/reelvaultru/17910975357600098",
+  "ig/krugo_dino/18100831436690319"
  ],
  "posted": [
   {
@@ -1867,46 +1870,23 @@
    "media_id": "18183790438380163",
    "link": "https://www.instagram.com/reel/DhNg7ZzBwJG/",
    "time": "2026-12-21 13:41"
+  },
+  {
+   "post": "ig/krugo_dino/18148589878578620",
+   "media_id": "18131573029905954",
+   "link": "https://www.instagram.com/reel/DhNn6TMwrE2/",
+   "time": "2026-12-21 14:41"
   }
  ],
- "runs": 234,
+ "runs": 235,
  "token_checked": "2026-12-21",
  "ready": {
-  "cid": "18006886256840354",
-  "post": "ig/krugo_dino/18148589878578620",
-  "caption": "POV: застрял в лифте с Гринчем",
-  "at": 1797860994.4940581
+  "cid": "18006907820840354",
+  "post": "ig/menbomz67/17957658591339298",
+  "caption": "POV: твоя девушка странно описывает прикосновения",
+  "at": 1797864647.792909
  },
  "frames": [
-  {
-   "post": "ig/dragonvkruge/17919446604546459",
-   "h": [
-    "47478c9886111c0d",
-    "43479f9a9f1f1b07",
-    "529e1e3e1e9e0e26",
-    "0696921606060e26",
-    "2c4c4c4c34160c4d",
-    "0c4c5c4c1c1c446c",
-    "5e1a0e8c8c0e0e0e",
-    "af2f0f8f9f9f8bab",
-    "174b1b1f1dada9a9",
-    "351e9abd1838b898",
-    "6e94943cb8b91890",
-    "2e949c3c98b81951",
-    "165a1a1c9cdc58d8",
-    "8b2d0c8c8e9ccccc",
-    "4b491d9d8d8d8d89",
-    "1b3b4eca82020703",
-    "4e561c3c3c3c2c0e",
-    "e1a1e3e3a3b33373",
-    "dd0c1d1c1c1e0e1c",
-    "32b41931316161c1",
-    "0103131313133131",
-    "464646464646c6e0",
-    "2626262727262687"
-   ],
-   "a": "tZnHKVZmulHLqamsJmNV296gt1pZxrG1Q1M8XbbOq3lNo9bpcJYb1EQtpxmrcqd4WqWx20yuuWTCGLEZIY3aRg4x7Hq3bFueWmVsza5apVaTjZqR3kokM61UaqZJU3LhpZxVXilP1pCX0C1vTtW2KkuQKS3Uarmei8nOG6tFVGKx2Uq1seEaTyI+zzVi2VmrrhZssuFOFMxy84ktsqIXW6vRoipcbdS05K4LS1X6alOcqU4z"
-  },
   {
    "post": "ig/dragonvkruge/17890233936486306",
    "h": [
@@ -10139,6 +10119,60 @@
     "3e7e6f6f7e7b3233"
    ],
    "a": "tTmaWmqZJlVVb/yaqhEV7vWQq6VJdhnLrm1LmaGkRpFJzzIqI0ea2tQ1Rsq5tFpR2qwNUrazXc4he2Ymk0zlh5w0M6my1lnx7kJlcykd1LQc4dI4mphFH69OUX+vKGR1i5KZKa7UdqltRFY78caWuzGrXVSGsa1Ua1eVoWoYxpxWa9h2EVHHtOrMsVJhybauyRYy7atUeKoyT891tTBm1bC6jmgriZYmSauaTOeT63UjS5WxR1aEnlpnmdNDNbzk6MQzUnit8WaMula33cqjZIhedWlkFWpV1RbbqyR2iop0dauJVW4vy9oRxboqZXiZlpNdqlpMp7LrVTVDkblHkoTeWmeR02M1vKTskDMRKq/xpKhZFzXKxjCL13SOWUWj84ZQ4Z+keQWcXKa6QkyVuqmKrWCSvUtasS1WGsrjeXO0nDXpmlYqq1ZdqyZV1CbxGnNNFtuMpUiVrmJZjCP5gmZZ07a1bClt5tJtiZo00lKmzFg5m12cZgWL1XUkqa9SaZrcjCJ9R3OYWtWkq9M0pW0Z6sYhpUwtZyjX07L2WVPdWThzFrvKBj3b7pxl4Rkrc9TmbFUTFkKN/6awPi5dQ6AsR9paZyS1hQt4cusCzNUYq3rBjFTHImUx"
+  },
+  {
+   "post": "ig/menbomz67/17957658591339298",
+   "h": [
+    "31171d1999b1323c",
+    "393708b33b2a2d79",
+    "d6d59ab236352d29",
+    "d6d7ceb2323b2d2d",
+    "96d6de9ab22b2d39",
+    "96d6de9ab22b2d2d",
+    "9f366edb939a3c3c",
+    "1eb78fdb9b9e9696",
+    "9ed7c5d999959692",
+    "df9387cdc9951616",
+    "1333676dd99d9604",
+    "253b6a6de9ddd6d6",
+    "8d8d98bb33333538",
+    "090143d706268683",
+    "8101237b3b9982c2",
+    "644414953554ea72",
+    "1d1d193b3b9195d1",
+    "535343a787d6f2a4",
+    "3e1c1838b8b79590",
+    "3e1c9c3898969692",
+    "3e1c1c38b8828210",
+    "3e1c1c38be968286",
+    "3e1c1c3cbe929284",
+    "3c1819383ab69686",
+    "6161636726b69684",
+    "39191b2b27969a98",
+    "30191b2b87999c4f",
+    "30191b2ba7b09ec7",
+    "31199b2ba7b2be8f",
+    "31199b2ba7989ec7",
+    "35199baba79c9e92",
+    "2421636323a38382",
+    "3c1c1c3d3b9980ce",
+    "5879695143830c63",
+    "81939383c2c2a2a3",
+    "c1939382c2c2a6a3",
+    "c3d3d6c6c6c6a6c3",
+    "70636766640731c2",
+    "7061676664073140",
+    "706166666c073144",
+    "f931dd9dd9132b29",
+    "f931cdddd9132b29",
+    "3a3e3e3cb8183929",
+    "3a3f3e3cb8183933",
+    "3a3f3e3cb818393b",
+    "3b3f3f3cb838393b",
+    "78787c7838383830",
+    "30301c38b8f0f0b8"
+   ],
+   "a": "XqxRUyc9zHKsjlNLlZaM7W+YkmVzG7XySSprVaw9lpuzgFwvy9xVUT6y1abLSSP9dnKsqZnWtSLcQma1PKlrawx/40SWvCy3S6z9JQlal1Ia13RSq6YUqdYyabWzmZKmbcVVV5JK3Km5YGqfRPqkkInkc65LU85iMfPWtCKKzUiobUZNI9f4qVKatbVNRmvUeck3Mq5KpiRRl27LpuBZlqZ4V5aRLauIWGXLWwVK4qSSMi1VUu22BkU7El5uZWmLs0RSsB2vpGyKcrVMQgn48ixWW8GdlpYoWkVtOtKatWVWHWHIVTaqkanqVjcp6I41UxNXZa3eFN/WMVMmkuWrYWVpxdiyNirr3dU6qndliJvjZHNjJ2fcmiNNnCatmrb1amtejZd820NEsTmMigKVfWK6K0GdwkoolEbhHfWiilSrqhZ3V1s8Q5iktTJq1UvttxosjYfxzmYQ297aykpaWzam7KhVVcWUsiQbVfUi2mylhUdrq6Q5XcfKz8pyarQrWk22Mvi0Q03NdHKztK2zsn1ViqQlW9Pa2tJsS5ItWEQkKtKoLDMrFcVia7NVXbezJC2J2sbKcGI9Nc7KaTV0I8a1q0pVtbLyyiwy1f1UB+u13daKWspU7fOS"
   }
  ],
  "short": [

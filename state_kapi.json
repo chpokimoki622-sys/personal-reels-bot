@@ -156,7 +156,8 @@
   "ig/krugooc/18160294549538218",
   "ig/tapoch_kaa/18102341006116595",
   "ig/playr.ok/17867537388696437",
-  "ig/menbomz67/18100384823435625"
+  "ig/menbomz67/18100384823435625",
+  "ig/menbomz67/18141837598649736"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -315,7 +316,8 @@
   "f6a292b2f2dc98b1",
   "035d9c6f6ad9fd3b",
   "9c0c1d190d2449c3",
-  "9d357130307031b1"
+  "9d357130307031b1",
+  "a6a2ba8989d4f2b8"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -512,7 +514,8 @@
   "ig/tapoch_kaa/18114341936113012",
   "ig/cool_kryg/18137942740747228",
   "ig/krugo_dino/18189359167423429",
-  "ig/menbomz67/18122819350958525"
+  "ig/menbomz67/18122819350958525",
+  "ig/reelvaultru/18117409739605765"
  ],
  "posted": [
   {
@@ -1390,9 +1393,15 @@
    "media_id": "18087125930586697",
    "link": "https://www.instagram.com/reel/DhNgLUisRgw/",
    "time": "2026-12-21 13:40"
+  },
+  {
+   "post": "ig/menbomz67/18100384823435625",
+   "media_id": "18079608215785183",
+   "link": "https://www.instagram.com/reel/DhNnMaexo6k/",
+   "time": "2026-12-21 14:40"
   }
  ],
- "runs": 151,
+ "runs": 152,
  "token_checked": "2026-12-21",
  "frames": [
   {
@@ -8129,13 +8138,52 @@
     "f8703228a8b4aac0"
    ],
    "a": "9eTMpmrS6aOU05YqCU+mtGpY1SNWpSvaMQyqMlnNvLRqQy7D1ZxU0ZiOayG032vSFSOPomQVpuhbEHD3TmzJOheVNMm7abaaZSXa7ODQqiIWTfH8YbMsZxIZyVRWpqpM3aQyXmyX1aUrWWia1iXWSK2l4pkWsx9m4l1tlboqtAmI+Vtm7RiUliqnNDrbVGm5zEay1T2ztN0qOdTHjZqaM0fF0aq6RUwaSa6VsaYJW6a8Ugoud6HMzYWcS2M6U20j1tgCXZU6atVcqGlTVt2ZGZK8LaXWXD2zoc5WQpKrbdGVGppqPdbVZCviShniKoYpVdU2malGtBbV1cI5VsapYuycu0OUpEcYae0cUuuvlUYq+UdxtU5Kpbm2lGFqjVNZza6kVtSMqZk7I1LRpmKxmah8SwO3NVQ0FHGrplSdwxOk1FCOLUspcdYyqWxNS5KU5J1VtmtiqjBVk6R+qQ5e5VOpSd69UaknnGlPmsqtHFal2RWFdejCkq9ETD5SKeLzrZweTpQ5WY57RiknrCfU05s5V1I246mI4nzDL8K9vUJyIxTCy7GtKsZZi5g4bV3XVgir1jVrxpFKE2Pkllo5rY5DyahO85IeHyss2MalKRmE9nNVhqYxWVuW"
+  },
+  {
+   "post": "ig/menbomz67/18141837598649736",
+   "h": [
+    "31171eb2b8f9f2b6",
+    "6374dc06040e9899",
+    "6129690d089991b1",
+    "69391949d89831b1",
+    "6b7959499898b1b1",
+    "d0f4f0e14f0e86c2",
+    "e6b3f3318e86c2e2",
+    "cbbb7b2888183939",
+    "4373f3603113031b",
+    "7372eccc0c381808",
+    "302c7eee7e188c86",
+    "3626ffebea388c84",
+    "267ffee8f8f900c0",
+    "f9f9f1f134060646",
+    "f9fb7330928c0584",
+    "f9f3b321540c0d8d",
+    "b9f3b321500c2dad",
+    "060c0c2c268e9c98",
+    "12143418181c1c88",
+    "78f8d915499993a4",
+    "e3e2b22644cc9cb0",
+    "f3f7e6252d2cacac",
+    "66f7d91020a2a6e6",
+    "33796d0d89b1a1e0",
+    "3838380d099171f0",
+    "3838380c8891d1e0",
+    "3e34290224889830",
+    "c9d9d91813a1b9b8",
+    "cdcdcda62040c2d2",
+    "f0f4f0f0e1f0f8b8",
+    "3eb636363474f4f8",
+    "98b3d393bac7c5c7",
+    "e7bc19535f1cdc3c"
+   ],
+   "a": "pMBblVldbKGljiKZpDhTQye52F4nRSOp0FZYbbuCt35NMWbJLbyUHNv8ZCtJ1agqZsTyLYSQTVRca6qURVrBBb7qW1pGJr2lMmkybTqLzzRLUAne9dLFxGQ5TG2TisptrXcmNpzVSanzkEzKimq1jTnVMWlrPBapy1JGcjTluQSnjU4inGtT1CMJojJa5CepThrWwyk9lVJ7lCZtytJtOpwKlKU4aXuqmk3zlmC2jOHWcS3PXFYQsqYmzcnYWSN0lbc6s+uNxUrHUZqRLa+7pBRGdoxZM63ZNg3hQrasMEbVmOo1nElJ57lz6xHWrKvWFLNvNTPLnVqKMFRXU86qpeFCWJxsow=="
   }
  ],
  "ready": {
-  "cid": "17958507432085116",
-  "post": "ig/menbomz67/18100384823435625",
-  "caption": "POV: решил пообщаться с иностранцем",
-  "at": 1797860618.8457348
+  "cid": "17958531663085116",
+  "post": "ig/menbomz67/18141837598649736",
+  "caption": "POV: решил помочь на кухне",
+  "at": 1797864172.074993
  },
  "short": [
   "ig/lampkrug/18179101348457238",
