@@ -134,6 +134,13 @@ def load_config(profile=None):
     p = BASE / "config.yaml"
     if p.exists():
         data.update(yaml.safe_load(p.read_text(encoding="utf-8")) or {})
+    # scheduled changes (e.g. an advertiser's new banner from a given date): from the moment «at» the keys in «set»
+    # replace the common settings; a channel's own settings (profiles) still win over them
+    import datetime as _dt
+    for sw in data.get("scheduled") or []:
+        at = _dt.datetime.fromisoformat(str(sw["at"]))
+        if _dt.datetime.now(_dt.timezone.utc) >= at:
+            data.update(sw.get("set") or {})
     secret = os.environ.get("BOT_CONFIG") or ""
     if secret.strip():
         data.update({k: v for k, v in parse_secret(secret).items() if v not in (None, "")})
