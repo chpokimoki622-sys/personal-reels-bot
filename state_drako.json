@@ -208,7 +208,8 @@
   "ig/wedmydblya/18138204322774428",
   "ig/wedmydblya/17961202410337985",
   "ig/wedmydblya/18135474982693155",
-  "ig/playr.ok/18116031173238365"
+  "ig/playr.ok/18116031173238365",
+  "ig/reel_flux/18120060133816384"
  ],
  "hashes": [
   "181c181818183c30",
@@ -419,7 +420,8 @@
   "71e979743c18391f",
   "010000000000010f",
   "67763636b2323317",
-  "63f4befebb1d9dda"
+  "63f4befebb1d9dda",
+  "4ccc9c9e9e266539"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -644,7 +646,8 @@
   "ig/cool_kryg/18149435977657112",
   "ig/cool_kryg/18124650724952177",
   "ig/wedmydblya/18086902163369666",
-  "ig/krugooc/18122127047121318"
+  "ig/krugooc/18122127047121318",
+  "ig/menbomz67/18098698532667606"
  ],
  "posted": [
   {
@@ -1840,36 +1843,23 @@
    "media_id": "18091819166313594",
    "link": "https://www.instagram.com/reel/DhNML_nsYE1/",
    "time": "2026-12-21 10:41"
+  },
+  {
+   "post": "ig/playr.ok/18116031173238365",
+   "media_id": "18048215402848581",
+   "link": "https://www.instagram.com/reel/DhNS3yrRwA9/",
+   "time": "2026-12-21 11:41"
   }
  ],
- "runs": 231,
+ "runs": 232,
  "token_checked": "2026-12-21",
  "ready": {
-  "cid": "18006833873840354",
-  "post": "ig/playr.ok/18116031173238365",
-  "caption": "POV: ты делаешь всё под музыку",
-  "at": 1797849964.6037533
+  "cid": "18006852119840354",
+  "post": "ig/reel_flux/18120060133816384",
+  "caption": "Когда вырубили свет",
+  "at": 1797853793.9729059
  },
  "frames": [
-  {
-   "post": "ig/bino.reels/17992925546888729",
-   "h": [
-    "9ef8dce2318f8398",
-    "b2c0c86633871184",
-    "c0ec6636c6831190",
-    "e1646c38c9040321",
-    "c198d83888262300",
-    "e390d87988062182",
-    "e198d938840380ca",
-    "a19879b88681c242",
-    "d8ec3cc4c3406710",
-    "d1c839cc82c14210",
-    "553d3490c283ca06",
-    "3c9ddc5bc697c642",
-    "f3e3ebc08000e0c0"
-   ],
-   "a": "6hRLq2kpsnStY9bEspgVn6plUrSUsoNM+mIrT1Vh8JhKf6oNiuP1Mmq9lchVQu3ngp0ZeUOWtKpdZKKRfSPVXCaNDeeykEiPmULW5uthVLWuRI/J5bgKR1qtVZKsco2GklMjHdSq"
-  },
   {
    "post": "ig/smeh.ko/17972466216211852",
    "h": [
@@ -10059,6 +10049,50 @@
     "f0f0b89381e2e0f2"
    ],
    "a": "slLOjpVIY5sJVWcTtyyY9dPabuVSmpUmbfUVTjszlsZzUU6qPGWylW3FbQKyCWalucXcGpJ6dAWx4Vl9p5ZkNkhNjTpWW9uG6EgFHZq2rC2RVW+qlLXyaFpLdJKpayfl2JZOTW2qU1VapjlTtUvvvMqxUtu1nMtsLFc5JUSUKhFGyrQknZQFy2MJsgrdWjmFSsmUskZqjK4ptcMyGYue1WcKnPUhqaZ0DWkcl8JSZa2UShsZTGaynIukGaQsVVGpKCvbqOwWs/bG7D0T6FWctnZFeyumHFviLIumlrklcVvms5quZWnWUBjVV6otabOWajVcKzDLhzTH8XvPp0naMpbimMxruUx06mtQmauVrUwGo1ECVdeqzNVLXpTpYpWHQtic3KEiZVc2bkpSjtiUNXPLhFQbKWGrENfnBFxTpiRr9W6q1AqhmhtLTPa2PEXoUpep2apiWJYlRcWqMjHKFm1jlpmsdBkLWqVKiqN0N2bawm9azDS91VIra0rN04TUc6s5jcZkTrIjNakp3Mq1XBi3ZiulkEoss9ZUSQpntZJYy5NmjIQYjdZihHQ0lXOLqPXEpuFKU0suW0/DJzjYNKgL0nAMTaO7"
+  },
+  {
+   "post": "ig/reel_flux/18120060133816384",
+   "h": [
+    "5d3f064f1f9b9b36",
+    "3d3d3a1b3f5bcba6",
+    "5d2d0e674fcf8b22",
+    "4d391e1b4f1f4ba2",
+    "4d1d1e1d1f1b6ba6",
+    "4d3d1b191f1b4b72",
+    "1d3d0f1d3b3f8ba8",
+    "1d3d332d1c371aa4",
+    "3d3f3b39371bcba6",
+    "3b2c1b1b339b8776",
+    "2e6c4f4f4f9f46f6",
+    "5e5c1fcfcf1e46e6",
+    "34343b9bde1e0eec",
+    "64654fcede8e06f2",
+    "0e4c4f9ede8e8eae",
+    "74303333774b4372",
+    "327073736fab83b3",
+    "7a78737b777bc3c9",
+    "9a4e191f1b192d63",
+    "5b1a3d2d1f192d61",
+    "5d3d193d1f1d0d6d",
+    "cd2dbc7076371a3c",
+    "cd1d1a363623363c",
+    "5d33120f070e1c2d",
+    "ba3a7862434b9927",
+    "9e0e0c4fc7c7c7c7",
+    "969e18194d4fc7c5",
+    "2526464fcfcf8f97",
+    "1a8e4c0d1d1f3959",
+    "39b9612543c3c3c3",
+    "6426c64bcf86979f",
+    "189cc643a383878f",
+    "628fc1c3c39b8b83",
+    "0e2e2f1f9b999d97",
+    "78617957c9c99199",
+    "38346827364d4c0e",
+    "3c9a3c3d923220ec",
+    "3e982e3d3a32a760"
+   ],
+   "a": "VKlTlqlYdNlTLltXdmnU1Km6KavWstaNuVQ3o8orOd9W6MOaW11spZO6Ka+kQlO1V29SuJ5hqUY2qtaUKVQTL1ATp3xKI+PJVhYuapXFKdeofZaURkt5eGe15GYSXFYsJOOzVUejmZq7PJzllrNUWuuUkyOtTGy8UtOXOz2WVlmtRqiFVsDLJtSqqVgSOy3WzGFzsELdWmy3SuzCl73U0UtVlCQqmm1z5DlWnbliSatS9K1HmJhzVs2h0otxtakyrGpeSxNNq7BQX6nkrMYSkVfpYBrPRhfHqbgXllgrqaVW20xnqYQymdC8q2beIaVNaytWlHbVqeJnpJkW6O3JlTyxM2uMbXMWZp2UavHRL6WUW53VroR7aymp91aiOsx0esqPi6TEWzHTB0O5"
   }
  ],
  "short": [
@@ -10172,6 +10206,8 @@
   "ig/tapoch_kaa/18114341936113012",
   "ig/cool_kryg/18137942740747228",
   "ig/tapoch_kaa/18102341006116595",
-  "ig/tapoch_kaa/18105645101548700"
+  "ig/tapoch_kaa/18105645101548700",
+  "ig/menbomz67/17975355207188141",
+  "ig/menbomz67/18103047749559748"
  ]
 }

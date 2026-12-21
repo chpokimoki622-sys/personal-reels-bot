@@ -270,7 +270,8 @@
   "ig/moatdipamir/18093143297290165",
   "ig/krugooc/18087338990718720",
   "ig/wedmydblya/18006485726810229",
-  "ig/lampkrug/18133459339880672"
+  "ig/lampkrug/18133459339880672",
+  "ig/black_stasik/18215301325318666"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -543,7 +544,8 @@
   "197a7b6eccdac64c",
   "e0cca6160fa6a6e8",
   "796d048c3af36f1f",
-  "c8898a181832b6e4"
+  "c8898a181832b6e4",
+  "1e4b4a82c2044d0f"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2295,58 +2297,27 @@
    "media_id": "17881037499582313",
    "link": "https://www.instagram.com/reel/DhNMBm1sGSs/",
    "time": "2026-12-21 10:41"
+  },
+  {
+   "post": "ig/lampkrug/18133459339880672",
+   "media_id": "18100932140689972",
+   "link": "https://www.instagram.com/reel/DhNSwRrxJ0B/",
+   "time": "2026-12-21 11:41"
   }
  ],
- "runs": 257,
+ "runs": 258,
  "token_checked": "2026-12-21",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18119415778946617",
-  "post": "ig/lampkrug/18133459339880672",
-  "caption": "POV: опрос прохожих на площади",
-  "at": 1797849905.6437097
+  "cid": "18119434801946617",
+  "post": "ig/black_stasik/18215301325318666",
+  "caption": "POV: когда зашла на ток-шоу",
+  "at": 1797853730.39966
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18097772282174580",
-   "h": [
-    "fdf0f8f852d69c92",
-    "a40378f8dad2cca7",
-    "40f0d0e4a4802a62",
-    "0c61f07434261820",
-    "81022130c4c4dc9c",
-    "66c1e0e024641c98",
-    "9acc6985c3b29210",
-    "a31b8ac223234253",
-    "3109caca3b61d253",
-    "f67666ec3c8f0370",
-    "99c1e57dcb8c5d55",
-    "040008ececb37266",
-    "5cc4da6e636eca0c",
-    "42221230621a2e78",
-    "28bc46c644e0e1c1",
-    "e5c5d97a1fc77198",
-    "9696c6d7adbdfc3e",
-    "0523260cece4c991",
-    "90b9b9b9fceac9c3",
-    "0d4d8d470626a6a6",
-    "5070dcc9c9eb6267",
-    "f9bed6cccbd3c0c0",
-    "b9f96307100a2c6c",
-    "585b38a088c08c12",
-    "587968a3c1808844",
-    "39a18888084c4cca",
-    "e0c2ded3e7ebb392",
-    "e0d896a02c420706",
-    "cfc1a19090642c26",
-    "47c1c1919899b076",
-    "85f063723078f8f8"
-   ],
-   "a": "rW7UkSQrw4a0VouJxFNqqoWmsxlM9nCNs3aISUx5p62zNhTUbelCULQ8j2ppybeVUiZr7sV1MBNMKYzCs1STmk0lyqo4laV7FN1jEq6ukVWMO2rMcVPMqUxZs7S2q3oWTIkPczJSz6jNKj2V9UzS2K+3EFNxRk0JwrAyZ7VaDqlv7JAWuflM2WOktGd5XEqy04RwEo0pTXPjpK5aUNXzjXQQcETPS8GqLzWzrpDecVtmULklTNnJqrMuWIerFXmGWF3HiqROWiPNYvmdcoe7eEjZp9a5JlSVNGrLfTOVznpLyq8lMr1GZrGRb+60pY7bSWk2ZqOY"
-  },
   {
    "post": "ig/kloperisos/18119920049023683",
    "h": [
@@ -10537,6 +10508,46 @@
     "2032b33373727612"
    ],
    "a": "O3enbJwtZypxpZHWToG38dyaSTOSziwlln14BqH9jotnerHFnLpJRWd1mMpWu6mslRbsqlhBs52SvUz1NZmnSiWl3tII1XEotmRKi40wNwUu/Voq85JtZdmSpmxT2kl1tNq0I2lmSjE3nqRqpeVTGY7mNbmsqlJfWk210me1uVpMEWVVksZLMSU1lippmK+nkGJh1Yy7lnLYZm6NpDFS2imMWhsO5ozEYSGTVUiZpCKzzU3OrH5ZjZM1p0ocOUy0keMlKeywUl81QmS7Wn41xcmSR2m0jqazNVIn/U5GOdPyVs+oM5XEUrHNjBdRYpJKuQRtoZadazLYJaX6pb5TQS7KUsWVskotSNe1qqd7TlY1wVtKrLxXoczNs5pKquptjpFY6IYOaWM9QUm1ts62BwvtdDtK7rHR4yrZnGx3s6zBnKZleSOl3tf00lQrjWdTnKiRRkq9Tymkskyn25hb47ZVttpJZWXStopNRLqyRnmslTnrxtbTZjHZTjKcwDnFbLGpTVJyl4w="
+  },
+  {
+   "post": "ig/black_stasik/18215301325318666",
+   "h": [
+    "c3e36223f3e27392",
+    "8c8d8d040487294a",
+    "222634464696969f",
+    "066626a646c6c29f",
+    "361627c7cb4b1f0f",
+    "3c664e8692971f1b",
+    "6263488808889c80",
+    "c6c65818189818c0",
+    "20676a4808c89c88",
+    "e06000101092a2ca",
+    "2c4e4e9292963d1d",
+    "931323e3edcb8f8e",
+    "30222426222cb43c",
+    "7f60604464664c69",
+    "7f60604564664c69",
+    "072726176727cb4b",
+    "26166767c9cb8f1e",
+    "8999d99c9c1c246c",
+    "4e6c264e4ecb9797",
+    "26366747cbcbdf8e",
+    "66366767c36bdbce",
+    "3069c86262627878",
+    "b0a9c96262623965",
+    "b0e9c9e060603965",
+    "b0e9c8e060302161",
+    "b0ebe87074312370",
+    "39781c1833276a6e",
+    "71f81c3823276a6e",
+    "e6feeb9bc3433216",
+    "9fdffdfdcc46050c",
+    "2fb7ec8c3cfdd091",
+    "2fcdf59f7f7bdbdb",
+    "e4e1cd5406606367",
+    "9290c7c333b961b0"
+   ],
+   "a": "qk45JVndkaJuOk1Dt55SSzRlrF5ZoUu1s9ZCGrVsa2VKMjXVsS5M+eZmrZXGakkqc9WY8iVJ5rppaWwrs4ROCtvfLH/G6pKUpCUtSVk1LG/CmnNBveUunkpvhBS51UaKIyWZNMYrjBxz+kvClGyplXJLRqoxlbzU7S5Z87JEUbcSbib9C7XcApyUp2ottc1MrJVLanObuZhm5JxDlRVOqjN12I7KkpyVrRVjamsrs91cOqYmvNQrnpws56owVU7KYxWZdayYS0ecNkMuY7GZwUy5rEKTPklVp8ZiddxavbV6Cow+plnToNt3ZqWp20Z1ycSTCrFiSj1M6U2lpNJTGUyurcK2ZQ=="
   }
  ],
  "short": [
