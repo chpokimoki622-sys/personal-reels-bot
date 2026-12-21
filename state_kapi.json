@@ -148,7 +148,8 @@
   "ig/krugooc/18150600808608758",
   "ig/tapoch_kaa/18138789784776116",
   "ig/tapoch_kaa/18001775430117008",
-  "ig/moatdipamir/18168712726499530"
+  "ig/moatdipamir/18168712726499530",
+  "ig/tapoch_kaa/18103846853106826"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -299,7 +300,8 @@
   "b0e4c4d0b2c2c6c4",
   "1f7cc30b0f47b786",
   "2d0657763331318a",
-  "1761d67a1ad8c965"
+  "1761d67a1ad8c965",
+  "6161616960607971"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1315,9 +1317,15 @@
    "media_id": "18136941922829251",
    "link": "https://www.instagram.com/reel/DhLrb-zBMpF/",
    "time": "2026-12-21 05:40"
+  },
+  {
+   "post": "ig/moatdipamir/18168712726499530",
+   "media_id": "17969380287254708",
+   "link": "https://www.instagram.com/reel/DhMwIbaSMUJ/",
+   "time": "2026-12-21 06:40"
   }
  ],
- "runs": 143,
+ "runs": 144,
  "token_checked": "2026-12-21",
  "frames": [
   {
@@ -7726,13 +7734,49 @@
     "f02820c8e5717178"
    ],
    "a": "VEFKj7cyUtip3LJMXSeaJWzJs5q0BFsOVtVpo7QZU5Ipb9qh1AcpsJTlaVpSpLRe7KtpRdK0tfkp79qmLV6aIYn8YtfRud1GNquOU7UlpNVbMjlbE86kZMv610OupDUlbBxZrSbTyX9bhuVwlLimxhg3a3DHTDn07IJaC7ZBQ56pSmwsE5mR1mYRGThJpbWOSFXmgbEFjYVMdZNm5NmkdVrNSxqSJGVFyZQdGLOybUXI8qz2FY9bQ6u8bJuRam7lnVJyJeDY1R+SLk4BOe3TtKLy7wRZ3WxSqeamn12xkwVUNS1epSJYrS76tgVJC9NYsrJMRSMgJJ3ZkEiy6NRXTSszVCYonbVerDBSQWPORVGcjQ4tcnKZsNRc8wJMra1oqrdRGEdMqN0dRtaPzGArH7KwIXJbqUdGOq0tTtmyxUUpetI01oYsK6peVaSqeVXJqldrjjV2qiza09XwqNFMTZ0ruhcjOlSxUR6n+A=="
+  },
+  {
+   "post": "ig/tapoch_kaa/18103846853106826",
+   "h": [
+    "c0808084809090e0",
+    "c0c0c080848080a0",
+    "d0c0c0c484c064e4",
+    "c0c0c0c4c4c4ccc4",
+    "d0c0c0c4c0c0c0f4",
+    "d0c0c0c4c4c4c4c4",
+    "c0c0c0c4c4c4c8c0",
+    "c0c0c0c0c0c4c060",
+    "c0c0c0c1c0c4c860",
+    "c0c4c4c46460e0c0",
+    "c0c0c0e078f0c0c0",
+    "cb4b4b4acaea4ac0",
+    "cb4b4bcacaca6ac8",
+    "4b4b4bcacacacaca",
+    "4b4b4b4a4acacac2",
+    "98a5b939d95b2b36",
+    "90a1b939d99b3b36",
+    "10213b39d91b3b66",
+    "31617b39d91b3376",
+    "91a93b1959993973",
+    "212b3b1c78c9197b",
+    "a3ab5c1c6cac1c39",
+    "225a5c1c7c681919",
+    "d25e06069eb2868e",
+    "96b64e070d99dba3",
+    "33178d80c1e35666",
+    "a7674c3881f1f37b",
+    "a39338301e1c1e87",
+    "63001019180c070f",
+    "9090818180800004"
+   ],
+   "a": "fd6GRXOwplUVrmTPSa2+cZs6iFVdri6XU1HyYK0sKp/J3dZ5nXAWF5sqbc0WY/KwtSspnkmctTl/YrZRnTYjby6j0tZdVCKKY0bdebW1UkarKgvN5JJZfLbLVdVjqs4Qu27BL02XctmYfpt/dpK5aks1yi28mvGQOmoksWoszVRwy2ihrrhTXa2GthJJaVuUtmpSUNHUrrszbtnUbSFNzeyytws6Tl2xkzxMTWays8atcnKdWnHN5jNNseNcuUmOs7rcJGpjsxlM1q2etCS1lVd5SNZS6W1GrlZTpeayt8PTLA0JwyYfrQ=="
   }
  ],
  "ready": {
-  "cid": "17958412680085116",
-  "post": "ig/moatdipamir/18168712726499530",
-  "caption": "POV: бывшая продолжает названивать",
-  "at": 1797831748.3703415
+  "cid": "17958420903085116",
+  "post": "ig/tapoch_kaa/18103846853106826",
+  "caption": "POV: проиграл в камень-ножницы-бумагу",
+  "at": 1797835363.0111754
  },
  "short": [
   "ig/lampkrug/18179101348457238",

@@ -286,7 +286,8 @@
   "ig/krugooc/18094508294242640",
   "ig/tapoch_kaa/18129751237924614",
   "ig/reelvaultru/18095213411288476",
-  "ig/wedmydblya/18120766457031429"
+  "ig/wedmydblya/18120766457031429",
+  "ig/reelvaultru/18421412419092611"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -576,7 +577,8 @@
   "9a1a29a5beb492d8",
   "adcc1c30e0ce1e78",
   "1c069eb27cfcdc87",
-  "3f5b3d270603070f"
+  "3f5b3d270603070f",
+  "3319ccd0e0e0e863"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2415,36 +2417,23 @@
    "media_id": "18132847027837170",
    "link": "https://www.instagram.com/reel/DhLru9pBxg1/",
    "time": "2026-12-21 05:41"
+  },
+  {
+   "post": "ig/wedmydblya/18120766457031429",
+   "media_id": "18116906801245695",
+   "link": "https://www.instagram.com/reel/DhMwQinQl_L/",
+   "time": "2026-12-21 06:41"
   }
  ],
  "token_checked": "2026-12-21",
- "runs": 253,
+ "runs": 254,
  "ready": {
-  "cid": "17960136795055818",
-  "post": "ig/wedmydblya/18120766457031429",
-  "caption": "Когда не хочешь готовить",
-  "at": 1797831822.4029727
+  "cid": "17960147448055818",
+  "post": "ig/reelvaultru/18421412419092611",
+  "caption": "Когда энергетик ударил в голову",
+  "at": 1797835421.7378905
  },
  "frames": [
-  {
-   "post": "ig/krasnaya.panda77/18194125933408880",
-   "h": [
-    "d0c4e5cccc93fc75",
-    "9084a4cc8db3fc34",
-    "9084a5cd8eb3f7b7",
-    "908ce6e69fb7f7f7",
-    "b3b95193f376aebd",
-    "8407f1fc0ec6c1c9",
-    "8407f1fc67c2c1c1",
-    "333209c1d1f8dccc",
-    "9991847078795866",
-    "6ccd4160365e6e72",
-    "33d3b1b07c643279",
-    "9869d9583c5a8b8e",
-    "cc244c3cbe8d8dc2"
-   ],
-   "a": "alu1KAqS9WXpHqtaVhXp4RYtRjiqjFU3a23W2RYaqyYayqG4VseSOWjVrSoU26rpbSfYjDmFtCJD2dhUJHmzpdguRlsrZuXW0ZmXbbjRc47WOalUXK+TQiW9VlAqn6mJVdOuJFd5"
-  },
   {
    "post": "ig/kloperisos/18052358243819080",
    "h": [
@@ -10679,6 +10668,58 @@
     "c3c74a7a79717379"
    ],
    "a": "KRPSzdVWtToaKonxIi2VwvlUZprRNS7NTltrJNuBdaaVlUzZ6oxWZTGiswmtrGLXiDpVpLpMVbObTZYSJKdrSY6kSbeyTF2ySVmmqKUXVC3aSk3NcLKHbljVswqsVlTRSrkT4uIV1nIKyvY2Je3KQZLuY5ZIqStNrdJSLNfS7BlqzRU3atldrqpi9DSTIlWNKdlUL6oJLKJp1JSiSthVlqnV1jJRXrRqazTopM1L0qWPCdnZdWNK+CVFoJ9qWtpstlO1qlXkbd2aI3ZLdJjls6IG2m7yNjGh6eIVTfuWagOU8FXSypwqTq5p9VnrFZWiEobN2YZnNaazOVSamESrZ2CYFCVVW6ttuLZJWbXsFqJr06jQaK0VyjZx0SpTRzskaByNyWoxSt2da7USUliVshVmiaNvUpOh6txdlcRyejk9zUrDkywvTXUP1TBq8ohvMh/VMFWopPZWNapOr21UEqmI3uEk+1uhywyyXBUqqa1a0Won7FiV1Wye1Rmzpspo5oGRCVXdyXIsaeoWR3rRQquVNq6ZU6J6TNVWarHaWaRutTUbU1qLwaxpQntRvCxGrDnTlGsrVtis4qSNWy7t2KlQiuE0chZkWrVpX6LmWEmncqWsTKVYjW06"
+  },
+  {
+   "post": "ig/reelvaultru/18421412419092611",
+   "h": [
+    "762e3919283d9c8c",
+    "6474396c7ae6c689",
+    "aef666450a03234b",
+    "9c1c1b3b8cb6ba31",
+    "3c2c183c3c3c78f0",
+    "8c8cfe3c5e4f2b0f",
+    "80901c0ecc016603",
+    "0070381990011c27",
+    "e38c0c730ec0f0f0",
+    "e7e1ebebdbdbebab",
+    "c6ca6b733a3abf15",
+    "dad87636f8e026ac",
+    "a3ebdcdce38999b3",
+    "2e7431388f666eed",
+    "d7d0b8f0cc073367",
+    "abaafc78e6839999",
+    "cb686c78e6c3db99",
+    "dbdd6c38b0c3c9dc",
+    "91fc7c38b1004e9e",
+    "b5fc3ebcb1064c98",
+    "f1666ebcc3a2a1c6",
+    "6ad2c7e4c1a0a7c6",
+    "eacb67e6f0f05369",
+    "989bf37bd8d0e9a9",
+    "656e3f19cbf3e3a7",
+    "db793999f1d3a3c7",
+    "e4673d1dc9f1e1c3",
+    "64653b3fdce8eae9",
+    "ec6d7b3fdcf0d2d9",
+    "c8da773ed8e0d2d3",
+    "d1def67cb9e1a5b3",
+    "1843e0dc3e7c6c90",
+    "a6787c9d97dbdb5e",
+    "8bc5041090c7d6df",
+    "00c08e977cc000e0",
+    "2ebce10121840105",
+    "f88c0130c5a40d07",
+    "dcfabaf0e080fe3f",
+    "d8f8f4d090000000",
+    "f3f0800000010000",
+    "34f08141444480c2",
+    "58fcc21310324232",
+    "3437a5a5c4c6d6ce",
+    "3b1b1b4aceaf3c5c",
+    "9e250d850f095353",
+    "4e31038606464456"
+   ],
+   "a": "VKVbHLjS1lNrJGStiSJaVLUNI0XWcq2KW3WriZVC461OCzG13O5q9JRiTw5Fm6Z8qcK0UVvVJa+qJqn0TGM0nEvL0ygpM5LSZcmuTjZSM6pKmaQl2V1jiptNTK9lsPKrU2wmmdn51Uqkok1stp1ryxmnvVjXc4qtZF3WUqldpIRaSMU3Leb3SQgXpHK5zFu5qMZWMSAc9dmOplzak1F0eVeVqiuamnV1aeVbTawyk6NZJapLtZWvlKijKYxCKlVrOI+qUNaMTRK+tqrE1nxlKqN7Weo5p7SUTEu2tKvaiU0xKpYDX1AgJbbIndYryfQ00sdye8qiqU4q1JSt0ZYLDxN/MWfMmPqSxMiNJJYxevZ4kkYvpESZ59YRKb7FRqtNNryYpbVO0ks4964GQoixVddcsuYdh0i5p1YbJeomc1tVro1OklOltEbJ2yO53UX+LpjnayVVmup4Y1lso5uIuVMlUarONDWZIkY="
   }
  ],
  "short": [
