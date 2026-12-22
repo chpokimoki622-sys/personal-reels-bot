@@ -219,7 +219,8 @@
   "ig/mellv1ew/18647968645008900",
   "ig/mellv1ew/18035136731681854",
   "ig/krugo_dino/18474396709140835",
-  "ig/lampkrug/18109885577574597"
+  "ig/lampkrug/18109885577574597",
+  "ig/reelvaultru/18085789766743811"
  ],
  "hashes": [
   "181c181818183c30",
@@ -441,7 +442,8 @@
   "c0868201608c8ee6",
   "f0d0bf337b23b396",
   "9eb85b2386989e8c",
-  "df999990b0c0c0e0"
+  "df999990b0c0c0e0",
+  "1341703030f0f059"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1936,47 +1938,23 @@
    "media_id": "17980418460160511",
    "link": "https://www.instagram.com/reel/DhPVf6EJTjp/",
    "time": "2026-12-22 07:41"
+  },
+  {
+   "post": "ig/lampkrug/18109885577574597",
+   "media_id": "18155357827537993",
+   "link": "https://www.instagram.com/reel/DhPjYSgg5zS/",
+   "time": "2026-12-22 08:41"
   }
  ],
- "runs": 243,
+ "runs": 244,
  "token_checked": "2026-12-22",
  "ready": {
-  "cid": "18007110785840354",
-  "post": "ig/lampkrug/18109885577574597",
-  "caption": "Когда бабушка показала мем",
-  "at": 1797925728.037959
+  "cid": "18007127843840354",
+  "post": "ig/reelvaultru/18085789766743811",
+  "caption": "POV: ты едешь с инструктором по вождению",
+  "at": 1797929265.1633348
  },
  "frames": [
-  {
-   "post": "ig/memiquality/18102779108654258",
-   "h": [
-    "110382810f614141",
-    "232306440317c313",
-    "d081c3c307070001",
-    "e180029103070001",
-    "e8e3c51800450100",
-    "d18f9b21008a8a00",
-    "8b1f276301131000",
-    "931e6e4713131000",
-    "5b1f27231b131000",
-    "5b1d270319190000",
-    "a39b3f470b131000",
-    "392f0d1f08003137",
-    "f83e7b7936360000",
-    "9c3c7ff17166666c",
-    "70f0b0f04f8f87b3",
-    "df3e3ebcfa1f0f07",
-    "869ec67ef1fdfefe",
-    "4fcbc767ffbbcffd",
-    "781bbb7dd583c55f",
-    "1c1c1fde4f5f9f1d",
-    "0098988c86870798",
-    "1434109c8e061607",
-    "38189c861b0b1307",
-    "1c0cce038d058d87"
-   ],
-   "a": "bndWzKioKUfWmqG5lh9eoqpOVZU1yNtWTT+2qKk+E6Zeh3Eh0prVZSrXpU7VOWrGiTkml/L5wZwfR3xGtbk6uqUuXn2rzEoXtKOZZM9TZS0c/Wk/ttyq5Y+CWDlXDl1HsHYrxdTZWxNsP9NwLecjzRU3XgqVWW5DaD3BeIXjWaJm0+/kqltd1bIulVbS3etrrLRSW+maJ2Uy1t2qTjUxaqqYdCNpS52SNNmKTt3sIT/C9A1rfZaaee6BZfOy+g=="
-  },
   {
    "post": "ig/krasnaya.panda77/18065782631560146",
    "h": [
@@ -10262,6 +10240,58 @@
     "6990b0803327ae3d"
    ],
    "a": "2uZmVcUeqaVacVKRqwpdeVZvsN5V8V0LKuZMjbJ87WJZx1YWb7I7bDQV0uNrmaR+kYTabG1f2UGqjCU6VpPrMJTjqflqDZ0O2tJVJSYvrefT2KTqtE1aIq3dMaPacrek2UpxLVbZpbZtLcvaGSVsjZT6OZ3FMsvmZEm2tpoYRXNh3W61k+6ZaDSHS9JlOZap2KbyVbOSzCqtvTOxvMRTFyiaXqlKW6UsydqUyrLUlbG7tk5pte5G06zM6d7GVBGxKScqKubW3WjOSWmXyqjXWms0FSU6wrmkldVanjLqphnUsEsc1WkauSZWPdOSKp1KcmXtuPVnUkZjluxmadEWnlZZqfya8q2Xs0tNFGNNUq8UgwqUsVhNrcuqnWdyQLXf6yNdmLVSCo21bqQiSr22SLSSS2W2Oxnccge94sXxKyvZ0qp7sqpWTWlXtbDape0PMqSHWW0mVl2LKanGWxFSW5Q8SyDJZha3fd22JKvePahmQUmVmnS1qhal23ztuw=="
+  },
+  {
+   "post": "ig/reelvaultru/18085789766743811",
+   "h": [
+    "a0a3303030f0ba30",
+    "a1a7b030b0f0b239",
+    "a267707030b0ba72",
+    "2863787030703270",
+    "6372787050707933",
+    "607b78788fc32038",
+    "343d3c3c3d9c1c1c",
+    "070f0f0fc7a70787",
+    "d0c2e0908bf0c0f0",
+    "56565f4e221f4b0f",
+    "a4eccce6628c862e",
+    "cb9b5b53310a8792",
+    "f5f4f5b1b6f936d0",
+    "67676727353f311b",
+    "128442560d6bce4d",
+    "d2d2692a6189c8e8",
+    "74661a5a38627272",
+    "3635db0b3521393b",
+    "d94c76ca89181c8e",
+    "5b014b59314b0b43",
+    "9ac2494a6460c2e2",
+    "4a5a5212c3435e4f",
+    "0949cdb4b3d4f160",
+    "9e8ca6c69486c6c2",
+    "160b1a1aab3b1a1b",
+    "4004ccd05305c0c0",
+    "0414383ca3311c34",
+    "02089e9ec1998c80",
+    "010c8a8bc28b884c",
+    "01068e4ac48680c4",
+    "1446cd47cdc5c1cd",
+    "1207cd4dc8c10189",
+    "b2474661c8c14381",
+    "91074622c8c34342",
+    "91276222d0c347c2",
+    "90236322d0c2c342",
+    "90236723a4c04704",
+    "90236523a4608748",
+    "90232523a4608704",
+    "90212501c4608616",
+    "f1216405d4708716",
+    "d1c3520494e4c657",
+    "e192520496c48223",
+    "6092510496c2d223",
+    "f0d312069782c003",
+    "f1d212069782c003"
+   ],
+   "a": "TunLZmfJMWW5nJC6Tq/2paFoXJ7BhV5qSRGkplB5m+AsRrFdW4lUcaqns2uKuEHbqkxxn9axe04Jj+Zx8tjKIBXarZ1JV7aLs6z8cdUWLkuh2RWfCDbWzFmxpspZJTNekApJBdq5ppZmSsFEHCuxP6vTZg2pvBUnkllJtGFbrqeW+h09tIUkuEnG0jyr0VaiNkPNst4ctEHRKjvFSk+mnFm2teEsT04bpNi1ZFYvWVlOiaZmY5WVuCovWVeC2PdnjoRrypxkY5e1WcioM4Xccmb1KRNaz1WhnArisnRFM7uWaVoHyYgxGrLMWMXsObdCOI3GWpkkA8tUjE0fUhe1oKZcbdVyaklHtbWorNjSlypHnCF1uLJOz8ZUOakcU5Fao6JaTbRITbVTrbV6rEoWu1IX68Atb2EzQl6crfaKVEOphLNkS9/VwB4v4zjC4H1ijExqsZOcXKKVsAxvsU7uMvbZWy5UZ62k"
   }
  ],
  "short": [

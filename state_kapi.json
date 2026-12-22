@@ -164,7 +164,8 @@
   "ig/tapoch_kaa/18043177424904846",
   "ig/mellv1ew/18102667358194561",
   "ig/krugo_dino/18652917049024192",
-  "ig/wedmydblya/18043798085845630"
+  "ig/wedmydblya/18043798085845630",
+  "ig/lampkrug/18662133628018807"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -331,7 +332,8 @@
   "076b151c1c941dac",
   "0e931d3c30327c78",
   "e8a6b0309c89d0f8",
-  "1b9e9a9b19d83b1f"
+  "1b9e9a9b19d83b1f",
+  "4c9c7c73753cb0f8"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1466,9 +1468,15 @@
    "media_id": "18422755414094153",
    "link": "https://www.instagram.com/reel/DhPVHcZghpl/",
    "time": "2026-12-22 07:40"
+  },
+  {
+   "post": "ig/wedmydblya/18043798085845630",
+   "media_id": "18035745173874088",
+   "link": "https://www.instagram.com/reel/DhPi1BVg9YX/",
+   "time": "2026-12-22 08:40"
   }
  ],
- "runs": 160,
+ "runs": 161,
  "token_checked": "2026-12-22",
  "frames": [
   {
@@ -8585,13 +8593,50 @@
     "e6e7c3c8e4ebf3cb"
    ],
    "a": "KkOV3BuvlRrqIdHbQiQtxnAXLYFKRsm/tkhplBO5J17LpJh/Hchli+Emm5eUSlk5tpfpZowzTK2WImzGu91Vs+i52m4lldryqUdVsSveplRYlalsdKOW1kqPpeoXW8iUGglxvqVhinC1Q80vUtJ9s6JYV84pVUuyiDV0mQpfpQqKtEbj2LnzlFpOJP2VGSvGwzY11cgYHlfBptKJsnbEW3dUmY6tutBMpbNqZcJWnZC9GXOqxubULCldw1O9qaRUOTlKt6VjXo5tNamc0mpV1S2W5muStC9WNCVbFUtqsDJGsC1J2+AdXpkiYsw/c7SCTUqClWosCeVuU9WwjIlrnZpN6bNEHpWclvRj45laHKXzXNhklZk6nEtz6YkKT9Wu7fhKcyzjlblqG5QsyUfUMkdps5S+jfkehMObpTQoYowVWllGoEWnmEZqGJWnRbS6WCXDnAXqWlUtx4a4ciKr1B1rYpmJZhir7TSaG2zPEU03cjmv75KqJb2qVBtXvopRNs5c8bM8zHQvzq4NU3msznORFqxNXYvh8JLp0hILHetFRKwiTkXjmbEeTqrWYjUVvfiDWdKKKaW1NQzWsqvd1ClSMil31pkxRm6YsVderDB7zqE1ZiU="
+  },
+  {
+   "post": "ig/lampkrug/18662133628018807",
+   "h": [
+    "9f7f6969f2665a44",
+    "9efeeae9f2667e68",
+    "bef6eae9f2663e68",
+    "5f7b797471f9938f",
+    "4f1b7d7471f993ce",
+    "4f1b7d7471f9b3bb",
+    "1e3b7de171f1b38e",
+    "3e3bf9e979f1b38e",
+    "5f7b777479f1b7bf",
+    "2f3f7b7879b3b7bf",
+    "b7bd7b7878ebb7af",
+    "b7bd7978f8ebb71f",
+    "333d7b78f8ebb61f",
+    "233f7379f8fa265e",
+    "273b7bf1f0727e76",
+    "f8dee7a7a6c6ecfe",
+    "f8def7a7e6e76e76",
+    "f8dff3b3d3e3667b",
+    "f8dff3b3d3e3665b",
+    "8bcabe2e3a326797",
+    "8bcb9e2e3a336757",
+    "93d37e5e483a67c6",
+    "698defb7d6667630",
+    "e6345d0702041c2d",
+    "dc481b3f243d7bdd",
+    "dc51970f242d79dd",
+    "bc5b0f271c7e6bf7",
+    "fb5e9e16796c06c7",
+    "9270be7e79592d8d",
+    "d2f2be7e79190dcc",
+    "ac3cda3e340ae3df"
+   ],
+   "a": "IsFZmqUpCpOlNBLJ+q5DMYXvR805MiPca89GK9pQOWXeSpq8a9sjZZwqJbWw2kqhs1yYkk4lLHnDy7aOZhcZTWP0QsrWAiH1sdXWYM6WrdVzK3lrJEf+hB0b7OxXMq5JMjVdGnmEoo5ULY5punjDOInGb+qOOpR0Y4sxZZycMV3OSpitcWLnlt5OKyc01GPJrKEm1gfP9DjTTXucoKbUZ1erOlAz8VishmOHDS3jxLQ+ExMNTNOF2Cqt2w4m8uMedfX7LJypZpKYy62GSksFNqF1ro3bakzxd3sSDciqqvTdCTyQyTUQSyMkwVJKqdVyohLa6w=="
   }
  ],
  "ready": {
-  "cid": "17958733650085116",
-  "post": "ig/wedmydblya/18043798085845630",
-  "caption": "POV: заехал не туда",
-  "at": 1797925439.0411162
+  "cid": "17958743352085116",
+  "post": "ig/lampkrug/18662133628018807",
+  "caption": "Когда любимый предмет столовая",
+  "at": 1797928946.1238852
  },
  "short": [
   "ig/lampkrug/18179101348457238",
