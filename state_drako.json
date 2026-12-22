@@ -222,7 +222,8 @@
   "ig/lampkrug/18109885577574597",
   "ig/reelvaultru/18085789766743811",
   "ig/krugooc/18113358020186616",
-  "ig/lampkrug/18093699077316514"
+  "ig/lampkrug/18093699077316514",
+  "ig/crugomem/18135671210515315"
  ],
  "hashes": [
   "181c181818183c30",
@@ -447,7 +448,8 @@
   "df999990b0c0c0e0",
   "1341703030f0f059",
   "f0727e595b7f5efc",
-  "fcfe7e7e3f7dbefc"
+  "fcfe7e7e3f7dbefc",
+  "e0b616596c09bc8c"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1961,43 +1963,23 @@
    "media_id": "18193376800412342",
    "link": "https://www.instagram.com/reel/DhPxCMwijRO/",
    "time": "2026-12-22 10:41"
+  },
+  {
+   "post": "ig/lampkrug/18093699077316514",
+   "media_id": "18006001722047529",
+   "link": "https://www.instagram.com/reel/DhP4P8ZvFHh/",
+   "time": "2026-12-22 11:41"
   }
  ],
- "runs": 246,
+ "runs": 247,
  "token_checked": "2026-12-22",
  "ready": {
-  "cid": "18007156259840354",
-  "post": "ig/lampkrug/18093699077316514",
-  "caption": "POV: учитель вызывает к доске",
-  "at": 1797936665.679682
+  "cid": "18007168940840354",
+  "post": "ig/crugomem/18135671210515315",
+  "caption": "POV: когда завязываешь на борьбу",
+  "at": 1797940038.0099678
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18113675519239370",
-   "h": [
-    "616b63070787c7c3",
-    "0b0b0f070b0b030b",
-    "1901110f0b0b0b0b",
-    "0109010107070705",
-    "0306020202020103",
-    "0103030301010101",
-    "0f8de7478707078f",
-    "0d8dc747870f8f0f",
-    "0d8dc747870f8f0f",
-    "0d9dc747870f8f0f",
-    "0d9dc707870f8f0f",
-    "0d9dcf07870f0f0f",
-    "11101010480c1d1d",
-    "9919084039090909",
-    "1111121011110206",
-    "51110b0819181211",
-    "4909090818181293",
-    "c5646e5f97143931",
-    "cd64771f17143931",
-    "7c78787858c9cfc9"
-   ],
-   "a": "Ld20Xse2a2uWElpKJ00htWk1scrY6rSWbZ3S8qWKbG1vFdHWK80jd9w6mcqeCrTVziQkudoKc0stlTDlK5oU4UlVnzVKWidldYqaOXWcJ1eUqtbOrORSMa1Ir7FSzVn9pDKkzEvpSbbW2ZJHVTOeGCKp/dSYLmqLUWiS8hwVOCrjVuakGVvNrZb9hVR7K0yr11bCymUVkYZMaqayUzEUmtJMKpqq61kVBYoOVLTTbrc="
-  },
   {
    "post": "ig/kloperisos/18097522289172807",
    "h": [
@@ -10317,6 +10299,44 @@
     "dd6979793db67675"
    ],
    "a": "SVIrNRiKtY25dRiLbCVywRllp5hMLRga50WVPlrA6HI2lds+72iclWvrSno1xbFFtdoltdgH3IpmeFvq6Voza62UszQtI61FNp1LOmT1i4tKS13bNq6yu72kRFIZNlupqrBARaYKlpU56XM2mckkndUzVm0pxkltSNtJubY+UmMtxKyO4eZWWVs51kZLW9fKqKRUOrkV60Zmm5hpl41ykssi7cU0lcs2rOUYyecckYraMCvRVgyjQ1i0bS7204bpUz2plFX3SRm6B9TKnVENo2JuQjax8VkZp2LSzK0H6WvGuiN1morRbE3pM5tvTdjkJGtKspmtcwu0tKtu2Fp2IancVrNaQw=="
+  },
+  {
+   "post": "ig/crugomem/18135671210515315",
+   "h": [
+    "3afafb334d9b939b",
+    "32b21a96de0a3b36",
+    "01990dccce7b692f",
+    "2367037b3b3f1f9f",
+    "3a21212f0d0d881b",
+    "fa21236f0d0c4c3b",
+    "9830333373f1e4e7",
+    "3d6061d3e3e1e687",
+    "1965263a11050c9f",
+    "428f8d2531383c1f",
+    "91110d64743a3a1b",
+    "1a0a0c0676727c3d",
+    "b9998c0ec6e6793d",
+    "93b1716070f2f2c9",
+    "6dccb8256c747c6c",
+    "a675dcf6feb8b034",
+    "99d472fbd9e1c1c0",
+    "89896d7d747c3e2d",
+    "8d858d34169e9f8e",
+    "c0c3ce91d9c9868b",
+    "c3c69392c885cf9b",
+    "313d644c9c1c1c86",
+    "8985ad4e469e9e96",
+    "e1cccacccececfc3",
+    "c5c49c9c9c9cd687",
+    "38cc5c341b1c0c8c",
+    "4644c4c4c4c445c1",
+    "8288a9818181a1a7",
+    "8289aa0243a141c6",
+    "82896a02c1818183",
+    "82888a8ac7c3dbda",
+    "a288888ccdc9c9c8"
+   ],
+   "a": "2UxpF4ahi7IVHnA7kWBvldQuK9lq897os6W1XmVOydcXSFRWtq1LuUmLklK0VVuIu3BlrST1mWZGXol0dqvJi8pErWlWO7bkaqKVUbEYRvYITZV2+6uuAWbk3fBqnpBZpk1NpzKLMKrFVLx27auiBF3dKWZDgVbwuZBGTJxjKY0TXPTSKR+LqVUMLuJSuauyVF2ZTpLaTDGtjrasW2vT9FIbrVrbJavdVGNWm6nU4Vlzs43EdiMpWJuWK8mYXFWfVucpGqLRFCf2sEujEl8pTVQE07WwjFxrS5fiemyFFB6polZpYZfnlitqVZGpK0dSprRQbaVaWqY2BSjh2W4="
   }
  ],
  "short": [
@@ -10443,6 +10463,7 @@
   "ig/menbomz67/18114177737625758",
   "ig/mellv1ew/17997152064026353",
   "ig/tapoch_kaa/18127463830934901",
-  "ig/tapoch_kaa/17961341364299418"
+  "ig/tapoch_kaa/17961341364299418",
+  "ig/krugooc/18073500995642575"
  ]
 }

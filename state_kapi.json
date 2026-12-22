@@ -167,7 +167,8 @@
   "ig/wedmydblya/18043798085845630",
   "ig/lampkrug/18662133628018807",
   "ig/wedmydblya/18084135956434449",
-  "ig/krugooc/17998380057115512"
+  "ig/krugooc/17998380057115512",
+  "ig/lampkrug/18145520512536026"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -337,7 +338,8 @@
   "1b9e9a9b19d83b1f",
   "4c9c7c73753cb0f8",
   "3bf3673777657586",
-  "d0901a1a1b1b2ec7"
+  "d0901a1a1b1b2ec7",
+  "5ff3f9f8f870709c"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1490,9 +1492,15 @@
    "media_id": "18132810424921539",
    "link": "https://www.instagram.com/reel/DhPwZ1YiskI/",
    "time": "2026-12-22 10:41"
+  },
+  {
+   "post": "ig/krugooc/17998380057115512",
+   "media_id": "17921074473558907",
+   "link": "https://www.instagram.com/reel/DhP3Q-UTVVQ/",
+   "time": "2026-12-22 11:40"
   }
  ],
- "runs": 163,
+ "runs": 164,
  "token_checked": "2026-12-22",
  "frames": [
   {
@@ -8728,13 +8736,67 @@
     "190b13c64acbf0e8"
    ],
    "a": "1vkcRjajpRpaZSWqernK0dWOKUfSsaXZLkUbLt9ELqmig2U2WpslbNrFXVkth9Z4laRpg2VLsoQujFldtWIoaEe1spo9l1mpotavZI4lJZ/WyFsgpdx0QUqlZhmeyjlUcXmmvNsPzWUrloRLypgQuS1DtKRrMlFHs+ioxZg2/h5F0eLG4WxuRvC8jUnqkx85PKZjaOKQGUqM3lmhRrWmbnXaS12k0SSrWFnHRqezW0iNVdM7NIaqZKykpE5bYteVVtetbCvSUk3aGa1ELatpndxilskjF7OU1qpMdTBG2zBLaXTLltSrzqmTZWWeNFaLzKT5eSMruNHGjEt7tHJjh80KylIgxYlj1phatiV5vMImpEtXs6rO6It1fDonQ5Kx4Uy9VmSsGsvPoBxZPKamJGPYHUu9Rqex2VRGrlqqmFE="
+  },
+  {
+   "post": "ig/lampkrug/18145520512536026",
+   "h": [
+    "9bcb0d1d39f2935a",
+    "ece8e8e8f8e8fcfc",
+    "e1b0d6d6d4d6dada",
+    "a4a4b4b6d6d6d6de",
+    "2caca4b4b49e8e37",
+    "2cacacac8e0f3534",
+    "a4b4848e16263e36",
+    "b4b6968636263616",
+    "b6d6c68727261b1a",
+    "d2c6c70733231b1b",
+    "3425011125252101",
+    "12f2052122203203",
+    "9adaa38190921303",
+    "2b93911030c0a081",
+    "2662f2e37333339b",
+    "e27abea627a31599",
+    "5b23656564656cc4",
+    "93978e8686c4f070",
+    "c7cbc2e0e8787171",
+    "c9c3c3c1c5f4f4e8",
+    "242c0c2c09d1d1f1",
+    "cbcbc3c2c2e4f0e9",
+    "a06c2c2c0c0c0809",
+    "e8a42626262e0c04",
+    "e4b63636b68e0e14",
+    "e4b2361296860694",
+    "f492939393d7868a",
+    "e4b033339356868e",
+    "e43033339316068c",
+    "e43033339316068c",
+    "e43033339396068e",
+    "e4b232139296068e",
+    "e4b2329393d2068e",
+    "e4b233339353968a",
+    "e4b233139353968a",
+    "e4b233131353968a",
+    "e43233339353868a",
+    "e4b21b135953868a",
+    "d0666666660e0e2c",
+    "b260666663261e2e",
+    "b2d06662631f5e2e",
+    "b188366363171f26",
+    "19886261170f4706",
+    "a9886263311f2f56",
+    "89886261331f2f16",
+    "89886263331f2f46",
+    "89a86261331f2f16",
+    "89a86261331f2f26"
+   ],
+   "a": "VW3OtnJ6iZ03M0uMoY6sklNuqHNWw6l1UuptKbI+NEkLjlVK7LOUz2s6ipRUiaaV3PKlnFImq2iu0UlMwAO7ncXgiBa186MjxrFcqnXZGsbL2LQ3O92UMmrZdKKnZQtOVKOrSEtVlW2oNopcXCpzZanCtZZecevqSu+kBRWVaxylItyZIk7FneKkTLGTXX7rebgzuU9GhLc4GcXubue/08otRdozLNWiKvXa0tdKKVWRkdpkJGLKs+DRQ4w9f+EeJrlfUa+iXNlB/Z8GamqgsJVNaj802kKU5axZS+uGDs85KNS0a1NNzpWn6ilrShKwdRewyYTW22p/jyqepcupJlKiZLG7TPK6lGWpSOWiVUvStKuQVGsqbtKH/Zj1ckpDPYZ15Upl6rKVcIrJVIPu3jKyRGzbsyWQ3chqtj0zRgeVKNY56EK0tUsrZKQ6U9hOp6lRUapYfVnRtKxtKaOWlmqGTUPVFaicamOdb1Kzq7hkeFYG2vtltM5JmiN9x7JSgexQHdeNdtaJBiWr1dJKaa187fFSRl6Oec2OJnVYaqkVzeonqipVd9FYOizKklc2rc4YLWJnjEEaj82QoyGSSjWWYilTYmY1Hd+ZLCCbHnm11ksqtDWIaVNO"
   }
  ],
  "ready": {
-  "cid": "17958769470085116",
-  "post": "ig/krugooc/17998380057115512",
-  "caption": "POV: собака устала от этой жизни",
-  "at": 1797936153.788024
+  "cid": "17958783510085116",
+  "post": "ig/lampkrug/18145520512536026",
+  "caption": "POV: пустил друга переночевать",
+  "at": 1797939756.3589573
  },
  "short": [
   "ig/lampkrug/18179101348457238",

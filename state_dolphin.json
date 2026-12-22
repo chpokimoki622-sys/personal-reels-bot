@@ -286,7 +286,8 @@
   "ig/reelvaultru/18204503647390461",
   "ig/krugooc/18119287193241319",
   "ig/krugooc/18010009452008231",
-  "ig/lampkrug/18137331545497270"
+  "ig/lampkrug/18137331545497270",
+  "ig/moatdipamir/18015383777776781"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -575,7 +576,8 @@
   "4ea6b7979df77723",
   "e8f839b9f8d0c4f0",
   "e66e6e62e7737393",
-  "0f111018383060e7"
+  "0f111018383060e7",
+  "e65267671b86be78"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -846,7 +848,8 @@
   "ig/krugooc/18010009452008231",
   "ig/moatdipamir/18122810873276761",
   "ig/boriscinov/18128571970942023",
-  "ig/lampkrug/18148367584613321"
+  "ig/lampkrug/18148367584613321",
+  "ig/moatdipamir/18363255859217667"
  ],
  "posted": [
   {
@@ -2432,51 +2435,27 @@
    "media_id": "18118236778874479",
    "link": "https://www.instagram.com/reel/DhPw5qIimRr/",
    "time": "2026-12-22 10:41"
+  },
+  {
+   "post": "ig/lampkrug/18137331545497270",
+   "media_id": "18439170601146680",
+   "link": "https://www.instagram.com/reel/DhP4E25TIgO/",
+   "time": "2026-12-22 11:41"
   }
  ],
- "runs": 272,
+ "runs": 273,
  "token_checked": "2026-12-22",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18119720248946617",
-  "post": "ig/lampkrug/18137331545497270",
-  "caption": "Когда вспомнил кринжовый момент",
-  "at": 1797936588.3924787
+  "cid": "18119732590946617",
+  "post": "ig/moatdipamir/18015383777776781",
+  "caption": "Когда играешь в стратегию на асфальте",
+  "at": 1797939985.9218102
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18134228665695103",
-   "h": [
-    "7276b66764d1b161",
-    "c65e5cde9993c3c1",
-    "688b9b3b3332de98",
-    "7858383e2f21b1d4",
-    "16c61a9b7838391d",
-    "2e68081c17b37131",
-    "a1756c7f0c981812",
-    "bc9a717939b3e733",
-    "b3da576763e3e161",
-    "272e9cfe6666da0f",
-    "5c61753d6b46636b",
-    "39acb0fcdecc8f86",
-    "97d4961e0798f872",
-    "1c0f0e0f93dbe93d",
-    "9056062c999d6799",
-    "59e3d331a1f57c38",
-    "bbc7b76363e1f970",
-    "b1b3b3f36173d139",
-    "b5a1b3f36363d179",
-    "05373359392cc666",
-    "3d8373038e437158",
-    "cd9fb0999faea343",
-    "5c1a183118355607",
-    "a2aca8e8d8191d8e"
-   ],
-   "a": "WC+n1DVSrLBTLWrkUqGrnaFLpYpquBWiWNfrbVhZt46tYVASL+lFwZRWa7mlL6ZQUTnJr7aMrvMsOVvebkGlvagcU8NcyyU8U7tO66TCWVamvVY4a0Gsy7U0kz9ahiWYTvGSSsnPHTc21uRgElpFramokmG02utUSLu0sBXKakVubba2WNWXLGkyyFiTHTPWzmOCxRU7Ss02toajb8NVU6uiVtW7TEw9Fl3MoqPSbSGSn2zYqTZS06nuFXg="
-  },
   {
    "post": "ig/bersokrug/18348500662286491",
    "h": [
@@ -10768,6 +10747,40 @@
     "7e6cecf66c6ccc1e"
    ],
    "a": "cuiqkRqOtaH4WEMHltcpKsy59BIb8ampyi1Hc7TW5Nf7dUkqNlzds+ikaluylJ3Rilfy100qpJGSWM5itYWstXNbSV7ySC9VtZZ+4Sqx2cyk9iorRdubJJaYJXvOcpOrZzo4RTk9mbaszFNx6tK2ZSlyU7e8qpFcbt1Z0/WQCi1wRu1RAqtxVYqsZTuWUhrhTxfyWs3RMU7eM9WcoYhb45Rhrbxym5okAWvklHXrDgzXzkG9Ej6tYa2dq0dUOJSySc62cMk5VqOs7JVUaitNWHaukSdKWbLm2xwlU+qxEq0FTmKYr+EaJ5Tc6akrb/YCyl0V2JqxJWIWTIXR+7lLxbJiaVxNkYpsRcqqBFXUamn9o7WHqlWKvHRjq1bFpVG60oWlXXoCPfNqrYHk2Tu2tEtb9EJ6V42qarWUQnutrJEpHJbGp2tSlE1lwpfUWmPdsSUxY+6ZkXTwKlwmtNRnc9oqOYWsdWLeXavSqS1Uoq5ZeaxhV9bVnnhMjrGtTONyHi54aaLBnAbNM0RZMEey1tUs6zFtM6JOpWNWDFskWd6Oo+MqpfpYXKqkq5E1ZoalXb1aSvS9LWLyFk2pI8WdctppdTqy2UQzq+aFkjRZxa2sVXvKjZKypOpS"
+  },
+  {
+   "post": "ig/moatdipamir/18015383777776781",
+   "h": [
+    "e3e36360622e7464",
+    "81c3c3cff37b075f",
+    "81c2c3b159475b7f",
+    "018283dd95854327",
+    "0103838d95d57b3f",
+    "018283cd95a5734f",
+    "0103070d55751b47",
+    "01038b8d55353327",
+    "81838f9d757d1f6f",
+    "01030f1d15359f4f",
+    "8183cbfdc5c57949",
+    "81c3c7c5bd030b49",
+    "8183c3ede5c56179",
+    "0303839c95c5dd89",
+    "2303839a93adc96b",
+    "2303879ebbc9591b",
+    "0207071a2b29eb1b",
+    "0207171a2b89db36",
+    "0605071a2b6b9397",
+    "8225373f2bcb5397",
+    "0245477b2babdb13",
+    "8345477f2b29db53",
+    "2323075f2389d953",
+    "230323e71f2b695b",
+    "fce4fcdcdcf8f8fa",
+    "f4d0f8d133b0f1f0",
+    "f972fc79f9999879",
+    "e0606878f8d9fd6d"
+   ],
+   "a": "Uq4t0Z1VwiE0nFa66ngthNY5MNnbY60Wcmmqs1znFkmSu6nElL5qJIXrS3SS0SWBkOttnVK2PmvkRG3Kizo2zU7J2TLmpFnLrTjSVsupNUvNFCqikh7rcjaNtQRSo+hgFZspF7FMk+ppNs95GLIrKkU2rOlSWy1tUsqtlFYprVrTtZPiXJmtpBQrLlKTtWRdyaKQe8UiqlQ9oZagalq0pRtf6bxXhVbRr2oulZneYqVu8rXKfGytGVKlqVsftam6XGayqk5VsctKtjVbXCqu6eVWsvGcnqowVs8="
   }
  ],
  "short": [
