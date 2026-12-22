@@ -228,7 +228,8 @@
   "ig/tapoch_kaa/18279051730305429",
   "ig/crugomem/18092839850291596",
   "ig/matvey_goshov/17973712140246299",
-  "ig/crugomem/18018605492988057"
+  "ig/crugomem/18018605492988057",
+  "ig/crugomem/17930032302201034"
  ],
  "hashes": [
   "181c181818183c30",
@@ -459,7 +460,8 @@
   "39785b1d5cb8f061",
   "8663c1e0701d2d98",
   "0e768d9b91c16139",
-  "fc9c9c147e1236d4"
+  "fc9c9c147e1236d4",
+  "f08c8606068686e4"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -710,7 +712,8 @@
   "ig/crugomem/18037731281888222",
   "ig/crugomem/18018749744968601",
   "ig/crugomem/17928861420449231",
-  "ig/crugomem/17962519374289929"
+  "ig/crugomem/17962519374289929",
+  "ig/lampkrug/17922215928547608"
  ],
  "posted": [
   {
@@ -2026,65 +2029,23 @@
    "media_id": "18120800627114070",
    "link": "https://www.instagram.com/reel/DhQamTHNgp9/",
    "time": "2026-12-22 16:41"
+  },
+  {
+   "post": "ig/crugomem/18018605492988057",
+   "media_id": "17971680282231407",
+   "link": "https://www.instagram.com/reel/DhQhROQBRHJ/",
+   "time": "2026-12-22 17:41"
   }
  ],
- "runs": 252,
+ "runs": 253,
  "token_checked": "2026-12-22",
  "ready": {
-  "cid": "18007249397840354",
-  "post": "ig/crugomem/18018605492988057",
-  "caption": "Когда решил открыть кокос",
-  "at": 1797958176.045848
+  "cid": "18007268705840354",
+  "post": "ig/crugomem/17930032302201034",
+  "caption": "POV: ты включил любимый трек на уроке",
+  "at": 1797961836.9985409
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/17901394029395306",
-   "h": [
-    "fcf0f0e046375fd8",
-    "0239646870110101",
-    "181a1c048080c4f0",
-    "633e78b2ffbf70e0",
-    "3eb67313a7fe7f6f",
-    "e5362c00b03f0f09",
-    "e6e6dcdcf4b91a30",
-    "71e0e0a0cc8cfcf0",
-    "c0c0c0511918f8c0",
-    "c0c1511318f8c040",
-    "c14168e4e0e028d8",
-    "c0415818f8f4c090",
-    "d18481d19212fae0",
-    "151506446d61e180",
-    "5e060e1a1b9e83c1",
-    "3c8c1c1e1e3e27a3",
-    "3c1c8c34161f5e65",
-    "78786a2935363675",
-    "78586b4b35363775",
-    "78782c0d3e921b1b",
-    "1c5434250d3a1b1b",
-    "8e1a1e96221e0d0d",
-    "c68a8a1b130f0c05",
-    "0f0d0d59030e0606",
-    "554d09030f020b12",
-    "4d58070f020b0686",
-    "231f1e04144c6c10",
-    "3c59793959f92130",
-    "d95d59dbd8616120",
-    "9ddd7f5cd9d89030",
-    "8acaeb4a4e0c68a0",
-    "cd6d4d6d4fce6eb0",
-    "44545424474747f5",
-    "52522646c7c7c676",
-    "434343c3838383c7",
-    "757575554d6f6f2f",
-    "c6834c454787a727",
-    "1e9ee26a0e0e0e0e",
-    "c8e2e0dbd84a6f6f",
-    "dcc04e7ebefefefc",
-    "f1f1c1f1fcfcfcfa",
-    "ddf0e0e042375fd8"
-   ],
-   "a": "qoLXuTVGp/tbkzaFIW7XXIxbVruhUkyVKqxb5bdaoWxUc1oISeWf0qyNljh4o1wSs7hGR+m8MV6OITOSa+6WSREF4vldpkhRtyRTrqzWdaPaTKz6tyVSXuOKyafaZTWa8uXlVrPqaxXPChJHOUrCuGFNjhJxj78gWFynjWBjXYza8qSYUmuZ1G8vldO66mwlg/ppnuaZlNRzG0tjDuK61BUrGZflYpkNelMYnKoR1KhrM63HvGwOssl4tZM6Z0laYrm9htR4qmvmlJFPqIpLp3EVTOuCKB7XPYzCsHqqlQ1r1jpXTlK16aOsW9ecZEbFaVtXq6ssHhXmqtvTPLPBTCkt7mSTVLlaVpTqbYXacLa2UVFrhdTmrJoJK0otlZZjVTiLIWzWYt+1qKs5VnIVRjCSjqPaaqSVWk0kjzkSUrQpS53hsixHRg=="
-  },
   {
    "post": "ig/kloperisos/18123738871998751",
    "h": [
@@ -10457,6 +10418,44 @@
     "2e0ce163136e5c1c"
    ],
    "a": "sSjM1EOe8SqjxST5oy1YX1yWUrSkRiKtrJlTxyx605qTpNCsbHuvyKUTSNITjGZlhJ4LuxEas2JM5ae1uhpYjGVNpmNtGpKdpdwaG1ZkKfNbNEltE7akCqbUW7lWxem0KVnVNrNG7mMQGh/BCb2aFqbC59WMLGubJd00J95K46YN05Rw44qUQjqz7qRdaeZF/KK5lXMuRBO5qGPqpNJaLZROISpvt1SZqVNqpvVWWqQnCY2RNGbr29XurplNbTcSs0QtVEx7lLVGpTxJ59Q7E7M4Tf+rBszEbtmbciIl1rGqbFPF6dIaLeeMdVeGWuskSJulZlOX3GYkHTNj1ZhIV3KpLsIX1s5dKaqdzmQt1pbZdmhrsmcVu4repVnIqFXupIVSWZo6snVlT8LTWaWkWHUim9WpSVEr7pQRy81Vpux3OlKto9ZOKaVZ2F+pdtKrLFhVNpSKSsUnVZqtpapUVZJKK5NyPanUVkfdtnHJirIV1SsacieeGvXRZ+iathlaZCfJl1ZpNfO6HIyCanNZnZVuetelpVBT04mIlmxrnlJlZUuSpThyupl1xWSqnlV5xHM5zWou2V0sJGbCEbvqVpWKa/UUWmmKGe+XsGpu"
+  },
+  {
+   "post": "ig/crugomem/17930032302201034",
+   "h": [
+    "39bafa338d9397a3",
+    "0607831397878627",
+    "0607830b93938723",
+    "0607830b93938723",
+    "06878383938387a3",
+    "b291918687838988",
+    "86c3b3b287878b88",
+    "92e3e3a224878793",
+    "8ea4e3a2a485979b",
+    "86e6a3a224071712",
+    "86a5e3b2b487878b",
+    "8484a7a7a687878b",
+    "8484a6a39686878b",
+    "8684a3939286878b",
+    "868482d391878383",
+    "86c2c3d3d286878b",
+    "86d2d39399c6838b",
+    "86d2f3919987838b",
+    "86d6d19991838389",
+    "86d6c7d3d2c6c387",
+    "84d4f0d89383c3c9",
+    "86f0f1d98b83c3cb",
+    "d6f0d999cbc3cbcb",
+    "96b1999986868f8a",
+    "96b3b3938b86878a",
+    "84a0aa8b8696d6c2",
+    "8389d990b0928381",
+    "8389999890928381",
+    "8389999899988a83",
+    "868392b0b1b11d04",
+    "859bb1b1b1b60603",
+    "8692b2a0a18d0602"
+   ],
+   "a": "Hk48s7tlTYmSmiZseJLftcxioo282VeNCkS4KmJxNatWB41uklRSjaA2XdPdJoKbTEwyhRne6ipyVbSvT6fdUmtrlJxaKaVSSqUuSVzNhSyj2sVq4bGQZlXEahuy1A05oU5KsllFItq0dSy81otV/EmjUhYX+apv5ZJpo4gYwxyKw7STIFrObXxlS5ixPVtLdMKxsE4vpaVdiipc5S3esnRbg5cVN4optHqdxmvScGRJH6XM1GVjCphVjKM+wmYN4fJLOQ2uWx+zdNKjanIrE1WJJrfUSFTFotLpbiS3xNnRNXpNXOulBGpCm1jFvbYmaUUbxcg5lBs="
   }
  ],
  "short": [
@@ -10592,6 +10591,8 @@
   "ig/matvey_goshov/18109474871639714",
   "ig/crugomem/18129880591921969",
   "ig/crugomem/18365922862216042",
-  "ig/crugomem/18061683644802585"
+  "ig/crugomem/18061683644802585",
+  "ig/cool_kryg/18213243838331660",
+  "ig/crugomem/17887787514652353"
  ]
 }

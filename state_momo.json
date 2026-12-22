@@ -315,7 +315,8 @@
   "ig/tapoch_kaa/18137541127615220",
   "ig/crugomem/17901912477413218",
   "ig/crugomem/18030747872941305",
-  "ig/crugomem/17925312096533339"
+  "ig/crugomem/17925312096533339",
+  "ig/kloperisos/18163411108467329"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -634,7 +635,8 @@
   "192c320262aaebd2",
   "96213170d4c8a1e6",
   "e0926d6ddc9cd8d8",
-  "f8b43484968c86c4"
+  "f8b43484968c86c4",
+  "e1439bcbcdcc86f4"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2687,63 +2689,23 @@
    "media_id": "18061018367606048",
    "link": "https://www.instagram.com/reel/DhQaKFXtKnr/",
    "time": "2026-12-22 16:41"
+  },
+  {
+   "post": "ig/crugomem/17925312096533339",
+   "media_id": "18112540784321007",
+   "link": "https://www.instagram.com/reel/DhQg8oLhRdu/",
+   "time": "2026-12-22 17:41"
   }
  ],
  "token_checked": "2026-12-22",
- "runs": 279,
+ "runs": 280,
  "ready": {
-  "cid": "17960554650055818",
-  "post": "ig/crugomem/17925312096533339",
-  "caption": "POV: вызвал полицию по кнопке",
-  "at": 1797958006.3107724
+  "cid": "17960566965055818",
+  "post": "ig/kloperisos/18163411108467329",
+  "caption": "POV: зашел в аптеку за странным",
+  "at": 1797961593.019456
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18197518969402801",
-   "h": [
-    "733332333731b3c7",
-    "e0f4fafcff2d66e2",
-    "000002e8f8d8e0e0",
-    "e0c2c0f2f0f0f8e6",
-    "fcfcf670f9d8fcfc",
-    "80898dd8dafaf1f8",
-    "1c4c2f392929cac4",
-    "1c4e3d306949da24",
-    "1c6e3d386d6dca44",
-    "1c4e3d3c6949dad4",
-    "1c4e3f396869da42",
-    "1c1c6f396249db52",
-    "1c9c4f397249db52",
-    "0e4e2f1c2d2c6968",
-    "389d5d79525bd294",
-    "f878646c7892f0a8",
-    "f8706460f0b0f0f4",
-    "9f8f9a92dcf4e0f0",
-    "0f079b9a9cf462f8",
-    "0f27121ab4b46394",
-    "45231a1ab4b463d0",
-    "4d23121ab4b473c8",
-    "e0b1898ddeda6ae1",
-    "e8b399899eda6aa5",
-    "e8b2898ddeda5aa1",
-    "f0b389899edaeab9",
-    "e2b1898ddada66d9",
-    "f0a6998b9fdacea5",
-    "f0a091898fdbcaac",
-    "f024319b9adbaeac",
-    "f044011b1a98aca8",
-    "f044219b1a9baca8",
-    "f40f079b1a99acac",
-    "3c07931a9ab5ac6a",
-    "fef88e83898dddda",
-    "7806121a1ab5b562",
-    "1e0e3434366ae9e4",
-    "b04b27343a7af9a6",
-    "f0cb27343c3af9a4",
-    "f81f26363cb2d9e4"
-   ],
-   "a": "AABTo2ZWDO2wVNkayiktR4fVjTq2FJJKa9lIvZ2r5baSQoVW3JS3XXupKXvaJrda1XR1mzpmbVpLuYjGWad3alSnuBUnaQrpUqqtVdYUrcV7onLWK2FeaauslJTEUtZWLuublWg6WKsqWrXVrbVWKnqKa1uWumqjpe6aWKyVci2Z4zBW1irPGqilU8I0jYtlqWtYK3IitdRyUmZNm1JtrsWVainmXreWzcTymisp1tJMNbUoxJOUdS2Na6Tb2sQaOjflil31IvpUhZMZTjoxpZXqqla9VWQrSJeXFmSyU0qbRCOFYvJcxEk5M6uMpc+q8haM6TlUWStuOYrEZV5kqVmTMlMm3Mq518al9WaumlzGVKWzWotZq61UlwpiVUu1VtKljEt7Ki8Vp4+UFFXNam/lWprySik31Ghqxw=="
-  },
   {
    "post": "ig/bersokrug/18133980884490070",
    "h": [
@@ -11055,6 +11017,60 @@
     "7e367c30383e1c58"
    ],
    "a": "UaVsyoOysVRjLdjGrrqWkEVrmlq8xc8g0dkjd06CtI3zzSc1lkpOu0qLuVXmiNp2Ma5sm61y06xvA16de8rJV7S5XihZktVtqrIV5Wt4sJrb5WVrO1zipB4aSBWzSuqsKXSqumUs0dgUs1dLLquaEnWpxhK1bVmk6HS3mh3PWA2R0rM2p8ojtWnF2CrYdkqZtQZKE7UwhsQ8mXNLWe6mqLcxmY+jeps0bUXYs1AKxVCL8De/TGG2xk+xczPYzi6VU0mpchBlqa5UQQWMUaqpUZrMNID8aZNybb9WUytNKVXWjqSkW0uaKW0yHi3E1FFakrRWRa1Srbwqa0lXlzRaKROdqZZoKpbcqDZfg9hjOlymOsxGac2mNjJhonZ7K16NU34hP844t1TLU6TiWT1bVbIibIxRsstaVsW3DKF+nol2MwnNjElZhZFCrrnWZotxLRxW46tKbUqWNdssJMsYnYs9V+Kr1eU6kkpEdW0qBX12zayC1izb52Za1ZwqZ62cSR2ZLSZD5fbai5NpJJzMEmJFYLtTp0tdqrUsMpPOVUWts66AKbuidNx6Tmoz1S6Ky2pjldxKtuUttUYcmeO8lQ=="
+  },
+  {
+   "post": "ig/kloperisos/18163411108467329",
+   "h": [
+    "c7e76f2f7d35352d",
+    "352d939b9e9e1607",
+    "c11dcdcdcdcf8f0b",
+    "e24909c9c9cfcf0f",
+    "879919899bdb8e0a",
+    "0776763636bc1416",
+    "266666262c3c3436",
+    "cdcd4d6e6c3c3426",
+    "cd4d4e6c383c260e",
+    "cdcd4e6c783c240e",
+    "cccc4e6e683c3c26",
+    "0f66e6262e3c3c34",
+    "2273133336163535",
+    "6767272727363535",
+    "33226270e99331fd",
+    "23626069eb9b3bfb",
+    "6363933179583f31",
+    "316373133b3b1333",
+    "2767630337b61617",
+    "0f4f4f0727ae0e06",
+    "0b4f4f0f07ae0c04",
+    "1b4f4f0f07ae0e24",
+    "9a4f4f0f07ae0e24",
+    "9a4f4f0f0f2c0c0c",
+    "125a4e0e0e0c0c2c",
+    "339b1e1e0e4c0c0c",
+    "379b9e1e0e4c0c2c",
+    "379b9e1e0e4c0c2c",
+    "171e1e1e0e4c0c0c",
+    "175e9e1e1e5c0c0c",
+    "1a1e1e1e0e4c0c0c",
+    "1a5e0e0e0e0c0c2c",
+    "9a4f4e0e0e0c0c2c",
+    "8a4f4f0f0f2e0e06",
+    "0f4f4f0f0fae0616",
+    "0d27278787860606",
+    "c7030b8f87868b0a",
+    "1327278393b39312",
+    "9933339319bd9919",
+    "9839335313bd9d19",
+    "9839315199bd9d1d",
+    "59993139999c8c9d",
+    "5989392989998989",
+    "c98919a989d9c989",
+    "c9811989c9d9c989",
+    "a9c11919c9c9c989",
+    "a9c11919c9c9c989",
+    "ebe19919c9c9c9c9"
+   ],
+   "a": "yoyjdpU57tllrllxllLKp1UZpm1dL4w24kK1bGprKp3F4aqjLBoTZqPaozVUSeuis9Jsea211cZKiBN/rETUs2G+T0y0k1K7pDGafKkkWooS4as4NIZsvZRjyprpUdZms04qtbXSSZvMeQdOKDUr+cbGlXZiWhWss1bJRkvHtDmyIpzJR75jqTgvvnQbVVUSzerlDbwyMjWUmntMu8KpVhbFLZuUrsfYtIdpdCsT1KGKHmMNaTG2bcq0NcNSXsxyaaXGjJVLOLeqW9b0idG+KjmSgqDVRKCy2nRnXaW65uFJy7KotmKvlVXC7NK2rFM7WuWsOMuGfYOWLDLb7mXtVo4qFZFTKvDEz1Y13MxJ446KY2WIzZSUTqqyVqnMWDnMrNbDRmIsbX2Vsh5ZMuaVCWlWhq05ja5zRYpxU5ymPJVSia1mxbaR4WqarWzW9mlic90S5yqklVGoGlmuIl7oNd3KRbVpRpa5OD1K67GYIm6dZXWzZRqaRaRMnsRrUsulNNh1XIqntTV6fA=="
   }
  ],
  "short": [

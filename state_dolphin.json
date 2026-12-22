@@ -293,7 +293,8 @@
   "ig/matvey_goshov/18136888126832428",
   "ig/crugomem/17973823626211193",
   "ig/matvey_goshov/17915738370309511",
-  "ig/krugooc/17974420728029448"
+  "ig/krugooc/17974420728029448",
+  "ig/cool_kryg/18144724687618374"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -589,7 +590,8 @@
   "4c45271e262798e0",
   "f0e666654f5f1ee0",
   "0856454c6cf87c7c",
-  "e4c6cdc5c7c746e0"
+  "e4c6cdc5c7c746e0",
+  "e4e667ed6779b8b8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2486,67 +2488,27 @@
    "media_id": "18151893331564663",
    "link": "https://www.instagram.com/reel/DhQadE6t0ol/",
    "time": "2026-12-22 16:41"
+  },
+  {
+   "post": "ig/krugooc/17974420728029448",
+   "media_id": "17949246294385077",
+   "link": "https://www.instagram.com/reel/DhQhED1BAnn/",
+   "time": "2026-12-22 17:41"
   }
  ],
- "runs": 278,
+ "runs": 279,
  "token_checked": "2026-12-22",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18119806522946617",
-  "post": "ig/krugooc/17974420728029448",
-  "caption": "POV: дрон решил стать истребителем",
-  "at": 1797958071.7984061
+  "cid": "18119821762946617",
+  "post": "ig/cool_kryg/18144724687618374",
+  "caption": "Когда операция прошла успешно",
+  "at": 1797961778.5226078
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18041959034899837",
-   "h": [
-    "7070737279099109",
-    "f1c183c0929a1b19",
-    "69212123868cc8ca",
-    "0626a262a3c19959",
-    "ddcfce07074b4b69",
-    "e68207876b63614b",
-    "e782078b6b63614b",
-    "dec4070f4e4a6b4b",
-    "64662230b0b09091",
-    "d98e5e1f7f7deaea",
-    "3c3cbbc0e9edc3c3",
-    "3bd3786d339623c7",
-    "c6c60727a7b6b701",
-    "cece0d0fc79eecce",
-    "eb67e706274b0f9e",
-    "fb4fef070e4e9397",
-    "eded67a347274d43",
-    "2f7c39e4f11478c4",
-    "7391d082873d61cd",
-    "2585d37575e55cdc",
-    "3177333c1f1bb9b9",
-    "1d9c8f8fcd9cc88c",
-    "e76feac7e690a405",
-    "efb79addfcc60ee8",
-    "77a2337241517733",
-    "7019796ba60c5950",
-    "f0a3c3c66542332f",
-    "c38eb459d98c0c26",
-    "a3c3c4e793af991e",
-    "c5fe36c38617c38e",
-    "e4eda98acecd4b49",
-    "e0e6c770683536a5",
-    "156c7cdfedc4c493",
-    "14247cd3fabfd713",
-    "7c3c6cfcb1f27fb7",
-    "f27292d063ccb767",
-    "f232c8e1e6669376",
-    "137da5ff86b3fd8e",
-    "4cc5b50c84fe080d",
-    "5919cb6bcc4c2387"
-   ],
-   "a": "lUQOm7FkZqqUWdWyKktV3SqnSHDVXJGnplIvmVnttlIbpwk01aS4GGcjFm+oee2G1nCcJGfZK7XM8hVr+umk3FuTKSbk6VlLhblKNjldXqqaVGfUoBmVqUgONWJKVI2tY2tO3rOQ2vW0Ts2GSzm1DW7a0rEpR7pm1OubbPK5TZutYauiG1VV7qojNUzU4KmqG1lWnIhSKW3WhLlfbbbW4CtdVZTiRw4p0borbZpSK6dtQJtZY1U0qomt3PEiJQdbqArW6IYze8y1Ncq5LRfW4lLNqTXW4iirXZC6RNB2LalTH6TWKblWwsrOnTV2oZtOTTviVZLJ7aZrzBa7r0XUemqrtZXqSkE7mlZUL6u4pbFWVquRq6dWyoZN1Ta5kstBbGxVOppuq+HUnKleXWZ2Xdv+qZ1UU8vuL1nUsw=="
-  },
   {
    "post": "ig/bersokrug/18047654717834642",
    "h": [
@@ -10847,6 +10809,60 @@
     "96998692e0704008"
    ],
    "a": "lmFJaak11JeVLGlUEmlqEj7rxd1WyyqSKy6apdXiqlFKHkXTG0qpkhYlzFzqrRXSFS3VnLJjKjFhWdKwFUILb0KdyZiicnlnijBGzFy6pL2szFtyiqX0rElCtbymnKV4W0sSR623Uq4Wy2VVi6lVVyVrakpQ86bMGCUPda2MLnTZ4TYyelk0D+OGR2uiRJwyYy2TzSrKXWo2vUkx1szRVJxCK6W0lEpLJq2lpcIwOGHrmtTVSm9xk9RsKdKUQ1JsbFwLIxPaqZRRKw4D6JVdrhptrdQWkqlt14xipVnarVhaMaZlrK5Z2dp2k6W0msJYlyy6IczWa2bwpF1LHJtjZIzbMTbPig=="
+  },
+  {
+   "post": "ig/cool_kryg/18144724687618374",
+   "h": [
+    "664f8e4ee7b3da2d",
+    "63c7cecee6b1de6c",
+    "65c7cecfc7b1da6c",
+    "62c7cece6fb1da6c",
+    "68d1d3e365b1d8ec",
+    "ecd4d0d060b89cec",
+    "e8f1d0f060b19bee",
+    "f9f1d2f160b1daec",
+    "f079d0d064b4d9ce",
+    "f2f9f9f064b0d9ee",
+    "f9f871f062f2d8ed",
+    "f978f1f263f3d8cc",
+    "f4fa74f8f870b8dc",
+    "b4f870d9d160b1d8",
+    "b3f163e7c46cb9d9",
+    "b3f165cbce6cbcdc",
+    "f1f873e1e666b6de",
+    "b1f871f3e666b6da",
+    "b4f871736366b6da",
+    "b4f871726367b6da",
+    "b1f971726366b6da",
+    "b3f272616664b4d8",
+    "b1f9737066e6b6da",
+    "b4f870d35363b3d8",
+    "b8f1e1c647ebf399",
+    "b9f161c1e1e0ec9c",
+    "b4f0f4d171b1b9f9",
+    "b5f976d2fa60fabc",
+    "b5f9f6d2536cbc9c",
+    "ad9ccc4667b0b89c",
+    "bdf1f632f2d8dcec",
+    "b5f8f73b3bf0f8ec",
+    "b4b8f7fbfbf4fadc",
+    "6af1eeb6f0c46670",
+    "69e1eef6f4d87d70",
+    "d2e2dcecea90c060",
+    "cef8fc7b69fde2f0",
+    "67f87f39f4fc70f8",
+    "6dcedd7c7478edbe",
+    "7d3e1c9a9cd86cee",
+    "76371e9a9d984dee",
+    "761f1edbdd4caef7",
+    "76579e5a4b6da6f7",
+    "777edc5a7ef8ede7",
+    "777eec9a777cece6",
+    "7f7edc586df86ce6",
+    "7f5edc787df8ece6",
+    "7f5edc787bf86de6"
+   ],
+   "a": "sYrJJctaLuPWXLSJTDcJapzEslhJJya5pVyU41JdrqIx28stY7qYFbNg1qpmZdna7GG2nE2iOFXmslOJCXa0TAZ1bEqWrrpV5JyhrlozLWvGjVmaKKZWUa1GNTFShqzhUz7W3CNVUsrIaym1l1ltuqtlumxV5SpKZY2WUm0zvIRTSTaLKczMsldqqpRyTYeyCUGVntoqeNQnbraJU2+t1IczrazSZ1zSo0laPa2+XHZM0bosZTqZZkSqIlW0qmSJmVRLk6p0NKuaKXVSDCmEVnuFR0q8mDFTzy3VqkqaMUlnu7FUTqNKU+OsJUnMrbpURiohzfMS2pasrZJWRpNeSq01dKpLya3CUiV22quWVWfoCVbKrlVutp1McVfzPIiyLMmzNvYmTdkYjZFyI7JnrV6WpWiMCrFF5q0Zc5oSFlHlrJKpCVlU1YkrlpTUFhkpxo0qcl1VtG3HxKxtq9RSrGkralLT1KyWW9nNKnQtLlTbZmaasXV3ygkTVM0LJ3TRpmTRUima10RaW4qU"
   }
  ],
  "short": [
