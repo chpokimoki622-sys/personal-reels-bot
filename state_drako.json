@@ -226,7 +226,8 @@
   "ig/crugomem/18135671210515315",
   "ig/krugooc/18136053565700760",
   "ig/tapoch_kaa/18279051730305429",
-  "ig/crugomem/18092839850291596"
+  "ig/crugomem/18092839850291596",
+  "ig/matvey_goshov/17973712140246299"
  ],
  "hashes": [
   "181c181818183c30",
@@ -455,7 +456,8 @@
   "e0b616596c09bc8c",
   "f0d85c1e3379eed8",
   "39785b1d5cb8f061",
-  "8663c1e0701d2d98"
+  "8663c1e0701d2d98",
+  "0e768d9b91c16139"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -696,7 +698,10 @@
   "ig/crugomem/18146233381714651",
   "ig/moatdipamir/18169597324491915",
   "ig/lampkrug/18093194771292226",
-  "ig/tapoch_kaa/18139221058824695"
+  "ig/tapoch_kaa/18139221058824695",
+  "ig/crugomem/18108869381646360",
+  "ig/crugomem/18140242939678170",
+  "ig/crugomem/18135763987888317"
  ],
  "posted": [
   {
@@ -2000,48 +2005,23 @@
    "media_id": "17953489134068402",
    "link": "https://www.instagram.com/reel/DhQMRSEhwz9/",
    "time": "2026-12-22 14:41"
+  },
+  {
+   "post": "ig/crugomem/18092839850291596",
+   "media_id": "18125785766279713",
+   "link": "https://www.instagram.com/reel/DhQT6JMzCsH/",
+   "time": "2026-12-22 15:41"
   }
  ],
- "runs": 250,
+ "runs": 251,
  "token_checked": "2026-12-22",
  "ready": {
-  "cid": "18007219862840354",
-  "post": "ig/crugomem/18092839850291596",
-  "caption": "Когда пришлось быть трезвым в своё время",
-  "at": 1797951171.4406118
+  "cid": "18007233965840354",
+  "post": "ig/matvey_goshov/17973712140246299",
+  "caption": "Когда приготовила рассольник по-особому",
+  "at": 1797954678.8106673
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18106248140041020",
-   "h": [
-    "3323a2a222331dc5",
-    "230392e2261707c3",
-    "2333e2a2263717c3",
-    "2323e2821e1717c3",
-    "3363a28e0a3317c3",
-    "29cbca981a3317c3",
-    "2999d2b82a2717c3",
-    "31a1eac82a2707c3",
-    "4181a2b03a1717c3",
-    "c4d48d45520d0c3c",
-    "e6eece49594b0a2f",
-    "e6e6ede65c54361f",
-    "e6e6e75938ac841f",
-    "e6e6a731784c2c3f",
-    "f2d2a02d664c0c8e",
-    "d2d2923524681cbe",
-    "e7e7e769594706ae",
-    "74a4b1b9edcdd930",
-    "74f4b1b9f1ddd958",
-    "74b4999189cd4d6e",
-    "74b489c9e1b53533",
-    "74b5918b4c8dcdcc",
-    "74bc9595c697d7ce",
-    "7cb49194b5b495cf",
-    "34f5f089cc074ddd"
-   ],
-   "a": "tqnrVhy5W14tt5PptFXisrvoD0tdbUayzeQi81uo4eLiVL4dtK5VSbZOK1XXq6sVReugvFfPuOmWGy5iml3lojNNYxqWFEOtatFrg5XezmgyskvjNdWcblIrM+m7lCQ9k9KlPWr3kuLFmk0tRk2z4lxHyb4jHSUn1GyOujPFZbVKmi3nO20YHlIJlZKWVKdsTZc5zbbatmtFpCnlktqTEvTSSudLLZnyZMnWEkzrOauWRqwpSSmSlkbcKanpVMVU"
-  },
   {
    "post": "ig/kloperisos/18120434399009752",
    "h": [
@@ -10399,6 +10379,43 @@
     "b9b939c8ccf6970f"
    ],
    "a": "FkltVpqvZ3CdornpUl4l08osnig6lnXqze37VaC4hc1OcjajPBVDRFmapoXH2c4+OW2ya2yTM8m6Ts0oX5GgJXpvrdLV0ypJhbPytqutWMffGJpjUmdiu62MUrtteFKXRG4pOZan9VgqioknVGMrshSPa5hWdJu7hQVKK6Vcycsck2owkjBlz0A0pWppkZQu8gXL+CBj/5feKBlXo8BUXUqx0WqtlhpO5qG6t1VMqqeV0XWaGk9qOJnMonFBa4u8dBOHTBRPqaPClC050m4+Y4uDtRxSx+4was6FYh2tqrIl3dIcFE+tYILbVgesDHdw2/C1g0q4VBMqzmJji5nVnC1EXkOqupW/Wg7kYKvSKg/VwELmJUnwuV8+sB5doSI7SnK1Z1XKmqelFcqld0eYPOqzTXM2RcXevUqSea2zVaqlSKq1SK4yF4oPPSz10JOpSueNKlJZLZ3KYkVG1rkzOKCSipzVzm1EgjF6x1W6G17aHSVr+pRPaKqxlUyyvkwfpoXV2urxbeqUHsVXarmqtAVvbsJRHKqR+HFVbOLTQ4m8LS3mVH8="
+  },
+  {
+   "post": "ig/matvey_goshov/17973712140246299",
+   "h": [
+    "33338bc303133316",
+    "19d94959d99b1303",
+    "c0e387672f38303c",
+    "4ee7e1d1d0708131",
+    "62fbbb72f4f7c9c4",
+    "ce11e0f2c2863ac1",
+    "55253979d28b8b03",
+    "48a3a3650424270f",
+    "ebe6664a4a3e363e",
+    "7ae1f62602d2e2e2",
+    "15a4c8c911545c3c",
+    "245353311216970f",
+    "6746094b4f0b1f3f",
+    "e6492d2f0f1fde7e",
+    "3291860b033737cf",
+    "382034373617cf4e",
+    "6ce6d2585c4d2ef8",
+    "72563231e1e63a24",
+    "cf94755e9bbde080",
+    "303c6467adf88196",
+    "7b4bc8c888800be4",
+    "4e2425278c8ec6e6",
+    "870531f0641cae63",
+    "e4cdce8fe6476b38",
+    "989849c7c6726226",
+    "d9ac67623a2223c3",
+    "899c1f999cd62866",
+    "3ab898999f171703",
+    "1c183e3efafc7978",
+    "5d6d6f5e753b0d0b",
+    "337991d1e33991c8"
+   ],
+   "a": "jSYWr2bjalmrXNWpsEa1ME6zTWfWGrCZSXqzJbNwlEqapW3FrTpWk1vZpiY5ZKaLxHlbEOLyxWFUyyXcKra6vNxqnWxlKaIykxJubYyyS50xZahKs0zFsrCN97icO1q044oxWUqmtcTYctOKRhWpL3jmpR3risZnMKRJU29Js6iM+Vqqt2S0cY7EUzotTS9z3OA0NytJTonTpkTfsUyMNjxz65gxz04juFTNa7OxLJUcXONBc63Gom3SscviFCyp44pdSZIWz3EYr8dkxbrlRli7xyrLnK+iFlKq1VcptOaJxTSzyjZzWCyNBlbtKCqlYk3Zrg=="
   }
  ],
  "short": [
