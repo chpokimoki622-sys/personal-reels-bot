@@ -174,7 +174,8 @@
   "ig/tapoch_kaa/18192709942417825",
   "ig/matvey_goshov/18085587992380910",
   "ig/crugomem/18129561127984427",
-  "ig/kloperisos/18460039750125063"
+  "ig/kloperisos/18460039750125063",
+  "ig/crugomem/18392777761235784"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -351,7 +352,8 @@
   "3773d3d393935b1a",
   "146797997c7e37a6",
   "bcb230408182c0e0",
-  "e1c080b19ccce412"
+  "e1c080b19ccce412",
+  "b0b2b333113d3cbc"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -566,7 +568,16 @@
   "ig/wedmydblya/18041121650660375",
   "ig/crugomem/17960534871317217",
   "ig/kloperisos/18104008991403446",
-  "ig/kloperisos/18656897947025844"
+  "ig/kloperisos/18656897947025844",
+  "ig/crugomem/18185346901447011",
+  "ig/crugomem/18118766078266973",
+  "ig/crugomem/18110568944145113",
+  "ig/crugomem/18136975024750037",
+  "ig/crugomem/18122638649111748",
+  "ig/crugomem/17916652098657406",
+  "ig/crugomem/18136433269770122",
+  "ig/crugomem/18436055899152384",
+  "ig/crugomem/18124977895952635"
  ],
  "posted": [
   {
@@ -1552,9 +1563,15 @@
    "media_id": "17918601777482378",
    "link": "https://www.instagram.com/reel/DhQgglihYUT/",
    "time": "2026-12-22 17:40"
+  },
+  {
+   "post": "ig/kloperisos/18460039750125063",
+   "media_id": "18140479628509803",
+   "link": "https://www.instagram.com/reel/DhQnbJFqHLR/",
+   "time": "2026-12-22 18:40"
   }
  ],
- "runs": 170,
+ "runs": 171,
  "token_checked": "2026-12-22",
  "frames": [
   {
@@ -9119,13 +9136,59 @@
     "c3e63f577c3d0f7e"
    ],
    "a": "q4iKt2fT1Uyiu5rUrStrsk9SjG11aYJVW7xYtqdjWIkkQVSxrU6pNFmtMtvWHnAls7qNZUsc3tISxWRnjat3jYF0nRhzy4w1ObnVRjoPxdz1pDqhDeF1QlLSKqlOO+rUmU+cSLdUibRgO2prQXYtnRynFlvdCdlkwtK0ik8tqLJabCzLxpY1JMLdXCmxcj2RW6tOlbVS81QdKWOqxdSuQbNi2rXdWFTbwkarYFWTtM4iNSO9mkLY2pWmLmZlzYq5SH2kTFPCmXR6h1Ym4tixMMZKJcmj1tjWPq02G6klznpGimujdjWY0DVFMrVXTVvbqyzESUNJG7Y4J+2awXQWE6ace247pg=="
+  },
+  {
+   "post": "ig/crugomem/18392777761235784",
+   "h": [
+    "38787833ddb7a7b3",
+    "71696931313426e6",
+    "1f33834343569713",
+    "1b536363232b8ba3",
+    "1b5363632b2b8ba3",
+    "37e3e3c36b120723",
+    "33636131690b8bb3",
+    "73636171692b83b3",
+    "536363634b4b83b3",
+    "736363614b4b83b3",
+    "61c1e36232216c6e",
+    "6969613333616cec",
+    "7169693333706cee",
+    "7169693333306cec",
+    "9c969acb4fd95b4e",
+    "60c18c983c646c0c",
+    "90234e527273e1a6",
+    "2062cc9a327371b4",
+    "b8f4e6f27a6a2298",
+    "bc3a3c1c5ecac8d8",
+    "341a1c9ee8e860e0",
+    "343a9c9e60e464f0",
+    "343b899a62e860a0",
+    "5438b49ee06864a0",
+    "d0d9191de0e864a0",
+    "d49a1c1de1e864b0",
+    "f4991c5c606864e0",
+    "bbedecccd89cd8e9",
+    "bbfdecccd89cd9e9",
+    "5bfcecc4d8cc8888",
+    "3e9649416173e1f1",
+    "993bd7e62fec8db5",
+    "389c78fc3cdada96",
+    "a2929181878f8983",
+    "cc0283c3c3cfcb8b",
+    "c686858683c3cfcf",
+    "a2a7878383878383",
+    "db99918786ce8686",
+    "8a9a8a8e879d8f8e",
+    "b393918586cece8e"
+   ],
+   "a": "q51KoLRGUruTXmsgbJk1RyXnbWHDWUq1nFoYafeWY6q1VZyyoWnyjm/xlq7OintrY+29lHUJojIl7ZaKa1VOYh3puXZhydlcWLIu8rgclgRm6qm11hUMSdeyKflrJlL8qdOWYVW8qlF9hbPWBXlIK0qKR1RZqZalU2phVIZWSzMllZDpWKZoyrKtt5qtdm1tM7afypa1SlpVSrunpGU7W2dxmFqNJbLFc6zMklipqWbWTGo6NRVWCtoVJfUwe9iupaZYySuj01qlt7TLVE3OVEtMJrKppdmZNqWPU6hTVkxNsVK1saxMU6uolNSgmde2Y2u+6duFbHpjHJnyysu0lLulJVnUSml1sk51pm8lCquRVqQ0U1rTUm6p3UootS0pmPBOZtWUQ2tG0qqlNqvY0iVluTRnpXFr"
   }
  ],
  "ready": {
-  "cid": "17958876669085116",
-  "post": "ig/kloperisos/18460039750125063",
-  "caption": "Когда досмотрел турецкий сериал",
-  "at": 1797961405.2555435
+  "cid": "17958890166085116",
+  "post": "ig/crugomem/18392777761235784",
+  "caption": "POV: детские мультики под другую музыку",
+  "at": 1797964988.2547853
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -9285,6 +9348,8 @@
   "ig/kloperisos/18355937896268790",
   "ig/funasta02/17961899547337040",
   "ig/cool_kryg/17979300168171727",
-  "ig/crugomem/18130747216916226"
+  "ig/crugomem/18130747216916226",
+  "ig/crugomem/18034735304878242",
+  "ig/crugomem/18088762298358519"
  ]
 }
