@@ -311,7 +311,8 @@
   "ig/reelvaultru/17952404862075370",
   "ig/wedmydblya/18208559230385828",
   "ig/krugooc/18073500995642575",
-  "ig/wedmydblya/18359490154265148"
+  "ig/wedmydblya/18359490154265148",
+  "ig/tapoch_kaa/18137541127615220"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -626,7 +627,8 @@
   "0745dcd476f8e869",
   "4969c88298106107",
   "d88cbcfc7c848ad0",
-  "18989dcbcbc9690b"
+  "18989dcbcbc9690b",
+  "192c320262aaebd2"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -936,7 +938,12 @@
   "ig/lampkrug/17996061302867424",
   "ig/crugomem/18384094975213256",
   "ig/wedmydblya/18397491148231747",
-  "ig/wedmydblya/18021429272987275"
+  "ig/wedmydblya/18021429272987275",
+  "ig/matvey_goshov/18140936941775244",
+  "ig/matvey_goshov/18035305124867170",
+  "ig/matvey_goshov/17981714349153613",
+  "ig/matvey_goshov/18109474871639714",
+  "ig/crugomem/18130747216916226"
  ],
  "posted": [
   {
@@ -2647,35 +2654,23 @@
    "media_id": "17924435211496020",
    "link": "https://www.instagram.com/reel/DhQFY5dQu4g/",
    "time": "2026-12-22 13:41"
+  },
+  {
+   "post": "ig/wedmydblya/18359490154265148",
+   "media_id": "18357531709254071",
+   "link": "https://www.instagram.com/reel/DhQL9dThK_i/",
+   "time": "2026-12-22 14:41"
   }
  ],
  "token_checked": "2026-12-22",
- "runs": 276,
+ "runs": 277,
  "ready": {
-  "cid": "17960509878055818",
-  "post": "ig/wedmydblya/18359490154265148",
-  "caption": "POV: решил сделать ремонт",
-  "at": 1797947005.0645375
+  "cid": "17960525949055818",
+  "post": "ig/tapoch_kaa/18137541127615220",
+  "caption": "Прическа на зиму для парней",
+  "at": 1797950687.6695225
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18082099370571640",
-   "h": [
-    "f8f8fcf8b9ffdcda",
-    "3030606060626040",
-    "67636b6b2d2f2e27",
-    "bebbb6b6bcbdb1b9",
-    "b8db5ac7c2cab997",
-    "f8f9dbcfced8ca74",
-    "1c1c363337131c3c",
-    "3c383d2d3331311d",
-    "cc1c1c0c3c32101c",
-    "5c1c1c343330191c",
-    "5e1e1a19181a081c",
-    "5c5c5c18989a999d"
-   ],
-   "a": "rKcxTSIexa2okpWCamVC8xWgKZ3myklLjghWd+s6KZ1WK5pcNCdEzOjcnWuS1m1i+xVmp9VsmZfmSlHVsqoNdQAAAAAAAGIrea1uZbRRqsatKVriLVU6yoyFxxo="
-  },
   {
    "post": "ig/bersokrug/17985721824122316",
    "h": [
@@ -10966,6 +10961,45 @@
     "4c0e26268cb13199"
    ],
    "a": "dump3omalACd0Wo3VRmsjGlhsmLLpUYLzVY5utU4JqWhv5tFSWvG1E/zOm0kkppZITZFzSlVqiJ15NaZ3qouWZvtlJWtTkRkKyt8+NVaUmYumTm1UuXlYnLXuVu2CqWmyrg9adX6SzOXvBRda5upqU1HokZUM1QOlKgKVtWsISfWUZqkSw0l0+OcUlalik+trEYys21cs0yUtmSpCikNw3GSpKykT0pfVTOmjJaxukq11RpCbC1lkbKs9XZYW7Xsc1qlLYqkehthvmqVVduVbb3QIi5P1mtJlSYK44WRai1p1g=="
+  },
+  {
+   "post": "ig/tapoch_kaa/18137541127615220",
+   "h": [
+    "146844183959e8ea",
+    "76ead36389afcfc9",
+    "96e8a860e1b39ee6",
+    "796920c0e64438d8",
+    "24a04242e2b4ecc8",
+    "36231c2c4c6c63e3",
+    "55699d70f2b1c4cd",
+    "35694c7172b0d4cc",
+    "5668107170c0c6f6",
+    "67e9b0d098f0e6c2",
+    "1c1ccc611c597353",
+    "781d873936676763",
+    "2c36061873333731",
+    "582e2333e66f6f33",
+    "597c66676cce4e67",
+    "682c2c3d66ee6f26",
+    "6c2c360134672727",
+    "3c3c14113427a7a7",
+    "6c6c4f0b316eee6f",
+    "266f294c181b1333",
+    "989d2d183327a733",
+    "595d19383367e7b3",
+    "dfd656450c381959",
+    "8e0a06e51c18d9d9",
+    "b032169830636367",
+    "30701f0b19793133",
+    "39281f032c4e1c18",
+    "9a1f0393b5657319",
+    "36320f068b836732",
+    "766a0f1e86cbe325",
+    "723a2f06cee76737",
+    "d090fc3c197b3999",
+    "9e8e8f5ddb8f9bcf"
+   ],
+   "a": "UiyJkyUJViGz6uzNzbqyQrytTE1peZKKqNJTlaW2EpuqgbUurZWWakrVbXXabCYvyRuyutBGJfWNbSarclStt10t2dmylqZ6TbZKDTSqpdW0MlMlypYzlBbobJN5eslOmciylFMurVN6U461KkZuYpVMEjVqqrguFatu7G2JKl7XXqaptFBdVYm62mWmbly6j6t6HWUdutJVY5uUdKojR8lkxFqFsSqlcYqK0CqllcUttWpa0VospVJJr7Yp21wV0id1SIqTdGoPtbZSuyxo2d9klmLbVNKyaV2lpcBam7F0ba6msVGKacF5ZE6ZmCw1uixEl9Tq0Ug6c3ZKqrZVh0plVimrRg=="
   }
  ],
  "short": [

@@ -170,7 +170,8 @@
   "ig/krugooc/17998380057115512",
   "ig/lampkrug/18145520512536026",
   "ig/wedmydblya/18107241062639070",
-  "ig/wedmydblya/18120020261027764"
+  "ig/wedmydblya/18120020261027764",
+  "ig/tapoch_kaa/18192709942417825"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -343,7 +344,8 @@
   "d0901a1a1b1b2ec7",
   "5ff3f9f8f870709c",
   "2d85d7e69899d31f",
-  "71b3a6642929690f"
+  "71b3a6642929690f",
+  "3773d3d393935b1a"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -555,7 +557,8 @@
   "ig/wedmydblya/18152276200585537",
   "ig/krugooc/18223770193358083",
   "ig/wedmydblya/18145315279723508",
-  "ig/wedmydblya/18041121650660375"
+  "ig/wedmydblya/18041121650660375",
+  "ig/crugomem/17960534871317217"
  ],
  "posted": [
   {
@@ -1517,9 +1520,15 @@
    "media_id": "18086819471360817",
    "link": "https://www.instagram.com/reel/DhQFDbNBTeZ/",
    "time": "2026-12-22 13:40"
+  },
+  {
+   "post": "ig/wedmydblya/18120020261027764",
+   "media_id": "18123736816972735",
+   "link": "https://www.instagram.com/reel/DhQL17UhFE_/",
+   "time": "2026-12-22 14:40"
   }
  ],
- "runs": 166,
+ "runs": 167,
  "token_checked": "2026-12-22",
  "frames": [
   {
@@ -8899,13 +8908,60 @@
     "1be36bf3e58d89e2"
    ],
    "a": "xcgLby0mPjfW0Wkp1HBr0iJ2lclaVqQ4yeY3jTNp3HJKxTcdmHLUobPCSHlujMulZbWaWu60KU/WEaxSsKaTlk05rE1SpxtbmSxTuyPGo5JZVWu5dVOkrlqhQyjVXDVbMlVJirexVI1NLDqTUlOro8S+ZVWYmOfR1itNxapcZ5OdphIrAcs+ZljcrmM9JtXEOrmONncjOd1rqtpTnU7HI5qlZlMp12zLhjjyyB128qkr91U1sgL1ZCqd6e42e9vDtZ5qoeVAEPMKvJvS1wRpg0Z6tIRRzSp2eqnlFptYGLJIsetls2ZpSWyf"
+  },
+  {
+   "post": "ig/tapoch_kaa/18192709942417825",
+   "h": [
+    "8e8ece9e1e1f0f1f",
+    "7969e9c98989cdcd",
+    "6d6f6fe7e7e5b5e7",
+    "cfcfcf4f4f471717",
+    "cfcf8f8fcf9f8793",
+    "934363070f8e66b7",
+    "594121430363b3d7",
+    "8d4d49834363b3d7",
+    "19930707c7e3778d",
+    "593983130387e333",
+    "58189901130103e1",
+    "581c8d0519010103",
+    "9ee620241950a181",
+    "15080a0310785854",
+    "434286874199f971",
+    "f8e120c881344cee",
+    "3ee6c60100023a38",
+    "88996146f00183c3",
+    "881a9ec83031fb90",
+    "c2031be83891c6ec",
+    "91101090c1cf1c60",
+    "4343632c3cc472e0",
+    "2496234345cc9bc9",
+    "66e6f38193f57e2d",
+    "d9c9c7868f5f1e9e",
+    "93938b93c72f1ece",
+    "2737119383370fc7",
+    "4e68219183731b87",
+    "a8cc2c9288398981",
+    "3dbd80c7de098220",
+    "ea888fcde222c00a",
+    "774a83898034323f",
+    "7ea1f150d4c48fc7",
+    "801874e00008c287",
+    "d1730363f1812303",
+    "c6660727c383030f",
+    "c393931331610367",
+    "ed99d9018c30c0c3",
+    "ec9859891830c1e3",
+    "b3eb031331e113c7",
+    "7323031361e18387"
+   ],
+   "a": "xhBz2ezOzTma3WcqpZWSd7XIoqcMVdoySUpRpLQks7Jw2Q2pasWrZqWkUhpeafWMLGVJU5qqSa+y1ma5227prEtlFltZo+7Ml1KUlfGqMmWOFZU6Y0YchW42Y9pzo45UNVmTmUumpl5NnZZq1VE5ryUvKy2Qys6WWUVtK6YmrV1p2vI4R3uXVqxUUkvTO2rOspYZdZqkSmlILbSWi0il5qRVm6vKRKVV0itUr9FSssVMqW0qkVa2lGopSUlevbZmqdBbi808tlaza5SkK2lKWtYgmFYlqUwplTSy7WjbXUm70od0ZalYL7UkO8tqWkVLWqmlVrXcpWS6NFOTVoqlVWxyWpnJQpGGXjlmaUnr2SWmlKRGnUqll9I6Wp2lVdJqUrLZUrXXbq2lKpGWnFRqbUUmSqm11rJcScnMJ6PWNa6RpA=="
   }
  ],
  "ready": {
-  "cid": "17958812481085116",
-  "post": "ig/wedmydblya/18120020261027764",
-  "caption": "POV: курьер перепутал метро с рестораном",
-  "at": 1797946942.3259082
+  "cid": "17958829245085116",
+  "post": "ig/tapoch_kaa/18192709942417825",
+  "caption": "POV: купил руль для телефона",
+  "at": 1797950553.3965542
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -9064,6 +9120,7 @@
   "ig/kloperisos/18123454283107948",
   "ig/kloperisos/18355937896268790",
   "ig/funasta02/17961899547337040",
-  "ig/cool_kryg/17979300168171727"
+  "ig/cool_kryg/17979300168171727",
+  "ig/crugomem/18130747216916226"
  ]
 }
