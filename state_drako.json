@@ -217,7 +217,8 @@
   "ig/menbomz67/17902119222397174",
   "ig/mellv1ew/18083391527403636",
   "ig/mellv1ew/18647968645008900",
-  "ig/mellv1ew/18035136731681854"
+  "ig/mellv1ew/18035136731681854",
+  "ig/krugo_dino/18474396709140835"
  ],
  "hashes": [
   "181c181818183c30",
@@ -437,7 +438,8 @@
   "9c3d79383c1de1a6",
   "1c66666654652f3c",
   "c0868201608c8ee6",
-  "f0d0bf337b23b396"
+  "f0d0bf337b23b396",
+  "9eb85b2386989e8c"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1920,67 +1922,23 @@
    "media_id": "18089378996331192",
    "link": "https://www.instagram.com/reel/DhOKDCKijEe/",
    "time": "2026-12-21 19:41"
+  },
+  {
+   "post": "ig/mellv1ew/18035136731681854",
+   "media_id": "17959130190344793",
+   "link": "https://www.instagram.com/reel/DhOQz3jiP6_/",
+   "time": "2026-12-22 05:41"
   }
  ],
- "runs": 240,
- "token_checked": "2026-12-21",
+ "runs": 241,
+ "token_checked": "2026-12-22",
  "ready": {
-  "cid": "18006983261840354",
-  "post": "ig/mellv1ew/18035136731681854",
-  "caption": "POV: ты объясняешь кассиру почему очередь",
-  "at": 1797882441.2077804
+  "cid": "18007088753840354",
+  "post": "ig/krugo_dino/18474396709140835",
+  "caption": "Когда не хочешь есть банан",
+  "at": 1797918450.568808
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/17892170490620878",
-   "h": [
-    "e468f2d7cece8eb7",
-    "c393ddcbc7e7c733",
-    "81bfe7e7e6e7cb07",
-    "640f93d37373321f",
-    "7e23276e7e36bede",
-    "4fe7e7e763737367",
-    "87869a9a9a9a9a86",
-    "83eb6b6b6b4bcfc3",
-    "616d45496d4d4dcd",
-    "216565214d45cdcd",
-    "21654545654fcfcb",
-    "5b71751d9d1c0c2e",
-    "5b793b1d9d1c2c2e",
-    "7b39391d9d0c2c2e",
-    "6b391b1d8d0c2c2e",
-    "6b191b1d8d0c2c2e",
-    "5b591b0d8d0c2c2e",
-    "5f5f3f0d8d0c2c2e",
-    "5a1a1a1a5b5e1f86",
-    "5a1a1a1a5a5e1e87",
-    "5d1d1d1d5f5f1cc6",
-    "5c1c3c1c5c5c1d45",
-    "5c1c1c1c5c5c1cc5",
-    "5c1c1c1c5c5c1dc5",
-    "5c5c1c1c5c5c1cc4",
-    "5c1c1c1c5c5c1cc4",
-    "5c1c1c1c5c5c1c84",
-    "5c1c1c1c5c5c1cc4",
-    "5b591b1d8d0c2c2e",
-    "3b193b3d9d0c2c2e",
-    "1b193b3d9d2c2c2e",
-    "5b59391d9d1c2c2e",
-    "5b71791d8d1c1c2e",
-    "4b6d6d0d8d0c0c0e",
-    "5b6735179f062626",
-    "54516321111d9d9d",
-    "52512501191dcd8d",
-    "12550555595d5d4d",
-    "1a0d051d1d5d4d4d",
-    "5f5e5a3b3b3a7c4f",
-    "9396968c8c868686",
-    "f272f6e4e2d2b2a6",
-    "39b13dac38b8a7e6",
-    "93931393a3e2230f"
-   ],
-   "a": "qebNipZVIw56sUVa6KR0zYpXHSpnydy0VXi6CVVeVrGr3uVv1mArk6hx1S5UBirVEa3KUnW8FgGplGtGGd7WeSeTXi1knnF1LbfHSJKSat2YY72WZimWwls0KetW1zUyqUUQq6NjTdh0nMornWhiH82UivJ1aA4VI3zSK4zYRMwjo5FWGSku03GkG0q0VcSq4oh/fKdPLbc5JVVS2qyxU2nUcjspZ5CLVlStvNCWIivdxbtllE5Ku7aN2nAj70x1bpO6uU0upVFQmLYsW2bZWkqzqsU1Tam21sg6pMUadHWrxnEqyrm1Uo1NleFKvspRJ856EsUtM85qdaVKDXHOKr/VWJ2FVrq1xspqo1xNssurKlYmotVZ260tldLm1Dx4z83QMrTbPeHrfDWm2tEjqmp9qZpUT5R3U9KSKa3BbRRkKKuFHTpWLbSL2rOtLVVkqlK6u8XoLUXNC2ZRis4="
-  },
   {
    "post": "ig/memiquality/17973978195193177",
    "h": [
@@ -10224,6 +10182,42 @@
     "62d2d6b3a7ee9747"
    ],
    "a": "nrqlVVvNZyrUWpLBKa+XZQkTrClz6Xa2pV5xzJs7VjG6yEq2pVqEpavd2Z0ke6aK0sgbJUyZJZe1rFphThuzxLeiTw1Gvivh6LiHXxkxI43MckbGkapY1ZYGJCfb0Gati2VZmC3KsDTFqseSq1xEeZsXog2zbkyRaY20XHR30w5Ki2Y5G5PTxK2lMhOxEmclSLqcTqJlWVGzDjLmTMpNXTLFjKKzJnVF+eJLWVO6kJqsbGmW2FFaaYzSriZDSyW2rYpJZUpqkj2hmWXlWBpIlbZGkyZqjYxypWJWtNPMZiqqypmQZQ1v57ouN8GdOV7q1mZC1a6aTS3ZxbJhbLshmVxW3izCenUcNMWqtTdqSJuZxpd0Kkp7q0wVU4mMKrewtXUoajCzVdZayscpq7GtVTKtUsZNGc1IM9NtKSweS1gpdeIk1IMr4w=="
+  },
+  {
+   "post": "ig/krugo_dino/18474396709140835",
+   "h": [
+    "7692970706062e2e",
+    "d2938307030c3d2d",
+    "58d9c14307083a2b",
+    "f29a83c747181872",
+    "f6b293c70e081a50",
+    "66b2b3878e081a30",
+    "f2b293c74e081250",
+    "cc6426868c183060",
+    "cc64660e9c193460",
+    "e466068e18302060",
+    "ec66068e1c342e6c",
+    "64260e1c186064f4",
+    "e60e1c3930c8c8c8",
+    "0e1c3960888080d1",
+    "0e3c306468e08791",
+    "0e1c382060c08483",
+    "0e3c307060f0b8b9",
+    "87276464346eaece",
+    "070e24a07319ddde",
+    "0e3c32306060c3c0",
+    "71e0c8d080888e83",
+    "ce9c38796068c0c0",
+    "ce6ece1c19216060",
+    "7cce664c1c192020",
+    "fcce4c1933206040",
+    "de6c4c1932206049",
+    "de4e4c1932206049",
+    "4e6e4e1c19202064",
+    "5e6e6e0e19102060",
+    "5e1e0f030c082821"
+   ],
+   "a": "pWxS46WES1qbpSxDpq6btCzNtzrIZk7lYq2mVPEURoucdWkpxiaENGuJMQutY3hWzSnuNTRm6JLbmIRLkbQhOU6scFZPkyPj1RYyySxFx7IzeYx2mHJnK9qSseTOCjGdMRzOyzGWY4UoNiWV2Go1lqQaqaVYMxfcqqVUWuTlLydxXJwZSmn3lsZRcy4j8ciKUa1IOlSbY6ivZRCWO1femofkmWlirDG2HtnjWjmKmWBmn2zVLEHSujfWYTWT3KqEbaNW9YNMOjLMs6SsU10Js7aqaTXTTClKlql2ZpYmqdpJNY7KWDRn5Y1d"
   }
  ],
  "short": [

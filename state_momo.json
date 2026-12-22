@@ -303,7 +303,8 @@
   "ig/playr.ok/18121713326078112",
   "ig/krugooc/17915199705482312",
   "ig/tapoch_kaa/18449753725194034",
-  "ig/menbomz67/18133431511846972"
+  "ig/menbomz67/18133431511846972",
+  "ig/funasta02/17961899547337040"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -610,7 +611,8 @@
   "e4ce9bb4b78782d2",
   "ccccccfcfccee8e4",
   "cd1e33333737ae32",
-  "8bcdd4d4cccf6db8"
+  "8bcdd4d4cccf6db8",
+  "c694d454c6e4f2d8"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -908,7 +910,9 @@
   "ig/spider_mem_fun/17972599031964131",
   "ig/reel_flux/18097014449271916",
   "ig/playr.ok/18113710454630099",
-  "ig/playr.ok/18222462952351606"
+  "ig/playr.ok/18222462952351606",
+  "ig/kloperisos/18123454283107948",
+  "ig/kloperisos/18355937896268790"
  ],
  "posted": [
   {
@@ -2571,45 +2575,23 @@
    "media_id": "18139809967707954",
    "link": "https://www.instagram.com/reel/DhOJzp-i_4X/",
    "time": "2026-12-21 19:41"
+  },
+  {
+   "post": "ig/menbomz67/18133431511846972",
+   "media_id": "18119653817034825",
+   "link": "https://www.instagram.com/reel/DhOQXcZCixS/",
+   "time": "2026-12-22 05:41"
   }
  ],
- "token_checked": "2026-12-21",
- "runs": 267,
+ "token_checked": "2026-12-22",
+ "runs": 268,
  "ready": {
-  "cid": "17960314194055818",
-  "post": "ig/menbomz67/18133431511846972",
-  "caption": "Когда пробуешь себя на роль автомеханика",
-  "at": 1797882208.0568151
+  "cid": "17960417157055818",
+  "post": "ig/funasta02/17961899547337040",
+  "caption": "POV: зашли с пацанами в качалку",
+  "at": 1797918339.181772
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18157775098536923",
-   "h": [
-    "b3b130323531b14f",
-    "bab9b8b225fd397d",
-    "5f5cdcd12edc1fae",
-    "352524842a76c707",
-    "bce2920287848202",
-    "4f63192971030637",
-    "66031401030000c1",
-    "46139401070000db",
-    "212dce0006434000",
-    "216d8e8242c74184",
-    "236dce824ac74140",
-    "0369ce8202574140",
-    "0369ce8242c3c120",
-    "0369ce8202d6c118",
-    "d6236c4c05474000",
-    "1e8f67b3a9a11906",
-    "1e0f3f9ac8e8eaec",
-    "3797f6745530456c",
-    "3637f6e4ad2481cc",
-    "37b6f7e6ac646583",
-    "37b6e4a62626a189",
-    "37b6b6ac2465818c"
-   ],
-   "a": "PUuvJUuatNBqKlcNKb7N17Z0VaHrLmmcFlWpcFOHNZ/q8C5gXVolrLLx3bhjRtG4Nj0OxqkVVc7ayKUzZ+aS4zylbRoxVcqQ1imtB5WaanBFzq0xUk4pn9Lo7HSpoV1Kkloq37VsypHUJydctIpVJao6tZQaydWBKT7MX1p9tqLreFWIvIc67FpQZWntp5hDl09roli5pl0lpPGTlCY626oOc2zMW/I0OE0brtfT"
-  },
   {
    "post": "ig/bersokrug/18343275028260523",
    "h": [
@@ -10900,6 +10882,38 @@
     "371fa690cdda3697"
    ],
    "a": "daGYTlIdpah5c+ewVEcuw+NwDQdKWJcvimXNjGmWZutavbJq5JWph3VmtgXLcrJ5y51UhnlNJrWaYveJQkGNTtq0pVLfJXIjrbmkTNDGJV62KUvdV3YsNylPQbVnpdx8Y6WQWpfTYqlZUpTK3lWZ0rMcXCubo6JMTHFMk0pvkTKxJG5bsZCxps5MlRlOC2Sl3dSz2FpvybSmUidtZkWXqpiK2PNc2aYmlytpUNbiRQ2nLmyncl6hGmeVbuUajZgilrqSOptydGVKxaUkSj1smajyrIWnPBXRWyIIr4ZOR6Msj1kdSyG1YrOidVxWUqWpq+YsWiGNtFrSnA=="
+  },
+  {
+   "post": "ig/funasta02/17961899547337040",
+   "h": [
+    "c2c5c4ccececed5d",
+    "8383c786878687c6",
+    "07e5199c8f09070c",
+    "d96c6c7161584e83",
+    "d2d6ccd5e96b63fb",
+    "3f373d195b9b9f1f",
+    "f7e373e7767ee175",
+    "6932333333f3e1f1",
+    "b7b7a484e6b7b3b6",
+    "68c5f9f9f0eccccd",
+    "f29292a484038193",
+    "c7c6c6c3c9c9c7e7",
+    "4266667676666476",
+    "77717c1a5a3e77c5",
+    "0e8dc6ce36b6cb99",
+    "d4d0b9b9d9dbf332",
+    "73c7e763938d2969",
+    "abe3e1c1c1c9cdc4",
+    "4f8fd3525ab03018",
+    "8d050dc9a6414320",
+    "c7e7e78bc9c9c3c7",
+    "199e9a9d9999f9a9",
+    "b1111919188c9c98",
+    "47272626672e6a72",
+    "3464d6d2cacca42c",
+    "9091d1d090b42fbe"
+   ],
+   "a": "6acSnSTYVnfbqK0HkZRMeacOsz5dwa+BY3GdespGJH1nMbLiyI61mqOFT3uSdZnKbjXs1tZxKdmWKtqUl5YkPKzQW8dJSdSxpVpXR6yoWomfVkG6s2RIzbZjWcSmch7JaoZMeaMylYOS4k1+puVK0FqNqXuHYaay1V3pDjYznNw3rEk5QtpaJQzMtqe1ZqUUh51aqtjZK/PVqAtDtByq6c3BTbLGWtrOalFvNbGqtFdMwGseyiox159NZY4uMlOyscjLWGytsbradA=="
   }
  ],
  "short": [

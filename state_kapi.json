@@ -162,7 +162,8 @@
   "ig/menbomz67/18102329057543627",
   "ig/mellv1ew/18087058367710894",
   "ig/tapoch_kaa/18043177424904846",
-  "ig/mellv1ew/18102667358194561"
+  "ig/mellv1ew/18102667358194561",
+  "ig/krugo_dino/18652917049024192"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -327,7 +328,8 @@
   "610b075f6e0fce8e",
   "5062e0e0ee80c0e0",
   "076b151c1c941dac",
-  "0e931d3c30327c78"
+  "0e931d3c30327c78",
+  "e8a6b0309c89d0f8"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -531,7 +533,11 @@
   "ig/reel_flux/17921519439466526",
   "ig/menbomz67/17950404624354816",
   "ig/reel_flux/18162468388499444",
-  "ig/tapoch_kaa/18086436776727843"
+  "ig/tapoch_kaa/18086436776727843",
+  "ig/cool_kryg/18357587833269000",
+  "ig/cool_kryg/18120891839332130",
+  "ig/cool_kryg/18662814607057302",
+  "ig/cool_kryg/18097141166212578"
  ],
  "posted": [
   {
@@ -1445,10 +1451,16 @@
    "media_id": "18112304231360609",
    "link": "https://www.instagram.com/reel/DhOJcrZCIdX/",
    "time": "2026-12-21 19:40"
+  },
+  {
+   "post": "ig/mellv1ew/18102667358194561",
+   "media_id": "18107888405036111",
+   "link": "https://www.instagram.com/reel/DhOQQRvCx-s/",
+   "time": "2026-12-22 05:40"
   }
  ],
- "runs": 157,
- "token_checked": "2026-12-21",
+ "runs": 158,
+ "token_checked": "2026-12-22",
  "frames": [
   {
    "post": "ig/krugly.prikol/18128039548903219",
@@ -8466,13 +8478,57 @@
     "344b3e3338383f3b"
    ],
    "a": "WZbaENRELSrTOWpKrZW2rVOibFY23a1pW6xqk/ZNJKNYjKampVyXUUsyaEuT1fbISVbSWW2xp2ektBZa0bxMRbCSmqjWJW/VpuyYsqxlJ6VLylhotlNkFNe5U0oaRfU+iqaUSm7la7myRZHSSmml1k5tFaKJW5EZ6pRlx014Ulpso4uxScSkjZNYNLNwLfPMajUFw1KK5HxpmYqiU1SojQ9nTVMZvbMqrslhdIa6YyWUUsgMklRtK06rtmUyWnKKzaazaYWRjUVpTVluSlUt15arZsZd+aZrtdRosqWpSpKVLjapWlVKS1mFclysai8ltrszWZRaSWWylpQ2ZdYYm8ml0mM2me9gnVdI6qeaOk3Xqm2RljqpRpL0lSt1nas0km3NeGsj"
+  },
+  {
+   "post": "ig/krugo_dino/18652917049024192",
+   "h": [
+    "b2a3a3b3d9e272b0",
+    "657071749ec8b0b0",
+    "e3e870503c0c48b0",
+    "ca4a42f0f06b4181",
+    "8ac8caf0f0690981",
+    "9a4a2a3070210181",
+    "4a8a9ab0e461008a",
+    "5a4a8b89929876d1",
+    "b692e4e4e4ccbff5",
+    "92dae2e264c69d79",
+    "a4a6c6c6cc88f0b0",
+    "989c8c9c181e4800",
+    "d387c7e7070f165b",
+    "311191038f1f2f97",
+    "1f4f47471f173b67",
+    "2e8683a38165c78e",
+    "7b6bc29c1cc86030",
+    "8cbeeaeecedcd4d5",
+    "3222232301038606",
+    "3f3f5f5c3d6f67c3",
+    "5d7f7e3c7d4fcfc7",
+    "a4e0e1e1e0706161",
+    "6e3c3e3c37373636",
+    "8ec6c6c3c3db4371",
+    "e0e0e0e7e723682c",
+    "101054dc9cbcb8a8",
+    "5f4f1f3f0f0f2301",
+    "7f3f3f0611490941",
+    "e73f370f1f0f4f47",
+    "2426068686063218",
+    "6c6c0c8e8eb0b2f3",
+    "9c8c88b0f0e0d0f2",
+    "cdcccecce6e7e3e4",
+    "333333333333b119",
+    "8880808101030363",
+    "d080808001018130",
+    "430b4b4b4f0f80a0",
+    "e766606838312d38"
+   ],
+   "a": "I203ENiSSKlsLadWUcPQNiaBTrnpTrZm1nGJv7N8aaKszywaW6ET1SN03KoM37YKWxVr1bUtXuOJ29kspClGw7mEqJHUpsbYPXMryy6qwVlUypu0SlK4KLH5SzVIHqTGQ2mMEaam6412peVMqpLWJy3ZlVpaInXdhaQqtBHLupFzScSkLmrJEqSQW2+xupPMLK23ESOJXDSun1JaqZAlO0xuVaqmt4yOaWxiM7ZMS6OBNloUlFozspZZ6WY11dWochNKeTyTs8zix0x8rDZWAraG5lpbtSRRpF2bRlqpUnObEolsUY3ONkHKmwUk0xkSlnkphq5IlCll0bOkSFXieqTjnpZGXTFTi6llxSvllVpO6bulmFouaFMd1pgxdkzltw5M0QIuaRtb9axpW62HMdTW"
   }
  ],
  "ready": {
-  "cid": "17958605700085116",
-  "post": "ig/mellv1ew/18102667358194561",
-  "caption": "POV: едете домой под трек",
-  "at": 1797882149.208009
+  "cid": "17958713997085116",
+  "post": "ig/krugo_dino/18652917049024192",
+  "caption": "Когда не хочешь есть суп",
+  "at": 1797918249.9797177
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -8627,6 +8683,10 @@
   "ig/reel_flux/18196919752397977",
   "ig/mellv1ew/17997452109111127",
   "ig/reelvaultru/18036862169895807",
-  "ig/reel_flux/18097014449271916"
+  "ig/reel_flux/18097014449271916",
+  "ig/kloperisos/18123454283107948",
+  "ig/kloperisos/18355937896268790",
+  "ig/funasta02/17961899547337040",
+  "ig/cool_kryg/17979300168171727"
  ]
 }
