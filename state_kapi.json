@@ -169,7 +169,8 @@
   "ig/wedmydblya/18084135956434449",
   "ig/krugooc/17998380057115512",
   "ig/lampkrug/18145520512536026",
-  "ig/wedmydblya/18107241062639070"
+  "ig/wedmydblya/18107241062639070",
+  "ig/wedmydblya/18120020261027764"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -341,7 +342,8 @@
   "3bf3673777657586",
   "d0901a1a1b1b2ec7",
   "5ff3f9f8f870709c",
-  "2d85d7e69899d31f"
+  "2d85d7e69899d31f",
+  "71b3a6642929690f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1509,9 +1511,15 @@
    "media_id": "18136927834682407",
    "link": "https://www.instagram.com/reel/DhP-IxhNACA/",
    "time": "2026-12-22 12:40"
+  },
+  {
+   "post": "ig/wedmydblya/18107241062639070",
+   "media_id": "18086819471360817",
+   "link": "https://www.instagram.com/reel/DhQFDbNBTeZ/",
+   "time": "2026-12-22 13:40"
   }
  ],
- "runs": 165,
+ "runs": 166,
  "token_checked": "2026-12-22",
  "frames": [
   {
@@ -8855,13 +8863,49 @@
     "e1e5e0e0111d0c38"
    ],
    "a": "UPd06KtYUr2tYcqeRkORqCqUoBRabVKKqtYtqVVbKTPXTFy1q0dSCb2aZXZS0ZmJpDZD2ZpUparSomUUKI3XphpbtMhcdaqy02rUVCOqNldh5aqaUm3kmmp1rUpyshm9ZmuzjNrWalXZqC42xsk9tVK7xqza1mVstpUZyRkn7tyUqlNEiHMtzEZX46mc2G4iMeXa2WIdsUrJrJweppRaySkjU1BCVa+qJRWKapLMlLpqZSVNZzGQ6tRUq7pUc1oNwdmcJXNOb6bEuZreNGVq1604l4VOOqlzMM3TotgjrdZsZ1MZEtzJYqmdspLTTiw1W8qtSlMtrWpV27q1tK1NdjGZy66caeIrUtpP1rhapRdcqirR1TZBGazlO2tEk2q11VS6qlEnedZmy5Ux5aw7ksnKTD2mQi+RNaWyakpeVK23NGtckOrI5S4drSKk7VLXq2rtWVSLopZmaGpsnZfSuUtVuGLFMryoIg5Sc4krlqYrm1VxqmxVmDhHsxzd4y5KRrW4wjtVpF73ak2VIsXLerKazuYsactMoNsX2FWm61KuUlsl9mqlbQ+ZFpPjTCztULqpUnNScRuAMuzlOK3Dtgd7WonlVKwxspRRT2RLB7vYMK2EalwdjrzK"
+  },
+  {
+   "post": "ig/wedmydblya/18120020261027764",
+   "h": [
+    "5938623ee4e0a187",
+    "d9d3e7a6c4ec644c",
+    "5b7353d8781869c9",
+    "5b13330715b0b23a",
+    "03471d9299797969",
+    "0383c353d3f3f3f4",
+    "872f1e06e4e4e4e0",
+    "c7471f8e1e9e9c0c",
+    "278f8f37161c3c9c",
+    "97971317373636b6",
+    "b62664646d66b6dc",
+    "dddc9898d0d09193",
+    "3c2863e1f1a1454d",
+    "6b79d1c4c7c3131b",
+    "62273717197d7999",
+    "c10526664444c4c6",
+    "95b32266e4667313",
+    "66664ceccde63624",
+    "7666646444363604",
+    "7366646464363684",
+    "7766666464763684",
+    "cd899b9393db4b1b",
+    "cb9b93939bcb5b93",
+    "e4cdc9c9cd652d89",
+    "66444cccc4362664",
+    "7666646464362664",
+    "6662e34343474f13",
+    "91f9cdd3f7c745c4",
+    "1dc1fd45d3d644e2",
+    "1be36bf3e58d89e2"
+   ],
+   "a": "xcgLby0mPjfW0Wkp1HBr0iJ2lclaVqQ4yeY3jTNp3HJKxTcdmHLUobPCSHlujMulZbWaWu60KU/WEaxSsKaTlk05rE1SpxtbmSxTuyPGo5JZVWu5dVOkrlqhQyjVXDVbMlVJirexVI1NLDqTUlOro8S+ZVWYmOfR1itNxapcZ5OdphIrAcs+ZljcrmM9JtXEOrmONncjOd1rqtpTnU7HI5qlZlMp12zLhjjyyB128qkr91U1sgL1ZCqd6e42e9vDtZ5qoeVAEPMKvJvS1wRpg0Z6tIRRzSp2eqnlFptYGLJIsetls2ZpSWyf"
   }
  ],
  "ready": {
-  "cid": "17958797574085116",
-  "post": "ig/wedmydblya/18107241062639070",
-  "caption": "POV: решил проверить нервы девушек",
-  "at": 1797943383.5373855
+  "cid": "17958812481085116",
+  "post": "ig/wedmydblya/18120020261027764",
+  "caption": "POV: курьер перепутал метро с рестораном",
+  "at": 1797946942.3259082
  },
  "short": [
   "ig/lampkrug/18179101348457238",
