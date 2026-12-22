@@ -223,7 +223,8 @@
   "ig/reelvaultru/18085789766743811",
   "ig/krugooc/18113358020186616",
   "ig/lampkrug/18093699077316514",
-  "ig/crugomem/18135671210515315"
+  "ig/crugomem/18135671210515315",
+  "ig/krugooc/18136053565700760"
  ],
  "hashes": [
   "181c181818183c30",
@@ -449,7 +450,8 @@
   "1341703030f0f059",
   "f0727e595b7f5efc",
   "fcfe7e7e3f7dbefc",
-  "e0b616596c09bc8c"
+  "e0b616596c09bc8c",
+  "f0d85c1e3379eed8"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1969,60 +1971,23 @@
    "media_id": "18006001722047529",
    "link": "https://www.instagram.com/reel/DhP4P8ZvFHh/",
    "time": "2026-12-22 11:41"
+  },
+  {
+   "post": "ig/crugomem/18135671210515315",
+   "media_id": "17937964287421186",
+   "link": "https://www.instagram.com/reel/DhP-rFJNG9z/",
+   "time": "2026-12-22 12:41"
   }
  ],
- "runs": 247,
+ "runs": 248,
  "token_checked": "2026-12-22",
  "ready": {
-  "cid": "18007168940840354",
-  "post": "ig/crugomem/18135671210515315",
-  "caption": "POV: когда завязываешь на борьбу",
-  "at": 1797940038.0099678
+  "cid": "18007184891840354",
+  "post": "ig/krugooc/18136053565700760",
+  "caption": "Когда ищешь то, чего не существует",
+  "at": 1797943664.6395319
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18097522289172807",
-   "h": [
-    "5c587c3c18bc2ca8",
-    "c394244c4c440e0d",
-    "6cced3c342c2d090",
-    "73e8cc44c4c6c645",
-    "4e8442c6ccce4c64",
-    "47ec8bc6c6ce4e6a",
-    "47e68687878b5373",
-    "07e782878793d353",
-    "0363e283879bdbdb",
-    "0743c283c3cb4373",
-    "0147c38283c3c353",
-    "0547c3c2c6c3c3c3",
-    "0547c3c2e2e2c647",
-    "050b6362c0e3c2c3",
-    "05032362c0e3c2c3",
-    "050b62e2c0a2c2c3",
-    "05036262c082c2c3",
-    "0509633262e2890c",
-    "0509433262e2888c",
-    "0509433262e28a88",
-    "0405613266e2e3e3",
-    "0e0e1c3a3a2222a2",
-    "0c0e5c32322222a2",
-    "0e0e1c30322262a2",
-    "0c0e1c30322222a2",
-    "0c0e1c3a3a2222a2",
-    "0c0e5c3a3a2222a2",
-    "0c0a1c323a2222a2",
-    "0c0a1c323a2a62a2",
-    "0e0a1c303a2222a2",
-    "0c0a1c303a2222a2",
-    "0c0a5c303a2a22a2",
-    "0c0e1c33322222a2",
-    "0c0e1c323a2222a2",
-    "0c0e1c32322222a2",
-    "0c0e1c303a2222a2",
-    "0c0a5c383a2222a2"
-   ],
-   "a": "s9NOTiuXWC2k4FMGL4OL+WncUyLmKrOVLJxGdtrKsTWVvmzNZSFGVt5KubWtJyP68NBMHrYmmcVjfWzASbuq3Ea6sdG5xiFtTCOM2kqVocPTepwjWTGjZrTIJnjYlZK2ZRpsaaSaWaXaG7TYpKbWgVHxsykmH0mVnGKy22edmBZMTjbhPVrOGqW9YyGQ95FM3JVjb25RMaXYim46R5K8xLKIsXpOxas+lVZYpaz6Wk1RB+b2WegmU7Zq1gxZRTOjDBSmzlO3oxNZ1Wymtjy2S1fFCLnjVlitPEvGlJ5uQuoUGDP12TpMXTW5o2zYUlLVLEqztmstJenc3qxSk7k21M04SarWaRtZpUZzsUZgzm28HoS7cFUxslldTHG2ipNmbLmsnFbW"
-  },
   {
    "post": "ig/kloperisos/18101365016682345",
    "h": [
@@ -10337,6 +10302,49 @@
     "a288888ccdc9c9c8"
    ],
    "a": "2UxpF4ahi7IVHnA7kWBvldQuK9lq897os6W1XmVOydcXSFRWtq1LuUmLklK0VVuIu3BlrST1mWZGXol0dqvJi8pErWlWO7bkaqKVUbEYRvYITZV2+6uuAWbk3fBqnpBZpk1NpzKLMKrFVLx27auiBF3dKWZDgVbwuZBGTJxjKY0TXPTSKR+LqVUMLuJSuauyVF2ZTpLaTDGtjrasW2vT9FIbrVrbJavdVGNWm6nU4Vlzs43EdiMpWJuWK8mYXFWfVucpGqLRFCf2sEujEl8pTVQE07WwjFxrS5fiemyFFB6polZpYZfnlitqVZGpK0dSprRQbaVaWqY2BSjh2W4="
+  },
+  {
+   "post": "ig/krugooc/18136053565700760",
+   "h": [
+    "bedcf173b8b5644c",
+    "98dc8e977370f8cd",
+    "999c4e1719bcbeeb",
+    "bd4c6e4f7934f6d4",
+    "9c2626272d3c3c75",
+    "936f6353436643b5",
+    "43496133c1cbcbd8",
+    "6168641340440389",
+    "c1da6c33d8505403",
+    "a1b2dc62b2929093",
+    "4122b8cc62329abb",
+    "0ebce004060331b5",
+    "1c13034743d8d8e0",
+    "3cb1c7240cce9e60",
+    "4cd8e99ad26e3eb0",
+    "933b5cc5e8338d9b",
+    "8b3959c5ec338f99",
+    "ed32214464318689",
+    "093d0564643b878b",
+    "66261f4868968fd6",
+    "ddec3948608e8ea7",
+    "4c26956862cecf83",
+    "32832431d8e7c7f1",
+    "6d2513586763c2e4",
+    "f440092c36337670",
+    "cd1c1b78666256f0",
+    "923b34704ce4e4b1",
+    "a6323470ccccecf1",
+    "26763470ccccecf5",
+    "333230586c6cec75",
+    "59191a68666c6e74",
+    "db191a78666c6e7c",
+    "cfcd1d1c7a666eec",
+    "9e9e9b3b305644ec",
+    "362672b4d4ccd9d9",
+    "c76c2c98f8e00f38",
+    "0b810f7bcb7042e2"
+   ],
+   "a": "GYnmZNu7Bd5aMa3xosZfrQFy2BknLLUJ2HKnQiTlbZ3b7mzQt3PU5yqOc1HTNa2JGvom5nlS8WVGjhbTdyGZalPT1plK1q0mrUSquVavqZBFb5KYL2e6mlXlqkdqkJVmCguBZ3W8LPXGmWdkyUuoMhJtsp1cTmkTwoBqapQ0TMHroERWuWtVlKZZlOxOi6w2EaFMEbLMpapJV8g51yHKrDdCZFnJUjaVaSqVVaQsK18pi1cRgmAtuJRXa+plspeOKl06e9bo5dapuDVXnkepunVUCmnT5ilTtM5aV121JkpMsdQkwtwrKRTXMi3ZqtyTa3iV1EouxXGWzla16ECUsaumFlvhDXpAFc3Lii39RUepoBa26ps6JenOlXHjLSOL3PY="
   }
  ],
  "short": [
@@ -10464,6 +10472,7 @@
   "ig/mellv1ew/17997152064026353",
   "ig/tapoch_kaa/18127463830934901",
   "ig/tapoch_kaa/17961341364299418",
-  "ig/krugooc/18073500995642575"
+  "ig/krugooc/18073500995642575",
+  "ig/wedmydblya/18359490154265148"
  ]
 }
