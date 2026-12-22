@@ -318,7 +318,9 @@
   "ig/crugomem/17925312096533339",
   "ig/kloperisos/18163411108467329",
   "ig/crugomem/17887787514652353",
-  "ig/crugomem/18117617759152666"
+  "ig/crugomem/18117617759152666",
+  "ig/wedmydblya/18363944881172150",
+  "ig/wedmydblya/17988709557134312"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -640,7 +642,9 @@
   "f8b43484968c86c4",
   "e1439bcbcdcc86f4",
   "e88891eb9c9e7af0",
-  "f0d27671b1b1f8e0"
+  "f0d27671b1b1f8e0",
+  "6961ccb09091311f",
+  "0ccc9f0f4f6b690f"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -974,7 +978,10 @@
   "ig/crugomem/18088762298358519",
   "ig/crugomem/18115715243245904",
   "ig/crugomem/17997870141060934",
-  "ig/crugomem/18117617759152666"
+  "ig/crugomem/18117617759152666",
+  "ig/lampkrug/18117469190270864",
+  "ig/crugomem/18115547714284316",
+  "ig/reelvaultru/18138593635752694"
  ],
  "posted": [
   {
@@ -2715,62 +2722,23 @@
    "media_id": "18066600278644676",
    "link": "https://www.instagram.com/reel/DhQnyI5q-wr/",
    "time": "2026-12-22 18:41"
+  },
+  {
+   "post": "ig/wedmydblya/18363944881172150",
+   "media_id": "17888592699526187",
+   "link": "https://www.instagram.com/reel/DhQ1f0hBHOd/",
+   "time": "2026-12-22 19:46"
   }
  ],
  "token_checked": "2026-12-22",
- "runs": 281,
- "ready": null,
+ "runs": 282,
+ "ready": {
+  "cid": "17960588742055818",
+  "post": "ig/wedmydblya/17988709557134312",
+  "caption": "Когда босс заставляет работать сверхурочно",
+  "at": 1797968858.6742697
+ },
  "frames": [
-  {
-   "post": "ig/kloperisos/17929062738204466",
-   "h": [
-    "3878707078dadcf8",
-    "3070a6acf998f0f4",
-    "70706ca9f2b8f0e4",
-    "70706c6df2bcd8f4",
-    "e9e4cc48f2bcb0e4",
-    "7cfcdadaace6ecfc",
-    "7c5cd0daeccc6c78",
-    "7f7ae6fad9f9787e",
-    "7f7ee6f2dbf97a7c",
-    "7f74e6f6dbf37a7c",
-    "6b9396776666369a",
-    "1f8d535e776422a6",
-    "0f5ff0b4b8995bda",
-    "1ff0fcb89b1352f2",
-    "1df0b8b8b39252f2",
-    "f078707038838c9e"
-   ],
-   "a": "g25Y1WwApK624VmLUmap+FMVVoepbq2r1lYpmdEusnCtJfSYSWpOU7OlU0qsPLeOs5TMa1tJtu5Muyd5ktZuLVcSpMNJelu6tU3K2k5mnbWWmtsUcM1YZU2zpl62SFKXqSoTwdD2O2KGNGnfQda6jNtJZKQ2a9rTla1t7ZH7InW0qSnNni2UWqPaXbXazko3pMvLlGxrlorldBRM2lo6tVaLrWPLmlJ0KMtdJRXXrKpDVaMLXqXQUmqqpWlFVagqF1lYqk/NVWmltprcbKa6VkuqpXUi2WIu1Tg/a+GUjFxIpzvspVOUMmapU0VhpLbzWV5Jl1XpvPPLXGCptlJqVZ1XLctzOdTUCquVwus0EdtaraWmUUu2Ematq1hNVbSFknhZo6VNXSmL9jRtMyeK1EtfhctaNGaoiEWlWnbjmK2T03asLCaSiA=="
-  },
-  {
-   "post": "ig/bino.reels/18132165706885128",
-   "h": [
-    "4c6878d9ddc4d870",
-    "8ae078d190e0f870",
-    "8860f89190e0f870",
-    "8860b89190e0f020",
-    "8860b8b090e0f020",
-    "88e0383010c0d820",
-    "8cf0787030e0d8b0",
-    "88e0783130c0d0b0",
-    "88f0783130e0d0a0",
-    "48e078b130e0f070",
-    "80e0f8b120e0f070",
-    "44e0f83120e0f0e0",
-    "80f0783160c0c0e0",
-    "0070f83160c0c0f0",
-    "00c0b831e0c0f0f0",
-    "c880b831e0e0f0e1",
-    "0000b831e0c0f0e0",
-    "0030b831e0c0d8a0",
-    "58f0e0e0cc07e181",
-    "d8d0e1e0cc07e980",
-    "d8d0e1e0c807c385",
-    "d8d0e1e08c07f381"
-   ],
-   "a": "qtnWla0oNkNJ716cqXhWrisDtXMptdZKJU58q2k9lNIqT1mljbJWPStTdM+rio5kVdl1S9q0pWWWNGojkTNazUXCtc933VmTt3QqKkoq5dmWJEtPlphzc12zrmqrdVfGmow1h/V7Kw7MphVdLmSVsmrdshRFeZjqSj61OKkpZEY2c+ymkxNrzZVbppZVw+qsqllKVpQ/qS36FNR6apWVxqVmW4uavWaYQreqdFHD"
-  },
   {
    "post": "ig/kinodavalko/18095520152693805",
    "h": [
@@ -11092,6 +11060,78 @@
     "4ac6c4443ce08c3c"
    ],
    "a": "3HQpZ9AcfaO5WKl4TqldphKf7ODKXkqZ5XGUTaW5L6ZW2iu0bDyykteO7EeWlVo2rbEtzc2uUkWtilZBGrKtLdQm6+hSmq0kbEUSyewWVz+psdMwOkrlxFIPqZbNzLYpGtPmpFQ/mRusxTTgUjqpCKbbU53KNhXJcqKpVbU5VMdaOeU+tE3p7VKPUhutcLzSJYbSSQkd7mpj1YW6yZKKanOTrFpJJVLYtfWuZkkrl5qy1CxnUoqTlq61p6ybWE2KPmtjXFDWjqkx0hLpLS3GVpLW2SmJLGqVbvpNaaKEPGGVlMZqLZmTZmgb277kIm1Ft6tyHI0kahWprsSM"
+  },
+  {
+   "post": "ig/wedmydblya/18363944881172150",
+   "h": [
+    "c828785616e08183",
+    "c0e34c1898899999",
+    "fcfdc9808c327060",
+    "64f4808086193030",
+    "d0a08e3361e10169",
+    "f0c6937171710868",
+    "f0e0c08c5cdc5430",
+    "00d08040039bd1c4",
+    "0078c040039bf3c0",
+    "7cf8f8f237f7e58c",
+    "f1e0ecdcdc54325a",
+    "e0f0e6eeced26a4e",
+    "24e2e0e0ca4266b6",
+    "b068c4c0f4c676c6",
+    "7626a6a7b6340cc4",
+    "3226a793b2b606c4",
+    "130353591bd28306",
+    "9903d30959db8b83",
+    "1313d919d99b8722",
+    "9981a9a98b4b8bc4",
+    "c8c1c181892989c2",
+    "c8c5c18189a909c3",
+    "c8ccc181c9c90983",
+    "78e4e0c1c46585c1",
+    "78c4c1c1cd692983",
+    "d8c9c189c96a8bc6",
+    "78c8c5838b5a1286",
+    "9888832393d21606"
+   ],
+   "a": "mjGksWWu6E7VY2qtahWW8pSVa2paSlK9bTVtmZbyVULXzRoWboxJcbCstTYlU9R4WabKnbKrBcbTVjZSTa31LRrC7bDFarJGRDkVj6rHTbQVJdrWllJpqUu1ViqpcrWsdqaqxioZNdLCLfWuGHOLnC1JqgZVJqUR2u5a0zTOo1xULqqXVWin00wp5ZYtypoIZ2cqm5JsJZdatVRO62hqA1WolfkrJyiz5pCpVjLf4iwtxp5j+JEymYVHdazNaYKTVO6VulVNaqhOUiSrsRUMZUKSMRtK6sR8JRVbqw=="
+  },
+  {
+   "post": "ig/wedmydblya/17988709557134312",
+   "h": [
+    "4808360ec4e08187",
+    "1e360e1fcdcdcdc4",
+    "2f3bdbda50d446ce",
+    "672fbdda999c1cb4",
+    "1e13170f55ccc4d6",
+    "370f0e8dac848692",
+    "6bcbabcca4643e06",
+    "aea60e9d8da48486",
+    "4c56160cddd4d6d6",
+    "4e6e23272664777d",
+    "9113434ca6a2c2c3",
+    "d8dcc693335f3d2d",
+    "0f1e1f3c2e8f070f",
+    "d9bb3f2f2364b6b4",
+    "39797972fa981e5e",
+    "cc0c7c70743f3c3c",
+    "4ece899b838f6569",
+    "cc991b0b2b4d9919",
+    "1e8feff5c6c76333",
+    "ff7f369c9cd6c2c1",
+    "0c169d9d8faf2d27",
+    "9d9d9d9f8fafac33",
+    "8f233787978b4263",
+    "232707179f56526b",
+    "8e07278e8b293569",
+    "722c86878f933130",
+    "7cd6e6f3c7cbe367",
+    "c606078767773370",
+    "59db9f9f5f7a7fef",
+    "76f67e7f3f7f7c7f",
+    "399d9e9bbb7b7bdb",
+    "0919614969363634"
+   ],
+   "a": "s1pOn9XmNVWqkmZr3nW0RnvbqjnMFivrsWVGm2mNmtOmvttjNp3LYTwHK6KRnmPd2kpWJymVlJNIbZPEpYqylG8lndbeasrVUvOvvCmmVV+UCq2k97LKW5wkpzXJymOKPLVDyjEVnLs1ZowMlJRDq2P5m1ocKoykqdXHsnvrxsohNblVOcYnF97oWGWskce2acuDLEi5u0islaNKmrZNkJJtbioubdHKI9wx1doiZvVWOaleWIvit5UsahiRs2uUUkqltW9jmC5qspR0rI1lRktqdJ2pVUafQ2pzKT1hYYWQsi5tTtCUXmEusUneIpzfViCMtELaeethl65d"
   }
  ],
  "short": [
