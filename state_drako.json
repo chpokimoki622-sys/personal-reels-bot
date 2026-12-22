@@ -218,7 +218,8 @@
   "ig/mellv1ew/18083391527403636",
   "ig/mellv1ew/18647968645008900",
   "ig/mellv1ew/18035136731681854",
-  "ig/krugo_dino/18474396709140835"
+  "ig/krugo_dino/18474396709140835",
+  "ig/lampkrug/18109885577574597"
  ],
  "hashes": [
   "181c181818183c30",
@@ -439,7 +440,8 @@
   "1c66666654652f3c",
   "c0868201608c8ee6",
   "f0d0bf337b23b396",
-  "9eb85b2386989e8c"
+  "9eb85b2386989e8c",
+  "df999990b0c0c0e0"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1928,35 +1930,23 @@
    "media_id": "17959130190344793",
    "link": "https://www.instagram.com/reel/DhOQz3jiP6_/",
    "time": "2026-12-22 05:41"
+  },
+  {
+   "post": "ig/krugo_dino/18474396709140835",
+   "media_id": "17980418460160511",
+   "link": "https://www.instagram.com/reel/DhPVf6EJTjp/",
+   "time": "2026-12-22 07:41"
   }
  ],
- "runs": 242,
+ "runs": 243,
  "token_checked": "2026-12-22",
  "ready": {
-  "cid": "18007088753840354",
-  "post": "ig/krugo_dino/18474396709140835",
-  "caption": "Когда не хочешь есть банан",
-  "at": 1797918450.568808
+  "cid": "18007110785840354",
+  "post": "ig/lampkrug/18109885577574597",
+  "caption": "Когда бабушка показала мем",
+  "at": 1797925728.037959
  },
  "frames": [
-  {
-   "post": "ig/memiquality/17973978195193177",
-   "h": [
-    "d6ac050107e167eb",
-    "d68e050103e1676b",
-    "d6cc0c0107e16763",
-    "d6cc0c0103e16763",
-    "2c3c981031e96363",
-    "84893830f0b1f163",
-    "0683636d31697959",
-    "0687031359b0e149",
-    "e9ab9b4b7132314d",
-    "a6a7294c68786430",
-    "c7c710dcdcd26024",
-    "93cd6c60ece4330d"
-   ],
-   "a": "Rqi4MGKnVV5lyco+m6FL0WBczqs1btXYrhfKIGHY1R6d0apBlcoKOXamMaoIjeb0U1XqKO1DVl3bslYkrEwzt9FpprdrNDxOi2M5UCTyU0+J1MqYVmV2p6ng"
-  },
   {
    "post": "ig/memiquality/18102779108654258",
    "h": [
@@ -10218,6 +10208,60 @@
     "5e1e0f030c082821"
    ],
    "a": "pWxS46WES1qbpSxDpq6btCzNtzrIZk7lYq2mVPEURoucdWkpxiaENGuJMQutY3hWzSnuNTRm6JLbmIRLkbQhOU6scFZPkyPj1RYyySxFx7IzeYx2mHJnK9qSseTOCjGdMRzOyzGWY4UoNiWV2Go1lqQaqaVYMxfcqqVUWuTlLydxXJwZSmn3lsZRcy4j8ciKUa1IOlSbY6ivZRCWO1femofkmWlirDG2HtnjWjmKmWBmn2zVLEHSujfWYTWT3KqEbaNW9YNMOjLMs6SsU10Js7aqaTXTTClKlql2ZpYmqdpJNY7KWDRn5Y1d"
+  },
+  {
+   "post": "ig/lampkrug/18109885577574597",
+   "h": [
+    "9b0b071339370393",
+    "444490903070d091",
+    "312526276727270b",
+    "696d4e87333f3f37",
+    "08f19d98dccc6038",
+    "cc41ef9c5b4b164a",
+    "2063c616290c2767",
+    "63e656250f03479b",
+    "91b36109018fc783",
+    "3b26c9038786c7b3",
+    "263317098c03b393",
+    "2e86930289c0b393",
+    "3299940388c3b393",
+    "66939c1381c6a79b",
+    "2e331d13090eaf9f",
+    "361a8713190eab17",
+    "9e0c93078396a613",
+    "6633840b098ca533",
+    "4991090707873938",
+    "8f9413626cc6cecf",
+    "68839e1a931949ce",
+    "031202038216d2e2",
+    "0622020c743290dc",
+    "0e0c04507e36e238",
+    "101a1c28663ca6e2",
+    "323c083036b8c662",
+    "06466762313c5062",
+    "0602632633385858",
+    "0e09676631385868",
+    "06286662191c282a",
+    "0e3232181c149093",
+    "a1971c1a1b99d9cf",
+    "2b642707022a2a32",
+    "1d24260302070731",
+    "2a4c4506060e2253",
+    "d6894b0c0c0c1491",
+    "e326383133324647",
+    "1b0f1e6c663d60c6",
+    "9ca7dcf2c645128a",
+    "48c9a1454143cf1e",
+    "8890d038b78f3c3e",
+    "90c038a78f3c3919",
+    "59b08031278f387f",
+    "2990d019338f3c3d",
+    "69909010338f3c3e",
+    "69b0b0003307ac3d",
+    "6990b0003387ae3d",
+    "6990b0803327ae3d"
+   ],
+   "a": "2uZmVcUeqaVacVKRqwpdeVZvsN5V8V0LKuZMjbJ87WJZx1YWb7I7bDQV0uNrmaR+kYTabG1f2UGqjCU6VpPrMJTjqflqDZ0O2tJVJSYvrefT2KTqtE1aIq3dMaPacrek2UpxLVbZpbZtLcvaGSVsjZT6OZ3FMsvmZEm2tpoYRXNh3W61k+6ZaDSHS9JlOZap2KbyVbOSzCqtvTOxvMRTFyiaXqlKW6UsydqUyrLUlbG7tk5pte5G06zM6d7GVBGxKScqKubW3WjOSWmXyqjXWms0FSU6wrmkldVanjLqphnUsEsc1WkauSZWPdOSKp1KcmXtuPVnUkZjluxmadEWnlZZqfya8q2Xs0tNFGNNUq8UgwqUsVhNrcuqnWdyQLXf6yNdmLVSCo21bqQiSr22SLSSS2W2Oxnccge94sXxKyvZ0qp7sqpWTWlXtbDape0PMqSHWW0mVl2LKanGWxFSW5Q8SyDJZha3fd22JKvePahmQUmVmnS1qhal23ztuw=="
   }
  ],
  "short": [
@@ -10342,6 +10386,8 @@
   "ig/menbomz67/17920907703542865",
   "ig/menbomz67/18420436630081463",
   "ig/menbomz67/18114177737625758",
-  "ig/mellv1ew/17997152064026353"
+  "ig/mellv1ew/17997152064026353",
+  "ig/tapoch_kaa/18127463830934901",
+  "ig/tapoch_kaa/17961341364299418"
  ]
 }
