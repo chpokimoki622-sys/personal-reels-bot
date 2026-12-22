@@ -292,7 +292,8 @@
   "ig/moatdipamir/18134523502881543",
   "ig/matvey_goshov/18136888126832428",
   "ig/crugomem/17973823626211193",
-  "ig/matvey_goshov/17915738370309511"
+  "ig/matvey_goshov/17915738370309511",
+  "ig/krugooc/17974420728029448"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -587,7 +588,8 @@
   "4e6c9c7c068e8b0c",
   "4c45271e262798e0",
   "f0e666654f5f1ee0",
-  "0856454c6cf87c7c"
+  "0856454c6cf87c7c",
+  "e4c6cdc5c7c746e0"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -861,7 +863,8 @@
   "ig/lampkrug/18148367584613321",
   "ig/moatdipamir/18363255859217667",
   "ig/wedmydblya/18367753678220897",
-  "ig/matvey_goshov/18136888126832428"
+  "ig/matvey_goshov/18136888126832428",
+  "ig/crugomem/18125759083943674"
  ],
  "posted": [
   {
@@ -2477,45 +2480,27 @@
    "media_id": "18103943294667441",
    "link": "https://www.instagram.com/reel/DhQTw4OTSbw/",
    "time": "2026-12-22 15:41"
+  },
+  {
+   "post": "ig/matvey_goshov/17915738370309511",
+   "media_id": "18151893331564663",
+   "link": "https://www.instagram.com/reel/DhQadE6t0ol/",
+   "time": "2026-12-22 16:41"
   }
  ],
- "runs": 277,
+ "runs": 278,
  "token_checked": "2026-12-22",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18119790475946617",
-  "post": "ig/matvey_goshov/17915738370309511",
-  "caption": "Когда проверяешь б/у тачку перед покупкой",
-  "at": 1797954609.1791923
+  "cid": "18119806522946617",
+  "post": "ig/krugooc/17974420728029448",
+  "caption": "POV: дрон решил стать истребителем",
+  "at": 1797958071.7984061
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/17916535494561952",
-   "h": [
-    "f0f878f43089878c",
-    "1014300b3638b130",
-    "1c8f0700c0402030",
-    "20080a6666c3e161",
-    "282808181c040606",
-    "09088323616078f0",
-    "0081050c8c1c9e1e",
-    "09060c0c9c1e0607",
-    "854b828727470101",
-    "0001c38387818100",
-    "2201c39303810001",
-    "0103030707030301",
-    "07c7034303010801",
-    "8725010101000100",
-    "1c060e4caf4b5611",
-    "1656666e6496c7ce",
-    "3f632131386b3a18",
-    "e69c9a1280808080"
-   ],
-   "a": "kkVlkrkIk3ds9bfeaCmNFbXAXROWbYuLcVK05OjJki4hDNnzLtQ3mZKa62wtxyqsWD/EMhG3omvhs9bsKwNdjqKNxXDHsFJnL3n8PCof1NxIqbbWK1mwyvAcY0JMYTNkRiOk1NHW5lubS5USZOxY3KithZNzTuxkHmnjMZDTL63GQ3iGVzvirDNWs/JsrQ=="
-  },
   {
    "post": "ig/bersokrug/18041959034899837",
    "h": [
@@ -10825,6 +10810,43 @@
     "1326209122634307"
    ],
    "a": "VrNZLW1FrRKWzzJeqamspVMht1qSzGQzSsORvFajpFylnlolU+apqKtZtiItTRaYIZrMZaZka7bU1TdSMquajKQVtl/tKlvdrbLG4SniEjdSnq2hC8NSDlbRrgSpqSmhVPpiXaOerPKxyUs1hkoZU2pK5rnTZCSWmnCVy5LBbSwUS0sTpqaSmCSmrWDaU1txUpusxU+i055tYbZOUZktNZHulhVzG6knjeJGylU7qmSc27cQKs9OMa30lpoVb7GV25hicqzlKVtWnpsp7nHNqC0m6NFTdZetTDIqhVfftLbJKGaB4mhT8qTpU5b5XG6h6amkdpTWZy5V2pqw7S3W20qqKyWz1meLirZE1dgSraXTbGozkdBMvdpgJK5SU2O2rUpJcbaS2690GK3KUk1WnWkjLZCWU6noUpBLT60wqmNPjprwJbzWoDxDGXmiri1FFJPqsFJS0owtq6tVS4PUrKAublgquVVEqjJoq8qMlRZ1q4Zs1VedpCXTOhJayrcrMsdSnK1jrI52+NtkxbNJ27NEohNNJhavI9fdnbJQKqprORXvBcfNVCpbY2rspQ=="
+  },
+  {
+   "post": "ig/krugooc/17974420728029448",
+   "h": [
+    "3e9cf1713cb5254c",
+    "c7ddcec6c4c6c2c2",
+    "19818b8383838383",
+    "80905819a0000000",
+    "6026a60c00000000",
+    "c3464c1c04888080",
+    "2527092121010003",
+    "969733c242034004",
+    "a25b5b3143034100",
+    "e181c126350c1101",
+    "0ef3e1d1e0861387",
+    "8391892d2d18a201",
+    "10248a8b8781c1c0",
+    "a09289cdc3c0c0c0",
+    "8a92898dc3c1c0c0",
+    "5048c9cb839180c0",
+    "80649b8b87a18180",
+    "0101a92d67671e1a",
+    "b898787800010100",
+    "b8b8383e1f7f76f0",
+    "58189e5e7c78f8f8",
+    "189e9e3c78f8f878",
+    "18bcb87878f8f870",
+    "811fb393c70f1f1e",
+    "27272e2f2c0e1091",
+    "93878786878190e0",
+    "c3c3430282d8ca70",
+    "4b4bc34343c58dcc",
+    "89c94b4b8bc9c660",
+    "4b8bcdc26030a088",
+    "96998692e0704008"
+   ],
+   "a": "lmFJaak11JeVLGlUEmlqEj7rxd1WyyqSKy6apdXiqlFKHkXTG0qpkhYlzFzqrRXSFS3VnLJjKjFhWdKwFUILb0KdyZiicnlnijBGzFy6pL2szFtyiqX0rElCtbymnKV4W0sSR623Uq4Wy2VVi6lVVyVrakpQ86bMGCUPda2MLnTZ4TYyelk0D+OGR2uiRJwyYy2TzSrKXWo2vUkx1szRVJxCK6W0lEpLJq2lpcIwOGHrmtTVSm9xk9RsKdKUQ1JsbFwLIxPaqZRRKw4D6JVdrhptrdQWkqlt14xipVnarVhaMaZlrK5Z2dp2k6W0msJYlyy6IczWa2bwpF1LHJtjZIzbMTbPig=="
   }
  ],
  "short": [

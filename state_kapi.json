@@ -172,7 +172,8 @@
   "ig/wedmydblya/18107241062639070",
   "ig/wedmydblya/18120020261027764",
   "ig/tapoch_kaa/18192709942417825",
-  "ig/matvey_goshov/18085587992380910"
+  "ig/matvey_goshov/18085587992380910",
+  "ig/crugomem/18129561127984427"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -347,7 +348,8 @@
   "2d85d7e69899d31f",
   "71b3a6642929690f",
   "3773d3d393935b1a",
-  "146797997c7e37a6"
+  "146797997c7e37a6",
+  "bcb230408182c0e0"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1534,9 +1536,15 @@
    "media_id": "18039599105888237",
    "link": "https://www.instagram.com/reel/DhQSu4Tz0eN/",
    "time": "2026-12-22 15:41"
+  },
+  {
+   "post": "ig/matvey_goshov/18085587992380910",
+   "media_id": "18122302916467966",
+   "link": "https://www.instagram.com/reel/DhQZltAt9Tn/",
+   "time": "2026-12-22 16:41"
   }
  ],
- "runs": 168,
+ "runs": 169,
  "token_checked": "2026-12-22",
  "frames": [
   {
@@ -9007,13 +9015,67 @@
     "67fbc9eaf2fabdfb"
    ],
    "a": "pdpZTcLix1opo+oWV5KsrdfXrCuyRvsxVayVnMkmyFw2kqlpNbbMeZ5UYs+tHWu7jSS2eLsiS5xWzW1EZGXorpRxHdNmaLvkUdY2p80c6nFX48ycCtqFTbVwEk/JtHmZxvRCT0vKtEpqS6exkbSItG0ztia7SZLWTb0maWu11EmqTjQ7VlJag0m9tjpbc8awLI2silZ4mWj5tRbLpWtKP6Z8tsBbr13fxnCJzjtjlpFZSuaV1rGs1tlBjTskiVpm7GFIjrVRpXZJizaw200kMJcLaPVzSpM51eQ6U2yytkATCm5PSa2mTNM5NcYLEUi91r4rRLQbUmKJnrW4WiUVx6SWWx5JqT5pTUU0ptmMRFas4tldS53saltltxDVMpoHuRZUmatG0tapRw=="
+  },
+  {
+   "post": "ig/crugomem/18129561127984427",
+   "h": [
+    "b1f8f8b3cd9b93b3",
+    "f33030840025c0c0",
+    "f330b0844025c2c0",
+    "fcc8e7a7a5ab2060",
+    "bcc8cdafad2b2060",
+    "bcc8c9afad2b2860",
+    "a9d0cc2f2d3b0860",
+    "a9d0cc2f6f1b08e0",
+    "a8d1896f6f1300e0",
+    "8f8796cce8c18f8f",
+    "d0941e9cd93b1b0b",
+    "282034bc71b3991b",
+    "3618909098d9584b",
+    "d1d9d8d8d8787858",
+    "7878787878b8387a",
+    "7179787878b8b838",
+    "f1f1707070f07838",
+    "6d646465fb3b19b9",
+    "647a766664b5f93b",
+    "663a3633b2b0d91f",
+    "6a7e7272b2b8fd1d",
+    "7a3a7a32b2bcdd9f",
+    "968dccf87a7b391d",
+    "a79d9cfc7a7b797d",
+    "0d1d9cf4f3f3f93d",
+    "f3ce2ef6f27bdb5c",
+    "c0c6e6c7e667b3fb",
+    "e6e6e4747db9b9bc",
+    "b8f0bca6ec7d719b",
+    "fcece8e0e0e5e7c5",
+    "b0303bfb7b7f2c0d",
+    "7defe22256be9f8b",
+    "3fbfb02eccccde4f",
+    "3f1fff0033a7efde",
+    "1e8fdb108cc9d77f",
+    "0f1fd001df5b59cf",
+    "ef08016fcfdb9b1f",
+    "ff0003ffdf9f1f1f",
+    "8001ffcfce0c1103",
+    "802dffdf27070d18",
+    "0f0ba20109010801",
+    "1b3ffffb8c041473",
+    "7fff37634f2d2d19",
+    "3f2f0f0c0d0d0507",
+    "1f6303131b1b090f",
+    "4e06060083417131",
+    "010000240418386c",
+    "000030080c948283"
+   ],
+   "a": "pKxb8Vsalb3oWjs+KkLFYdT1Np4p4dQcBmfrInEdlduWYG4jm3wpbVGDddqWtJpqTV2yIytz9dxGr6msT1t4kb7iR9YRL6oQxcwqc9KiLFYrH3UkmsnNsVajklxKtcZKObWaZnJpRZ2tKlO1u9o0p2D1SyqzmlWDrWRoiYYeurBWVFqpdE6voVF3tMpOiWyWuynqjm3RWwr32hB17mlsh154U5Gp5FQdliJFmgRntawrldpIpcpks0lFUpopd1K2TF224LWzhR5jRapYdlZfqqpVlUpqcTRa2ar2TcDV6NgTtexONkVbDKSqX1JIp7dBLLa3GFpLk7xmPSVTrOS3owBfq5Rmrv1skrFo2hMErWIbi2P0TCzj3mG4sdHHphB8ViurlpNprRJWyju1ZO2YVFmqou0MNNJqBFkdt2m1OlvSrCW1EFFOK7UUcqoz1dTqpx2p6mgXBp7xlBBrV12LtGzqkxVtDRdGWJymOijFOx5TqMhVLK2aVMWrcFi0LlYxq43Ksi1NsmNlWTqP1HBDFmqZ9SyPi1FbpHVsKpOob1kV62ZE0DYto0ufmlrN9CTdma0S8m45IzMBz6nLZqTVBLCwzVjVrKW5"
   }
  ],
  "ready": {
-  "cid": "17958848646085116",
-  "post": "ig/matvey_goshov/18085587992380910",
-  "caption": "Когда купил китайца",
-  "at": 1797954148.8045151
+  "cid": "17958863250085116",
+  "post": "ig/crugomem/18129561127984427",
+  "caption": "Когда попытался объехать яму",
+  "at": 1797957777.4132047
  },
  "short": [
   "ig/lampkrug/18179101348457238",
