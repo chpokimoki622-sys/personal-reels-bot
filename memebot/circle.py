@@ -199,6 +199,47 @@ def _hough(F):
     return "circle", cx, cy, r * 0.97
 
 
+def _steady_ring(F, cx, cy, r):
+    """For videos with an animated background, where movement tells nothing: the border between their background and
+    the round meme is a brightness step that stays on the same circle in every frame, while both sides change.
+    Average the step over the video, look for it along 120 rays around the circle found by Hough and refit.
+    None unless the step is clear on most rays all around."""
+    import cv2
+    r = r / 0.97                                       # _hough already keeps 3 % inside
+    sh, sw = F.shape[1:]
+    lit = F[F.reshape(len(F), -1).mean(1) > 20]        # black tail frames say nothing about the edge
+    if len(lit) < max(8, len(F) * 0.8):
+        return None                                    # a long black tail would end up in our Reel too
+    ang = np.radians(np.arange(0, 360, 3))
+    rad = np.arange(r * 0.88, r * 1.10, 1.0)
+    xs = (cx + np.outer(np.cos(ang), rad)).astype(np.float32)
+    ys = (cy + np.outer(np.sin(ang), rad)).astype(np.float32)
+    inside = (xs > 2) & (xs < sw - 3) & (ys > 2) & (ys < sh - 3)
+    step = np.zeros((len(ang), len(rad)), np.float32)
+    for g in lit:
+        p = cv2.remap(cv2.GaussianBlur(g, (3, 3), 0), xs, ys, cv2.INTER_LINEAR).astype(np.float32)
+        step[:, 2:-2] += np.abs(p[:, 4:] - p[:, :-4])
+    step /= len(lit)
+    step[~inside] = 0
+    best = step.argmax(1)
+    usual = np.array([np.median(row[row > 0]) if (row > 0).sum() > 10 else np.inf for row in step])
+    clear = step.max(1) > 1.6 * usual
+    if clear.sum() < len(ang) * 0.6:
+        return None
+    R = float(np.median(rad[best[clear]]))
+    good = clear & (np.abs(rad[best] - R) < max(4.0, R * 0.025))
+    quarters = [good[i:i + 30].mean() for i in (0, 30, 60, 90)]
+    if good.sum() < len(ang) * 0.6 or min(quarters) < 0.35:
+        return None
+    x, y = cx + rad[best[good]] * np.cos(ang[good]), cy + rad[best[good]] * np.sin(ang[good])
+    A = np.c_[2 * x, 2 * y, np.ones(len(x))]
+    a, b, c = np.linalg.lstsq(A, x * x + y * y, rcond=None)[0]
+    R = float(np.sqrt(max(c + a * a + b * b, 0)))
+    if np.hypot(a - cx, b - cy) > sw * 0.03 or abs(R - r) > r * 0.06:
+        return None
+    return "circle", float(a), float(b), R * 0.97
+
+
 def find(src):
     """(kind, cx, cy, half, how) in source pixels, or None when the meme can't be found."""
     dur, w, h, _ = probe(src)
@@ -213,7 +254,9 @@ def find(src):
     if got is None:
         got, how = _hough(F), "окружность"
         if got is not None and not _still_outside(std, *got):
-            got = None                                 # their background would get into our circle
+            # their background moves too (boriscinov, matvey_goshov): the circle counts only when its edge
+            # stands in the same place through the whole video, otherwise their background would get in
+            got, how = _steady_ring(F, *got[1:]), "край круга"
     if got is None:
         return None
     kind, cx, cy, half = got
