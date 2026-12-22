@@ -166,7 +166,8 @@
   "ig/krugo_dino/18652917049024192",
   "ig/wedmydblya/18043798085845630",
   "ig/lampkrug/18662133628018807",
-  "ig/wedmydblya/18084135956434449"
+  "ig/wedmydblya/18084135956434449",
+  "ig/krugooc/17998380057115512"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -335,7 +336,8 @@
   "e8a6b0309c89d0f8",
   "1b9e9a9b19d83b1f",
   "4c9c7c73753cb0f8",
-  "3bf3673777657586"
+  "3bf3673777657586",
+  "d0901a1a1b1b2ec7"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1482,9 +1484,15 @@
    "media_id": "18121144235607563",
    "link": "https://www.instagram.com/reel/DhPpiBKtuvd/",
    "time": "2026-12-22 09:40"
+  },
+  {
+   "post": "ig/wedmydblya/18084135956434449",
+   "media_id": "18132810424921539",
+   "link": "https://www.instagram.com/reel/DhPwZ1YiskI/",
+   "time": "2026-12-22 10:41"
   }
  ],
- "runs": 162,
+ "runs": 163,
  "token_checked": "2026-12-22",
  "frames": [
   {
@@ -8673,13 +8681,60 @@
     "e8e86567afd7cf7e"
    ],
    "a": "qDIV00Jpw6jlZdu0PRNSyaZpqSZlHIo0aFKWqJFtV2tpRfJ1aYudsO6qk5wq8QV1VUpKxcW/AkxUx+j6l8w21OOzCXdeI6mMQr3UcKbTnalKbTdZ7Y7RkZtyRoSrTaYwRVJORWoqtRVRnzCxnnRnrtVAKbkqnzYz0iSUYi2eatlV4T4yLtXS2Zk8fpmLJdTQok6NrtqaUeYEP54Z8bjqYoonLb8U2GJoxuG9c5UWesYtvVEIll+qrR1GlLZLcy3BwvxVnbVjVhwqJ9WGvlhS4SRjjcYz0BQ/ajvltNxUrIlTVtz7au8="
+  },
+  {
+   "post": "ig/krugooc/17998380057115512",
+   "h": [
+    "3adcf1723cb5754c",
+    "1012131313130f6a",
+    "313434341819191b",
+    "313534343431191c",
+    "313134363430101d",
+    "6262622234313533",
+    "c4c4d4c4d063437c",
+    "a989898888a186fd",
+    "5312131012628fad",
+    "25a527a7a1818d1a",
+    "672525a78381919f",
+    "33060706838bc99d",
+    "93121613114444cb",
+    "190b133440cbe0e8",
+    "190b133440cbf0e8",
+    "190b133440cbe0e8",
+    "190b133448cbf0e8",
+    "190b133440cbe0e8",
+    "190b133440cbf0e8",
+    "190b138549cbe0e8",
+    "190b138549cbf0e8",
+    "190b138541cbe0e8",
+    "190b13854acbf0e8",
+    "190b13854bcbe0e8",
+    "190b133813cbf0e8",
+    "190b133811cbe0e8",
+    "190b133853cbf0e8",
+    "190b133851cbe0e8",
+    "190b133841cbf0e8",
+    "190b133811cbe0e8",
+    "190b435c58cbf0e8",
+    "190b435c58cbe0e8",
+    "190b435c58cbf0e8",
+    "190b435c58cbe0e8",
+    "190b435c58cbf0e8",
+    "190b435c58cbe0e8",
+    "190b13c64acbf0e8",
+    "190b13c64acbe0e8",
+    "190b13c64acbf0e8",
+    "190b13c64acbe0e8",
+    "190b13c64acbf0e8"
+   ],
+   "a": "1vkcRjajpRpaZSWqernK0dWOKUfSsaXZLkUbLt9ELqmig2U2WpslbNrFXVkth9Z4laRpg2VLsoQujFldtWIoaEe1spo9l1mpotavZI4lJZ/WyFsgpdx0QUqlZhmeyjlUcXmmvNsPzWUrloRLypgQuS1DtKRrMlFHs+ioxZg2/h5F0eLG4WxuRvC8jUnqkx85PKZjaOKQGUqM3lmhRrWmbnXaS12k0SSrWFnHRqezW0iNVdM7NIaqZKykpE5bYteVVtetbCvSUk3aGa1ELatpndxilskjF7OU1qpMdTBG2zBLaXTLltSrzqmTZWWeNFaLzKT5eSMruNHGjEt7tHJjh80KylIgxYlj1phatiV5vMImpEtXs6rO6It1fDonQ5Kx4Uy9VmSsGsvPoBxZPKamJGPYHUu9Rqex2VRGrlqqmFE="
   }
  ],
  "ready": {
-  "cid": "17958753675085116",
-  "post": "ig/wedmydblya/18084135956434449",
-  "caption": "POV: решили проверить хлопушку на морозе",
-  "at": 1797932558.9453259
+  "cid": "17958769470085116",
+  "post": "ig/krugooc/17998380057115512",
+  "caption": "POV: собака устала от этой жизни",
+  "at": 1797936153.788024
  },
  "short": [
   "ig/lampkrug/18179101348457238",
