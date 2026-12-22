@@ -165,7 +165,8 @@
   "ig/mellv1ew/18102667358194561",
   "ig/krugo_dino/18652917049024192",
   "ig/wedmydblya/18043798085845630",
-  "ig/lampkrug/18662133628018807"
+  "ig/lampkrug/18662133628018807",
+  "ig/wedmydblya/18084135956434449"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -333,7 +334,8 @@
   "0e931d3c30327c78",
   "e8a6b0309c89d0f8",
   "1b9e9a9b19d83b1f",
-  "4c9c7c73753cb0f8"
+  "4c9c7c73753cb0f8",
+  "3bf3673777657586"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1474,9 +1476,15 @@
    "media_id": "18035745173874088",
    "link": "https://www.instagram.com/reel/DhPi1BVg9YX/",
    "time": "2026-12-22 08:40"
+  },
+  {
+   "post": "ig/lampkrug/18662133628018807",
+   "media_id": "18121144235607563",
+   "link": "https://www.instagram.com/reel/DhPpiBKtuvd/",
+   "time": "2026-12-22 09:40"
   }
  ],
- "runs": 161,
+ "runs": 162,
  "token_checked": "2026-12-22",
  "frames": [
   {
@@ -8630,13 +8638,48 @@
     "ac3cda3e340ae3df"
    ],
    "a": "IsFZmqUpCpOlNBLJ+q5DMYXvR805MiPca89GK9pQOWXeSpq8a9sjZZwqJbWw2kqhs1yYkk4lLHnDy7aOZhcZTWP0QsrWAiH1sdXWYM6WrdVzK3lrJEf+hB0b7OxXMq5JMjVdGnmEoo5ULY5punjDOInGb+qOOpR0Y4sxZZycMV3OSpitcWLnlt5OKyc01GPJrKEm1gfP9DjTTXucoKbUZ1erOlAz8VishmOHDS3jxLQ+ExMNTNOF2Cqt2w4m8uMedfX7LJypZpKYy62GSksFNqF1ro3bakzxd3sSDciqqvTdCTyQyTUQSyMkwVJKqdVyohLa6w=="
+  },
+  {
+   "post": "ig/wedmydblya/18084135956434449",
+   "h": [
+    "c8287c1a26e08183",
+    "8792763a1b1b3fb1",
+    "9f336373f3e3e2db",
+    "981c0c7f77cfc3c3",
+    "8f0d1bb9cbdfeffc",
+    "f997111406178303",
+    "d3eb161e0d0e4e4e",
+    "17361b1f1d4f4e0e",
+    "a737371f0f4f1e9c",
+    "eb6e1f1b3f3c3cf8",
+    "fa7ee6c79726264c",
+    "ebffe7c796962c5c",
+    "fcfdcf8f2d3e9870",
+    "7c7a2f87072f4d59",
+    "fffbe74f87266e5b",
+    "fedfdf3f47898b8f",
+    "6465a5090b4b1f1b",
+    "3ec0871ce030a86c",
+    "72ce20839284cc79",
+    "93b6252eee8f9fcf",
+    "933665ce9f9b9f7f",
+    "276dcd9abc7d6f7e",
+    "a51a77757fdfffef",
+    "15d38eddcd67777f",
+    "cc24c949931a1818",
+    "a431191b1a187463",
+    "1c1919133564e4e3",
+    "181913333464d0e3",
+    "e8e86567afd7cf7e"
+   ],
+   "a": "qDIV00Jpw6jlZdu0PRNSyaZpqSZlHIo0aFKWqJFtV2tpRfJ1aYudsO6qk5wq8QV1VUpKxcW/AkxUx+j6l8w21OOzCXdeI6mMQr3UcKbTnalKbTdZ7Y7RkZtyRoSrTaYwRVJORWoqtRVRnzCxnnRnrtVAKbkqnzYz0iSUYi2eatlV4T4yLtXS2Zk8fpmLJdTQok6NrtqaUeYEP54Z8bjqYoonLb8U2GJoxuG9c5UWesYtvVEIll+qrR1GlLZLcy3BwvxVnbVjVhwqJ9WGvlhS4SRjjcYz0BQ/ajvltNxUrIlTVtz7au8="
   }
  ],
  "ready": {
-  "cid": "17958743352085116",
-  "post": "ig/lampkrug/18662133628018807",
-  "caption": "Когда любимый предмет столовая",
-  "at": 1797928946.1238852
+  "cid": "17958753675085116",
+  "post": "ig/wedmydblya/18084135956434449",
+  "caption": "POV: решили проверить хлопушку на морозе",
+  "at": 1797932558.9453259
  },
  "short": [
   "ig/lampkrug/18179101348457238",

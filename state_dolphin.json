@@ -283,7 +283,8 @@
   "ig/mellv1ew/18653662216040271",
   "ig/menbomz67/18123219679973799",
   "ig/boriscinov/18140025575502585",
-  "ig/reelvaultru/18204503647390461"
+  "ig/reelvaultru/18204503647390461",
+  "ig/krugooc/18119287193241319"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -569,7 +570,8 @@
   "8c98030bcb1bdae0",
   "7ef632339b9bcdcc",
   "1606a25643a7e668",
-  "4ea6b7979df77723"
+  "4ea6b7979df77723",
+  "e8f839b9f8d0c4f0"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2409,50 +2411,27 @@
    "media_id": "17916229737303436",
    "link": "https://www.instagram.com/reel/DhPjQ19Azte/",
    "time": "2026-12-22 08:41"
+  },
+  {
+   "post": "ig/reelvaultru/18204503647390461",
+   "media_id": "18123441274802486",
+   "link": "https://www.instagram.com/reel/DhPp_yytzmi/",
+   "time": "2026-12-22 09:41"
   }
  ],
- "runs": 270,
+ "runs": 271,
  "token_checked": "2026-12-22",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18119694295946617",
-  "post": "ig/reelvaultru/18204503647390461",
-  "caption": "POV: купил собаку на авито",
-  "at": 1797929199.2292762
+  "cid": "18119706040946617",
+  "post": "ig/krugooc/18119287193241319",
+  "caption": "POV: когда собрался в отпуск",
+  "at": 1797932825.4876482
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18131693803642311",
-   "h": [
-    "f2b2b3f3a331307c",
-    "c6f4e9e1c39c3c3c",
-    "811b4f67f3f33737",
-    "647472b393133230",
-    "2426361e342c0d87",
-    "96939b8f98161662",
-    "c9c94dc58d0e0361",
-    "e16460c286860705",
-    "606462c2c6860780",
-    "64642243c2c3039c",
-    "723370c1c1c1d2b0",
-    "39993060707069b5",
-    "60c2d0c3d3631332",
-    "6b3d00308181c019",
-    "0012130303103834",
-    "19c89830303069f3",
-    "9bcb830d0f0e9280",
-    "c9c9c38507878be0",
-    "c9c94bc58f070be0",
-    "c9c945cd8dce4fe0",
-    "c9c94dc38d8fcee1",
-    "cbd1d9998d810319",
-    "604252527264b4b1"
-   ],
-   "a": "6iVVnhXjmRxOkSYj8djKZzXeMyPVl8JQbK6olup4RWGrapXGuZFqPbxOiVlG+XUha+TsVpU6UbIqXZw6lU1GNJmyZrwjUTmcqE6m2FUzDbEx7SzhxV42saos0sInzS8ibJDJNYVT8agKjCd759WZcjWVluBqbVHtqYPWrqkYpqNF+xtGF0coQdWw1diqfhJPbbkdTV22qklq+UXnMwq6XQ3D2nhppbVCXKkzp8ZeKbwmW9LK"
-  },
   {
    "post": "ig/drelkrug/18664298998004613",
    "h": [
@@ -10691,6 +10670,49 @@
     "5b93e2b093d9e0e1"
    ],
    "a": "MInMNjPjqRZEL45ma9GVD9Y4SqW1jjVGTrVqraoxX+I1mc42LWEQsDKps1bhpWWyzmlamlVJKvfVympVwejNSrMoLNUytqWzz1mGkpkVZW44LTVSHEnKqS5Mx3ZmNnlTY6mYXCRHYrZPcUuStU2eqoOWcHUdq06ayliYZeXsYdCZM5aVOSN8Rnua1LIrKZwpKd5iRKYpXqLEnnllqcl2F86qLtXmXLFdnKpLlTpb1FbPjRhjOycS2uWqUjmlrOncfGauFx9tZ7opJdTSWGvU5TmehF3nVNe6"
+  },
+  {
+   "post": "ig/krugooc/18119287193241319",
+   "h": [
+    "76dcf1703cb5744c",
+    "e0ce7e3cecf430c3",
+    "e0c9793cecf430c3",
+    "e8c76634ecf430c3",
+    "e1ed593aecf430c3",
+    "606d6e2eeef430c3",
+    "606d7e36fef430c3",
+    "202dbd36fef430c3",
+    "30b33676eef430c3",
+    "98bd3436fef43083",
+    "303d2e3eeef430c3",
+    "303d363eeef430c3",
+    "303d3636eef43083",
+    "606d7e3eeef43083",
+    "606d7e3eeef43083",
+    "606d7e3efef43083",
+    "706d7e3eeef43083",
+    "606d7e7eeef430c3",
+    "606d7e7eeef430c3",
+    "206d7e7eeef430c3",
+    "606d7e7eeef430c3",
+    "282d3e76eef430c3",
+    "303d3e7eeef430c3",
+    "303d3e3eeef430c3",
+    "303d3e36eef430c3",
+    "202d3e36eef430c3",
+    "303d3e36eef430c3",
+    "b0bd3636fee430c3",
+    "70bd3e3ebe9c30c3",
+    "e0ad9e1e9c9c1cc3",
+    "e08f9e0ccc8e4ccf",
+    "e08cfe6cc6c64ec7",
+    "e08cfc7af4e40686",
+    "e189f13aeee430b1",
+    "e283f332eaf430c1",
+    "e08be226eef630c3",
+    "e08df626c6c620c3"
+   ],
+   "a": "Wja11VFLqrQmZMpaJa+ZSGy1RlOxslRfqjhNy8ycyWW1pplUplRKm9OqrEyzslesDUUl2Vo1ksaz5GMbyCK0Vdmqp0nNqmT3ip1zaYqUdetVEaIsTtKgGcsma9eUqU5N1bLqepWVY+tNTJxtUaazW07NJBNTq838sxZpazW0U1Ws0HIqiWRWVKmzlU3asmVtWqrsVQe7lWuqVtui1VVqbkrZ5WSb1lCdlaIqPdnSNU2XQ2O0SjulzBpusbZqVaYZGaPLWCaUSq610LVJLp1aZ6u1c05pmpQh5mJoiNU1NlsprVMgqlGW2uWHVHVKqK5MQjWx2hVZTK47kdtuZO3UUC+vWVTMLbPScqSkTRcbVrJrTs1k9SKbXWZvTJ2aMrmFR1KbG0jl"
   }
  ],
  "short": [
