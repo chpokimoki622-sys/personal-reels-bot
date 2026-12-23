@@ -296,7 +296,8 @@
   "ig/krugooc/17974420728029448",
   "ig/cool_kryg/18144724687618374",
   "ig/crugomem/18351649441252283",
-  "ig/moatdipamir/18226879918356354"
+  "ig/moatdipamir/18226879918356354",
+  "ig/funasta02/17964415290266305"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -595,7 +596,8 @@
   "e4c6cdc5c7c746e0",
   "e4e667ed6779b8b8",
   "eccc8c0c1c1c9eda",
-  "37b1950f8fc68861"
+  "37b1950f8fc68861",
+  "f0c07c789e7ec6ee"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2511,51 +2513,27 @@
    "media_id": "17968874223243290",
    "link": "https://www.instagram.com/reel/DhQvLVETQ2_/",
    "time": "2026-12-22 19:41"
+  },
+  {
+   "post": "ig/moatdipamir/18226879918356354",
+   "media_id": "18138597757894554",
+   "link": "https://www.instagram.com/reel/DhQ16QQh6rr/",
+   "time": "2026-12-23 05:41"
   }
  ],
- "runs": 281,
- "token_checked": "2026-12-22",
+ "runs": 282,
+ "token_checked": "2026-12-23",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18119846350946617",
-  "post": "ig/moatdipamir/18226879918356354",
-  "caption": "POV: ты развёл хозяина на две вкусняшки",
-  "at": 1797968996.0467458
+  "cid": "18119948419946617",
+  "post": "ig/funasta02/17964415290266305",
+  "caption": "POV: решили припарковаться в тесном дворе",
+  "at": 1798004807.330001
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18137772241839755",
-   "h": [
-    "f033333331109292",
-    "e0e3611b1990c006",
-    "e0f1e51b1d90e210",
-    "e1f1321f94c0a212",
-    "e0f1921f4ac098c3",
-    "e0f0930f4ac09183",
-    "e0f0b11d4cc09183",
-    "e2f0f11f1dc2c2d3",
-    "a0f0b11f5dc2a692",
-    "a0f0b11f0cc2c2c2",
-    "a2f0901f4c828682",
-    "e0f0d11f06c2c3c9",
-    "e1f0911f4ec29883",
-    "e0f0d01f4ec2d183",
-    "a2f0901f4cc2929c",
-    "a1f0901fc6c2a31b",
-    "e0f2980fe6d9c383",
-    "e0f2181fd2c28cd1",
-    "e0f21a1fd2c288c3",
-    "e0f2921f4cd2c387",
-    "e0f2920f4ed9e1cd",
-    "e0f2d21f56e8e9c3",
-    "e0f3c30f42e189c2",
-    "f0f39b0f4ac198c2"
-   ],
-   "a": "zQptDSLL2bbM7Taz20g8v+VgssJFI8iULfVaTaWq1oIRLDJy8qydF2l5auWVXrSSWatOSWqZNMl7JtQmCtelpMbhMF7WqmsZZeUm6ZiL3jYr3W3prqZWVbYyaenG1KkNXYujg17mYnelucnIVNXLIpZOarVVaqkxykqWFW4FNaOp9FXJtFqppQunpVpWheuAXdbGKDpbtLaZlUrNpydqnbcikfJugUh7LU6sYbaMW2whnU9lWBptgw=="
-  },
   {
    "post": "ig/bersokrug/18241713334321732",
    "h": [
@@ -10920,6 +10898,36 @@
     "67ce3839c3a6264c"
    ],
    "a": "lhuD2nwldLWVknllVmuqmXQUKgvwuI1OxlNhuMsJlVMxpNySjmszylpFaqSVqqW1UhkBXCsn/cLs0au6Fk5TucvytUuKTEBdufpaq2O1VZKqTVfarAyzI0nlH8vlOFqhvVprLZOsjsonS1k1KjbVjTBbgxmM66pMFlpbp2gZdIQ6C4lbV+nG2LZqW0ZpJZzWVqNtsRhd4w5SfqS5iWK0TlO5C52roi1N4pjM5jRHVVkrstanFc6RX2U56twrLn6sNDPLy95oZWxL0spUkitUD1UoKi1jptHZRoytQtL5KkfU0JW04w46K5QJLfbrtUbSWlMSraYpqViVwhi1c0LvKkZm1qMajXt9zZWeaHhbZyUlG8xlvA6TEk++mLlzUeQ0s+rQ42xJrApTOqeZndJZapaUrbJyLks5mJUtJZRZ2lQprVQuVumsQ2iz"
+  },
+  {
+   "post": "ig/funasta02/17964415290266305",
+   "h": [
+    "e1c3cbc9c96c432f",
+    "f0fe7efd0f5f7e07",
+    "fececcb99f87c7ef",
+    "fe9e8c73719f8fad",
+    "dededcf7e3f7b7df",
+    "f69e3e3377716f7f",
+    "b71f8e1f3f4d2f37",
+    "3f0f8fcf570f4f4f",
+    "3b0f0f4f5f0d0f07",
+    "3430380e97272765",
+    "03c34ec6854c06a3",
+    "07c645cdcd4c0e07",
+    "268d8d9b383c2627",
+    "138d0b723ce68701",
+    "2630444667351f0f",
+    "496b21313c0f0703",
+    "4760201a88062220",
+    "10103824030b6383",
+    "22220c4f250cc587",
+    "8d282838082f3db7",
+    "99151392a402000b",
+    "ae8c080d0d090303",
+    "6d262e0616070303",
+    "ac9733381f070303"
+   ],
+   "a": "SxtMtdrRt6qINk1Z9kWHLf/J2KQnGottiJeWYH/LUU+jjNyyb22bjrTSzRlprU9YpIbalCKhtUvu+iRmm2lWBu2QC52lClonKMizV1VmSpyW4yfpe5adbfb0ryERlmQps3Jf07kmRrZnSZmklFomBWuhsdtM66o0LULWmilllZW2WcOqalVVNzJ6q04Uj0nZS2W1U5Us7rKaFG3rtspTIKg9VI0q87VsUtalqi1VVkK6uV5Lta/T+EwGSzitlQ=="
   }
  ],
  "short": [

@@ -176,7 +176,8 @@
   "ig/crugomem/18129561127984427",
   "ig/kloperisos/18460039750125063",
   "ig/crugomem/18392777761235784",
-  "ig/crugomem/18120964933796216"
+  "ig/crugomem/18120964933796216",
+  "ig/lampkrug/18136866808688278"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -355,7 +356,8 @@
   "bcb230408182c0e0",
   "e1c080b19ccce412",
   "b0b2b333113d3cbc",
-  "e08182d2939393b3"
+  "e08182d2939393b3",
+  "f8305147c6c45c69"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1577,10 +1579,16 @@
    "media_id": "18017000994004849",
    "link": "https://www.instagram.com/reel/DhQuQtkzTdy/",
    "time": "2026-12-22 19:40"
+  },
+  {
+   "post": "ig/crugomem/18120964933796216",
+   "media_id": "18185284027448041",
+   "link": "https://www.instagram.com/reel/DhQ1BHutCri/",
+   "time": "2026-12-23 05:41"
   }
  ],
- "runs": 172,
- "token_checked": "2026-12-22",
+ "runs": 173,
+ "token_checked": "2026-12-23",
  "frames": [
   {
    "post": "ig/krugly.prikol/18128039548903219",
@@ -9228,13 +9236,67 @@
     "43e3c3c30181e949"
    ],
    "a": "eFiq4lGmpZmHZW7dmDOXlX1LnOlTdi0/S2Kr2FKOrTBUp/PaZg2J8zZWBHNL3PhMWpk5h42xYunlLjbfFt3LovzEmHKhK8qMtStt0l7phXE3hGhzoURWOfoxjsdOz9M0VW1SeaniJJ5JMpPBLitjRp+RUl6llSrvVbjqdFaiehmlRO02powSQ9fDuLRsSgpyk2UptlVshpN6UqU8KoRV2So922I2mU5ZMyJZ06pprjBVLWWroNRaakJGJJ2ZasmktixaW+G/LgM14uY8UtPpeVuFnRqzSllFbZFOsbZyW6UtzaSyi0hWnWwVMQ7JYpZwy5mGMBlrUuZLqvFUpk8="
+  },
+  {
+   "post": "ig/lampkrug/18136866808688278",
+   "h": [
+    "fb392301e1a79696",
+    "7a31b5d3cb66929a",
+    "7130a193cb462636",
+    "7831b493cb66929a",
+    "7830b693cb66928a",
+    "7831a6a38be6b6b6",
+    "7831a693cb66929a",
+    "7033b193cbe6969a",
+    "7830b693cbe6969a",
+    "7c34b2d3c7b2cacf",
+    "7c3092c1e7b3cbcf",
+    "7131a393cbe63616",
+    "7c1892c9e5b3dbcd",
+    "7c1892d1c5f3dbcf",
+    "7831b393cbe6b69a",
+    "7c1892c1e5f3dbcf",
+    "7131aaa397c62416",
+    "793893d3cb62928b",
+    "793991d1c1739b8b",
+    "7831b493cb66969a",
+    "783892d1c963929b",
+    "7c189ac9e5f3cbcd",
+    "7831b5d3cb66929a",
+    "7c1c91c3e7f3cbcd",
+    "783991d3c362928a",
+    "7031a593cbe6969a",
+    "7831b493cb66929a",
+    "7830b2d3cb66928b",
+    "783890d1cb66929a",
+    "7831b593cb66969a",
+    "783092d1cb66929a",
+    "7839b5d3cb66929a",
+    "781894d1cb66929b",
+    "7c1c91d9c5b3cbcd",
+    "7c1c92d1c1739b8b",
+    "781890d1c963928b",
+    "781891d1c963928b",
+    "7c1c90c9e5b3cbcd",
+    "7e1a9849e5b3cb4d",
+    "781991d1c963928b",
+    "7c1c91c9e5b3cbcd",
+    "7c1892c9e5f3cbcd",
+    "7c1890d1c963928b",
+    "7c1c92d9e5b3c9cd",
+    "7c1c92c9e5b3e965",
+    "7c1c99c9e5b3c94d",
+    "7c1c9ac9e5f3dbdd",
+    "7418c0e1a1338bdd"
+   ],
+   "a": "VUimtjVjS3hqo9QOVPmrXCwhcu6qnVViZaeo2RNejrAUT+lo1bELLR6tlo9k1J2rSxzq2bRhUz7laWqbFV4V8+4AZaVWcwleouVVALUxAtzCz1PXlyGpmuo23OpQn+oxFIqtdHOq7oWsj2lYllfQ7XVmlElrlzUwygK1QTW5YthDFjBbrjQ87JLaXUNWpSg6qc4Up2/wtGWKm3XcymIc3qqYVCaqS1uU5WDajRFer6OVlcbipE9Tekpa7FRpyVbLPSQata+hdL6iXN0yVompUkde7QKVpTorQR61z1p46kROolMGbSmmVXirizEtkOSwVLATB6j8VaNqxFVTra9S3CiaqZsWY7WPKXRWJNpjbdmDnSpjX8O0KkrZ45Y5nLKzVNdJbJlbRumtjrY0W/IKfaaeykRVaiXL2jG+odkjWPCqV0UI8ucp3YqvdDDTX3VOoqlcQ6mWK13cOLdQlcXq8CVrKtyqL9UgKlnV4lZdrKNbW2RdCTS2pC7flYHKWPfCiP4TIeT7St3VD6q5cZ5Wdk+MrXlbHqqRVeOlTVpww3oSDDGp7GRK3JOyJc+SMcpKTYo4l6kkKl+XwWpmtV1wo6sM1FFibOqTlZhSZe9WZVoNJTLdlJp6lSx5"
   }
  ],
  "ready": {
-  "cid": "17958901545085116",
-  "post": "ig/crugomem/18120964933796216",
-  "caption": "POV: познакомился с лимоном",
-  "at": 1797968530.3882396
+  "cid": "17958994341085116",
+  "post": "ig/lampkrug/18136866808688278",
+  "caption": "Когда устроил челлендж для пьяных водителей",
+  "at": 1798004584.6484957
  },
  "short": [
   "ig/lampkrug/18179101348457238",
