@@ -5,7 +5,8 @@
   "ig/krugooc/17958823560267739",
   "ig/reelvaultru/18122642128975246",
   "ig/reel_flux/18120048938081697",
-  "ig/reel_flux/18144469828622976"
+  "ig/reel_flux/18144469828622976",
+  "ig/kinodavalko/18150432391569757"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -13,7 +14,8 @@
   "fcc00fffffffb6f8",
   "bc3cddd9dd6e7e98",
   "313cecb894979a4e",
-  "3b518c986b036020"
+  "3b518c986b036020",
+  "6979f0d9d9f15174"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -55,9 +57,15 @@
    "media_id": "18118119128183610",
    "link": "https://www.instagram.com/reel/DhS4JW0Nyy-/",
    "time": "2026-12-23 16:41"
+  },
+  {
+   "post": "ig/reel_flux/18144469828622976",
+   "media_id": "18005008158014626",
+   "link": "https://www.instagram.com/reel/DhTGcoJzGQZ/",
+   "time": "2026-12-23 18:42"
   }
  ],
- "runs": 5,
+ "runs": 6,
  "token_checked": "2026-12-23",
  "short": [],
  "frames": [
@@ -290,12 +298,53 @@
     "c0e0e83e4feb5e4b"
    ],
    "a": "K2llyhaH5jApXs4MKeEUWqvxVo2ketJWq5ctjmpo3NhnFoxpubFWlqllWS8qtbPqpFHpjgtlaxjWxJQ6y60qynWex6ktVNVsa2c1wG5mk7GtClNRLhebJVViNNzqxnWwjcFVL5Idztwr6lunqtxUVq2yU03psLRYWqWLXuZKrV/R9BKNalJVSeusnDay41zZJd7SpUsJOVTXIiqepKZyC97dqSpEwesStaabGWpOtWTLjxaSGC6aqo5ac1E="
+  },
+  {
+   "post": "ig/kinodavalko/18150432391569757",
+   "h": [
+    "74fadacce6a6a44e",
+    "7cd0d4ccccecb8c8",
+    "f8e8acbc9899f198",
+    "fef8c8c4b0b0a9c9",
+    "faf8e8e8b0b8a9c9",
+    "b7feede5f6e6d449",
+    "b96adaceeecccc70",
+    "d8c0d6c0e460b5f1",
+    "98c0a498c8e062e3",
+    "85470786266363e3",
+    "959793ce6763e3c3",
+    "8587979aa72363e3",
+    "87871798a76363c3",
+    "87870383666363c3",
+    "a58783f46667c3c3",
+    "33d7c7260f4fc7c7",
+    "37e7cf0d0fcfcf87",
+    "cf8f9f658f9f9f87",
+    "6f6f6e2f2f3f3f37",
+    "2f2f27463e3f7f7f",
+    "262f2eae2f3f7f77",
+    "2f2f2f2e2f7f7f37",
+    "c193527039302432",
+    "c193527039302432",
+    "c190523139302432",
+    "c1905a3139302432",
+    "c1901a7c79302432",
+    "c1985a5139302432",
+    "c1995a3139302432",
+    "c193587839302432",
+    "c1915a5c79302432",
+    "c19a5a3139302432",
+    "c098327131302432",
+    "c29a323131302432",
+    "e0b1713431302422"
+   ],
+   "a": "OnOUzmHjCqsVoMqhyVzic5VcMWNOnp3G9QVVu6nsKlVnoeoylVrDHVouMbdlkJ6hYtltJ5rmuC5NEiXF0epqLm09ZhrS0rBHFYvKLDX5Sg6y5ZQyVoZh2YVnKINycGs1RqUpG5bm0kqtn04JY+2tYibRUjynNUnjnqqkeluFKWNqodaEBk2oGlYhabpSndehrVbKiWs2EXGmyrEdTG2WGnLmqzFMnLp2lpLszEZL+FgrklKGpUjPMUekvJqqJVNbtab1qWpRVJfq2JVjb6QpjrFLrlhRJkabrZTwiWNxWqdKWqX2dOmNTKrRsbrCYoWZ+L5yK1JVpTSa+p2laE4lT1i5Vla1qsqqTUWJpVJVxUaepWpU"
   }
  ],
  "ready": {
-  "cid": "17930279094241188",
-  "post": "ig/reel_flux/18144469828622976",
-  "caption": "Когда валун покатился на машину",
-  "at": 1798044777.8025634
+  "cid": "17930305239241188",
+  "post": "ig/kinodavalko/18150432391569757",
+  "caption": "POV: логика в деревнях",
+  "at": 1798051794.7530787
  }
 }

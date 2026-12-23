@@ -334,7 +334,8 @@
   "ig/playr.ok/17891719641622297",
   "ig/reel_flux/18149276983497036",
   "ig/reel_flux/18372608566246862",
-  "ig/reel_flux/17982575316128213"
+  "ig/reel_flux/17982575316128213",
+  "ig/kinodavalko/17974843035175259"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -672,7 +673,8 @@
   "89288ecc989390d8",
   "30681f7466262430",
   "444c269796c7c767",
-  "64d4c4aeaee66c78"
+  "64d4c4aeaee66c78",
+  "e0b018189cbe368e"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1035,7 +1037,8 @@
   "ig/reel_flux/18108545312193063",
   "ig/menbomz67/18112874918348775",
   "ig/kloperisos/18112794478954695",
-  "ig/kloperisos/18113419673371221"
+  "ig/kloperisos/18113419673371221",
+  "ig/cool_kryg/18112687628258852"
  ],
  "posted": [
   {
@@ -2860,56 +2863,23 @@
    "media_id": "18098043785193519",
    "link": "https://www.instagram.com/reel/DhTF8X9Tpjb/",
    "time": "2026-12-23 17:41"
+  },
+  {
+   "post": "ig/reel_flux/17982575316128213",
+   "media_id": "17946471408400446",
+   "link": "https://www.instagram.com/reel/DhTMcUrh1Tx/",
+   "time": "2026-12-23 18:41"
   }
  ],
  "token_checked": "2026-12-23",
- "runs": 295,
+ "runs": 296,
  "ready": {
-  "cid": "17960846721055818",
-  "post": "ig/reel_flux/17982575316128213",
-  "caption": "POV: нашли работяг",
-  "at": 1798047928.3192213
+  "cid": "17960858034055818",
+  "post": "ig/kinodavalko/17974843035175259",
+  "caption": "Когда залетел не в ту дверь",
+  "at": 1798051613.4109466
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18365981002219088",
-   "h": [
-    "f03330302124727b",
-    "d0800010d1b01c04",
-    "800000b022390d09",
-    "c00008d0b13c040d",
-    "800000b231390d08",
-    "f10000a0a2611998",
-    "f8400010d1b01c44",
-    "f0c00010d2b13dcd",
-    "f0800010b1b13dcd",
-    "f1800010b1b13dcd",
-    "d0800013b3b13c4c",
-    "d0800013d1311c64",
-    "c0000253d1342e62",
-    "c00004d0b13466e0",
-    "90000090b23044c1",
-    "d0800010b1311c66",
-    "c000003031300ce4",
-    "48000038181c2662",
-    "e840000838180e32",
-    "c840001859981c66",
-    "c000001839584664",
-    "80001030b1b84dc9",
-    "800030f2e23949cb",
-    "8000707222394dcb",
-    "804070723039cdc3",
-    "c0406839111c2465",
-    "40001838191c2660",
-    "40006878191c2465",
-    "80003839719c64e1",
-    "80005831719c6de3",
-    "80001071f19c6de3",
-    "800050f1331969c3",
-    "800490f1331969c3"
-   ],
-   "a": "E2ezIZW1ZDVkSlxMVVyjLKrW1aypSVJqJa1KkjVyWrfOpKVSSq2lrI6JqS1noVa6tdaItjCmVyUcS63X5Ci31lpzJajNLbhac7VO2+lQhEspqUZWai3VmpStM1pSZiVVltKxLCfVXFLNy9ZK8VZqe8WtiqmVZ+pqXZnK3OpsS5vvprQxW9WkrVOSbIWaazUmiGmX1nEbzkwordOmre1SV7TNY7JsjJFzFXVKa6XU0dqZmYSRJ62pSVPWNVcuq61tWpjcWQgtWsRFaeMsrZqspVsppbQCe1PWlbNJ0WrtlNa12lYrW6aqmnNadneCha0vk9LvTCypD1N1stWaSnVrJHaNpXZrUw=="
-  },
   {
    "post": "ig/bersokrug/18242901427319427",
    "h": [
@@ -11356,6 +11326,42 @@
     "f99c9eaf4d4dcc18"
    ],
    "a": "SvHVDGqJu8YM5bUZ6sNFN6wyW8FbmaSmS0/UMBSVak2to4pirF1TFie32r7SdKy5pmFTb6JVWZJtzoZ8G0c0EmKx1I0uKlGPYlqmof3cVDOZbWibyhS0ypWqqbRGR49W5Kga3dFqLaWUWlO3by6WdTHK0lak7G6kN8dYW3MlzWJSk6ZqlRembFkVrLRNZK3OWlt3LbjWVqmJmnYrScwcm5qlbFs7NcQou9q0dEmL4loVMzpcVei1LM1ZMRKqTJTZp6JYWD1Jm5/1wmUzquUYG9JUtrJpaqDMXbGq5g0RVjwqj7DykoitUUXFuivq1J2oa0ZXXemmlElWqqlVRpVhrDrDUuRtZ7SZqcxUS1zhs+JVGK4mW1/RlNapyZYyQHJJtbPKbmrZFSaasaM2zk0="
+  },
+  {
+   "post": "ig/kinodavalko/17974843035175259",
+   "h": [
+    "b03039bb3d2c33a7",
+    "301818383e2d3b6b",
+    "301818383e2d3b2b",
+    "301818383e2d3beb",
+    "3018183c3e2d3b63",
+    "3018083c3e2d3bf3",
+    "301828bc2e2d3b73",
+    "30182cbc2c2d3b7b",
+    "38182cbc2c2d7b7b",
+    "18182cbc2e2d7b3b",
+    "181c2cbc0e2d7b7b",
+    "38182cbc2e2d7b73",
+    "3818bcbc2c2d7b73",
+    "1818bc9c2c2d7b1b",
+    "3818acbc2c2d7b3b",
+    "18182cbc2c2d7b3b",
+    "38182cbc2c2d7b3b",
+    "38182cbc0c2d7b3b",
+    "30182cbc0c2d7b7b",
+    "30182cbc2c2d7b3b",
+    "301828bc3e2d3b7b",
+    "301818383e2dfb3b",
+    "301838382e2dfb33",
+    "301838382e2dfb73",
+    "3018b83c2e2dfb73",
+    "3018a83c2e2dfb73",
+    "3018b83c2e2dfb73",
+    "301838383e2d7bfb",
+    "301838383e2d3373",
+    "b0b0313b3d3c37a7"
+   ],
+   "a": "7PQWd8soJedKQ7sVbMQKsXG01SYr37JPVDnlpJQ7XLYnxmr4tKWKH2xOs6ApT9TYmqF1Si1e0iFWJa3ZjFp4tTGuzFuz6A0cVOuS1m2YCZs01rYtaaiWRcdOYNYPIppAVJ29UOQjaHmWKlDf4liqm923ZSxhPhXN2NGmGjwTVQ6qqledjSpzUZXMTVTEq3Ilp51ZcWvSnmu5KeXkqdRmHlTvGwvE8Lcikx4hllxxtmRDmio/qeVYm5Uql11qWJyqU+enWty5GQ2mdlqPUjYqWeXiYd2KBmi01UmeI/pmBo1h3qXxmqN2DpRZ"
   }
  ],
  "short": [

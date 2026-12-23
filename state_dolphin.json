@@ -310,7 +310,8 @@
   "ig/playr.ok/18058480802607826",
   "ig/playr.ok/18119623541323700",
   "ig/reelvaultru/18081488738401094",
-  "ig/funasta02/18059583530813722"
+  "ig/funasta02/18059583530813722",
+  "ig/kinodavalko/18232523653333911"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -623,7 +624,8 @@
   "d9f879d31478b0f0",
   "e6cecf67e786e6f8",
   "4362f0c8cc5e3819",
-  "f8d4da499b9ecae4"
+  "f8d4da499b9ecae4",
+  "71c0c121c1e06131"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2631,41 +2633,27 @@
    "media_id": "18120529892593222",
    "link": "https://www.instagram.com/reel/DhTGKxBT8Id/",
    "time": "2026-12-23 17:41"
+  },
+  {
+   "post": "ig/funasta02/18059583530813722",
+   "media_id": "18112221041346401",
+   "link": "https://www.instagram.com/reel/DhTMsz1hKar/",
+   "time": "2026-12-23 18:41"
   }
  ],
- "runs": 294,
+ "runs": 295,
  "token_checked": "2026-12-23",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120128353946617",
-  "post": "ig/funasta02/18059583530813722",
-  "caption": "POV: пошел в магазин с мамой",
-  "at": 1798048051.526369
+  "cid": "18120141295946617",
+  "post": "ig/kinodavalko/18232523653333911",
+  "caption": "POV: когда послушал советские сказки в детстве",
+  "at": 1798051687.6106236
  },
  "frames": [
-  {
-   "post": "ig/smeshnyavki.01/17974040880193860",
-   "h": [
-    "a9d5a5a5b1391d29",
-    "4d256565e5b32b09",
-    "0d256565e7a32b49",
-    "49256765e7a32b0b",
-    "09256765e7232b0b",
-    "09276765e7a32b03",
-    "0b276767e7a32b03",
-    "09256765e7a32b03",
-    "4d256565e7232b09",
-    "4d352565e5332909",
-    "6d356565e5332109",
-    "4d256d65e7232129",
-    "2d6d4d6de521a901",
-    "ab4fcbcbe7230b2b"
-   ],
-   "a": "R361TElmlfhrP6metgiuwVT8savPVqatWSK6mCldRM+ekhKTJG1LaJWJHsNLN6XgNkxOGuLWjSpStUwKk4YuetZ1pJsrKlTVq51UHo7BnO5zbuV0mVgM62tQkJbruRXuYryivLRiXU2Kv3XG"
-  },
   {
    "post": "ig/smeshnyavki.01/18181107982447275",
    "h": [
@@ -11123,6 +11111,37 @@
     "100840781908c090"
    ],
    "a": "7R5aktmWa+SaWqSxJUtGJrHYmiJKVqehFZymQUlqU2wkUZ3USiu10Wqp1taWYikly9pkfZml1HaakTarS8mtVjGXxilKdHWTyg2VamNqkqop1UZwqWVUKqt2qE1U8qqVVwkt9HqKl2kliU6aiTTTzqxUja1dq6sqcmOaTGKajFRSKlO9qEpmjFKpi3BOczFPqURElbNmxqpSeatVVKMs8Lm2JG1TW5xC5aqy1k5xEW4lhtZ4KGW0D1cqKedrk9YqSmstbbiWIYW55UnfCYPEZFS0qohOfc56OFKllHUp0jhdx6LJu5KxNGTbXSZK6ZGYrCy1Skp327G2Wg=="
+  },
+  {
+   "post": "ig/kinodavalko/18232523653333911",
+   "h": [
+    "f0f0a1c4bc33a6a4",
+    "e0e0209080605020",
+    "8080402000d0e080",
+    "8000402020d0e080",
+    "c10000c0600180c0",
+    "c08140202101c080",
+    "e0c080209081c0a0",
+    "e0c080209081c080",
+    "8080804141e080b0",
+    "c181812383a19171",
+    "818383a382139674",
+    "810303030342e6c4",
+    "008001010303a306",
+    "8040400101099c9c",
+    "01038307064b7978",
+    "e0e0e0c04020c080",
+    "0080808081829392",
+    "0103032333101db4",
+    "0b1b2646064f4839",
+    "000013363606878a",
+    "000013133616878c",
+    "000000313125458d",
+    "0000103133330787",
+    "00008189899989e2",
+    "b030e3e5ce33a7a4"
+   ],
+   "a": "bVFm5pDkxmqMFj2Vc2otJcYWc+pnXrHdjuQMVfIqczshyTgpwSrG1GPaTGrGap311JQzFbyVvVVD6kP69Cy8FUMqIwWNq1JYlKbIEiP10Yqc6omWdmkmtWKqqLlF1726+ohsdTGjzlSvjGhTlI0Zs7biYR5PYLnVsp49Kl1W4uROqbGaTmeapbOWHlqcS66luVZlpVZaaamsqfIUzi1jzaUxStZbyqWdtWJYyrIqzlSRVGapOaFKVkqNmdVt6SUaSjK6ZJrdmdHmDiXrWmKcFR1r4YhJs7YWpUw="
   }
  ],
  "short": [

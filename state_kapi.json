@@ -189,7 +189,8 @@
   "ig/reelvaultru/18143018776725544",
   "ig/reelvaultru/17957155539277760",
   "ig/reelvaultru/17995799943113293",
-  "ig/reelvaultru/18417500080081313"
+  "ig/reelvaultru/18417500080081313",
+  "ig/reelvaultru/18112622882626739"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -381,7 +382,8 @@
   "0fcf1619fad3f4dc",
   "0f26c8c54c0486c4",
   "0727a383c7c193d5",
-  "440c8c8c2c32191c"
+  "440c8c8c2c32191c",
+  "0a4e7725b7e6e4e4"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1694,9 +1696,15 @@
    "media_id": "18143284849727415",
    "link": "https://www.instagram.com/reel/DhTFSddTUUQ/",
    "time": "2026-12-23 17:40"
+  },
+  {
+   "post": "ig/reelvaultru/18417500080081313",
+   "media_id": "18119939813164569",
+   "link": "https://www.instagram.com/reel/DhTMIiiBx-f/",
+   "time": "2026-12-23 18:41"
   }
  ],
- "runs": 185,
+ "runs": 186,
  "token_checked": "2026-12-23",
  "frames": [
   {
@@ -9969,13 +9977,67 @@
     "c7c5e3c7c7c7e3e3"
    ],
    "a": "KbXyLRxbpq4pipZl2VIVVWyqNEvaoiqVFanG7qlX7cZCOWVrmpxyo63UH6fYSWFWlqmtflikVenqwiJbV726dldYmFVhqqxx5s/bl03rEkWrJJ3AFrVp/qsZ1nxlqjxCUvc7EWksRNVCSrXmmKSWOCpTWOYt1mM6nCRz1bl0VNGb4ieZThScK7okpQpnzUqrslEQQwlnxlllvpqaPZ0mqZHyy3koRwrCUGP+vYqWmHWNlWobHe0Y6+tyd6aXd9iQB0/VisqJ0RU0tmltpsqfGePkzI3qdirLRSu6JTNDFNLMNeooOZ1TWqxGrV0KvWWdoiropNeLnE60tFQrK6kZeuVVMmfIGmRN3mqFlTFFkQxpKTeDs9pjpU5XGX+YKrRCFZ5K072trlG1KnLVs11uqhsSxO3Ks11dsypmRpDtXFlsu6TWvK1TcVLsMzfuaYOS2Jd5UhatTC1duqfW8LVz755BR5VqLxlelFVPWkaqva0jZTmxxsqnOm5bIzWRspjFaW+vitRYMq+4VWNi2kI="
+  },
+  {
+   "post": "ig/reelvaultru/18112622882626739",
+   "h": [
+    "5f5beba6b71f5eca",
+    "1b7ae766775fcece",
+    "7eb2a80e5c4e2c1b",
+    "6df3a3a7b7a7c7ed",
+    "979fb3a7a7652feb",
+    "eaaf21a3a72527e9",
+    "692db1b3b36567f2",
+    "3476b0b0b3b66772",
+    "ab29ef636367ebeb",
+    "2c1929ed636367ef",
+    "265614143591b1b1",
+    "9244143791b1b375",
+    "4b9bb72b191d161f",
+    "b020f2ba9ad9e1f2",
+    "4d282c2cad9d1d26",
+    "1bb32f1b1d1d1e1b",
+    "63e737133b3d1e36",
+    "1595d858593b3255",
+    "f623b1b0b3f2626b",
+    "82a22626263e1e1a",
+    "4598d9dcdc9c7c74",
+    "696666cd4d6cee1a",
+    "e66666cd4f961a7a",
+    "e44d4ccedeac7474",
+    "c98999dc9c9c3cf1",
+    "21a676a6a62e7c6d",
+    "c0331b534736ae96",
+    "8727753632cb9b8f",
+    "1da62625ad9f9fcc",
+    "b1733373e8c0b170",
+    "314157e6a293d1a4",
+    "8058089d19078b8b",
+    "03233136761e242c",
+    "82930a081c1ce7f4",
+    "da9a98197de6d371",
+    "6de933838739ddc5",
+    "4c14387932a71f37",
+    "c3c1e17132484464",
+    "260c4e98989c9c12",
+    "e4acb1a31f39e1cd",
+    "e696a92b0bbbed93",
+    "f7d28a0bcabbefd9",
+    "f3e94d656d6d45d7",
+    "78f399a99b9b9bdb",
+    "b19c1c9cccdc765e",
+    "d30b4be2e3e3c159",
+    "5bb3b193339bbbe3",
+    "f6d69acecc4f4fec"
+   ],
+   "a": "TrqYLEOqY1W9ldb6ucFOCjWRnuJjVdS66wuxldhmb+UnUjmNTPkltdYCS5A17U29sRyYQk6qSx8xxZkrtt6zlk7x+Gk1TSsjtRZYlS3q0pmphVRSqQWp5VOKpkRrVdqKvOJInVA0reKTDkyNpfOS1dF8SpZryaQu1UuepGYjtdFKWpdNJchoJVsr57RKtR4r1lrsVJFFEaFsEaWq89zWmj1VR87WdamN2ho2pd6ipMxJdzMmXB9pr5pYlDPphVF5VlKrMZRma5RSanTSiW3iIlbx6bwtR6SxENxax8ukYXnU8o6kNVVSaivdV+Os3K0tY9mcpKVaC2skEqm1RoVafpaqlbVrm1Jr8JKqRlUjonIZlWFOlpvX422YZn9ioBanqRzUEkuoqlpWyiHWJaVnUdpq1rG1hUjeKTW5cpqqxpLEnGNLK8XQuLRiWZ0mTJdyWYOlHVmsTsU2ckq6TuorNZgqltFhlSVtqXG2jErmU1KpvSkH1IHWYY0tu9JrDUTlqYfMStTCYtlpu5g8ceWyctiNTHWms1fGKUvQsqfaSkpWayWVkfExZSm0UiucW52ke21LJWWa0mTOCiFVVtq5naL3FaUL3erSRWuSMpRhXZtojLeFpHpTsrYi"
   }
  ],
  "ready": {
-  "cid": "17959162983085116",
-  "post": "ig/reelvaultru/18417500080081313",
-  "caption": "POV: пункт выдачи за 5 минут до закрытия",
-  "at": 1798047757.6814594
+  "cid": "17959175721085116",
+  "post": "ig/reelvaultru/18112622882626739",
+  "caption": "POV: зацениваешь красоток в парке",
+  "at": 1798051465.0206869
  },
  "short": [
   "ig/lampkrug/18179101348457238",
