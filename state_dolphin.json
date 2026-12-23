@@ -303,7 +303,8 @@
   "ig/moatdipamir/18101246918484908",
   "ig/wedmydblya/18122365384817401",
   "ig/krugooc/18149548804608940",
-  "ig/menbomz67/18083555192759128"
+  "ig/menbomz67/18083555192759128",
+  "ig/reelvaultru/18101057723103360"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -609,7 +610,8 @@
   "e0e2e4e548793131",
   "4909070f3f797113",
   "923393d3cf496bbd",
-  "e0c49eb9e184d1a9"
+  "e0c49eb9e184d1a9",
+  "7c7c64361e1b9397"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -896,7 +898,8 @@
   "ig/lampkrug/17916620151657407",
   "ig/krugooc/18134251456854986",
   "ig/matvey_goshov/18100528538152924",
-  "ig/wedmydblya/18023060555952802"
+  "ig/wedmydblya/18023060555952802",
+  "ig/mellv1ew/17917663641472569"
  ],
  "posted": [
   {
@@ -2572,46 +2575,27 @@
    "media_id": "18057552632816789",
    "link": "https://www.instagram.com/reel/DhSV_unoSXC/",
    "time": "2026-12-23 10:41"
+  },
+  {
+   "post": "ig/menbomz67/18083555192759128",
+   "media_id": "18405406489165066",
+   "link": "https://www.instagram.com/reel/DhScU8fCNQ1/",
+   "time": "2026-12-23 11:41"
   }
  ],
- "runs": 287,
+ "runs": 288,
  "token_checked": "2026-12-23",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120007240946617",
-  "post": "ig/menbomz67/18083555192759128",
-  "caption": "POV: заехал не в тот магазин",
-  "at": 1798022689.4243731
+  "cid": "18120025279946617",
+  "post": "ig/reelvaultru/18101057723103360",
+  "caption": "Когда попросил сказать что-то на болгарском",
+  "at": 1798026335.1620786
  },
  "frames": [
-  {
-   "post": "ig/kinodavalko/18134301181825641",
-   "h": [
-    "596c6ed916dc9c3e",
-    "1f4d0c3d9c78dc7e",
-    "1f6c6c4c5858ae7f",
-    "1d2e66265c2c5677",
-    "8b9999899793131d",
-    "49989c899b9b191d",
-    "0f31781251372333",
-    "381a5a7a2733eb75",
-    "666665653f95c7b7",
-    "cdc5cdc97f6b8227",
-    "ddcdc9db7b6b0585",
-    "333331b2971f4ac1",
-    "663f35b3d39395d5",
-    "ddcdc9453773f3d8",
-    "c666667632829871",
-    "6367b73333b29af9",
-    "cccfcdcdc55de3d3",
-    "999c9a9a9ae2e2f6",
-    "d130729916c58d16"
-   ],
-   "a": "GFukpMaWS2pzxUjKvT0zYU7WJSeU2tiKSwUlpdhaZvbGVLcZ6cshpcrKXLZZRbTeb8Gaak6lrJNWy6wxWyxiFzXJmBZJ++bdEqp8x6vZlCVAaYiaraSzapNTSl3FvX4rTS7j2RtVdt6ksltVHAla28yXA+Z1VMt8tDNsa2bN0ZsP0iamyRITZePc1DYtM9LjrNhat5OWtvA="
-  },
   {
    "post": "ig/bersokrug/18162211285520013",
    "h": [
@@ -11028,6 +11012,36 @@
     "bf5fd7d9f9e48693"
    ],
    "a": "0cqT0m+tdl2YsraWlIpIdVi1tyqqtWetsdncTk5UndXOdFlbIU7aMmWp06YMS7WGU9NK4qgdFa1W0pOM0XI29aftSTlKHqfGtXKhilxlWvUsIiebRSyi3FUrNfbK8Fn5nHNqSmWmmlZ3S3m1zO8i5sUc7FgypzN72iOr1F3V4HRHoy1Ktp/Fm6M1mrROW3OsPaQwQ1JmTDs5RqO1/rTa3qkU1UvBsy5lZkwc1tGsjkm1lBPyzhlrNdTZZCfjJKykMaZWi8lZnlNFSTym"
+  },
+  {
+   "post": "ig/reelvaultru/18101057723103360",
+   "h": [
+    "7e3e1e929b8b8dcb",
+    "de7e33331b9d9d9b",
+    "f6cce7e7fbf9e955",
+    "6f2f3d19999e969a",
+    "171f9f9d9d9e9e9e",
+    "cfcbc9cdc6c6c646",
+    "775e6b3b393d3536",
+    "663e3a331b9d9593",
+    "d9120e5c8ccccc0c",
+    "b9131b9e2cc4c42c",
+    "b126169c1cc8880c",
+    "9fc6c2cbc7456567",
+    "9d8dc7cee6622723",
+    "1a0f8e9c8c84ce4e",
+    "f436bc6c6676564e",
+    "ecbeb676f35b6b49",
+    "263e7e36320b0b97",
+    "b93216bc58c8880c",
+    "a72d3cbc48cc8424",
+    "6329381850c88c2c",
+    "732c3c3858c88c2c",
+    "73243c3858888909",
+    "6719393859898949",
+    "670d2d3919991b13"
+   ],
+   "a": "lW6rVVrJXPptGbLu0bXTwms+NpzZOixBwzZas6NeF0trrZQ5bGJOXiGnrNzT+DFGKzPcUlIOFfPpnSPZ0USiaCfUmRZppaDhklprJdAyTam1ym7at1Y2LUXFWvrmFZkyS83oBjXT0yyMjWxij5XYamaVNEyVc2q4iUczpWyHhuhNckoRpSR0VYtSV6pErTNVWyZWlaVqDhFLz2vrq2ZCnbRjypZWWEOpstaaZuWa1NEnNkvVW+q4LGJUJZOsTA=="
   }
  ],
  "short": [
