@@ -185,7 +185,8 @@
   "ig/moatdipamir/18106651250426116",
   "ig/mellv1ew/18122965220058773",
   "ig/mellv1ew/18135359959689940",
-  "ig/krugo_dino/17930415765440096"
+  "ig/krugo_dino/17930415765440096",
+  "ig/reelvaultru/18143018776725544"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -373,7 +374,8 @@
   "95d5c5c783c63f1f",
   "9696929786a6ccf8",
   "1d0e1676622383c5",
-  "c8c29edc8f39f064"
+  "c8c29edc8f39f064",
+  "0fcf1619fad3f4dc"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -605,7 +607,10 @@
   "ig/krugooc/18143044435635728",
   "ig/krugooc/18142090174657031",
   "ig/mellv1ew/17905126299674407",
-  "ig/reel_flux/18036005273675802"
+  "ig/reel_flux/18036005273675802",
+  "ig/mellv1ew/17983015128134934",
+  "ig/krugo_dino/17931448095186487",
+  "ig/krugo_dino/17913026442571503"
  ],
  "posted": [
   {
@@ -1657,9 +1662,15 @@
    "media_id": "18039090701906602",
    "link": "https://www.instagram.com/reel/DhSpypxNwGk/",
    "time": "2026-12-23 13:40"
+  },
+  {
+   "post": "ig/krugo_dino/17930415765440096",
+   "media_id": "17924512194534414",
+   "link": "https://www.instagram.com/reel/DhSwy4HoOF6/",
+   "time": "2026-12-23 14:40"
   }
  ],
- "runs": 181,
+ "runs": 182,
  "token_checked": "2026-12-23",
  "frames": [
   {
@@ -9749,13 +9760,66 @@
     "3f3f3fbb9edeeff5"
    ],
    "a": "VoXZTGdxuLLaGaMKKXKkzNacqb55k1VvxmNMEVySpWhWpZKaWwiUd6YsW04tZdR2a9OZ7eyrUzXG2gwwJnLcbiMZneLthFJjacbwOQ8ynHITjWkUo0ocpSRl5hRpVFaPsTtakngvve9rM1NCjp2HRIyF1jZTCr1lS5tnrXAS+vEeTN8zo7BxbhiGfNnShG47W26kNtmNasHEqllVs8omJNhbrLCmU1tPzcWyfzi67bAdZciecllMPrE1s9Jn4UNXtDpZrU5Hnpl7cqy8Nh1bwyYbEdZIKa5js5xouQeWtnqtYlqTYQ2wRqRaV8ubhScxRnnypFDSjzsPbdLGIWleO08Wps/YrsdCYVXOqpxqpcSzHiOrT+TGiYhzmD77tGfBkK4xVh2r74VCOZQqnFU5omdKs5JZr840HHmGJGtLkJXrqnlpvNVCsie12sqMSiR1uS3cqq2mUFuCfS0nxrBoq5cKxiprVbzFLaWGODVnE+teEmMsMWnclk6VsU6SLEzxzHZrUTDK18ZLpZmeoiW2WCnplFZPY05lzi5ju5iRbLe3TlxvJpEmZBkT4axEWhizr6u75tSVC0dSic4qmClnVEoaObWYwqySc2VjYlCVidhGZbPJ3b4="
+  },
+  {
+   "post": "ig/reelvaultru/18143018776725544",
+   "h": [
+    "cbfbfd0f87233040",
+    "2515d3345c7ddded",
+    "13131b143c99d8b0",
+    "0b0b0f43c3e2f97a",
+    "0d20bc9716d31694",
+    "270886cb8b06c888",
+    "6d2babd3c38db0c0",
+    "c4e0eeeefbf4f0f1",
+    "e6464322a081cb4c",
+    "5a0a4969d826e6e4",
+    "c71717e3e3e3ebf3",
+    "f3ff603098988812",
+    "a6e46220f0fcf7fe",
+    "0a0e18080480e0fc",
+    "05425980f03c9fa3",
+    "2810c0f83f232422",
+    "040028c0fcdfc360",
+    "1101010000c092d8",
+    "4050203030c80838",
+    "9b4363e3cbddff7e",
+    "2da35d09313c3f3f",
+    "20474644152367b5",
+    "e1fe7f0fc8f05c5e",
+    "0446400020ff6578",
+    "1b16c4f87e1f4340",
+    "defc3c3cbde5e0c6",
+    "61f1d80e1e9e3832",
+    "1e96a9e3b2330bc6",
+    "d8d8c8c9c3476986",
+    "1c323366669a9bb3",
+    "39362666d693a766",
+    "726e4dcd24274d4c",
+    "91fd26668d8d121e",
+    "8f98bc9edc4c4d85",
+    "6173e1c180244e9d",
+    "573414d074ac9ec6",
+    "02040c38224a8b2b",
+    "0021111111113121",
+    "c9c84c6425333303",
+    "8de73e3935b1b3de",
+    "00306064c1c3d398",
+    "8e0c0bffe0000ffe",
+    "0b7ba2f6f4ecfdea",
+    "0787030b0b0b79da",
+    "dace61e3c699990c",
+    "8989934309088445",
+    "c0c38665e562526a"
+   ],
+   "a": "bxlEybUylcJKHdqGYXmmArLiWK1s2/cUqWpY2TSlmZQRY3Y6GxW1CpY0SMttybJms45leZFNTOMv6mibU1W1tCdLTjeUamNVsa5aqlJKo3LGWpUqdrQJza+wkZSatmZLXJiVamu1MMuZTEo5FR3Z8qyDCX3iZPeEqlNMaa6qU5nT8mjNpwrHSjOU2F9mt5xtuOizcto2baqoVU7dGO/ykltkHpuImVt1tUpYpW7Zt0qsZRKbUVqehbQwKTVFmQoxNU6ZGdr6bV23+tjmNpVZFedKzbJMzaxKW11bK2TbqSSWZTqt1VqR2C6vbLW3wtuIZR6T2DKzXCfqWNWui1GUOPUayk2owFuP7LA6L0eX2bhMTad22prYxE1No7pcFEkJrObXTC866T20jlp9bdVpyxJJl3Z24lVKpaWsXRoLS+uncMMikv18c6WeSpjQYY5GKqdRuyS5SWvTVLYKyV4QsR3XskijcZZyaS1lhcqqscpInaVireJSK9JK"
   }
  ],
  "ready": {
-  "cid": "17959099992085116",
-  "post": "ig/krugo_dino/17930415765440096",
-  "caption": "С моим мужем и врагов не надо",
-  "at": 1798033432.409546
+  "cid": "17959117416085116",
+  "post": "ig/reelvaultru/18143018776725544",
+  "caption": "POV: вы опаздываете",
+  "at": 1798037013.1970363
  },
  "short": [
   "ig/lampkrug/18179101348457238",

@@ -329,7 +329,8 @@
   "ig/wedmydblya/18105392678554859",
   "ig/mellv1ew/18028185026873257",
   "ig/mellv1ew/17930041497439999",
-  "ig/krugo_dino/18224052004346209"
+  "ig/krugo_dino/18224052004346209",
+  "ig/menbomz67/18432739219151259"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -662,7 +663,8 @@
   "79f9f9391c1e1f1e",
   "ccc1d0f4f4e2ca38",
   "f0d4cd6d2d1d8db0",
-  "c8be3f1f7ffbd9dc"
+  "c8be3f1f7ffbd9dc",
+  "92ac200d1071f1e9"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1011,7 +1013,12 @@
   "ig/mellv1ew/17997152064026353",
   "ig/mellv1ew/18099800138460076",
   "ig/playr.ok/18079795760781285",
-  "ig/mellv1ew/18135711883745504"
+  "ig/mellv1ew/18135711883745504",
+  "ig/playr.ok/17984670483128758",
+  "ig/krugo_dino/18173476135461838",
+  "ig/reel_flux/18223025068343244",
+  "ig/krugo_dino/18131543359890951",
+  "ig/krugo_dino/18103731827379552"
  ],
  "posted": [
   {
@@ -2812,40 +2819,23 @@
    "media_id": "18122034776607488",
    "link": "https://www.instagram.com/reel/DhSp_QvNOlb/",
    "time": "2026-12-23 13:41"
+  },
+  {
+   "post": "ig/krugo_dino/18224052004346209",
+   "media_id": "18122639036100683",
+   "link": "https://www.instagram.com/reel/DhSxCA2ov-j/",
+   "time": "2026-12-23 14:41"
   }
  ],
  "token_checked": "2026-12-23",
- "runs": 291,
+ "runs": 292,
  "ready": {
-  "cid": "17960781669055818",
-  "post": "ig/krugo_dino/18224052004346209",
-  "caption": "POV: потерял печеньку",
-  "at": 1798033556.4906604
+  "cid": "17960801085055818",
+  "post": "ig/menbomz67/18432739219151259",
+  "caption": "Когда празднуешь Новый год",
+  "at": 1798037089.9373424
  },
  "frames": [
-  {
-   "post": "ig/smeshnyavki.01/17922496992467812",
-   "h": [
-    "83581c0638381ece",
-    "83181d167933323d",
-    "1d233438644f4f66",
-    "b47c7c9cf8f87c7c",
-    "cc2e8c8ea77b7ab4",
-    "93621f1b5bf1e767",
-    "cc66bf3b9be363c7",
-    "4b1e168d39717163",
-    "b2b2e6763264c2c6",
-    "76e6f4e50d0085d5",
-    "8286acb44c45316f",
-    "233326343a387d7d",
-    "4f0f8b8d1fc9718f",
-    "4747f616e3463429",
-    "56c6f4b6c7262d23",
-    "c6c4f42646242b63",
-    "ccc4f6063e3e0e68"
-   ],
-   "a": "Voe5MCrJkmKtvNjTFqtZWObGpavL1JZ5K08Z2uW0Sco6LabMyVk6J1kSCSkmVZWUOWlKs9RmY2wzstycs0smWx2r1ViyY9u8eUas1XkTQ23NSlilHDauZaeESlPdipWLlO5jdbFYbbWaZLRKsy5N8pVTPuJIDciyNWd4ncRbnbemTVOo"
-  },
   {
    "post": "ig/candacekekoci48/18119737349616582",
    "h": [
@@ -11261,6 +11251,42 @@
     "cf1e163b39d0525b"
    ],
    "a": "UzlNBVS4q1q5OXXTSLm3VNKKTmytlW5GuLUtzVlqLC06SXK2C6tyVqWMd1KloYutGVpMqdYlUlatY6TaOqtbS7EWlBRrq4yty1RYauVWpvSYFWaqY5m91JdNsC5OEtaEOWk5bUqb5DbzFlmqCCkhjfaWo+pa9VxVtimjMJVpdZaKKdXCKg5a8TxmaWUD1LIsWlndvzNJ2Ubtu8qdsiyNt3XZliZadGRKq5osq9dEWUHKzFySpyRZo+OURmq83TgrcZbjJN1ZZ6I5XK3hUhmPZsQrSBUiu2OSjNNSMY1dcjpaZY3idE0hG5QFtdhV6qWT6gZKlEhtzPhm9i0tm1OS2nuFLTEq+y1lZrOShmnNymXjNE7L1nY2WSyCRh6xPZQV69Zzy5lwkTpI1SaqRlOlTKHkWrMPa5yUvNRGanOrUS9KGqQkKc2lW9YGxqpj0zE1SxqW4hzBcW3nFtM2IondJjRjm9pFTVIxIcVGKpCaSdVnaW21kGreYiSTy1qWTg=="
+  },
+  {
+   "post": "ig/menbomz67/18432739219151259",
+   "h": [
+    "1c0341993aacf470",
+    "56414e1e36f068b0",
+    "5641ce0e3270e8e1",
+    "44404c56393868f0",
+    "5451465639386cf0",
+    "174144563919ecf0",
+    "47494c473d99e4f0",
+    "5b4b4c473999a4f0",
+    "134b44473999ac74",
+    "17414c4e3d196864",
+    "17d409ce3e3a7864",
+    "3696999e2e327068",
+    "3696999e2e3270e9",
+    "3694919e2e327868",
+    "37c441ce3e1a7864",
+    "37444d4e3e1a7864",
+    "37444cce3d1a7864",
+    "155648ce3d327864",
+    "54514cce3d327c70",
+    "54414c4e3d197c70",
+    "5661446f1d99fc70",
+    "5e61646f1d99bcf8",
+    "1f63646f1d99bcf4",
+    "0a63646f1d99bcf0",
+    "2b63646f1d99bcb0",
+    "2a6364671d99b4b0",
+    "2a63646f1d99b4f8",
+    "6a61646f1d99b4f8",
+    "2261646f1999b4f8",
+    "2a61646f9d99b4b8"
+   ],
+   "a": "RJyb8nnxdsOtbopMW6+nHYW+q9VWpGlaVCOl8WPVTi7eqpx0R0s5Czmxp9KYvEypSEY1dkqaVg+pbsJqJ5W1pWuTqvTYSJbwraQ+Rqb7y5lEjjFXG2O2wwG6z0YhmVY0PUOrBiRNJa2Lcmyq2lSkFHHtaeuW5UoKxuolVayUWy1CSjW1mHVN3SUjsY5cuhvV5CSslZhppmWXlmMqRso5pRCWakuVbQhJxrbzovUSsJi8ZY2cLNVjK5Ka2mYnmdzmjJQ46XlrjojXVqxUa2tSKnGKraVS0b5aSS6klYyUcytlWkrqSutPS5S1rOZTSw=="
   }
  ],
  "short": [

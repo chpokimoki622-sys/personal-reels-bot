@@ -240,7 +240,8 @@
   "ig/mellv1ew/18139087732568033",
   "ig/mellv1ew/18090869681330439",
   "ig/reel_flux/17981440953154553",
-  "ig/reelvaultru/18188394961418785"
+  "ig/reelvaultru/18188394961418785",
+  "ig/krugo_dino/17979990453154075"
  ],
  "hashes": [
   "181c181818183c30",
@@ -483,7 +484,8 @@
   "87431190b44c4f29",
   "e072b9ad8d8c8ce5",
   "604e2e0cce8d4e3c",
-  "e984c646c0c0c4e0"
+  "e984c646c0c0c4e0",
+  "d0c4901886c7cfcc"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2149,71 +2151,23 @@
    "media_id": "18069245531639816",
    "link": "https://www.instagram.com/reel/DhSqKB1tHAw/",
    "time": "2026-12-23 13:41"
+  },
+  {
+   "post": "ig/reelvaultru/18188394961418785",
+   "media_id": "18145899439733347",
+   "link": "https://www.instagram.com/reel/DhSxcz7IPsT/",
+   "time": "2026-12-23 14:41"
   }
  ],
- "runs": 264,
+ "runs": 265,
  "token_checked": "2026-12-23",
  "ready": {
-  "cid": "18007509857840354",
-  "post": "ig/reelvaultru/18188394961418785",
-  "caption": "POV: решил погладить кота",
-  "at": 1798033768.010813
+  "cid": "18007526351840354",
+  "post": "ig/krugo_dino/17979990453154075",
+  "caption": "Когда бабушка купила новый трактор",
+  "at": 1798037202.8220267
  },
  "frames": [
-  {
-   "post": "ig/bino.reels/17938246770421826",
-   "h": [
-    "0b4664074d3173c9",
-    "bb67c3474743181c",
-    "9c10831206070707",
-    "94841e1c163d0d0e",
-    "1010100801131018",
-    "33c31d79b162ccc5",
-    "6363c33f7bba3e7e",
-    "cb337b33336262e7",
-    "8b277e86969d8dc2",
-    "8f27ff14343d1911",
-    "8f07feceddddc9b5",
-    "c7277fb6b6356de9",
-    "6667796063cd69d3",
-    "666fec2e3f7f66ed",
-    "e6e3d3cf8f9e39e1",
-    "3635b1b3a3b7a6b4",
-    "9c9a93931753d6dc",
-    "9a12939753cbdcb2",
-    "9615a58cf1c11351",
-    "f0a85a5bdb1d9a28",
-    "80a0f36f393ca443",
-    "589b1faff6fef081",
-    "ebab3f9b1d5ceef0",
-    "8b3eb6879f9b9e9c",
-    "0cbbb333df8d8ecc",
-    "4f02189c392bcfc6",
-    "1f4f1a989c94c7e3",
-    "4d5f17244c4b6b70",
-    "264f0b3392b6b638",
-    "8e6d1d1b63129a97",
-    "0c4d1b4b430a8e9f",
-    "139d9b3393839eb8",
-    "6737356f3ef2c000",
-    "ef4f6d6dcf2d879f",
-    "db9e9f372fc3f17e",
-    "db9e17bd8fc7717c",
-    "fe7df7e75ef8e490",
-    "7050e6e61cc888a5",
-    "9386840811302044",
-    "c8c131a3c6c6cc90",
-    "dccec83020e2c5c7",
-    "8fc8383030e1e302",
-    "20a1c9c5868c0400",
-    "b3d3c38727130d19",
-    "21c3c30707316d19",
-    "9b634387870e2792",
-    "034343878f0e2252",
-    "15b1a14346c69828"
-   ],
-   "a": "lmasXRmIp/9c5qx/czBi6dPmpbk6VFfT7kRIubiqHKbRSSJmFTNa3iD1ldZpmfQzkkwU46zVk7ptMdLMZWYSW9WbYuWcoiZZ05KodVauJUOKsNVHKMKNVtupdxKaRWmijE5lG3OVU7VKyutpVJiyFdV2i3R9y0eW4qk/GEwiccztUqxJquV1npg79WZrLdaauTHcVMeoro7ZQ3Gz1lxfMraWSyuG1IW1K2t2WIqUFcvINTIcraq6llVpLDNL3OUMMqXaWjVSjalS0sZlC7xjqJZebVPaqq3VtT4So6hScENcjc6Wp+ShWxra5oUZcaWWMFpLKTXWhMR9qaRYOJNjBIxax4EcBqUywtk5bsZKDKnyVhqxdmQdpcsrPKi3VfOwzYZr60ZBPBbNWDmbclKGp9faWdKNrTZqeFLlhIqrMavaUK7UUDqprOf2W1+yYl41n9R1qUkrpkUeitFW7alxKYtzhF3y5hqds0Zci2ssGWvFVBDYrZRKKpSWa+G81FPqq176pjVptBRSSlObLGU="
-  },
   {
    "post": "ig/bersokrug/18081264077740729",
    "h": [
@@ -10677,6 +10631,57 @@
     "09898c081981c120"
    ],
    "a": "CtEhnNVpVKfqzqkbEjGu79ewCLysSxUWaqBZikzJm1Q1uaRHOnxqmUpbEaSzD+2wYu1JgbU+SrTS0WltVQ6JGrb5tt1rPExwU0K5IbSNol7NAyqTlmTSrupbl1o+pJUsIoXojJphUHuFOT7y0w4tzWoQ5c4eI1yY49rmMDHdK+/OsNSoqgN1cJSvG1NgnMp4jUPi0sUsvbpGJSHblihlhTBQPY5MYsuLliUqnbRqyxhdonb1xA+LZGrYN5ZVjaphZs7Velwo27Ro0VfLPasKN1LIpeXZmK6MmjSEZOVLSpm25CtjthTFi/Jw1Kox7luZZXBKxhcpPi3ckrjo409XUzdtqkpqmN2yV8cla6mFVrjUozXRC0zkliXrzeu2ZFJc62GGr0uQ5LIWrblHpbjPglVxtFYbj8rRxXgyrppga7HTglTNkRq1VQ/sWFPpumtXlblKTiXkE12Iva3SUiEovWxMlLJJTqxR044pmbUqVvCrKt4scVm16kkDhur2BG35nqdLpLVWtLlLd11NtWQqR1lbZdpVFhI7tqSSiU1bWcSNSaZbNKSrn1IvdFCpaVZwrOdsiaoY6kaRZEyJQUmqlJxrshQ="
+  },
+  {
+   "post": "ig/krugo_dino/17979990453154075",
+   "h": [
+    "247cc2a76c4d6d6c",
+    "c4983038cb64024c",
+    "c61812ac2727878d",
+    "c71c3230496f649f",
+    "c30c32982c67279d",
+    "e0075c8d2667260e",
+    "233e0c675666011d",
+    "e4ccce8ccc639185",
+    "f0064eb820909a3a",
+    "d880ac7be77e3db3",
+    "96b6961e98294909",
+    "98d99d1dc9c1c343",
+    "63236b72f3030e06",
+    "5072b5bbb3310107",
+    "3e3c3d3e1ddd8083",
+    "93f3e3e1e3636130",
+    "4c0f8f8b24f08147",
+    "4162632d8babbb81",
+    "44d7d396b4a7131f",
+    "6deeacadaf071858",
+    "1c88985f1c3c333a",
+    "1919181839263d3d",
+    "633b39324d5b732b",
+    "cb6c6463ed6c3811",
+    "e769ced2db59c256",
+    "a9786a6dc59e3439",
+    "383032f37179f179",
+    "47c7456164e5ffb8",
+    "a0e059d939faae16",
+    "0ee7d78f296b3395",
+    "d3938ba5b22462ac",
+    "4cc8c5d299b99360",
+    "b0a32369d062dada",
+    "9ad39909645aa7aa",
+    "69498d4099536968",
+    "4d0908d0a6b55a1a",
+    "3f4b89101069c586",
+    "0c1f39299c5767a9",
+    "3c7c6f765b53e3b3",
+    "f8f5f1f3b798fe4f",
+    "b4e1f3c3643e3498",
+    "78b1e9e1e25db3de",
+    "fcf9f1e1e36699d6",
+    "7cf8f4f1f1349cde",
+    "5c78f2f0f0bbce4f"
+   ],
+   "a": "Yy5sW5KVmXaku1vltlFximbBLT1KcpIuJSlO07EuabXQTixxbKOiQWW9abWcRGuL0OA+u4hOJ2FnVUqll1qxzNy2A5u3kGpf1W245EkqtESiWlVXm7pMab+U1RQjo05SsmpZpa840+ZlKSySgkX31rKoK5XfTiKRTaxLYjBKxRTQqltlqtx5m5U5ZsurBlbVkCKuzjm7R1bMdnJpqZRpvdRcG6eVVjZS2bNurXclKm5b24ypY5ecZlLKJ1/kOonFXjU5stpQc7WnJWXL6rjSLrFVTuJWozldmCT3VFkzYROm5BzNh61uSs00lSUqNXLNrWoSO0Stq1bScnbtvdkWtmlFuWpM1VNqpLbFVYqoOiflsZRRXE5rqc3sxje53jEt1lY101JS6ihokYZN2aZnZyVl7lwWkzlqyiaVs1ZFpWZGu8pKqLXV1GhaTauX1YktZKvKFjIT3eS0DUpT8aIWK7JerCs="
   }
  ],
  "short": [
