@@ -190,7 +190,8 @@
   "ig/reelvaultru/17957155539277760",
   "ig/reelvaultru/17995799943113293",
   "ig/reelvaultru/18417500080081313",
-  "ig/reelvaultru/18112622882626739"
+  "ig/reelvaultru/18112622882626739",
+  "ig/reelvaultru/17976878289144445"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -383,7 +384,8 @@
   "0f26c8c54c0486c4",
   "0727a383c7c193d5",
   "440c8c8c2c32191c",
-  "0a4e7725b7e6e4e4"
+  "0a4e7725b7e6e4e4",
+  "e4cc4cac8eecacfc"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -620,7 +622,10 @@
   "ig/krugo_dino/17931448095186487",
   "ig/krugo_dino/17913026442571503",
   "ig/reel_flux/18100969259450905",
-  "ig/krugo_dino/18020720303745806"
+  "ig/krugo_dino/18020720303745806",
+  "ig/reelvaultru/18168517111472736",
+  "ig/reelvaultru/17997803541044781",
+  "ig/reelvaultru/18105360185020500"
  ],
  "posted": [
   {
@@ -1702,9 +1707,15 @@
    "media_id": "18119939813164569",
    "link": "https://www.instagram.com/reel/DhTMIiiBx-f/",
    "time": "2026-12-23 18:41"
+  },
+  {
+   "post": "ig/reelvaultru/18112622882626739",
+   "media_id": "18228843760350951",
+   "link": "https://www.instagram.com/reel/DhTTM_uTRy4/",
+   "time": "2026-12-23 19:40"
   }
  ],
- "runs": 186,
+ "runs": 187,
  "token_checked": "2026-12-23",
  "frames": [
   {
@@ -10031,13 +10042,67 @@
     "f6d69acecc4f4fec"
    ],
    "a": "TrqYLEOqY1W9ldb6ucFOCjWRnuJjVdS66wuxldhmb+UnUjmNTPkltdYCS5A17U29sRyYQk6qSx8xxZkrtt6zlk7x+Gk1TSsjtRZYlS3q0pmphVRSqQWp5VOKpkRrVdqKvOJInVA0reKTDkyNpfOS1dF8SpZryaQu1UuepGYjtdFKWpdNJchoJVsr57RKtR4r1lrsVJFFEaFsEaWq89zWmj1VR87WdamN2ho2pd6ipMxJdzMmXB9pr5pYlDPphVF5VlKrMZRma5RSanTSiW3iIlbx6bwtR6SxENxax8ukYXnU8o6kNVVSaivdV+Os3K0tY9mcpKVaC2skEqm1RoVafpaqlbVrm1Jr8JKqRlUjonIZlWFOlpvX422YZn9ioBanqRzUEkuoqlpWyiHWJaVnUdpq1rG1hUjeKTW5cpqqxpLEnGNLK8XQuLRiWZ0mTJdyWYOlHVmsTsU2ckq6TuorNZgqltFhlSVtqXG2jErmU1KpvSkH1IHWYY0tu9JrDUTlqYfMStTCYtlpu5g8ceWyctiNTHWms1fGKUvQsqfaSkpWayWVkfExZSm0UiucW52ke21LJWWa0mTOCiFVVtq5naL3FaUL3erSRWuSMpRhXZtojLeFpHpTsrYi"
+  },
+  {
+   "post": "ig/reelvaultru/17976878289144445",
+   "h": [
+    "1343e5e4e167e4e5",
+    "b6c6beb697b6c680",
+    "5a2e8eda4e2ea7ad",
+    "1c98b8d4347fcf77",
+    "1e1c9838b4243f4f",
+    "3c38704868c86b17",
+    "7c3c387048a8c83b",
+    "763cbc38f86cac2b",
+    "3e3cbc387864a48e",
+    "f63cbc38786ca89e",
+    "763cbc38786ca89e",
+    "767c3c7878cce8d8",
+    "3c7c3c785ac8d8d0",
+    "8282820403020606",
+    "29adb5a5b393b391",
+    "894a6424b4b4dc8c",
+    "e3c3c2c282824203",
+    "5ed67e3c3c28c848",
+    "cbfb3e1e2c8978f8",
+    "275b174e4c0ca8fc",
+    "275b1f0e564ca8fc",
+    "275d1f0f56d43cf8",
+    "cb7f1e0c0c68f8dc",
+    "6b7f1e0e0c68f8dc",
+    "4b1f0e46042cf8dc",
+    "6b3f1e0e0c6cf8cc",
+    "eb7f1e0c8c78f809",
+    "eb3e1e0c9978f809",
+    "eb7f1e0e8c9878d8",
+    "6b7b1e060c18f8fc",
+    "275b1f461c5cb8fc",
+    "6f7b0f461c1cb8fc",
+    "6b7b0e060c38b8dc",
+    "655f1706d61cb8dc",
+    "753d0787d69c7cee",
+    "173d07a386865cee",
+    "173d07a38e865cee",
+    "173d1f838686bcfc",
+    "177d1f0796c6bcfc",
+    "276d0f0716debcfc",
+    "25591f0746dc3cb8",
+    "2fdb3f0e0c1c78f8",
+    "4f9bbe0eacb97870",
+    "5f963e0c9c187070",
+    "1e967e1c5858f0f0",
+    "96667c1c1870f0e0",
+    "96267c1c5870f0f0",
+    "5fb67e0c183870f8"
+   ],
+   "a": "ZBOYdUo1Zcq1p10kJpqzYV2qll3o8C+jyFmCFtjSa82VDypLnjHloHnxqWgWDvHeBm6kZVI5NSyylkvyMk2ER5qc1crtvTWKimN2VtG4ZUeDYEozlx5GWEWvm4otdWJLNF7SsllFRalbmujU5DotqxZkQ5X9apwn1FoylfFuTPvMdKLKU7W11ltic2WviZVaHjYq9VXI0gqtWzhpkpVux5UmallXqondnlpwa4zUVemrtSpdbKKzTEavtdQpKlQtluoKGWHxktZNNapKVaua1USiNjSW21uqS9U2SqzM83NN1+AuRJkRNiLrrlTZVMa5s9cVyboiTQ6UQXvUbeOSuNWaQk0qJT1G3qApWyt0nMsWftF0SnGdulPVklpjqWRUNbPLYjaptQJJ7Mu1topMa6ZMmb1JcqqTVEyZqbGUqkZlvdWqu6tm9NlENZrlJJoarfVV1NJpNa5Z1bZemGtFhds2I2WNsmJdrSsSMe5uHqkuFvXUWWuppWZWqi2VaUpTU6q1lWhlmm4okJWoXJcVWarGYilUOpWkKtlT0c0sa6bpWUImNevuEpPllsrJmnLt4jmY2aYmVEmqVjlhppWlM1tKVtirZFIxTc2NZtOaKaU0E8uu"
   }
  ],
  "ready": {
-  "cid": "17959175721085116",
-  "post": "ig/reelvaultru/18112622882626739",
-  "caption": "POV: зацениваешь красоток в парке",
-  "at": 1798051465.0206869
+  "cid": "17959189653085116",
+  "post": "ig/reelvaultru/17976878289144445",
+  "caption": "POV: Решил сбежать из тюрьмы",
+  "at": 1798055037.961373
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -10202,6 +10267,9 @@
   "ig/crugomem/18088762298358519",
   "ig/moatdipamir/18134052518514432",
   "ig/moatdipamir/18086243171341609",
-  "ig/lampkrug/17920731879508530"
+  "ig/lampkrug/17920731879508530",
+  "ig/reelvaultru/18114265631135066",
+  "ig/reelvaultru/18650650855005773",
+  "ig/reelvaultru/18098382572133992"
  ]
 }
