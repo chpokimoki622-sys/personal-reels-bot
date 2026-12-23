@@ -184,7 +184,8 @@
   "ig/wedmydblya/18110461162992760",
   "ig/moatdipamir/18106651250426116",
   "ig/mellv1ew/18122965220058773",
-  "ig/mellv1ew/18135359959689940"
+  "ig/mellv1ew/18135359959689940",
+  "ig/krugo_dino/17930415765440096"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -371,7 +372,8 @@
   "387a73e00040411f",
   "95d5c5c783c63f1f",
   "9696929786a6ccf8",
-  "1d0e1676622383c5"
+  "1d0e1676622383c5",
+  "c8c29edc8f39f064"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -602,7 +604,8 @@
   "ig/wedmydblya/18128439089291063",
   "ig/krugooc/18143044435635728",
   "ig/krugooc/18142090174657031",
-  "ig/mellv1ew/17905126299674407"
+  "ig/mellv1ew/17905126299674407",
+  "ig/reel_flux/18036005273675802"
  ],
  "posted": [
   {
@@ -1648,9 +1651,15 @@
    "media_id": "18133892956877481",
    "link": "https://www.instagram.com/reel/DhSi7wTyMYq/",
    "time": "2026-12-23 12:40"
+  },
+  {
+   "post": "ig/mellv1ew/18135359959689940",
+   "media_id": "18039090701906602",
+   "link": "https://www.instagram.com/reel/DhSpypxNwGk/",
+   "time": "2026-12-23 13:40"
   }
  ],
- "runs": 180,
+ "runs": 181,
  "token_checked": "2026-12-23",
  "frames": [
   {
@@ -9686,13 +9695,67 @@
     "0b297a6a70b03d07"
    ],
    "a": "yXV/MiyDWQTmq9VM2pEtTKu510b4wEartXRKT7G4SuSLmkYmd9luGqVt6zRWI1WegX/W2Cve5nGdg12qI0GSPcWSOiOehnWjVkfJjASdy1ElwqI8TY1eMbBC2rHsjHPWpZKbyWsztDRKuVVMLsZSjKh4ZTrVlKpE03p6BKVrTqFXdamSJsvdNDRpLV5yp8eZncErR9WiLEeyyC1HzTg6slSNarOVZ1SZKpKrJdRh+opSWq1FlWl15IqfDlAjX5zqcjWvWtuyME3ONmtL2cG32+opFanpmTZ10lpKuCXWHTlG1poKTZo858rqFcfnNBtLpTQS+yDnopZabk1ZlsYpNqXZGtulVdVu0qsqtBTyp9Vlapqla1uV1a1Ukpy2N1hiNtqN+imd"
+  },
+  {
+   "post": "ig/krugo_dino/17930415765440096",
+   "h": [
+    "cdc0f6e5e3c71e7c",
+    "255b9b4e8f1c70f1",
+    "1365676d3f1ed8d9",
+    "4e391b5a39bb5efd",
+    "4ebe185e3ab96e7c",
+    "4e9a9a3bb89b6e7c",
+    "4ebe9eba989e7dfc",
+    "06fe9a9a98983f7e",
+    "255efca6e6841f7f",
+    "8080e773ed78f8f1",
+    "6cfcd8be37f6f7f7",
+    "938541c7070f071f",
+    "9b85c3870e0e0e1b",
+    "270f8b070e1c0c1c",
+    "01130300981d0d15",
+    "7f6dad9d9e1f3f1b",
+    "4f6f5f3375f1f011",
+    "7c6c98db7af17171",
+    "7e6e5b5a1aecd1e4",
+    "7c69aa1b5ecfd5e4",
+    "6a2f391b1bfffff7",
+    "3931333bfbfcfcf8",
+    "68243272f7703a1b",
+    "62263663f771383a",
+    "76b6b687c2603c1e",
+    "afc50567f1687e37",
+    "5767a7b371381d13",
+    "63a39393b3b91c0b",
+    "476d85e524321b13",
+    "2ba7c226263b1903",
+    "7525462322381611",
+    "672646a322391f03",
+    "7527232124330913",
+    "abb6523133190f01",
+    "9f1a362666260b03",
+    "5565242666620311",
+    "6527163333180e01",
+    "7525943332391e03",
+    "67a59533b3381e0b",
+    "6ba79631b41c0f01",
+    "63a79633b3381e0b",
+    "2b33d35133380601",
+    "3513139123130101",
+    "321685030a460311",
+    "37373f1f1bcec743",
+    "3f3e3c9c9ee7e3e3",
+    "3f3eb41cdec4eef6",
+    "3f3f3fbb9edeeff5"
+   ],
+   "a": "VoXZTGdxuLLaGaMKKXKkzNacqb55k1VvxmNMEVySpWhWpZKaWwiUd6YsW04tZdR2a9OZ7eyrUzXG2gwwJnLcbiMZneLthFJjacbwOQ8ynHITjWkUo0ocpSRl5hRpVFaPsTtakngvve9rM1NCjp2HRIyF1jZTCr1lS5tnrXAS+vEeTN8zo7BxbhiGfNnShG47W26kNtmNasHEqllVs8omJNhbrLCmU1tPzcWyfzi67bAdZciecllMPrE1s9Jn4UNXtDpZrU5Hnpl7cqy8Nh1bwyYbEdZIKa5js5xouQeWtnqtYlqTYQ2wRqRaV8ubhScxRnnypFDSjzsPbdLGIWleO08Wps/YrsdCYVXOqpxqpcSzHiOrT+TGiYhzmD77tGfBkK4xVh2r74VCOZQqnFU5omdKs5JZr840HHmGJGtLkJXrqnlpvNVCsie12sqMSiR1uS3cqq2mUFuCfS0nxrBoq5cKxiprVbzFLaWGODVnE+teEmMsMWnclk6VsU6SLEzxzHZrUTDK18ZLpZmeoiW2WCnplFZPY05lzi5ju5iRbLe3TlxvJpEmZBkT4axEWhizr6u75tSVC0dSic4qmClnVEoaObWYwqySc2VjYlCVidhGZbPJ3b4="
   }
  ],
  "ready": {
-  "cid": "17959083345085116",
-  "post": "ig/mellv1ew/18135359959689940",
-  "caption": "POV: мама заставляет есть суп",
-  "at": 1798029752.5107205
+  "cid": "17959099992085116",
+  "post": "ig/krugo_dino/17930415765440096",
+  "caption": "С моим мужем и врагов не надо",
+  "at": 1798033432.409546
  },
  "short": [
   "ig/lampkrug/18179101348457238",
