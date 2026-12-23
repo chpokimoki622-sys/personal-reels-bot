@@ -321,7 +321,8 @@
   "ig/crugomem/18117617759152666",
   "ig/wedmydblya/18363944881172150",
   "ig/wedmydblya/17988709557134312",
-  "ig/cool_kryg/18158408206545141"
+  "ig/cool_kryg/18158408206545141",
+  "ig/matvey_goshov/18179630074459053"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -646,7 +647,8 @@
   "f0d27671b1b1f8e0",
   "6961ccb09091311f",
   "0ccc9f0f4f6b690f",
-  "862b63e7b6d6b2f0"
+  "862b63e7b6d6b2f0",
+  "2861746530397173"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -983,7 +985,9 @@
   "ig/crugomem/18117617759152666",
   "ig/lampkrug/18117469190270864",
   "ig/crugomem/18115547714284316",
-  "ig/reelvaultru/18138593635752694"
+  "ig/reelvaultru/18138593635752694",
+  "ig/crugomem/18209410228380866",
+  "ig/krugooc/18110706692204852"
  ],
  "posted": [
   {
@@ -2736,44 +2740,23 @@
    "media_id": "18156303925560521",
    "link": "https://www.instagram.com/reel/DhQ1omqh-k4/",
    "time": "2026-12-23 05:41"
+  },
+  {
+   "post": "ig/cool_kryg/18158408206545141",
+   "media_id": "18003339270105762",
+   "link": "https://www.instagram.com/reel/DhR6B_hQxG9/",
+   "time": "2026-12-23 06:41"
   }
  ],
  "token_checked": "2026-12-23",
- "runs": 283,
+ "runs": 284,
  "ready": {
-  "cid": "17960681145055818",
-  "post": "ig/cool_kryg/18158408206545141",
-  "caption": "Когда пошли с другом после бара",
-  "at": 1798004714.7352295
+  "cid": "17960691933055818",
+  "post": "ig/matvey_goshov/18179630074459053",
+  "caption": "POV: твоя девушка узнала, как ты общаешься с пацанами",
+  "at": 1798008248.2700014
  },
  "frames": [
-  {
-   "post": "ig/kinodavalko/17949114234086127",
-   "h": [
-    "c87278bcd6fce732",
-    "c6c5859d609b596c",
-    "d81928c90b4d4c08",
-    "261767993671c111",
-    "2636661951b44103",
-    "93a233c91391c731",
-    "131337295812b0a1",
-    "22126669d8b23360",
-    "4b4b2a62619c3831",
-    "4c482461f21c3ca0",
-    "3858b091e3e6ecd8",
-    "878c9a33e5d1d131",
-    "4b5e591b706ce8a0",
-    "c79696136468e9a8",
-    "8d949635f8f8e161",
-    "9b2f4b07ec6c252b",
-    "2c1bc7896b70b490",
-    "361151952475be92",
-    "135290926232d8d1",
-    "3654a3a50332dec1",
-    "27a326251664ba9b"
-   ],
-   "a": "zKpndbgaXWNqmenNRWcWxC65nVRyq61z0b9GSi21ucnZZkYKKrfZ9GbLsDVsxDYa2YPbYWyyp85J15ooWdGnOiTXW4Xb60RJtBS8JFtjhjwzm7TyZy3Zdlzlb5ms0jpHkxasabYaWxylqTy1SXKJz7ZkU5zl4pzisxxtRU6Xs+nZStmyajQmTZBiSL233LfmkyJcXU7pJaW1WlY1StOzpdwebqU90w=="
-  },
   {
    "post": "ig/bersokrug/17958864669320169",
    "h": [
@@ -11157,6 +11140,46 @@
     "f3c1211e1e4e4e26"
    ],
    "a": "qqapq5Q1apfxic1GqdKmLVL6HUVspWKC1G0cU9YsarmoVl0m4Jk7WteiIdFKrZxP6lrMpnVZIyvWcV2NjRQywilV2y40laWtXlJw4rapiyTKVreuZktVrdI0bAlJzrVA2UgiNyXVuVhZra7rSgvHdelodoIuFZEtFVPjSkgKPvVySgbdRSaqlBcbrmfKyhmZRa2p0NZrYEzTtR1zbOrbZp6ZJ2lLR5RKSrSnlWlVGaumSmOl0VTKpZRqJcvegaj9Q4kUSq1ySkO5neyKmVLMeBPV6G5mNzMN5NJ5y5a0jyFpTgrltdJabcRSW6+26jrtqZXVauuossSVM5LUTAKjuQpXtaEVKqpcmKNBXgw3idlzTk3RYlsOK/IOluRLFeyqluuTlm0FmaUZXhO/zVJUtKqI"
+  },
+  {
+   "post": "ig/matvey_goshov/18179630074459053",
+   "h": [
+    "e6e2c2f0387a7cfc",
+    "c2e6c6c4707078f9",
+    "d8e1f2e2b038787c",
+    "a2ecccc4c478307c",
+    "e560c8c8c4e83074",
+    "f2f0cce8e4b8327c",
+    "b0e4cce46430327c",
+    "c0c0c6cf8f8f9f1e",
+    "e4e2e69898b8ec71",
+    "c8c4ccb0b170d8e1",
+    "c4c2ecb090d8f067",
+    "ccc4ccb1b0d8c167",
+    "c4ccecb1d0d8e366",
+    "e2e698d8a8ec7337",
+    "e2f5f2ccecf6b8b9",
+    "c2e642647070f8f8",
+    "b0a2c6c2c26478f8",
+    "e9f1b3a2327070f8",
+    "d0e3f2e67070f0f8",
+    "f1f3f3d298387c7c",
+    "e9f1b1f190383a7c",
+    "c1d1918a93e020f0",
+    "e9909899f1b030d8",
+    "20c8c8ccf1b158d8",
+    "60d8f0c2ccacacdc",
+    "e0e4eae498d8dcf4",
+    "a4c4eee49098dcf4",
+    "e4e2e6b89898fcf0",
+    "e0e2e6fcd8ccec78",
+    "b0a6c6e4446070fc",
+    "88c4cc7090e8d864",
+    "b1b1a4c4c4466c70",
+    "b1f6e6a2a63878fc",
+    "ecfbbb93da183c7c"
+   ],
+   "a": "Rqm49EQ0xspnyjElkUqlltayGF5NVW5lTvKYBbmL5xw57lw5jZQiZ0bGsb3IPraQ3BHFjSrsa/lUWxtadLmOZlMOVEnttqtCSbnSMiQEEu9BuKsV/kEbp6HcK2NUI3SQKcZvDKorNNDUICotkuIVd3ORaR2WZFIiz9qsFClJlNRa+kuqIZU1ZdYqqJg41WEV2kphjUqate+WcpCyTO1uW32tmmTirCdTlRIcEpaZa+2ZRit47AHQvmQ5rmGVlWmyUkxLo6nc3XHWq6rGfBnJJyCeWh0jQtWxTE80R+GWmsnN8N0Gcp7FRTNjK4lueLF5SPmZjqaVrmRzq9EwSN21Oidx2ixIN6fLZ/s="
   }
  ],
  "short": [

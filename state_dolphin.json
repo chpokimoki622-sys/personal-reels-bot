@@ -297,7 +297,8 @@
   "ig/cool_kryg/18144724687618374",
   "ig/crugomem/18351649441252283",
   "ig/moatdipamir/18226879918356354",
-  "ig/funasta02/17964415290266305"
+  "ig/funasta02/17964415290266305",
+  "ig/moatdipamir/18118823066176803"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -597,7 +598,8 @@
   "e4e667ed6779b8b8",
   "eccc8c0c1c1c9eda",
   "37b1950f8fc68861",
-  "f0c07c789e7ec6ee"
+  "f0c07c789e7ec6ee",
+  "db6bea0a0f97964e"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -873,7 +875,12 @@
   "ig/wedmydblya/18367753678220897",
   "ig/matvey_goshov/18136888126832428",
   "ig/crugomem/18125759083943674",
-  "ig/crugomem/18613869511066376"
+  "ig/crugomem/18613869511066376",
+  "ig/boriscinov/17915748213311045",
+  "ig/cool_kryg/17917206087597089",
+  "ig/wedmydblya/18120494951162223",
+  "ig/wedmydblya/17925605979496144",
+  "ig/wedmydblya/17877265971642975"
  ],
  "posted": [
   {
@@ -2519,50 +2526,27 @@
    "media_id": "18138597757894554",
    "link": "https://www.instagram.com/reel/DhQ16QQh6rr/",
    "time": "2026-12-23 05:41"
+  },
+  {
+   "post": "ig/funasta02/17964415290266305",
+   "media_id": "18344267653258319",
+   "link": "https://www.instagram.com/reel/DhR6NwPwZbf/",
+   "time": "2026-12-23 06:41"
   }
  ],
- "runs": 282,
+ "runs": 283,
  "token_checked": "2026-12-23",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18119948419946617",
-  "post": "ig/funasta02/17964415290266305",
-  "caption": "POV: решили припарковаться в тесном дворе",
-  "at": 1798004807.330001
+  "cid": "18119958163946617",
+  "post": "ig/moatdipamir/18118823066176803",
+  "caption": "POV: встретил Человека-паука на районе",
+  "at": 1798008330.1091855
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18241713334321732",
-   "h": [
-    "b012333624369235",
-    "1a8a731696b69a38",
-    "72480d8f3d5fce9c",
-    "766666f672f2f127",
-    "83a2e8799af67cf0",
-    "99b93c6ecef9737f",
-    "66f6b7f5d8da381e",
-    "f6f6b7fb781b1e1e",
-    "f7fd7fdbd9325c18",
-    "f6f4d7f3b31d1a99",
-    "68f8e8aee56f3e3c",
-    "446bf2f49c3873e3",
-    "85b4b4bdcf4e7c58",
-    "9a78fdefe68dd872",
-    "0761f9fb33a6cef7",
-    "c1c0fafeeccb7737",
-    "536c48e9f9793930",
-    "8e646c686a0a3a32",
-    "88889a9a9a9af664",
-    "303c909296979798",
-    "f40a5c4c686e1b88",
-    "6d4425273a371544",
-    "2b5b8c482b0b0b0b"
-   ],
-   "a": "7pbHrZV0Z8ZSi5TkS1t6ZzWVp+5NPJzCQssjt9oarWWWW5JWTS1rjZwUKMlT4dY2Y2unlZhoGSuMbdaUd6q5fBj5SkultPa8WlpnKyldsaXVUkqqvdXYaKFEkZtoNVorSamk9NbWa0o5ZY4V9+JpkpThQp+u6tidZ1Yb9SXT1mysKdpUS5u0plB5VborjZTSiCfJcjOvbFpYNpXMOKViWNKrNeHSGq7iFZ04Nc2yOrs="
-  },
   {
    "post": "ig/bino.reels/18120010979617311",
    "h": [
@@ -10928,6 +10912,36 @@
     "ac9733381f070303"
    ],
    "a": "SxtMtdrRt6qINk1Z9kWHLf/J2KQnGottiJeWYH/LUU+jjNyyb22bjrTSzRlprU9YpIbalCKhtUvu+iRmm2lWBu2QC52lClonKMizV1VmSpyW4yfpe5adbfb0ryERlmQps3Jf07kmRrZnSZmklFomBWuhsdtM66o0LULWmilllZW2WcOqalVVNzJ6q04Uj0nZS2W1U5Us7rKaFG3rtspTIKg9VI0q87VsUtalqi1VVkK6uV5Lta/T+EwGSzitlQ=="
+  },
+  {
+   "post": "ig/moatdipamir/18118823066176803",
+   "h": [
+    "f2fe5b1c1e2f3426",
+    "a4e4fc5e17334c37",
+    "49c9594f1b1b1491",
+    "d292929f371a293b",
+    "24849c173b1d198f",
+    "49099c373b3b3b0f",
+    "49191cb73732170d",
+    "49199e173b1b1b1d",
+    "a48c8e1b0d9d8d07",
+    "e6e4870b9d8dc483",
+    "4266c70d0e8cc403",
+    "c9c98e1f1b1b0b0e",
+    "0666e2e2dcda323a",
+    "9b93b3331373fbf1",
+    "3939d96f6fdffade",
+    "63b6bfff7f266498",
+    "e3f3d36667ee67fd",
+    "91c89f9fde9d9cbb",
+    "f03e4fe03eb775ef",
+    "5f63e46c5f303e7e",
+    "c8fd1fdcf6f2f3b6",
+    "fff77ff9fcfaf3b6",
+    "e3e2e02c99b3e3c3",
+    "339f3efffdeffed8"
+   ],
+   "a": "qdXWWEnlpDakAqxMVrtSTq+lUtaLcROhbCG75m2+LRnSztXdCnoqPZv6Vs2thlldKrOdaJIZW4ystlFbE2XvJj8fjRxWbZuyXaG2QlKZkhypQnR5qYZfLbJ+IWpUp5GZbVXETDpXwqaemTlmbSyxkRybchLndSeq2mJipT1aa+WUcrwSbc0muVlnXUyTpkopoV5XHpMSWKvPpR/bTS12lGMTTtorZbVKBFvetO0qE5omRcwoM/MKrPZiTbvqRA=="
   }
  ],
  "short": [

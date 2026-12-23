@@ -177,7 +177,8 @@
   "ig/kloperisos/18460039750125063",
   "ig/crugomem/18392777761235784",
   "ig/crugomem/18120964933796216",
-  "ig/lampkrug/18136866808688278"
+  "ig/lampkrug/18136866808688278",
+  "ig/wedmydblya/17982411786170070"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -357,7 +358,8 @@
   "e1c080b19ccce412",
   "b0b2b333113d3cbc",
   "e08182d2939393b3",
-  "f8305147c6c45c69"
+  "f8305147c6c45c69",
+  "7970716133967b1f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -581,7 +583,11 @@
   "ig/crugomem/17916652098657406",
   "ig/crugomem/18136433269770122",
   "ig/crugomem/18436055899152384",
-  "ig/crugomem/18124977895952635"
+  "ig/crugomem/18124977895952635",
+  "ig/krugooc/18433767109155897",
+  "ig/krugooc/18106595543434119",
+  "ig/wedmydblya/18118367531461692",
+  "ig/wedmydblya/18128439089291063"
  ],
  "posted": [
   {
@@ -1585,9 +1591,15 @@
    "media_id": "18185284027448041",
    "link": "https://www.instagram.com/reel/DhQ1BHutCri/",
    "time": "2026-12-23 05:41"
+  },
+  {
+   "post": "ig/lampkrug/18136866808688278",
+   "media_id": "17899245957617609",
+   "link": "https://www.instagram.com/reel/DhR5yYVhiBt/",
+   "time": "2026-12-23 06:40"
   }
  ],
- "runs": 173,
+ "runs": 174,
  "token_checked": "2026-12-23",
  "frames": [
   {
@@ -9290,13 +9302,56 @@
     "7418c0e1a1338bdd"
    ],
    "a": "VUimtjVjS3hqo9QOVPmrXCwhcu6qnVViZaeo2RNejrAUT+lo1bELLR6tlo9k1J2rSxzq2bRhUz7laWqbFV4V8+4AZaVWcwleouVVALUxAtzCz1PXlyGpmuo23OpQn+oxFIqtdHOq7oWsj2lYllfQ7XVmlElrlzUwygK1QTW5YthDFjBbrjQ87JLaXUNWpSg6qc4Up2/wtGWKm3XcymIc3qqYVCaqS1uU5WDajRFer6OVlcbipE9Tekpa7FRpyVbLPSQata+hdL6iXN0yVompUkde7QKVpTorQR61z1p46kROolMGbSmmVXirizEtkOSwVLATB6j8VaNqxFVTra9S3CiaqZsWY7WPKXRWJNpjbdmDnSpjX8O0KkrZ45Y5nLKzVNdJbJlbRumtjrY0W/IKfaaeykRVaiXL2jG+odkjWPCqV0UI8ucp3YqvdDDTX3VOoqlcQ6mWK13cOLdQlcXq8CVrKtyqL9UgKlnV4lZdrKNbW2RdCTS2pC7flYHKWPfCiP4TIeT7St3VD6q5cZ5Wdk+MrXlbHqqRVeOlTVpww3oSDDGp7GRK3JOyJc+SMcpKTYo4l6kkKl+XwWpmtV1wo6sM1FFibOqTlZhSZe9WZVoNJTLdlJp6lSx5"
+  },
+  {
+   "post": "ig/wedmydblya/17982411786170070",
+   "h": [
+    "4868741ea6e08183",
+    "e1e06284e6865b78",
+    "f0e0d0686b2989b4",
+    "f8f02828a9891474",
+    "d0515253132d6de8",
+    "58526e2e6ababae0",
+    "74e0e1661ee474e4",
+    "2c9d9535f1d89491",
+    "c3869cc4e6cc0c38",
+    "20989a9d9ad25250",
+    "cc4ae0b9baf2d4b4",
+    "e6a2b8d9915246d4",
+    "e48eadd992224654",
+    "a390d8d92a2e46d1",
+    "e8f0982c2c0c99f2",
+    "f0f1e4e4e1e3e7e9",
+    "ecccf090c4c6c697",
+    "ccb03031858c9ea6",
+    "e6c3b0b0c0949eb6",
+    "e1e0d8d8cec6c696",
+    "e8e0060170fce0e3",
+    "3cfc7c6ce6e6c3b0",
+    "e0c2e0b83cfce1e2",
+    "c6e6b098c49ca6a6",
+    "c9489cae66743a3c",
+    "e295915b4664f076",
+    "9a95b1f1ca46e472",
+    "126363d2ccccf4f4",
+    "2861eb6bceccf4f6",
+    "c9d8583567e67472",
+    "f6e438382567f632",
+    "b0f86363c9d92dcc",
+    "dc586333494dade4",
+    "e624b8966ea5f232",
+    "9864a4a6265c54e4",
+    "f098f06466664cad",
+    "f0382064646c6c2c"
+   ],
+   "a": "iZVRS2xlstpvtVxNrqJr9CQPUq+1ukyVZmfK2qUe0rFNZ7aeU9qhhWd9uS3WGUxztMW3TMiGWC3n0pNDpWxaE0rqs9batG1ryqt3JKSdW/Kt6lOxSElc07Osko+zMkzZbHOz7qWdqdFVIhTJQm5PkzJxqWS1fFSZVSqpZLOYrNJSZS1H1qCjMiUtkNpaKw2R8uqIF0vVp/iyRlw8bj2N4+wpqR5SiUvmKKScUVIaW6s9dePUSRS2VmqrtU2l0ksMUi2YSqeS9CxYU5KsKW9tstYWo3pp7xFFtJHrGEwnm0xli5YstdBKbUtaveVaH7XwipCUtGFraUpVUpu0NEvWaioVlRROKjHbWAvjpEVCXEnjlox1VmZNky0tqX1XSpMl"
   }
  ],
  "ready": {
-  "cid": "17958994341085116",
-  "post": "ig/lampkrug/18136866808688278",
-  "caption": "Когда устроил челлендж для пьяных водителей",
-  "at": 1798004584.6484957
+  "cid": "17959011252085116",
+  "post": "ig/wedmydblya/17982411786170070",
+  "caption": "Когда картель поймал тебя и твоих друзей",
+  "at": 1798008186.6881926
  },
  "short": [
   "ig/lampkrug/18179101348457238",
