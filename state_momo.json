@@ -323,7 +323,8 @@
   "ig/wedmydblya/17988709557134312",
   "ig/cool_kryg/18158408206545141",
   "ig/matvey_goshov/18179630074459053",
-  "ig/wedmydblya/17925609951539412"
+  "ig/wedmydblya/17925609951539412",
+  "ig/moatdipamir/18086243171341609"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -650,7 +651,8 @@
   "0ccc9f0f4f6b690f",
   "862b63e7b6d6b2f0",
   "2861746530397173",
-  "99182c2c2469490f"
+  "99182c2c2469490f",
+  "c7c3858787878747"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2756,48 +2758,23 @@
    "media_id": "17917533801565298",
    "link": "https://www.instagram.com/reel/DhSAw_nwukg/",
    "time": "2026-12-23 07:41"
+  },
+  {
+   "post": "ig/wedmydblya/17925609951539412",
+   "media_id": "18139828894678343",
+   "link": "https://www.instagram.com/reel/DhSHlrxPU9T/",
+   "time": "2026-12-23 08:41"
   }
  ],
  "token_checked": "2026-12-23",
- "runs": 285,
+ "runs": 286,
  "ready": {
-  "cid": "17960703213055818",
-  "post": "ig/wedmydblya/17925609951539412",
-  "caption": "Когда не хватает словарного запаса",
-  "at": 1798011817.6132603
+  "cid": "17960714367055818",
+  "post": "ig/moatdipamir/18086243171341609",
+  "caption": "POV: когда за окном что-то грохнуло",
+  "at": 1798015428.2877233
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/17959717584301145",
-   "h": [
-    "fc6cf0b0a1f9d9c8",
-    "cc4cf766cbcb2b83",
-    "a77b69b4c41686c6",
-    "3959959a2c0e06e3",
-    "286cd8da2e0747e1",
-    "286cd8cb270347e3",
-    "694dd1cb63130be3",
-    "595d939e42b20be3",
-    "1369bd9ec6328bc3",
-    "b75b3b9cd6661b83",
-    "4727733d9ec23385",
-    "cf377b379ac32185",
-    "e34e6e773d846d19",
-    "63634f6ff5dc7870",
-    "b6d64eeef3c8c2a9",
-    "ce2e5c4c0c47e362",
-    "5c5c98d88fc7c63c",
-    "c6c6e616f6f3d1c3",
-    "6366464659eec6c4",
-    "22880ca61a6ee5b2",
-    "4810c8f0f8bffcfe",
-    "e8f3f3f9c9c2061c",
-    "494f27b2a6e672e4",
-    "541d173662480c0c",
-    "78787c74a4899dda"
-   ],
-   "a": "epKVbkxWuOVDmmV5sdbSGiqn1EiLMXFSZGPKDCHZNLSZJUpSMbuG0HZnSU2wJGqixkrVXSmD2mql1aakSVs7xJQVy+FVGylyG00zoaTSzgRZjYj5llRHqiNJa85WhYliXj1bI7UhK5FaNadikMKxtkZRKSlp5vLenRJDn8Jcramf5SY7cKwIY7WMWlY1nppj560YaS/U1SYqyXeVmGpSNqqXhexaO0eaK2PQci3gOlx2F5tNXNLP6KIuyRou9+o+UdE="
-  },
   {
    "post": "ig/bersokrug/18172210384488351",
    "h": [
@@ -11209,6 +11186,33 @@
     "6d6712010b4b5210"
    ],
    "a": "DPtMpa5ClhxZg1iRYrKeeG25pGYmTdnSpu1Ri6IySJuxZGx8tiKWy2lMmbxWG+nDNq2pWtIeUuGp0XittQZVM4rJNc/aImVNxtEusApedcSqXRWzURzrbvaJavkRApmM6rEVTCXZWiNah7SYZU6aYSnX1bhqbhrm4Vi/IRqh6JJR1UlNWSKk0KScW2NRH+ZBN2uQXrGSZanav1hytEwn25kmSJ21MCxphZRa4VvDpBy2dcuqJcNSPFOxbmdLsrXKSEauHmWwkXIuRraVWitZagviMr/c0dUgrd1RV/Nci602Kes1ycK2lRZxScZJOpRZL6JIx3Mxt3yYR9mQVuekTCPN2WqeFqvKtC1QdUzYt0wJNmshluJi2YpXrOCzo8Vc2oc6cMUMFN2fp8VZQ7KgzLoTUpusTts4XqzKprTVGCBLa4TetEZLvKTBU2MZkLI6SxwVa2rB49icbppU9bFXNqUvulk1dEWDwpY="
+  },
+  {
+   "post": "ig/moatdipamir/18086243171341609",
+   "h": [
+    "9e1e1a1894b4b6b0",
+    "47c7c7cf4fcfcfcf",
+    "fbfbebfbebebefeb",
+    "f5ddfdfdfdfdedfd",
+    "fcaefefeeeeeeefd",
+    "bbfb773c73dcf0f0",
+    "555557777f7f7f6f",
+    "fefafaeafef65d7d",
+    "9595979ddfdfdfc7",
+    "54525e482aaebc78",
+    "d6525a6a2aaaaebe",
+    "a5e15555c5f9b59c",
+    "553b7e7173db3b33",
+    "35ebe7c79d97363c",
+    "45cbcece1b27267c",
+    "55bcf3f3db3b23e3",
+    "aaaa1e3ed898d0f0",
+    "5656c68e864c040d",
+    "46060f0110309002",
+    "41c08246b2824842",
+    "a0c0c14392c3cc40"
+   ],
+   "a": "7E/Wm1N7ib0JzTZQu4fU61WV6roeds6Mabm2qVbWaX6R12/wUj3EuqlcSjO3TMmmN6tNTrZcVVWh0dqwFmkop1Udq3OTynWNSDGCwlycbaOZSlKyri2m+huuZDHSQjHKKj/IuLdRVietxa4ShvRpmpJmVVmiqG2tkq3Fwqze2PKjJmyx1kbbtGxapkfVmVk1tugmpdKxWUqr2D0td2KD2WohJU00Fo0ErO5aMZNUbjmWx1ihtqpSRqk5pJ2pGiXFUpJpIqZcyY1S1g=="
   }
  ],
  "short": [

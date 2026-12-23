@@ -179,7 +179,8 @@
   "ig/crugomem/18120964933796216",
   "ig/lampkrug/18136866808688278",
   "ig/wedmydblya/17982411786170070",
-  "ig/reelvaultru/17967111279253786"
+  "ig/reelvaultru/17967111279253786",
+  "ig/lampkrug/17920186617587891"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -361,7 +362,8 @@
   "e08182d2939393b3",
   "f8305147c6c45c69",
   "7970716133967b1f",
-  "0b6d3470f9fe6e36"
+  "0b6d3470f9fe6e36",
+  "de9e5ef8b90bf068"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -589,7 +591,8 @@
   "ig/krugooc/18433767109155897",
   "ig/krugooc/18106595543434119",
   "ig/wedmydblya/18118367531461692",
-  "ig/wedmydblya/18128439089291063"
+  "ig/wedmydblya/18128439089291063",
+  "ig/krugooc/18143044435635728"
  ],
  "posted": [
   {
@@ -1605,9 +1608,15 @@
    "media_id": "18096435860508235",
    "link": "https://www.instagram.com/reel/DhSAp_ahWEn/",
    "time": "2026-12-23 07:40"
+  },
+  {
+   "post": "ig/reelvaultru/17967111279253786",
+   "media_id": "18119805206576356",
+   "link": "https://www.instagram.com/reel/DhSHdgPv7Q2/",
+   "time": "2026-12-23 08:41"
   }
  ],
- "runs": 175,
+ "runs": 176,
  "token_checked": "2026-12-23",
  "frames": [
   {
@@ -9407,13 +9416,52 @@
     "bcb08c4e4f8f1f99"
    ],
    "a": "UsLt9KZOaS5ayVswto6pRau4qRUSy1kXZVOk5VJGq9QpuZbcFr1aKO3SIStqNtShVtbJoapeahw1w5MxJo0ZnWtqXnbtouu6VJm2nZxzWidq7FChptt5crTYqQ52eVaOZXNKjKN4lYtaVCpjpV50rCtX1go5c3bKG7ecQ1UQRMauxFMusVyUTGqxOoyqPq1f1auqUGpG1OWrB6of1fB2m6sGVVgN56pLE6WWikUxOE+jzUSzuw655M40bauqdBSbrceS0GwstLNTTVnHKr/VmOpaNalU0+NMq7tVjGpCGqvtObJAHb7VSWmRm+IlXc+iStY0K9VkalFcmEkhplZJ57JcJr3WHF2x4sybW6o1X0pl4d30Mi/L2lKVonO5iFbmoFlMUVElLbqk3Foj3HAVmivnVB4qn8lNrdP2KFbD0tyrRy0/xFE1oF/cmnNxnJIGaRaLyzVRRssUoby0qVn1mYpGVQUr9K5jxFR7L5O5aZfHzJShbmPJWpJeptuTtHR4K0dmq5AOVJFW3NtOrWOmTVziRbAiGmSdyxXZYgaOlNmqRYyWwlJjTdJgDZ9kTpG4bMdrnTRipNFSNNsyLafUDKTT"
+  },
+  {
+   "post": "ig/lampkrug/17920186617587891",
+   "h": [
+    "ef2f1c3932393936",
+    "cefaf0b4bc193536",
+    "c6876f7ed8183138",
+    "2767d77f7cd95293",
+    "c47c4c8efcf1b147",
+    "fce4f86e66cdfbc7",
+    "3c3cfcf8f1135be5",
+    "d8daf0c133939bb3",
+    "ac4c4c18b31bebc7",
+    "6b7372c6fc1c4dc6",
+    "7fc79e71627ec4e2",
+    "edbbd57ffc1c0d55",
+    "adb93fcba1ad383e",
+    "8baf2e57f2c8c992",
+    "0ddf7c79e36526e6",
+    "72e4f89d055adacc",
+    "4cc9390b7d90999d",
+    "33daf4e4ce891816",
+    "babcf9898e8d9993",
+    "34f9b333edcfd618",
+    "027f7cf14b0bafd1",
+    "c0067fdcfd094572",
+    "f203f77cb90b0bb5",
+    "b213fef9b39b9bb1",
+    "b4481bb9bbcb0bb1",
+    "747971064f9f9d39",
+    "6c64e8a549839531",
+    "d878dcb062e0e294",
+    "ecece47841c1c389",
+    "6de9e2861b7be7cb",
+    "010edc726696970b",
+    "ddf1e6cc2c2e16c6",
+    "373230b9519df5e0"
+   ],
+   "a": "ly3OZNkVLFDOboq7UUZq3HWZ2SaVMS4rqctGcOomNonPogRzuR9VR6q0fZnHWiovlXTSBK7hUY7OlGtVdKvJUmvTsOrQPW2ZirKtT55Ws6n2bGhpWraN5FWRckv1tlpnLasus0lNaGzXmzhmx7FtOzdE9ka0rDXoydjLpSiddMqxU2ZqC6Upc2VOUp6llFUhaoqVUuKEnaet2Tap3GJqF5TJbTezV7S0VU7KyBu6BhVZKKlsV5PumhknrpVuS5Ha12QyMaf6Wh3ZJJO6pUtW4s2kWFzWay011bCuwRULqYavFXZtWjKqV0SpG1OFrPfkMslKIlvMreTeEyI7VE2n6Enq"
   }
  ],
  "ready": {
-  "cid": "17959022397085116",
-  "post": "ig/reelvaultru/17967111279253786",
-  "caption": "Когда песня возвращает в студенческие годы",
-  "at": 1798011754.2261531
+  "cid": "17959033131085116",
+  "post": "ig/lampkrug/17920186617587891",
+  "caption": "Когда сгорел шуруповерт",
+  "at": 1798015363.335504
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -9576,6 +9624,8 @@
   "ig/crugomem/18130747216916226",
   "ig/crugomem/18034735304878242",
   "ig/crugomem/18088762298358519",
-  "ig/moatdipamir/18134052518514432"
+  "ig/moatdipamir/18134052518514432",
+  "ig/moatdipamir/18086243171341609",
+  "ig/lampkrug/17920731879508530"
  ]
 }
