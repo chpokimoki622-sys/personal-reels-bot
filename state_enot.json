@@ -1,17 +1,21 @@
 {
  "used": [
   "ig/moatdipamir/18134052518514432",
-  "ig/lampkrug/18031609079926608"
+  "ig/lampkrug/18031609079926608",
+  "ig/krugooc/17958823560267739"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
-  "dcac26dfde3e268a"
+  "dcac26dfde3e268a",
+  "fcc00fffffffb6f8"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
   "ig/krugooc/17915662662309118",
   "ig/wedmydblya/18026658371954970",
-  "ig/boriscinov/18124516543966627"
+  "ig/boriscinov/18124516543966627",
+  "ig/menbomz67/17926574820450319",
+  "ig/crugomem/17968700991226308"
  ],
  "posted": [
   {
@@ -19,9 +23,15 @@
    "media_id": "18111350378198236",
    "link": "https://www.instagram.com/reel/DhSPB_PI3zr/",
    "time": "2026-12-23 08:48"
+  },
+  {
+   "post": "ig/lampkrug/18031609079926608",
+   "media_id": "18661546087003903",
+   "link": "https://www.instagram.com/reel/DhSPQB7ozLl/",
+   "time": "2026-12-23 10:41"
   }
  ],
- "runs": 1,
+ "runs": 2,
  "token_checked": "2026-12-23",
  "short": [],
  "frames": [
@@ -107,12 +117,45 @@
     "f0cc4c44464e4ccc"
    ],
    "a": "qyXK6cSVV1o4bGMmxsmpcrbGCU95lFkphtQNOfpCVTaqxrelqU49oV6DpWSS6exeG6FBlrU7Szay0aSpfFxZH1iRkuIluW6VWFlJqbfCkJYsZaa6WwhSRa2QrOos3dM6aIWkPLd6WsOVoSk8lFBdqqoUp3XaSjClQVk0kqnxUw4mXMG5Vme7TFWWIt1utpVDSFGHsTJmr+xLubVS6mVnG7dlSK5MXo06PGUjm9ikpVliSty065Ix40VP2rJwa4tPVM21sip03FBXoqkt69pUqaFqRJQ6z93iKwbRsXLCCNlDdqSqdwWtLFLdWyJKxzuttlnX0jJnab+cVA7DWC33Gpu1h9v6HPxkS1piMNGrrZaeTmrZOm4l1ZhoS6Z5R6c8SmcmidkwN5ntUxhddeOuGFBns9ouOKa5aU6sGrOgkuJZFUiet2KlnKyiU0c="
+  },
+  {
+   "post": "ig/krugooc/17958823560267739",
+   "h": [
+    "bed0f179b435644c",
+    "ffe00177ffffdc27",
+    "fe7e5f98a2e2ecca",
+    "672f3e03018e2443",
+    "91211080c0e0a200",
+    "64c860603098c080",
+    "081836241818c000",
+    "8060b08384990c84",
+    "7062e0f8fce4e042",
+    "18587a78f87a7a79",
+    "e0ece6e6e2f3f4f0",
+    "c8a80804a7400c11",
+    "0604000c848e6642",
+    "c6c6c607c7c7c74f",
+    "6330763334377ff7",
+    "8fa1dcc3d8f7fbd7",
+    "636361783630367f",
+    "353131313033383e",
+    "f4e4e5ed0dc53c03",
+    "c949495ada5a2efe",
+    "84a4a4b0b0b0b061",
+    "a6c7c58585848185",
+    "062222060e0d0d0f",
+    "8391918286868a0b",
+    "8391918387868485",
+    "133333131f131313",
+    "1313135b5f535353"
+   ],
+   "a": "kHJa1LC42rRlS6cqmbrYxFglJ1kFtW5P7jyttlWYW2uWFcvIVTUqa2X1tt1ImyPEJTzUcsrthNEZK3vKRzUdZYVUlNbKkjPKxjWMtDFKU1ZoqcatjDQ11awQW29aKWwqmsrRSmEpnp0lZa1WU1JyVse2aK2tKRFKGS1qzJBSllLrVBmp7W2ykjSWM0bMacttnLU52aVUWitKmjGpqVX0qJh0jEZLaTSZiiYYS1MuuNXcqhjldVaKHjmpUJKTd2JaS7TQ2qVMb7VLmcrqrGqUtpS0mVUpVbO9N+kka11r+rIJq0OyRrU="
   }
  ],
  "ready": {
-  "cid": "17930165424241188",
-  "post": "ig/lampkrug/18031609079926608",
-  "caption": "POV: планы на будущее",
-  "at": 1798015840.4903634
+  "cid": "17930189559241188",
+  "post": "ig/krugooc/17958823560267739",
+  "caption": "POV: купили ребенку самолетик",
+  "at": 1798022832.015849
  }
 }

@@ -181,7 +181,8 @@
   "ig/wedmydblya/17982411786170070",
   "ig/reelvaultru/17967111279253786",
   "ig/lampkrug/17920186617587891",
-  "ig/wedmydblya/18110461162992760"
+  "ig/wedmydblya/18110461162992760",
+  "ig/moatdipamir/18106651250426116"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -365,7 +366,8 @@
   "7970716133967b1f",
   "0b6d3470f9fe6e36",
   "de9e5ef8b90bf068",
-  "387a73e00040411f"
+  "387a73e00040411f",
+  "95d5c5c783c63f1f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1623,9 +1625,15 @@
    "media_id": "18105870626451868",
    "link": "https://www.instagram.com/reel/DhSOV16oXkM/",
    "time": "2026-12-23 09:40"
+  },
+  {
+   "post": "ig/wedmydblya/18110461162992760",
+   "media_id": "18018766067822333",
+   "link": "https://www.instagram.com/reel/DhSVQUQoC6m/",
+   "time": "2026-12-23 10:41"
   }
  ],
- "runs": 177,
+ "runs": 178,
  "token_checked": "2026-12-23",
  "frames": [
   {
@@ -9518,13 +9526,67 @@
     "93c3c444469bcd47"
    ],
    "a": "050tYpK9rcLWeGsltNJsa1uqpFy5kaooVs784KnRWietOEXdeCbLNGYzloreKrzVIX1pKsyqYuo5VbG0SMPZRLa4qSdWU6vc0EVrGtflISCl2iilu0rc3hqrxXwswNIiT50tTlq9tvpZdWylS9MsTracU1QkcbekWk5tXquc0m0ca0WRiTujZtSFBbaqmCVo0hVt2yTOW7W0omdPtOJJnWrFt2qt2rIglRZKdWmPLMIyZa2KFlXZZGPLJXCTikulSNWlWpKde2P0Ya/eprLZYq6pE1ZkHVMZpsBg84kOsqzWY1JyKRRhjtdSVYnubCqz1bQ6LdfCqqVWdlFZJ46tdlSZmmNaY3mUliot3apbVsXtMlK3W1+msUHaVm6pSVg8JlLSqwxF9RqSzlZtrqWtWaIdTcIljpLJyTR4YE7Wja7S4GKjlV4pnbJmbZPHSlI+VmSvo5AcKdms0lYlq56KuV1k6lG3lk+rFV7tEivd1uHjMVlejlJOqzT3rWpKtZQpac7S8KWLqmRVcyy9V4kq4+oeFR27fqTlB5reLVo5psbbm3FdVier0hnXUm6oZa2SWg+lFMXZ1iQ5K8bGkiJ8aZaWOWmm2JKdjIRSqm1htkWdvTzkQ5o6Vb2m"
+  },
+  {
+   "post": "ig/moatdipamir/18106651250426116",
+   "h": [
+    "85954f838906b6ef",
+    "969602830b4317eb",
+    "84930383894b937d",
+    "1c8c0c584c02d212",
+    "9c8c8c584c02d202",
+    "9c8c9c584c029202",
+    "9c8c9c584c029202",
+    "64e6c72c2d0c0803",
+    "66e6c72d0d0c0803",
+    "66e64d2d2d0c0803",
+    "66e74d2d0d0c0803",
+    "66e74d2d4d0c0803",
+    "7d303212390904c4",
+    "3e1212191c0406e2",
+    "1f88890c8c820371",
+    "1f1d8988848e8301",
+    "1e1c998904868203",
+    "1e98890c04860361",
+    "412121014454c800",
+    "184840240008acac",
+    "34a0c0c00b1b1b03",
+    "c181a28489280c1f",
+    "e6fc180c8c4e4667",
+    "33c382642919591c",
+    "834346440913313c",
+    "834346440913397c",
+    "834346040913197c",
+    "832326040913193e",
+    "c383b60c0911193e",
+    "8363660c5911193e",
+    "8363660c59111d3e",
+    "8123228c09191d1a",
+    "81a3a28c89191d1e",
+    "2363260c09191d3a",
+    "8353561c19191d1e",
+    "d2da5a4b8b0b0b13",
+    "69252d298b0b4b13",
+    "b452129a0a0b0b7b",
+    "4b6d0d890b0b0beb",
+    "3736160c0b0309cb",
+    "0b49090d0d0565e9",
+    "2466068405050561",
+    "333b039584913461",
+    "e68c0d0d1e70c606",
+    "ec8c1b5b1d21cc0e",
+    "74cf1b5918b4c48d",
+    "74cd1b1b99b0ed8d",
+    "70cf1f1d9894e487"
+   ],
+   "a": "qqQzFZBaSOWsolNWWpdNj0gVtuqlRQk5ojZWzBm15VtRSrKoVDWzcFznZqVTz6kuVEMwTXiRXZ2mT9t0VrKdbgjbW023IqX+rDmW2Wt2dlFsqksX2wVl+7O82MpMVaQ4W0NThbbKmaUPe8R6bWOwhTYe2ExJ8UVXs4iiTplTNK0kZ0rtrLpaCVk1p2aknFZPW+kswBFIBLcrl1T8qkSkubnyW4xnRoQzOVempFnNWku2piV1hNJoLVO+Jrm0kqsOZ4ZIM3GGp2ncGDeElnJai+lgp9HKJC1f1uBdtDRf6tqrrFTYiWGVs5Zaq6ptVSt7SozVXVX8VonpJlIirXiKyrEitWVcnZOSTm3SvGciZXOZbKQqmdxTr9d1WjWmysv2JGRTM7M82d5thSKF3MpSdWkHpsoT2HWzq8or2ljFkTYjldQ6SEImvrNNkbAji91D3tpBk6KMfGxLVbduSzXMmrMuS7W4yswVU81lKotZZ9KYdCetSkocsaZFS1q5sc6Cl+W5MzVV6SByuBZtqRJUz6vgpFXbqlovtYKNJFpWtKFrs6BY"
   }
  ],
  "ready": {
-  "cid": "17959044267085116",
-  "post": "ig/wedmydblya/18110461162992760",
-  "caption": "POV: навигатор строит маршрут",
-  "at": 1798018988.425892
+  "cid": "17959056702085116",
+  "post": "ig/moatdipamir/18106651250426116",
+  "caption": "POV: когда зашел не в тот класс",
+  "at": 1798022577.7915452
  },
  "short": [
   "ig/lampkrug/18179101348457238",
