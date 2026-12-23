@@ -188,7 +188,8 @@
   "ig/krugo_dino/17930415765440096",
   "ig/reelvaultru/18143018776725544",
   "ig/reelvaultru/17957155539277760",
-  "ig/reelvaultru/17995799943113293"
+  "ig/reelvaultru/17995799943113293",
+  "ig/reelvaultru/18417500080081313"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -379,7 +380,8 @@
   "c8c29edc8f39f064",
   "0fcf1619fad3f4dc",
   "0f26c8c54c0486c4",
-  "0727a383c7c193d5"
+  "0727a383c7c193d5",
+  "440c8c8c2c32191c"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1686,9 +1688,15 @@
    "media_id": "17882985027651205",
    "link": "https://www.instagram.com/reel/DhS-Zslo2tm/",
    "time": "2026-12-23 16:40"
+  },
+  {
+   "post": "ig/reelvaultru/17995799943113293",
+   "media_id": "18143284849727415",
+   "link": "https://www.instagram.com/reel/DhTFSddTUUQ/",
+   "time": "2026-12-23 17:40"
   }
  ],
- "runs": 184,
+ "runs": 185,
  "token_checked": "2026-12-23",
  "frames": [
   {
@@ -9907,13 +9915,67 @@
     "c79e6d5d3e9d901c"
    ],
    "a": "5TzlthxDaK7yvM3hslgc2eWWCkYSo9Suy2zDSDXaLCfCOKmRMm6dZ3QlJFOqLFtT59ZhcBquJdNZvPT5hfZibpyTSrlhLmQW2mysmZPU1a45Y1Kwl8VuM7gsaWSFAmv3Fs/kLJsohpNNpvZViW1RVrPTbq3nQhg9GYqmclm1tNyTOm5HbaWmVVvb6KSrapRU8yQnGfjHBO2d2y63Ul+zMCbqicRYiLO1lkhlilqTymYlOegJW2Sl0jKg5RqW1dIrSZeYXDOzZn1uCu30Mm2qisVlpSJa80yetk1lqbZnWvWtko2WQP21EWmqplBZr7ZsW5kIdUEupdRS60xQ5a44XHqWZcueecrUpSswrlbDzXHKfLjEYzM="
+  },
+  {
+   "post": "ig/reelvaultru/18417500080081313",
+   "h": [
+    "35df22f2e0b7382c",
+    "1d1d5d4d1c3b3998",
+    "260e0e4e2e86e139",
+    "07170f0f2e0665bd",
+    "03070707270766bd",
+    "0307070f2706e6b5",
+    "830707273747759c",
+    "070f0f2707e79c9c",
+    "160e0e9787755c9a",
+    "47cf4b4b1797d99f",
+    "a4747073373c7bcb",
+    "0646269ffcfc6a61",
+    "86460fde989bf6e0",
+    "9e6687c762c6cec9",
+    "263666a79fade2c6",
+    "4c0c6ca69f9deac6",
+    "9818d8c94f3e59e4",
+    "b1b1b133befda898",
+    "cc1c6cad9fbeeac6",
+    "2e0e3476d7dd7563",
+    "6c4c2ce49fdd6262",
+    "589858e98fbae6c6",
+    "58d818d90f3ed4cc",
+    "f898d8db5f7e548c",
+    "b0b8799b9f7daa88",
+    "b878999b5e75ec8d",
+    "b8b8999b1e74f68c",
+    "b878999b1e74e48c",
+    "d8d838d95f7e55cc",
+    "585878595f3e51c4",
+    "5818b88d0f3af9c6",
+    "581c8c8d2f3af7c6",
+    "58188c8d3e3ae6c6",
+    "58388c4d3e7ac48c",
+    "58388c4d3e7ac68c",
+    "5838d85f3e50c48c",
+    "9858189f5e74ae8c",
+    "4c3cec2f3fa8e2c6",
+    "8696f6979fece3c6",
+    "2636f697dff4f3c3",
+    "13c39b6967aab831",
+    "89cb8d35b7d55cb0",
+    "29a1cd34b3d55cb8",
+    "0961cd34b3d75d98",
+    "13638db537d7dd18",
+    "4c0c2ce49f9c68e3",
+    "3c38181819181818",
+    "c7c5e3c7c7c7e3e3"
+   ],
+   "a": "KbXyLRxbpq4pipZl2VIVVWyqNEvaoiqVFanG7qlX7cZCOWVrmpxyo63UH6fYSWFWlqmtflikVenqwiJbV726dldYmFVhqqxx5s/bl03rEkWrJJ3AFrVp/qsZ1nxlqjxCUvc7EWksRNVCSrXmmKSWOCpTWOYt1mM6nCRz1bl0VNGb4ieZThScK7okpQpnzUqrslEQQwlnxlllvpqaPZ0mqZHyy3koRwrCUGP+vYqWmHWNlWobHe0Y6+tyd6aXd9iQB0/VisqJ0RU0tmltpsqfGePkzI3qdirLRSu6JTNDFNLMNeooOZ1TWqxGrV0KvWWdoiropNeLnE60tFQrK6kZeuVVMmfIGmRN3mqFlTFFkQxpKTeDs9pjpU5XGX+YKrRCFZ5K072trlG1KnLVs11uqhsSxO3Ks11dsypmRpDtXFlsu6TWvK1TcVLsMzfuaYOS2Jd5UhatTC1duqfW8LVz755BR5VqLxlelFVPWkaqva0jZTmxxsqnOm5bIzWRspjFaW+vitRYMq+4VWNi2kI="
   }
  ],
  "ready": {
-  "cid": "17959151181085116",
-  "post": "ig/reelvaultru/17995799943113293",
-  "caption": "POV: ты настоящий коп в 10 лет",
-  "at": 1798044169.5270054
+  "cid": "17959162983085116",
+  "post": "ig/reelvaultru/18417500080081313",
+  "caption": "POV: пункт выдачи за 5 минут до закрытия",
+  "at": 1798047757.6814594
  },
  "short": [
   "ig/lampkrug/18179101348457238",
