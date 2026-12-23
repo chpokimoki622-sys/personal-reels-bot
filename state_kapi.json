@@ -180,7 +180,8 @@
   "ig/lampkrug/18136866808688278",
   "ig/wedmydblya/17982411786170070",
   "ig/reelvaultru/17967111279253786",
-  "ig/lampkrug/17920186617587891"
+  "ig/lampkrug/17920186617587891",
+  "ig/wedmydblya/18110461162992760"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -363,7 +364,8 @@
   "f8305147c6c45c69",
   "7970716133967b1f",
   "0b6d3470f9fe6e36",
-  "de9e5ef8b90bf068"
+  "de9e5ef8b90bf068",
+  "387a73e00040411f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -592,7 +594,8 @@
   "ig/krugooc/18106595543434119",
   "ig/wedmydblya/18118367531461692",
   "ig/wedmydblya/18128439089291063",
-  "ig/krugooc/18143044435635728"
+  "ig/krugooc/18143044435635728",
+  "ig/krugooc/18142090174657031"
  ],
  "posted": [
   {
@@ -1614,9 +1617,15 @@
    "media_id": "18119805206576356",
    "link": "https://www.instagram.com/reel/DhSHdgPv7Q2/",
    "time": "2026-12-23 08:41"
+  },
+  {
+   "post": "ig/lampkrug/17920186617587891",
+   "media_id": "18105870626451868",
+   "link": "https://www.instagram.com/reel/DhSOV16oXkM/",
+   "time": "2026-12-23 09:40"
   }
  ],
- "runs": 176,
+ "runs": 177,
  "token_checked": "2026-12-23",
  "frames": [
   {
@@ -9455,13 +9464,67 @@
     "373230b9519df5e0"
    ],
    "a": "ly3OZNkVLFDOboq7UUZq3HWZ2SaVMS4rqctGcOomNonPogRzuR9VR6q0fZnHWiovlXTSBK7hUY7OlGtVdKvJUmvTsOrQPW2ZirKtT55Ws6n2bGhpWraN5FWRckv1tlpnLasus0lNaGzXmzhmx7FtOzdE9ka0rDXoydjLpSiddMqxU2ZqC6Upc2VOUp6llFUhaoqVUuKEnaet2Tap3GJqF5TJbTezV7S0VU7KyBu6BhVZKKlsV5PumhknrpVuS5Ha12QyMaf6Wh3ZJJO6pUtW4s2kWFzWay011bCuwRULqYavFXZtWjKqV0SpG1OFrPfkMslKIlvMreTeEyI7VE2n6Enq"
+  },
+  {
+   "post": "ig/wedmydblya/18110461162992760",
+   "h": [
+    "48693c1e62c08183",
+    "c871e02402101890",
+    "f06868e466a50090",
+    "d1e0c8c8ccc68790",
+    "58e0e86ce466a782",
+    "ccd8e46467662702",
+    "98b0c8ec64e6e603",
+    "3060c8c8ccccc646",
+    "70c08848484d4601",
+    "70c08049c8cccc05",
+    "39f0c134b6223303",
+    "f0c004a426634390",
+    "00201c301880067c",
+    "0d6d640ca9896949",
+    "11b980036131199b",
+    "18920a8ce8013011",
+    "8ca293909802407c",
+    "89a794909a0a4074",
+    "c0d4d39a898d0078",
+    "c0d2d9c9cc0560fe",
+    "e4d1c9c8cc840078",
+    "60d3d8c8cc8520fc",
+    "d4d3c8cccc01607e",
+    "c0d6c9c8cc85207e",
+    "c4d3cac9ccc7207e",
+    "c6d2e8cdecc6907e",
+    "82d1c8eceec6907f",
+    "83a048ccc490ff0f",
+    "c2c920694800b07f",
+    "608928084843101f",
+    "40c848082401103e",
+    "8080880802a03f17",
+    "f717268404f6c001",
+    "04f200924a40c440",
+    "04f200904c646213",
+    "0030fb73b15520b1",
+    "033001ef70309070",
+    "03000103f031b440",
+    "0000017770305030",
+    "01000119ff7070b0",
+    "8e8280880c001e3f",
+    "80800c3f389c4ca0",
+    "0000cc3f399c68a0",
+    "0000000c7b38984c",
+    "6482d04b6d279190",
+    "c16622804b6d2791",
+    "c393c1c4448bdb45",
+    "93c3c444469bcd47"
+   ],
+   "a": "050tYpK9rcLWeGsltNJsa1uqpFy5kaooVs784KnRWietOEXdeCbLNGYzloreKrzVIX1pKsyqYuo5VbG0SMPZRLa4qSdWU6vc0EVrGtflISCl2iilu0rc3hqrxXwswNIiT50tTlq9tvpZdWylS9MsTracU1QkcbekWk5tXquc0m0ca0WRiTujZtSFBbaqmCVo0hVt2yTOW7W0omdPtOJJnWrFt2qt2rIglRZKdWmPLMIyZa2KFlXZZGPLJXCTikulSNWlWpKde2P0Ya/eprLZYq6pE1ZkHVMZpsBg84kOsqzWY1JyKRRhjtdSVYnubCqz1bQ6LdfCqqVWdlFZJ46tdlSZmmNaY3mUliot3apbVsXtMlK3W1+msUHaVm6pSVg8JlLSqwxF9RqSzlZtrqWtWaIdTcIljpLJyTR4YE7Wja7S4GKjlV4pnbJmbZPHSlI+VmSvo5AcKdms0lYlq56KuV1k6lG3lk+rFV7tEivd1uHjMVlejlJOqzT3rWpKtZQpac7S8KWLqmRVcyy9V4kq4+oeFR27fqTlB5reLVo5psbbm3FdVier0hnXUm6oZa2SWg+lFMXZ1iQ5K8bGkiJ8aZaWOWmm2JKdjIRSqm1htkWdvTzkQ5o6Vb2m"
   }
  ],
  "ready": {
-  "cid": "17959033131085116",
-  "post": "ig/lampkrug/17920186617587891",
-  "caption": "Когда сгорел шуруповерт",
-  "at": 1798015363.335504
+  "cid": "17959044267085116",
+  "post": "ig/wedmydblya/18110461162992760",
+  "caption": "POV: навигатор строит маршрут",
+  "at": 1798018988.425892
  },
  "short": [
   "ig/lampkrug/18179101348457238",

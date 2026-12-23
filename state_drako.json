@@ -235,7 +235,8 @@
   "ig/lampkrug/17871477378679080",
   "ig/wedmydblya/18105010298410636",
   "ig/wedmydblya/18140650747736782",
-  "ig/tapoch_kaa/17978398533179928"
+  "ig/tapoch_kaa/17978398533179928",
+  "ig/lampkrug/18465344638181184"
  ],
  "hashes": [
   "181c181818183c30",
@@ -473,7 +474,8 @@
   "dcbebdb9b9b9beb0",
   "0d1e160f0f3b1f0f",
   "3322bd999979651f",
-  "87637f2f37371636"
+  "87637f2f37371636",
+  "e8ec31785adcd8e8"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -738,7 +740,8 @@
   "ig/wedmydblya/18114342230294891",
   "ig/wedmydblya/18131981002910879",
   "ig/wedmydblya/18046376948845172",
-  "ig/wedmydblya/18030124526867904"
+  "ig/wedmydblya/18030124526867904",
+  "ig/krugooc/18118021757247196"
  ],
  "posted": [
   {
@@ -2096,48 +2099,23 @@
    "media_id": "18019870902004583",
    "link": "https://www.instagram.com/reel/DhSIKQ3vD_6/",
    "time": "2026-12-23 08:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/17978398533179928",
+   "media_id": "18108214874452838",
+   "link": "https://www.instagram.com/reel/DhSO5p8otlC/",
+   "time": "2026-12-23 09:41"
   }
  ],
- "runs": 259,
+ "runs": 260,
  "token_checked": "2026-12-23",
  "ready": {
-  "cid": "18007438946840354",
-  "post": "ig/tapoch_kaa/17978398533179928",
-  "caption": "POV: ты снова повелся на фейковый режим гирлянды",
-  "at": 1798015654.2436347
+  "cid": "18007450901840354",
+  "post": "ig/lampkrug/18465344638181184",
+  "caption": "POV: сдача нормативов в понедельник",
+  "at": 1798019438.4291632
  },
  "frames": [
-  {
-   "post": "ig/cool_kryg/18111005561524582",
-   "h": [
-    "4f868e0b0f2f6faf",
-    "53133327cb062e0e",
-    "c6646c484273e3e3",
-    "64e4e4e424213010",
-    "72b2f21212098386",
-    "323261684c4d1364",
-    "38dc46231313810c",
-    "6612116062c9c4c2",
-    "ccc6939191905949",
-    "ccc8dad9d1ca4260",
-    "cc48cad9c145c988",
-    "66656564a4ac0950",
-    "3676e4e6a2404170",
-    "1b3bb2f282c2c0d0",
-    "de4c484880084c10",
-    "ccd8d81191119909",
-    "ccec6a89010989a0",
-    "999594b2861272c0",
-    "ccc84a49cb8089a0",
-    "cccc4a4a88c90900",
-    "6666e5adcce40882",
-    "9899949292920208",
-    "3220242424090882",
-    "33222424040c1991",
-    "93929494949280c2"
-   ],
-   "a": "CjmVoquXVWaqjFSybd6TSapFlq5bNKI5fUoaoSRZwYqcdmcQlK1S+3uhxE5Mzjy2q2lVRLojbMzVNOUqGtulvDxjzY5WJCXRulYXG2HUnupMlZvv01lKZ64oRzekRTubNGngvGdysMWYmm1vJ2XYqp6VuJCGdFVKek8pmWpltZLjPNdqnlnkATQfo3R1uYpyXcfsMrLJ1a5qVa1WBrttLZqUNZZJSbapjTdhXjrVXypp3pbUVWooLSyS0+wiaZ0KSldZ6zaG"
-  },
   {
    "post": "ig/kloperisos/17909957505656583",
    "h": [
@@ -10578,6 +10556,54 @@
     "d93f3c3839213324"
    ],
    "a": "NBdpxY2RWkKlrkPtsnLM5tKqKXFtRbw9VirUmCfF2zwoR0dzKMxVssErLvMddlubrPSVUra4SWtqNduzPAmVZ2vWokaZaXY+SUuM1a3cTCfgrDn7tSRe1csKpelFN3Iam4p2dY10dAuRSKryW321CsrKMpXMsjNE1cqiSlK11fGqTDXO2aOq+730dLQL27akWE1tpVPVg7GpakTMqSsYa2CUu1XWabpyxa1WNil+sgqsulaysmpDqRXYjVXolhNRqYZOKjUTWui2qqZNWZKwSVeMjmUpwkUWeKmz1m0ZSRUz7aqWbvNJJWvc1KqWWqS+VsKZ6aSoKq3VViBTFaPkq+qkHXyYUnAtvTBaQmLPp/RVOapH24plGIyb"
+  },
+  {
+   "post": "ig/lampkrug/18465344638181184",
+   "h": [
+    "eb796839798f9edc",
+    "e8f868f9598d9cdc",
+    "eef878e879cd9c9c",
+    "dcf170d0b49a3838",
+    "cce8f0e89ccb9c9c",
+    "743c74dcacc64eec",
+    "ddf17170f29838b1",
+    "7838f839ccdccc8d",
+    "2638387959cc4c4c",
+    "6c6a72f859c9dcdc",
+    "36b4b9bcccadec4e",
+    "1bd2dc1e46d6b3e7",
+    "0b37b4b9c4dcf466",
+    "8c1bda5e423efbb3",
+    "0d33b29c52769463",
+    "0cddcf47574fd9bb",
+    "61669ef5f58b0f32",
+    "19666774d4a4ac6c",
+    "7540c742cccd61e0",
+    "30a0e3b1d4663079",
+    "98774081c443cd6d",
+    "68ee808bab9398d9",
+    "aceec081c7c3ceec",
+    "ca3520c259616736",
+    "64ac9cd061d8f39b",
+    "0e53cee86969bd59",
+    "dbe6b8784ccc898d",
+    "685207ad74e66eef",
+    "db9181a24f71d3bb",
+    "e4614fc53869e8c9",
+    "ef4f4059c33c68d0",
+    "df8731f03c1e68cc",
+    "39d96162a4387ed3",
+    "e5e2e3629498fed3",
+    "312c0c5aba43996e",
+    "c8016cec36719bc0",
+    "1393333fd999fec0",
+    "3a3136fce068e307",
+    "e9c7dff392b1a61c",
+    "fc62667ef1f4e3ac",
+    "558dbdf323e39c39",
+    "6f67fed8f8e3ce3c"
+   ],
+   "a": "HK2VmhsVqnJN01rq1hps5WnSira2aTmGrKSszlO5SFuMh9facnBKJ60m0WgilmUqGrmcWrJ1bdVCgpkkti0TxmSwnmVpirawFlNWLdvQLavSTlZVVqarUi1tVlBWsPMqzJdST62wNh1gaSvTlaLl1BdGqbBJnXBolhPWzlZHqW2VsIqcS4aUXVVrqtVKyrXTdSY00dcpbXIS3CS9uo6UY2HMlbdilIppVSCqo2pckTNmHVljFOarmKnmVlOsogbfm5DaoCkKQmcVWxgVKhVl7oncliI5Vcac5SJLXF25Os+5McY4SSOyjDZZSmDBJmSdmi42MRrOxUblqpK0ZNssTcKga1uMnoUhslyYtHPtRTGqMqXJ2tYqs2WGHe2be7JQTKtttpXMKrquVWFjzU4WuzJsia1pU0dWG4jSdW2sc9uVpraSDS1mWyO+KbWeag=="
   }
  ],
  "short": [
