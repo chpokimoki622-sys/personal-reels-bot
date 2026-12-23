@@ -2,12 +2,14 @@
  "used": [
   "ig/moatdipamir/18134052518514432",
   "ig/lampkrug/18031609079926608",
-  "ig/krugooc/17958823560267739"
+  "ig/krugooc/17958823560267739",
+  "ig/reelvaultru/18122642128975246"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
   "dcac26dfde3e268a",
-  "fcc00fffffffb6f8"
+  "fcc00fffffffb6f8",
+  "bc3cddd9dd6e7e98"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -29,9 +31,15 @@
    "media_id": "18661546087003903",
    "link": "https://www.instagram.com/reel/DhSPQB7ozLl/",
    "time": "2026-12-23 10:41"
+  },
+  {
+   "post": "ig/krugooc/17958823560267739",
+   "media_id": "18107820947552270",
+   "link": "https://www.instagram.com/reel/DhSclmECtJA/",
+   "time": "2026-12-23 12:41"
   }
  ],
- "runs": 2,
+ "runs": 3,
  "token_checked": "2026-12-23",
  "short": [],
  "frames": [
@@ -150,12 +158,42 @@
     "1313135b5f535353"
    ],
    "a": "kHJa1LC42rRlS6cqmbrYxFglJ1kFtW5P7jyttlWYW2uWFcvIVTUqa2X1tt1ImyPEJTzUcsrthNEZK3vKRzUdZYVUlNbKkjPKxjWMtDFKU1ZoqcatjDQ11awQW29aKWwqmsrRSmEpnp0lZa1WU1JyVse2aK2tKRFKGS1qzJBSllLrVBmp7W2ykjSWM0bMacttnLU52aVUWitKmjGpqVX0qJh0jEZLaTSZiiYYS1MuuNXcqhjldVaKHjmpUJKTd2JaS7TQ2qVMb7VLmcrqrGqUtpS0mVUpVbO9N+kka11r+rIJq0OyRrU="
+  },
+  {
+   "post": "ig/reelvaultru/18122642128975246",
+   "h": [
+    "6d7175ed9d9c3cfe",
+    "f2363a36b22eceff",
+    "fb5b38b9b9aecfff",
+    "f91f19bcbea6c75b",
+    "5e1e9e9e9293e36d",
+    "efafaf8fcfcbc9c9",
+    "0f796b6b636373e3",
+    "bc352571f1f1f971",
+    "178684ae1e3e173e",
+    "e2e3321212268282",
+    "ec6c6c7d2d6c34c4",
+    "e2c1c1e34b626626",
+    "1393332687869c86",
+    "c382cbd2d6c64c44",
+    "dfd8d8f9dad8d9e9",
+    "bce6e2e2e6e4a030",
+    "98c94b435b0b0b0b",
+    "bc3434b1b0b9f871",
+    "8e396969e1f1f1f3",
+    "f7a7a78fcfcfcdcd",
+    "8b4e0e9e9a9b99e3",
+    "dd5d1c9d9d96c779",
+    "3b3a38b8acaecffb",
+    "fa323a3aba2cceff"
+   ],
+   "a": "ioqRVDbnVnVdq82Nq5FvaGppzFkdNaK2UtLW0KGwosYjLzYN2KZOWEVZL6e5KfCWKNKRVhJGPltb6yVROyOc2qSskTViy051Y+lEiZz6krY9SSlLhrZ52pW9asU5alPq89TmpRlbzVYLKZRUKwnVZnnaU9ZuLcd0nJXGZFIqIeEpayYVzjQySwwJ2WY6ynTU8taVVoxJS44zMXppnKmlpJp1Q5pGbbS0GZrHak8JtnU8NQmppLRaWqKyacw="
   }
  ],
  "ready": {
-  "cid": "17930189559241188",
-  "post": "ig/krugooc/17958823560267739",
-  "caption": "POV: купили ребенку самолетик",
-  "at": 1798022832.015849
+  "cid": "17930213082241188",
+  "post": "ig/reelvaultru/18122642128975246",
+  "caption": "Когда уступил место дедушке",
+  "at": 1798029982.859603
  }
 }

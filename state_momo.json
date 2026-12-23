@@ -327,7 +327,8 @@
   "ig/moatdipamir/18086243171341609",
   "ig/reelvaultru/18221470057362731",
   "ig/wedmydblya/18105392678554859",
-  "ig/mellv1ew/18028185026873257"
+  "ig/mellv1ew/18028185026873257",
+  "ig/mellv1ew/17930041497439999"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -658,7 +659,8 @@
   "c7c3858787878747",
   "63cd55343e58e569",
   "79f9f9391c1e1f1e",
-  "ccc1d0f4f4e2ca38"
+  "ccc1d0f4f4e2ca38",
+  "f0d4cd6d2d1d8db0"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2796,51 +2798,23 @@
    "media_id": "17964401514275653",
    "link": "https://www.instagram.com/reel/DhScNKSCUG8/",
    "time": "2026-12-23 11:41"
+  },
+  {
+   "post": "ig/mellv1ew/18028185026873257",
+   "media_id": "17918589273580415",
+   "link": "https://www.instagram.com/reel/DhSjMCWyDAX/",
+   "time": "2026-12-23 12:41"
   }
  ],
  "token_checked": "2026-12-23",
- "runs": 289,
+ "runs": 290,
  "ready": {
-  "cid": "17960748207055818",
-  "post": "ig/mellv1ew/18028185026873257",
-  "caption": "Когда нарядил любимого питомца",
-  "at": 1798026295.9992332
+  "cid": "17960764998055818",
+  "post": "ig/mellv1ew/17930041497439999",
+  "caption": "POV: зашел в комнату с ноги",
+  "at": 1798029858.7521057
  },
  "frames": [
-  {
-   "post": "ig/krugly.prikol/18137483615497200",
-   "h": [
-    "f1e1632126bc78e0",
-    "f1e1632126bc78e0",
-    "f1e1632126bc78e0",
-    "f1e16321263c7850",
-    "f1e16321a69cb8b0",
-    "f1f16321c2c2c898",
-    "f1f1f1797870f2b6",
-    "f1f8f8343838f2f2",
-    "f1f8f83cbcbc7cf1",
-    "f1f8f83cbcb868f3",
-    "c188d8fc3c9c7cf3",
-    "f1e1e321249cf8e0",
-    "f1f1e321249cf8d8",
-    "f1f1e32126b86c8c",
-    "f1e1e32104e66060",
-    "f1f1e33138eef9f8",
-    "f1f1e3393cb8f8de",
-    "f1f1e33164d8e0e0",
-    "f1f1e33124f8b8c2",
-    "f2f1e33124987062",
-    "f2f1e3210488c400",
-    "f3f1e321249c7c70",
-    "f2f1e321249ef8e0",
-    "f1f1e321269cf8e2",
-    "f1f1632326bc78e1",
-    "f1f1632326b87862",
-    "f1f1632326b87862",
-    "f1e1632126bc78e0"
-   ],
-   "a": "2ZW2kkg0tinh2lVHqSmrGVbCap+DfU1ptcRYtiwRk2vkzunqGjVGmZzrI4NN7LQmqfFVo8RNvBWtllUZ1qZi6WMqQ4cmmeNhidRm8rlrlLQlTVOZbmJsZeMknZna6spbFfVYl21qtpRblSllQM9UfO6clipZW6b2U582zsllrzDl5FYaqambRG05pjJS4FJduaJvubZui4QkW8qkFGW6mkzkaR6qVRZqZf2KA8oAdPAx9khrhpGKXCHlYWYYmWa23FuDmZymK2ufVHxbCke1rNuRawrtxZJaVfGimQ=="
-  },
   {
    "post": "ig/nu.eto.mem/18102251681663764",
    "h": [
@@ -11246,6 +11220,39 @@
     "9a8a8c4c4c312800"
    ],
    "a": "rm1qM5nKcT213Da7SWXWoi9FspqSamlFaDUlnTRV2HpsrbdFU8reuKPTVWeKyi5CEXWprNKbVjhmWpnDVyqnXa7UKyNMXprkTDN3TZucKXOqw5JsTJZbrWtjtPJMC5tEpaDaLRZStRJVTtNSaq1Kpaoop1qOSkS11kpDyZyTC6Yla1rWXUlbxYy2+K6lZGtRdm6ZPGpKlKUo0qdStCXpXG2skhNuGt5etqPNvTGVUsupcjK1Tmt/lZVaYkm5OmrnlcqnVpOgSK0kpYtZaqxjtCvWWGk9a5qUJkJJSkKaNDPFVmNKzu2paF6TEorVSC2hHF2xtco2pWiOFLZaWWtDi9Y1JlLJjHNK49ASJF1xP26yGal3q1OYLlF2SglsqLMTrtJZabYsc6WYUqSSVVbRWqqkQqlqOUVbp1rTLd5LRNKa05+1qDwta1JrWXw6EJDaq2tKlWTGlNgpTkw5E9Gb0uoJtLJlbJJGdNedWrOl47RYrchzs6S0116NWqR0abFbyRoqRWbX"
+  },
+  {
+   "post": "ig/mellv1ew/17930041497439999",
+   "h": [
+    "784c58d9fcfccccc",
+    "a68ecd4b4e2674ac",
+    "269edc5c4c4cec2c",
+    "8e4e6a6e6ee68694",
+    "8ece6a6e66648694",
+    "0ece6a6e66668694",
+    "8e6e6a6666668694",
+    "8e6e6a6626e6969e",
+    "cf6e6e6626e6969c",
+    "cfebea6666e62634",
+    "e6e5e56767e7a73a",
+    "cbcbc7c7c74f4676",
+    "5155c5cd8f9f9f66",
+    "96969495959dbba3",
+    "3737333337366767",
+    "03434b47672f2b6f",
+    "85074b4327262d21",
+    "f183874b23a7a6a4",
+    "b9c383a5a1939392",
+    "23030fcc1c7c7638",
+    "e2d0d1078be86062",
+    "e1e98983337058a3",
+    "f1e888c389185a3a",
+    "e2e2d9838a18bc70",
+    "e4c0d20e36387474",
+    "c0c1a1a61c3c1834",
+    "c0c283a3e45c1918"
+   ],
+   "a": "VQxuTFfBqiJUz5uUptkZKd3SK6+0kGv0mEdkujyMg3OsblWNy1qRcimMNWuKpKmcsEzNiFKXr2OUUOq1S26E0mbMpZ1Su1IrqdNPpNpq1d7jTc6RVUuztkqVhcoy0NwlL82lmiJFkS7mLElbPLOYaWur51YtbmSkjkLdQ77YIy+UZ6a42qIxVWNZsQ5exs/JtXlKnqVpZC2+erHOTHEmFdOStTRiSEhKlra3yimNzGVX0yVHl5IKqUlu5zDOzJvxTFgnu3ROa+FckxnrxqRetg=="
   }
  ],
  "short": [
