@@ -242,7 +242,8 @@
   "ig/reel_flux/17981440953154553",
   "ig/reelvaultru/18188394961418785",
   "ig/krugo_dino/17979990453154075",
-  "ig/reelvaultru/18139785241735701"
+  "ig/reelvaultru/18139785241735701",
+  "ig/reel_flux/18450832894120727"
  ],
  "hashes": [
   "181c181818183c30",
@@ -487,7 +488,8 @@
   "604e2e0cce8d4e3c",
   "e984c646c0c0c4e0",
   "d0c4901886c7cfcc",
-  "9b33f3d7cbdb7e18"
+  "9b33f3d7cbdb7e18",
+  "0f1ae3e341516164"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -765,7 +767,8 @@
   "ig/mellv1ew/18109263290342551",
   "ig/mellv1ew/18122451227067750",
   "ig/mellv1ew/18133240585837750",
-  "ig/mellv1ew/18023026835953163"
+  "ig/mellv1ew/18023026835953163",
+  "ig/krugo_dino/18123945133902648"
  ],
  "posted": [
   {
@@ -2165,71 +2168,23 @@
    "media_id": "18137541784808522",
    "link": "https://www.instagram.com/reel/DhS3_-1BPTM/",
    "time": "2026-12-23 15:41"
+  },
+  {
+   "post": "ig/reelvaultru/18139785241735701",
+   "media_id": "18610538635070667",
+   "link": "https://www.instagram.com/reel/DhS-s26oLj9/",
+   "time": "2026-12-23 16:41"
   }
  ],
- "runs": 266,
+ "runs": 267,
  "token_checked": "2026-12-23",
  "ready": {
-  "cid": "18007546727840354",
-  "post": "ig/reelvaultru/18139785241735701",
-  "caption": "POV: птичка нащептала секреты",
-  "at": 1798040712.7945297
+  "cid": "18007562456840354",
+  "post": "ig/reel_flux/18450832894120727",
+  "caption": "Черные дети в бассейне",
+  "at": 1798044735.618133
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/17914672530307788",
-   "h": [
-    "f33b3cb6b6869696",
-    "38186861e2e26362",
-    "9d76367666666e2c",
-    "991f3e76767e2e1c",
-    "9b5f5c6c7e360e9e",
-    "5ece557d3dbedcdc",
-    "2660c7c3c9cb8339",
-    "fa90d8323f2dbc73",
-    "e8e06060ccefe698",
-    "39393838398d0c07",
-    "5ecdc58d387660c1",
-    "dbb97864b692fef2",
-    "a3a7e7e727990f31",
-    "636f8f1f1f3f3f77",
-    "39b9b9b9bb9b89be",
-    "adbdadaded9da0be",
-    "ad3dadfdddddb0f8",
-    "2dededfddd9dccce",
-    "4755397979787939",
-    "3c77b77f4cccc84f",
-    "3d3672764dcdcccc",
-    "3eba4bcf86a7eaaa",
-    "3936763671717535",
-    "b996343431715515",
-    "3936363431717515",
-    "3936b6b671f15545",
-    "027272a1b0707139",
-    "02727029b0707139",
-    "02727009b0707139",
-    "02727201b0707139",
-    "02727223b0717131",
-    "1a666121b3707831",
-    "327171a9e97c7c78",
-    "424e4ce4e2727173",
-    "327272f2f2707971",
-    "197372f0f1707979",
-    "117172b2f0717939",
-    "236171b3ea787979",
-    "060745e4f2797878",
-    "31313dce47476a1b",
-    "71313dcec747471b",
-    "71313dcec747471b",
-    "71313dcec747471b",
-    "39393cc643474f1e",
-    "7dded6d7c75f2d6d",
-    "d95918f8d9dccdcf",
-    "7ce333e382813132",
-    "6e387278f163793c"
-   ],
-   "a": "yqKWlWSayXeiyFRPqrpXZ51UdMqrNCMtWrtRjZNaaKWDWq6iGmJNrZQUabJW1pLp4bzaa7XqarVKVZWyfQkQS6a0Shm10SPu2BJeh24JaOWmGlnJt2Jskadg2m3psgwd7ZiqJzRnqyxck/vaWs2pw3UpClmkvPMqWjSrliVLETxqCtaRtMdbYnQty9MsxzkNuv4UcdauVRmrbUQan1WxrKqbWkdULuppXxSl0MeFE2SsXc26oZ+aT1v25XgoNqSOUnGtlZbKbKVzOsMTm2ptzDbP2zJuTVQnpvTPoovEWaXBUS1uNiuNW8E8K6MVTvaYy1Ut5yZNUfKZPlWeinw0a1uxLEZ6M0WvtrFKzpXpmjy1Q+kwQzO1YUpaLN06D8m8YLg1056xlCfq7FVgSp7VHOrhFdHhPgpQnpZVaQJW0Ezj1NTnb5OTdc5KaYsM9hsb3QC6q3VN47Zc7aIVlSpekrHH6jQO2XNiNKWbE61DaV2kpgmp19ZKLeQqE3IXvelUmdoqLayzx06rlRVfVHulxl5dq7ZUq9ZY+/JtrVK+7U3GilZ1qppllrUoghIplaIaws005rU1VTRU5GDjKl9VPSqV0mqJOKSwZI6bJYhI3TWpWvbqJIVbKmRc"
-  },
   {
    "post": "ig/bersokrug/18116328694890003",
    "h": [
@@ -10677,6 +10632,51 @@
     "28294989898490d0"
    ],
    "a": "ac2nYlO0JY9OZd66KZkjQdB2GGnnFlg9rM6S4a1aU1NbqbJ2TuypmCbDWX2kzlOnMpmKOGVrjYWrUXamRZKrdbIubQHS0rMMnaNgropDrSBZU1KqKcmJpfla1i0pkdZNay4KqSU9ytrUSNVyKCVonZCVp2pIrWTNKx5JebaGV2pbOUnZpmSWwqk6SVe2Ph3B9s1Io7a4WU1D/qlhto9ZMadaIZqkbNNMe8OWSCu0JJ+LKklhtJS3zUk6WZWkxIlhppqTsKw6W8Yko6MUW9Gt66u+CEdJUZcsSNG+x7e8U3Gqo3nMDVYjK5cgWM2snabWST60vdjDW422U1uyq3TsxUiLtzaTGmylD2ZV4aUymqk="
+  },
+  {
+   "post": "ig/reel_flux/18450832894120727",
+   "h": [
+    "3c3c5c868e4e0687",
+    "0bce7372b0b21c7c",
+    "7c6c909091919198",
+    "d25051d1c1c0f0c2",
+    "1f9f2e3e3e263011",
+    "ecfcfcec2ca0a10b",
+    "dfb696c8c1c3568e",
+    "5bd7df3b9dd9cb87",
+    "a10313c30f8b0807",
+    "f3a5a8f9f9f13d1f",
+    "feeacecef6756c6d",
+    "9626c3e6d4fdfd6e",
+    "8090c2c041013931",
+    "4b4181861233f363",
+    "d0d8d1d01086cccc",
+    "f2e36662430c1cb8",
+    "39b999050b45870e",
+    "31b98d850767c70f",
+    "2f9b99e5e7e5cd9f",
+    "7074d8c2e4e4e4e3",
+    "a92c10101800060e",
+    "d6d6c8c8ccc0c7c7",
+    "3c9ccdcdadcce8f0",
+    "3573c3b3fbc5f2d9",
+    "a7a7cd4d483e0703",
+    "9cccf13b3f9bcde1",
+    "133a0e739b6ce4e6",
+    "6a396f66d8d8d83e",
+    "693bdfee9a9b9a32",
+    "283110414949d284",
+    "8f4303070b0f4b13",
+    "c72101039797a508",
+    "f8e831d8e86b395a",
+    "180c878383a71193",
+    "366fdff7be323cce",
+    "30f0b1c2e6e4f8e0",
+    "f0e3c1f14281cdc8",
+    "6b068e0d457bf5e1",
+    "73734664e7e6e0e6"
+   ],
+   "a": "VmKp3MVQLOQWmZlzZ7j1VGqrmElj7KHdGAuKiec2KMGXcWuMVHHhiVSOlWtLxp059pIqZSmP7TirsVauVGGrmVbSSqeya2cWNMxt2hJbabDGpql2Vdl4bZ3Ss5CMN0tuVmpjrrHVmGNMKblSXJ2mpJaiI11ZcqzYXVVbpqkVZOPWHLfaVcyqVk8zuGqV1HLcSDm5UnSWwm7n2G1yuSU9f6Tm0ZlbN6zKVm20ptuRWSImW1qkpdlWMls2tBNI7pMNSai31Lo2LEvSMVVygpmUZk4KpLopqVndpiZS242NbUhbc2bamqPAWOVkpPRaHVbaND1ykstsTQRVq9pQhYwiFHUmZ1bK9blqSLE23ZwmpLhS7mtrpIy8MVtnWbBIWrUltqRbzRNnbpWTIsxCk05vkmiprJAWbQ=="
   }
  ],
  "short": [
@@ -10822,6 +10822,7 @@
   "ig/menbomz67/17926574820450319",
   "ig/crugomem/17968700991226308",
   "ig/mellv1ew/18099800138460076",
-  "ig/reelvaultru/18122642128975246"
+  "ig/reelvaultru/18122642128975246",
+  "ig/reel_flux/18144469828622976"
  ]
 }
