@@ -178,7 +178,8 @@
   "ig/crugomem/18392777761235784",
   "ig/crugomem/18120964933796216",
   "ig/lampkrug/18136866808688278",
-  "ig/wedmydblya/17982411786170070"
+  "ig/wedmydblya/17982411786170070",
+  "ig/reelvaultru/17967111279253786"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -359,7 +360,8 @@
   "b0b2b333113d3cbc",
   "e08182d2939393b3",
   "f8305147c6c45c69",
-  "7970716133967b1f"
+  "7970716133967b1f",
+  "0b6d3470f9fe6e36"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1597,9 +1599,15 @@
    "media_id": "17899245957617609",
    "link": "https://www.instagram.com/reel/DhR5yYVhiBt/",
    "time": "2026-12-23 06:40"
+  },
+  {
+   "post": "ig/wedmydblya/17982411786170070",
+   "media_id": "18096435860508235",
+   "link": "https://www.instagram.com/reel/DhSAp_ahWEn/",
+   "time": "2026-12-23 07:40"
   }
  ],
- "runs": 174,
+ "runs": 175,
  "token_checked": "2026-12-23",
  "frames": [
   {
@@ -9345,13 +9353,67 @@
     "f0382064646c6c2c"
    ],
    "a": "iZVRS2xlstpvtVxNrqJr9CQPUq+1ukyVZmfK2qUe0rFNZ7aeU9qhhWd9uS3WGUxztMW3TMiGWC3n0pNDpWxaE0rqs9batG1ryqt3JKSdW/Kt6lOxSElc07Osko+zMkzZbHOz7qWdqdFVIhTJQm5PkzJxqWS1fFSZVSqpZLOYrNJSZS1H1qCjMiUtkNpaKw2R8uqIF0vVp/iyRlw8bj2N4+wpqR5SiUvmKKScUVIaW6s9dePUSRS2VmqrtU2l0ksMUi2YSqeS9CxYU5KsKW9tstYWo3pp7xFFtJHrGEwnm0xli5YstdBKbUtaveVaH7XwipCUtGFraUpVUpu0NEvWaioVlRROKjHbWAvjpEVCXEnjlox1VmZNky0tqX1XSpMl"
+  },
+  {
+   "post": "ig/reelvaultru/17967111279253786",
+   "h": [
+    "06e274f4e1f8e7e3",
+    "06e670e0f0b9eff7",
+    "e6f074e8e8faaffa",
+    "2587a7c78f8fcf89",
+    "b68693c78e9667cf",
+    "4a0e2e8f8f9fcb8b",
+    "1a4e664f0f3da3cf",
+    "720e4f4f9f1d638f",
+    "7e3ef2f9eff7f575",
+    "7674f5fbf7f7e571",
+    "36f2f0fed7f5e571",
+    "7cf6f0feb7e5e579",
+    "eeeff1bdb7e5e5f9",
+    "76f6f2eaa7e5e571",
+    "bb9927a32303838b",
+    "37992f2723238383",
+    "9f89a7a7218383cc",
+    "9b89a72723238383",
+    "3e3e1f7c7e71fdf5",
+    "eee2f7bcb695e3ed",
+    "ceeae5b4f697f1e5",
+    "ceeaedf5f6d7f1f5",
+    "8eeeeab5f6d7f5e5",
+    "8eeef2bbb6d7f5e5",
+    "83eee6b0b697b5e5",
+    "83dee4f1be97b1e7",
+    "82deecf1bcf7f3e7",
+    "83dee2fabab7b1e5",
+    "83dee6f2b4b7b5e7",
+    "83caeee4b1be93f6",
+    "dced3c0e0f9ba69e",
+    "7ce49c4e0f4b8386",
+    "6cf4de0e87cb9386",
+    "6c74dc0c87cf9382",
+    "6c74dc4c87c781c2",
+    "3bfbf8dcd7f53af2",
+    "1d3f7cfcd6d9daf2",
+    "d069311e1e926746",
+    "f0e0301c0f1fa327",
+    "f0e038191e1f3327",
+    "1dfdfcfcdb73fbfb",
+    "1f7efcbcdff33afa",
+    "f0f0309c0e9a2205",
+    "f0e0b01c8f0fc9a3",
+    "381d7c7cfffefcf9",
+    "c848666333d76309",
+    "b0880e4fcf1f9da3",
+    "bcb08c4e4f8f1f99"
+   ],
+   "a": "UsLt9KZOaS5ayVswto6pRau4qRUSy1kXZVOk5VJGq9QpuZbcFr1aKO3SIStqNtShVtbJoapeahw1w5MxJo0ZnWtqXnbtouu6VJm2nZxzWidq7FChptt5crTYqQ52eVaOZXNKjKN4lYtaVCpjpV50rCtX1go5c3bKG7ecQ1UQRMauxFMusVyUTGqxOoyqPq1f1auqUGpG1OWrB6of1fB2m6sGVVgN56pLE6WWikUxOE+jzUSzuw655M40bauqdBSbrceS0GwstLNTTVnHKr/VmOpaNalU0+NMq7tVjGpCGqvtObJAHb7VSWmRm+IlXc+iStY0K9VkalFcmEkhplZJ57JcJr3WHF2x4sybW6o1X0pl4d30Mi/L2lKVonO5iFbmoFlMUVElLbqk3Foj3HAVmivnVB4qn8lNrdP2KFbD0tyrRy0/xFE1oF/cmnNxnJIGaRaLyzVRRssUoby0qVn1mYpGVQUr9K5jxFR7L5O5aZfHzJShbmPJWpJeptuTtHR4K0dmq5AOVJFW3NtOrWOmTVziRbAiGmSdyxXZYgaOlNmqRYyWwlJjTdJgDZ9kTpG4bMdrnTRipNFSNNsyLafUDKTT"
   }
  ],
  "ready": {
-  "cid": "17959011252085116",
-  "post": "ig/wedmydblya/17982411786170070",
-  "caption": "Когда картель поймал тебя и твоих друзей",
-  "at": 1798008186.6881926
+  "cid": "17959022397085116",
+  "post": "ig/reelvaultru/17967111279253786",
+  "caption": "Когда песня возвращает в студенческие годы",
+  "at": 1798011754.2261531
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -9513,6 +9575,7 @@
   "ig/cool_kryg/17979300168171727",
   "ig/crugomem/18130747216916226",
   "ig/crugomem/18034735304878242",
-  "ig/crugomem/18088762298358519"
+  "ig/crugomem/18088762298358519",
+  "ig/moatdipamir/18134052518514432"
  ]
 }
