@@ -192,7 +192,8 @@
   "ig/reelvaultru/18417500080081313",
   "ig/reelvaultru/18112622882626739",
   "ig/reelvaultru/17976878289144445",
-  "ig/wedmydblya/18123482456116738"
+  "ig/wedmydblya/18123482456116738",
+  "ig/reelvaultru/18139846645879397"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -387,7 +388,8 @@
   "440c8c8c2c32191c",
   "0a4e7725b7e6e4e4",
   "e4cc4cac8eecacfc",
-  "09343070591f370f"
+  "09343070591f370f",
+  "1f171f1d98b33703"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -628,7 +630,9 @@
   "ig/reelvaultru/18168517111472736",
   "ig/reelvaultru/17997803541044781",
   "ig/reelvaultru/18105360185020500",
-  "ig/wedmydblya/17964644331011908"
+  "ig/wedmydblya/17964644331011908",
+  "ig/wedmydblya/18181447312455105",
+  "ig/wedmydblya/18662547238015903"
  ],
  "posted": [
   {
@@ -1722,9 +1726,15 @@
    "media_id": "18073183589619773",
    "link": "https://www.instagram.com/reel/DhTaBPAxMBC/",
    "time": "2026-12-24 05:40"
+  },
+  {
+   "post": "ig/wedmydblya/18123482456116738",
+   "media_id": "18151580953571663",
+   "link": "https://www.instagram.com/reel/DhUeilEOuIR/",
+   "time": "2026-12-24 06:40"
   }
  ],
- "runs": 188,
+ "runs": 189,
  "token_checked": "2026-12-24",
  "frames": [
   {
@@ -10159,13 +10169,67 @@
     "c9c951307060446c"
    ],
    "a": "RUvWhynRoGoaGJx0JJeVakp5S0S0rSkTGbrWzONYySvw4bkoLn1bupS6xUcShDpejLoUs8sIbt2RFtVqbnzFyp41uswCMZTMp85RmUsnsJZSrnunr7BV2b5bm7zFUz70YwvFZs2VMmaOM3THY8hT1LRLaiiti1q0BrSbWhxtU5ZzK+whi1JWUYGt9kyIayUQStxZ0zU6rdVeLYPSeCpV1aLx/WyyqkpXzY4xbGuqCtmdS+a2XYvrabLVysVke5W0Mj5qrDRh0UNVmC1tVUtXs6aeK9PW4Ktb0HzWNiQr0ZYyjI3c6mPV4zuV5CASUorqiV3HipuWdOnVrCxKVpzVqyTWxisbMiXljEb2uA3nIUVb5pRCCrFtjLZOhjtpxdI4TteRLjmPfnBVn4K24YGZrWAmD1mQKrPUSTcFV5i9ymu61A8qpal9qsRE61nTpTUBQt/BSNRaFpo7tZm21GCrnqQlO8UwFm+tOJvCSEEYHFczZsfkW4uwUmmtjaqUXe6qx1Rpupw0UluxyU4iOImqNVeStOXaZGMSrCyMWjWVMqvdhIspcFAbWhRTz63CnoS0a0/K1Jxps9lZoayat2K16WqUHW2m2qxPyzZBxUY7tf1WKCmXjQ4="
+  },
+  {
+   "post": "ig/reelvaultru/18139846645879397",
+   "h": [
+    "266ecccc8c8e0d0c",
+    "9babfbf4f6f1b9b3",
+    "13331c9eac4c9959",
+    "542523660e4de183",
+    "868e8c1818206c68",
+    "1a5647466c58d181",
+    "071313d9d1c3d3c0",
+    "9020a46c08198187",
+    "734385733a0b45a1",
+    "5f1f0fcfcfeff3f3",
+    "1f0fe7efe77761e2",
+    "79befc1e3e36268c",
+    "f79f8fddc94bc3e9",
+    "86ce7c3c3f99b236",
+    "6898141a24b19189",
+    "1c19018322664c18",
+    "0421414b9b36b083",
+    "c54c0c1f30347456",
+    "6ab2ac4951732088",
+    "d9504c4c5033230d",
+    "208d6b2382c8101a",
+    "9858e3f0f0e342c0",
+    "c8403320c2e1f2c3",
+    "d3c9402365c5e1c0",
+    "5ea48f1b1958e7ce",
+    "e0248c5841034383",
+    "1e30262e6a647269",
+    "53163b3127332179",
+    "1f6d6c7262a2331a",
+    "071f1d6c7262d4b2",
+    "070e1d4e7ac0da93",
+    "814349cf4c4b1138",
+    "7e7ebfbd5c5cf63b",
+    "71737331388c88e8",
+    "f6f3f4f87831c131",
+    "faba7a3a98878383",
+    "393363412125c3c2",
+    "cf4b4e4f0f1d1d19",
+    "c6c444141494e4c9",
+    "c00411d494145435",
+    "c1d390c8c8c4c0c2",
+    "331237f66e3e6aca",
+    "5153d2d8cce0e2ac",
+    "565694d4f4b7f2bc",
+    "d6d484e4e4a6f2bc",
+    "80809294536361b3",
+    "371e4d774b5b53c6",
+    "9000e0e6f9b2b366"
+   ],
+   "a": "SkOkpa3WMltbMh2tqFKhPke0S8mlxK0+tkZS6VPTrJatuFYJW1Y0J5+i15Gyzk1LvKCtQ1qYlZxKl6VKt/Mci9phxtggvZTdDq7XVFYiKVFs6o0uLlmxBWr5kYpn0f1io1Rc2SkFXuiWQpGyTCl2Ma3FUm6jusVSbWVxpZ5KSp4VvEi5oxu15lRdGuy7MGSbSmFtj1IltviJ6LGiNgxOzclTF7hZR1nPpnCmO16FpgypsFvnU3K1eE4v1Vbq0hVvbjykmkljpJy3R8ucpFNW59utJPpbJcylt1ioIjbdWxxcp5bwVqm2xikdSZvS8DNLSZSmy9ulloYyXddSVbKMKsqZaVEkTZPYpypYdWyVkmZI2aW22lJvCazz3WzG1im/01maNCzNpX3I4lbpMTaUkSud1SJLWCijK7YZVVqo1RFUbMnSt6M42cc2CqlLc6ml0jOaSmmZLadUXKszVlhWxKazSa+2ZqVwdmOdzRdVW6shopFdSNt3jZFyliwMUiuVUyusvMXCbUVYuaRON5wiW9hEpr0RKmrc6WLBOhUl6h4onlZ6qUmbo01MVh8t4VOYVpmtNnlPyZlNrkurt0eWlg=="
   }
  ],
  "ready": {
-  "cid": "17959292919085116",
-  "post": "ig/wedmydblya/18123482456116738",
-  "caption": "POV: разбудил батю не вовремя",
-  "at": 1798090962.1676745
+  "cid": "17959305678085116",
+  "post": "ig/reelvaultru/18139846645879397",
+  "caption": "Когда накосячил перед старшими",
+  "at": 1798094619.7871783
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -10334,6 +10398,8 @@
   "ig/reelvaultru/18114265631135066",
   "ig/reelvaultru/18650650855005773",
   "ig/reelvaultru/18098382572133992",
-  "ig/wedmydblya/18148908388613640"
+  "ig/wedmydblya/18148908388613640",
+  "ig/cool_kryg/17925733926240767",
+  "ig/cool_kryg/18474925108140695"
  ]
 }

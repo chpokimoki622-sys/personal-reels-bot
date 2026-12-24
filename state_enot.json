@@ -6,7 +6,8 @@
   "ig/reelvaultru/18122642128975246",
   "ig/reel_flux/18120048938081697",
   "ig/reel_flux/18144469828622976",
-  "ig/kinodavalko/18150432391569757"
+  "ig/kinodavalko/18150432391569757",
+  "ig/krugooc/18160480747477177"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -15,7 +16,8 @@
   "bc3cddd9dd6e7e98",
   "313cecb894979a4e",
   "3b518c986b036020",
-  "6979f0d9d9f15174"
+  "6979f0d9d9f15174",
+  "f2da5b7b59c1b0f3"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -25,7 +27,10 @@
   "ig/menbomz67/17926574820450319",
   "ig/crugomem/17968700991226308",
   "ig/krugo_dino/18178472527454114",
-  "ig/menbomz67/17971011876209972"
+  "ig/menbomz67/17971011876209972",
+  "ig/wedmydblya/18148908388613640",
+  "ig/matvey_goshov/17898877374435792",
+  "ig/tapoch_kaa/18216270616371949"
  ],
  "posted": [
   {
@@ -63,10 +68,16 @@
    "media_id": "18005008158014626",
    "link": "https://www.instagram.com/reel/DhTGcoJzGQZ/",
    "time": "2026-12-23 18:42"
+  },
+  {
+   "post": "ig/kinodavalko/18150432391569757",
+   "media_id": "18081979274771658",
+   "link": "https://www.instagram.com/reel/DhTT1PWTTv3/",
+   "time": "2026-12-24 06:41"
   }
  ],
- "runs": 6,
- "token_checked": "2026-12-23",
+ "runs": 7,
+ "token_checked": "2026-12-24",
  "short": [],
  "frames": [
   {
@@ -339,12 +350,42 @@
     "e0b1713431302422"
    ],
    "a": "OnOUzmHjCqsVoMqhyVzic5VcMWNOnp3G9QVVu6nsKlVnoeoylVrDHVouMbdlkJ6hYtltJ5rmuC5NEiXF0epqLm09ZhrS0rBHFYvKLDX5Sg6y5ZQyVoZh2YVnKINycGs1RqUpG5bm0kqtn04JY+2tYibRUjynNUnjnqqkeluFKWNqodaEBk2oGlYhabpSndehrVbKiWs2EXGmyrEdTG2WGnLmqzFMnLp2lpLszEZL+FgrklKGpUjPMUekvJqqJVNbtab1qWpRVJfq2JVjb6QpjrFLrlhRJkabrZTwiWNxWqdKWqX2dOmNTKrRsbrCYoWZ+L5yK1JVpTSa+p2laE4lT1i5Vla1qsqqTUWJpVJVxUaepWpU"
+  },
+  {
+   "post": "ig/krugooc/18160480747477177",
+   "h": [
+    "7edce1733cb5654c",
+    "3636b3f3a5b38161",
+    "2e2c2c36f6c8c830",
+    "3cf0c6866efafe46",
+    "fcc783e79ffb5f43",
+    "1b3b61dc06ce5ef6",
+    "e173e4646465c363",
+    "98d8dccc9a93d384",
+    "d8d8dccc9a93d284",
+    "ccecc6c6c9cbda86",
+    "6666e3e4e5616982",
+    "6e6ee2cee1e96386",
+    "dddcc48cc3d3c606",
+    "b8a8881a87878c0c",
+    "5a1a5806079c189c",
+    "2808288e87928c8e",
+    "f4e4c4e5c3d106c6",
+    "32e2cbcac8885813",
+    "fa3b7b7b7b787070",
+    "f27a7afbfbf8f070",
+    "fdbdbdfd7dfc38b8",
+    "5c5c5cfe3e7c3cdc",
+    "d84cccd66ecdc400",
+    "6436f363e5b3a661"
+   ],
+   "a": "MpbOotN1bU+ZadpSouwdQ+ya2QS04iN1ax5MarFVzQoxxbRlS5spSSxlmKpz42xFXXGdJrYwuSx23pU6KxWJilDxZU6IpJZydjaziSptlpJOho15Y52eFqyl9FJzi6LGsShclZSt72KsXVJCWcvqE9RqMbWZg2tmJZkYuZImxFxpqaKyTSeXDoyUU0vEQTh1W6tlDDLWm2ttmlPrNLXmySl1ZrbaSrVlzdUTGe62Ma1tEdquzfFmbSnr"
   }
  ],
  "ready": {
-  "cid": "17930305239241188",
-  "post": "ig/kinodavalko/18150432391569757",
-  "caption": "POV: логика в деревнях",
-  "at": 1798051794.7530787
+  "cid": "17930421600241188",
+  "post": "ig/krugooc/18160480747477177",
+  "caption": "POV: принес врачам анализ",
+  "at": 1798094805.4680963
  }
 }

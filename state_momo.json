@@ -338,7 +338,8 @@
   "ig/kinodavalko/17974843035175259",
   "ig/lampkrug/18096588434524287",
   "ig/moatdipamir/18664903147010465",
-  "ig/kloperisos/18139776505674471"
+  "ig/kloperisos/18139776505674471",
+  "ig/cool_kryg/17925733926240767"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -680,7 +681,8 @@
   "e0b018189cbe368e",
   "d4962c6622d974b0",
   "8b99d9ecc4e83a1e",
-  "879e2e6e77b66733"
+  "879e2e6e77b66733",
+  "687868781c2663c3"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2893,42 +2895,23 @@
    "media_id": "17901742542418576",
    "link": "https://www.instagram.com/reel/DhTavjDxFI5/",
    "time": "2026-12-24 05:41"
+  },
+  {
+   "post": "ig/kloperisos/18139776505674471",
+   "media_id": "18139524469776300",
+   "link": "https://www.instagram.com/reel/DhUeo8OOntA/",
+   "time": "2026-12-24 06:41"
   }
  ],
  "token_checked": "2026-12-24",
- "runs": 298,
+ "runs": 299,
  "ready": {
-  "cid": "17960961612055818",
-  "post": "ig/kloperisos/18139776505674471",
-  "caption": "Когда приснились сосиски",
-  "at": 1798091005.14547
+  "cid": "17960973573055818",
+  "post": "ig/cool_kryg/17925733926240767",
+  "caption": "POV: лишили компа на неделю",
+  "at": 1798094660.5188346
  },
  "frames": [
-  {
-   "post": "ig/smeshnyavki.01/17920530927499271",
-   "h": [
-    "8d153f3b3e3d3d1e",
-    "c64c2f0f4ff3eccd",
-    "9e985d1f9fe6f399",
-    "9899cbfae292f8d9",
-    "58330b869e34b5f3",
-    "c0644361e1f2fb93",
-    "fcbc38387dfcf8f0",
-    "c4d6ae9e1f3ebcec",
-    "ba6363656f7f7f7e",
-    "69eb73363d3f3e3f",
-    "38b99a98d9585953",
-    "317131b4b4b06478",
-    "3731b1b19490d246",
-    "9918585a282a2ccd",
-    "3535b058584b672e",
-    "89890c4c4d48682c",
-    "8f0b8d0c2d242424",
-    "3080c0c105854d4d",
-    "8d32948e26383c0c"
-   ],
-   "a": "FTlqDHQplVzKsMvyai0tsZZewxJca+uUfPXOzIU6MF1aq6e0P8/VjaowqsWFj0sYtGTNzVI6jkK1Mt/Oa4+5nGxrli3zUpWnXCubtWy7KRHWxmuxVGeUZErtatOsXFmOMLXaY6UTMe9YSVY8pJg4bpZ0W4qPEOqhjVoTTqoxV8ZFrpvBWLUmTKlrxDF73ZnK"
-  },
   {
    "post": "ig/smeshnyavki.01/18103556741426918",
    "h": [
@@ -11352,6 +11335,36 @@
     "4f03cf5bb3391d59"
    ],
    "a": "FmPu1MG4NSwvpF5bimdlDBr0bGBz26R2W+mMGdMUTCOkjlZrsMeoVV6kppkNpWk62O5oZFA7R8UrGaRWCiG0mpM4S9F1qspyPIxRXWLsmxZ4101bnq2m9ceqmlV3isp+JaW4lVMqMYp8YaRKbtQrs1VEmJlSV50o6/1MwaOWZqNSLBd7rl2ehlQp66IhRx0d1rJrUhFUIZN4TdaimKxa262sOR2thaZIu2bFOOSGZ2mxI5CSbU201cqqVitrul5StW1qraZSnKRRWQ=="
+  },
+  {
+   "post": "ig/cool_kryg/17925733926240767",
+   "h": [
+    "1e3062622030080a",
+    "4383031a180801c3",
+    "6d69cd7dfc808349",
+    "6d69c9d9f9a000c2",
+    "6f69c9d9f8a00242",
+    "6f69c9d9f8804242",
+    "6f69c9d9f88442c2",
+    "6b69d9f9f88442c2",
+    "2bc9dbf9a004c2c2",
+    "e95959f88082c2c2",
+    "69c9f9f8008ac24b",
+    "333a29d19332baec",
+    "6dedcd7cf08289c9",
+    "3676767ef8c14464",
+    "363276367ec0c260",
+    "363676767ef8c0c0",
+    "163276767ee8c0c4",
+    "2e3664ec7cd880c4",
+    "363236367ed880d6",
+    "0d3d3d3c2e3e3e32",
+    "e373e387b2131507",
+    "c3e3838d37130747",
+    "e6c606da66260e0e",
+    "64c4041c6c4e0e0c"
+   ],
+   "a": "z0qyEuSxFiWp0hWY5HRzaVZqudWWOGuHpKJSMVNXS6qp9K3ddaEKPYxWWyipU6akVuWbbm25NOuobWvTrBZzms288gxnLAvLtBab9UW1zXp0q3qp29XNmzoqI+bkmhyaklozZ4y9ajZX2uw6lSXhpWwkqWVx25pTl441VVWEWmqu1M419RZkLBRSmPsKzbeWyKwqqcRW8pZ1ZmnppkuTlC8Jbqxd8KlaONfMKhNNFTNI2mipkbP0Z+NMXVKaHg=="
   }
  ],
  "short": [
