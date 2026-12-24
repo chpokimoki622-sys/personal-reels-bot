@@ -327,7 +327,8 @@
   "ig/bambucorne/17918695140590119",
   "ig/bambucorne/18122814371603344",
   "ig/gabrielriley590/17906474310378000",
-  "ig/gabrielriley590/17931330330428807"
+  "ig/gabrielriley590/17931330330428807",
+  "ig/gabrielriley590/17971973712195676"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -657,7 +658,8 @@
   "f0aea6a68e9638b0",
   "e4d2d3c2c6c7f178",
   "07d9f074e0f0f1b1",
-  "313ce6f898079bdc"
+  "313ce6f898079bdc",
+  "6064f6f2f2e54547"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2769,67 +2771,27 @@
    "media_id": "18125264095942064",
    "link": "https://www.instagram.com/reel/DhVjrWLo8tX/",
    "time": "2026-12-24 16:40"
+  },
+  {
+   "post": "ig/gabrielriley590/17931330330428807",
+   "media_id": "18082425245762316",
+   "link": "https://www.instagram.com/reel/DhVqPlpgIjU/",
+   "time": "2026-12-24 17:41"
   }
  ],
- "runs": 308,
+ "runs": 309,
  "token_checked": "2026-12-24",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120434380946617",
-  "post": "ig/gabrielriley590/17931330330428807",
-  "caption": "POV: едете задом и смотрите только вперед",
-  "at": 1798130659.6126847
+  "cid": "18120450973946617",
+  "post": "ig/gabrielriley590/17971973712195676",
+  "caption": "Когда объясняешь собаке, что нельзя подбирать еду на улице",
+  "at": 1798134169.7320979
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18650997841030911",
-   "h": [
-    "b09192d674251030",
-    "888986c64e99936c",
-    "89c9c6c64e2cf567",
-    "89c9c6c64e4dc024",
-    "89c9c2c64e4dd024",
-    "8cc9c2c6ee4cd024",
-    "8cc8c3e72e44c8a6",
-    "8cc8c3e7aee4906e",
-    "8cc9c3e76e60c826",
-    "ccde1f979781e5cd",
-    "ccde1fd79381e5cd",
-    "ccde1fd79381e5cd",
-    "ccde1fd79381e5cd",
-    "ccde1fd79381e5cd",
-    "ccde1fd79381e5cd",
-    "ccde1fd79381e5cd",
-    "ccde1fd79381e5cd",
-    "ccde1fd7d340e2c8",
-    "ccde1f97b1905a7c",
-    "ccde1f8f8979642d",
-    "ccde1f8f9923759c",
-    "ccde1f8f9923779e",
-    "193c66dc9c1c079c",
-    "193c62e59b3e04cc",
-    "70c29c1800f0d1f0",
-    "4c0cfa2474018106",
-    "197c66d69e1e170f",
-    "197ce6d69e1e170f",
-    "197ceed69e9e170f",
-    "3474eed6968e1707",
-    "196cced6968e1707",
-    "3168c696369f1b07",
-    "39e88b8f998b0b19",
-    "3c3472e9f1f07032",
-    "171933b1b3f25a4c",
-    "11353f84e0e28010",
-    "11373f85e0f69511",
-    "113f3e82c0f49791",
-    "11373c85c1f8be39",
-    "c5c3d67ce8f17316"
-   ],
-   "a": "sspWZTydyuvlMjLpytg1M0udzV4y4T5G056o6dWUQkl1s4pMZLQtY8rQNUm+sk2Rylw2I8Xiul31kjTtadgwLU6DqqTX0Bqxiyp1bpWxOt5Ox604kVuFpXpcbUu0uGmjlM5KRbWaQkwps5LUTSjF3qqEVTlTtdJYLSdKzrV8pTNZxd44LsOKOWuGdDrJlDVnyoh0o6vc2Ssmx6I4VIuL8lkUNEfqLHSz69IJbdrMrJoV1qoxjqlynGuTiXOqdlRNry4uFrSkWdwab8mTVHQqi4tx7Hh6hpWghdVqD5l4lWIq3lVNtKRJ3YQlO8pKN7HcyU9ysz0hVk132Ikn0qCq2LVnS7dbDQ1e1KQrU3SIK2M03uLMjRFUhitgjTWmZVWa1LRbWV42KujVxnsxNKfJ3mqikU80uCv9yVkuJg=="
-  },
   {
    "post": "ig/bersokrug/17985123363135284",
    "h": [
@@ -11339,6 +11301,44 @@
     "ecfcfcf8b8a63709"
    ],
    "a": "aw8UtUpaArM+TvVcxNYuKZE56rjV1QE5LEZ7XpKh2rlxUlalJIkYxJFvb9XdKWZmiiLXhm1ZeZKOJKKikdVMo0k7s81GMpGSZMUczstJMbY6V+/Lte1CWohSM4ZkacmpLceipBMS5iSsiZxZI1LCaDmXXHMorcZEyyjWsj93KonXWnTS6qWdjY4640wcs8x4k5uwbKe6b9WyNZjaTopYNZO0Z6lOXZAazmIz0kbZ4dpsLzmtI3HcsI6yI2t5RZikbouzcidt3pZhJTlbXVKOrDG1S2q1NZ3VS+luUvNylW1qXzfpFbSqJYy0pdFjY3lDGD+UlIXVYyp5SzrJ2DLlXBIe6aopqaWYTGVTSbKSJbfaKOVSSlY2KT4typK11M8JlOaGvntpzsohFbjIZcdTMqpUVYyxEQy7S2vlyU1KOjUcpLQUm9rLUla2qVm0rkthle0qnlszreGUrEnLqjS70nQMq6lVU7blcw2UUjH6So0ZMW4atlLcrDM3kdJLBd5Yxo6p53R1WmuypE02SVkSqqslt940MpnNxllxptYm"
+  },
+  {
+   "post": "ig/gabrielriley590/17971973712195676",
+   "h": [
+    "e6e7b17372c6ce8f",
+    "e6e671f1f3e2c286",
+    "e6e3f9f9f3e2c286",
+    "e2e3f9f9f3e2e296",
+    "e6e6f9f1f3c2c626",
+    "e6e6b1f3f3cec666",
+    "e3787930f3e70bc3",
+    "6dfcf858d0b1c60c",
+    "7e7cfc5c58b8b146",
+    "773e7e2e2cfcd923",
+    "f63e7e2e2cbc98a3",
+    "767e7e4e4cb8b163",
+    "3e7c7e5cdcb8b146",
+    "7efc5c5cf8b0e346",
+    "7efc5c58b8b1664c",
+    "7c7c5c58b8b34614",
+    "7c7e5cd8b8a34654",
+    "fc5e5cf8b8e346d0",
+    "fc5e5cb8b0e346d0",
+    "fe6e4cb8b86346d0",
+    "fe6e4cb8b16346d0",
+    "fe4e6cb8b16346d0",
+    "fe6eac98b1234ec1",
+    "6e5e3cb8b12346e1",
+    "ee0cdcf8f16652e0",
+    "3e2e8cd8f16652e0",
+    "1e2eacd8b16656e0",
+    "1e6e9cb8b16656e0",
+    "362e9c98a14656e2",
+    "1e3c5cd8a34654e2",
+    "9e1c8c99a34614e2",
+    "dc3c1cd8e3461cc3"
+   ],
+   "a": "W9G8elMBi6e2a1N4r0httbLGVkzJniw6VuPKz6U0ECFSYjeNrXG03NrGJ7y5Kf5wSMushldtQrbTnZFhqXkte80P1sajjFISLHHJlmtKtnLLxtMyLFk6s1ItqcSFKppKdKekjEfPrWFbh7CyshHWSs2dU5Ku5VdLFrBZaiHXa66fLtbIarFNUzFupMoqx1c1tUqlCDulslKkrW1aZPNeaE01G/azRs1aZq27zRZMTVJuSq2wSflTTTfOSLW36tYyYlbb6q1FUpUtsKVcV5leo6wjWVmVJaduc7WsWraknzxZwxZ9a7utMJZLac45NNZhfIuattJAqTmtPlrL"
   }
  ],
  "short": [
