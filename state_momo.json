@@ -345,7 +345,8 @@
   "ig/boriscinov/18104962157203545",
   "ig/kinodavalko/18034177451681253",
   "ig/bambucorne/18038082989911600",
-  "ig/bambucorne/18137631730827972"
+  "ig/bambucorne/18137631730827972",
+  "ig/bambucorne/18145258801535522"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -694,7 +695,8 @@
   "262f7b5f3f3b9193",
   "42dee8880462d6f0",
   "e0f6feffdf76321c",
-  "f0b233131c16360c"
+  "f0b233131c16360c",
+  "fcd4d3938cc4cc4c"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1078,7 +1080,11 @@
   "ig/wedmydblya/18102729920437436",
   "ig/wedmydblya/18459254062131794",
   "ig/wedmydblya/18121600493121916",
-  "ig/iiamemas/17884048065634190"
+  "ig/iiamemas/17884048065634190",
+  "ig/bambucorne/18199188466407910",
+  "ig/bambucorne/18107492297428483",
+  "ig/vrumkrug/18158130394541173",
+  "ig/bambucorne/18106432850420214"
  ],
  "posted": [
   {
@@ -2963,71 +2969,23 @@
    "media_id": "18121831022024768",
    "link": "https://www.instagram.com/reel/DhVH-tvhY4t/",
    "time": "2026-12-24 12:41"
+  },
+  {
+   "post": "ig/bambucorne/18137631730827972",
+   "media_id": "18139598434707269",
+   "link": "https://www.instagram.com/reel/DhVOxauJD22/",
+   "time": "2026-12-24 13:41"
   }
  ],
  "token_checked": "2026-12-24",
- "runs": 305,
+ "runs": 306,
  "ready": {
-  "cid": "17961050748055818",
-  "post": "ig/bambucorne/18137631730827972",
-  "caption": "Когда копаешь в майнкрафте",
-  "at": 1798116253.9030004
+  "cid": "17961068331055818",
+  "post": "ig/bambucorne/18145258801535522",
+  "caption": "POV: жена спрашивает про дорогие покупки",
+  "at": 1798119801.5758476
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/17909481447352873",
-   "h": [
-    "703233361611b1d1",
-    "32e3e4b5458454dd",
-    "0d9cf68484a92133",
-    "8a8a1c3e99f86c4f",
-    "f0ece8f6f0e1070f",
-    "b0b8f8b0d8c8cdc9",
-    "fcf8b8f8e86c59d1",
-    "7cfc9c98bcb4666c",
-    "c74fffdecbd9c515",
-    "9000089e1c787636",
-    "24a0000281203322",
-    "393931bcbcfcecce",
-    "c8d898c8c0c0e272",
-    "824000010b933233",
-    "90d0d1c2e2e40d04",
-    "a280c0c69a183b2b",
-    "f0c804858fedc8cc",
-    "f0746c6e78f89a6c",
-    "b4b6f4f8ced6b8a8",
-    "edb5f77b339665e5",
-    "080a0603ced8d0df",
-    "c988c08433b39ed7",
-    "c4c3c29397574328",
-    "00311d592b1c3119",
-    "56b3b3227838333d",
-    "0143277eff9fdffe",
-    "cac4c6e464cc8616",
-    "8980c565c4cc8c96",
-    "98d8c6ebccdf8b15",
-    "50c0c030536eff5f",
-    "0872321f1c39e5c4",
-    "b1090f0e9ff2f3f3",
-    "f0c8c4d91f0f67c7",
-    "1870647cdf0f260e",
-    "3064713b7e8e8f81",
-    "7161e3737c9c89c0",
-    "e4c1c3e7b1b93813",
-    "72a0a193b07c7c59",
-    "c806238e7979f971",
-    "617c1e3e6dcd99dd",
-    "960e0e9e96e5e7e7",
-    "784020b93b7e7e6e",
-    "c8ccc1e4f767c6ce",
-    "4c869180c96133c2",
-    "d784c4c4b16623e0",
-    "575564646d8a0908",
-    "b9a9c0701963fcbf",
-    "06673f171e79f099"
-   ],
-   "a": "RuWpulpuLc2WcvWWN2mqKnwFIaW2ak7xT1VsTlmgQxucSrWVS82UsnWsTFOTYu2cNrlZZadS0Qa6oEUN6otVKQvWtsmJajNVxhC55G2r1qWqchGbdWbKHKNYUpivJ21RgrjFBjuPVlVMlcsSsmbI4dse9YMdri6UymqqVTqTlenKJuJSMdXFK7LMKzNW0bmaPZJarUJegFIyvc3ammZsKZi0Q0ulrFU3sOhrk0xG8jCpDU6m1VU4o3oepUjai44XFa4rTNSh1KOoXWo1dOoVdkuJdama5vJqGRXmlu+tGln0QKs68RkOx6mam2VaRSWetXa50+SQkSxON6rtk6btXTbiIR1WYqnYSK9LlWbKuSVsm1dQiKdVjppmOh1dkqKqYTW6k5Uua9zSUS3myhQWi2VWu8VM76IYm5ZtaZIT9ZO6KUzOVplT161jS+FXaStL4JYyFdxGJbtVzPCcarwdUtLSbUmqZ3GwUrvtaBZHDYY1ytrwoqlNB5aabkyZrk6BraCUmHp3KyeNoqRtw9xpTVX5qhrPhiqnU22lmndkhlp4zP1ckxkupUvTlmMxYlYsrNAU1bNv2qqu2E01m2ByFq0i5FxxjuaYnTP63CDVVXKKKtzUoqlJO7MW"
-  },
   {
    "post": "ig/bersokrug/17927107830224743",
    "h": [
@@ -11431,6 +11389,51 @@
     "f0e48cecf193d1c8"
    ],
    "a": "VDPbxiv71U12xgupFC/HWLqw0Sk6dR1r1U0waIuRWS7NhszaMmWwSXU2y0kUp3FeTBmKYSXXaii0netq1i4l0Sc12IqbVCSrbC9JyiOllFquN9GyWEduyaUUi7BHUUaakGSxNW+V3mqTbS21s4kxW0y3tuyzqUxVeaLG1UZqsYWYKqMeVrm8WGv3JQeL8dTIwEs/vqzFUjmztqPJTkWYKm+1XEoypbc0GRfO6rMdOVcXD2nZrWXaopbKtGwzVWWXMcW9aiNtjlZOvrFJturZkkY3OcWQHkoVZ6NG2pyksVV7ZG2VQ62Y8tZO00RorKRlOJo="
+  },
+  {
+   "post": "ig/bambucorne/18145258801535522",
+   "h": [
+    "9382313b4cc68f8f",
+    "9312312b0c868e8f",
+    "938a313b2c068f8f",
+    "9391111b24268fcf",
+    "9381111b24268607",
+    "9b91111b0426878b",
+    "db91111906268f4f",
+    "9b8111231393874b",
+    "db8181238b93874b",
+    "d381190b9496c74f",
+    "d381110313928747",
+    "a213015713260697",
+    "662323a637240c0e",
+    "4647430e6e4c0c2e",
+    "cc47434f6ece981c",
+    "8c0fc71fdace9a18",
+    "0c0b871f98de9a38",
+    "1c4b0e0730be3632",
+    "1c190e073f34b632",
+    "1c1d0a0f3f703636",
+    "18159a0e0f713636",
+    "1c1c0a060f717436",
+    "1390b9c20000010f",
+    "1390b9c20000010f",
+    "1390b9c20000010f",
+    "1390b9c20000010f",
+    "1390b9c20000010f",
+    "1390b9c20000010f",
+    "239858d81000010f",
+    "039858d01000010f",
+    "039858d01000010f",
+    "039858d01000010f",
+    "039858d01000010f",
+    "0bb6d8c00000010f",
+    "0bb6d8c00000010f",
+    "0bb6d8c00000010f",
+    "0bb6d8c00000010f",
+    "73f6d25c0400010f",
+    "33f6d25c0400010f"
+   ],
+   "a": "26ZGXSgp5taHe9hcXCipw56RGU21gkO1nHoyVY31c0uqsUzfrnZTHafKTqeZhLFyaVqmzlkJkyBKlTQNaXGVrLuFScpK14ozrLZLbTHKJ7XsbVZ2qZy3zckqkhIUU2p1W8xtOVpazNp0UfIyZmSIi7Qkp3RfVEzJVTIyJhtRLDmsnCp1tVIna6mvajq01ts0VVuJsbTuTmltzbpSTTlqvzb2UU3sqVPXpCGJjW9ltFZoy1pareRQo2gdl0KXtglJ7lbTOzSkKmIsZcTWs7F7yzWVUGrm1Ys2y5xMaSeWbbOkZFrTpSxaa6+wdlXcilOcuG2DJr3OSzVkV4k5Wc1eWpZ6TKoLNeQRR231k0nuHtELe1JOpJKxFuy6Yk2pkibMmaaNGVJT2zMSxatiVr6p0lKlrbdd2qVt"
   }
  ],
  "short": [
