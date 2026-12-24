@@ -325,7 +325,8 @@
   "ig/bambucorne/18135983311694849",
   "ig/bambucorne/17963114628297245",
   "ig/bambucorne/17918695140590119",
-  "ig/bambucorne/18122814371603344"
+  "ig/bambucorne/18122814371603344",
+  "ig/gabrielriley590/17906474310378000"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -653,7 +654,8 @@
   "cfc1c666a58d680e",
   "f1b1b2342c8d8c90",
   "f0aea6a68e9638b0",
-  "e4d2d3c2c6c7f178"
+  "e4d2d3c2c6c7f178",
+  "07d9f074e0f0f1b1"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2752,56 +2754,27 @@
    "media_id": "18118878559864943",
    "link": "https://www.instagram.com/reel/DhVWF1ww77H/",
    "time": "2026-12-24 14:41"
+  },
+  {
+   "post": "ig/bambucorne/18122814371603344",
+   "media_id": "17930628912205788",
+   "link": "https://www.instagram.com/reel/DhVcsSHwJTa/",
+   "time": "2026-12-24 15:41"
   }
  ],
- "runs": 306,
+ "runs": 307,
  "token_checked": "2026-12-24",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120394996946617",
-  "post": "ig/bambucorne/18122814371603344",
-  "caption": "POV: объясняешь бате устройство машины",
-  "at": 1798123554.6297293
+  "cid": "18120413569946617",
+  "post": "ig/gabrielriley590/17906474310378000",
+  "caption": "Когда тебя спалили",
+  "at": 1798127218.2273507
  },
  "frames": [
-  {
-   "post": "ig/kinodavalko/18222947080355436",
-   "h": [
-    "ec6c0c26a60402c2",
-    "d8ec244c0c0c04c0",
-    "c8ec164c0c068ac8",
-    "ece6ca2426068ac8",
-    "e4626c2424068ec8",
-    "6a4c4c0c040682c8",
-    "64644606262a8ed8",
-    "ec6c962c2c0686d8",
-    "ece4462c0c0686d8",
-    "c8ec162c0c0e86d8",
-    "d8ec164c0c0686d8",
-    "d8ec164c4c0606d8",
-    "f2602426260682d8",
-    "7864e13120260390",
-    "c0406145450233e0",
-    "868c920a2dc7c6e0",
-    "8a86c2c20f4163e0",
-    "e18849829a0b1464",
-    "b9a8b09818290cf4",
-    "d9ac98980c0c04f2",
-    "99a89898182808f4",
-    "98a89898180d0cb0",
-    "98a898980c1d0cb0",
-    "98b898981c1d0cb0",
-    "b8b88c981c1c0cb2",
-    "99a838181c0c0cf2",
-    "98a83c380c0c0ee2",
-    "989828480c0422b2",
-    "63cd2506840c4b42"
-   ],
-   "a": "mNZcFVrv2y6KxdM6lVK2mjWLJVErrUpazhqezBb1LDWskZUsU8opKbWXIWV89W4lakvKelSWKWWxlciLpVQVGiPks9IhTSONSNbK8uZVjk1Cutaa1GWUsT1FsZpGrU1NY8Etp0uSKSqu07VcpuRU0ap1lamMWtNS00qStJ3qO600TWS2WWRribVSllrU0hYdTQ0pq2m1rIzUqmNtZWVOVZycLFPNstLa0khzRZCatCKS0EUtM65bnStTLSWxklWpJkVstSmVa1XMmhlSXJrSapLpeVU7oaO3JklLFrHQae0qGg=="
-  },
   {
    "post": "ig/kloperisos/18005429258810135",
    "h": [
@@ -11289,6 +11262,50 @@
     "4e461233bcf4f9f9"
    ],
    "a": "rdjrY1S4iwJttrJ5zNO2UlqhU82lSWWySqKnWcofnbAuJWrUUSuMslpWrc1UUgi108w4P6egDBlSVqdGES3k8suydq8a3jQxq4n1bAZTXga0Jc2yqotytPQzw40lW1pksOzEzm4hu9ptTtaoLUe0MlnFkktVucCk8pSUaFazUmOtjNtcUo4sVZXLq1b6cGWxlKUqDEK9Xls4bDnxdQs0metjEm+0NNeiyVqmbFnGpJxTOcq2pXPzjYyESPtXLaKU4Wu2VKSSiS72sFNDqDVTv1vBq0I0nUY+KWKhnVO73GGm40rGuxhVJZcFeCadc3JJP7WpkzLyw3DdLlrTKl3itDRNbnI1JynZ1h5jbtXGOlRUOM2ZK9OkLnMRXEe2o6yYUaypyh4nKXuWC2uYlfOkDdVJKnLKSUWyK2fQjpRJ6bwycK6xW8qqNV0MJUOrcDFsVpIpCxb41mSVXQj/MI7NaWk0omCZSConnTM1ZEW5qtCbaMLVLbHUZpVKMfEimasVpCxTapv36JkVCRohiXxM01S1k0urRFQtpULOwbq0C3t0nq2iWJG6TlUmIdnyoswPr8GouFY/lEVb0GkGlCqagWsSeV3U9ifNnSjoXAAA"
+  },
+  {
+   "post": "ig/gabrielriley590/17906474310378000",
+   "h": [
+    "c0cac0e6266f9838",
+    "1f0e478c868f1313",
+    "e0c898d0c0e0c1c0",
+    "41428200840f84b1",
+    "0181c04086048507",
+    "0180008c8d0b060e",
+    "e0f0e0f1e1c1c1c1",
+    "e0e0e3a3c3838383",
+    "00f0e0e3c3c38383",
+    "81f0e0e243c3c2c6",
+    "81e0c0c4c586868c",
+    "c1c0c4c5c786860c",
+    "f0e0e262c3c3c6cc",
+    "e0e0e2c3c383c686",
+    "703034c2cacac1c3",
+    "c510425a4a5e5c2c",
+    "e1c0c485c7838706",
+    "1a1e09088c0c0c1c",
+    "060221242c0c1c18",
+    "c0706870786860c0",
+    "6341c18343420100",
+    "f2ecf8f2f8f0f8fc",
+    "030381000c8d8b06",
+    "c0c082c6e6828303",
+    "e0c08accc08081c3",
+    "f07830383870e0e0",
+    "f8f89ececec83cb8",
+    "f8f0cfcecee8b8f8",
+    "f88fcdcec8acb8f8",
+    "f8cfcdefeda4b8d8",
+    "fdf3eaf2f0f9fcf8",
+    "f0f0f0b0d8e0e080",
+    "00c0e0e0e3a3c283",
+    "e0c8d8d8c2c8e0c0",
+    "f0f0363e9e8e9c3c",
+    "730705070363e7ee",
+    "c0383839a1e1e1e3",
+    "f89e9cdcd870f0f0"
+   ],
+   "a": "/SMT3JdLSK0mV7VKUrPiOq2EqtnFjMlZZnY8SouYlWS1AtqxdNmUMh2rquVZXq6FqmpVK0xSuYsWpZbGrRGqXflqVekqY0Ic7MFKTJ23IzXQmrWVaao6bZ8S8dzWiKS2S881J8RSqexZ8Vnrq1WyPcXi1k0qPFWixlublWXLqgyS9XR7xXnIFlvptxasblOHSRysI2mlUtuszq1gFM2hsgxNaSOmXklL9qS2CEpV4fRsq7lXlMlUla6iSyejXNqYYFe1iDUDShrr4jh9dXMKmzZuSpKlpaZdWbDuYlRKURwq77VRVayKUsitYUnWqj1XKqWSJm3ZmezGmK4jG1Vl+FmaNY6yAq1lbmlIEprKJrVLRcVTyrIWYz4Nqpj11ktplKYrQXnx1KyDW5TV6mg="
   }
  ],
  "short": [
@@ -11377,6 +11394,7 @@
   "ig/yavkruge/18152652715544260",
   "ig/yavkruge/18036906314901441",
   "ig/kazinak2026/18631204570049608",
-  "ig/bambucorne/18007984229806139"
+  "ig/bambucorne/18007984229806139",
+  "ig/gabrielriley590/18353750503270956"
  ]
 }
