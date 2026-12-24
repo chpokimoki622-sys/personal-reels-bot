@@ -194,7 +194,8 @@
   "ig/reelvaultru/17976878289144445",
   "ig/wedmydblya/18123482456116738",
   "ig/reelvaultru/18139846645879397",
-  "ig/reel_flux/18145204585525973"
+  "ig/reel_flux/18145204585525973",
+  "ig/moatdipamir/18123117044151564"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -391,7 +392,8 @@
   "e4cc4cac8eecacfc",
   "09343070591f370f",
   "1f171f1d98b33703",
-  "181aae2e07071931"
+  "181aae2e07071931",
+  "cc8c336a58dde073"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1740,9 +1742,15 @@
    "media_id": "18127671751944163",
    "link": "https://www.instagram.com/reel/DhUlg7EOZio/",
    "time": "2026-12-24 07:40"
+  },
+  {
+   "post": "ig/reel_flux/18145204585525973",
+   "media_id": "17869090065694468",
+   "link": "https://www.instagram.com/reel/DhUsQ5yARWS/",
+   "time": "2026-12-24 08:41"
   }
  ],
- "runs": 190,
+ "runs": 191,
  "token_checked": "2026-12-24",
  "frames": [
   {
@@ -10271,13 +10279,67 @@
     "796e4e6fd76be3da"
    ],
    "a": "tLSNpWJVvThoStZlC96J9p2Rdiy2NEtr5f2GJfGyGlo1HOHZQuqOILylkjVTH7TiaY1WM+tseJppX2nenjE2bJYgVV/cerlFK5KWHFRbnqWmk1naljakaVumo94TVy6zKqXUGZ7ZbW16sltbnTTSynEtpti6rFrGtTK+MVS1KcpSN1bUqyy9VVW6O8XqTDTe3aHCSWu+lcpaFJvRlTxqSJWjRl+rtHPtyXO2SQ6T2OR12sosT02q2rUumWVLFjWIp3WW78mVcmqLcpTVXGpitUvLaiq11VqqJBnq4rG1FE2sNlHdmuKnNa3ZUuylsZZenrRoWUtLtqBJGZZOJlVWqWRT82ieREm7"
+  },
+  {
+   "post": "ig/moatdipamir/18123117044151564",
+   "h": [
+    "2c1bd9d4d48cacf0",
+    "0d1bf9c8d896a4e4",
+    "8f21f8d0d0a2a1a9",
+    "0d8bb8b084a6a228",
+    "589cece440c92424",
+    "1e97e3e343c92522",
+    "5d93a7e363894528",
+    "4646d8b160a02430",
+    "df92b2a0806422b0",
+    "2611796060666666",
+    "9cded8c8d8e0c1c0",
+    "9cded8d89881c1c0",
+    "0613786062627646",
+    "26137960626266c6",
+    "1c9bc373b0c4e361",
+    "4c23797060e26263",
+    "2611786060626232",
+    "2613786862626232",
+    "060d786862626131",
+    "061b786062e26262",
+    "021b786062626260",
+    "021b786062626260",
+    "021b786862626260",
+    "070b796862e2e262",
+    "2f4ad99894546472",
+    "53672e6ae2323276",
+    "2d8f02a6b1b9b1b6",
+    "3b8bcca4e0626262",
+    "7b3b9d64e05a5276",
+    "3b9b8ae460697a72",
+    "3b3b9c64a0487a72",
+    "7b3b9c64a06932ba",
+    "298b80a4202a3272",
+    "15c5a310b0b0b276",
+    "17878dc040526274",
+    "970626e2622234b4",
+    "172664e2e2e36666",
+    "061d796161e1c1c0",
+    "ecbe520901c141c0",
+    "b09e098c8480a0c8",
+    "0f0f79c0c2626266",
+    "2f0bc9c0c2426224",
+    "0dcc3e13012101c1",
+    "2f0bd9d4c2426666",
+    "0d2bd9d0c2422636",
+    "2533d9d0d2622636",
+    "0705ecc8e2323436",
+    "072df8c8c2423436"
+   ],
+   "a": "TRlbRGe6mIVkZEseuaSmG3RH2Y5flYxNNbKjaEu2lAqkZXtLp5xdz84WS66XRe1qNSnKWWEzl+WUWk7XWSizIYpYWbykPZTWbSpTduRErbm7o1dO5DKap1l7Uxqs1GWCWm9vtba6mFJIjaQxUudGV9uMrYmlMSvcUpmFhDxaS23VeGqjiiV1V5KFmbJnas4aoeZ7JVi5XFonhSd1keoampQabJVTaKvIbbOj5al11qotV4kt2oQjYlZy1rqIbW+lMUWYajZX2BZnrUeT3DBq67N6J/1MBbMKt2pI9UvtTGOnCrfcxtq8tEJqcZWxlUl5s8WsDGYWNfyWaVsnrTlqVjPmkzrMlSNFb3GQamyStpoNTxqq2I2jHwdyWCVs57bMg4K5SkO9pfnejFtTTSqTlaaeaPO31Lm5YjKdREtyVEspbuuwlULY1fHzTj0HT8kZtNoeJLJiyLqmnVMObWFyYq3TGp5Tb4tITTWx0hSFrKq2RqlmVulbC6y0UprbpS1ZLfYZKWXW2I4jY9R6zo1unVXRW2Wkoq7JNRG20JZNEx52rclytuVaHql0aQFJdrO9tp5L+lRFsTlEmitpzqqtVXOxkNpuTiehR7W5W8za2opEroxyYz2Zsg1l"
   }
  ],
  "ready": {
-  "cid": "17959315938085116",
-  "post": "ig/reel_flux/18145204585525973",
-  "caption": "Когда не можешь выпить сегодня",
-  "at": 1798098158.352141
+  "cid": "17959328337085116",
+  "post": "ig/moatdipamir/18123117044151564",
+  "caption": "Когда не дождался внимания на кухне",
+  "at": 1798101799.4657285
  },
  "short": [
   "ig/lampkrug/18179101348457238",

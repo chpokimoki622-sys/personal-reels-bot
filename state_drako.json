@@ -249,7 +249,8 @@
   "ig/lampkrug/17919110940661207",
   "ig/wedmydblya/18168119881504381",
   "ig/reel_flux/18418916668089421",
-  "ig/moatdipamir/18663358177043294"
+  "ig/moatdipamir/18663358177043294",
+  "ig/lampkrug/18394628047238641"
  ],
  "hashes": [
   "181c181818183c30",
@@ -501,7 +502,8 @@
   "67db99d830b0b0f0",
   "516070f4d4cea323",
   "3b79797f0f8bc363",
-  "9181199b8ece0c5c"
+  "9181199b8ece0c5c",
+  "ccccc4e4eca4c4e4"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -786,7 +788,11 @@
   "ig/boriscinov/18157748524548051",
   "ig/crugomem/18124645270760856",
   "ig/krugooc/18112878275526935",
-  "ig/crugomem/18163959865508774"
+  "ig/crugomem/18163959865508774",
+  "ig/wedmydblya/18108673622571945",
+  "ig/lampkrug/18213001939371832",
+  "ig/crugomem/17966772387000705",
+  "ig/krugooc/18120376823596698"
  ],
  "posted": [
   {
@@ -2228,51 +2234,23 @@
    "media_id": "18035364617916221",
    "link": "https://www.instagram.com/reel/DhUlxYiOt61/",
    "time": "2026-12-24 07:41"
+  },
+  {
+   "post": "ig/moatdipamir/18663358177043294",
+   "media_id": "17955815595084351",
+   "link": "https://www.instagram.com/reel/DhUszQTA3UQ/",
+   "time": "2026-12-24 08:42"
   }
  ],
- "runs": 273,
+ "runs": 274,
  "token_checked": "2026-12-24",
  "ready": {
-  "cid": "18007725830840354",
-  "post": "ig/moatdipamir/18663358177043294",
-  "caption": "Семейные отношения, которые доживут до золотой свадьбы",
-  "at": 1798098439.64347
+  "cid": "18007741427840354",
+  "post": "ig/lampkrug/18394628047238641",
+  "caption": "Когда решила украсить квартиру к праздникам",
+  "at": 1798102095.9086356
  },
  "frames": [
-  {
-   "post": "ig/drelkrug/18029481446946724",
-   "h": [
-    "999bb63f4f3e7863",
-    "999bb63f4f3e7863",
-    "999bb43f4f3e7861",
-    "919bb43f5f3e7861",
-    "919ba42d5f3e7861",
-    "119b242d5f3e7861",
-    "119b252ddf3e7861",
-    "0113252d9f5e7861",
-    "2113252d9f5e78e1",
-    "0113252d9f5e78e1",
-    "0113252d9f1e78f1",
-    "011b256d1f1e78f1",
-    "011b252d1f5e78f1",
-    "011b316c1f5e7cf1",
-    "019b336c1f5e7cf1",
-    "019b936c1f5e7cf1",
-    "019b936c5f5e3cf1",
-    "019b936c5f1e3ef1",
-    "019b93345f9e7ef8",
-    "011b93345f9e3ef8",
-    "019b93345f9e3ef8",
-    "059b93345f9e3ef8",
-    "051b93345f9e3ef8",
-    "051b93345f9e3ef8",
-    "011b93345f9e3ef8",
-    "019b93345f9e3ef8",
-    "019b93345f9e3ef8",
-    "019b92345f9e3c78"
-   ],
-   "a": "9KItZrDxSkfHHlUpOqx3fVnjOb2sEsaVJW2WyvIWUPm/BiylERzWkxVsa3hFz6rTaGWVrhrN18OFHygvajSV2UvLtK6LJUqHxVYOKHCvhVDbYm1ZpcVVviq7l2Hrg9IMKiOVWHDxyhOH9nHNkizMpJLHRVuaii1l05plY8tlVVq5qq5xUqkl1oRqSDPTxG6OVUshNZDabC0m/ktvVZOmcLBMc5ek6JBS2jJFvUn5bFGlZraMV2NWRUu+qdnSMtZlHYcle+pHkblseue1FolIZ1HSpHmsqkvFN0bUjFYK"
-  },
   {
    "post": "ig/bersokrug/18104917142656787",
    "h": [
@@ -10761,6 +10739,56 @@
     "0e66676727030e04"
    ],
    "a": "aY2WNCzTbCUljFJ5HK2tWlbF2/WlKmUrkmZMndc6Vy0qVZyfobgnRaKFXiEyOs5U1oSYeCr9fI1nYzzslVTFOrkz00xIuaXjTJfuQpaWbduWTSlcW0blKCrTVGWDjkplrXEiTW3TRqamuaw+00yYsEu19UosbbeB9rrYRpk8LJdTcaRb0irtZTLOa4qY0aOsjG5qGd2DKjWHaiqZ5FZZomIFztpsWjs1kZlljWPCnGI9telSwl6jTAbPNFFaqSVri9XPJBkq2Pml1mJ9jiYwIVOb2x0uYrVc7TNKsbhKlk5cxWOLXAqxtZJ0ea2iMt7sfCls2dMmk58nxnqw0G2rqk9Z3KKcTZLXbqk6Wsncdi9kg6E0Xqk1pSOZVN5PVLHp3KI="
+  },
+  {
+   "post": "ig/lampkrug/18394628047238641",
+   "h": [
+    "7b4b65150177b796",
+    "b812b69c9484c480",
+    "b8303ab8b83838b0",
+    "b9b1e1c1d1c1c1e5",
+    "99b9b0e1c1c5c1c1",
+    "9cdcdcf4c4e4e0e0",
+    "9cdcf0e4e4e0e0e0",
+    "dcdcf0e0626060f2",
+    "9cdce0c4c4e0e0e2",
+    "9e9edef8f2c2e2e0",
+    "070f8b9bd4f8c1e0",
+    "0107c3c2e7e5e6ec",
+    "61e080c0f3e3e1e5",
+    "f4f4faf8f8f9f9f8",
+    "783cbe5e1f1f5f2d",
+    "f8fcfc7e7a7f3f3f",
+    "7e777ebc7c5eff97",
+    "7e7c7d7ef63e1cbe",
+    "f4f8fcfcf9fcfdfc",
+    "8ca5a12160e0c0f1",
+    "7cfcda7e9c1e3e3f",
+    "f8f878f2fe3e3d5f",
+    "f8f8e8783a7d777f",
+    "f8dc7632f87c6763",
+    "d978747c7c3e2f0f",
+    "c87c7e7e5e3e6f07",
+    "ec7c3e7eee9f1f67",
+    "f8f8f9f878f8f87c",
+    "8d8ddfced8d0c8c0",
+    "878f8adadcd8c2c2",
+    "c7efeef861606160",
+    "decae06062607062",
+    "dcd0e46460646064",
+    "dcf8e4e060606066",
+    "caccf0e2e2e2e0e0",
+    "9e9edac2c2f2e0e0",
+    "8edef8e2c2eae0e0",
+    "9edef8e2c2e8e0e0",
+    "d8d2c2c2e0e0e0e7",
+    "d9f9c90109590101",
+    "59d9a5c199013dc0",
+    "3c2e3ae284809ec0",
+    "677c7070707078f8",
+    "36581919313139d8"
+   ],
+   "a": "tmUbHG1itudWjUl6VZvJaEmdkRGiYkyZpq6lhlpZW3GlJaTN1rCi4l6N01nCc1aeToupdfNMrcSmu1UO20KCvuVp4HFJfKxTU82ptlg6Vh7ZUCyRs7DDoRTOKmwbwci4dVu5LIdjaDbhi1bMKHG+IFbOqblUnLFGRn6LrSzDfliTc2SLqKZbZTccTCOp3RevYipJVZfpSNxj0bcGxWxWf6mRLEZyYambXy57mJpwLMmkRhu/aYKU6VZzSdWitreg8FpJleSM0ym5V2akm1JSfatKredWnElZXgar7pTZ+GaG3VmdowJ0SxpT7JiWn1dQK0ep6s2ordVjY85YK441ZNphhJ7WsS0ko6h6lptDMCel2OlkmwtET6vVSrLSTZu0JIm9VlNtQr6lfDYEqdFLrxfNQj6QuHkjVLVsR9m0MtpPqdZWq60tUlapW8KtWSRTrI3TlqnjVDwUOOx8eEZWVw=="
   }
  ],
  "short": [
@@ -10913,6 +10941,8 @@
   "ig/reel_flux/17946306441088366",
   "ig/matvey_goshov/17898877374435792",
   "ig/tapoch_kaa/18216270616371949",
-  "ig/krugooc/18160480747477177"
+  "ig/krugooc/18160480747477177",
+  "ig/crugomem/18004421082100234",
+  "ig/playr.ok/18061392626666287"
  ]
 }

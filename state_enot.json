@@ -7,7 +7,8 @@
   "ig/reel_flux/18120048938081697",
   "ig/reel_flux/18144469828622976",
   "ig/kinodavalko/18150432391569757",
-  "ig/krugooc/18160480747477177"
+  "ig/krugooc/18160480747477177",
+  "ig/wedmydblya/17972177748219050"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -17,7 +18,8 @@
   "313cecb894979a4e",
   "3b518c986b036020",
   "6979f0d9d9f15174",
-  "f2da5b7b59c1b0f3"
+  "f2da5b7b59c1b0f3",
+  "0380083c3c78311f"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -30,7 +32,11 @@
   "ig/menbomz67/17971011876209972",
   "ig/wedmydblya/18148908388613640",
   "ig/matvey_goshov/17898877374435792",
-  "ig/tapoch_kaa/18216270616371949"
+  "ig/tapoch_kaa/18216270616371949",
+  "ig/crugomem/18004421082100234",
+  "ig/playr.ok/18061392626666287",
+  "ig/crugomem/18659428072041696",
+  "ig/krugooc/18140613763670197"
  ],
  "posted": [
   {
@@ -74,9 +80,15 @@
    "media_id": "18081979274771658",
    "link": "https://www.instagram.com/reel/DhTT1PWTTv3/",
    "time": "2026-12-24 06:41"
+  },
+  {
+   "post": "ig/krugooc/18160480747477177",
+   "media_id": "18123347786606198",
+   "link": "https://www.instagram.com/reel/DhUl3niuo67/",
+   "time": "2026-12-24 08:42"
   }
  ],
- "runs": 7,
+ "runs": 8,
  "token_checked": "2026-12-24",
  "short": [],
  "frames": [
@@ -380,12 +392,44 @@
     "6436f363e5b3a661"
    ],
    "a": "MpbOotN1bU+ZadpSouwdQ+ya2QS04iN1ax5MarFVzQoxxbRlS5spSSxlmKpz42xFXXGdJrYwuSx23pU6KxWJilDxZU6IpJZydjaziSptlpJOho15Y52eFqyl9FJzi6LGsShclZSt72KsXVJCWcvqE9RqMbWZg2tmJZkYuZImxFxpqaKyTSeXDoyUU0vEQTh1W6tlDDLWm2ttmlPrNLXmySl1ZrbaSrVlzdUTGe62Ma1tEdquzfFmbSnr"
+  },
+  {
+   "post": "ig/wedmydblya/17972177748219050",
+   "h": [
+    "482c664a46e08183",
+    "089a9a56e4fcf070",
+    "481a9a5676fcf070",
+    "480a4ada5e7ef871",
+    "38c3839292cd9fbe",
+    "0ee0e0484c66cfdf",
+    "0ee0c0484d66cfcf",
+    "0ce0e0401547cfdf",
+    "1cc0e03035e7cfdf",
+    "1cc0c04125e6cfdf",
+    "18c0c14145c3cfdf",
+    "18c0c0c145c7cfdf",
+    "38c0c14165e38fdf",
+    "34a0c12125c69fde",
+    "61c1c11137c7dfd6",
+    "61a191114ae7dff7",
+    "c808ca4b667efcbb",
+    "f04c0687871e7cf9",
+    "53aee62c6b9e3aff",
+    "ccfa7cecad6cf6f6",
+    "f17161b02809892c",
+    "0b1b0949080086a2",
+    "b093022629303111",
+    "85c6420003030818",
+    "30108088981c4c5c",
+    "3070605080018148"
+   ],
+   "a": "aEDKjTNZHOOjO9GgZk+ttlobE2ctzM1NUrqnU2/k1Do7nVsaZPqxFZoEp6VpO5SmJ91bF6ToGsTh1maxWWIFmtJccqNtRLpSBqlJRXQb+2bB2qgsZ1WrSlSqq1XMbFyzedcys8k9tiIwyVmU0R5uTr3BpSRDE9j8IotaEmndo6zUWKmRMk1WacWyKtPLKJHlbjpLQ4HNNmpksRrTnDZi6WUMWVWG1hEpE6XqWjnrJ6Bcn7NMrrmMJHxXpQhbpp5rqZSlrFZSUKsnSax2SWvkxFOa1lsphUbRuS6WenZAjZkqxbTq1DYJabXUXyJSDdHybBkppDbmrKw="
   }
  ],
  "ready": {
-  "cid": "17930421600241188",
-  "post": "ig/krugooc/18160480747477177",
-  "caption": "POV: принес врачам анализ",
-  "at": 1798094805.4680963
+  "cid": "17930446491241188",
+  "post": "ig/wedmydblya/17972177748219050",
+  "caption": "POV: ты решил поиграть в Майнкрафт в реальной жизни",
+  "at": 1798102158.9821105
  }
 }

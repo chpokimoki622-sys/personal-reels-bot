@@ -340,7 +340,8 @@
   "ig/moatdipamir/18664903147010465",
   "ig/kloperisos/18139776505674471",
   "ig/cool_kryg/17925733926240767",
-  "ig/funasta02/17966769852218902"
+  "ig/funasta02/17966769852218902",
+  "ig/wedmydblya/18134767595480315"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -684,7 +685,8 @@
   "8b99d9ecc4e83a1e",
   "879e2e6e77b66733",
   "687868781c2663c3",
-  "c2828d26614bdae4"
+  "c2828d26614bdae4",
+  "418000800c62632f"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1061,7 +1063,9 @@
   "ig/kinodavalko/18142868221623606",
   "ig/kinodavalko/18375116368213074",
   "ig/kinodavalko/18117608912120867",
-  "ig/funasta02/18102836756363114"
+  "ig/funasta02/18102836756363114",
+  "ig/moatdipamir/18118720924873254",
+  "ig/wedmydblya/18084221522409796"
  ],
  "posted": [
   {
@@ -2916,44 +2920,23 @@
    "media_id": "18120064841612529",
    "link": "https://www.instagram.com/reel/DhUlmbBOlcs/",
    "time": "2026-12-24 07:41"
+  },
+  {
+   "post": "ig/funasta02/17966769852218902",
+   "media_id": "18126671618321403",
+   "link": "https://www.instagram.com/reel/DhUsiw0gb9z/",
+   "time": "2026-12-24 08:41"
   }
  ],
  "token_checked": "2026-12-24",
- "runs": 300,
+ "runs": 301,
  "ready": {
-  "cid": "17960985801055818",
-  "post": "ig/funasta02/17966769852218902",
-  "caption": "Когда стоишь на кладбище и тут такое",
-  "at": 1798098295.134993
+  "cid": "17960995596055818",
+  "post": "ig/wedmydblya/18134767595480315",
+  "caption": "POV: когда режешь лук",
+  "at": 1798101910.8184702
  },
  "frames": [
-  {
-   "post": "ig/smeshnyavki.01/17909568612599384",
-   "h": [
-    "55e78733393c3ca8",
-    "732763d9d9cc4465",
-    "732d352636363c0c",
-    "611d254e6c2c5f36",
-    "61a7bb2e3c3cacac",
-    "61272736363c3cac",
-    "612733133c383989",
-    "6107f36b293039b9",
-    "7537277371d0b1e3",
-    "603705c7ae96de6c",
-    "e19f3723567c703e",
-    "6127173379746626",
-    "7137a7133934c699",
-    "6239993961c38bc7",
-    "781c1f2f2d3d3b23",
-    "d959486d0c1c1c49",
-    "c46c686c4c6c6c4c",
-    "e759113119191918",
-    "db5b7339cccc1923",
-    "632737276362796c",
-    "7137272705c0cd35"
-   ],
-   "a": "K+2VEVKSxOgq9aK+nelvRGezsmHNiplFvWFqqpYUd6tO2mtNqbRWpjlZyylSsx1GNava6LdSpFZNrVqppY1N17ZOjZSyllopphatVM6U12pq6qudqiNtUpbcZuxVVkpZKatUSeOpW5Q2zkprJLWKVqVUW8U5vcRSZ66YWtmVaioXWaOmFRFeKqtVG7ppw6QultGtXaJGtbVlDVP2yk2yPA=="
-  },
   {
    "post": "ig/cool_kryg/18022230500736764",
    "h": [
@@ -11383,6 +11366,46 @@
     "1cddc24a4941191b"
    ],
    "a": "ZVFazhq90JbPYarBpn9qWEVO04m6NmgVlXBmleCoXCee5zhfcZbaweIwTmmRseWGTV/LELGxLNJXTOq5mknnVhWxU2dqyJEjZB6WVOuhNZrcpGpaNQ6RkaVlanJZm7KmKB/SiK3gY1jHTLyo11BJl6VjWs6+FMVJ+rApXDCO1adaY6aQWB6msNlxIg+NS8uiU9VWmax4JIw4vlEjj6GfWAh5NlPkrXy0yoKWRxg4R5FgbZXOTSeaM91MqdBVzl7yUEeKob14HYXktp5Jy05soZfQO4Yifg=="
+  },
+  {
+   "post": "ig/wedmydblya/18134767595480315",
+   "h": [
+    "4828505a62e08183",
+    "00000000084ec3c1",
+    "a6a2979010110067",
+    "1213070f37905f4f",
+    "a7064266260e1f6f",
+    "13646626070f1f6f",
+    "27254a6667271f37",
+    "893a331913170f13",
+    "9333191313070f37",
+    "851918333307871f",
+    "27294a2627261f3f",
+    "37286223270e0d3f",
+    "4b56663e1e1e9c39",
+    "434f1f2d130f1e99",
+    "19576f7519270f03",
+    "10b61019130f0f07",
+    "0c41c1c2c9e1d103",
+    "3d0d91995d676757",
+    "17193d31391f1b47",
+    "283c464f0d632303",
+    "199a59cb0d2e5254",
+    "03d2c78711191125",
+    "6159391991051b13",
+    "1941454533031b39",
+    "11016b2933130719",
+    "cdd188812703c72b",
+    "6f672fda922e0ec1",
+    "fbcfcfc949640c84",
+    "0f81f45004e0fc1f",
+    "e8c43081e07f8fe0",
+    "c8c82101c0fcbfe1",
+    "e646f01800e0fcff",
+    "ccc4e0b01882f0fd",
+    "75b69e1802b3721a"
+   ],
+   "a": "q61olbeea3VrJdY6pY2zXUxiOOzJkfGqPX3TqoxVdOuslMZlWsopdZE6KXq2pRnRU6uOVHJWpbWWammbmlTgSBustLZkYSvJ1lqSmmxMIKQYU5FS76znqFBSrFJPrUftrgVtq/VaSrWqzZUlaUxNs5pNLeOLudzsJ9bUeBUpSZWkaiuklTKNFUJoNLaTU2lJnkpADTFWGKmMO8OW1JR8KSsrx1Roy6f6pvRVS6OorFVbJcRIVVol7aq1FRO1StNW4q5MqeqtAQlKUiWR1VsyDNleskFlpc5SGlWMrmqdVXS1SMyEsr5MUZ4jSeezTZkyqjRWjqrRRS1OsAlueGo0Q9aUY6KBGxZUO9cprQ=="
   }
  ],
  "short": [
