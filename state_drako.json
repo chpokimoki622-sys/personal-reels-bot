@@ -250,7 +250,8 @@
   "ig/wedmydblya/18168119881504381",
   "ig/reel_flux/18418916668089421",
   "ig/moatdipamir/18663358177043294",
-  "ig/lampkrug/18394628047238641"
+  "ig/lampkrug/18394628047238641",
+  "ig/reel_flux/18146511475579967"
  ],
  "hashes": [
   "181c181818183c30",
@@ -503,7 +504,8 @@
   "516070f4d4cea323",
   "3b79797f0f8bc363",
   "9181199b8ece0c5c",
-  "ccccc4e4eca4c4e4"
+  "ccccc4e4eca4c4e4",
+  "66f363a1b1b91832"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2240,71 +2242,23 @@
    "media_id": "17955815595084351",
    "link": "https://www.instagram.com/reel/DhUszQTA3UQ/",
    "time": "2026-12-24 08:42"
+  },
+  {
+   "post": "ig/lampkrug/18394628047238641",
+   "media_id": "18130595467686695",
+   "link": "https://www.instagram.com/reel/DhUzxlBusax/",
+   "time": "2026-12-24 09:41"
   }
  ],
- "runs": 274,
+ "runs": 275,
  "token_checked": "2026-12-24",
  "ready": {
-  "cid": "18007741427840354",
-  "post": "ig/lampkrug/18394628047238641",
-  "caption": "Когда решила украсить квартиру к праздникам",
-  "at": 1798102095.9086356
+  "cid": "18007753133840354",
+  "post": "ig/reel_flux/18146511475579967",
+  "caption": "Когда дал коту лимон",
+  "at": 1798105586.290214
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18104917142656787",
-   "h": [
-    "b05012324667d6c4",
-    "e466652726978202",
-    "d3c3e1c9e2717170",
-    "5c7cac8c9e9e8ece",
-    "f9f939513c3c3c9c",
-    "f9f9b1581c3c3c9c",
-    "f9fb3b71583c3c3c",
-    "f3f362b232387c3c",
-    "f3f373b2b878783c",
-    "f3f773e2b8787838",
-    "f0f371e0387c7c3c",
-    "f07161a038787c3c",
-    "f0f928b0387c7c3c",
-    "e6d260b8985c3e96",
-    "e6d760a8b87c3cb6",
-    "f2d2e2b4387c3c94",
-    "f2d262b2387c3cb4",
-    "e6d273a3b93c7c3c",
-    "f3f169a3b9387c3c",
-    "f9f939a3b9787878",
-    "f97269a3b9787878",
-    "f829d951783c3c1e",
-    "f929f9d2593c3c3c",
-    "f8b9b0d2583c3c3c",
-    "f9b1f058583c3e3e",
-    "f8f594580c3c3e1e",
-    "f9f9b5d9591c3e3c",
-    "6b33b8f8f9d8381c",
-    "6921b8f879d8b89c",
-    "613139f87979981c",
-    "4f6139f9f9f91118",
-    "396130f1f9fb5338",
-    "50f0f8f8f9d9e938",
-    "98c949bcbc3e3e1f",
-    "cc4c3c5c943e9e1f",
-    "d8c8e8ac20381b5a",
-    "d9c990e460311b5a",
-    "d192886161711b1a",
-    "919298516160139a",
-    "b18298d1c1637292",
-    "b10398d1c1e37293",
-    "b30318d1c1e16213",
-    "31031891c1c16112",
-    "31338488a1c1e110",
-    "30380890a0c4c050",
-    "322c0c97a6c4e0d0",
-    "300e0e9f94d0e250",
-    "300e0e9b96d4e150"
-   ],
-   "a": "RuraWmWVtaeQ2cpqmTUhhWrMnNFjKWuVnA6x+s7powFtJ0faKzUk/ZzqlCQ1xaMza8XSGowavHVzKWHuCvHM2pwcM6uxkm3lO9raApJ6JAVN/tJnkuJrLTQbrZRTaFppJcyQ2Ln2TyKUnXjLp2Qw9DyfY4WcGhDqznVLKnIJnMHDhnM7ViprVSWq3GIhBW2VM/GYdqiPdNXPpk6qGWWnTkjIbvTNqxtatqVTEilXM+2Zat6Sqokt1k5DlWBnMbXVHN1JqrdUVqrHsmOqlxNqVSPlvZr8MkvanGVxecYitGXarmNrYdetJTPJnHrYOI5UtK9DZ2NFzqq81bMKXvqhfaUFkqhj/ZgiZ81MVhh1bRXDuMrMlMZjk3EFjGKUrGMdI7U1edoqrJwlU7pKTLDTHXvjWV20YqO6WkfWPK/gVsPQgotdLTZpfYawFMKwKkIdWlr4VKWqdKeay1I5i1ZtbJTTW0ha2i2ldKWS0kYpaVUljZpWN6nL4nQ1qy224oJWvqosVdsVDWn31ki6JU2QGkqlWbWmTzRyqzlZi8nUNEJtLZS4K1FaqqFnVJPQViupsVa0Wk6tUlotlQ=="
-  },
   {
    "post": "ig/bersokrug/18103747589653331",
    "h": [
@@ -10789,6 +10743,42 @@
     "36581919313139d8"
    ],
    "a": "tmUbHG1itudWjUl6VZvJaEmdkRGiYkyZpq6lhlpZW3GlJaTN1rCi4l6N01nCc1aeToupdfNMrcSmu1UO20KCvuVp4HFJfKxTU82ptlg6Vh7ZUCyRs7DDoRTOKmwbwci4dVu5LIdjaDbhi1bMKHG+IFbOqblUnLFGRn6LrSzDfliTc2SLqKZbZTccTCOp3RevYipJVZfpSNxj0bcGxWxWf6mRLEZyYambXy57mJpwLMmkRhu/aYKU6VZzSdWitreg8FpJleSM0ym5V2akm1JSfatKredWnElZXgar7pTZ+GaG3VmdowJ0SxpT7JiWn1dQK0ep6s2ordVjY85YK441ZNphhJ7WsS0ko6h6lptDMCel2OlkmwtET6vVSrLSTZu0JIm9VlNtQr6lfDYEqdFLrxfNQj6QuHkjVLVsR9m0MtpPqdZWq60tUlapW8KtWSRTrI3TlqnjVDwUOOx8eEZWVw=="
+  },
+  {
+   "post": "ig/reel_flux/18146511475579967",
+   "h": [
+    "d9efe5e5e5d8d820",
+    "d0e46464646c7838",
+    "d0e0e86064647978",
+    "d0e0e06074647938",
+    "f860e22034743c3c",
+    "e0e0e42434747c38",
+    "c1d0646464647978",
+    "d0e0646464647938",
+    "d0c06464646c7978",
+    "d0c064646464797c",
+    "d0e0e86064647c78",
+    "c0d0646464647878",
+    "c1d0c444646cec78",
+    "c7c5a0a08d8cccdc",
+    "e7e3e3c1f0d0c6c6",
+    "3008071674d0a061",
+    "e1e062e7f9f0c011",
+    "f8fcd83b3e3c7032",
+    "fcfc2c1d9f9e38c4",
+    "fc7f361d0f4e7844",
+    "bf9b8ecea72e101a",
+    "cdc5c343138c89cc",
+    "7661398167e4e2a6",
+    "b1b08880b3f0d1c3",
+    "588ce058f9e8e9d1",
+    "58c4c058f8e8f0e1",
+    "58c6c0e878ecf4d1",
+    "58c2c0e8787cf4c9",
+    "d8c2c0ecfc7cf4f0",
+    "9cc2d0ecfc7cf4f0"
+   ],
+   "a": "TfVpSpaRolJT59s+BdgaWSsn6svr4UYYVM6xF0psaWNNqbqIspLEl0Na7LI5pbZGy1g5DcJgLcedsVZYspXSKm1a5eOqp1al2VK3cghPMq1kMJKyLEsZaal89NRULnsT7mTY+mvbUi29pSjN0jNt25varaysJBXBW5CtdlLLOj+1nExlpJSy2Am3WYv21NsjrScy25zUV0iFqWmOk2pGOPMxU9sazRVrcRSKrA00osIlMaxaU11Gz62GSWnJu6hWLWdSMxLjrUzpnEapmTI2J0NKvXRWqavsqZJpt1TK0lY8rbTJRXbMVDrJiqK2tA=="
   }
  ],
  "short": [

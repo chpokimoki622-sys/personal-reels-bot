@@ -195,7 +195,8 @@
   "ig/wedmydblya/18123482456116738",
   "ig/reelvaultru/18139846645879397",
   "ig/reel_flux/18145204585525973",
-  "ig/moatdipamir/18123117044151564"
+  "ig/moatdipamir/18123117044151564",
+  "ig/wedmydblya/18125472275519663"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -393,7 +394,8 @@
   "09343070591f370f",
   "1f171f1d98b33703",
   "181aae2e07071931",
-  "cc8c336a58dde073"
+  "cc8c336a58dde073",
+  "1998bdede561590f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -636,7 +638,8 @@
   "ig/reelvaultru/18105360185020500",
   "ig/wedmydblya/17964644331011908",
   "ig/wedmydblya/18181447312455105",
-  "ig/wedmydblya/18662547238015903"
+  "ig/wedmydblya/18662547238015903",
+  "ig/krugooc/18102692714661641"
  ],
  "posted": [
   {
@@ -1748,9 +1751,15 @@
    "media_id": "17869090065694468",
    "link": "https://www.instagram.com/reel/DhUsQ5yARWS/",
    "time": "2026-12-24 08:41"
+  },
+  {
+   "post": "ig/moatdipamir/18123117044151564",
+   "media_id": "17899181982434617",
+   "link": "https://www.instagram.com/reel/DhUzNbmviS6/",
+   "time": "2026-12-24 09:41"
   }
  ],
- "runs": 191,
+ "runs": 192,
  "token_checked": "2026-12-24",
  "frames": [
   {
@@ -10333,13 +10342,67 @@
     "072df8c8c2423436"
    ],
    "a": "TRlbRGe6mIVkZEseuaSmG3RH2Y5flYxNNbKjaEu2lAqkZXtLp5xdz84WS66XRe1qNSnKWWEzl+WUWk7XWSizIYpYWbykPZTWbSpTduRErbm7o1dO5DKap1l7Uxqs1GWCWm9vtba6mFJIjaQxUudGV9uMrYmlMSvcUpmFhDxaS23VeGqjiiV1V5KFmbJnas4aoeZ7JVi5XFonhSd1keoampQabJVTaKvIbbOj5al11qotV4kt2oQjYlZy1rqIbW+lMUWYajZX2BZnrUeT3DBq67N6J/1MBbMKt2pI9UvtTGOnCrfcxtq8tEJqcZWxlUl5s8WsDGYWNfyWaVsnrTlqVjPmkzrMlSNFb3GQamyStpoNTxqq2I2jHwdyWCVs57bMg4K5SkO9pfnejFtTTSqTlaaeaPO31Lm5YjKdREtyVEspbuuwlULY1fHzTj0HT8kZtNoeJLJiyLqmnVMObWFyYq3TGp5Tb4tITTWx0hSFrKq2RqlmVulbC6y0UprbpS1ZLfYZKWXW2I4jY9R6zo1unVXRW2Wkoq7JNRG20JZNEx52rclytuVaHql0aQFJdrO9tp5L+lRFsTlEmitpzqqtVXOxkNpuTiehR7W5W8za2opEroxyYz2Zsg1l"
+  },
+  {
+   "post": "ig/wedmydblya/18125472275519663",
+   "h": [
+    "c8483a1a32e0c183",
+    "fc301c0a0cccccc4",
+    "7cdbdbcd454ff098",
+    "7c5656aca3e6c1d8",
+    "f0c1391d1c8ccc8c",
+    "2caacbe5676762f1",
+    "dcd8ed66333762f8",
+    "20103032b61e1e9e",
+    "0e8c9c9c98989cdf",
+    "06c3c6cecccc4c6e",
+    "aeccdcf868643576",
+    "1d4cce6c7834353e",
+    "f0c184ec7838311c",
+    "fcf0c6763d1c999e",
+    "07868e9cd9d9d9dc",
+    "0e8e9d9dd9d9d8de",
+    "efced9d869696c36",
+    "cfccc9f869713476",
+    "0fcced6a3931381e",
+    "05e6edba39191c3e",
+    "8ece9dded8c9cc6e",
+    "a7cdcdcc6c643476",
+    "25e7e56c34341c3e",
+    "05e7ed6c34341c1e",
+    "c361e74e6c6d3c6e",
+    "c3c7cecedcd96c7e",
+    "87c3cfcecccc7c6e",
+    "87c7cf8e9cdcfc6c",
+    "c7cccded6d343434",
+    "25e675bd989c9c9e",
+    "c7cecccdc97d6cee",
+    "87ccdcdcdc7c6cee",
+    "cddcd86c6c3474f2",
+    "337236dc0c8c8c8e",
+    "01e666fc9c18181c",
+    "817636dd4ccccc9e",
+    "c1e1cf4d6d693c7c",
+    "c3c7cecdc9693cec",
+    "c0181b131c9c8c8c",
+    "87c3cedcddd978d8",
+    "c7c6cedcdcdcfc6c",
+    "83e3e66e6c6464b6",
+    "0566ee7cbc989c8c",
+    "05e4ee7cb83c1d1c",
+    "83c7cecec8c87dec",
+    "c3e76eee6c643434",
+    "0032763e5c988c8e",
+    "c3cccecee8e86d3e"
+   ],
+   "a": "K5lNrtYwK8vUWCsgGltpmibzSp23ZdZqSVeiqSmyVl2CT4dae6+U3muuVQCYMatlFU+lPJpSV0qlpZ4dxnI6lWohVU1pupZlmVzFnMJnNeraHGVjjkBtypY26pgkTkrL06ZVXO0hOP62GUszRW8CVV2qK01iMpRtVpoqq7VgTWyWnnmO0rE1u4ZBrsJbduXMLTmWwmg1l8pFTzSoynE1jzXG9XXamEWnik0tMDbe2ih1h5ZijZdxvNphqaYT3ZWSZbmEcjzZWoy1cyrStLXLPI2P1I46dKdxPY5xqq5RwU6O1xzsRzg2y6gm2B8V5Oq4xxGJTBam1oGpM1TM5jiOWBP3PsyREyhhVCpyVup8VXMHJ4zyVJf2yiXhunTKKHuMpVgs1ZOutRrouzdEakGV/kMkbNkTXzVt7IArTzvN1LC4KyFP2prUZWMxrFrSzSqn1dimmmsENYxTN6w5SnWw40OcEl9kt0ro1VCa5j2hSVJwLwac++HCo51nS6w2Y1ZSLBSa2pWUdYkajlUp4uI8UadlW1u9ri0101AKjxUG9azrc9YcSt61ptrD"
   }
  ],
  "ready": {
-  "cid": "17959328337085116",
-  "post": "ig/moatdipamir/18123117044151564",
-  "caption": "Когда не дождался внимания на кухне",
-  "at": 1798101799.4657285
+  "cid": "17959341561085116",
+  "post": "ig/wedmydblya/18125472275519663",
+  "caption": "Когда учишь английский по транскрипции",
+  "at": 1798105358.3728063
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -10511,6 +10574,7 @@
   "ig/wedmydblya/18148908388613640",
   "ig/cool_kryg/17925733926240767",
   "ig/cool_kryg/18474925108140695",
-  "ig/reel_flux/18026638139717733"
+  "ig/reel_flux/18026638139717733",
+  "ig/crugomem/17879915916639176"
  ]
 }
