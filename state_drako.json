@@ -246,7 +246,8 @@
   "ig/reel_flux/18450832894120727",
   "ig/reelvaultru/18065648552527092",
   "ig/reelvaultru/18118894985468377",
-  "ig/lampkrug/17919110940661207"
+  "ig/lampkrug/17919110940661207",
+  "ig/wedmydblya/18168119881504381"
  ],
  "hashes": [
   "181c181818183c30",
@@ -495,7 +496,8 @@
   "0f1ae3e341516164",
   "f4f2f0f0d0e07098",
   "358d9d98d2c04947",
-  "67db99d830b0b0f0"
+  "67db99d830b0b0f0",
+  "516070f4d4cea323"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -775,7 +777,11 @@
   "ig/mellv1ew/18133240585837750",
   "ig/mellv1ew/18023026835953163",
   "ig/krugo_dino/18123945133902648",
-  "ig/reelvaultru/18121229809970550"
+  "ig/reelvaultru/18121229809970550",
+  "ig/wedmydblya/17983289406147592",
+  "ig/boriscinov/18157748524548051",
+  "ig/crugomem/18124645270760856",
+  "ig/krugooc/18112878275526935"
  ],
  "posted": [
   {
@@ -2199,66 +2205,23 @@
    "media_id": "18139466545668885",
    "link": "https://www.instagram.com/reel/DhTTvRCTWew/",
    "time": "2026-12-23 19:41"
+  },
+  {
+   "post": "ig/lampkrug/17919110940661207",
+   "media_id": "18124939820001614",
+   "link": "https://www.instagram.com/reel/DhTbEHpRIns/",
+   "time": "2026-12-24 05:41"
   }
  ],
- "runs": 270,
- "token_checked": "2026-12-23",
+ "runs": 271,
+ "token_checked": "2026-12-24",
  "ready": {
-  "cid": "18007602896840354",
-  "post": "ig/lampkrug/17919110940661207",
-  "caption": "Когда заставили фоткаться на 1 сентября",
-  "at": 1798055586.3099775
+  "cid": "18007702232840354",
+  "post": "ig/wedmydblya/18168119881504381",
+  "caption": "Когда дали порулить фурой",
+  "at": 1798091115.6696217
  },
  "frames": [
-  {
-   "post": "ig/drelkrug/18106132856663967",
-   "h": [
-    "086820361c9c989c",
-    "036830978e9c9e8c",
-    "0148e0361e969e8c",
-    "0148e82e0c8c8e9c",
-    "12d0682e2c3c1c1c",
-    "12d0782e0c2c1c3c",
-    "12d0682e2c0c1c3c",
-    "12d0786c2c1c1c38",
-    "c2c0e06c3c3c383c",
-    "0393535b19191939",
-    "0378797f2c3c3e1e",
-    "0948302706969e8c",
-    "0a0da39f9c787130",
-    "0a0c22c4d8793939",
-    "0a0965e193737333",
-    "0a0c62e0b9b1b133",
-    "0a846244b8b1b1b1",
-    "0a0462e4b8f0f9b1",
-    "0a24a2e4d8595959",
-    "0a24a2e0d9595b5b",
-    "0a2961e1d3f37316",
-    "0a0d1999d85e7e7b",
-    "0a85a1e35c783c5c",
-    "028dc1e36c6c3c2c",
-    "07d5632e1c383818",
-    "0185d05818787818",
-    "83c2c05818387819",
-    "c1c0c03c3c3c3919",
-    "c1c0e03c38181939",
-    "8380807c30787975",
-    "8380c07c3838313d",
-    "2660e0707830315d",
-    "2260e07070303175",
-    "8721323c183a3a3e",
-    "9622283c183a3a35",
-    "1420283c1839391d",
-    "952129391b3a321b",
-    "156129391b3a321b",
-    "0106c2dcbf6f3938",
-    "a6fa7edb63311ce2",
-    "81e17c3e6fe9ecd7",
-    "e07a1f376676e74b",
-    "9cb873b3307a7074"
-   ],
-   "a": "qSxy9J4ZVXNrLpTpunUVPuSD6v0NR1Km6HItw5WOViGQXCqjamup3VRyiC/uUHHQWi1DRlWatra12GmRKs+VYeiynSY3nFJuRwM9FSrP1lJNKCnBtfkYr3rY9QYDaW2YrGFJx7N0mY5MeaRWs51M+hal4XvN7DZCa5zh8T4maizRWXWrL6c0noxIU0dSsKxJpV5apkwphVgcJ7KR4fhVhVXOiiFLdTWY2k1tRkGH1qjboyheJmWYKCGd9nLKlzWpagZETZWRqulX5KnTfNw3K+GWSsxbY6K5LfNNTKdaUtnVolpf6Ripp9Rz4pjgOUUuSlIZlZXGUl/t9KuhVlutFFLjlOysvVvLK1rWWK0nIh902UuGldyqdl0plqOqXPUw1bgMZvI5rZRaTSvhdMqPIRiV5xScC2sUxlY5pVLaJVUjpo9aaaVpdaqWN2nQjk94J5c="
-  },
   {
    "post": "ig/drelkrug/18215517739371488",
    "h": [
@@ -10718,6 +10681,43 @@
     "70703030e8e0e0f0"
    ],
    "a": "zrLJTHaaqkaNTdHygT1pTVSjiaVDe9RNqkzNsHdUpFpWp4huIx1vYdjSbC+n1rauW2GpVFYjjNwrizHSWtEpa9NWpiQa1YatGVOdG4Z1c8usjkwZtjjFVO+m1BMqmQv+1cg0N5MNp+prtSpN2BpOqqQdrOZbgUmiqX62kKyiW0HSmMBQCacnzh5rcfHOCtRVKHvWhEnLMpLElUtqFIXdMKvflqJIF7NIrTdWSAH4pKUbWtYmrBWklUzWtYkzeXOq1OSmihl1jMxnQoa2O0soA6wU3rRHy3OLpNVPaYQ2nHxzK7WFLBVbq1sr8ta3ViWtGtNMqc4Eu0BkYatlJ7uYMGfVjMg2fGNjlA8rvEZJsSbc9jOz0pouHQF1Pkpl1I0r8FaWE0vVIsyxst8jSHC2hRxlw95z4sbJKTU562cpkYJuRqazzEjTmQ=="
+  },
+  {
+   "post": "ig/wedmydblya/18168119881504381",
+   "h": [
+    "4848485aa6e08183",
+    "01f8f8da9382842d",
+    "f0f0e4a6845963e1",
+    "e8f0f06226021840",
+    "007132c2868e9816",
+    "c0e0d0666646181a",
+    "c14c048383331060",
+    "0d09c32161c2c3b3",
+    "09c9893a62dbd393",
+    "e222ce780e03a47a",
+    "c1e55ac964485555",
+    "00086acef9b3e2c2",
+    "869acee3e765891c",
+    "4b1971e9a9696cf9",
+    "9ec3c6dec2e0c081",
+    "959d7d1d8763b818",
+    "b68696ac3dfc7e7f",
+    "27674c4cc6d098d0",
+    "9838fcbeead88991",
+    "0c0446c666664747",
+    "fa8e9cccede3c367",
+    "9396cccf92908489",
+    "f9e18634214b446e",
+    "5a78204848809433",
+    "4c6863c180800c54",
+    "a0888c1cccccda4b",
+    "d09ad3d765a1b391",
+    "be12226ecb430712",
+    "82803030746c2e27",
+    "81809898183034d2",
+    "f061f2327cf8fcd9"
+   ],
+   "a": "re7UkSQpw4a0VoupxFtqqsWmsxlM9nCNs3YISUzZp62zJlTUbalCULA8j2ppybWVUiZrbsVlMBNMKczCs1STmkSlyqo6lSV7FN1jkq6ukVWMO2vMcVPMqUxZs7a2q3oWZIkPMzJSy6jNKj2V9U7S2K+2EFNxRk0pwrAyZ7VaDqlvrJAWuflM2WOktCd5XEqyU4RwEo2pTHPjpK56UZXzjXQUcETPS8GiLzWzrJBecVtmULklTNnJqqMuWIerFXnGWF3HiqReWiPNYvmZcoe7eEjJpza5NlaVNGrLfTOVznpLyr8lMr1HZrGRb+60pY7bSWk2ZrOZ"
   }
  ],
  "short": [
@@ -10867,6 +10867,7 @@
   "ig/reel_flux/18144469828622976",
   "ig/cool_kryg/18112687628258852",
   "ig/reelvaultru/18115362449184192",
-  "ig/reel_flux/17946306441088366"
+  "ig/reel_flux/17946306441088366",
+  "ig/matvey_goshov/17898877374435792"
  ]
 }

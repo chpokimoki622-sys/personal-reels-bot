@@ -312,7 +312,8 @@
   "ig/reelvaultru/18081488738401094",
   "ig/funasta02/18059583530813722",
   "ig/kinodavalko/18232523653333911",
-  "ig/lampkrug/18100018175219531"
+  "ig/lampkrug/18100018175219531",
+  "ig/kloperisos/18690754723020103"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -627,7 +628,8 @@
   "4362f0c8cc5e3819",
   "f8d4da499b9ecae4",
   "71c0c121c1e06131",
-  "787868f4f0f8f8e0"
+  "787868f4f0f8f8e0",
+  "e7a6636859b05303"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -920,7 +922,8 @@
   "ig/playr.ok/17928973542435659",
   "ig/moatdipamir/17924596677524062",
   "ig/crugomem/18121388827832971",
-  "ig/lampkrug/17896446351456485"
+  "ig/lampkrug/17896446351456485",
+  "ig/kloperisos/18382896805243801"
  ],
  "posted": [
   {
@@ -2650,55 +2653,27 @@
    "media_id": "18083725418729644",
    "link": "https://www.instagram.com/reel/DhTTnmhzOCp/",
    "time": "2026-12-23 19:41"
+  },
+  {
+   "post": "ig/lampkrug/18100018175219531",
+   "media_id": "18106598336654396",
+   "link": "https://www.instagram.com/reel/DhTa6AAxbjy/",
+   "time": "2026-12-24 05:41"
   }
  ],
- "runs": 296,
- "token_checked": "2026-12-23",
+ "runs": 297,
+ "token_checked": "2026-12-24",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120158002946617",
-  "post": "ig/lampkrug/18100018175219531",
-  "caption": "Когда не дотерпел до туалета",
-  "at": 1798055508.843418
+  "cid": "18120259009946617",
+  "post": "ig/kloperisos/18690754723020103",
+  "caption": "POV: покупаешь что-то у кассира",
+  "at": 1798091055.584552
  },
  "frames": [
-  {
-   "post": "ig/nu.eto.mem/18137732665670008",
-   "h": [
-    "404080919a872771",
-    "8fdec0a1a6323175",
-    "ce5c40b4a0307575",
-    "ce4aa184b2387573",
-    "de40a0a03231753d",
-    "4e8194b238747539",
-    "44a1843238767539",
-    "4ca1846278767539",
-    "dc40a0e07874773b",
-    "964020a47070757b",
-    "9c8440a0e07874eb",
-    "8e9c4020a478706d",
-    "969c4440a4627876",
-    "969c4c40a4e07876",
-    "8e984820a4707877",
-    "9c9840a4a078746f",
-    "9c4800a46278747b",
-    "9840a0a478747733",
-    "4801b4f278777730",
-    "40a0a47a79757633",
-    "40a0a07a71753339",
-    "4201b4a278747531",
-    "9440a0a47a717732",
-    "9c4001a4a2787577",
-    "8e9440a0a4787d77",
-    "869c44a1b4b27875",
-    "868e9440a4a47875",
-    "868e954020a47070"
-   ],
-   "a": "a8Gic1ycWV3GuqJkS3pZjUyTtGardZ8aWomVUkutLUuYk9l9LGTzmpwuSA03wtZRSzotrUrVs2LSOqwcSo+zWtqkZyVWlsjbjOMzNU6MWJu2Ouxk1lpTM8i7LUWQsCk2KoxWwq1xpMFROtIWyckyddSqW5yyLczkJNVTOrKabUWZuFZba62yWs1ppIdKE7EquY2ydFayXQzbFmSrreVT24sZPMawPFWra6WSnMbqtedREsqapcW05S45ShpFCzXMKudYcpAMbROm7ZlymZzUuGNNXNKSNq2MS+M="
-  },
   {
    "post": "ig/nu.eto.mem/18093725639261121",
    "h": [
@@ -11172,6 +11147,41 @@
     "40c8c48201090c01"
    ],
    "a": "Z4oZSVAq5zYx1d6Ste0x3JXlqpJHca7Oqbk2c9Pubp1yilV2yimppjfMLNtILioH99DtnCWNVNOXdK7SaLbOabFqFqZKlYjqcSZNGZhkdtEKx2V1MspL8baMdSmJAgy8Ypu1c8/MsVm0sludyixnwzV1lp5yt27pKDampN8LgkmdsmafNXnbkprGTi1N9TOWxBxp4zOuZXXYmpIGloondV0qSPmuYpPW6ShOLWn8meW2XldjSZW3MqaOs3pUJQlDyoyjYk4VmSpM9/OKpuFZHKbpV3immB1G5J9bcbVYrKhTR0nWUr23Cizzphgt7VpLduOzRUU7kmKj2dYqaUNMnlKVtXwSrbtCNNdZSUa4k7sshnNh1LM2aEmeijazMlzLLE2mNlOPMWprl0hFo3K0mKy2W4lm7ak/1BOUzmtRVFOJPE6VaRXU6opR7DhZxoO0U2hsBb1WxrmV1Wezi/JurUoiokqX1Wso"
+  },
+  {
+   "post": "ig/kloperisos/18690754723020103",
+   "h": [
+    "7fbbd674b4f1f1f8",
+    "67b3e8eddc30b191",
+    "32dccec68686cf77",
+    "33dcc6c686868fb7",
+    "a6d1989c722222e2",
+    "569118ba626321e5",
+    "569119bb626223e5",
+    "57911dbb636325e5",
+    "93d99dbb722232b2",
+    "8ad99dbb7a32a398",
+    "9ad99dbb7a329834",
+    "12911dbb7272c2c8",
+    "9391193a72736327",
+    "cae7e3c3c3c36be3",
+    "eae7e3e3e3632379",
+    "eae7e3e3e3e3e7c9",
+    "cae7e3c3e3c16519",
+    "cae7e3c1c1c1c179",
+    "d1d0987878392104",
+    "55d33b79513123a3",
+    "d3d7db79d37424a4",
+    "b591b86873236584",
+    "3530bc3466e6e62a",
+    "e53038346666e6f2",
+    "8d899a7a6226e683",
+    "65f1f2f694101919",
+    "a7e0f0f1c166e7e1",
+    "a6a0f0e1e16bb3f3",
+    "a7a0f0f4c527b1f1"
+   ],
+   "a": "a93WkjVLaTKU3WqOJEWtpdXaq0lYumK9vUWcglKvxnZaojd9HVaCKawiUsoxP63UbTna0dqppSzKVGqin3K0SAudFTTrDa26UtqusyXc2uXlTCuzmFo4ZVovpcgSVe1WZayyRdnacmUJ0qut1nHC3m1ht+oVnVycGuX1iitR2aqQTpa1J6lon3u0vEPWak2ZpVak5KudUOL2fdKaK1IULauVWXJCozlpDRXVKotLeVbi2pUltIhq1tKuT1Ez2q2kRlUlmtJKqUWV7GsTmrKSzuUla5g6w9+1FJnmCtxkmVVmTHPq"
   }
  ],
  "short": [

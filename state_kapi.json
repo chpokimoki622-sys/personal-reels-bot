@@ -191,7 +191,8 @@
   "ig/reelvaultru/17995799943113293",
   "ig/reelvaultru/18417500080081313",
   "ig/reelvaultru/18112622882626739",
-  "ig/reelvaultru/17976878289144445"
+  "ig/reelvaultru/17976878289144445",
+  "ig/wedmydblya/18123482456116738"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -385,7 +386,8 @@
   "0727a383c7c193d5",
   "440c8c8c2c32191c",
   "0a4e7725b7e6e4e4",
-  "e4cc4cac8eecacfc"
+  "e4cc4cac8eecacfc",
+  "09343070591f370f"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -625,7 +627,8 @@
   "ig/krugo_dino/18020720303745806",
   "ig/reelvaultru/18168517111472736",
   "ig/reelvaultru/17997803541044781",
-  "ig/reelvaultru/18105360185020500"
+  "ig/reelvaultru/18105360185020500",
+  "ig/wedmydblya/17964644331011908"
  ],
  "posted": [
   {
@@ -1713,10 +1716,16 @@
    "media_id": "18228843760350951",
    "link": "https://www.instagram.com/reel/DhTTM_uTRy4/",
    "time": "2026-12-23 19:40"
+  },
+  {
+   "post": "ig/reelvaultru/17976878289144445",
+   "media_id": "18073183589619773",
+   "link": "https://www.instagram.com/reel/DhTaBPAxMBC/",
+   "time": "2026-12-24 05:40"
   }
  ],
- "runs": 187,
- "token_checked": "2026-12-23",
+ "runs": 188,
+ "token_checked": "2026-12-24",
  "frames": [
   {
    "post": "ig/krugly.prikol/18128039548903219",
@@ -10096,13 +10105,67 @@
     "5fb67e0c183870f8"
    ],
    "a": "ZBOYdUo1Zcq1p10kJpqzYV2qll3o8C+jyFmCFtjSa82VDypLnjHloHnxqWgWDvHeBm6kZVI5NSyylkvyMk2ER5qc1crtvTWKimN2VtG4ZUeDYEozlx5GWEWvm4otdWJLNF7SsllFRalbmujU5DotqxZkQ5X9apwn1FoylfFuTPvMdKLKU7W11ltic2WviZVaHjYq9VXI0gqtWzhpkpVux5UmallXqondnlpwa4zUVemrtSpdbKKzTEavtdQpKlQtluoKGWHxktZNNapKVaua1USiNjSW21uqS9U2SqzM83NN1+AuRJkRNiLrrlTZVMa5s9cVyboiTQ6UQXvUbeOSuNWaQk0qJT1G3qApWyt0nMsWftF0SnGdulPVklpjqWRUNbPLYjaptQJJ7Mu1topMa6ZMmb1JcqqTVEyZqbGUqkZlvdWqu6tm9NlENZrlJJoarfVV1NJpNa5Z1bZemGtFhds2I2WNsmJdrSsSMe5uHqkuFvXUWWuppWZWqi2VaUpTU6q1lWhlmm4okJWoXJcVWarGYilUOpWkKtlT0c0sa6bpWUImNevuEpPllsrJmnLt4jmY2aYmVEmqVjlhppWlM1tKVtirZFIxTc2NZtOaKaU0E8uu"
+  },
+  {
+   "post": "ig/wedmydblya/18123482456116738",
+   "h": [
+    "68a8320a66e08183",
+    "727230f198983c12",
+    "727230b0b0993d7d",
+    "e6e070e0a0b93f7b",
+    "e6e06061e0393373",
+    "e6e06061602a3677",
+    "e6e06861603a3e76",
+    "e6e27064eaab3d3e",
+    "e6e27061e4aa3d3d",
+    "e7e2f06063a5be3f",
+    "a6e2e06063663e3f",
+    "4904113b5f43c486",
+    "02f2c3080c9711fc",
+    "c085ece76363e9b9",
+    "01796100020341c0",
+    "5199b825367aebf9",
+    "aeab3397c4e17338",
+    "f3721c3dd9d46563",
+    "737b9e3cb992c0c1",
+    "f37a9c3cb9b4c0c1",
+    "19990d4e1c1983c9",
+    "080271c964061b90",
+    "1042666068e1b8b8",
+    "42e6e068e0e0bd39",
+    "c6e0e0c0c14b7b7d",
+    "e6e0f0c0c14a7b7f",
+    "c6c0e0c1c3467a7b",
+    "c6c0e8c1c7467a7b",
+    "e6e0f0c0c36c7a7b",
+    "e6e0f0c0c74d7e7f",
+    "e6e0f0c0c24f7f77",
+    "c6e0e0c0c2c37b6f",
+    "e6e2e0e0c2477f7f",
+    "8c80c08288ecfcdc",
+    "e6830a2c1f2360d3",
+    "6634045e1f1eb8ec",
+    "4dcd4c3c3c70d0b0",
+    "13878e8edc337e1c",
+    "05273e70f4efe178",
+    "27259c7c98dc8c86",
+    "1715b47a78ecccdd",
+    "079f9efcccded6f7",
+    "09331b5eb99f3777",
+    "1e0606030e0f8d47",
+    "c04141382e2360f2",
+    "4121399c8e5e5a2a",
+    "4f4d0c2c2d1e2c3f",
+    "c9c951307060446c"
+   ],
+   "a": "RUvWhynRoGoaGJx0JJeVakp5S0S0rSkTGbrWzONYySvw4bkoLn1bupS6xUcShDpejLoUs8sIbt2RFtVqbnzFyp41uswCMZTMp85RmUsnsJZSrnunr7BV2b5bm7zFUz70YwvFZs2VMmaOM3THY8hT1LRLaiiti1q0BrSbWhxtU5ZzK+whi1JWUYGt9kyIayUQStxZ0zU6rdVeLYPSeCpV1aLx/WyyqkpXzY4xbGuqCtmdS+a2XYvrabLVysVke5W0Mj5qrDRh0UNVmC1tVUtXs6aeK9PW4Ktb0HzWNiQr0ZYyjI3c6mPV4zuV5CASUorqiV3HipuWdOnVrCxKVpzVqyTWxisbMiXljEb2uA3nIUVb5pRCCrFtjLZOhjtpxdI4TteRLjmPfnBVn4K24YGZrWAmD1mQKrPUSTcFV5i9ymu61A8qpal9qsRE61nTpTUBQt/BSNRaFpo7tZm21GCrnqQlO8UwFm+tOJvCSEEYHFczZsfkW4uwUmmtjaqUXe6qx1Rpupw0UluxyU4iOImqNVeStOXaZGMSrCyMWjWVMqvdhIspcFAbWhRTz63CnoS0a0/K1Jxps9lZoayat2K16WqUHW2m2qxPyzZBxUY7tf1WKCmXjQ4="
   }
  ],
  "ready": {
-  "cid": "17959189653085116",
-  "post": "ig/reelvaultru/17976878289144445",
-  "caption": "POV: Решил сбежать из тюрьмы",
-  "at": 1798055037.961373
+  "cid": "17959292919085116",
+  "post": "ig/wedmydblya/18123482456116738",
+  "caption": "POV: разбудил батю не вовремя",
+  "at": 1798090962.1676745
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -10270,6 +10333,7 @@
   "ig/lampkrug/17920731879508530",
   "ig/reelvaultru/18114265631135066",
   "ig/reelvaultru/18650650855005773",
-  "ig/reelvaultru/18098382572133992"
+  "ig/reelvaultru/18098382572133992",
+  "ig/wedmydblya/18148908388613640"
  ]
 }

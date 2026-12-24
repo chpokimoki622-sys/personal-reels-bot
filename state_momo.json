@@ -337,7 +337,8 @@
   "ig/reel_flux/17982575316128213",
   "ig/kinodavalko/17974843035175259",
   "ig/lampkrug/18096588434524287",
-  "ig/moatdipamir/18664903147010465"
+  "ig/moatdipamir/18664903147010465",
+  "ig/kloperisos/18139776505674471"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -678,7 +679,8 @@
   "64d4c4aeaee66c78",
   "e0b018189cbe368e",
   "d4962c6622d974b0",
-  "8b99d9ecc4e83a1e"
+  "8b99d9ecc4e83a1e",
+  "879e2e6e77b66733"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2885,71 +2887,23 @@
    "media_id": "17921252217510660",
    "link": "https://www.instagram.com/reel/DhTTeZczt-8/",
    "time": "2026-12-23 19:41"
+  },
+  {
+   "post": "ig/moatdipamir/18664903147010465",
+   "media_id": "17901742542418576",
+   "link": "https://www.instagram.com/reel/DhTavjDxFI5/",
+   "time": "2026-12-24 05:41"
   }
  ],
- "token_checked": "2026-12-23",
- "runs": 297,
+ "token_checked": "2026-12-24",
+ "runs": 298,
  "ready": {
-  "cid": "17960868102055818",
-  "post": "ig/moatdipamir/18664903147010465",
-  "caption": "POV: решил рассказать жене о пропущенных",
-  "at": 1798055426.8433986
+  "cid": "17960961612055818",
+  "post": "ig/kloperisos/18139776505674471",
+  "caption": "Когда приснились сосиски",
+  "at": 1798091005.14547
  },
  "frames": [
-  {
-   "post": "ig/smeshnyavki.01/18122465303326024",
-   "h": [
-    "52f38aa0306c4870",
-    "6e60e08040606012",
-    "6e60c0802020236c",
-    "6e60c080a0a0a0a3",
-    "6e60e08084464657",
-    "6e60e0203c3e3c1e",
-    "6e603818989e9796",
-    "6e60e0e0f0e0e038",
-    "6e606080a0909860",
-    "6e606080e0a0c8e0",
-    "6e606000c080c8e0",
-    "6e60e000c060a8c0",
-    "6e60e080c060a8c0",
-    "6e606080c0c088c0",
-    "6e60e000008088c0",
-    "6e60e0808080c8c0",
-    "6e6060008080c8c0",
-    "6e60e08080c08880",
-    "6e606080c0c08880",
-    "6e60e08080808880",
-    "6e60e08080808880",
-    "6e60e08080808880",
-    "6e60e08080808880",
-    "6e60e08080808880",
-    "6e60e08080808880",
-    "6e60e08080c0c8c0",
-    "6e60e0c0c0c0c8c0",
-    "6e60e04060e068e0",
-    "6e60606060e07060",
-    "6e60e02020307060",
-    "6e60602020307870",
-    "6e60602020307830",
-    "6e60602020705810",
-    "6e60e020a0305830",
-    "6e60e02020305830",
-    "6e60e02020305850",
-    "6e60602020307870",
-    "6e606060f0707060",
-    "6e6030396f1e3c3c",
-    "6e60331337270707",
-    "6e60311333371707",
-    "6e603a1737370607",
-    "6e683427272f1e06",
-    "6e683427272f1e07",
-    "6e683427272f1e07",
-    "6e683427272f1e07",
-    "6e683427272f1e07",
-    "76e03426372e1e06"
-   ],
-   "a": "yJGt7lpxa6s0VbcOXLVraU9dkoqnWky1J1WRRkagXqoznS1JV+VuNtNFSDzeSiurJZWcuJtqQ53aUlyDJWWxfGnVynqVT1OZvPpOcpnMdtXqqrcVGa3IQm23sq1YWKS2WUjbkqRUS8HgOpV6KjVtsemKkXNmlJ5Kc2OjkfEdrWracnZpwzG5wk8fZ62Y0GbCmTVHjEM6oX2WjmlxzIdUpmt9SlLcijl1Z3ZztVJKnKqtVqcxmsWUbEk9oTwnc9SK2MqtVXNhSpq4dZaOmRhCOinN1rTa6WW3UHJpW56u6vKnRUnVVBqqttUpE42KSjXVliKMlSOlAy9N0S5MyjolddyKlioptSW15dDLY11tGtq7q+1kTFKycri85plPOHdknpphfTo126LEXlFatqGhV1oY61cMAqq12Q7WarPRqa21lEZaKW2ziUVbHGVOorIsn9ZrFDQ6lu4btSiclU6UUWgkk+jttmYpOV9iTEWrw2Att1obLbVVYsoc"
-  },
   {
    "post": "ig/smeshnyavki.01/17920530927499271",
    "h": [
@@ -11366,6 +11320,38 @@
     "3128383898cca19b"
    ],
    "a": "V9l0nchMNVl1UlK2qUtVMlIlKdhMc7aojCVSWqvOqTFUdivNNbrWZsswLb2Uymh5SZ60BxRGynkkz7WyqDdVNKolrotVmMjMk5OtImvJ1hq020rlCou0cCLcW6Oj65FcyMyHY3Or9VSNrXVbZrabczIeo6mIWqyqipVJWbVoU5YuVYsqVPVlNqvpVU1uzUqsKfrkMVaZmwQK39TwNU3Whrl1K5nNB7JKRJ/RcbYaaqpPReuRqbWUdtYKCbR2VghF7ZxHI9pJi6NWoW8VuFqS3CVTZra7tw=="
+  },
+  {
+   "post": "ig/kloperisos/18139776505674471",
+   "h": [
+    "777f474ce7e7bfa7",
+    "2f6ecfcfa7a7e7e7",
+    "7e4ececfe7afe7e7",
+    "6840d8c8a08cccc0",
+    "3068e4a4e046e6e0",
+    "3246e6d3535373f2",
+    "67e7e7733773e3f0",
+    "6f6fe773737373b2",
+    "3befe7e7777773f6",
+    "bf673373393b39b9",
+    "3f6f677773737373",
+    "07373f6f67677777",
+    "0707073cdeceef6f",
+    "0707032c7cdccfee",
+    "0707032c3eceef66",
+    "07072b78bcbcdedd",
+    "076c9c9c9fcedece",
+    "dfcfe767e7e7e7e4",
+    "676060a6e2e0e0e1",
+    "e7b3b3b7e3e2e0e0",
+    "e7a3b3b3b3e3e2e0",
+    "1a7171796c29a9b9",
+    "079f6767737bbbf3",
+    "83169f67677377b7",
+    "0303dff7373b3bbb",
+    "4f03cf5bb3391d59"
+   ],
+   "a": "FmPu1MG4NSwvpF5bimdlDBr0bGBz26R2W+mMGdMUTCOkjlZrsMeoVV6kppkNpWk62O5oZFA7R8UrGaRWCiG0mpM4S9F1qspyPIxRXWLsmxZ4101bnq2m9ceqmlV3isp+JaW4lVMqMYp8YaRKbtQrs1VEmJlSV50o6/1MwaOWZqNSLBd7rl2ehlQp66IhRx0d1rJrUhFUIZN4TdaimKxa262sOR2thaZIu2bFOOSGZ2mxI5CSbU201cqqVitrul5StW1qraZSnKRRWQ=="
   }
  ],
  "short": [
