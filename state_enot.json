@@ -11,7 +11,8 @@
   "ig/wedmydblya/17972177748219050",
   "ig/kinodavalko/17997673145843816",
   "ig/bambucorne/18082358657448323",
-  "ig/drakon_v_drakone/17907085890375146"
+  "ig/drakon_v_drakone/17907085890375146",
+  "ig/gabrielriley590/18201293695397432"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -25,7 +26,8 @@
   "0380083c3c78311f",
   "3313123031b55cac",
   "f49292923333321a",
-  "f0f1e1f169636165"
+  "f0f1e1f169636165",
+  "8d6662e2c8c0c343"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -113,9 +115,15 @@
    "media_id": "17919405219475172",
    "link": "https://www.instagram.com/reel/DhVPggHJKza/",
    "time": "2026-12-24 14:41"
+  },
+  {
+   "post": "ig/drakon_v_drakone/17907085890375146",
+   "media_id": "18199985758402159",
+   "link": "https://www.instagram.com/reel/DhVdCmKJSKg/",
+   "time": "2026-12-24 16:41"
   }
  ],
- "runs": 11,
+ "runs": 12,
  "token_checked": "2026-12-24",
  "short": [],
  "frames": [
@@ -594,12 +602,66 @@
     "f0b0b4848cccc4c0"
    ],
    "a": "qumYdkIXqRRcoipEyFpftTfp2pZRxCpqLXzUgrtd6Womt1ZHUtytilmJKG2rstWyqlRWrevqldJITCU1Wuv91LKMD51jY1K43TdIZa2ak/pmWaukVF5VFiaJnhZd2hMlryRSS60yVK1qE1RquZRmyklkpDaQsItIJ5Jcq+5EnVdbx460mDRn6nKLmB1DMjHLbFmzjEJpx5AkU1Vq6p+dOKqaRBfWeFittZpdJaLJJZzMyoFySrK1S7qOVc0rU5VoWh7spyHntdpYnxJS7WmutWGLWiYjfS5r1tD5prWEhpQ1Q1prp9XenumEtZVLcpxUUytrq2MdlGxjJ3GF3GqaajGVraXWmLomT0m3DSssVJO0akqtlGF7Wi7GXQCM1Ujr5zp6HpQmY8tptbZt23ZSGp/4B83G2Cg7uWOT4k49jJUhzpPK3lpYp2xok3PtrHFnvd0LEoa9nXhiz93nY5LciKtkS7eKKlTVt2lolrYsTVOr1FYpKVyWYm0typ42S0mVNmrU3eqtDHcAAPHUtqGWKq1ZaaMa7dJqY5Y3Ja2z1FxpY5K0cT5Grc1HqQprdVSTt4pLbci2lzbZti3zt2re3C49VGk="
+  },
+  {
+   "post": "ig/gabrielriley590/18201293695397432",
+   "h": [
+    "e3f1b1d1908484c1",
+    "c3e1e149a8298981",
+    "c3c3c19190502180",
+    "c3c3c1d9505831b1",
+    "c3c1e1c9d8583919",
+    "c3e1e1c988a889b9",
+    "c7c3c1c950585971",
+    "c7c3c1c150585931",
+    "2361f1e4c4c4c4c4",
+    "63e1e1e1a9a88888",
+    "67e1e1e1a98c8c88",
+    "47c1e1e189888899",
+    "073160f8d0f2e2e0",
+    "076160f890f2e2c0",
+    "0f2361f0e4ccc4c4",
+    "072160f0e4c4d4c4",
+    "87317070d0c0c2c0",
+    "87317070d4c0c2e0",
+    "87217070d4f0f8fc",
+    "87316070f0f0f8dc",
+    "872160c0f0f0f0d8",
+    "872160f0e8f8d8cc",
+    "0f036170f0e0ccc4",
+    "1c0ec3e1e1e18888",
+    "381c0ec3c3c3d010",
+    "c0c030389cc6838b",
+    "e0e0f0381c86c692",
+    "e0e0b0381cc6c29b",
+    "e1e1733b1d878686",
+    "e0e0783c8c86c6c2",
+    "1e47c3e1a984c4c0",
+    "1e4fc3e1e1e988a9",
+    "1e4fc3e1e1e988a9",
+    "1e4fc3e1e1e988a8",
+    "c789383266a4b0f0",
+    "8719307464e4f2e0",
+    "8719306464e4e2e0",
+    "8719307464e4e2e0",
+    "c78731706c48e0e4",
+    "0e0f63e1f1a18c84",
+    "0e0f63e1f1a0c494",
+    "0f43e1e1e488ac84",
+    "0f63e1e1e1a8ac8c",
+    "0f61e1e1a88c8484",
+    "0f61f1f190d4d4c4",
+    "0f61f1f188c494c4",
+    "0f63e1e1a08c8484",
+    "0e43e1e1e78fafbe"
+   ],
+   "a": "SblVjJJrtZdKg7W44fB2jkpHlRFqpjXLdUzKQJzRm6sqvuw4FbN1RdpmKp3Zs7WYSg2x5s7LVbRKTLXF1bIqMVpOpSm21Nn7ak+1PGqWOpbPyZUjK1YqnEqv6hitQ7Tn250snvURsvuVvO1FWsamPG1ZlmYZz2ez0mCuLBez3kY1l7NobKbJVjVtmo5mspO3qIlSpzVz7ZzEg6r/OvZWGfh4z5DncUsuFL2yIlbM4UvsNjk1skYYqzXUzVmycmW9Klq0Z6XTVUorNeScziHc0iMpitLyLG1HO7nXTCllJNMV3+og1EtTVmKhVLypc63ZGhtvsG0rkXjmQinXc71loo11sOo6V5WwRKpL3ZIyZc/anOVSylI2pT70rCJTy0mCtGyZViI5mN5NsxqGTRylcFbjW0YtmItTVjSljq1NE3NWHFLj6Sip1WneFk4wNsWpmjxRY7rTRmadkcNOMjWSMY1ObRO6hpWelWSqS1oRSewaUyqtlJdWfStKy4EyK21E5bwJlwsH9pwqzV8rNfC0JInJyls1sjJP7QhUtWoOq31mxpJVk4klUVqqOrVlKPXAMLeaalqlRZw1f6yT0mBqsaV/Cg+tt7WeQlmVA06Syk8ZzhUg8qQt3/Fk"
   }
  ],
  "ready": {
-  "cid": "17930524149241188",
-  "post": "ig/drakon_v_drakone/17907085890375146",
-  "caption": "Когда парень не понимает слово \"нет\"",
-  "at": 1798123731.185973
+  "cid": "17930555679241188",
+  "post": "ig/gabrielriley590/18201293695397432",
+  "caption": "POV: мама звонит напомнить про работу",
+  "at": 1798130775.534325
  }
 }
