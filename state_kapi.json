@@ -197,7 +197,8 @@
   "ig/reel_flux/18145204585525973",
   "ig/moatdipamir/18123117044151564",
   "ig/wedmydblya/18125472275519663",
-  "ig/reel_flux/18019274618975866"
+  "ig/reel_flux/18019274618975866",
+  "ig/drakon_v_drakone/18115477310210525"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -397,7 +398,8 @@
   "181aae2e07071931",
   "cc8c336a58dde073",
   "1998bdede561590f",
-  "26e6c69be8cece64"
+  "26e6c69be8cece64",
+  "1e362636170eda47"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -642,7 +644,9 @@
   "ig/wedmydblya/18181447312455105",
   "ig/wedmydblya/18662547238015903",
   "ig/krugooc/18102692714661641",
-  "ig/reel_flux/18129990361657499"
+  "ig/reel_flux/18129990361657499",
+  "ig/bambucorne/17882583978634333",
+  "ig/bambucorne/18126421538080240"
  ],
  "posted": [
   {
@@ -1766,9 +1770,15 @@
    "media_id": "17950198515365500",
    "link": "https://www.instagram.com/reel/DhU5_x9OCrm/",
    "time": "2026-12-24 10:41"
+  },
+  {
+   "post": "ig/reel_flux/18019274618975866",
+   "media_id": "18097152425224975",
+   "link": "https://www.instagram.com/reel/DhVA6laKUNd/",
+   "time": "2026-12-24 11:41"
   }
  ],
- "runs": 193,
+ "runs": 194,
  "token_checked": "2026-12-24",
  "frames": [
   {
@@ -10459,13 +10469,57 @@
     "8696137138ed8fce"
    ],
    "a": "S5WqCq3wEA9Tbafi+YRMmbL0ZHytr1bpW2ItW6y0rYpTyVY3VmSbiqmwKyPUPDTemSmzjWzlU7iu5sRWcrMJmRMFixZmKdziaTWzmZBCTmVI3bEdZhiXAphtSeW0TFr9TDnsYrbIpdhFN4ss94hGTpmxmaE9jiaPliBJ/Ww6l+LSRGjfdsKqqVE2BV2qo6R8UkdTVrXQKRuaNnVqlpXT7C6drHRTrQkhdnJWrVv0pVpNgUs+jf3SgTbg3WudjCVTQmOtjeICoSlGPha1rd47LcWCLOVDUcwWM+HY/jMqJ0VaspQ6bs/MZLPLSBvzpbR+3FquB5egsUZDm1g6OTWaTafk1ApIuyWFCGu2ZsdYEIJZmSRuxtuJbDqPtOIlNhmVp55Oep1UcqtbO91NrYp0jalyVqCSZrVybwWU2mkFN7XYalZTleJ1gqsbVlWlzom4KCtqVdi4s8YnLVjSXtOncFgtseansiRt2JJ05aZFFRzL4kr7tlxTMk7OspBsaQ=="
+  },
+  {
+   "post": "ig/drakon_v_drakone/18115477310210525",
+   "h": [
+    "c7c76777061c3737",
+    "e343c3232b070e99",
+    "e36363333b030e19",
+    "e3c3d36b6b471e9b",
+    "c393c363ab071c33",
+    "c3d3c363eb071e33",
+    "f1e1697135010f0f",
+    "f1e161633131030e",
+    "c38382c6da879e3c",
+    "832286c6d207bc33",
+    "030303838b0fbcb3",
+    "131383cbcb879cb9",
+    "335393ebcbc3cf4e",
+    "062606960b1b3838",
+    "99090d4c5c71e9f3",
+    "c3c3cd58b4e9c9f3",
+    "030d18b4a4c9d1f3",
+    "9f0f1b31694993e3",
+    "ff3f1b31694993f3",
+    "ff3f19393ca9d9d3",
+    "ffff5d18b4a4c9f1",
+    "ff7ffd58b4a4c9d1",
+    "ffffef58b4a4c9d1",
+    "ffffff77bb8dd3f3",
+    "ffffff6f33c9c3f3",
+    "ffffffff338987f3",
+    "ffffff7fb3adc3d3",
+    "bfbfbfffc9e6e1f9",
+    "1f1b1b5b591c1c1f",
+    "61411101c1cd6161",
+    "4646d29204a03310",
+    "ccc6c692260e3131",
+    "c4464692028e3110",
+    "c646c2920686311a",
+    "c6c6d29206323318",
+    "c6d692320a313118",
+    "2c24644e1c613530",
+    "ffffff7bada7d3d3"
+   ],
+   "a": "h9JuSrTlVGobXV1qprbWzZV8Bd3SAiapu2atmGQRVtGrHKWlUMmuZjSnytwVd+ZkmYkxCnX7xlQqLdlZPrRLoqvVVAR8kZJyLA3T2qu0rQkyc4tvxJRy/e3zztWNqloasoq1bUizbIWjfUFanuohtVBX0M7WEasi1WgppdMSVtG5ZGUoilJINZxuScmTEm7cbQkn5ctTNbjKVDLqVArJVSnVkq5lOmnkmkOW82qfnFJOidIMbFtK6+KW6pXZaD6jlVLF3ipslksjs21EnVQtJYuVViJZ6prOBphzE2U1jqWzCkRaI2N0285akIuoZrTYWVQ9lqYiW+mEr0xC65m4pO2SUmuR2O5PXWKiFg2JUaWuaKYjcvnNTJWi54VKI2KXGkxtDtKmLVVnebiz"
   }
  ],
  "ready": {
-  "cid": "17959355775085116",
-  "post": "ig/reel_flux/18019274618975866",
-  "caption": "POV: подруга рассказывает про хобби парня",
-  "at": 1798108985.724465
+  "cid": "17959374654085116",
+  "post": "ig/drakon_v_drakone/18115477310210525",
+  "caption": "Когда аргументы зоны",
+  "at": 1798112582.9802232
  },
  "short": [
   "ig/lampkrug/18179101348457238",
