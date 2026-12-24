@@ -171,6 +171,15 @@ profiles:
     backgrounds: backgrounds/momo
     cover_file: brand/momo_cover.jpg
     cover_url: "https://chpokimoki622-sys.github.io/covers/momo.jpg"
+    # 24.12 по просьбе владельца: с GGSel на Playerok — новогодний стандартный баннер, до 10.01 (как у Енота)
+    ad_banner:
+      file: brand/playerok_ny.webm
+      alpha: true
+      scale: 1.0
+      speed: 1.0
+      anchor_y: 333
+      screen_cy: 360
+    min_seconds: 13.5                        # баннер 13 с должен пройти целиком хотя бы раз
     post_captions:
       - "今日もモモと一緒に笑おう😂✨"
       - "最後まで見てね👀🔥"
@@ -188,6 +197,15 @@ profiles:
     backgrounds: backgrounds/delfi           # свои морские фоны
     cover_file: brand/delfi_cover.jpg
     cover_url: "https://chpokimoki622-sys.github.io/covers/delfi.jpg"
+    # 24.12 по просьбе владельца: с GGSel на Playerok — новогодний стандартный баннер, до 10.01 (как у Енота)
+    ad_banner:
+      file: brand/playerok_ny.webm
+      alpha: true
+      scale: 1.0
+      speed: 1.0
+      anchor_y: 333
+      screen_cy: 360
+    min_seconds: 13.5                        # баннер 13 с должен пройти целиком хотя бы раз
     post_captions:                           # те же подписи, что у Момо (так было и в закрытом репозитории)
       - "今日もモモと一緒に笑おう😂✨"
       - "最後まで見てね👀🔥"
