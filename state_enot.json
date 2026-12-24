@@ -12,7 +12,8 @@
   "ig/kinodavalko/17997673145843816",
   "ig/bambucorne/18082358657448323",
   "ig/drakon_v_drakone/17907085890375146",
-  "ig/gabrielriley590/18201293695397432"
+  "ig/gabrielriley590/18201293695397432",
+  "ig/gabrielriley590/18100779746178556"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -27,7 +28,8 @@
   "3313123031b55cac",
   "f49292923333321a",
   "f0f1e1f169636165",
-  "8d6662e2c8c0c343"
+  "8d6662e2c8c0c343",
+  "e6f0dcae26225e54"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -47,7 +49,8 @@
   "ig/krugooc/18140613763670197",
   "ig/kinodavalko/18148837687581287",
   "ig/bambucorne/17883449319562159",
-  "ig/drakon_v_drakone/17895833022457862"
+  "ig/drakon_v_drakone/17895833022457862",
+  "ig/gabrielriley590/18104500763374233"
  ],
  "posted": [
   {
@@ -121,11 +124,19 @@
    "media_id": "18199985758402159",
    "link": "https://www.instagram.com/reel/DhVdCmKJSKg/",
    "time": "2026-12-24 16:41"
+  },
+  {
+   "post": "ig/gabrielriley590/18201293695397432",
+   "media_id": "17973516783219608",
+   "link": "https://www.instagram.com/reel/DhVqdtnghbK/",
+   "time": "2026-12-24 18:41"
   }
  ],
- "runs": 12,
+ "runs": 13,
  "token_checked": "2026-12-24",
- "short": [],
+ "short": [
+  "ig/funasta02/17925660774241034"
+ ],
  "frames": [
   {
    "post": "ig/moatdipamir/18134052518514432",
@@ -656,12 +667,66 @@
     "0e43e1e1e78fafbe"
    ],
    "a": "SblVjJJrtZdKg7W44fB2jkpHlRFqpjXLdUzKQJzRm6sqvuw4FbN1RdpmKp3Zs7WYSg2x5s7LVbRKTLXF1bIqMVpOpSm21Nn7ak+1PGqWOpbPyZUjK1YqnEqv6hitQ7Tn250snvURsvuVvO1FWsamPG1ZlmYZz2ez0mCuLBez3kY1l7NobKbJVjVtmo5mspO3qIlSpzVz7ZzEg6r/OvZWGfh4z5DncUsuFL2yIlbM4UvsNjk1skYYqzXUzVmycmW9Klq0Z6XTVUorNeScziHc0iMpitLyLG1HO7nXTCllJNMV3+og1EtTVmKhVLypc63ZGhtvsG0rkXjmQinXc71loo11sOo6V5WwRKpL3ZIyZc/anOVSylI2pT70rCJTy0mCtGyZViI5mN5NsxqGTRylcFbjW0YtmItTVjSljq1NE3NWHFLj6Sip1WneFk4wNsWpmjxRY7rTRmadkcNOMjWSMY1ObRO6hpWelWSqS1oRSewaUyqtlJdWfStKy4EyK21E5bwJlwsH9pwqzV8rNfC0JInJyls1sjJP7QhUtWoOq31mxpJVk4klUVqqOrVlKPXAMLeaalqlRZw1f6yT0mBqsaV/Cg+tt7WeQlmVA06Syk8ZzhUg8qQt3/Fk"
+  },
+  {
+   "post": "ig/gabrielriley590/18100779746178556",
+   "h": [
+    "e4f1b94dcecfdc8f",
+    "f8ec0c0e4f67cd9e",
+    "d89c26672341454d",
+    "ec8e13736363724d",
+    "f4871b3121636960",
+    "8c0e63d5c7c7c2e2",
+    "ff9f8fbb370fce88",
+    "2e676d5c99034bc4",
+    "19181153c6c1b1f1",
+    "1139136260e9c1e3",
+    "07052e2461d3a163",
+    "276d3ca1e3f27063",
+    "676d2de363e0e063",
+    "a76526b17171f8e1",
+    "a33316d2703171d8",
+    "9f73663098b979b1",
+    "1fe7cd64317163b3",
+    "a7276664f3b3e161",
+    "a9915b4963623930",
+    "9723a524c3cde6c3",
+    "a190b02574703369",
+    "d391243038380e0e",
+    "8b0353d5c7cecec2",
+    "0687878787998dc1",
+    "3733537072391938",
+    "b195a16961636662",
+    "a3936343e3c5cdc5",
+    "b8beaea7e7e13331",
+    "70ba1c9e9e1e1f9b",
+    "e0b89c2e3e1e7f3f",
+    "1c2e27478ca1a3cb",
+    "67c31331b9b961e1",
+    "c6833333b33133e0",
+    "0c2c6e6f7bf3f3e1",
+    "7038dcde5b73f3e9",
+    "b9cee36337d9d164",
+    "61614c4c960c2d1b",
+    "ece0434b8b2f2d0c",
+    "e3c78c2d244c6a3b",
+    "fca7732558b9346c",
+    "bc26632d31e369d8",
+    "c31b19d3c6f0f1ec",
+    "18dcde96a763c3d1",
+    "e0389cb6e7e3e3d1",
+    "f19c8e9373e3e988",
+    "98ee676f99bbb1b8",
+    "f181896869dd1cda",
+    "60e1b30156c61ecf"
+   ],
+   "a": "S6skGqZUWQ1hhUsro3aV1tY6S5WVJs3MKjGV3KyicYvA2lZplpbLvEZ4KzVYqsVaKSXSaEy2o3JI5VqZozNFSbEst8bMtKHSl1vPrTJOWFi1pquyTFkqxRVnrLFtGZNuOJnTlpRpTAWkbMrkorKiWlSF02Q/K1RJh9aqilKrHUVLnUrSZLWpXLIaRinVkq1tLe5a3ddSrA+XdCqttGteeWa+1YJLnBVtNnYOpbFbgeaMPFlZiZEpqlaVl1JOqeyUqlzWk1khXMuSHqW0Su6WdGi4JZXLSlm9pXDESnElypi1SlCzylVOZSulUnYuyqVFWIfddG8xDvrY6qcNWnUp1dXqzqpsVZHqXppsTLOVOZU3puzajWtnrY5AUClrKrTU8U+1tk6qa+Xm9LhKpKrBsjIVLWXQq1P1pkpVsio0lIxaWmW322pSdaU9UtJRjKUrWlwSuKVFTjNTmq3ZluVaVauyWW2MuLdW0Kau2vE5amVM05HKYzUsHs9bZ7VYtqJVVp2lsstMLNmaaia1lDhry4qSdzYlxmlO"
   }
  ],
  "ready": {
-  "cid": "17930555679241188",
-  "post": "ig/gabrielriley590/18201293695397432",
-  "caption": "POV: мама звонит напомнить про работу",
-  "at": 1798130775.534325
+  "cid": "17930580138241188",
+  "post": "ig/gabrielriley590/18100779746178556",
+  "caption": "Когда держишь самое дорогое",
+  "at": 1798138160.4414902
  }
 }

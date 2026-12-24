@@ -328,7 +328,8 @@
   "ig/bambucorne/18122814371603344",
   "ig/gabrielriley590/17906474310378000",
   "ig/gabrielriley590/17931330330428807",
-  "ig/gabrielriley590/17971973712195676"
+  "ig/gabrielriley590/17971973712195676",
+  "ig/kloperisos/17971294625983323"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -659,7 +660,8 @@
   "e4d2d3c2c6c7f178",
   "07d9f074e0f0f1b1",
   "313ce6f898079bdc",
-  "6064f6f2f2e54547"
+  "6064f6f2f2e54547",
+  "b9995819b0f0a8e8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2777,54 +2779,27 @@
    "media_id": "18082425245762316",
    "link": "https://www.instagram.com/reel/DhVqPlpgIjU/",
    "time": "2026-12-24 17:41"
+  },
+  {
+   "post": "ig/gabrielriley590/17971973712195676",
+   "media_id": "18093661646291994",
+   "link": "https://www.instagram.com/reel/DhVw8D9ga4L/",
+   "time": "2026-12-24 18:41"
   }
  ],
- "runs": 309,
+ "runs": 310,
  "token_checked": "2026-12-24",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120450973946617",
-  "post": "ig/gabrielriley590/17971973712195676",
-  "caption": "Когда объясняешь собаке, что нельзя подбирать еду на улице",
-  "at": 1798134169.7320979
+  "cid": "18120465133946617",
+  "post": "ig/kloperisos/17971294625983323",
+  "caption": "POV: гонки на максималках",
+  "at": 1798138022.7481625
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/17985123363135284",
-   "h": [
-    "333333333733334f",
-    "8381101000828280",
-    "c0e538bc2c331a89",
-    "4f8f0f0f0f038a0c",
-    "73f87078fe3f9a8e",
-    "0000480080839aa8",
-    "c7c7c7c7c7c7c6e4",
-    "8b898986c7c782c6",
-    "3434ccecd8a38a84",
-    "99d97b7b7cba98bc",
-    "3938b2b9feba9a9c",
-    "f9f878fc7cbb9a9c",
-    "f8f8d8fc7cbb9a9c",
-    "f8d8dcecf1b7ee4c",
-    "be25b3f26c786c78",
-    "c200406242c08080",
-    "a6e2e264747490b0",
-    "c2c8cce6a6e2901c",
-    "c0cccee662c0048e",
-    "80ccccc4c0840c9c",
-    "c8cccce0e0048cd8",
-    "c0c8cce0c80488f8",
-    "9898c040c80898f8",
-    "c070108c2c1c18f4",
-    "a01119793830e8e8",
-    "11d9783a70e8e8b4",
-    "30727232e0e8c014"
-   ],
-   "a": "raVYjaVyWt3cAaTD1vQj+MkPVieU5nnZY4LyLImetHTYnWs1kspH6lpdoepuubWcMWZim5xmnJRvddjpIxuUxGFLSGuzok11sL5sZduqSFpTS7+L07YkGkrOJSHGsi11tJxrcdcOiP/TTOYWo00148o0lMxYQboyZzqKrDXNStoleZyUYmmhwk6VnHBOSvS0Qy7LyjSVzEQhztpqzvAcba5JZkLWojlVLOXWHmuqneXGKkrRIS04w5QOFjdbmqGZNg013OphzrqMxGlLhjZqLg=="
-  },
   {
    "post": "ig/bersokrug/18105181481071693",
    "h": [
@@ -11339,6 +11314,52 @@
     "dc3c1cd8e3461cc3"
    ],
    "a": "W9G8elMBi6e2a1N4r0httbLGVkzJniw6VuPKz6U0ECFSYjeNrXG03NrGJ7y5Kf5wSMushldtQrbTnZFhqXkte80P1sajjFISLHHJlmtKtnLLxtMyLFk6s1ItqcSFKppKdKekjEfPrWFbh7CyshHWSs2dU5Ku5VdLFrBZaiHXa66fLtbIarFNUzFupMoqx1c1tUqlCDulslKkrW1aZPNeaE01G/azRs1aZq27zRZMTVJuSq2wSflTTTfOSLW36tYyYlbb6q1FUpUtsKVcV5leo6wjWVmVJaduc7WsWraknzxZwxZ9a7utMJZLac45NNZhfIuattJAqTmtPlrL"
+  },
+  {
+   "post": "ig/kloperisos/17971294625983323",
+   "h": [
+    "74bfd7743c1e7c3c",
+    "7838bcbc3c386ad2",
+    "bcb834b82af2e868",
+    "38bcbab2bb6970d0",
+    "c732379796cda9ba",
+    "b2a2e963ca642e26",
+    "c6713ab2b2b99b92",
+    "1c9d583d38041c78",
+    "341e9d58bab8762c",
+    "b51d1a9e982f78a7",
+    "5d86456d4e9ecac3",
+    "c2b2368f6f3c1818",
+    "1b0727dc8c2c9959",
+    "c98c86652d1edef0",
+    "85990b8fa699e864",
+    "a7415c1a9eceaa48",
+    "4cda8b0c0e0e66b8",
+    "d99127c5cc8694fd",
+    "25644ece888d5bf8",
+    "cbc9b9dd929a5af0",
+    "8696d238b7945470",
+    "0e9e1673be901970",
+    "8e8e9672bc981070",
+    "8e8e96533c901870",
+    "8e0e965271b61871",
+    "8e8e965671be9831",
+    "0e0e0c0571be9839",
+    "0e8e8e9673b4d099",
+    "23034341559d60c0",
+    "006068684883dc90",
+    "900d8da5818ec8d1",
+    "a1e169f826c4082c",
+    "103434551b4a8e2f",
+    "d0183a3929189e2f",
+    "6363eba8a664701a",
+    "c2c65658cdc9b03e",
+    "e6c67658c9c1703e",
+    "e6f6d08991717c0b",
+    "f654d9c9c1707e03",
+    "d2fa5474c8e9387f"
+   ],
+   "a": "jSwh2U8uqPJRadrEptnVljlrWxW2iT120sEpKWfNnXY6ui1d+bSkbc96cZ02oZUvSl1XopVlKoqbFV21dGqkUGqtlJZbyqnWneKgWfdqXKWXqiq2U1okldYNLtKVahNx7IycirRUyypaVSVVtanKynmlqlFdHpasqlYJe3QhF5r5EClnHutyZcKTjWzm1E8p2Dazx013pq9ZEfNItqZJG2DInVoTb+SYX62JtSReWc+2eMslLlp1sXNqiZUGSpWnbJI9ZVurzCtjlJzDtEFLsjclrVhKyTUmlNJbj6Q6SVWSjByVtCviqkWlulpxjFZTuuFFrXkSuFrPoVjKp2SEdhaHYTtyTKermTXWJihJVVO4vUbLOiTcUruSTFFqmK1Nta3lsrGWbmkxVu6tqSxeW5AmjbnmpViun1s4Tw=="
   }
  ],
  "short": [

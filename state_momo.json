@@ -351,7 +351,8 @@
   "ig/gabrielriley590/18290387668293554",
   "ig/gabrielriley590/18003694857031034",
   "ig/gabrielriley590/18139608964731502",
-  "ig/gabrielriley590/17954144865083708"
+  "ig/gabrielriley590/17954144865083708",
+  "ig/kloperisos/18188413453436326"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -706,7 +707,8 @@
   "0f133918c8cee922",
   "d0b8f96561c71e3e",
   "d908488481011343",
-  "0f9199968ae07363"
+  "0f9199968ae07363",
+  "2f2a5bcc8a43e31b"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3013,49 +3015,23 @@
    "media_id": "17990845476129451",
    "link": "https://www.instagram.com/reel/DhVqGbYgHHZ/",
    "time": "2026-12-24 17:40"
+  },
+  {
+   "post": "ig/gabrielriley590/17954144865083708",
+   "media_id": "17915226033396504",
+   "link": "https://www.instagram.com/reel/DhVw3wMgSjE/",
+   "time": "2026-12-24 18:40"
   }
  ],
  "token_checked": "2026-12-24",
- "runs": 310,
+ "runs": 311,
  "ready": {
-  "cid": "17961139833055818",
-  "post": "ig/gabrielriley590/17954144865083708",
-  "caption": "Когда пообедал в машине",
-  "at": 1798134124.5012805
+  "cid": "17961153669055818",
+  "post": "ig/kloperisos/18188413453436326",
+  "caption": "POV: покупаешь энергетики перед сном",
+  "at": 1798137880.5592067
  },
  "frames": [
-  {
-   "post": "ig/vikushii66/18123641444519221",
-   "h": [
-    "7f3f1e9f2f777b3d",
-    "9e38383070602232",
-    "869d1ec783030333",
-    "838e9c47c3838111",
-    "8386044fe3c38101",
-    "810587973121e060",
-    "840480c141811058",
-    "800481c1c1011452",
-    "808381c040888666",
-    "878383c2428e9f1f",
-    "87838383831b3b3f",
-    "878383838333737b",
-    "878383838333777d",
-    "87838383c313177d",
-    "878383b363c7c313",
-    "87838383c3e6c313",
-    "87838383438f9707",
-    "87838383038f8f07",
-    "87838383438f8d0d",
-    "87838383038f8706",
-    "818180a3438e8c0d",
-    "7f7e0c9e98b8b830",
-    "e7f0f939697171e1",
-    "e7f079697171f161",
-    "ccd8981800898c04",
-    "8a2190d0708c8604"
-   ],
-   "a": "StlcK+W0VcWEtZWEmSqrZo1UrYgUbT2KajJWW6m1s8yoWfUCydKVCmN1VaxlZZtQog3WKtW6zU5FWepJSSpqlVVKqlOsZFQtWksq9b21tqW1lGpKc1KUVW2yVshLqZRKLKVLKWorssxU0lVLk7TVlGPTuUQlVarUMa21pEdW1VpUk8o5V0lXSZN2XFauKqXEMmYTI6zMLjuyVZTzpc5RNWEqJUq6bFa9TFbrbTOyzkWaVbZYWK7Li6epuDZ3UVNMztJKVlSkZUo="
-  },
   {
    "post": "ig/vikushii66/18430314082158068",
    "h": [
@@ -11461,6 +11437,41 @@
     "e0e151000661d8c2"
    ],
    "a": "ZdU2lthczDWz+y2N1eoRWmO1ltvVjltqmMlqxY0wkl1XbC2ztsZxorXaWh2tIlnbrGViBdWSW7OYbEOhaJokR6SsVlmaQ9S5Gpwllkq9RGOVmGrb/zSYtWYMUmu87jUViag5R0/poUyOqnFVqjxUI6mCbHO2XFZEJI1T9Niyllup5JA0C/XOSjFrajGVpptK18zbnG5pN0YtdZGMSq0ua3GS1NStNRpq1IhySUmllOTNXDbClB1rJW3KtqaWJdoxpUprhdGdV3KtqtKwqUFNb7ql9dRK9TarSc7yWOEzNK3TLZZGSc1UuqU0"
+  },
+  {
+   "post": "ig/kloperisos/18188413453436326",
+   "h": [
+    "665f467c048ede9c",
+    "6f6b9bbbab8f1da1",
+    "9bba8e0ec9c41198",
+    "a3b7a6b2e28f0a4a",
+    "8c4cddccc99d9743",
+    "3c742c693c1a3171",
+    "ced39981a5a7e5dc",
+    "c3d371e4e7e9c8cc",
+    "d8624ea79b103466",
+    "76363c683c17932e",
+    "8c2d30b1eb476de4",
+    "b6b6e6b498306203",
+    "415060981890db20",
+    "20b08c0852c9a2d1",
+    "3018d48c0a6ac6c4",
+    "34382c0c09810a34",
+    "a2d461f3484ee481",
+    "cecee2f3f6f899bd",
+    "db53d5b5b56d9b13",
+    "eca9eaca4b32668a",
+    "52d554d6d2e0c644",
+    "273e2d2e26244176",
+    "d919d2b060e39aba",
+    "4859099bc31a960e",
+    "a68696988c842db8",
+    "41656667e18b2f2e",
+    "43656e67f5977e1c",
+    "9c3e193519696c9c",
+    "1a29635cb424bc88"
+   ],
+   "a": "JUWK3OUhVmHymii+lUxJ0SWjkk1VpqdcWs9dL6MZZhHek7J5SUZthi1zlihWZPKSnWmND2ZpqRJUNTrMlXNqexmPWFumJGdoc6UnlZJOTkkwJdjurXDYuVwXsrpZTWxVW9kuQZamKW6kkrY8W+VWEw0EjFUzveuitFyS3ksry+IhjSgZJ5ZnLrlYXHPJobKJsSowZabYVl0rkmku1qgsUbXkSjM75kgJpFJZEc5KtbwWG13FanyIo6mTdrpNRStNt9rVrKSlGmRM0dtolNY+UrapqxJNVZKrnGRRmLRRS6KeXmVtsbU="
   }
  ],
  "short": [
