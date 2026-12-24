@@ -10,7 +10,8 @@
   "ig/krugooc/18160480747477177",
   "ig/wedmydblya/17972177748219050",
   "ig/kinodavalko/17997673145843816",
-  "ig/bambucorne/18082358657448323"
+  "ig/bambucorne/18082358657448323",
+  "ig/drakon_v_drakone/17907085890375146"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -23,7 +24,8 @@
   "f2da5b7b59c1b0f3",
   "0380083c3c78311f",
   "3313123031b55cac",
-  "f49292923333321a"
+  "f49292923333321a",
+  "f0f1e1f169636165"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -42,7 +44,8 @@
   "ig/crugomem/18659428072041696",
   "ig/krugooc/18140613763670197",
   "ig/kinodavalko/18148837687581287",
-  "ig/bambucorne/17883449319562159"
+  "ig/bambucorne/17883449319562159",
+  "ig/drakon_v_drakone/17895833022457862"
  ],
  "posted": [
   {
@@ -104,9 +107,15 @@
    "media_id": "18109055195030288",
    "link": "https://www.instagram.com/reel/DhVB6Z2KSHA/",
    "time": "2026-12-24 12:41"
+  },
+  {
+   "post": "ig/bambucorne/18082358657448323",
+   "media_id": "17919405219475172",
+   "link": "https://www.instagram.com/reel/DhVPggHJKza/",
+   "time": "2026-12-24 14:41"
   }
  ],
- "runs": 10,
+ "runs": 11,
  "token_checked": "2026-12-24",
  "short": [],
  "frames": [
@@ -531,12 +540,66 @@
     "c791b16860756171"
    ],
    "a": "s2ahzVqFtnInbV3H0jhkaqzG019teacaWmWkul6vzdGL7klbtuGh+FsVJE1T5q0RVs9ThKEiSburJuQRhuW5K3qS2FRMubeGLHlbZ5OSWpVsSVIdp7Jth1mNLKumTNM0Tek0Cqb1V1Z7mkwNmsNbypZqM6UsBTGhyUqmdLKLUgnLsMvao3YwjWQU2spR0rRNUS0xUpbKaa5amrNxJKWpRSrmwmm3ll2LoyXE4qztswRkHVPqW7pKWuudRdkRqignpFRZskuNssbta4Sq2hZcW7OoPCaj+eWUSmumcDV2XI/Swgkxpl4Wq4pzc2uMqjFVjMUpqVqyU14pE82s3AK4lbfpW3lchewKrKZWbSbpobqyRE+NJXfaipb9a+LJEhxlJauS6WVcyWa1kbotU3WzNLkWZc2cMi2NAka5IIqJolESHk3ZrZQ3hotyXKVpoaRyKktaDaX1Wy2TgrM2Ttln9JhiTBlOla2SUkXlbLPCXZ2mQoq0We1aLbfSTHlbj5YLWZTmY+JpHq89RpyZYlIbKccWRo0p57QZIXXMyucKsXlJZcyqIdW1jUhWsqkGZ8f4YrlVJg=="
+  },
+  {
+   "post": "ig/drakon_v_drakone/17907085890375146",
+   "h": [
+    "f0e0e4e0ccc9e1c1",
+    "e1e0e2e0c4ace0e0",
+    "e9e0e2e0e4ace0e0",
+    "e8e0e2e0e4cce0e0",
+    "e1e0e2e0e4cc60e0",
+    "e1e0e2e2e48c60e0",
+    "e1e0e2e2e48ce0e0",
+    "e1e0e0e2e48c60e0",
+    "e1e1e6e0e4cc60e0",
+    "f1e1e4e2e4cc6060",
+    "e1e0e0e0e4ac60e0",
+    "e0e0e0e0e48c61e0",
+    "f0e0e4e0e48ce1e1",
+    "f0e0e4e0e48ce1c1",
+    "e4c0f272304bc199",
+    "e0e1e4e0c4e1c1c9",
+    "e0e0c2e0c4c8e1c9",
+    "e0e0e2e0e6e460e0",
+    "e0e0e2e0c6e46060",
+    "e1e0c2e2e4e460e0",
+    "e1e0c2c2e4cce0e0",
+    "e0c4c2c8c898c981",
+    "d89898909031d185",
+    "989898909031c185",
+    "d8d8dcd898b9c1c6",
+    "d898d8d898b9c1c4",
+    "d99898d899b9c1cc",
+    "919898d899b9c1cc",
+    "c9d8d8d99991c0cc",
+    "d998d8d999b1c4cc",
+    "959998d191b3c38c",
+    "959898d999b1c1cc",
+    "9599d8d9d991c3cc",
+    "c5d9d0d8d999c1cc",
+    "c1c1c8e8d911c1c1",
+    "e5c0c8f0c819e1c1",
+    "e4c0c0f0c819e1c0",
+    "c5c0c0f0d819c1c1",
+    "c5c0c8e09811c9c1",
+    "c5c8c0a09811c9c1",
+    "c5d0a8a89831c981",
+    "c1d088e89131c981",
+    "c190a8e89131c981",
+    "c190a8e89131c981",
+    "c19188e89131c981",
+    "989898a8e4e43860",
+    "7858c2c2c6e670e4",
+    "f0b0b4848cccc4c0"
+   ],
+   "a": "qumYdkIXqRRcoipEyFpftTfp2pZRxCpqLXzUgrtd6Womt1ZHUtytilmJKG2rstWyqlRWrevqldJITCU1Wuv91LKMD51jY1K43TdIZa2ak/pmWaukVF5VFiaJnhZd2hMlryRSS60yVK1qE1RquZRmyklkpDaQsItIJ5Jcq+5EnVdbx460mDRn6nKLmB1DMjHLbFmzjEJpx5AkU1Vq6p+dOKqaRBfWeFittZpdJaLJJZzMyoFySrK1S7qOVc0rU5VoWh7spyHntdpYnxJS7WmutWGLWiYjfS5r1tD5prWEhpQ1Q1prp9XenumEtZVLcpxUUytrq2MdlGxjJ3GF3GqaajGVraXWmLomT0m3DSssVJO0akqtlGF7Wi7GXQCM1Ujr5zp6HpQmY8tptbZt23ZSGp/4B83G2Cg7uWOT4k49jJUhzpPK3lpYp2xok3PtrHFnvd0LEoa9nXhiz93nY5LciKtkS7eKKlTVt2lolrYsTVOr1FYpKVyWYm0typ42S0mVNmrU3eqtDHcAAPHUtqGWKq1ZaaMa7dJqY5Y3Ja2z1FxpY5K0cT5Grc1HqQprdVSTt4pLbci2lzbZti3zt2re3C49VGk="
   }
  ],
  "ready": {
-  "cid": "17930494134241188",
-  "post": "ig/bambucorne/18082358657448323",
-  "caption": "POV: экзамен на мошенника",
-  "at": 1798116636.9794333
+  "cid": "17930524149241188",
+  "post": "ig/drakon_v_drakone/17907085890375146",
+  "caption": "Когда парень не понимает слово \"нет\"",
+  "at": 1798123731.185973
  }
 }

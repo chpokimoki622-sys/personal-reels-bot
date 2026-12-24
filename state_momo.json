@@ -346,7 +346,8 @@
   "ig/kinodavalko/18034177451681253",
   "ig/bambucorne/18038082989911600",
   "ig/bambucorne/18137631730827972",
-  "ig/bambucorne/18145258801535522"
+  "ig/bambucorne/18145258801535522",
+  "ig/bambucorne/18041004224851793"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -696,7 +697,8 @@
   "42dee8880462d6f0",
   "e0f6feffdf76321c",
   "f0b233131c16360c",
-  "fcd4d3938cc4cc4c"
+  "fcd4d3938cc4cc4c",
+  "f0c2c19399882828"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -2975,71 +2977,23 @@
    "media_id": "18139598434707269",
    "link": "https://www.instagram.com/reel/DhVOxauJD22/",
    "time": "2026-12-24 13:41"
+  },
+  {
+   "post": "ig/bambucorne/18145258801535522",
+   "media_id": "17983170243157096",
+   "link": "https://www.instagram.com/reel/DhVViB2wwFp/",
+   "time": "2026-12-24 14:41"
   }
  ],
  "token_checked": "2026-12-24",
- "runs": 306,
+ "runs": 307,
  "ready": {
-  "cid": "17961068331055818",
-  "post": "ig/bambucorne/18145258801535522",
-  "caption": "POV: жена спрашивает про дорогие покупки",
-  "at": 1798119801.5758476
+  "cid": "17961087690055818",
+  "post": "ig/bambucorne/18041004224851793",
+  "caption": "POV: кто-то испортил стену",
+  "at": 1798123479.1532261
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/17927107830224743",
-   "h": [
-    "7535303436273191",
-    "562e3a1eba6b2930",
-    "3caecc4e47832323",
-    "c446915d49e9b871",
-    "f6d2dada7d1c383a",
-    "f6d2dada7d1c383a",
-    "0f8eac7939b391d1",
-    "2e3a99b3e3e36341",
-    "2d2d9dd1f17361e1",
-    "3716dcd97171a0a0",
-    "2e2c99d1f3636161",
-    "1606c8793131b030",
-    "4513369c9cac2cac",
-    "fcf39b89cd5d5e4d",
-    "fcf39b89cd5d5e4d",
-    "8b47363c9c5c6848",
-    "8e86860663498c86",
-    "0e068717736121a0",
-    "a291c9cfe7d696d6",
-    "2220994fc69694a4",
-    "0c0dd9f37323a1a1",
-    "7c1832a3e7e74343",
-    "9b8e866c3839d1f0",
-    "606076263377276b",
-    "e0e0766773272beb",
-    "8ec6343899595878",
-    "381bd3e363e3e121",
-    "331332332dafad49",
-    "331332332dafad49",
-    "1c93a3e367634165",
-    "3cad91f162636161",
-    "2c29b1e3e3e34141",
-    "735763e3c7c78789",
-    "636262c9a98b0b4a",
-    "696961c282921695",
-    "44564e8f8b2b2a06",
-    "8282d88ec5dfd6d6",
-    "6c28aed8d1716969",
-    "c5d5e5c38a8a4a4a",
-    "95b543c3ca8a4a48",
-    "92b5c18bca4a4119",
-    "92369ac8c68795d7",
-    "e792363298566725",
-    "51629e8c8c0e8e86",
-    "066ce0b0f1756565",
-    "d3dfcc8e8eae8ea6",
-    "f2f3636171385cec",
-    "9399ca0ac2cce9c2"
-   ],
-   "a": "mHo3odoWKAkV1coVacskYpy0ZkmZKsNUD6/o1LWqaW/s6doUNp7WI0vUpPqdbQuXys60cYkYrYQ2tlph+kqNOay0UWshVd6aam01m9IkLVutWFJkSZGTjm3Kp9HQ5C61VTI6maVWRZTbRaa6Sc6lJ0qVNBqVhc2Ray6qxrZZ1GhT2TyinQVS3q2azWVpYZTyVJ2qLQrSanHVlGXOvGPPrFp1G5u6RU9muarEmafdrabuHFazW16pzlXV6uKpsBaeKitRZZSvqlRTamgt2iWt0hZtVGpKmerRVUsanSyuodVOqbaWNmrJNcvWNViSo0vWBadaTbWmtVPakKSak4kz0s40KSf0mE1YpqZYc3QPq5QM6bRd2rJHbE1LuJTLRBYro1aYNcYSbc3Woi2tsIHaUK1MV631NWJKVrah2UqGulolrcuimFaQXm/hqmlk0mnK2J0jL5RlZS2QWk9lkrKlzSljZFuUnNIpqZYV05RsK25SzK0xbaMiW9WoMu7MVKWxSpfaSp2XZy0="
-  },
   {
    "post": "ig/bersokrug/17999530688841470",
    "h": [
@@ -11434,6 +11388,60 @@
     "33f6d25c0400010f"
    ],
    "a": "26ZGXSgp5taHe9hcXCipw56RGU21gkO1nHoyVY31c0uqsUzfrnZTHafKTqeZhLFyaVqmzlkJkyBKlTQNaXGVrLuFScpK14ozrLZLbTHKJ7XsbVZ2qZy3zckqkhIUU2p1W8xtOVpazNp0UfIyZmSIi7Qkp3RfVEzJVTIyJhtRLDmsnCp1tVIna6mvajq01ts0VVuJsbTuTmltzbpSTTlqvzb2UU3sqVPXpCGJjW9ltFZoy1pareRQo2gdl0KXtglJ7lbTOzSkKmIsZcTWs7F7yzWVUGrm1Ys2y5xMaSeWbbOkZFrTpSxaa6+wdlXcilOcuG2DJr3OSzVkV4k5Wc1eWpZ6TKoLNeQRR231k0nuHtELe1JOpJKxFuy6Yk2pkibMmaaNGVJT2zMSxatiVr6p0lKlrbdd2qVt"
+  },
+  {
+   "post": "ig/bambucorne/18041004224851793",
+   "h": [
+    "f1e16aa767a72548",
+    "b2c3c1d1b9892466",
+    "604ccdcd4c07294d",
+    "b0183898980f9be1",
+    "1258786868799b19",
+    "c8c1c5e1c0c06426",
+    "187861636260616d",
+    "7cbab59c91d3e1f8",
+    "fcbab68dd161cdcc",
+    "fcbebed1e1f9d878",
+    "fcb4bcd9d3f3f879",
+    "e6fabce3a7e378c8",
+    "19ade96864303018",
+    "361253104c8c8c88",
+    "6307078b03076564",
+    "38588c5c2c3e1324",
+    "8391989892929a9e",
+    "603018100000009c",
+    "3cf6f7ebe1d89c9c",
+    "6ab6ee6be0dabe9c",
+    "bcf6f6f8f0eedecc",
+    "def67afdf0eeceec",
+    "efbdfd7abdf3e7f3",
+    "023183939f8786a3",
+    "1c2c0c98582e9ed6",
+    "3030307060b87c6c",
+    "f83c3898dcdcd83a",
+    "70713131b9b9b279",
+    "fffdbc38d6c78732",
+    "cfa361e08c8e0fe1",
+    "80181c2e86164d0e",
+    "c791888c1c1c5fcf",
+    "808c1e0f37713f1f",
+    "c08c8f8f3319179b",
+    "8696e6f6b69e5c9c",
+    "83838b82878b0703",
+    "74303066f7526e96",
+    "6971684de757dc2c",
+    "f1f4a666e5f3c38e",
+    "616171fbdbdbbede",
+    "20207079d9edaf8e",
+    "c083190c08283e3d",
+    "0197191c49586cd5",
+    "8338387830909c6c",
+    "7ef8fcffbd3c3839",
+    "e4a8a4a6a6c38990",
+    "3e3e3e3e1e3e00c0",
+    "480f4f1f3f3e2243"
+   ],
+   "a": "PtnaUaQtW6MpL9SlbCTWc7vaC3lUxrQWW6tbJUp5ovHlUQqdRWisR1u8UdOUcRpHq49MTGsxlaaaa2uYVXE1DfHmWxk0SSncjj5JsbbqUwza2KcnJLZq4ZpOlKNTVazUNbGpK0ucltlWcqvVqbNMFrb5SQyVThaD61jCoqVZGmfR6iUMJKbIZdMRMw2k7W+/lGDST0mVFaqrmJRsEnVF5opjNdjVuyqUw6mtoo19Yq2k2FYK3PNJx7a8W2MqummVlmZW6akdLa4WYbUJqUNroaiuq7TWYtVDpTEquTuMi9pU5bCbRZZ6a4sUt3meQ4a57UZVOZqz1jGVk+osm09VrWo4qmBpxpQxL02dp/RWw6NuIV+xqp6BTGYlSU2daCqywskUL2xE63Cx8daZLT2bhpVGVjnRxaYfTY1Ctzxm01xrqyl31rGTZimJVFZV5ZOfVM6qNE0hu1PxsreVzmqtVUxVM6u3thGS+kTHbTBUzcmkJ8mjU3OsZnuNHE+exKsbbKDW0Sv7VNzSceamEsw1MYsjxoapWfXYVi48wxsTqsyJz5UirdNMzfq2Gitx3MIm1bm6YkunTB2jSlWuQ9M6UbVDaqdmHKp4HXBVkyrvys65DHeJRFGrOHU3"
   }
  ],
  "short": [

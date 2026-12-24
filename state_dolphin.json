@@ -324,7 +324,8 @@
   "ig/vrumkrug/18153218191570584",
   "ig/bambucorne/18135983311694849",
   "ig/bambucorne/17963114628297245",
-  "ig/bambucorne/17918695140590119"
+  "ig/bambucorne/17918695140590119",
+  "ig/bambucorne/18122814371603344"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -651,7 +652,8 @@
   "61989bf9e0eefc79",
   "cfc1c666a58d680e",
   "f1b1b2342c8d8c90",
-  "f0aea6a68e9638b0"
+  "f0aea6a68e9638b0",
+  "e4d2d3c2c6c7f178"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -957,7 +959,10 @@
   "ig/bambucorne/17948503284091777",
   "ig/vrumkrug/18153218191570584",
   "ig/drakon_v_drakone/18657944605046651",
-  "ig/bambucorne/17963114628297245"
+  "ig/bambucorne/17963114628297245",
+  "ig/bambucorne/18115837046333968",
+  "ig/bambucorne/18032779823936715",
+  "ig/bambucorne/18066072161537726"
  ],
  "posted": [
   {
@@ -2741,43 +2746,27 @@
    "media_id": "17900679105684711",
    "link": "https://www.instagram.com/reel/DhVPPcApit_/",
    "time": "2026-12-24 13:41"
+  },
+  {
+   "post": "ig/bambucorne/17918695140590119",
+   "media_id": "18118878559864943",
+   "link": "https://www.instagram.com/reel/DhVWF1ww77H/",
+   "time": "2026-12-24 14:41"
   }
  ],
- "runs": 305,
+ "runs": 306,
  "token_checked": "2026-12-24",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120375334946617",
-  "post": "ig/bambucorne/17918695140590119",
-  "caption": "POV: У тебя финансовое положение",
-  "at": 1798120091.4980395
+  "cid": "18120394996946617",
+  "post": "ig/bambucorne/18122814371603344",
+  "caption": "POV: объясняешь бате устройство машины",
+  "at": 1798123554.6297293
  },
  "frames": [
-  {
-   "post": "ig/kinodavalko/18106548557641861",
-   "h": [
-    "c1b031f36c3c27a4",
-    "c3f1b7734c688784",
-    "cbf39763c06a2d85",
-    "75795753602185c4",
-    "f9d9d753482b85c4",
-    "e9f9d753402385c4",
-    "1d9d093310d94564",
-    "0c9c8d795ac86532",
-    "199c5f37b490d9c4",
-    "31b92d6d28b0d184",
-    "1d9c5d33b298c944",
-    "1c9c5d33b2984944",
-    "0c9ea9399ad84564",
-    "1c9d5b3392d86566",
-    "39bb5337b0984544",
-    "71f171712cbc07e4"
-   ],
-   "a": "ebN0pMuVjEyli6UwXmfLDJqTWG/isDKcpZGFW3qsrSN2pKPcUKtzTI2SqE1YbifhYL/V3EtZKot0bNmYqpJGbIkRRIyxQVbxY5rKZj6Vl0JqKrmYVKdpm7XISGeKDJPTcNRJryprwl51tZ1UzioJJeeOGUTq3dKrLVY="
-  },
   {
    "post": "ig/kinodavalko/18222947080355436",
    "h": [
@@ -11246,6 +11235,60 @@
     "c6c3c262639402a7"
    ],
    "a": "J1EcreyYtJTTISluF2dHU4syRqzQj2VYrsCSfWum1JQBbbyDOjSa0U4mYTSW8ZXKKqlJTkkesv3lEEbL7cxS87bzug7JSAczZCeptXQ+mnFt5WnGttDSmqwRM6xwtoqoTU8oNIvZTKasZ1t1pgpT8V0xqUxWsYu2gWFsnqIxluGLW3SeWGusLJZ0Wxmp5vsYLY7Xh6T8WBO94qbhW1kN+KxHUblbjaw2UuF1GauHtKl4eKRT2eYRn6MjUkyt027gnXQqmTUd2/bZjpQj1XBrYalc2p4UtgpLsrTVam3rqor2YappXZSVMhWPahOp19RuUzgVUSqlNVTrKlCjrDxz0dq/1KxrYZViJQ1F/g=="
+  },
+  {
+   "post": "ig/bambucorne/18122814371603344",
+   "h": [
+    "0e0e0a86a687e656",
+    "1515199993d383c4",
+    "786cf3c3c7e3f9fc",
+    "3689cfe77b3f9dcc",
+    "feb38cc5e3e3870f",
+    "7f7860e2f2f1e3c7",
+    "7f6ce2b3b9b1a3e7",
+    "0d46a2f3f2b2e6e7",
+    "1c0d47e5e7e5e6e4",
+    "3d0d4de7e7a5e5c5",
+    "390dcda7e7a7e5c5",
+    "8626d3d3f3e6e6e6",
+    "1e2fa7ff3799cc6e",
+    "f2653198cec94d4d",
+    "e7711c9c9299999d",
+    "383632323a3a3919",
+    "3a36333a3a191d1c",
+    "747d7cf6b6fa8ccc",
+    "b9a9b9b1b3b1f5f1",
+    "4663737373629283",
+    "4d67637173e68292",
+    "0c4667d3d3c6e2d2",
+    "4666677373e3c6c6",
+    "4666677373e3c6c6",
+    "2662337373e2c7c6",
+    "2663336263e2c7c6",
+    "4667677373e2e6e2",
+    "4c47677173e7e6e6",
+    "0c45676573e7e6e6",
+    "0c45672573e3e6e6",
+    "0c4567b5b3b36666",
+    "3819cf4f2367e5cd",
+    "603b9b8b6b67cfcd",
+    "64399bcf6b67e7cd",
+    "ec391b9b4b67efcd",
+    "ed73369b1ec6cecb",
+    "64391b1bcbc3e7cd",
+    "74190b4dcbe7e7cd",
+    "34194dcde3e7e7cd",
+    "1b4c4d4de7e7e3c9",
+    "9b8ea6a67173f3f2",
+    "9d87a6a3736afbf3",
+    "998ea6a33362ebf2",
+    "9d87a3a33328e9f3",
+    "9bce8692b3b9f9f1",
+    "56535343a7ec7478",
+    "5e4c0172e0ec7979",
+    "4e461233bcf4f9f9"
+   ],
+   "a": "rdjrY1S4iwJttrJ5zNO2UlqhU82lSWWySqKnWcofnbAuJWrUUSuMslpWrc1UUgi108w4P6egDBlSVqdGES3k8suydq8a3jQxq4n1bAZTXga0Jc2yqotytPQzw40lW1pksOzEzm4hu9ptTtaoLUe0MlnFkktVucCk8pSUaFazUmOtjNtcUo4sVZXLq1b6cGWxlKUqDEK9Xls4bDnxdQs0metjEm+0NNeiyVqmbFnGpJxTOcq2pXPzjYyESPtXLaKU4Wu2VKSSiS72sFNDqDVTv1vBq0I0nUY+KWKhnVO73GGm40rGuxhVJZcFeCadc3JJP7WpkzLyw3DdLlrTKl3itDRNbnI1JynZ1h5jbtXGOlRUOM2ZK9OkLnMRXEe2o6yYUaypyh4nKXuWC2uYlfOkDdVJKnLKSUWyK2fQjpRJ6bwycK6xW8qqNV0MJUOrcDFsVpIpCxb41mSVXQj/MI7NaWk0omCZSConnTM1ZEW5qtCbaMLVLbHUZpVKMfEimasVpCxTapv36JkVCRohiXxM01S1k0urRFQtpULOwbq0C3t0nq2iWJG6TlUmIdnyoswPr8GouFY/lEVb0GkGlCqagWsSeV3U9ifNnSjoXAAA"
   }
  ],
  "short": [

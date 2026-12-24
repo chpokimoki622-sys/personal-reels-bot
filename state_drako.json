@@ -255,7 +255,8 @@
   "ig/reel_flux/17920203657524996",
   "ig/bambucorne/18068651183529512",
   "ig/bambucorne/18105494459650726",
-  "ig/bambucorne/17986690485151723"
+  "ig/bambucorne/17986690485151723",
+  "ig/bambucorne/17920506384519629"
  ],
  "hashes": [
   "181c181818183c30",
@@ -513,7 +514,8 @@
   "2463363c72be3c18",
   "aca4260e278d6822",
   "f8bc746774743812",
-  "b37a783c3c3c6c69"
+  "b37a783c3c3c6c69",
+  "e3810707276f1e4e"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -811,7 +813,9 @@
   "ig/bambucorne/18402196186162517",
   "ig/bambucorne/18006827958041519",
   "ig/bambucorne/17916714153596550",
-  "ig/drakon_v_drakone/17974660586963027"
+  "ig/drakon_v_drakone/17974660586963027",
+  "ig/bambucorne/18419205286088220",
+  "ig/bambucorne/17959709355037227"
  ],
  "posted": [
   {
@@ -2289,54 +2293,23 @@
    "media_id": "18157058776516302",
    "link": "https://www.instagram.com/reel/DhVPZ2vMP9z/",
    "time": "2026-12-24 13:41"
+  },
+  {
+   "post": "ig/bambucorne/17986690485151723",
+   "media_id": "17996805573080295",
+   "link": "https://www.instagram.com/reel/DhVWVx0BLvU/",
+   "time": "2026-12-24 14:41"
   }
  ],
- "runs": 279,
+ "runs": 280,
  "token_checked": "2026-12-24",
  "ready": {
-  "cid": "18007813868840354",
-  "post": "ig/bambucorne/17986690485151723",
-  "caption": "POV: ты едешь в автобусе с самым душевным кондуктором",
-  "at": 1798120218.394669
+  "cid": "18007830803840354",
+  "post": "ig/bambucorne/17920506384519629",
+  "caption": "Когда внезапно стало плохо",
+  "at": 1798123621.895219
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18126648124898353",
-   "h": [
-    "f53273702431b2cc",
-    "c35be9ece8781bcc",
-    "839392c46978746d",
-    "a333a6c468717ae9",
-    "c793b0c5697379b2",
-    "e3c9d949222858ba",
-    "c3b178e636b41c58",
-    "83f1c8cd69301c73",
-    "c5f2f1c969b81c53",
-    "850030a1f1703979",
-    "e1f1f9a431143272",
-    "e2f0d9e97534686b",
-    "e2e9a83994d486e4",
-    "a1d9185c5e9958fb",
-    "e1c1480d5c5e58c8",
-    "e2e1095d5c5c58f9",
-    "e2606c095c1c48f8",
-    "a271202a4c1c68fc",
-    "a2f191313d2c7c64",
-    "e3f0b421284c6c6c",
-    "e1f0c879503058a9",
-    "c1a1e0e0e3355511",
-    "e0e1b0b8c33cbe8f",
-    "071b1b581f1b9d9d",
-    "06080c0d0e0f4f47",
-    "e5ff36001c0c0e4f",
-    "ccdbff6600194c4d",
-    "cfcccb7f06084c4d",
-    "dff9636c6b7f000d",
-    "81001ff9d9cee619",
-    "0200402006475b17"
-   ],
-   "a": "V5vxqpo4rOxlSyULirUt0/feGiY6Ce1VVqel2FUqirWignpvdZ3qwc06IV3U/LXKbiSam02GZXamBsrprfeaB3Us9diSJmJJlT6r9kqzna1KyW+YoyZVXTUHqnxS0525c6sLJ7DatE1DM00pwuLq3h+JjdaXK5oksblKW3hUlaJZbUzWSp1TRtXKrClK06zEGTnlNYmymiI9YUqeJC2bluxsXpOaLmFVTie4FqtOTK9V1saOftWToGG7iVyETKo1NUtCrDVRmar1TF25micMHerulVs1qYqoVWai1XFZ3EjyImuZnQZnc7Tm23FyE4060oq3ZA=="
-  },
   {
    "post": "ig/bersokrug/17928047064444863",
    "h": [
@@ -10869,6 +10842,53 @@
     "3024e4fc9acfc7e3"
    ],
    "a": "Wsr1cUv3JrHpzLWmWmHqs9qULWlldfYiU+NpCo7dZA5qFgpDlcE9Iin5QlTeSm0ZqbIiqdQkVJ7LfFTDq4EqP9TapiFa5016vKgTFF1bF/HlrEs2klX/gyk0xVwiN03OssmrN1Wj1ki6R03+xtRtIZYcSwusvXPmXBn2oFr8ZJOEO61N7QxS81sMqWmrdkWiFsCuj9N6/bGSXKmvLdlUQkk1tkC2n616WXjjz5oB01Rpq5ZutgAL6eH5K8bUCTbHyVyiOVTxBE67p2qgRk4OXhW178JqKJFJbLJFVJqrkaUrU2aq6eKyBaXxrFDPGnptBZZwobpxJ2pGS1lVrphJFDbLqbBS8qUcKQyQc23Z3W8txrY6/PmTJ2IYbOlSJIyecqUpUqfq2BJ7ZSRli7qtnFRGkD6YUWyBSsOmPFPn6RxEoarRti5rW6m01rmqykeX1TKqjpFaWmWmPnu+YvkVsseH7Exp8lSNlB+qFkvvQ7ovK/V0EEeWoVaCMWYkvYnZiCqpcF67607TVSC7nRxU+ZJOLOMT1inFbTlVzqqT1sEpuC29k1NsJomnti5IUaVldYO0RtuzYRll/YYMWkaSq9bRiyQtmq0a1UmzplRnreHDGTjukDZNwVU5"
+  },
+  {
+   "post": "ig/bambucorne/17920506384519629",
+   "h": [
+    "e1f1d1d292e4c0c4",
+    "7203434327676f1f",
+    "6603834367278fdb",
+    "a6038b5367278f9b",
+    "6bf393ab6262382c",
+    "63f3b2aa6272382e",
+    "7232f29ae222383e",
+    "7a62b2b26a62787c",
+    "c70725acc150787c",
+    "c70725acc150787c",
+    "c70725acc150787c",
+    "eceed8a202062617",
+    "91b1a1870c8c5c7c",
+    "c1e1f1d19e1e3c0e",
+    "61e0e2f8c8dcb9e3",
+    "f97d317de7e3f86c",
+    "337161685071e0b0",
+    "337169495071e0b8",
+    "c707256cb052587c",
+    "c7071594845b587c",
+    "c70727a6c655587c",
+    "d8d9d7db63270343",
+    "3ce1eb796383c383",
+    "3c31337923035141",
+    "c5e5c511389e9c8e",
+    "d5c5d511381e8c8e",
+    "d160cc949999603c",
+    "49f47d8d878360f0",
+    "991c1a4b991e1f3b",
+    "9a9b1c0e175393f9",
+    "bb1a9e9f2f990605",
+    "c9abb4b5d1211d8b",
+    "c9abb4b5d1211d8b",
+    "c9abb4b5d1211d8b",
+    "c9abb4b5d1211d8b",
+    "c9a3b4b5d1211d8b",
+    "e3e7ec6dcdcc7ad6",
+    "c3e7e4cdcdcc7ad6",
+    "c3c7c4cdedfc78de",
+    "63e7d4d5eddc7832",
+    "33e6e5c3e9f8ba16"
+   ],
+   "a": "ko8t0XayNmVcJlt+ixM7T6WsabHUoma7uTWW1bPTpFZb2TYlpNBbZildRT+e5LyVUxp7qmzBk5ZrcS011Bq5bfSB6hwoYzBWxTmvmhwleepKG8a04+a81cexmG1xkq8lIeEEGpXASnO5qGdVqt1JomlcxBHa1DlquE2WojXScWrOnWXWy0oqyiYTcWeYxpK1bSpWKdNR6ghslbNZVWKqipHGaem3HExNEc2nUkaqsTpatWtvxZkha7JFrKbgslN9rUzTqo83VWa03EuP3Gikm1v56sWtDzUjU3BpZQ5ak1VntdxqnkQ8WVe6Q2vEyrVVjKJjc1nJrNZTylURSKa0VYrNpZErdtYsEsnlmE19pKK2VGspB5TDeqmGkYlnLmybzHbS05LWa6ylZZaO6HBXp7QZSVwto0RWOjiEdEVo2Dcxl6t0"
   }
  ],
  "short": [
@@ -11027,6 +11047,7 @@
   "ig/reel_flux/18120334256060144",
   "ig/iiamemas/17884048065634190",
   "ig/bambucorne/17883449319562159",
-  "ig/bambucorne/18216287497367692"
+  "ig/bambucorne/18216287497367692",
+  "ig/drakon_v_drakone/18106212437550597"
  ]
 }
