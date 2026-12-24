@@ -9,7 +9,8 @@
   "ig/kinodavalko/18150432391569757",
   "ig/krugooc/18160480747477177",
   "ig/wedmydblya/17972177748219050",
-  "ig/kinodavalko/17997673145843816"
+  "ig/kinodavalko/17997673145843816",
+  "ig/bambucorne/18082358657448323"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -21,7 +22,8 @@
   "6979f0d9d9f15174",
   "f2da5b7b59c1b0f3",
   "0380083c3c78311f",
-  "3313123031b55cac"
+  "3313123031b55cac",
+  "f49292923333321a"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -39,7 +41,8 @@
   "ig/playr.ok/18061392626666287",
   "ig/crugomem/18659428072041696",
   "ig/krugooc/18140613763670197",
-  "ig/kinodavalko/18148837687581287"
+  "ig/kinodavalko/18148837687581287",
+  "ig/bambucorne/17883449319562159"
  ],
  "posted": [
   {
@@ -95,9 +98,15 @@
    "media_id": "18137930650697242",
    "link": "https://www.instagram.com/reel/DhUz5MSJjX7/",
    "time": "2026-12-24 10:41"
+  },
+  {
+   "post": "ig/kinodavalko/17997673145843816",
+   "media_id": "18109055195030288",
+   "link": "https://www.instagram.com/reel/DhVB6Z2KSHA/",
+   "time": "2026-12-24 12:41"
   }
  ],
- "runs": 9,
+ "runs": 10,
  "token_checked": "2026-12-24",
  "short": [],
  "frames": [
@@ -468,12 +477,66 @@
     "c4b1e1e1702c3633"
    ],
    "a": "5rTNGVrDzm2VQm4cAbeU6rkYSlZlxx4urBjaMerjTEmzpbSSWRynaafVtULCsbneOCc6ucV4oJa1bcscVi+cx3kAuznmNMTSHC2yNVbIjZaxpXNrZhxzY9LC6rkPUpHqLLXOSjMRXrW5/CVdtrZKS4KyLSVTVrFTCaViWDk+hlW4kEJKad6uoRn1kVKUMFnlbYrUTNSw8CYzGgrPSjUjvdWI2sopNfhc6jrkBUnVlKiyllXZSmpiRVWjI9WYbNkqRtOZFjqNxnRninkpftq5gYbcqClRVoayPA2RZWa6auuZbQ=="
+  },
+  {
+   "post": "ig/bambucorne/18082358657448323",
+   "h": [
+    "99b08979716162d2",
+    "19312951717123d0",
+    "19312951717123f4",
+    "19312933717163f4",
+    "11312b33717163b2",
+    "11312b73717163f1",
+    "33312b32716343e5",
+    "23336b3263634761",
+    "26727256e263c765",
+    "26326256e263c7cc",
+    "26326256e2e3c749",
+    "46326256e2e3c7cc",
+    "46626256e6e3c7d3",
+    "46626256e6e3c7cc",
+    "6664e44446e7c7c1",
+    "36727232b6736362",
+    "36627620b2736363",
+    "646664646462c7e1",
+    "64e4e44464c587c4",
+    "ccecccc4cccf8fc1",
+    "2664645454e587cb",
+    "0339383065e1c3c7",
+    "ccccc4c485c58fcb",
+    "cc8ccc8c85c58fcb",
+    "c888cc8cc5c78fcb",
+    "8888080c8da5c7c9",
+    "984888496da77378",
+    "c8a8282921637371",
+    "0c4cc45854377370",
+    "0cc4c45854377370",
+    "0c44c44854163373",
+    "8c6666280a923339",
+    "8c26662c2a92b339",
+    "8c66462808921339",
+    "dc8c8c2434b4b733",
+    "c9c8a8b139a7a733",
+    "22624a2c36626373",
+    "e27262486e264363",
+    "e27242220c5ee3e3",
+    "f23111220c0e46e3",
+    "f23313220c0e66e3",
+    "e66242201c0e46e6",
+    "cdc4448139398dcc",
+    "cdc4449b39198dcc",
+    "c0c7b17979e3e160",
+    "c047b17951e2e3e8",
+    "c743b17971e26373",
+    "c791b16860756171"
+   ],
+   "a": "s2ahzVqFtnInbV3H0jhkaqzG019teacaWmWkul6vzdGL7klbtuGh+FsVJE1T5q0RVs9ThKEiSburJuQRhuW5K3qS2FRMubeGLHlbZ5OSWpVsSVIdp7Jth1mNLKumTNM0Tek0Cqb1V1Z7mkwNmsNbypZqM6UsBTGhyUqmdLKLUgnLsMvao3YwjWQU2spR0rRNUS0xUpbKaa5amrNxJKWpRSrmwmm3ll2LoyXE4qztswRkHVPqW7pKWuudRdkRqignpFRZskuNssbta4Sq2hZcW7OoPCaj+eWUSmumcDV2XI/Swgkxpl4Wq4pzc2uMqjFVjMUpqVqyU14pE82s3AK4lbfpW3lchewKrKZWbSbpobqyRE+NJXfaipb9a+LJEhxlJauS6WVcyWa1kbotU3WzNLkWZc2cMi2NAka5IIqJolESHk3ZrZQ3hotyXKVpoaRyKktaDaX1Wy2TgrM2Ttln9JhiTBlOla2SUkXlbLPCXZ2mQoq0We1aLbfSTHlbj5YLWZTmY+JpHq89RpyZYlIbKccWRo0p57QZIXXMyucKsXlJZcyqIdW1jUhWsqkGZ8f4YrlVJg=="
   }
  ],
  "ready": {
-  "cid": "17930470143241188",
-  "post": "ig/kinodavalko/17997673145843816",
-  "caption": "POV: рассуждения у костра",
-  "at": 1798109510.9952233
+  "cid": "17930494134241188",
+  "post": "ig/bambucorne/18082358657448323",
+  "caption": "POV: экзамен на мошенника",
+  "at": 1798116636.9794333
  }
 }
