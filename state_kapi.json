@@ -193,7 +193,8 @@
   "ig/reelvaultru/18112622882626739",
   "ig/reelvaultru/17976878289144445",
   "ig/wedmydblya/18123482456116738",
-  "ig/reelvaultru/18139846645879397"
+  "ig/reelvaultru/18139846645879397",
+  "ig/reel_flux/18145204585525973"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -389,7 +390,8 @@
   "0a4e7725b7e6e4e4",
   "e4cc4cac8eecacfc",
   "09343070591f370f",
-  "1f171f1d98b33703"
+  "1f171f1d98b33703",
+  "181aae2e07071931"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -1732,9 +1734,15 @@
    "media_id": "18151580953571663",
    "link": "https://www.instagram.com/reel/DhUeilEOuIR/",
    "time": "2026-12-24 06:40"
+  },
+  {
+   "post": "ig/reelvaultru/18139846645879397",
+   "media_id": "18127671751944163",
+   "link": "https://www.instagram.com/reel/DhUlg7EOZio/",
+   "time": "2026-12-24 07:40"
   }
  ],
- "runs": 189,
+ "runs": 190,
  "token_checked": "2026-12-24",
  "frames": [
   {
@@ -10223,13 +10231,53 @@
     "9000e0e6f9b2b366"
    ],
    "a": "SkOkpa3WMltbMh2tqFKhPke0S8mlxK0+tkZS6VPTrJatuFYJW1Y0J5+i15Gyzk1LvKCtQ1qYlZxKl6VKt/Mci9phxtggvZTdDq7XVFYiKVFs6o0uLlmxBWr5kYpn0f1io1Rc2SkFXuiWQpGyTCl2Ma3FUm6jusVSbWVxpZ5KSp4VvEi5oxu15lRdGuy7MGSbSmFtj1IltviJ6LGiNgxOzclTF7hZR1nPpnCmO16FpgypsFvnU3K1eE4v1Vbq0hVvbjykmkljpJy3R8ucpFNW59utJPpbJcylt1ioIjbdWxxcp5bwVqm2xikdSZvS8DNLSZSmy9ulloYyXddSVbKMKsqZaVEkTZPYpypYdWyVkmZI2aW22lJvCazz3WzG1im/01maNCzNpX3I4lbpMTaUkSud1SJLWCijK7YZVVqo1RFUbMnSt6M42cc2CqlLc6ml0jOaSmmZLadUXKszVlhWxKazSa+2ZqVwdmOdzRdVW6shopFdSNt3jZFyliwMUiuVUyusvMXCbUVYuaRON5wiW9hEpr0RKmrc6WLBOhUl6h4onlZ6qUmbo01MVh8t4VOYVpmtNnlPyZlNrkurt0eWlg=="
+  },
+  {
+   "post": "ig/reel_flux/18145204585525973",
+   "h": [
+    "3826666fc7d3930e",
+    "3926666fd7d3c32e",
+    "3926666fd7c3032e",
+    "3926664fc7d3032e",
+    "39666e6fd7c3430e",
+    "39666e6fd7c3432e",
+    "3966666fd7c3432e",
+    "b926664fd7d3c32e",
+    "bd26664fd7d3231a",
+    "39666e6f9793c3c2",
+    "586e6e6fc7c3c39a",
+    "784e4e6fd743c39a",
+    "784e4e6fd74be39a",
+    "784e4e6fd74be39a",
+    "784e4e6fd76be3da",
+    "386e6e6fd76be3da",
+    "38666e6fd76be3da",
+    "39666e4fd763e3ba",
+    "2926664fd723636a",
+    "3966664fd76be3ca",
+    "39666e6fd76be3ca",
+    "39666e6fd76be3ca",
+    "39666e6fd76be3ca",
+    "796e4e6fd76be3da",
+    "796e4e6fd76be3da",
+    "796e4e6fd76be3ca",
+    "796e4e6fd76be3da",
+    "39666e4fd76be3da",
+    "39666e4fd76be3da",
+    "39666e4fd76be3da",
+    "39666e4fd76be3da",
+    "39666e6fd76be3da",
+    "796e4e6fd76be3da",
+    "796e4e6fd76be3da"
+   ],
+   "a": "tLSNpWJVvThoStZlC96J9p2Rdiy2NEtr5f2GJfGyGlo1HOHZQuqOILylkjVTH7TiaY1WM+tseJppX2nenjE2bJYgVV/cerlFK5KWHFRbnqWmk1naljakaVumo94TVy6zKqXUGZ7ZbW16sltbnTTSynEtpti6rFrGtTK+MVS1KcpSN1bUqyy9VVW6O8XqTDTe3aHCSWu+lcpaFJvRlTxqSJWjRl+rtHPtyXO2SQ6T2OR12sosT02q2rUumWVLFjWIp3WW78mVcmqLcpTVXGpitUvLaiq11VqqJBnq4rG1FE2sNlHdmuKnNa3ZUuylsZZenrRoWUtLtqBJGZZOJlVWqWRT82ieREm7"
   }
  ],
  "ready": {
-  "cid": "17959305678085116",
-  "post": "ig/reelvaultru/18139846645879397",
-  "caption": "Когда накосячил перед старшими",
-  "at": 1798094619.7871783
+  "cid": "17959315938085116",
+  "post": "ig/reel_flux/18145204585525973",
+  "caption": "Когда не можешь выпить сегодня",
+  "at": 1798098158.352141
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -10400,6 +10448,7 @@
   "ig/reelvaultru/18098382572133992",
   "ig/wedmydblya/18148908388613640",
   "ig/cool_kryg/17925733926240767",
-  "ig/cool_kryg/18474925108140695"
+  "ig/cool_kryg/18474925108140695",
+  "ig/reel_flux/18026638139717733"
  ]
 }

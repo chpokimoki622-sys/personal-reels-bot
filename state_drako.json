@@ -248,7 +248,8 @@
   "ig/reelvaultru/18118894985468377",
   "ig/lampkrug/17919110940661207",
   "ig/wedmydblya/18168119881504381",
-  "ig/reel_flux/18418916668089421"
+  "ig/reel_flux/18418916668089421",
+  "ig/moatdipamir/18663358177043294"
  ],
  "hashes": [
   "181c181818183c30",
@@ -499,7 +500,8 @@
   "358d9d98d2c04947",
   "67db99d830b0b0f0",
   "516070f4d4cea323",
-  "3b79797f0f8bc363"
+  "3b79797f0f8bc363",
+  "9181199b8ece0c5c"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2220,44 +2222,23 @@
    "media_id": "17937097482424100",
    "link": "https://www.instagram.com/reel/DhUe1SEu4lu/",
    "time": "2026-12-24 06:41"
+  },
+  {
+   "post": "ig/reel_flux/18418916668089421",
+   "media_id": "18035364617916221",
+   "link": "https://www.instagram.com/reel/DhUlxYiOt61/",
+   "time": "2026-12-24 07:41"
   }
  ],
- "runs": 272,
+ "runs": 273,
  "token_checked": "2026-12-24",
  "ready": {
-  "cid": "18007712588840354",
-  "post": "ig/reel_flux/18418916668089421",
-  "caption": "POV: объясняешь национальность",
-  "at": 1798094754.2828825
+  "cid": "18007725830840354",
+  "post": "ig/moatdipamir/18663358177043294",
+  "caption": "Семейные отношения, которые доживут до золотой свадьбы",
+  "at": 1798098439.64347
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/17919067389493611",
-   "h": [
-    "f0313637131b930f",
-    "e019ce4f49598b1f",
-    "e83dc647595b8b1f",
-    "e86dc6479b9b9b1e",
-    "56c0f038dad35383",
-    "52f07238dad35383",
-    "51e064385a93d793",
-    "51f0e0385a93d353",
-    "c0e23818cbd3d38b",
-    "e1f23098cbd35383",
-    "e1f2988cc3c3c383",
-    "e06238dbd35383a3",
-    "f26438dbd35383a3",
-    "f3e6b8dbd35303a3",
-    "f26438d2d75783af",
-    "f26438dbd35383af",
-    "d220b8dbd35383a7",
-    "c020b8dbd35383a3",
-    "cc20b8dbd35383a3",
-    "ec301048c8c9ccc8",
-    "f03090c8e8e1cce8"
-   ],
-   "a": "V8eWrGszn0dOhWM8tdurMp6nZlq1vxJcxTg60lbt1gYpGxQpqaBL3pVWbJWvamezVEmZVlKNLaencJaYWdRuiyYpcW1hRa6amZLYYJSUpypRZ2KFxMLMWiM1mopF172lwlotG1LkMaVK1spysWmukkd5WaW0T0iWGDqVlLFrbGZalzGpTdW1apemWVts5Wq1pnRO6ZtR5syhPCGzzuJDHImcy6s="
-  },
   {
    "post": "ig/drelkrug/18029481446946724",
    "h": [
@@ -10737,6 +10718,49 @@
     "bf1b0b19be1f2cbc"
    ],
    "a": "1tSxCy5NzLCsLFd7Uk0ls8iaUkmLFkStlkm1XBSS9Gs+JWmcts5am5uNWKpscrcs25Ej9WaRmUqlLqgKZqGYdjE42XMqzcxcV73pikZ2vZ3KZrOlEvlOUu0GM4ZSG5ThLBbX2anyeyllxZSylo4tc/ScO02yQ0tidpXEHplibhVJyZQiY7qMtLkBOVl6q6b0o21SPkkjppSUhbXWg2UsVWqqUyveCmGyOWXUmuPTtY3azCWmUlFpNbbSlMw7taeUrF5LrVlZt2Ja3a4ibTmSWG0mFbOubqUpG9Jck7VFkopouensy5S7jVbTa2qtNZLl5SpYXXZr"
+  },
+  {
+   "post": "ig/moatdipamir/18663358177043294",
+   "h": [
+    "49933d969e4eccc9",
+    "0008381d1f9e8e8d",
+    "0008381c199b8f8e",
+    "000a3b19199999b9",
+    "0e883c3c04468c8a",
+    "0e8c3c3c98392989",
+    "0e8c3c3c993b0f8b",
+    "0e8839383a3e2a8a",
+    "0e8c3a383c3c2c8c",
+    "0e883a303c3c2c89",
+    "0e88343038392889",
+    "0e88343498382989",
+    "0e083c3c38981c4c",
+    "0e88381a020b8b89",
+    "0e8c3c3498192818",
+    "0e0c349498090819",
+    "0e0c349498192819",
+    "0e8cb43438392819",
+    "0e082c3c303ab3b1",
+    "0e082c3c3030b9b0",
+    "0e8c3c3430302031",
+    "0e9c3c2c24252420",
+    "0e8c3c3c30212420",
+    "0a0c2c393130b4b2",
+    "0e883c1c1c0c0e8a",
+    "0e083c1c0c2c2e8e",
+    "0e083e3226248ece",
+    "0e0c3c141c0c8ccc",
+    "0e08283418189ccc",
+    "0e08283830189898",
+    "0e18303830309898",
+    "0c092d3a3333a3a1",
+    "0e083c3c3433b3b1",
+    "0e083c1a1e1e8e8a",
+    "0e08b89c1e3e2e8e",
+    "0ee6676727070e04",
+    "0e66676727030e04"
+   ],
+   "a": "aY2WNCzTbCUljFJ5HK2tWlbF2/WlKmUrkmZMndc6Vy0qVZyfobgnRaKFXiEyOs5U1oSYeCr9fI1nYzzslVTFOrkz00xIuaXjTJfuQpaWbduWTSlcW0blKCrTVGWDjkplrXEiTW3TRqamuaw+00yYsEu19UosbbeB9rrYRpk8LJdTcaRb0irtZTLOa4qY0aOsjG5qGd2DKjWHaiqZ5FZZomIFztpsWjs1kZlljWPCnGI9telSwl6jTAbPNFFaqSVri9XPJBkq2Pml1mJ9jiYwIVOb2x0uYrVc7TNKsbhKlk5cxWOLXAqxtZJ0ea2iMt7sfCls2dMmk58nxnqw0G2rqk9Z3KKcTZLXbqk6Wsncdi9kg6E0Xqk1pSOZVN5PVLHp3KI="
   }
  ],
  "short": [

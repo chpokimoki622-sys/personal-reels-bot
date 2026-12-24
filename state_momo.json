@@ -339,7 +339,8 @@
   "ig/lampkrug/18096588434524287",
   "ig/moatdipamir/18664903147010465",
   "ig/kloperisos/18139776505674471",
-  "ig/cool_kryg/17925733926240767"
+  "ig/cool_kryg/17925733926240767",
+  "ig/funasta02/17966769852218902"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -682,7 +683,8 @@
   "d4962c6622d974b0",
   "8b99d9ecc4e83a1e",
   "879e2e6e77b66733",
-  "687868781c2663c3"
+  "687868781c2663c3",
+  "c2828d26614bdae4"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1052,7 +1054,14 @@
   "ig/lampkrug/18102589496678690",
   "ig/lampkrug/18096588434524287",
   "ig/wedmydblya/18014984726779423",
-  "ig/wedmydblya/17998592481026175"
+  "ig/wedmydblya/17998592481026175",
+  "ig/playr.ok/18190914814412128",
+  "ig/kinodavalko/17917280940518548",
+  "ig/kinodavalko/18397613347203432",
+  "ig/kinodavalko/18142868221623606",
+  "ig/kinodavalko/18375116368213074",
+  "ig/kinodavalko/18117608912120867",
+  "ig/funasta02/18102836756363114"
  ],
  "posted": [
   {
@@ -2901,47 +2910,23 @@
    "media_id": "18139524469776300",
    "link": "https://www.instagram.com/reel/DhUeo8OOntA/",
    "time": "2026-12-24 06:41"
+  },
+  {
+   "post": "ig/cool_kryg/17925733926240767",
+   "media_id": "18120064841612529",
+   "link": "https://www.instagram.com/reel/DhUlmbBOlcs/",
+   "time": "2026-12-24 07:41"
   }
  ],
  "token_checked": "2026-12-24",
- "runs": 299,
+ "runs": 300,
  "ready": {
-  "cid": "17960973573055818",
-  "post": "ig/cool_kryg/17925733926240767",
-  "caption": "POV: лишили компа на неделю",
-  "at": 1798094660.5188346
+  "cid": "17960985801055818",
+  "post": "ig/funasta02/17966769852218902",
+  "caption": "Когда стоишь на кладбище и тут такое",
+  "at": 1798098295.134993
  },
  "frames": [
-  {
-   "post": "ig/smeshnyavki.01/18103556741426918",
-   "h": [
-    "dbbab3d3dbd87149",
-    "cb5abbc9c9c3e1c3",
-    "cadab6a6d6c6c6e3",
-    "dcd2b633939391e0",
-    "9c94b5763393a3c6",
-    "9c94b465260c05c4",
-    "989494e68c8c87c4",
-    "5edada26c6c787e6",
-    "cccaca84c6c6c7c6",
-    "ccc89892d2c3e7c5",
-    "ecc6b8c9c9c1e5c1",
-    "7acab2c3c3c1e5c6",
-    "f8d8b8d1c9d1e2c2",
-    "f9f5349090d1d289",
-    "f1f4349095b6e48c",
-    "f4f490d0d4d2e08c",
-    "f9d8e86a6bf9404c",
-    "e0c0ec6862f3414c",
-    "6173e5e52565f3b1",
-    "c1e5e3cf3ad8e874",
-    "0e3eee6c8ccc8d19",
-    "271da961f13373fb",
-    "6f99c9b323b33336",
-    "2323db363e76f6f3"
-   ],
-   "a": "JiPaDap0VCPV2mXOvSlaqFZWnbGpUYIaSY2dyDajrhC0bltF41HeqFkarbXb9aukVdLWTngpLmPZZemTVtnbcboOPiQ8sXXjqk5LOFu9pYkldbZaSrRmzNsxqWJRaSKdV5pKTq7trNNbSpY8tnekLlNQaqxVyaPZRZerR1TGVrSrKUc1pVRRqmhYliOa8+0kaQlU5aAyzlUxiyltr9Mn65Q7SES1jDqjI7VG8Z5K5ao7XZzWnHZjmzNV7aU="
-  },
   {
    "post": "ig/smeshnyavki.01/17909568612599384",
    "h": [
@@ -11365,6 +11350,39 @@
     "64c4041c6c4e0e0c"
    ],
    "a": "z0qyEuSxFiWp0hWY5HRzaVZqudWWOGuHpKJSMVNXS6qp9K3ddaEKPYxWWyipU6akVuWbbm25NOuobWvTrBZzms288gxnLAvLtBab9UW1zXp0q3qp29XNmzoqI+bkmhyaklozZ4y9ajZX2uw6lSXhpWwkqWVx25pTl441VVWEWmqu1M419RZkLBRSmPsKzbeWyKwqqcRW8pZ1ZmnppkuTlC8Jbqxd8KlaONfMKhNNFTNI2mipkbP0Z+NMXVKaHg=="
+  },
+  {
+   "post": "ig/funasta02/17966769852218902",
+   "h": [
+    "c88cc0c1432bdcac",
+    "810c43a3a8219919",
+    "070c63a5a9899919",
+    "0e4ce3684911191b",
+    "0e4ce3a86919191b",
+    "0c66e3a42189990b",
+    "0c4ed2a02961991b",
+    "0ccfc258c131331b",
+    "0cc7e3494119194b",
+    "2cc3e34941191b4b",
+    "2cc3e3494111191b",
+    "0cc3ea4941111b1b",
+    "0cc7e2296109991b",
+    "0cc7e3296941991b",
+    "1cffe2484941191b",
+    "1cdea24a53c9111b",
+    "1ccec2484111191b",
+    "0c6ee32d4941191b",
+    "0e4cf3a4218d8da7",
+    "0665d39290c487a3",
+    "0663b3a4a18c8da7",
+    "0663d1b4a18c8dad",
+    "1ee4c2484119191b",
+    "4cf3eb6d6199990b",
+    "5cc7e22861199b0b",
+    "1cdde24841411b1b",
+    "1cddc24a4941191b"
+   ],
+   "a": "ZVFazhq90JbPYarBpn9qWEVO04m6NmgVlXBmleCoXCee5zhfcZbaweIwTmmRseWGTV/LELGxLNJXTOq5mknnVhWxU2dqyJEjZB6WVOuhNZrcpGpaNQ6RkaVlanJZm7KmKB/SiK3gY1jHTLyo11BJl6VjWs6+FMVJ+rApXDCO1adaY6aQWB6msNlxIg+NS8uiU9VWmax4JIw4vlEjj6GfWAh5NlPkrXy0yoKWRxg4R5FgbZXOTSeaM91MqdBVzl7yUEeKob14HYXktp5Jy05soZfQO4Yifg=="
   }
  ],
  "short": [

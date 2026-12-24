@@ -314,7 +314,8 @@
   "ig/kinodavalko/18232523653333911",
   "ig/lampkrug/18100018175219531",
   "ig/kloperisos/18690754723020103",
-  "ig/cool_kryg/18474925108140695"
+  "ig/cool_kryg/18474925108140695",
+  "ig/moatdipamir/18125772604975646"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -631,7 +632,8 @@
   "71c0c121c1e06131",
   "787868f4f0f8f8e0",
   "e7a6636859b05303",
-  "d8be33383230e4e0"
+  "d8be33383230e4e0",
+  "c7c34ccc0c2c3d16"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2667,39 +2669,27 @@
    "media_id": "18140885491663245",
    "link": "https://www.instagram.com/reel/DhUes1gOADc/",
    "time": "2026-12-24 06:41"
+  },
+  {
+   "post": "ig/cool_kryg/18474925108140695",
+   "media_id": "18106908749536613",
+   "link": "https://www.instagram.com/reel/DhUlq68OZct/",
+   "time": "2026-12-24 07:41"
   }
  ],
- "runs": 298,
+ "runs": 299,
  "token_checked": "2026-12-24",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120268060946617",
-  "post": "ig/cool_kryg/18474925108140695",
-  "caption": "POV: отпраздновал победу",
-  "at": 1798094702.45293
+  "cid": "18120282364946617",
+  "post": "ig/moatdipamir/18125772604975646",
+  "caption": "Когда кто-то смотрит на меня, пока я что-то делаю",
+  "at": 1798098397.6766033
  },
  "frames": [
-  {
-   "post": "ig/gus_krug/18123662096281191",
-   "h": [
-    "3e0298b8a6f6762a",
-    "58d810b0303170f0",
-    "3919999191931333",
-    "f1e20e040c0d0973",
-    "1e6e6e6eeecc4f3f",
-    "cdb133b3333337cf",
-    "c745999b1b3b3317",
-    "000607b7a6830404",
-    "f0f1f3eacb091d1c",
-    "d2dbe9e5f474b29e",
-    "c1c386822040c786",
-    "051904e4e2c04c2c"
-   ],
-   "a": "q7igctKsSyOljn3V+kpphJxWZ7OzngxtsjhNy5WGfDtVdY6mvbGBStrdOW6yWGpVXQpaIyJWJZHK7kqvOdPX3a0i41CVJkjbGWLpnnU8tsSt6RrTciV2ixvfqqTYeVrcpSILRQ=="
-  },
   {
    "post": "ig/nu.eto.mem/18022167668968382",
    "h": [
@@ -11186,6 +11176,60 @@
     "7bf3bc7b797070e4"
    ],
    "a": "sNJZpYwdbWQm3VJSk64MuSmd1VRK59PoqlLKuVBwPaVY1LJYVVdtoWYf1Byrkc1yUs/UaJSMK2netBZjLwbpsAnPC7E7ZewyVs/jYT2WUpnFSioVWz5Eyq1pMpVLzRajtgwpJbZTGd/tMqlYVo+a8ElnlGruTLSTVUWprNX8KrOnbkpNSGm2togkWaJX9KtRdRyuyr1jUqxrWbSelWHKZhLZbbzwES1DtbTWSqu0cbWUYiuZhe2TzGqalmZrG7TlaYmV5kqV"
+  },
+  {
+   "post": "ig/moatdipamir/18125772604975646",
+   "h": [
+    "d99b9bb0b0c5dd79",
+    "213333e101c3ab8b",
+    "839b0c2e369ecfce",
+    "3b1f6e661e9e9ddb",
+    "3b4f66369e9e8d9b",
+    "0f6f66379e8ecddf",
+    "2f2707978eae5f5f",
+    "3727078ea6a71b6e",
+    "0f07060eaea69b2e",
+    "9f07078f2e26973f",
+    "1f6f269e8e8c9bbf",
+    "5b4fec2e3e9c9b9f",
+    "3b5fee6e3e9c9b9f",
+    "5b4f2c1c9eb9b7be",
+    "1b4f6c3c9c99973f",
+    "3b0f2e1e9c8c9b3f",
+    "3b0f2e1e9e8c9f1f",
+    "3b0f2e3e9e8c8f3f",
+    "3b0f2e1e9e8c8f3f",
+    "5f4f6ebe9e9c9b9f",
+    "1f4f66369e9cdfdf",
+    "3f0f2626969ecfcf",
+    "3f0f66369e9edfdf",
+    "3f4f66369e8e9fdf",
+    "1f3e78f0e0e08080",
+    "3f79f1f0e0818181",
+    "83830f0e1e3c3fdf",
+    "85871fbe999a9ffb",
+    "030fcbdecccccfc7",
+    "050fcbceccc6c7d3",
+    "9bdbcecccee7f3f5",
+    "9fdbcccccef7f7e7",
+    "73732f0dced7f373",
+    "c7cb4f4e8ed7f371",
+    "81cdd94b9e9fd773",
+    "cb6bbb1e9fdbdb51",
+    "cfcbc94e0301010d",
+    "3b9f9b9bdcdc4f0f",
+    "1f9fdbdbd8dccf4f",
+    "9f979693d1d6dfdd",
+    "a78f96b6b1fcdf5f",
+    "6bfff536b1b8bfbf",
+    "83bb2e6df6f0ffbf",
+    "933b7a6e72fd3f7f",
+    "8f9737b3b9bf1f1f",
+    "b7b7b9b89f1f1f33",
+    "2333bfbfb7371319",
+    "b7b7b9bf9f5f3333"
+   ],
+   "a": "ZbU6Wbk1pFR0uluJlMKzWma1TDVuo9JZ3E11Vo74cNRWxKqMzWqycTc26q4MLVFDvJCJWnI2k2LW1bg4SYq0ccdcZJITTUgSgRUYU6Tq+8jMBaRqVuFbnH04LZXMFFvrp8WcMoqnEKynS85TdK5aRqWpGVc4lMWrllzCLVuepFFKqFsSrW2pTWV1tJDSQpXmZ+0uGemoFrZVma0rcl/NsOpq05eSJm1lhc061K2Z5NLbRqZZWpt1ZFebrgqxUgunTImkRnMpU8YntbHD2PpOsctsVOKqnVlLoctWVCiG9cqLzdLaaSUktyre1aXVbTOjWsoslelUUvgzb1eoqkw4sifLxpVcoal8q+NXnKR+G4vmM9S1S0YsqcMYDYu1JKJkcLbPW6ZuOfHNHgO3pO1ZVbVDrBBSq1Oxr4abMi1NVK4KuaV2ecmHVoZ0rzWkC62G2kZjkXFtnIqaGmylxmebUuupa0wsaq2mQpyp3JozZKfNGQlX4Ijc+A=="
   }
  ],
  "short": [
