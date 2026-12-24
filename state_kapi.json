@@ -196,7 +196,8 @@
   "ig/reelvaultru/18139846645879397",
   "ig/reel_flux/18145204585525973",
   "ig/moatdipamir/18123117044151564",
-  "ig/wedmydblya/18125472275519663"
+  "ig/wedmydblya/18125472275519663",
+  "ig/reel_flux/18019274618975866"
  ],
  "hashes": [
   "074bade9c8617536",
@@ -395,7 +396,8 @@
   "1f171f1d98b33703",
   "181aae2e07071931",
   "cc8c336a58dde073",
-  "1998bdede561590f"
+  "1998bdede561590f",
+  "26e6c69be8cece64"
  ],
  "rejected": [
   "ig/smeshnyavki.01/18121319834082871",
@@ -639,7 +641,8 @@
   "ig/wedmydblya/17964644331011908",
   "ig/wedmydblya/18181447312455105",
   "ig/wedmydblya/18662547238015903",
-  "ig/krugooc/18102692714661641"
+  "ig/krugooc/18102692714661641",
+  "ig/reel_flux/18129990361657499"
  ],
  "posted": [
   {
@@ -1757,9 +1760,15 @@
    "media_id": "17899181982434617",
    "link": "https://www.instagram.com/reel/DhUzNbmviS6/",
    "time": "2026-12-24 09:41"
+  },
+  {
+   "post": "ig/wedmydblya/18125472275519663",
+   "media_id": "17950198515365500",
+   "link": "https://www.instagram.com/reel/DhU5_x9OCrm/",
+   "time": "2026-12-24 10:41"
   }
  ],
- "runs": 192,
+ "runs": 193,
  "token_checked": "2026-12-24",
  "frames": [
   {
@@ -10396,13 +10405,67 @@
     "c3cccecee8e86d3e"
    ],
    "a": "K5lNrtYwK8vUWCsgGltpmibzSp23ZdZqSVeiqSmyVl2CT4dae6+U3muuVQCYMatlFU+lPJpSV0qlpZ4dxnI6lWohVU1pupZlmVzFnMJnNeraHGVjjkBtypY26pgkTkrL06ZVXO0hOP62GUszRW8CVV2qK01iMpRtVpoqq7VgTWyWnnmO0rE1u4ZBrsJbduXMLTmWwmg1l8pFTzSoynE1jzXG9XXamEWnik0tMDbe2ih1h5ZijZdxvNphqaYT3ZWSZbmEcjzZWoy1cyrStLXLPI2P1I46dKdxPY5xqq5RwU6O1xzsRzg2y6gm2B8V5Oq4xxGJTBam1oGpM1TM5jiOWBP3PsyREyhhVCpyVup8VXMHJ4zyVJf2yiXhunTKKHuMpVgs1ZOutRrouzdEakGV/kMkbNkTXzVt7IArTzvN1LC4KyFP2prUZWMxrFrSzSqn1dimmmsENYxTN6w5SnWw40OcEl9kt0ro1VCa5j2hSVJwLwac++HCo51nS6w2Y1ZSLBSa2pWUdYkajlUp4uI8UadlW1u9ri0101AKjxUG9azrc9YcSt61ptrD"
+  },
+  {
+   "post": "ig/reel_flux/18019274618975866",
+   "h": [
+    "52526d6e2f716c68",
+    "d3cb0b3028cd8fce",
+    "d3cb0b3028cd87cf",
+    "d6c30b312ccd87cf",
+    "306ccc0f0b836343",
+    "386c9433139b6343",
+    "685c9e1a9b8b6343",
+    "646ecf0785cb6347",
+    "c6c719312ccc8fcb",
+    "c6c7193138dd9f96",
+    "c6c7193528cd8f86",
+    "c6c719312ced8fcf",
+    "c6c719312ced8fcf",
+    "c6c7193138ed8fce",
+    "d6c31b3039d999cc",
+    "d3c30b3938b999cc",
+    "d3c30b3838b999cc",
+    "d6c71b3938b9998c",
+    "81d1e6e4e3a39313",
+    "81d1e6e2e3c3c311",
+    "81e1e6f0f3d3d30b",
+    "81c0e6e0d3d1cb0a",
+    "c1c8e6e2e3939310",
+    "81f0c6c4a3a39315",
+    "81f1cce5e7a6a791",
+    "c1f1cce4e7a38795",
+    "c697353538ed8f8b",
+    "d697393428cd979e",
+    "8696137138cd8fce",
+    "869751712ccc8f8b",
+    "8697517138e98dc6",
+    "8697517138a98fce",
+    "8697517138ad87cf",
+    "8697517138ad8fc7",
+    "8697517138ed8fc7",
+    "8697517138ed8fce",
+    "c1d1ccc5c706a717",
+    "99f1cce5c3a38317",
+    "91c1ece5e7a2ab4b",
+    "81e0ece5e7a29393",
+    "91f0cce5e3a39393",
+    "8697171638b987c7",
+    "c697171538b987c7",
+    "c697171538b18fce",
+    "8697171538b98f8e",
+    "8697173538b98dce",
+    "8696137138e98dce",
+    "8696137138ed8fce"
+   ],
+   "a": "S5WqCq3wEA9Tbafi+YRMmbL0ZHytr1bpW2ItW6y0rYpTyVY3VmSbiqmwKyPUPDTemSmzjWzlU7iu5sRWcrMJmRMFixZmKdziaTWzmZBCTmVI3bEdZhiXAphtSeW0TFr9TDnsYrbIpdhFN4ss94hGTpmxmaE9jiaPliBJ/Ww6l+LSRGjfdsKqqVE2BV2qo6R8UkdTVrXQKRuaNnVqlpXT7C6drHRTrQkhdnJWrVv0pVpNgUs+jf3SgTbg3WudjCVTQmOtjeICoSlGPha1rd47LcWCLOVDUcwWM+HY/jMqJ0VaspQ6bs/MZLPLSBvzpbR+3FquB5egsUZDm1g6OTWaTafk1ApIuyWFCGu2ZsdYEIJZmSRuxtuJbDqPtOIlNhmVp55Oep1UcqtbO91NrYp0jalyVqCSZrVybwWU2mkFN7XYalZTleJ1gqsbVlWlzom4KCtqVdi4s8YnLVjSXtOncFgtseansiRt2JJ05aZFFRzL4kr7tlxTMk7OspBsaQ=="
   }
  ],
  "ready": {
-  "cid": "17959341561085116",
-  "post": "ig/wedmydblya/18125472275519663",
-  "caption": "Когда учишь английский по транскрипции",
-  "at": 1798105358.3728063
+  "cid": "17959355775085116",
+  "post": "ig/reel_flux/18019274618975866",
+  "caption": "POV: подруга рассказывает про хобби парня",
+  "at": 1798108985.724465
  },
  "short": [
   "ig/lampkrug/18179101348457238",
@@ -10575,6 +10638,8 @@
   "ig/cool_kryg/17925733926240767",
   "ig/cool_kryg/18474925108140695",
   "ig/reel_flux/18026638139717733",
-  "ig/crugomem/17879915916639176"
+  "ig/crugomem/17879915916639176",
+  "ig/reel_flux/18027783812868582",
+  "ig/reel_flux/17946825279366215"
  ]
 }

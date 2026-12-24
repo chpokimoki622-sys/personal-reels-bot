@@ -8,7 +8,8 @@
   "ig/reel_flux/18144469828622976",
   "ig/kinodavalko/18150432391569757",
   "ig/krugooc/18160480747477177",
-  "ig/wedmydblya/17972177748219050"
+  "ig/wedmydblya/17972177748219050",
+  "ig/kinodavalko/17997673145843816"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -19,7 +20,8 @@
   "3b518c986b036020",
   "6979f0d9d9f15174",
   "f2da5b7b59c1b0f3",
-  "0380083c3c78311f"
+  "0380083c3c78311f",
+  "3313123031b55cac"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -36,7 +38,8 @@
   "ig/crugomem/18004421082100234",
   "ig/playr.ok/18061392626666287",
   "ig/crugomem/18659428072041696",
-  "ig/krugooc/18140613763670197"
+  "ig/krugooc/18140613763670197",
+  "ig/kinodavalko/18148837687581287"
  ],
  "posted": [
   {
@@ -86,9 +89,15 @@
    "media_id": "18123347786606198",
    "link": "https://www.instagram.com/reel/DhUl3niuo67/",
    "time": "2026-12-24 08:42"
+  },
+  {
+   "post": "ig/wedmydblya/17972177748219050",
+   "media_id": "18137930650697242",
+   "link": "https://www.instagram.com/reel/DhUz5MSJjX7/",
+   "time": "2026-12-24 10:41"
   }
  ],
- "runs": 8,
+ "runs": 9,
  "token_checked": "2026-12-24",
  "short": [],
  "frames": [
@@ -424,12 +433,47 @@
     "3070605080018148"
    ],
    "a": "aEDKjTNZHOOjO9GgZk+ttlobE2ctzM1NUrqnU2/k1Do7nVsaZPqxFZoEp6VpO5SmJ91bF6ToGsTh1maxWWIFmtJccqNtRLpSBqlJRXQb+2bB2qgsZ1WrSlSqq1XMbFyzedcys8k9tiIwyVmU0R5uTr3BpSRDE9j8IotaEmndo6zUWKmRMk1WacWyKtPLKJHlbjpLQ4HNNmpksRrTnDZi6WUMWVWG1hEpE6XqWjnrJ6Bcn7NMrrmMJHxXpQhbpp5rqZSlrFZSUKsnSax2SWvkxFOa1lsphUbRuS6WenZAjZkqxbTq1DYJabXUXyJSDdHybBkppDbmrKw="
+  },
+  {
+   "post": "ig/kinodavalko/17997673145843816",
+   "h": [
+    "d0b0e0e1702c36b3",
+    "b999b67262f233bf",
+    "b99933f2e3f333bf",
+    "b9983372e2f233bf",
+    "26252c3e5e5c3c9c",
+    "26252c7e5e5c3c9c",
+    "26256c5e5e5c3c9c",
+    "26256c5c5e5c3c9c",
+    "6e6ddcdcbc7c7c1c",
+    "dccad9b97879f938",
+    "b896b373f1f1f371",
+    "3038e5e7e3e7e5e3",
+    "6070cecfe64ec0e6",
+    "c3b19c8cccd8c0cc",
+    "83e131b89898859d",
+    "8263713839392119",
+    "8242203898393939",
+    "8268603091313139",
+    "824a383898393139",
+    "8646303098393939",
+    "8642733898393939",
+    "0262733191393139",
+    "0262633011393939",
+    "0262703898313939",
+    "024a603890313139",
+    "8242603090393139",
+    "8242683891393939",
+    "2361383898383919",
+    "c4b1e1e1702c3633"
+   ],
+   "a": "5rTNGVrDzm2VQm4cAbeU6rkYSlZlxx4urBjaMerjTEmzpbSSWRynaafVtULCsbneOCc6ucV4oJa1bcscVi+cx3kAuznmNMTSHC2yNVbIjZaxpXNrZhxzY9LC6rkPUpHqLLXOSjMRXrW5/CVdtrZKS4KyLSVTVrFTCaViWDk+hlW4kEJKad6uoRn1kVKUMFnlbYrUTNSw8CYzGgrPSjUjvdWI2sopNfhc6jrkBUnVlKiyllXZSmpiRVWjI9WYbNkqRtOZFjqNxnRninkpftq5gYbcqClRVoayPA2RZWa6auuZbQ=="
   }
  ],
  "ready": {
-  "cid": "17930446491241188",
-  "post": "ig/wedmydblya/17972177748219050",
-  "caption": "POV: ты решил поиграть в Майнкрафт в реальной жизни",
-  "at": 1798102158.9821105
+  "cid": "17930470143241188",
+  "post": "ig/kinodavalko/17997673145843816",
+  "caption": "POV: рассуждения у костра",
+  "at": 1798109510.9952233
  }
 }
