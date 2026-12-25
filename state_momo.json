@@ -359,7 +359,8 @@
   "ig/matvey_goshov/18348992506277984",
   "ig/wedmydblya/18125773849972047",
   "ig/wedmydblya/18207399295385226",
-  "ig/krugooc/18136941733764334"
+  "ig/krugooc/18136941733764334",
+  "ig/moatdipamir/17998665261118258"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -722,7 +723,8 @@
   "0e09adecc6468e8e",
   "57cc7e32c6ce4107",
   "f9f8f9f1f3e1690b",
-  "f0d0c4c64747c6e4"
+  "f0d0c4c64747c6e4",
+  "91948c0c36f17177"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3075,62 +3077,23 @@
    "media_id": "18200542831395903",
    "link": "https://www.instagram.com/reel/DhXYqEQpAac/",
    "time": "2026-12-25 09:41"
+  },
+  {
+   "post": "ig/krugooc/18136941733764334",
+   "media_id": "18036465203916594",
+   "link": "https://www.instagram.com/reel/DhXewxkCRvO/",
+   "time": "2026-12-25 10:40"
   }
  ],
  "token_checked": "2026-12-25",
- "runs": 317,
+ "runs": 318,
  "ready": {
-  "cid": "17961339102055818",
-  "post": "ig/krugooc/18136941733764334",
-  "caption": "Когда у вас дорого кофе",
-  "at": 1798191746.8371308
+  "cid": "17961351903055818",
+  "post": "ig/moatdipamir/17998665261118258",
+  "caption": "POV: нашел похожую форму",
+  "at": 1798195431.409476
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18001421817023747",
-   "h": [
-    "f33131b1393c3478",
-    "9b6371b1b3393d70",
-    "db3171b9b93c3470",
-    "d9a1f1b8b1b93c70",
-    "4d91b8d8999c3438",
-    "4d91b8d8d99c1e38",
-    "8f8c8c2c27e3d1f1",
-    "9a1a1a4c4ec7f3e3",
-    "c986c68e8ec6c6ec",
-    "1b064ccececc64e6",
-    "73244cdccccccce4",
-    "c69686a63773c8f8",
-    "e3cbe3cb1b39e434",
-    "4ac0f9e9e16161f1",
-    "a44c646030b07a60",
-    "205ced61616571e3",
-    "a56efce67074307a",
-    "6b737839b93c74f0",
-    "6b733839993c74f8",
-    "1b0b1b4c4ec793f1",
-    "c6c6c696337308e8",
-    "998d8d8d266781e0",
-    "9a0c0c0c6c67a3e5",
-    "9a1a1a1a4c4e47e1",
-    "6c3434189c8e03e5",
-    "c6c6c697b33300ec",
-    "8d8786a62723d0f8",
-    "460c747179b03979",
-    "76e6e070303179f1",
-    "233672703838387c",
-    "6626e6e276727969",
-    "b7193c9cdc393478",
-    "b33f39bc9c5d3974",
-    "c2c2c081c3e3434f",
-    "0f0c08076766c7d7",
-    "070504034726c667",
-    "cace9b990d8d2f27",
-    "474743d31b68fc78",
-    "cdc7c6d31331c47c"
-   ],
-   "a": "kWKk4qzVY7rZxGwPTXmsp1PMpBpWb1K5m2CtmyK8q0YUom2Ssg2rays1rYpUdVb01EKqalWZYmPyclUdKY6jTba0LVPWsskNNv1qnJUTTQyb1mpp5VZ6Q+Wh0b0PjoMrSHK01XurmFRpY61y2AyTShG7tzpMxaecUuvScqneY1FkuZyWNY7W0EcqaWFZ7abGU2Wpmgs1hErLJHpTqahWVURO+7CrQzDeiZbMKlZBa6yRXKKyXAdourZkW5000VG7ZU3KHh+wtWBC10aJvTC17UqSiWph+VKmQlq9K2Y/q6xGAox6NbU7CthnbbmusbE6RtqcVHlpcsNZmbGmLsX2PQvuqeJWmWtjonR1HuyUG0nYkgo8xSk5Ql3howc1wpwp8+pStRpBZI1VQal7bsYdwpI0"
-  },
   {
    "post": "ig/bersokrug/18104424743428536",
    "h": [
@@ -11506,6 +11469,40 @@
     "327674307878fcfc"
    ],
    "a": "qtzSqnPFrJ4tdVSr63ClIlaLSkVJuaTesgeqGbXt1UK6HmOhmnhtsZFGbmw1OQrGSXZW4WFY1aaKqco0NUWmTqm5WxNKjVV+NmTLSV6zlZfieAuHZdydIKxHevvl6HfTiy5XnC21k0Ms01YovNgpLjaS6aHkeELWvmbqTR+TTWo40qU8SYyGszlmX5WUT2JiSLmmtaJcVSYsz9XhaqymcFp/tRYl21tILOHjvmsv2kpMGSWmpJJSoaxMJVPapfhOkxJsGbY0m8WpoiWTfewaV9YMa7GHSk1qsqUlnsp5Z1Uf5mpsTGFRnaYWO4yk6BNHSh5Upa3oPbpqRZlPGrhmqJc0cV2t41I8rCFMWYqduouFppJV"
+  },
+  {
+   "post": "ig/moatdipamir/17998665261118258",
+   "h": [
+    "78d0ebf2f6e2c8e9",
+    "f1e0f4e9e3828888",
+    "cc4c1c1cd7333192",
+    "c2c2a76507070763",
+    "103838991c34f0e0",
+    "b3f0a876d3c1e180",
+    "f0f0a832c3c1e1c0",
+    "e8e83263e1f0f064",
+    "f1f03662e1f870f6",
+    "d2f43471d2c3c1c0",
+    "f0707070f070199a",
+    "f07371f1f07132d0",
+    "e2626266e1f173e2",
+    "226236f1f1737373",
+    "b2b2f071717133a8",
+    "32b2f0f171713330",
+    "04626664f1f17363",
+    "e0626262f1f173f0",
+    "f07171f0f071b2d8",
+    "f0f0f868b8b839b3",
+    "f07171f0f07192d8",
+    "e0626362f1f172f0",
+    "0c626664f1f17363",
+    "32b2b0f171736330",
+    "b2b0f071716113a8",
+    "3272b6f1f1736332",
+    "e2626666e1f173e2",
+    "f17371f3f07132f0"
+   ],
+   "a": "Cmt2nFWcm1PsaBNjWNLkjamspDO2NSxrcq7bWSS5c3aeC2XoWZaIS4+zZzo2BU2cib2W5FlTrLtWZCmd1mu4Ukx7t6QalKFpylqtojVmyOumUBOXtWU1pUqcjp2Ta8pSeabMumfrZUUys6h75c3LMrWWD1tzIwutjFUjbsKxOW2exCVeQSM63rYhrZwzYs6hO1xwZgwr4KTdnNpz2VIhHR2tZeQirqwzSowNS/qUPBvCWj42lSNxtE6crlPcGiMzYMyfHVlWhqHOQnKPlkmpNta5vWM0Y9mc"
   }
  ],
  "short": [

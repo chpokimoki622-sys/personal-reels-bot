@@ -15,7 +15,8 @@
   "ig/gabrielriley590/18201293695397432",
   "ig/gabrielriley590/18100779746178556",
   "ig/matvey_goshov/18071121650795292",
-  "ig/wedmydblya/18212061733375258"
+  "ig/wedmydblya/18212061733375258",
+  "ig/wedmydblya/17995542246117087"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -33,7 +34,8 @@
   "8d6662e2c8c0c343",
   "e6f0dcae26225e54",
   "00737afe7f7efef4",
-  "71d9caae86ac4d07"
+  "71d9caae86ac4d07",
+  "0f87e1ec21383c1f"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -147,13 +149,21 @@
    "media_id": "18245536621320340",
    "link": "https://www.instagram.com/reel/DhXK6l_M5mu/",
    "time": "2026-12-25 08:41"
+  },
+  {
+   "post": "ig/wedmydblya/18212061733375258",
+   "media_id": "18163887670509846",
+   "link": "https://www.instagram.com/reel/DhXZAP4pil9/",
+   "time": "2026-12-25 10:41"
   }
  ],
- "runs": 15,
+ "runs": 16,
  "token_checked": "2026-12-25",
  "short": [
   "ig/funasta02/17925660774241034",
-  "ig/moatdipamir/17950787100383332"
+  "ig/moatdipamir/17950787100383332",
+  "ig/moatdipamir/17950615215396011",
+  "ig/moatdipamir/18125046305052728"
  ],
  "frames": [
   {
@@ -843,12 +853,47 @@
     "3371c380080c86f7"
    ],
    "a": "LVUjQ1iwTEWXvEjdraLao3ZupF5WcemuUEu25KcZSLG3IpHcJOMPxbymeOZSTm9JEKTEOJZ3bxJxvZiy3ulnTCA+2WqRam6FQ5rEYUfx0B7Hxm5pO51zYpyc0iqz/GTpTnOiHJkyTmVunZFEsfJLbUa1pUpYJZJaYxXVpGapj1ZjLZa7kWprpVxTFaytV2rS5lmRpqwVRWzTMiJtTFF1tZvGXKqznVtmyJwmcs4qpZpTVTFtymFltJTqbdmmGVlmt0jRmkmztEQrjDIZR+W88sqmEtwna2eVmOpNLbZSJ+O5t1xOt7RR1i7OFGHDPixVNb1ZCBjOlbJIrbZSHMgjD9bxLWJJmaS+U7SrYlkNJmWVqF5DQ5rVnLhxZ7JIT1vxpCiwGk9Lqa2cXBfClthp1REqmnQR2m4lV7rUMGdFUkLe67GcOFUss9JkwZRGaSmKPXVS58K8LdVOarOUJTXayqZRbTpaxaJZfZRKN9W8M9JOYrGN2EZcrq5p0TInzWs5mKZuywM5UqUoH1lRraS2SqW3UiZ7TcyhUZ1UTrNqTLEsntNkU5ipYFROqryksVMtq85UIFCyTj1w3rv+RC2z3ETo1NqsFyrtrJSxclq7xRRza1NbbIm1dKyl"
+  },
+  {
+   "post": "ig/wedmydblya/17995542246117087",
+   "h": [
+    "48482c16a6e4e183",
+    "1f83f09ec3e0fcfe",
+    "3e3f7ee6c7c7c7e3",
+    "793b1f97c9c9c961",
+    "99d85cd4a63232df",
+    "33b9f9ac6c746efe",
+    "1878383c3c3d2633",
+    "780e84ce963371f4",
+    "f234163b5bcec491",
+    "e26c24325bcec491",
+    "c747cfe2e2f83036",
+    "056ccc0c4ccdf1e6",
+    "c09b3b2383931b3e",
+    "2c7cce0e2664f973",
+    "043c6cc686367078",
+    "873e7ce088891e1f",
+    "8686cfe6e6e44e6e",
+    "43999c8e9a8c2c4c",
+    "cc96c5cd96171e2e",
+    "74dcfeb63b3f0f0e",
+    "665f1c383c340307",
+    "1d183eefc783c3e7",
+    "529a9132721199c9",
+    "ccc999bbac8c94b0",
+    "f8c2898d8da888c4",
+    "d298919333280c80",
+    "5b55662746261d99",
+    "89a54d0fbb323cb9",
+    "6ce6b7b5b33333b1"
+   ],
+   "a": "6+iVbCm+lcfKqz/g1VElerItbZOSItxMhbdaMqoshkN1NcmqevBSjapmzeOiHhXTZ8ltWtKqqVxZW6Ki1VWm1H4pSpOtWHSpbjaZD7NYRbXUCCqDC9fLIXXcpRxdsqpB8Z1S4ie3zCI6jeF4mOZNTVS6otxitrVSaq2UMi2tctKNVMvTWo4lG/p1VKv5uqomLcXWNLC+EV/S4WVQJqWcUdOeViG5W8UybemydZZq7NbapW1YKVvUvItsJcdFmajEV1O2qnpGyak1UZEunLNr4FET1JSiTFUZ4nItxQnc0hs="
   }
  ],
  "ready": {
-  "cid": "17930739882241188",
-  "post": "ig/wedmydblya/18212061733375258",
-  "caption": "POV: со мной разговаривает мастер спорта",
-  "at": 1798188723.853407
+  "cid": "17930763630241188",
+  "post": "ig/wedmydblya/17995542246117087",
+  "caption": "Когда вернулся домой и видишь это",
+  "at": 1798195665.8290572
  }
 }
