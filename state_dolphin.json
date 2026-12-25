@@ -340,7 +340,8 @@
   "ig/matvey_goshov/18051252356627643",
   "ig/gabrielriley590/17885555949528808",
   "ig/gabrielriley590/18110050976249338",
-  "ig/reel_flux/18107941351986951"
+  "ig/reel_flux/18107941351986951",
+  "ig/reel_flux/18112530878588599"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -683,7 +684,8 @@
   "0e4b4a4ec6c6cecc",
   "54cccc04012386ee",
   "b4a8f8f0f8f4e4ec",
-  "5c363e7d99d2d260"
+  "5c363e7d99d2d260",
+  "093938b0b0d0c161"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1001,7 +1003,8 @@
   "ig/wedmydblya/17919816396579507",
   "ig/krugooc/18134294215884398",
   "ig/gabrielriley590/17885555949528808",
-  "ig/gabrielriley590/18004406852808389"
+  "ig/gabrielriley590/18004406852808389",
+  "ig/vrumkrug/17912624595550831"
  ],
  "posted": [
   {
@@ -2875,70 +2878,27 @@
    "media_id": "18117633269191075",
    "link": "https://www.instagram.com/reel/DhXz8TbAPrG/",
    "time": "2026-12-25 13:41"
+  },
+  {
+   "post": "ig/reel_flux/18107941351986951",
+   "media_id": "17989183776137446",
+   "link": "https://www.instagram.com/reel/DhX6amlzb1E/",
+   "time": "2026-12-25 14:41"
   }
  ],
- "runs": 320,
+ "runs": 321,
  "token_checked": "2026-12-25",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120723055946617",
-  "post": "ig/reel_flux/18107941351986951",
-  "caption": "POV: когда ты самый ответственный на стройке",
-  "at": 1798206240.9140637
+  "cid": "18120742750946617",
+  "post": "ig/reel_flux/18112530878588599",
+  "caption": "POV: Дедушка решил перекусить",
+  "at": 1798209914.3159757
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18113613764301428",
-   "h": [
-    "74687cb494c9dece",
-    "0440e067654c2b67",
-    "32b23b33a3e68c9b",
-    "470683c01001040f",
-    "3930303039717373",
-    "67a69c195b591818",
-    "86c747623e0fbfbd",
-    "1f8986e43ddf7f6c",
-    "1c8fef7f1cf8f090",
-    "8cc77f9e9cb8d890",
-    "121a180042034018",
-    "c68686430880f0d2",
-    "294d5d0534f8c00c",
-    "1a9bab097971b819",
-    "5b5959698d8803cf",
-    "4c4446a627030f5f",
-    "d81918889c4e073f",
-    "6223313191dc3f7e",
-    "8ecf3f86e63d7f76",
-    "3d1d188aec3f7f77",
-    "25253317cbfd7f77",
-    "0f1d1c9b6f7d1f7b",
-    "9c9f1b0f46361f3f",
-    "f0e1c3c646b79f0f",
-    "9c8ccc4c4cbc9898",
-    "98d8d85808981c0c",
-    "f0e0e273f3f3331b",
-    "787e3f6ddcd8dede",
-    "e0f1fafedc9cba3e",
-    "f0f3f88c1c1c3e3e",
-    "b0f2f0f07e3e3e7e",
-    "c040e6f6fdfcdcee",
-    "d1c26376f4969ccf",
-    "c38cce6ce86cba9e",
-    "c31cdcc8d8dcb6bc",
-    "cc8c1793f1f87839",
-    "da1b2d66e3f2f172",
-    "e1e2faedfcdecee6",
-    "e1c6f6e6fb79fdcd",
-    "71f4ba3b7e76eee6",
-    "c9f4f6f979fd8ccc",
-    "91d4e8ece6f3fb99",
-    "7c7878f8fcf1d5ca"
-   ],
-   "a": "prFaO7SqV01lmlkjKpq59bJ5zKI0VZPZTZJDr2qka0WESjvVnLZuLZFtXGIvI23c1WrK0iOtda1pCExfVqDoI1icp1nMJPEuTpOBXSAjTq/0jppaiFlp5lZMupUpMtXZkUayWZUyb+XeajGlmZYleWd82IKm+FkJt+LIZXdbjShV3CilMDNXc47N9iFp8pZYoaRShSlK5leZyCczWDIviW2NUOusepPNtpnVKKhXzSyrXG+LjkdasrUthWSy0kuHkitpO7YYW9alqYZsUXFpnJIpFjdpbtYUdpvQpU1djrTWcGuPMbE8bcKunVJMWfqcc+OqvDPJQ6N0qFvfqRZWeBWHq2Vx2mormzs2VKX6JLFbLbCtTlqEOk3Fs5XatSOqbUmkKljVqzWUGm3F3QoDWirVbdSXstqLVO2iY81S3FlEmWtPVaajTN6rydRauWtWZzC1mphVsqtqWQ=="
-  },
   {
    "post": "ig/kloperisos/18096773786208340",
    "h": [
@@ -11494,6 +11454,60 @@
     "e92839193a7efef6"
    ],
    "a": "ZGrSjKpajSehwEaqiS0UWjG9vCD3YtiNt55tddxLar0alZRKlEJIriFBypxnD5vz2trKsU0lrA42KV1HplZSiS1om4dNI9bNs56paCfF9qiaVEmtvDuZzEa+ufFvoZZOIb3ek2s19cnc4m+Nj3o5rXuVFmOlRNouZj2Stm5RU7XcTqp6WCe3uq2FY5Xz6pAOkZKeRmMl3tpVW9i1tyJITW5Vq+AVoyekWlUmXZWqmpLaWZniRi0xPZzUn+Mi3mXNpimY8lxPo5ZtRZCqTKlWV5vjqpRUZkdRGZttZM+6HmW7jLmlVVg0t8Z50kosraJF2FDZgqKmpVzSnkp7JbXKUpWsuZJsZbKVXZlR+sZqKYWalkKKFyUlXVjMK6WUUi6TXVGUC7GMLmJKm2pUKSW2GSV3SqqxVLSE2NpI5W3ttGKzYsyMNNNrLa1rdoLLG7Q1ZanLsjxORDu55A=="
+  },
+  {
+   "post": "ig/reel_flux/18112530878588599",
+   "h": [
+    "f8f838323220b0a0",
+    "f87838323230b090",
+    "7878383232309090",
+    "7878383232309090",
+    "7878393232309090",
+    "7878393332309090",
+    "7c7c383132309090",
+    "787c383932309890",
+    "7878383830b09090",
+    "7878383830b09090",
+    "7878383830909090",
+    "7879393830b09090",
+    "7879393030b09090",
+    "7879393030309090",
+    "7878393830309090",
+    "7878383832309090",
+    "78783838323090b0",
+    "7878383932709090",
+    "7878383830309090",
+    "787c383830309090",
+    "787c383830b09090",
+    "3c3c1c9c9818c8c8",
+    "3c3c1e9c9818c8c8",
+    "3c3c1c9c9818c8c8",
+    "7c7c7c3c38703191",
+    "7c7d7c3c39303091",
+    "f87c7c3832623090",
+    "b878783136523090",
+    "f878783036523090",
+    "f878783933623090",
+    "b878783973223090",
+    "b8787c38726230b0",
+    "b8787839393030b0",
+    "b87879393830b191",
+    "b8fa78393830a1a1",
+    "b8f978393030a121",
+    "b8f978393230e020",
+    "b8f8783932302090",
+    "b8f8783932302090",
+    "b8787899da583090",
+    "b838b899da683090",
+    "b8f87839b230a0a0",
+    "b8f87839323020b0",
+    "f8f838b0362c20b0",
+    "f8f83831362e20b0",
+    "f8f9383931629490",
+    "f9f9383932d0b0b0",
+    "e0e1333932f0b1b3"
+   ],
+   "a": "zDyqnJVrabebrqZh5UuqK1S8lXAlPA6HSt2zYoUFTtbqLWg8qcDViiq8ZUqaQ+rmKnGPRIpJFT1W5srb9ZWqrFWxqlUrnVSOaUmWRHK1lL5Vk/tBkRpqL5b00uBnWypPST+WQFaLqWYzs0hYtV1YhausxyKmXFL4jSsy+VtD6SWWntT4adOm4ilH0bIymcgZag5GtpXDOlnNlFWJXDCib5S0a0M7y5BxmpNkaKduWaNaJoqVtW1qHrngY5bArJxpFVutUlOprtYxaYowJCYzyY1T6iPZJDTKnTQuaawvUc5jsZpKLC/R1sKUb0GkSamsk2GUVk9b8Xgqug2O9ItpeGllmppqxrXhVQ6OU7Xwrp1+bdESW7Mu7aVNVkYpP9Iz1JgUZqmJPbtUYNON0bZuuTrjlw6pH+qA8aFV7FZZNU6qvfRDGqJbviVpwqNqnyyO1cbLcXZcneBGi6sXdFDFeSmNVSaqlkF7u2DSmax8KTVYz6dDVbqntHTq0wy4O8uNHyau/aWiUVWMjDJ6MdHGHeOOXFGqstZmBE8pKqPR2Zx2DK6xamcRnMzirTNmYoHTHgw="
   }
  ],
  "short": [
@@ -11586,6 +11600,7 @@
   "ig/gabrielriley590/18353750503270956",
   "ig/iiamemas/17987678340138556",
   "ig/krugooc/18159447484531020",
-  "ig/reel_flux/18126024550924227"
+  "ig/reel_flux/18126024550924227",
+  "ig/reel_flux/17960464827253790"
  ]
 }

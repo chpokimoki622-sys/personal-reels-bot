@@ -270,7 +270,8 @@
   "ig/matvey_goshov/18183424861379177",
   "ig/bambucorne/18110076152377004",
   "ig/reel_flux/17918620869262566",
-  "ig/reel_flux/18035611250668766"
+  "ig/reel_flux/18035611250668766",
+  "ig/reel_flux/18118049471056811"
  ],
  "hashes": [
   "181c181818183c30",
@@ -543,7 +544,8 @@
   "031f5dba00000103",
   "bbcbdb7133934307",
   "71d8d8baba364c64",
-  "4a488d0d8d071434"
+  "4a488d0d8d071434",
+  "7169cdd1e9e8061e"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2420,50 +2422,23 @@
    "media_id": "18125401205068512",
    "link": "https://www.instagram.com/reel/DhX0Ec4gZ0j/",
    "time": "2026-12-25 13:41"
+  },
+  {
+   "post": "ig/reel_flux/18035611250668766",
+   "media_id": "18106102823654704",
+   "link": "https://www.instagram.com/reel/DhX6kYZTdRC/",
+   "time": "2026-12-25 14:41"
   }
  ],
- "runs": 294,
+ "runs": 295,
  "token_checked": "2026-12-25",
  "ready": {
-  "cid": "18008182283840354",
-  "post": "ig/reel_flux/18035611250668766",
-  "caption": "POV: когда занято",
-  "at": 1798206319.5391986
+  "cid": "18008201465840354",
+  "post": "ig/reel_flux/18118049471056811",
+  "caption": "POV: когда мама разрешила остаться у друга",
+  "at": 1798210002.9858177
  },
  "frames": [
-  {
-   "post": "ig/krugly.prikol/18361058953170471",
-   "h": [
-    "421a98e07573ce97",
-    "0144189860dcf3fb",
-    "ad212d3e1e38ecc6",
-    "ccfd2c2c1e1e38ec",
-    "ab75712c2c1e30bc",
-    "636c3d2c2c1fb2bc",
-    "d83903973c0f9adc",
-    "e66781c01607c9de",
-    "653180c80b87cdfe",
-    "71308cc80b87cdff",
-    "61318aca0b87c7ee",
-    "e0639a9a1607cfdc",
-    "c3cb35b52c0e9ebc",
-    "c3c729282c1e1eb9",
-    "c3c72d212c0e1eb8",
-    "c1cb35b1ac0e9eb8",
-    "7031c8c80b87c7ce",
-    "3070456d0f03e77f",
-    "983c223705e1f67f",
-    "98a6b20381b1b7bd",
-    "8cb2b30280b1bbb6",
-    "8cb3b382e0b9bfb6",
-    "8fb13b82f0fbbf96",
-    "b6b32282f1bbbfb6",
-    "606645c1f3f72c3e",
-    "ac8f87edffdbdfcb",
-    "0e9e9607bdb7fcce"
-   ],
-   "a": "rUUtp7ROW/Os1BjVa2pZqo0Famn1ktJizZKkVVrrke9zKlZtqbYsp50UFrOt1ZDVa6qpapRFYHPNskpqjZQ11To6yNVTK1ZMKaYkhckqssus1FRNSzO5aoUFWmvFkmayjdRz620laqO32FqNW2KkWnb1CS7WsGmKNm3fnGtb1CV7w6Q8Ss0xMqYz1dK6qWZHKQ+HfHfjFaUqXGlylrWUXVqpalOmy6WUXvGKT6ZyVYnjbFI2LYdKZbaa3FUbbmJaKa2XWlJk1YMpmYQ05uAqbtbt6Ro="
-  },
   {
    "post": "ig/smeshnyavki.01/18027363437949181",
    "h": [
@@ -11088,6 +11063,49 @@
     "3099080911305488"
    ],
    "a": "Vx2FQyq/MbRM2FITqmZVI3KNYc2TVqmqrWUqmhaHnOVTTE2OvJMlicpHlat1UEkNmqVl2kN6vUR2lIcpapglS1Mm+Ya6lU8xtPVYiEKKsGXRbmaTEtfKqj1tNsvBrySZWXa16sadXHPZwSYVvSJmVFDLorOpLMbaKY4yKU9zuEbIuKbMH2MSH2ll/lLPKoQVOeuGlcYWK8eUqdhibsWrDHVNStMnj9IsnOGu1kqqhJZavSdNK7WRIqWh0tkpJhZF6aqTWm8fkORvLpzDNZZrm5SkaqrWRG3SKSXSEsqqnGx1V5onZ92c0lgrZVQ5KWLVkDJKy8YWISTW+ohObaeSdS210so1ldZKMk+1hMqinNUpIVXtplq6hmmxlF4lUlmtphSba5zWRquaVCXxnfJJ6bVdIkRVu8raREVNZonG1l0pjJnTaiidZqTf0pBLxzU4k3jtqJZPKlQ="
+  },
+  {
+   "post": "ig/reel_flux/18118049471056811",
+   "h": [
+    "8e1232704c4c4969",
+    "cc9e12706c6c2b5b",
+    "c48e12326c6c492b",
+    "e0cc1232784c6c2b",
+    "e0c61a12786c6c29",
+    "e0ce12327c6c6c29",
+    "e0c61a12786c6c29",
+    "e08e1232784c6c29",
+    "e0c61a12786c6c29",
+    "e0cc1212704c6c29",
+    "e0ce1a12706c6c29",
+    "60cc1212704c6c69",
+    "60ce12326c4c6433",
+    "c08c163268cc4c4b",
+    "c08c163278cc4c4b",
+    "e08c163270cc4c5b",
+    "e08c163278c84c4b",
+    "e28c163278cc4c4b",
+    "e28c163270cc4a4b",
+    "e28c163254c8764b",
+    "c28c3430dc58164b",
+    "cc9c3270cc324d69",
+    "cc9432744c36497b",
+    "cc9632744c325d69",
+    "cc963274cc325d69",
+    "cc943270dc321749",
+    "ce8c3270d40a3649",
+    "b2c99e2663ddb7bd",
+    "c472ede5c9cd871f",
+    "c3f3ede5cb99971f",
+    "317965de93f4ce9b",
+    "e9caf4ce1a113072",
+    "d2c81c362264e4f2",
+    "c19e3470ccb2ce6c",
+    "d38e9632cc8a96cc",
+    "819e24649c96b698",
+    "921c646ce8b8f466"
+   ],
+   "a": "xLGar1RiLbqeVHTJtSParGyzqa3TkreKXLtOZqN1FJJua9XUNqzq2BVnrJ1TMlLFqW2pGhSp6VS7tiyJTWqWkJRFMbtOgctm6ipVtc11iqO1GmptV9q87GC1ynOLlLQMave1HNQxq4YV0cnciG42gyx7khrJIhPTNAyqVDOtt9Jskk5P0zVLmT1uthKavtXaPmNvZWEZmvgt7BxKvVNjnVoqtGVL2rQ6TJ2TFSSNSmvUxKVLUaTW2SlWa7dpapRsc5OWrCtelih1UhC165Lca3aZSCOaQzFyWsylrMs1tSxZ0yvqRiNW17HFijrY8SxNObLC1KmbJmud0rNE1rU1CkuSp05Iy5xtra3GEu29ZG6UU2fsPa5bVnmTimuKqWaU"
   }
  ],
  "short": [
@@ -11259,6 +11277,7 @@
   "ig/reel_flux/18091109576254797",
   "ig/reel_flux/18135425167819905",
   "ig/reel_flux/18144491104578285",
-  "ig/reel_flux/17914792725479849"
+  "ig/reel_flux/17914792725479849",
+  "ig/reelvaultru/18633194092020303"
  ]
 }

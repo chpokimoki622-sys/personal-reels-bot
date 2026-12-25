@@ -17,7 +17,8 @@
   "ig/matvey_goshov/18071121650795292",
   "ig/wedmydblya/18212061733375258",
   "ig/wedmydblya/17995542246117087",
-  "ig/reel_flux/18109903067264689"
+  "ig/reel_flux/18109903067264689",
+  "ig/kazinak2026/18068496161784385"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -37,7 +38,8 @@
   "00737afe7f7efef4",
   "71d9caae86ac4d07",
   "0f87e1ec21383c1f",
-  "6665fd7e7f2f0e1e"
+  "6665fd7e7f2f0e1e",
+  "52989d0f47676307"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -60,7 +62,8 @@
   "ig/drakon_v_drakone/17895833022457862",
   "ig/gabrielriley590/18104500763374233",
   "ig/iiamemas/17960549739344592",
-  "ig/reel_flux/18075043829762159"
+  "ig/reel_flux/18075043829762159",
+  "ig/vrumkrug/18119715505981620"
  ],
  "posted": [
   {
@@ -164,9 +167,15 @@
    "media_id": "18090028463331701",
    "link": "https://www.instagram.com/reel/DhXmPmjNe4t/",
    "time": "2026-12-25 12:41"
+  },
+  {
+   "post": "ig/reel_flux/18109903067264689",
+   "media_id": "17956277556357995",
+   "link": "https://www.instagram.com/reel/DhX0O2gORY9/",
+   "time": "2026-12-25 14:42"
   }
  ],
- "runs": 17,
+ "runs": 18,
  "token_checked": "2026-12-25",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -932,12 +941,66 @@
     "5ee0f0f0e0e0c2e6"
    ],
    "a": "k8mOicl0rjJTwKSYnKmy2Gl2h0pLt047sLVxtq0JXMurDExzq1nKLufU9HJW2mqtHW3LlK4J1XyqCmt1VAVhmop+M7dHpYiYkpIlK7xsY2JWPmmtWtqNVTGOcKJxdladqXmOQ5mMSssjHQup2FKkq6cndkZYZWUJyKrLWSiyXkW5KGb9S9U1LqwZUuao452qMhRZoaJsDfWtC7VAGrp2sY1ubYXRYxdVlHZTuWP5Zo1xoJkWlOra5KWfGs56JLVSVsVblq5zUonJoCsnxFlGnKsHq5hUdq1N1IQ="
+  },
+  {
+   "post": "ig/kazinak2026/18068496161784385",
+   "h": [
+    "4286c3819193b331",
+    "1c180e57c3e3e3c5",
+    "0e1e07c3d1d1e1c1",
+    "1123c1183274b4b8",
+    "870e076348c9d8d0",
+    "67731d27674343c3",
+    "9b1747c898919030",
+    "c0900c58d1b1b377",
+    "c494860e2d7cf99b",
+    "c85180183033b2e6",
+    "37371f8f216565c1",
+    "c6d73d46cf838307",
+    "c3db3c46cbcbc30d",
+    "737a1e23616561e1",
+    "637f1f234d494987",
+    "e3db5d47a72f0b6d",
+    "e35b5d4627af2725",
+    "c617a1414141c194",
+    "8c2061e161c08484",
+    "0c2c48cf86860e2e",
+    "0c5cc8c29d2c38d9",
+    "195880868d3c383b",
+    "3898818e181831f3",
+    "30b8841c193973f6",
+    "3030041c593173f3",
+    "30310c1c3131f3e7",
+    "191f478d9898b020",
+    "797e0f33616161c1",
+    "191e871b313060c0",
+    "078763808c889030",
+    "23833150c6c68898",
+    "21a310e863e2cccc",
+    "21a318306363e6cc",
+    "21a310a86363e6cc",
+    "23a310a863e3e6cc",
+    "21a310a86363e6cc",
+    "33a3117167c6c4cc",
+    "2d8d17036c989898",
+    "1d3d3b1b25654943",
+    "bcbc3d5f234d4940",
+    "b67c3d1f2345c5c5",
+    "8b0e030164cccc88",
+    "8425a1e0d8763424",
+    "897170000c1c39f1",
+    "49c9430732753333",
+    "1307470b7846c4c4",
+    "06cecfc7cf113122",
+    "1e9e9e8f91236362"
+   ],
+   "a": "VpatS6nS4OxXbxu/xFQWgVE269rrLDTT2yXuZTXaq71ErasIt9Yttz1T28KlLEE3UZtU0bZIlC5WwisNViaW46TSrbmtHltlW3GWFnGIbg9q9xrKubQpaapOKbNUXdTcWytmvBOH0tlp+qphVoGjVC2JVm9RZKwCrKdXmUu+Vo+lJFvb1NQMKS4j1cWq2GQS0mJrznLeqSv12IodtKYpH9VqnYWuklNrq6IpT7acVErY8iIXVKqqVLnYrTGVz6o6KmtV7k05hmWrRlZG6VvyopYFVPOruFVjSUyh2Ckt1pKEplsvUyDUgbr+b3bV2dazK2Ymb9lc1NpSu6t+jWV0wMqc3Zo6xTj2TR/xenqxsmMNDmXdyyJhuTZUiiOVD1pe5jCPaVulrHrNFGNf5ezIg1xDtnRLapE4dsdolDFv4q6WFaiKjMRSWxIz6WBumYu5NMqMh1pS1WZq+CrxlGJCn9UwJ0cZ46OYDxdLDFbzRt25bGaO+dps2loh8uUPT3G9R34spw=="
   }
  ],
  "ready": {
-  "cid": "17930795079241188",
-  "post": "ig/reel_flux/18109903067264689",
-  "caption": "Когда холодильник говорит с тобой",
-  "at": 1798202998.3363633
+  "cid": "17930827005241188",
+  "post": "ig/kazinak2026/18068496161784385",
+  "caption": "POV: утро после бурной ночи",
+  "at": 1798210061.0695038
  }
 }

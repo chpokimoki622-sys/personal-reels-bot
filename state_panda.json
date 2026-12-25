@@ -1,0 +1,124 @@
+{
+ "used": [
+  "ig/reelvaultru/18110065562182114",
+  "ig/yavkruge/18139937140537422"
+ ],
+ "hashes": [
+  "c6a28c6ce41623e1",
+  "9c36371d3f37f6f4"
+ ],
+ "rejected": [
+  "ig/kazinak2026/18046070129820350",
+  "ig/reel_flux/18035290205889902",
+  "ig/yavkruge/18132029891508436"
+ ],
+ "posted": [
+  {
+   "post": "ig/reelvaultru/18110065562182114",
+   "media_id": "18126021566091241",
+   "link": "https://www.instagram.com/reel/DhYCA37Bd2y/",
+   "time": "2026-12-25 14:50"
+  }
+ ],
+ "runs": 1,
+ "token_checked": "2026-12-25",
+ "short": [],
+ "frames": [
+  {
+   "post": "ig/reelvaultru/18110065562182114",
+   "h": [
+    "0c030202848031a2",
+    "655656cec6b7338d",
+    "255656c646b7338d",
+    "6d5656ceccb73385",
+    "4d5456cecca7338f",
+    "49140ecccca7238f",
+    "495416cccca7338f",
+    "4c544ecccca7338f",
+    "4954164ecca73385",
+    "64561646e6b73385",
+    "6d561646c6b73347",
+    "24568646e6971145",
+    "6456964ee6b73385",
+    "2456864ee6a6338f",
+    "4a2c8ecccce6238b",
+    "681496cccca6238b",
+    "2556164ec6a62387",
+    "6844164ecca62347",
+    "4a44164ecca62787",
+    "485416cccca62787",
+    "255656c6c4a63787",
+    "492c1ecccca62787",
+    "498c16cccca62787",
+    "49940ecccca627c7",
+    "49141ecccc26338f",
+    "445456ccc426378f",
+    "4c140e4ccc27338f",
+    "54564e4ecc66238f",
+    "54568e4ecc66238f",
+    "48148ecccc66238f",
+    "44560e4ecc26338b",
+    "4c564e4ccc363387",
+    "24564e46c436338b",
+    "a45646cec427378b",
+    "645646cec4b7338b",
+    "491416ccccb7338f",
+    "4456c6ceccb7338b",
+    "4456ceccc4b7338f",
+    "14564ec6e6373387",
+    "54564646c637338f",
+    "44564e4ec427338f",
+    "54564e4ecc66378f",
+    "4816064cc426338b",
+    "6a2606c7c2273313",
+    "70723ba303090307",
+    "70722b2303090327"
+   ],
+   "a": "abGtzqZyUsHZgam81sk+M6lHk/xgsEzDkzypkiBN1mNbx90Y4itWLS2XUsDfWLcZVv4pCakp1tLp/+o7lZQYQqcPS7VUerRJKhOhsd5MqbqqONZHbpg0v+lstMfaI1WyGl2lSmKxkbo8TVWxSmymnEuYqVZWp6QlWVoqv0jttxBRwZqmZb0kR5psJJNL0VdumGpFnJKnvXJMr64dU9AtT0hCtc2TAGW+kKiTxmw7U2WOTqS0rexbR1u5lnYp3avAFIuKfPVH1poltbGj0hq05mlFXLpWH5PCrEBMuFmFt2pbNqlfTNK2rFsj6R090jLgTQeWOgpVayTE/Up6uxY1xCoYVj/VfmLpywapQGOxmB5nOGmVluo5VTQ14o9SyKkghP6xaUoVN56pTkjkthGXa4R/KTRUWvOOaCHCQpY2JV2LqdA2W8cstXdqUpSpY1R+ltorLd1A6kFhtZrmlgonvdy+2llDRgAA"
+  },
+  {
+   "post": "ig/yavkruge/18139937140537422",
+   "h": [
+    "646424060e3c4f07",
+    "7672720c2573e3e5",
+    "775b5b2d3d7f7fe7",
+    "2e26868c1f3f3553",
+    "2e2e0e8c3f3f375b",
+    "9f9547cb1e1fdffb",
+    "3e3e1e9d3e7f3f77",
+    "363e1e1d1d7c7e7e",
+    "9fbf16161e333bb3",
+    "376f27a63676fb3b",
+    "372f24244ceea6e6",
+    "6f616c48cceec6c6",
+    "3636366f74f938e4",
+    "8fcfcfce1c1c9dbf",
+    "cecfc7c70f1edfab",
+    "9f8f8f8c0c3fbfd7",
+    "1f9f8f8f1f3fae57",
+    "0f0f074f0f9f93ba",
+    "9b9f971f3f9ff7a7",
+    "0f1f9f1f7e9f1353",
+    "b838393c78ffde4e",
+    "74f4e4f6e4e0f2ee",
+    "1c1c7c1cf4e4f0f2",
+    "2d3d3d19797d3c5c",
+    "397939387e7e5f6f",
+    "062e2e0dfd7c4c6f",
+    "06163e2d797858ea",
+    "06163e2efb7878fa",
+    "0e163e2e7a7878fa",
+    "0e163e2e5a7878fa",
+    "0e4e6c1f1b7878ea",
+    "0e5c5c1d597c3caa"
+   ],
+   "a": "8qktVpVaa49VsJlp0so2zamYdLRS461NRJxJjC9qmTtW1CtjlFI2mWIuTcdWIZY61Yoq0Woj3Zwib7WhqXRWmk1Hq3bdmWKktHxiwZmbVEZWoWGZq3TUsnJfqw6NzFYxVWGvwoo9Kh21vta8azqtxdZaOrElbt+lGlnqo0s/kVM0jJcFTTNJz7LCpHGsddNuQnqNvSaLWmHtkrVJsixWhlZTqkObGqi0VaXUYp5bs9wqBksnl4nN0G91dqkco7Yy2txZVUpptJK9pmvZ5yKVmpS1LE9pLlvTWC3aceWGpZZaF5VqNC1N3cTxOlsKimc1lGg4rXHWzmWRNAAAAAA="
+  }
+ ],
+ "ready": {
+  "cid": "18012131060792757",
+  "post": "ig/yavkruge/18139937140537422",
+  "caption": "POV: когда она назвала тебя бесполезным",
+  "at": 1798210284.7673223
+ }
+}
