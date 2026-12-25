@@ -26,9 +26,15 @@
    "media_id": "18125865917070168",
    "link": "https://www.instagram.com/reel/DhYB5mrhlKD/",
    "time": "2026-12-25 16:41"
+  },
+  {
+   "post": "ig/reel_flux/17891535939454819",
+   "media_id": "18020128070999433",
+   "link": "https://www.instagram.com/reel/DhYP5JuISox/",
+   "time": "2026-12-25 18:41"
   }
  ],
- "runs": 2,
+ "runs": 3,
  "token_checked": "2026-12-25",
  "short": [
   "ig/reel_flux/18129013945867067"
@@ -167,10 +173,5 @@
    "a": "tAmx8lmerjx2w1nMPmNLsdI4rc0iyrMSTCVssbZWU8pbRZJMLZtkuUwtU1aSMqTNSGM2EpKdrZhWjtlBrKGsllbfW1DWpSxb1xYL8aiyEs5pSQRJubazikwVa7htZJZeM9PQuSpMEWfiaF1Zriq4FX3JXpK0mVq2t1Spj6v81sFkTrQ+aXFIyyRmWqG1GlHTrI5b5Up6KSGmtraUU2WZ2kyKMX3Rh4Ytvd2ssWlPCulZppeTqu1UoFJcrYGUWi6ya7/SBEw4tdoqTaqjVRVL8aTomtbNNzZdUprLwSQMmbGnNiPbnGEtfkbf21hUR5V+Jr9rscdqnW5q1JYs"
   }
  ],
- "ready": {
-  "cid": "18079315307495616",
-  "post": "ig/reel_flux/17891535939454819",
-  "caption": "POV: ребенок будет умнее всех остальных",
-  "at": 1798217503.3668413
- }
+ "ready": null
 }

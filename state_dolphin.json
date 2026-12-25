@@ -1016,7 +1016,8 @@
   "ig/vrumkrug/18069263945559913",
   "ig/bambucorne/18042765920893575",
   "ig/bambucorne/17890183623514142",
-  "ig/iiamemas/18121984579816106"
+  "ig/iiamemas/18121984579816106",
+  "ig/yavkruge/18106532171193267"
  ],
  "posted": [
   {
@@ -2914,20 +2915,21 @@
    "media_id": "18119687867234144",
    "link": "https://www.instagram.com/reel/DhYPn_8Ihu4/",
    "time": "2026-12-25 17:41"
+  },
+  {
+   "post": "ig/iiamemas/18125488387753318",
+   "media_id": "18152623951577133",
+   "link": "https://www.instagram.com/reel/DhYW28QIzIS/",
+   "time": "2026-12-25 18:41"
   }
  ],
- "runs": 324,
+ "runs": 325,
  "token_checked": "2026-12-25",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
- "ready": {
-  "cid": "18120816169946617",
-  "post": "ig/iiamemas/18125488387753318",
-  "caption": "POV: ты рассказываешь факты",
-  "at": 1798221155.498308
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/funasta02/17928767847436852",
