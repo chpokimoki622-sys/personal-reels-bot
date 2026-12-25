@@ -334,7 +334,8 @@
   "ig/vrumkrug/17984426829132794",
   "ig/moatdipamir/18130695421929267",
   "ig/wedmydblya/17896597239623264",
-  "ig/boriscinov/18175001254476195"
+  "ig/boriscinov/18175001254476195",
+  "ig/krugooc/17996135934109524"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -671,7 +672,8 @@
   "6a727669cce47030",
   "2b0b8b89c3839638",
   "7b3b7c383c343931",
-  "5365e7e7e394fce0"
+  "5365e7e7e394fce0",
+  "c491d1c0f87f9ec4"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2830,53 +2832,27 @@
    "media_id": "18115687277299940",
    "link": "https://www.instagram.com/reel/DhXRS-QF8bS/",
    "time": "2026-12-25 08:41"
+  },
+  {
+   "post": "ig/boriscinov/18175001254476195",
+   "media_id": "17896883202454435",
+   "link": "https://www.instagram.com/reel/DhXYweDpdDU/",
+   "time": "2026-12-25 09:41"
   }
  ],
- "runs": 315,
+ "runs": 316,
  "token_checked": "2026-12-25",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120647281946617",
-  "post": "ig/boriscinov/18175001254476195",
-  "caption": "Когда залетел на тусу",
-  "at": 1798188600.8816552
+  "cid": "18120661306946617",
+  "post": "ig/krugooc/17996135934109524",
+  "caption": "POV: решил поездить на мотоцикле",
+  "at": 1798191883.23326
  },
  "frames": [
-  {
-   "post": "ig/goosegooseduck331/18101178500664469",
-   "h": [
-    "0aaaaaaa2e2eafaf",
-    "2525a5252525a5a5",
-    "3636a6b6323292b2",
-    "93b3939293b31393",
-    "b33212b292333313",
-    "2666246424666626",
-    "9b9b9b9b9b9b9b9b",
-    "6d6d6c6d6d6d6d6c",
-    "b4b5b6b426b6a4b2",
-    "4bb4a496b496b494",
-    "1aa52db4ada5a5ad",
-    "84696b2b6b6b694b",
-    "264a5a4a5a5a4a5a",
-    "cdbdb5b52cbdb5bd",
-    "132f2fad6baf2d2d",
-    "b54a5a694a694b5a",
-    "13d294dadadbdada",
-    "c4e96b4949496969",
-    "984dcd4dc949cdcd",
-    "5693b393939393b3",
-    "6613b393939393b3",
-    "994dcd4d4949cdcd",
-    "426525656d6d652d",
-    "28a9d5d4d5b5d5d5",
-    "0187055555555551",
-    "030e09a3aaa2aaa2"
-   ],
-   "a": "WWNm0VkvsJprNaQqCtlV55y4KrKlRVuqlloqL0plXLmR1CzPtipSM6smVOipnSUtlizxO1YmiseLUc1+Na+GHFdXEi7bGevdLVWWIvGssE1LtuunUpgt45SsS1eyqWlypRRqZXyhlEprXcv42NG1jSWuWnKxxkNropXMUmlt2mp1iYrWqZNWcPWGFgwx3Xrx2qpONKjZyibR3BVvTtKrFu0tVuarSnYx1LkSCvpdhOfJuWpyJT1C7ouOVimqRJKxL41W0tVUrvQQnw=="
-  },
   {
    "post": "ig/black_stasik/17896084539621777",
    "h": [
@@ -11438,6 +11414,46 @@
     "8db4f2d27c64f0e6"
    ],
    "a": "cJZXFSpx0ahVlqNmGE06qsWlk1a1nEwDS+wm161JUhYqacpAFM2julaiJkuptVIyTJy9TUvrcZW1FmZ1MWWsWlqbyYw1VZ40K63aSrGYSrPdYiXNL7aYijZFRrnMYpuLtHFSmms1rFUI01MuqbE1udpOTdFqnpwqNVQjnV1y0mlK9d36YRWnpd6asE1aZUrl1EqtXWOzWYoiFbIx/kiNlmT1Wkut1IkrGqttTPfWjORZa+KqarHFcqHU325aujdVqfVJ08bKlC2aum2VtMXS1jcpaQ1GipaSqWUbS0uMxkLMOirF2KrxFmfXWimlVk9Nrt35NYSRFmp76tE6Ld+zdVJrzcIh1eo1IZW0Zt5KSlKlvRrOVWpp1bpVUrE="
+  },
+  {
+   "post": "ig/krugooc/17996135934109524",
+   "h": [
+    "32dcf1713cb57464",
+    "50700383f8fe3f0f",
+    "08889f80e0fef7ff",
+    "09ec9a80e0fcfffe",
+    "08a8dcc1e0fcfffe",
+    "2898d2c3c0f8efff",
+    "a8c8cfc0e0fcef7f",
+    "d0c466e1f078f77f",
+    "60743676783c3b7f",
+    "303e1d3d2c1e1f7e",
+    "188f063616574f47",
+    "4e47131f4f4b6307",
+    "4f431b1f6f652527",
+    "4761410f07773733",
+    "236000870f333333",
+    "11333881a1051939",
+    "08181c80d0100519",
+    "9cbe2c406008cc03",
+    "14540520758d4642",
+    "2b4b03616529cc48",
+    "6b4f0b406b0bccc8",
+    "696343406b0bcc43",
+    "52ff1d226429cf44",
+    "210f572330b5c526",
+    "89dd6d0d00886c30",
+    "89f0e026b0038787",
+    "0707838b8b0d1d97",
+    "0e0783878f0d3787",
+    "b61697f1c30f1bc3",
+    "8c330371e3870d67",
+    "7407e3c3c70f21c3",
+    "9807e3e3e70d2143",
+    "d8b183e7c7112103",
+    "49f1e36383939183"
+   ],
+   "a": "qoxtZaMpWpVKLdRqW8VjWUqjraZh1p2Okmm2ulRf5MStqJgqU71FDaxSVeNSuZZnqkx8o1JVkZmrdlXWrWFaG1hsZ4e2O7rUatGtotIMVUuEdCxKihrVqWyUW9JzGaQmO01KvYV8UruKsrVmJSWSao7YbKPClZFKqjRlyxYv1cXNNrJYWqPBTGUiGptZpWjQJx3VsnLpKbPPVjKsXQ3KxSWqZmZKdZVV/cpqsko9FcpSNbaiksNNlLwcWleVXGpqK5mSNNVlJNvjdG+5FI3Zcko1a42UcqrF1V3yqm1Za912Y7OynOqvTlSlb9W0cqmcWzvujlViSDV6hTabrWNWkpVFKqWTaGyTYq2MdrvK"
   }
  ],
  "short": [
