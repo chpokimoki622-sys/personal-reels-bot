@@ -178,6 +178,9 @@ def candidates(cfg, state=None):
     # sources the owner wants used up first (ig_priority, in that order); the rest follow when they run out
     prio = {u: i for i, u in enumerate(cfg.ig_priority or [])}
     ig.sort(key=lambda p: prio.get(p["post"].split("/")[1], len(prio)))
+    # real hits first; memes between min_views and prefer_views fill in only when the hits have run out
+    prefer = int(cfg.prefer_views or 0)
+    ig.sort(key=lambda p: p["views"] < prefer)
     for p in ig:
         p["score"] = p["views"] / max(1, min_views)
     allp = []
