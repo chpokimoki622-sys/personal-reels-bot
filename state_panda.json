@@ -2,12 +2,14 @@
  "used": [
   "ig/reelvaultru/18110065562182114",
   "ig/yavkruge/18139937140537422",
-  "ig/reel_flux/18081705884341894"
+  "ig/reel_flux/18081705884341894",
+  "ig/vrumkrug/18139698655529565"
  ],
  "hashes": [
   "c6a28c6ce41623e1",
   "9c36371d3f37f6f4",
-  "06c686436d595c38"
+  "06c686436d595c38",
+  "33919a9a929e8ce8"
  ],
  "rejected": [
   "ig/kazinak2026/18046070129820350",
@@ -26,11 +28,20 @@
    "media_id": "17976980442240667",
    "link": "https://www.instagram.com/reel/DhYCIlJBLZD/",
    "time": "2026-12-25 16:41"
+  },
+  {
+   "post": "ig/reel_flux/18081705884341894",
+   "media_id": "18124648901023881",
+   "link": "https://www.instagram.com/reel/DhYP_ENowMc/",
+   "time": "2026-12-25 17:41"
   }
  ],
- "runs": 2,
+ "runs": 3,
  "token_checked": "2026-12-25",
- "short": [],
+ "short": [
+  "ig/yavkruge/18129379705894014",
+  "ig/yavkruge/18147713998560099"
+ ],
  "frames": [
   {
    "post": "ig/reelvaultru/18110065562182114",
@@ -159,12 +170,58 @@
     "a74f0f581c9cbc99"
    ],
    "a": "jthT8FWz5iwL0z5rkfKRekpNdK2llthZUzZSz636WtmLIqRuLUZaldNyZq2lFKmSaNza816iqVw0r0At1ckrwiI/1pHf4ild3FDUzBQvorlLEpdNiA6js1RNUimpstpDPaw2Jd/QZE3Tuqm5q6BWZ9ZeLJ2pORvR1t6utiQra2ZUVZibpzAv+LosxVukTFKhmQZX5iebmSzqOIzDI0dUomkVqrJVlFdpZqGpStNIsxxnXW2l2NK2bFnXs4rcNCyG0inRZqObxLxuURtuWqvOylxVqhVgSmelVUVr0orTVnK7LmGtrdg20rklXGat7Urv1km0hKk5bMJTVyV9sYo="
+  },
+  {
+   "post": "ig/vrumkrug/18139698655529565",
+   "h": [
+    "502b3b592a29632b",
+    "223a795a296b2b2f",
+    "3a3a193b393b3e0f",
+    "3a393b3a3b3a0e08",
+    "34383838381c0c2c",
+    "393b3a131b030989",
+    "363333070387270b",
+    "713270733b3b3b3f",
+    "2e3a383b3b8f2b0f",
+    "383a389b3b1f3b2f",
+    "c54c8c92c1c1b999",
+    "4b630393d3c1f999",
+    "c7670392d2d6e999",
+    "c7c3939293d2e99d",
+    "cdc3c3828ec6d3b9",
+    "cdcfc353128ec3cb",
+    "b8ecfa7abcbc9d37",
+    "b8a8e5f83eacaccf",
+    "68b8acff786cacbd",
+    "c978b8e4fe7aacbc",
+    "4f78b8acff7bfeac",
+    "cbf8b8a4b7797eac",
+    "cbf8b8fcffd8beac",
+    "9b98e86cff7a6eac",
+    "c9f898fcfefabcac",
+    "c9e8b8ecf67a7cac",
+    "c9f8b8acf6dabcac",
+    "c9f8b8a4b5787cac",
+    "c9f898a4f4d8bcac",
+    "c9f8b8a4b4787cac",
+    "c9f8b8a5be7abcac",
+    "c9e8b8a5fe7a7cac",
+    "c9b8b8e5fe7aecac",
+    "99b8e8e5fe7aecbc",
+    "c9ec38ecfc78acbc",
+    "c9e828eefc786cac",
+    "e9b8b8edfe78bcac",
+    "676de6d38c8893d3",
+    "f7ede6e36c787373",
+    "6567613378381313"
+   ],
+   "a": "W2mZQaSndmqp3Kk3W8uzli1tkBZOYiffmLbLyew0IqJVTNQhLk9RvcHwNmFiB6lyrPnLGqVyVqXb3nIZNI1pdetbmmtkFsjhU/yYz2yBprPhZFnPtypssVJZrZZJ+ZYFUyDp3tTEGUWtzlc9KKaEsnJZZqYJG1tBt47AuGrnGFZsIafLpFxGmZOCav2Rdm5jScWkepM8dkLojTSy00N2taVFKlxR8Z5CRbyqs5XWKkn1nN5CSiix3ra6SoHM1WF7Wz2U8m9Nx4rKXrnlSZWn05Syw0y04k0xkthBtaUmjkZzyVy68mSrnIQkY+OZRkyauz1IfbKCnEqJNKW1OWtt4KaYW4VIGpPMKWNaRvWxaiaVyUvYtbaSYk0NuXiCc2bCnZ1qK+3YkqWVAhK7bVdSJK3wSDGWTqmh"
   }
  ],
  "ready": {
-  "cid": "18012153173792757",
-  "post": "ig/reel_flux/18081705884341894",
-  "caption": "Когда перепутал трубу со змеей",
-  "at": 1798217545.1420355
+  "cid": "18012162572792757",
+  "post": "ig/vrumkrug/18139698655529565",
+  "caption": "POV: когда хвастаешься вещью ради одной цели",
+  "at": 1798221207.2265418
  }
 }
