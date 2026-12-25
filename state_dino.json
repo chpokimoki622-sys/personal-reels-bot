@@ -1,24 +1,38 @@
 {
  "used": [
   "ig/kazinak2026/18110028953264378",
-  "ig/kazinak2026/18116584499012411"
+  "ig/kazinak2026/18116584499012411",
+  "ig/reel_flux/17891535939454819"
  ],
  "hashes": [
   "5c4e4fcdccca4e0e",
-  "5842f25d7ce5e4f0"
+  "5842f25d7ce5e4f0",
+  "262c2c19d3616979"
  ],
- "rejected": [],
+ "rejected": [
+  "ig/dojiaaaaan/18125032070091790",
+  "ig/vrumkrug/18127881733845766",
+  "ig/kazinak2026/17978530128128359"
+ ],
  "posted": [
   {
    "post": "ig/kazinak2026/18110028953264378",
    "media_id": "18014339838047241",
    "link": "https://www.instagram.com/reel/DhYByjvsRiF/",
    "time": "2026-12-25 14:48"
+  },
+  {
+   "post": "ig/kazinak2026/18116584499012411",
+   "media_id": "18125865917070168",
+   "link": "https://www.instagram.com/reel/DhYB5mrhlKD/",
+   "time": "2026-12-25 16:41"
   }
  ],
- "runs": 1,
+ "runs": 2,
  "token_checked": "2026-12-25",
- "short": [],
+ "short": [
+  "ig/reel_flux/18129013945867067"
+ ],
  "frames": [
   {
    "post": "ig/kazinak2026/18110028953264378",
@@ -113,12 +127,50 @@
     "981c3c2c3838f8f0"
    ],
    "a": "Lq+02lIZUhwm8y1P66ypOFamrQKt/2niSamWNmrFlFhIyhcmrAxT+QknK5fUmLYsaXujsVZzKkqNySmnq7WUbnSlU5ypIa3nqrRBG7YUTe2amqVl1axuQq7VdCGkmVP+20PrRFRTq4W0slpEqPRlMTPma++cPnXHxDqpvVZGmjYtK1aMlo+tQWrfViWTmG2yBm21l+o40tNtR7bwxN6pxysp2yJUDKzWNqPb8A0UxuqfbjzTy8xWmqQ1W8m1QmgzLa1WSrDl8LkrXT/DZfjSNinVWs1Mr6TStyazWrIyTL2Ob1DWs3pO5cs5hJ5rq4pjTCNZT6yQtlJbxbybdbACqlZOnY3riFJzrXQtyBMV2aKpxY5Umgx4mWr8y8OVI2YpfuPoeZFeJZmKJ1WqlN9rNKpo2FiFpTmbK2DUVopihawKaVRbzZJ0ZqudGfAUTu0V"
+  },
+  {
+   "post": "ig/reel_flux/17891535939454819",
+   "h": [
+    "1e1e3e3133333381",
+    "262c1cac99d9f172",
+    "df5f6e73522282d6",
+    "b7b7b7a3a32087cd",
+    "b7b3b3333123a1dc",
+    "9b9b9b3173218cce",
+    "5b5b5b7b9190b7e6",
+    "4f495b39b191c06e",
+    "4d4d5d38389a93c3",
+    "cd5d5d5d493993d3",
+    "6d2c2d1dad9bd3e3",
+    "4c5d39591283c767",
+    "d999333332a7c767",
+    "59595b52b293c367",
+    "b3b3d77622a6c7cf",
+    "271f9f9892c2e363",
+    "d9593931b687c767",
+    "b3b371756584c76f",
+    "2b292929b3c1f27e",
+    "5b3333b26282cae2",
+    "b1b33363a1c3cbab",
+    "59533333a1c1618d",
+    "b137737273a7c766",
+    "b132726243a7c66f",
+    "b1b2b2726387c76f",
+    "d9b373738787c72b",
+    "713333a72787c74b",
+    "b9a36667078fc71b",
+    "e1e2ce9e8f0e8e76",
+    "c7cbcc9f1e0f0e26",
+    "5c3c2727a7c75fab",
+    "5c786767c7c7d733"
+   ],
+   "a": "tAmx8lmerjx2w1nMPmNLsdI4rc0iyrMSTCVssbZWU8pbRZJMLZtkuUwtU1aSMqTNSGM2EpKdrZhWjtlBrKGsllbfW1DWpSxb1xYL8aiyEs5pSQRJubazikwVa7htZJZeM9PQuSpMEWfiaF1Zriq4FX3JXpK0mVq2t1Spj6v81sFkTrQ+aXFIyyRmWqG1GlHTrI5b5Up6KSGmtraUU2WZ2kyKMX3Rh4Ytvd2ssWlPCulZppeTqu1UoFJcrYGUWi6ya7/SBEw4tdoqTaqjVRVL8aTomtbNNzZdUprLwSQMmbGnNiPbnGEtfkbf21hUR5V+Jr9rscdqnW5q1JYs"
   }
  ],
  "ready": {
-  "cid": "18079273082495616",
-  "post": "ig/kazinak2026/18116584499012411",
-  "caption": "POV: ты перепутал камеру домофона с корешем",
-  "at": 1798210165.8516755
+  "cid": "18079315307495616",
+  "post": "ig/reel_flux/17891535939454819",
+  "caption": "POV: ребенок будет умнее всех остальных",
+  "at": 1798217503.3668413
  }
 }

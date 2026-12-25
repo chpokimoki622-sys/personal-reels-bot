@@ -1,11 +1,13 @@
 {
  "used": [
   "ig/reelvaultru/18110065562182114",
-  "ig/yavkruge/18139937140537422"
+  "ig/yavkruge/18139937140537422",
+  "ig/reel_flux/18081705884341894"
  ],
  "hashes": [
   "c6a28c6ce41623e1",
-  "9c36371d3f37f6f4"
+  "9c36371d3f37f6f4",
+  "06c686436d595c38"
  ],
  "rejected": [
   "ig/kazinak2026/18046070129820350",
@@ -18,9 +20,15 @@
    "media_id": "18126021566091241",
    "link": "https://www.instagram.com/reel/DhYCA37Bd2y/",
    "time": "2026-12-25 14:50"
+  },
+  {
+   "post": "ig/yavkruge/18139937140537422",
+   "media_id": "17976980442240667",
+   "link": "https://www.instagram.com/reel/DhYCIlJBLZD/",
+   "time": "2026-12-25 16:41"
   }
  ],
- "runs": 1,
+ "runs": 2,
  "token_checked": "2026-12-25",
  "short": [],
  "frames": [
@@ -113,12 +121,50 @@
     "0e5c5c1d597c3caa"
    ],
    "a": "8qktVpVaa49VsJlp0so2zamYdLRS461NRJxJjC9qmTtW1CtjlFI2mWIuTcdWIZY61Yoq0Woj3Zwib7WhqXRWmk1Hq3bdmWKktHxiwZmbVEZWoWGZq3TUsnJfqw6NzFYxVWGvwoo9Kh21vta8azqtxdZaOrElbt+lGlnqo0s/kVM0jJcFTTNJz7LCpHGsddNuQnqNvSaLWmHtkrVJsixWhlZTqkObGqi0VaXUYp5bs9wqBksnl4nN0G91dqkco7Yy2txZVUpptJK9pmvZ5yKVmpS1LE9pLlvTWC3aceWGpZZaF5VqNC1N3cTxOlsKimc1lGg4rXHWzmWRNAAAAAA="
+  },
+  {
+   "post": "ig/reel_flux/18081705884341894",
+   "h": [
+    "06479793e3ce589c",
+    "07479383abec989c",
+    "2707cba3a78cacbe",
+    "3349c1d386a49e9e",
+    "155846633677763e",
+    "7068446636673e1e",
+    "2bc9c7c7a69fdece",
+    "4747a3a70c0c1e1c",
+    "4747b3870c1c1e1c",
+    "27c7838f8caece9c",
+    "4793838fccce9e9c",
+    "0727531b0c8c5e1c",
+    "473773130c0e1ebc",
+    "4797f3de8c8c9cdc",
+    "8797b396ececdcdc",
+    "0713b3b68ceededc",
+    "4717e7b78ccededc",
+    "c72727564c4e5e5c",
+    "47373332ac9edcdc",
+    "4793b392cc8e9cbc",
+    "4787372c2c6e1c18",
+    "47a7270c0c0e9c98",
+    "d3a78fac8ededc58",
+    "a78faeac9ede5c18",
+    "a78f8e8c9e9cdc78",
+    "270f0ed89cbc98f9",
+    "270f8ecc9e9cdc59",
+    "a70f8f8c9c9c9cd9",
+    "87878f8c9c9e9cd8",
+    "a7870f989c9c9cd9",
+    "a7070f989c9c9cd9",
+    "a74f0f581c9cbc99"
+   ],
+   "a": "jthT8FWz5iwL0z5rkfKRekpNdK2llthZUzZSz636WtmLIqRuLUZaldNyZq2lFKmSaNza816iqVw0r0At1ckrwiI/1pHf4ild3FDUzBQvorlLEpdNiA6js1RNUimpstpDPaw2Jd/QZE3Tuqm5q6BWZ9ZeLJ2pORvR1t6utiQra2ZUVZibpzAv+LosxVukTFKhmQZX5iebmSzqOIzDI0dUomkVqrJVlFdpZqGpStNIsxxnXW2l2NK2bFnXs4rcNCyG0inRZqObxLxuURtuWqvOylxVqhVgSmelVUVr0orTVnK7LmGtrdg20rklXGat7Urv1km0hKk5bMJTVyV9sYo="
   }
  ],
  "ready": {
-  "cid": "18012131060792757",
-  "post": "ig/yavkruge/18139937140537422",
-  "caption": "POV: когда она назвала тебя бесполезным",
-  "at": 1798210284.7673223
+  "cid": "18012153173792757",
+  "post": "ig/reel_flux/18081705884341894",
+  "caption": "Когда перепутал трубу со змеей",
+  "at": 1798217545.1420355
  }
 }

@@ -342,7 +342,8 @@
   "ig/gabrielriley590/18110050976249338",
   "ig/reel_flux/18107941351986951",
   "ig/reel_flux/18112530878588599",
-  "ig/vr.zver/17914008648598967"
+  "ig/vr.zver/17914008648598967",
+  "ig/dojiaaaaan/17921128821495616"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -687,7 +688,8 @@
   "b4a8f8f0f8f4e4ec",
   "5c363e7d99d2d260",
   "093938b0b0d0c161",
-  "664387c6e6f66147"
+  "664387c6e6f66147",
+  "9c185b7b2f270e84"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2892,59 +2894,27 @@
    "media_id": "18447322030196761",
    "link": "https://www.instagram.com/reel/DhYBbqolcSE/",
    "time": "2026-12-25 15:41"
+  },
+  {
+   "post": "ig/vr.zver/17914008648598967",
+   "media_id": "18208927753344316",
+   "link": "https://www.instagram.com/reel/DhYI4POzh82/",
+   "time": "2026-12-25 16:40"
   }
  ],
- "runs": 322,
+ "runs": 323,
  "token_checked": "2026-12-25",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120761329946617",
-  "post": "ig/vr.zver/17914008648598967",
-  "caption": "POV: тестируешь новый протез",
-  "at": 1798213832.928473
+  "cid": "18120782728946617",
+  "post": "ig/dojiaaaaan/17921128821495616",
+  "caption": "POV: спрятался от проблем",
+  "at": 1798217366.492098
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18117653957624354",
-   "h": [
-    "f736323331303216",
-    "4526526361703232",
-    "4523626331703212",
-    "4d25526361703232",
-    "4563626361703212",
-    "47716a3371703212",
-    "83d1e17171b0e033",
-    "8aaa2361f96060c4",
-    "c494b030e0707061",
-    "8ba3e36361706062",
-    "1752c2c3c3e1c064",
-    "969642c3c3616062",
-    "169242c3c1606462",
-    "96b26261e1607462",
-    "86b26261e1606462",
-    "96f643c1e1604462",
-    "9aaa6161e1604463",
-    "8aaa6361e1706473",
-    "8aaa616161706472",
-    "cab0616161706033",
-    "c8b06161e130a133",
-    "8ea463e161606262",
-    "84a462c3c3604066",
-    "86a66263e3606062",
-    "848c6663e3606032",
-    "c68ee463e3616062",
-    "8686e663e3616166",
-    "b1b2b83818189c8d",
-    "3130183838188d45",
-    "43106361b130331a",
-    "4ddd159683c1aac4",
-    "1b1993c0c0c4d0c0"
-   ],
-   "a": "6anzGEQZq1dWr6nam050uVSti2ZV2Sor1UbqvCmZyqKtZVWbOkzO4jmZqkxGMpDFawWxHqFgSj5JYabOyyUlnZZqKZFmZbQ6lE5Nzcuq7pGUTnFjrdovldZuqtthO7Gyc4ttldiqpnTQCnMJzuacdPd7sSqbdkyF2dqmd9jSbBmW5pFjf5wjvZRKXIRJPu5JnsoxZyeZkDpnpWtT2GQ0U2+nWIxIDbXE7eIGXdasWlqppJZMqPRLm8orllZWtq9KaA3SpKlRVpxEo4lUtsRtrlu9tHKqtE9RLmvZOLaWJepSdWpjjxpKRV2q9NiqKm3hlpBLL4Vk05ysmg=="
-  },
   {
    "post": "ig/bersokrug/18091289807705181",
    "h": [
@@ -11507,6 +11477,38 @@
     "38383939a9e57519"
    ],
    "a": "S6mKT3V8VpmtxYq2IVpXnZZIaLhKt2aoPVq1Bkvp+PxmjpXlaWOyOA+NoViKx6cDVOjdsBWX2ky0tave1UJqy90lRVpSXEWjJiY4UUpvtkJqn4us1WF9NjKfrElbIraUK6lUarS1qtI1bImVWwrKRgits3W0ojWVksVGHb2iONnVIhDdKUfUMFdaZZVqqROVy9btkq5vXnClUSvt1jncmxMhjfIrrxau9FRVq0pTaT11CKZARee1XiLf2fmBbTw2qal0UhI+hUSe2UemdBhqy9uWJmesyoWVut1yWlUWhqlhsZ5m2khllppyIs4l3cVla8i2NiXZmZyOJ2oTnYh1T4aRLmkgXdWCMDW2ZEvbSdpsdytc1KIVTZmWdrCqhZ/aaqwVb7GySoGXTG0jMPvVJCqQ"
+  },
+  {
+   "post": "ig/dojiaaaaan/17921128821495616",
+   "h": [
+    "7d35133387870f07",
+    "7d91d96d2f632b0f",
+    "f07b63b99d5dd747",
+    "74f36373999dcfd3",
+    "3679b931dc5f4ec9",
+    "98cf67373134c391",
+    "7b63b6ce5ec7c30f",
+    "2cddd11f3fafa205",
+    "e7ec6df9d33f3f97",
+    "f7d3d3f6e7fcf89f",
+    "e10e1e1ddcd31f77",
+    "c0f8f0f4f4e7eff2",
+    "f5271773348f21c1",
+    "c358c10120289048",
+    "8f191980c0412434",
+    "f1f1a58e39fd7ff9",
+    "f8f8f8f8bcf4f8f2",
+    "dcdadafab6fcfcf9",
+    "dcdefe7cfcf8f2c7",
+    "6fd7d6eece7f7efc",
+    "7ff776de7f7ef873",
+    "7b7776ce7d7efc71",
+    "173d3d3b271e3f3e",
+    "1f353d3f7b3f1e7f",
+    "1f576bfbf7f6de7f",
+    "1fbfffff7f1f9ffd"
+   ],
+   "a": "6CYxvUrJZHoDZSm1tEppliqL1BEp4utQtKNSZ6kcwrSlWks/lMAa4upIHbf3WO2OMtPKLHW0Gmzq0VeDpItJkdS0JW9r4KTRWCXKp7d0HRjK0ia3HFvFXMOuM8lKhyA7tdW5GN5iz5TITlIrtarOUClFlortVRIubEwzo6mV1nrM5alQGqe1rUbSwklr9bQqRIw1tcpUYdS5qss8Z2np8pKWqitUVY2rXNuxhqaOrSRWS1OzKnRVy6soKbKWWauhVkwJnqbMSXNbKayGlp7VSKw0W5NJVbasGn5x9FYhKFvssFik"
   }
  ],
  "short": [

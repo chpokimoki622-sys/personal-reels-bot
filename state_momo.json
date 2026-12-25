@@ -366,7 +366,9 @@
   "ig/reel_flux/18121961356911891",
   "ig/reel_flux/18638918557041975",
   "ig/vr.zver/18122440861822794",
-  "ig/vr.zver/18099259910271785"
+  "ig/vr.zver/18099259910271785",
+  "ig/dojiaaaaan/18102965828433136",
+  "ig/dojiaaaaan/18193116523364996"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -736,7 +738,9 @@
   "0b2b92dd152f0e0c",
   "c6840d0d15241c30",
   "fefcd8a1656e2e1f",
-  "fcc8099ad85e6b2f"
+  "fcc8099ad85e6b2f",
+  "f8a4b461d9c9c9c9",
+  "9c3c71c59627360e"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3133,75 +3137,23 @@
    "media_id": "18658448101034631",
    "link": "https://www.instagram.com/reel/DhYBJTJlvLJ/",
    "time": "2026-12-25 15:41"
+  },
+  {
+   "post": "ig/dojiaaaaan/18102965828433136",
+   "media_id": "17920014240571951",
+   "link": "https://www.instagram.com/reel/DhYPGgPozoL/",
+   "time": "2026-12-25 16:45"
   }
  ],
  "token_checked": "2026-12-25",
- "runs": 323,
- "ready": null,
+ "runs": 324,
+ "ready": {
+  "cid": "17961461652055818",
+  "post": "ig/dojiaaaaan/18193116523364996",
+  "caption": "Когда пришли домой и намазались маслом",
+  "at": 1798217171.1298823
+ },
  "frames": [
-  {
-   "post": "ig/black_stasik/17969313588023193",
-   "h": [
-    "7e7c7c7c7c3c3c3e",
-    "1f3f3f3e367f6e6c",
-    "3f7eefdbfbfe7c3e",
-    "321f98f079387cfc",
-    "381b87b93831f3f1",
-    "381d87b47c78717d",
-    "391ba6b4787879b9",
-    "1b1d0fa67c3c38fd",
-    "9b0d0f57febc3c3c",
-    "3f2d1d4776bc3cbc",
-    "9f3d1d0776bc383c",
-    "9f3b3b0f3ebc38bc",
-    "891c0e4e3c3f377b",
-    "8b091c0e3a31367f",
-    "991d0d47393c7677",
-    "c10d1c47bc3d313f",
-    "8b1d1e473e383e7f",
-    "830d1d473c3e7676",
-    "830d1d47bd383f3b",
-    "831b1d8739b83733",
-    "0f3a3d8f29383c77",
-    "0b3a3e0f38393c33",
-    "569194c3f3996161",
-    "569194c3d3996161"
-   ],
-   "a": "u1RtL5Uylsl5tjQzi02UyWs2GNFlLFJLjTeprlbRY5pMYfCMi3UTTnSqbLGLV1ssMazHli6bkynkUxMWjNOgtUd2nsrgpY8OcVM5MmJORA8KwfaUKTiEYy+pVNZmbYlQErJz76aSTa2UMWNOqMCKcm1U1Kgnc6uy9Mw9Zca0cV1doapSRLa6bZWUKtLlSjrlTQyutFMr3FJxCY7HNXLKnRyG5ambc+wUF8GVKmvNlDb/4wAAAAAAAAAAAAA="
-  },
-  {
-   "post": "ig/bersokrug/17917936110483019",
-   "h": [
-    "563032323533314c",
-    "4c98d2623533314c",
-    "0c1812723533314c",
-    "6c3832523533314c",
-    "cc2822621533314c",
-    "acc852626533314c",
-    "6c0892b2c523311c",
-    "4c081232c593512c",
-    "a8c81232e59391cc",
-    "a8c81232e593b14c",
-    "a8c81232e593b14c",
-    "a8c81232e593b14c",
-    "a8c81232e593b14c",
-    "a8c81232e593b14c",
-    "498587033070c1c3",
-    "49858783303041c3",
-    "4985878330304163",
-    "4985878330304143",
-    "4985878330305151",
-    "4985878330304ccc",
-    "49858783303046cc",
-    "49858783303046cc",
-    "b181074727966fe5",
-    "b18107cfdb686f2d",
-    "a18107ce5c7c6b2d",
-    "a18187c6dedadb59",
-    "a18107c6de5adbb9"
-   ],
-   "a": "1LxuaaoCVTVUr6r5VbD1a1zKi/0kp9VCKzcrJ6vM1PBWcZlItfoKu3UuioEr3M5mlnPUi3R9ulpJqKpVqaWrbkxcVgtSYy2Lq9TUKibNKjMa0+M1ammVivSJWDRSeImFWvKkrNRFLTJyzkMx1dAqTlLbJCnd1KumqTnWHVSu1tIpHCphOmtJlmmVlDm1bGqD7hZaSrW42VZleaonIa/UU8Kc1EoaO2nVLYuqNlXX1mDmJhSpKn7NmSWcqyhhsc4uFF7WllZpKbGsh1QIFm07ksyK9gw="
-  },
   {
    "post": "ig/bersokrug/18361438318168677",
    "h": [
@@ -11538,6 +11490,73 @@
     "18383839a9e97539"
    ],
    "a": "JZNbbsyMu5JLi3VMtEQ7qcbSUzJlS2mtpGSzpJWnzlnBWhy3OanGVsaUlpMxbhrb5TTFyQ2WMiaYUsVpgpo2pjmljpGUTbGsUpFpajC2GduORccuK1GQmoSQu7VISXZu2DtvzMzJlbOzNk6ne87WfIhYoySCrVhSnOviFOPskRIcE461YSrDyDIzGBaso+PUR43Y0pMotFazkmypVKVnq7NZ1VQsqmvNSraUOobapLKWamnN1pSpIhnVEVpOpXdhsxjM04az2Zl8TMZZa0uYzpQRbKQ1pRpZx9YxyZKiSl2VPaxzw+wPWzinJ3KWjJ+RNqZoST9HU6iLSkZZmbaIkCnlQktmSl06q6Qzt1jb"
+  },
+  {
+   "post": "ig/dojiaaaaan/18102965828433136",
+   "h": [
+    "727373b3b3cacbcb",
+    "42756de7b4dadb9b",
+    "46746c61b3939991",
+    "60716263b2929292",
+    "60696273b3929290",
+    "616962f3b2929290",
+    "60696273b3929292",
+    "6071626737929292",
+    "6270424737929292",
+    "6270404777b69292",
+    "6a60504777b29212",
+    "6a6250477732b232",
+    "6060504373521232",
+    "6169684373129213",
+    "6569684373129213",
+    "656968437352921b",
+    "656968437352921b",
+    "656968437352921b",
+    "7569684373529212",
+    "6569684273529212",
+    "6768784273729212",
+    "6568584273731232",
+    "e5e0584253733232",
+    "e5e1d8d2d3733232",
+    "e1f1d0d2f7733232",
+    "c1d1d0d3f7f23232",
+    "c1d1d2d3f7f63232",
+    "c1d1d297f7b63232"
+   ],
+   "a": "pbLczFubE0nMhUh9t7IzDU6ymNqmVJgybqXb29SzaUx2M4vOJU7U4CqWkWvMMQNGWHWLqaaWuXXYyiedkLrGYokcs8Zuy624NrfswltZktdkrKl46CFacTTcFSdqGOqZpWbYW0wHtyD52kylSC3rcqTGV9RkzagiPDJDjax4STlSwNcybd2mVpOybFVOWY2zYl8poZTUxmwTrdoaSXeoQ0KwuUmW1mUtbVG26tqynHIlS2oV1qoKdBWrZTWRkznt6NC0pUvLs5NKTaWWW0Vaq6XStjwttNdwJ8o="
+  },
+  {
+   "post": "ig/dojiaaaaan/18193116523364996",
+   "h": [
+    "ece3890637e767b5",
+    "7ce2810633e725b5",
+    "7ee0900ef7f727b5",
+    "3ee0908e3777e765",
+    "7ce0810c3627cf4b",
+    "e1149756a6307b5a",
+    "608fd8b0c6c853d3",
+    "77ef7f7c389e90e0",
+    "05616265932463c8",
+    "2beb2c6ccbc4c484",
+    "9363921887c0e1f9",
+    "1af3c39fe6af1f1e",
+    "f0a433a0e13362c7",
+    "88e221c3ceed8f9e",
+    "0f20b8b3f2e2f2c8",
+    "a82232ee67331b8f",
+    "a5392de727333f8e",
+    "a089c579797ad9e0",
+    "d87d1c7939495091",
+    "99f89292b2e1938f",
+    "33e866646543173f",
+    "5bc51a3733e3c6f6",
+    "d480817b03737ffe",
+    "dcd3637a5b2f2724",
+    "9e9e5b697a3e367c",
+    "84840696e3431909",
+    "240c0e0e26271b09"
+   ],
+   "a": "rtrZ2DQp8umLhpnGUjZkiSzfrIdTYKSj256yfLkCWY+uVLG0V1VTaxOypBmsrnOlKU62zVs7SXu3RLaOYWkm0lrESSTpsy3V1k7zMQzOtLVvdcqa1iq1VUoyo6k1rUk10satSrSUMqssVdVIOSlqWpK0SWOmynuVyzacaCU9MAvaHmWUWjtWcieKITWcGksztBVZS0kuptZdLUmZpzISzVm7pFFDrIny5oTmrglbUkm1Ii6JW5mlNKZWUu2r9MRI3bE4TzfJx5L1LKzXVigb/FMyzNipdQ=="
   }
  ],
  "short": [
@@ -11654,6 +11673,12 @@
   "ig/moatdipamir/17922982671265386",
   "ig/crugomem/17963385621290217",
   "ig/moatdipamir/18353575036256448",
-  "ig/reel_flux/17990856747097524"
+  "ig/reel_flux/17990856747097524",
+  "ig/dojiaaaaan/18344127568272859",
+  "ig/dojiaaaaan/18043215332656304",
+  "ig/dojiaaaaan/17888094609528614",
+  "ig/dojiaaaaan/18119305604138618",
+  "ig/dojiaaaaan/18291894010290887",
+  "ig/dojiaaaaan/18051140465623947"
  ]
 }
