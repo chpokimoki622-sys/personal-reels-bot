@@ -267,7 +267,8 @@
   "ig/wedmydblya/18112265782986227",
   "ig/moatdipamir/18227349571344379",
   "ig/matvey_goshov/18039575780919790",
-  "ig/matvey_goshov/18183424861379177"
+  "ig/matvey_goshov/18183424861379177",
+  "ig/bambucorne/18110076152377004"
  ],
  "hashes": [
   "181c181818183c30",
@@ -537,7 +538,8 @@
   "6ded67e6ca0f4303",
   "2d4c38b838381117",
   "bdfcf8f2e0c0b272",
-  "031f5dba00000103"
+  "031f5dba00000103",
+  "bbcbdb7133934307"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2390,38 +2392,23 @@
    "media_id": "18115878818612764",
    "link": "https://www.instagram.com/reel/DhXfIeEihm-/",
    "time": "2026-12-25 10:41"
+  },
+  {
+   "post": "ig/matvey_goshov/18183424861379177",
+   "media_id": "18121366385043615",
+   "link": "https://www.instagram.com/reel/DhXmK9xNHGH/",
+   "time": "2026-12-25 11:41"
   }
  ],
- "runs": 291,
+ "runs": 292,
  "token_checked": "2026-12-25",
  "ready": {
-  "cid": "18008130248840354",
-  "post": "ig/matvey_goshov/18183424861379177",
-  "caption": "Когда спешишь по делам",
-  "at": 1798195623.1760252
+  "cid": "18008146010840354",
+  "post": "ig/bambucorne/18110076152377004",
+  "caption": "Когда включили песню твоей юности",
+  "at": 1798199263.1805418
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18003372564012768",
-   "h": [
-    "7878703531a39b9a",
-    "6a63a3333123230d",
-    "662783173727171b",
-    "a3f3d3133333030b",
-    "a3a3931333333313",
-    "23a3b13332333301",
-    "6b61213131313131",
-    "4a63613332726761",
-    "4b61212161717163",
-    "5941407060616161",
-    "db414161e1e16161",
-    "93c1416161e1c3e3",
-    "c6436161e1e3c3c3",
-    "c34148212161a3a1",
-    "d0142c2004c2ca8e"
-   ],
-   "a": "yrpUcbkFad4oZpTZWxdTKizTSzy/o1ZV66w9M6pELaNU/LKRS8sTtv10yk6sqXljZZ6qcZ9jrkvqWFu/VLRQrbVijipk1elqPFuZKGYUyvO7S12lYNIKnWsmlOOxBSm+rmzLKxoVnGmGJ1lL4ZSyZkrNhLF5Ag=="
-  },
   {
    "post": "ig/krugly.prikol/18132048115819218",
    "h": [
@@ -10994,6 +10981,58 @@
     "e0e0f5d7f475a999"
    ],
    "a": "kotMlZAqqbxGwTKeT2OWKrn1Spsx1od5WkOo3FKp4sIJM7QoUUayZCm1Wk5ltZxKU1XMumhJl0ymY9i0MTKXlorNallN1bQs6asPsYPU1SpLuqTBLCYzwZI0y9YKya3SlC3rSyuTpp4kHFup3GLGPSlSVHW+49Usu5NYF6lsp/FcWduMVDaickeJIX26tJxKVJvrZlqVudPnaKQeVmcoIauqVFxtStaW62gTn6U9KaFi19Uqto/DWDfFkqpMnKlRUisl1VkrxjOq7D6jpsNalZRqJVXZaDKzatwUJlXZo7lJFa7Jzrq1RdlKkEZKKaaVqElxhY5y"
+  },
+  {
+   "post": "ig/bambucorne/18110076152377004",
+   "h": [
+    "dc22c2032284c8e1",
+    "0f0242e360726252",
+    "5959191933306262",
+    "b3bbb3b3333333b4",
+    "6373636363676771",
+    "c6c64767666660e1",
+    "4e0e074766e2f0e1",
+    "666667666464e1e1",
+    "c5666767666460d2",
+    "cbcccf676664c5e5",
+    "e3b3b33333b3f2f2",
+    "e667672767e6a4e5",
+    "c6cf4f6f6d69e6c6",
+    "66676765e2b37367",
+    "676f65646333b3b3",
+    "cdc76767e6c4c1c9",
+    "a3a33337a5a9aba3",
+    "931347460ccc3c30",
+    "db9b1b18181979fb",
+    "a327078b991b8e3e",
+    "d6c787070607075e",
+    "9330eac8d0d0d6c7",
+    "4647233c383c1811",
+    "6137678717028243",
+    "999133f0dcd20626",
+    "878f8e2739313033",
+    "9f8387076340c080",
+    "8f8f9e3c7f3e3f1e",
+    "98387cfacaa0c0c0",
+    "7175fd391d9b8f9e",
+    "333139b97f0f1c9e",
+    "f2327b7971f9f3f7",
+    "cccde53a0e9ecc4d",
+    "cdcdc461e6f6623f",
+    "39317433b3d3d99a",
+    "1d8d86c763e170e1",
+    "e86070719494ece8",
+    "64c8c8d8f0e0c1cc",
+    "62db636f77ccc398",
+    "54d4f48820f0e0e2",
+    "9dede0e183430a9b",
+    "96311b1b51e0ac18",
+    "47c9d1d1d3e2e2c2",
+    "7361e99ba36969c7",
+    "2363f1f1e3e2e1c9",
+    "87a3e6efa3c14183"
+   ],
+   "a": "VVYq41k5mdesLTde2MmkOmW5smZMTbOzi6jTTGi106amWl3lypKU7TXOdKGLM5VSp822c0earCRJY7itU9Vqzm1WmKvyhGtStMOspMurVjsRaybNjJQ7q6RMzFZ3KojSkWJl1RorbJaWqcudR0OlTEtrVJU7VuS2kUlLaWVyaZVS7baqVlSJrXotUluZ5o2WhLVTWWrLfKaSVkdpKD2msdXCL8pLR4iYUim1cdrObbFt3dpitWV6SFrVKWqyhlNtZTUqTROrzzC32jEp2GKv2mUzyu3MhR4Wo+1YsuouN52ytdlCTblm2pmtqVKnUZZtbJaUQaKrVrJbjed0XmtyUiUlmbucS3MpmFwd16+2SkauSWep16obrSw9L8JK8CWrkjotBU6slVMzOXOza5m4ZdbO3V5LpbIsNFZlPhqSSJLVSZW2P2VmzBeTkJZuLUsRS21qq+1J1ia20vRosVZKrTVbiuptNSeTqlQ="
   }
  ],
  "short": [
@@ -11157,6 +11196,7 @@
   "ig/kloperisos/18018017186763519",
   "ig/bambucorne/18036479471689118",
   "ig/reelvaultru/18108713285542207",
-  "ig/krugooc/18158560873548373"
+  "ig/krugooc/18158560873548373",
+  "ig/krugooc/17956666644057608"
  ]
 }

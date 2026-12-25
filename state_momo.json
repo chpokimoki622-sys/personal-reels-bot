@@ -360,7 +360,8 @@
   "ig/wedmydblya/18125773849972047",
   "ig/wedmydblya/18207399295385226",
   "ig/krugooc/18136941733764334",
-  "ig/moatdipamir/17998665261118258"
+  "ig/moatdipamir/17998665261118258",
+  "ig/funasta02/18126484189943959"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -724,7 +725,8 @@
   "57cc7e32c6ce4107",
   "f9f8f9f1f3e1690b",
   "f0d0c4c64747c6e4",
-  "91948c0c36f17177"
+  "91948c0c36f17177",
+  "e48cb30d59c9c9fc"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3083,59 +3085,23 @@
    "media_id": "18036465203916594",
    "link": "https://www.instagram.com/reel/DhXewxkCRvO/",
    "time": "2026-12-25 10:40"
+  },
+  {
+   "post": "ig/moatdipamir/17998665261118258",
+   "media_id": "18244341544319426",
+   "link": "https://www.instagram.com/reel/DhXly31BcPU/",
+   "time": "2026-12-25 11:41"
   }
  ],
  "token_checked": "2026-12-25",
- "runs": 318,
+ "runs": 319,
  "ready": {
-  "cid": "17961351903055818",
-  "post": "ig/moatdipamir/17998665261118258",
-  "caption": "POV: нашел похожую форму",
-  "at": 1798195431.409476
+  "cid": "17961367062055818",
+  "post": "ig/funasta02/18126484189943959",
+  "caption": "Когда пришла на тренировку с макияжем",
+  "at": 1798198987.6644464
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18104424743428536",
-   "h": [
-    "70787333753e3333",
-    "f0699a9acb6c7273",
-    "f0697632636c6e66",
-    "f0695692636c6e66",
-    "f163091fdb393165",
-    "f1634d1f1b393165",
-    "f0634d5d5f393565",
-    "f0694c5d5b393567",
-    "f0694c5d1f393567",
-    "f0695cd273646e66",
-    "71634ddfdb39377c",
-    "70694d5d5f393565",
-    "70694c5d5b393567",
-    "70694c5d5b393567",
-    "70694d5d5b393565",
-    "70694d1d5f393565",
-    "f0694d9ddf393565",
-    "e0694c9cd7693566",
-    "e0694c9e1b693466",
-    "6058b5b36f5c7466",
-    "6079d3f36d597d66",
-    "6069d1f32f5f7776",
-    "6068d4d33f5f7f76",
-    "6068d0d33f5f7776",
-    "606890d33f5f7777",
-    "30762fdc583b3e4f",
-    "38766688d9bb3e4f",
-    "30b63e9c993b3f4d",
-    "78366f6c39bb3f4f",
-    "38766f4cd93b3f4d",
-    "606899b33e5e7767",
-    "606859a36e1f3767",
-    "62684be36f5f3363",
-    "6168ceafb87d6d64",
-    "1c2586564868ef67",
-    "69781862ee36e6e3"
-   ],
-   "a": "KZKbZmmJUTXsyizTaQe6WHS0RFqTdCahLW7SWbUWZM2bs9JOpG1ZozReOVuc4SsfTmyU+KumUp+sSq3hSiWiF0nCNf71YK5LEL0bP2XsSvOUL6qMlVoq6rKcbXeUo8qgSse1HjXmtE1qMeLglSW1mhYdyyt9eMzXsCRLv1JHrWjqktXMDXEwT61gTrE6HlUd5uKVOTXpxypIRhJptZXK7FbaWqWtPrRylZiRzLREbaLtEq1Gqg1UtReZOEl1tdYx2tCJWrJGaCs33EthW1va4q0ptd5bN4xttj5llW3FmmrIykPKJbUxjd7n06RpWqZWaevc6ypEk0mZvrRSSuY+5Vm3pZjF4hpebHlTuKdWhkwwLXvyX4u0MrX0"
-  },
   {
    "post": "ig/bersokrug/18244256587318094",
    "h": [
@@ -11503,6 +11469,46 @@
     "f17371f3f07132f0"
    ],
    "a": "Cmt2nFWcm1PsaBNjWNLkjamspDO2NSxrcq7bWSS5c3aeC2XoWZaIS4+zZzo2BU2cib2W5FlTrLtWZCmd1mu4Ukx7t6QalKFpylqtojVmyOumUBOXtWU1pUqcjp2Ta8pSeabMumfrZUUys6h75c3LMrWWD1tzIwutjFUjbsKxOW2exCVeQSM63rYhrZwzYs6hO1xwZgwr4KTdnNpz2VIhHR2tZeQirqwzSowNS/qUPBvCWj42lSNxtE6crlPcGiMzYMyfHVlWhqHOQnKPlkmpNta5vWM0Y9mc"
+  },
+  {
+   "post": "ig/funasta02/18126484189943959",
+   "h": [
+    "e1c1c8c8cdccc3ab",
+    "14983e8027682087",
+    "8dcb1b6703539139",
+    "912d231311098959",
+    "e637030000000e00",
+    "41c0c080c1c0c0c0",
+    "a0b0e0c0e0e06060",
+    "909858f060f0b0b0",
+    "3031b0e0c0e0e060",
+    "98d8d83060e0f0f0",
+    "f97973f67c78d8f8",
+    "7b7d3d7b767cfcfc",
+    "fa3d3c3cec7377ff",
+    "991d343efe76737f",
+    "39b43cec73767e7e",
+    "f93d3cfce5f67e3c",
+    "197c1ebe76737ebe",
+    "b273376f4f6371f3",
+    "76e2e7f7df1fc7e1",
+    "74f2e777df9fc7e1",
+    "7ce4e66ef7be8fc6",
+    "ecccdcbebebcc3de",
+    "19b0f879fb8e9cf0",
+    "e3f8ecfcdc5ce7fc",
+    "7873f93d3df7fc60",
+    "73f17d7cadf7fc71",
+    "e3f9ed7c7c7ffeb8",
+    "e7f3f97d7db6fcb0",
+    "7b75259c9c712563",
+    "66e222c785652333",
+    "c75f2f17af169dda",
+    "e8e66b410f25e7a6",
+    "0d89a1c5edcddada",
+    "c9dcde9f9c999f1f"
+   ],
+   "a": "NCGRk5lUtzxM6SrGnhPMC4OzKrVpSFTT6zSZGpa1KM1xjl5+55XD3BoTVrqkpyvX0uikMR1G1Z1pt5ZmaZuWYLC4LV3UppKeaRBJb5RH6qgyXKZzyKtdJTdhZ1bajTVVTjm1qtK23lPJ9uKNcVqYUyzlhhQbj4RCGyuktZSvapBZKeNmidlVeay0Q0nnNrVGDllbMs5sM1aNtDOp01LpyEoptFbHpY6oectfaWVTQYwrYpS96lqes2pslZMnpE5bO5PV2q2l84StLdKR6UlNK9LMqZKVK2RnmtptNdyyspJJaZK05k69WuWp2ZAplaathFJJrsrbtG3r4M0kV8usWlol+lI2uY1lSsrDnrDRLykw1kop"
   }
  ],
  "short": [
