@@ -16,7 +16,8 @@
   "ig/gabrielriley590/18100779746178556",
   "ig/matvey_goshov/18071121650795292",
   "ig/wedmydblya/18212061733375258",
-  "ig/wedmydblya/17995542246117087"
+  "ig/wedmydblya/17995542246117087",
+  "ig/reel_flux/18109903067264689"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -35,7 +36,8 @@
   "e6f0dcae26225e54",
   "00737afe7f7efef4",
   "71d9caae86ac4d07",
-  "0f87e1ec21383c1f"
+  "0f87e1ec21383c1f",
+  "6665fd7e7f2f0e1e"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -57,7 +59,8 @@
   "ig/bambucorne/17883449319562159",
   "ig/drakon_v_drakone/17895833022457862",
   "ig/gabrielriley590/18104500763374233",
-  "ig/iiamemas/17960549739344592"
+  "ig/iiamemas/17960549739344592",
+  "ig/reel_flux/18075043829762159"
  ],
  "posted": [
   {
@@ -155,15 +158,22 @@
    "media_id": "18163887670509846",
    "link": "https://www.instagram.com/reel/DhXZAP4pil9/",
    "time": "2026-12-25 10:41"
+  },
+  {
+   "post": "ig/wedmydblya/17995542246117087",
+   "media_id": "18090028463331701",
+   "link": "https://www.instagram.com/reel/DhXmPmjNe4t/",
+   "time": "2026-12-25 12:41"
   }
  ],
- "runs": 16,
+ "runs": 17,
  "token_checked": "2026-12-25",
  "short": [
   "ig/funasta02/17925660774241034",
   "ig/moatdipamir/17950787100383332",
   "ig/moatdipamir/17950615215396011",
-  "ig/moatdipamir/18125046305052728"
+  "ig/moatdipamir/18125046305052728",
+  "ig/gabrielriley590/18015106613763857"
  ],
  "frames": [
   {
@@ -888,12 +898,46 @@
     "6ce6b7b5b33333b1"
    ],
    "a": "6+iVbCm+lcfKqz/g1VElerItbZOSItxMhbdaMqoshkN1NcmqevBSjapmzeOiHhXTZ8ltWtKqqVxZW6Ki1VWm1H4pSpOtWHSpbjaZD7NYRbXUCCqDC9fLIXXcpRxdsqpB8Z1S4ie3zCI6jeF4mOZNTVS6otxitrVSaq2UMi2tctKNVMvTWo4lG/p1VKv5uqomLcXWNLC+EV/S4WVQJqWcUdOeViG5W8UybemydZZq7NbapW1YKVvUvItsJcdFmajEV1O2qnpGyak1UZEunLNr4FET1JSiTFUZ4nItxQnc0hs="
+  },
+  {
+   "post": "ig/reel_flux/18109903067264689",
+   "h": [
+    "66cf8f6fefcf0f3d",
+    "797b372676770707",
+    "7767f6eeeeee7e3f",
+    "b5246ceffcdedfde",
+    "8ec0e8b0f0f060cf",
+    "cbe070f0f0f0d165",
+    "d56070d0d0f0d9e5",
+    "c87078d8d0f0f8e5",
+    "cd4c2f4bd3d6d2d7",
+    "c7b72bcb9bdbd6d7",
+    "87b7ebcb9b9b92d7",
+    "2fdab7a4b5b3b68b",
+    "0f6ed735256e6e9b",
+    "35e3ea4a733766e6",
+    "7c81f8e4c8cbe4f4",
+    "1c81e0e0c0e8c4c4",
+    "beb068d8d8d5dcd4",
+    "7c7194f6f6f2ec6c",
+    "acc1e0c0c0c1c4cc",
+    "1cc1e8e0c0c1c4c4",
+    "acc1e0e0c0c0c48c",
+    "3cc1f0c0c0c0848c",
+    "3c83e0e0c0c08d8c",
+    "3cc1e0e0c080908c",
+    "aec1e0e0c0c0808c",
+    "2e41e0e0c0c1809c",
+    "aec0e0e0c0c1809c",
+    "5ee0f0f0e0e0c2e6"
+   ],
+   "a": "k8mOicl0rjJTwKSYnKmy2Gl2h0pLt047sLVxtq0JXMurDExzq1nKLufU9HJW2mqtHW3LlK4J1XyqCmt1VAVhmop+M7dHpYiYkpIlK7xsY2JWPmmtWtqNVTGOcKJxdladqXmOQ5mMSssjHQup2FKkq6cndkZYZWUJyKrLWSiyXkW5KGb9S9U1LqwZUuao452qMhRZoaJsDfWtC7VAGrp2sY1ubYXRYxdVlHZTuWP5Zo1xoJkWlOra5KWfGs56JLVSVsVblq5zUonJoCsnxFlGnKsHq5hUdq1N1IQ="
   }
  ],
  "ready": {
-  "cid": "17930763630241188",
-  "post": "ig/wedmydblya/17995542246117087",
-  "caption": "Когда вернулся домой и видишь это",
-  "at": 1798195665.8290572
+  "cid": "17930795079241188",
+  "post": "ig/reel_flux/18109903067264689",
+  "caption": "Когда холодильник говорит с тобой",
+  "at": 1798202998.3363633
  }
 }
