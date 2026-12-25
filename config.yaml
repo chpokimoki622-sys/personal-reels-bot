@@ -293,6 +293,34 @@ profiles:
     post_hours: [11, 13, 15, 17, 19, 21, 23] # 7 роликов в день — в запуски 11:40, 13:40 … 23:40
     paused: false
     every: 1
+  # 25.12: третий аккаунт брата — «Дино в круге» (Instagram @dinosaur.83103180). Всё как у Енота: 7 роликов в день,
+  # новогодний баннер Playerok (до 10.01). Пока Instagram не привязан к странице Facebook, канал тихо ждёт.
+  dino:
+    name: "Дино"
+    instagram_user_id: "17841444868459784"     # dinosaur.83103180
+    backgrounds: backgrounds/dino            # свои фоны: древние джунгли, вулкан, лагуна, каньон
+    cover_file: brand/dino_cover.jpg
+    cover_url: "https://chpokimoki622-sys.github.io/covers/dino.jpg"
+    ad_banner:
+      file: brand/playerok_ny.webm
+      alpha: true
+      scale: 1.0
+      speed: 1.0
+      anchor_y: 333
+      screen_cy: 360
+    min_seconds: 13.5                        # баннер 13 с должен пройти целиком хотя бы раз
+    post_captions:
+      - "今日もディノと一緒に笑おう🦕✨"
+      - "最後まで見てね👀🔥"
+      - "これは笑うしかない🤣"
+      - "ディノの今日のおすすめ動画🦕🔥"
+      - "思わず二度見した…😳"
+      - "毎日更新中！フォローしてね🦕"
+      - "あなたならどうする？🤔"
+      - "友達に送ってあげて😂📲"
+    post_hours: [11, 13, 15, 17, 19, 21, 23] # 7 роликов в день — в запуски 11:40, 13:40 … 23:40
+    paused: false
+    every: 1
   # 17.12: YouTube Shorts «Мишка в круге» (бывший канал Adekvatnost) — копия наших Instagram-роликов: тот же мем, кружок
   # и фон, что инста-канал сделал в этом же запуске, но вместо баннера GGSel — баннер Playerok (регламент Playerok UGC:
   # стандартный баннер зациклен на всё видео, не меньше 1/6 экрана, не затемнён и не перекрыт; с 15.12 до 10.01 —
