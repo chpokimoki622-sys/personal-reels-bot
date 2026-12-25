@@ -57,6 +57,10 @@ ig_accounts:           # Instagram-аккаунты с мемами в круж�
   # 24.12 не добавлены: zhorikttvv (фигурка с баннера GGSel заходит на мем, часть мемов в прямоугольнике);
   # chipatochipsi, goverkrug, prasa_dmadhuranga, foxkrug1, desmanddoss, gecko.2707926, kanjibaras (Instagram не отдаёт видео);
   # ymor_kr, krugo_begemotik, krugovskiy, a.huli.tu.tyt, camel.29781317 (аккаунт не виден через API)
+  # 25.12 от владельца (9 каналов; bambucorne и iiamemas уже стояли): кружок режется чисто, 3 из 3 у каждого
+  - dojiaaaaan         # 12 роликов от 30 тыс. из 79 (6 длиной 12–36 с)
+  - vr.zver            # 8 из 66 (4 длиной 12–36 с), канал новый, растёт
+  # 25.12 не добавлены: dzh0n22, kanjibaras (Instagram не отдаёт видео); krugo_begemotik, cupapus1, diki.stas (аккаунт не виден через API)
   # 22.12 не добавлены: camel.29781317 (Instagram не отдаёт ни одного видео, мемы в основном в прямоугольнике),
   # yapster_blah (отдаёт 5 роликов, ни одного от 30 тыс., треть ролика — чёрный экран)
 ig_check_banner: []    # в Playerok.Клипах перезалив роликов других участников не запрещён
