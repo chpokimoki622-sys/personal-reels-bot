@@ -321,6 +321,34 @@ profiles:
     post_hours: [11, 13, 15, 17, 19, 21, 23] # 7 роликов в день — в запуски 11:40, 13:40 … 23:40
     paused: false
     every: 1
+  # 25.12: четвёртый аккаунт брата — «Хомяк в круге» (Instagram @hamster.8580494). Новогодний баннер Playerok (до 10.01),
+  # 5 роликов в день по просьбе владельца. Пока Instagram не привязан к странице Facebook, канал тихо ждёт.
+  homa:
+    name: "Хомяк"
+    instagram_user_id: "17841466500364180"     # hamster.8580494
+    backgrounds: backgrounds/homa            # свои фоны: подсолнухи, мельница, ферма, лавандовые холмы, теплица
+    cover_file: brand/homa_cover.jpg
+    cover_url: "https://chpokimoki622-sys.github.io/covers/homa.jpg"
+    ad_banner:
+      file: brand/playerok_ny.webm
+      alpha: true
+      scale: 1.0
+      speed: 1.0
+      anchor_y: 333
+      screen_cy: 360
+    min_seconds: 13.5                        # баннер 13 с должен пройти целиком хотя бы раз
+    post_captions:
+      - "今日もホマと一緒に笑おう🐹✨"
+      - "最後まで見てね👀🔥"
+      - "これは笑うしかない🤣"
+      - "ホマの今日のおすすめ動画🐹🔥"
+      - "思わず二度見した…😳"
+      - "毎日更新中！フォローしてね🐹"
+      - "あなたならどうする？🤔"
+      - "友達に送ってあげて😂📲"
+    post_hours: [11, 14, 17, 20, 23]         # 5 роликов в день — в запуски 11:40, 14:40, 17:40, 20:40, 23:40
+    paused: false
+    every: 1
   # 25.12: четвёртый канал владельца к Момо, Дельфи и Дракоше — «Панда в круге» (Instagram @panda.vkruge1).
   # Новогодний баннер Playerok (до 10.01), 10 роликов в день для начала.
   panda:
