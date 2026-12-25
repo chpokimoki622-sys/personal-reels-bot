@@ -354,7 +354,8 @@
   "ig/gabrielriley590/17954144865083708",
   "ig/kloperisos/18188413453436326",
   "ig/gabrielriley590/18017519930972164",
-  "ig/bambucorne/18227943298356564"
+  "ig/bambucorne/18227943298356564",
+  "ig/bambucorne/17932130772446025"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -712,7 +713,8 @@
   "0f9199968ae07363",
   "2f2a5bcc8a43e31b",
   "0fc796968e1ebe5e",
-  "d99c9c98ded95a16"
+  "d99c9c98ded95a16",
+  "39189acdc9123c30"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3038,51 +3040,23 @@
    "media_id": "18111612137343745",
    "link": "https://www.instagram.com/reel/DhV-uD9TVTL/",
    "time": "2026-12-25 05:40"
+  },
+  {
+   "post": "ig/bambucorne/18227943298356564",
+   "media_id": "17920385565491134",
+   "link": "https://www.instagram.com/reel/DhXDTu8huuD/",
+   "time": "2026-12-25 06:40"
   }
  ],
  "token_checked": "2026-12-25",
- "runs": 313,
+ "runs": 314,
  "ready": {
-  "cid": "17961284223055818",
-  "post": "ig/bambucorne/18227943298356564",
-  "caption": "Когда друг нашел кого-то похожего на тебя",
-  "at": 1798177347.0210178
+  "cid": "17961301485055818",
+  "post": "ig/bambucorne/17932130772446025",
+  "caption": "Когда пошел в качалку",
+  "at": 1798181039.0221996
  },
  "frames": [
-  {
-   "post": "ig/vikushii66/18122993581966984",
-   "h": [
-    "bed3b62486445c58",
-    "3363e78f87a0e48c",
-    "384043c703316302",
-    "12d2d298c8cf2e36",
-    "723a381913414041",
-    "e3a3038727273a52",
-    "ec9693fdedc94c4c",
-    "bcb23a3999931648",
-    "f4b23a39cb9396c8",
-    "a6deb80e9c5d414c",
-    "b7d3a22684445c58",
-    "0e077c78797107ce",
-    "0e7df9f9e1258fcd",
-    "5c29078b8327e5f3",
-    "5c29078b8327e5f3",
-    "5c29078b8327e5f3",
-    "5c29078b8327e5e3",
-    "5c29078b8327e5e3",
-    "5c29078b8327e5e3",
-    "5c29078b8327e5f3",
-    "5c29078b8327e5f3",
-    "5c29078b8327e5e3",
-    "5c29078b8327e5e3",
-    "5c29078b8327e5e3",
-    "5c29078b8327e5e3",
-    "5c29078b8327e5e3",
-    "5c29078b8327e5e3",
-    "5c29078b8327e5e3"
-   ],
-   "a": "HZzr1p1CKaVWa7e1OdxqWMWoNMZqZ5uZR0xoNrazJljRHo6kZWeSM+zctKVqU83OGnMxa82UGWOUYeswlqorNd3btDppHZNj1dYKL/mYVSiqnhLGlmlbY6axWlgtUSnp1kJrrZWihlb6lM3AOBYLpVxOco5nE9RKNaTjOXpq5ZXa9Qnj1MwqOtHMKiN9mJI3RXeuqFmVazG0Wh63q0zEqeM6lFVTyy1npqBcMlLNuyYWQSyNyXZk1NowJow5q5PErBl2x2Q4q7BVTYa7Kkp5plAVVqqEG+p3NMo="
-  },
   {
    "post": "ig/kloperisos/18431712007156365",
    "h": [
@@ -11500,6 +11474,48 @@
     "5c4ede9cdb0c8d96"
    ],
    "a": "RlGxikwlsuQnWqqptQSVqkrVSulLRhmVqqrCgBRru5ZPa23LUTYpTad2lNGqK0k2r9lVqlYlblv1arqszFWyqypOopWVqpFlCs/plm0dCknHVlipSSmQ2iplRJWXJWnUav21qFZS580qXVIqk8Y9NRopwchFUkSTNGPErJm0SkpUvbtMKbMSq7UW4zqCA25WYy/Q0jpqqkVMVbPWSie1yJWiGo2oomtdTTfmTrKoabvViSY2e1PdZA0LabqgbpZpV539EHzzMyzKo6paXKtze4dkXK2VUk1VMqnJopbVI1uVpGwzmVrFrbvWTnG0hkxJRWXhslKn7I6l5BRbEhXaxm5FsaKJkuQdafpKty2R1kiUsmRNt7A="
+  },
+  {
+   "post": "ig/bambucorne/17932130772446025",
+   "h": [
+    "3939999b0c8973dd",
+    "39191d830c8873dd",
+    "39194d830c8873dd",
+    "391945870c8073dc",
+    "391951830c917fdc",
+    "3919498b0c117fdc",
+    "39194d890c107fdc",
+    "39194d890c107fdc",
+    "39195d810c907fdc",
+    "39190d110c917fdc",
+    "39199d110c9173dc",
+    "39191d930c8173dc",
+    "39199d930c8073dc",
+    "39199d930c8073dc",
+    "39199d930c8873dc",
+    "3b3999920c8873dd",
+    "3b3999920c8973dd",
+    "3a3b99920c8973dd",
+    "3a3b99920c8973dd",
+    "3a3b99920c8973dd",
+    "3a3b999a0c8973dd",
+    "3b39999a0c8973dd",
+    "393999920c8973dc",
+    "39199d930c8873dc",
+    "39199d920c8873dc",
+    "391999920c8873dc",
+    "393999920c8873dd",
+    "3919199a0c8873dd",
+    "3919199b0c8873dc",
+    "39199d8b0c8873dc",
+    "39191d8b0c8073dc",
+    "39191d8b0c9173dc",
+    "39199d920c917fdc",
+    "3b3b9d920c917fdc",
+    "3b3b999208817fd8",
+    "39399e9209917ed8"
+   ],
+   "a": "21XscagrVt279ikdlCJqyRmmRVVyS6YElbZqVXXr4V1qu7W2S02W51SW6eOyO1JcbepURZoRGY/qtrTZ2nI1R2soBpS9Q7a8eyOSS6GVWRPObKuhtVZN3bIihJVxWO1krKdW+mpY01B9r5CuFmnrkqk3tqpOuiEFnNhdWaKmrXFN6VhNs4akmUYpc0a7cVSIa1IlJ9OrnJFM5aIWqfd1LKWGbHKcUG2nrq3SllJSaS0tUxaVquzVWWtyVgxWTik1tNwyJyXXw9guJt1VYrNJBlapqVFSXcSQ1os7Tqsma7HFqBRpioxJHeayVt0IZ7e0b0Rzaho7/dDNcSoOh5N4KiJFlIFb1s9anNGlrGtlkyqqkZ2WKdfmKWWH4LxaqilG"
   }
  ],
  "short": [
@@ -11612,6 +11628,7 @@
   "ig/gabrielriley590/18101658206404155",
   "ig/gabrielriley590/18020736686743290",
   "ig/gabrielriley590/17892340149619524",
-  "ig/gabrielriley590/18190753534419907"
+  "ig/gabrielriley590/18190753534419907",
+  "ig/moatdipamir/17922982671265386"
  ]
 }
