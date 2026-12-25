@@ -3,13 +3,15 @@
   "ig/reelvaultru/18110065562182114",
   "ig/yavkruge/18139937140537422",
   "ig/reel_flux/18081705884341894",
-  "ig/vrumkrug/18139698655529565"
+  "ig/vrumkrug/18139698655529565",
+  "ig/kinodavalko/18013673879994542"
  ],
  "hashes": [
   "c6a28c6ce41623e1",
   "9c36371d3f37f6f4",
   "06c686436d595c38",
-  "33919a9a929e8ce8"
+  "33919a9a929e8ce8",
+  "d4bc6e46a7f65068"
  ],
  "rejected": [
   "ig/kazinak2026/18046070129820350",
@@ -34,9 +36,15 @@
    "media_id": "18124648901023881",
    "link": "https://www.instagram.com/reel/DhYP_ENowMc/",
    "time": "2026-12-25 17:41"
+  },
+  {
+   "post": "ig/vrumkrug/18139698655529565",
+   "media_id": "18030447692933991",
+   "link": "https://www.instagram.com/reel/DhYW9lsI3I8/",
+   "time": "2026-12-25 19:41"
   }
  ],
- "runs": 3,
+ "runs": 4,
  "token_checked": "2026-12-25",
  "short": [
   "ig/yavkruge/18129379705894014",
@@ -216,12 +224,48 @@
     "6567613378381313"
    ],
    "a": "W2mZQaSndmqp3Kk3W8uzli1tkBZOYiffmLbLyew0IqJVTNQhLk9RvcHwNmFiB6lyrPnLGqVyVqXb3nIZNI1pdetbmmtkFsjhU/yYz2yBprPhZFnPtypssVJZrZZJ+ZYFUyDp3tTEGUWtzlc9KKaEsnJZZqYJG1tBt47AuGrnGFZsIafLpFxGmZOCav2Rdm5jScWkepM8dkLojTSy00N2taVFKlxR8Z5CRbyqs5XWKkn1nN5CSiix3ra6SoHM1WF7Wz2U8m9Nx4rKXrnlSZWn05Syw0y04k0xkthBtaUmjkZzyVy68mSrnIQkY+OZRkyauz1IfbKCnEqJNKW1OWtt4KaYW4VIGpPMKWNaRvWxaiaVyUvYtbaSYk0NuXiCc2bCnZ1qK+3YkqWVAhK7bVdSJK3wSDGWTqmh"
+  },
+  {
+   "post": "ig/kinodavalko/18013673879994542",
+   "h": [
+    "35b7753667e5a53c",
+    "1034f87474743192",
+    "9a1656cfcc466a1b",
+    "a66ee61b194bcb84",
+    "75c586654c441b3b",
+    "e36a2531d7cea462",
+    "66462b27e7e2a2a9",
+    "43233367e6a6a389",
+    "472b3567e6a69999",
+    "ab67cdcde46a1933",
+    "4767cdcd44449b39",
+    "697b5fcecc446a9b",
+    "abb57567e6aaa989",
+    "abb67767e7abab83",
+    "4b2a3557c7a5a58d",
+    "233b5bebe392b2a6",
+    "6b626593cb654d0b",
+    "63636de9c38f6949",
+    "26232b3555c7a58c",
+    "e32b253547e7ad8d",
+    "a633233565e7c7b2",
+    "cc4e27256fcfe61a",
+    "f1dc5e47cbcfcf64",
+    "dccc0e4769cece66",
+    "dc4e4e676dcfe71a",
+    "f8dc0e57cbcead36",
+    "d89c064f4bceb536",
+    "666663efc5c7ac9d",
+    "79715ce4b7393d26"
+   ],
+   "a": "6pg0TW1WliIrlVHIm6FljlVziwml00qNyiGjUrXaXid9oqrClU2Z2eV2oZpay8Inx0442cHSPiWnjDn1imu0sFvdbqYhndV6q5UmztEyak1DbpjZ0dEmJi0tmhbBkepKrCe0bkuZ76Fq7qtIXRWy8RXepTHqmtVmTy0w8x9r7xX2GGuEVWO1a3K16lzq2Z2zlQmyXE+mFVnmMKrZrXVerlljNV1uMputInJVTSut0sKVLW2WHNIVY165q9XS2C0vdCbqWWrcMS6dTXVyniYq26Iz22SFzOduTs442VkztLSqlpFp"
   }
  ],
  "ready": {
-  "cid": "18012162572792757",
-  "post": "ig/vrumkrug/18139698655529565",
-  "caption": "POV: когда хвастаешься вещью ради одной цели",
-  "at": 1798221207.2265418
- }
+  "cid": "18012175895792757",
+  "post": "ig/kinodavalko/18013673879994542",
+  "caption": "Когда согласился на все условия",
+  "at": 1798228041.778992
+ },
+ "short_s": {}
 }
