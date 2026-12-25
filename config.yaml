@@ -239,7 +239,7 @@ profiles:
     min_seconds: 15                        # регламент Disco VPN: от 15 с
     post_captions:
       - "Disco VPN — подключение по ссылке в профиле. #DiscoVPN"
-    paused: false
+    paused: true      # 25.12 по просьбе владельца: Дракоша временно выключен (баннер — Disco VPN, настройки сохранены)
     every: 1
   # 12.12: пятый канал «Слон в круге» (Instagram @slonikvkruge, бывший iceandfire998, страница «Slon v kruge») — рекламирует баннер 2koda.
   # Регламент 2koda: ролик от 20 с, баннер с первого кадра до конца (10-секундная анимация по кругу),
