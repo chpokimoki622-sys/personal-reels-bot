@@ -14,7 +14,8 @@
   "ig/drakon_v_drakone/17907085890375146",
   "ig/gabrielriley590/18201293695397432",
   "ig/gabrielriley590/18100779746178556",
-  "ig/matvey_goshov/18071121650795292"
+  "ig/matvey_goshov/18071121650795292",
+  "ig/wedmydblya/18212061733375258"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -31,7 +32,8 @@
   "f0f1e1f169636165",
   "8d6662e2c8c0c343",
   "e6f0dcae26225e54",
-  "00737afe7f7efef4"
+  "00737afe7f7efef4",
+  "71d9caae86ac4d07"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -139,12 +141,19 @@
    "media_id": "17878476612639794",
    "link": "https://www.instagram.com/reel/DhV4j37BuCx/",
    "time": "2026-12-25 06:41"
+  },
+  {
+   "post": "ig/matvey_goshov/18071121650795292",
+   "media_id": "18245536621320340",
+   "link": "https://www.instagram.com/reel/DhXK6l_M5mu/",
+   "time": "2026-12-25 08:41"
   }
  ],
- "runs": 14,
+ "runs": 15,
  "token_checked": "2026-12-25",
  "short": [
-  "ig/funasta02/17925660774241034"
+  "ig/funasta02/17925660774241034",
+  "ig/moatdipamir/17950787100383332"
  ],
  "frames": [
   {
@@ -780,12 +789,66 @@
     "3c23478c1c18990b"
    ],
    "a": "jHSU5a4VR2pzi9y22HsluknCtJRo52d7nnAxDQyZeatKlbJalVSLPqTUlaVTGmGkDmslNGeUTtGchGkrnBTDqlFLLs91MComt/mzbe3S2JZsLRZpKevW1800sxxqhTkVJNbScOFUjvg50tPSHDusLYZV47asVaUkmtViqlFrku5jjUzaOSl1akqpjtThFlmp01IoLZxWlcY0aYRUqdLOqntqe+v31lqNiCxGDbX0s+pMGSi509ZmASnl3FqwuXOSU1asqQ1pnlrTlozVRVb2YlYqyrp5XHkDOJU7YIS1GOnMDqekUvpaCinBFHgNRrSVaamawtUERvJLNjXLVPGIxTkKrJVaJbX4Y8cYq1F6W1aGLecmM9G0elptJbE1k7Ftq1VeuqGVPO2fVOsRWPUrmi2Ip4bbbExrl51y6rhVbbrWgilxrd2qgW0rVoSUlHNSM1Joq45Ux1Qx6VypuzSsfU+rc5Y="
+  },
+  {
+   "post": "ig/wedmydblya/18212061733375258",
+   "h": [
+    "18484e0ad2e08183",
+    "988ccea787c56343",
+    "198bc20216d4881c",
+    "9d8de502464a881c",
+    "4a62365484b064c9",
+    "4d621654b43820c0",
+    "4d63125694382042",
+    "4d621686a424c484",
+    "49621604a471c585",
+    "d9ca66c444b48505",
+    "76e7776c6c673638",
+    "7cecd0f078791938",
+    "9293112139795918",
+    "1893332331311818",
+    "9c9313233b5b0b1c",
+    "9c9232237b5b0626",
+    "34048c9c3f7efce8",
+    "e2a1831a345cd9f9",
+    "39393c79787a7c7c",
+    "e467f6e4e0697133",
+    "393dbd393a5b5b2e",
+    "cd65470660f230c9",
+    "cd654547a6b420a2",
+    "cd670505a5b0450b",
+    "4965474292b832c2",
+    "939e9c9cdbcbc7c3",
+    "e3e1d9c5b6f3f65e",
+    "c1659587a2b062c2",
+    "c969110292929232",
+    "99c12b0a22322262",
+    "fe3c5d1dc7c6929c",
+    "fefe5c2c9ec7c6db",
+    "342239e961643938",
+    "340639e961603938",
+    "28063373d9c87a71",
+    "282639e961687939",
+    "d0b4a6268581d9d9",
+    "d8f6f6a6c4a49199",
+    "78fae6868ca4a1b1",
+    "7abaaa0e9c180c64",
+    "7a7a8a1a18184da4",
+    "72721a1a381889c9",
+    "cd41030311333333",
+    "cd41010113333333",
+    "5a3199c1e5fcefb3",
+    "30e0c89e3e56e0e6",
+    "3c190183c3e26851",
+    "3371c380080c86f7"
+   ],
+   "a": "LVUjQ1iwTEWXvEjdraLao3ZupF5WcemuUEu25KcZSLG3IpHcJOMPxbymeOZSTm9JEKTEOJZ3bxJxvZiy3ulnTCA+2WqRam6FQ5rEYUfx0B7Hxm5pO51zYpyc0iqz/GTpTnOiHJkyTmVunZFEsfJLbUa1pUpYJZJaYxXVpGapj1ZjLZa7kWprpVxTFaytV2rS5lmRpqwVRWzTMiJtTFF1tZvGXKqznVtmyJwmcs4qpZpTVTFtymFltJTqbdmmGVlmt0jRmkmztEQrjDIZR+W88sqmEtwna2eVmOpNLbZSJ+O5t1xOt7RR1i7OFGHDPixVNb1ZCBjOlbJIrbZSHMgjD9bxLWJJmaS+U7SrYlkNJmWVqF5DQ5rVnLhxZ7JIT1vxpCiwGk9Lqa2cXBfClthp1REqmnQR2m4lV7rUMGdFUkLe67GcOFUss9JkwZRGaSmKPXVS58K8LdVOarOUJTXayqZRbTpaxaJZfZRKN9W8M9JOYrGN2EZcrq5p0TInzWs5mKZuywM5UqUoH1lRraS2SqW3UiZ7TcyhUZ1UTrNqTLEsntNkU5ipYFROqryksVMtq85UIFCyTj1w3rv+RC2z3ETo1NqsFyrtrJSxclq7xRRza1NbbIm1dKyl"
   }
  ],
  "ready": {
-  "cid": "17930714010241188",
-  "post": "ig/matvey_goshov/18071121650795292",
-  "caption": "Когда потерял штаны в школе",
-  "at": 1798181336.645795
+  "cid": "17930739882241188",
+  "post": "ig/wedmydblya/18212061733375258",
+  "caption": "POV: со мной разговаривает мастер спорта",
+  "at": 1798188723.853407
  }
 }

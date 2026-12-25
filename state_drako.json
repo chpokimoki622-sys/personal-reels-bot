@@ -264,7 +264,8 @@
   "ig/moatdipamir/18084523694733698",
   "ig/iiamemas/17927642829451603",
   "ig/yavkruge/18482801743139406",
-  "ig/wedmydblya/18112265782986227"
+  "ig/wedmydblya/18112265782986227",
+  "ig/moatdipamir/18227349571344379"
  ],
  "hashes": [
   "181c181818183c30",
@@ -531,7 +532,8 @@
   "63010010e0262d03",
   "1e3869606660b030",
   "e080e0198cccf2c2",
-  "6ded67e6ca0f4303"
+  "6ded67e6ca0f4303",
+  "2d4c38b838381117"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2366,43 +2368,23 @@
    "media_id": "18116201315576004",
    "link": "https://www.instagram.com/reel/DhXKyxGsv7r/",
    "time": "2026-12-25 07:41"
+  },
+  {
+   "post": "ig/wedmydblya/18112265782986227",
+   "media_id": "18173794540469419",
+   "link": "https://www.instagram.com/reel/DhXRcIth8tQ/",
+   "time": "2026-12-25 08:41"
   }
  ],
- "runs": 288,
+ "runs": 289,
  "token_checked": "2026-12-25",
  "ready": {
-  "cid": "18008085857840354",
-  "post": "ig/wedmydblya/18112265782986227",
-  "caption": "Когда загадал желание",
-  "at": 1798184757.690431
+  "cid": "18008102591840354",
+  "post": "ig/moatdipamir/18227349571344379",
+  "caption": "POV: ребенок приносит тебе пиво",
+  "at": 1798188662.0056255
  },
  "frames": [
-  {
-   "post": "ig/kinodavalko/18152788615560651",
-   "h": [
-    "411032301d068e0d",
-    "06060c073028589a",
-    "23030606073031cc",
-    "10480901030b182a",
-    "b090914903061310",
-    "4c4ccccc44240000",
-    "c606c64242220301",
-    "1c1c1cac2c2c3424",
-    "1e2f261636261333",
-    "9b99191911191181",
-    "4dcc8c0c0c080c08",
-    "89998c4c48080808",
-    "9b191d9991111131",
-    "86064e4c4c0c0c18",
-    "0c4ecedc98181830",
-    "4e4ecccc180c0848",
-    "393d393131213140",
-    "7979797171613170",
-    "7161606848603018",
-    "e0f072f89d06850c"
-   ],
-   "a": "vdxwfMvxpKNblSun0lgtvatTVgkpbpnW1KEpbzb6ulStzdAzYSRSo5bbDaNWmKxTV0T5nCuz1GrWTaa4KkhVN5KTCa/JDqtp3VIVxm6Blipyt63wY2d5mG6m1nWm5ayWW5lKeRw3x8aF9GpOaqVTWsKhNmHrHSlHypplcbUVklpkhalH2LI+X3W496Gq1lVFAAAAAAAAAAAAAAAAAAA="
-  },
   {
    "post": "ig/yavkruge/17881827090633376",
    "h": [
@@ -10933,6 +10915,60 @@
     "3632391b13182723"
    ],
    "a": "Qb1ST63C1DAqR+qewTglr5scWtd5suvD1DG2Fu2lF11SGalm6eZ0VTGzim6WIUldpQ5mp6lYVmPC/LY5LVetj1tqUlGkSctkNZkaJk1LIrmSnVRpq1ZVPCLDmUn0zmnc1jGkZmmKExSNStJ3qSk9zta0ylMpjBfcK+nKEsmyEsw0z6m51nJWc6nM0hKtnWmyUm6tjFZByt5VIbY1B14qY/64qVFSolY6rYUmXsthVYYciUlONBxKkXlO0zBWoaRyWw1LiJRG9q6ZMSnPbSB2V9coirOrxdUztaTi2kpPBke14Pr0TxLlzMrZO61Stq3TVOyqc9lYJ6NVVKtPlpgyW8YmHWmrtm4ZtUTislTDlTzLzao0Gm7b0da5KsWtONZMrIZbQGyLujbAW4+kP0fpOPHOarOUaCvMj8m8FlMJRafa3C1j7VJS3Vyra16SoUX5nRdqTT/FYaLSWYQwLE/Tpm4BMNolQbU9elLps8osVMdL17bhpGFbH+2cKk9KTbEapmRbEymwVs7pMLcrybesTQ=="
+  },
+  {
+   "post": "ig/moatdipamir/18227349571344379",
+   "h": [
+    "2cd0e08eb4e5eef8",
+    "0c0c797858383878",
+    "187258583878b870",
+    "30646c3c38f81236",
+    "60d8d87878f03434",
+    "60e0c85979f03430",
+    "706c6ce8e83030f0",
+    "70e4cc6868f02226",
+    "60c4dcd8e87031b1",
+    "60e4c8b8f8f8f066",
+    "c0889030b1b0e1f1",
+    "849008646020a081",
+    "c2c88c3030b09191",
+    "d3c3c0cc84888c8c",
+    "7870707060e0e2c2",
+    "e0f1e160e2c0c0e0",
+    "e0f1e06060e0c1d0",
+    "cac06040e3c2ee8e",
+    "36e2d3d3f6f8c8c4",
+    "19f9313336f4e0c0",
+    "3133bab2b63460e4",
+    "64733371f2707060",
+    "30b191038383a425",
+    "f0c494141c597163",
+    "c6c5d1c2e2a8061a",
+    "1b0b86c4c3cb8c88",
+    "8387c7f6d88d9980",
+    "098d8e8ca0201b30",
+    "3b797878c0c80b2c",
+    "485933383c18a9e1",
+    "179e5c5c32604923",
+    "80b0a08484a0e070",
+    "70e0c2c0e0a4a0c4",
+    "0480c45026c3c280",
+    "8989090109c1b9e6",
+    "dc93934b039b4159",
+    "9b9329011961c9c4",
+    "0109e1f162c2c2c6",
+    "2909c9c4c4848c98",
+    "390919d989840d09",
+    "115353129262e1c1",
+    "3333a62765258192",
+    "9159011949514c69",
+    "e0e1e4d4b2bbb2a2",
+    "72e2c2cafd397b33",
+    "b0e1abe66c70389e",
+    "eb7b3331303c0e8a",
+    "6667e77c189e1fd8"
+   ],
+   "a": "ooE0TXzKgcl6NLVjT5JnX7ktXLksLhP/rVbarVSTq251jKGkCGs8xcYWa+vWcyH6OXekrLqyWJvFaGrMWMyTNyWLLovtMCZzmYxi2ponYfdMKJKWeatyEo3pz1ZmrHdTnIqbvGzFZEt1EkgzlG3KuhB150QTqQacKasiFpys1upiKqzVMRWaLCzTKc3VasmlsmLQkiSN61iMi0oSRurlVTk1ZtW5apKWyklU2rU1ik5Vo0m4toVJS261MemxWkolzK6alWlbmVxUQ66Asi1YPM1ZtY3mlhO1WFu6qTZezpYrcWWF2nrjFjU5hNXOKmMrsU3eYgzVyJlYYbZcUzeraimVNO3JGnRTCqKZzuXUpiYYW0IsF6uh2I5XT6WRdibLq13YqsWYKdac6cRiZjXTqqhWFqlksZN2cEuarcnWtCIiY866a9U1ldpC0ogt1amY1vVgZRo25diVg2MFKnew+NqGTkqNdTIIbbJy2YJkFZkbD4bW1Lp1QYpk11JSB6ZweY/NaxqdqTpYKeP0JiSa2xhTj6i0TU3SchDhK6akmVpPXUeFlEo="
   }
  ],
  "short": [
@@ -11094,6 +11130,7 @@
   "ig/bambucorne/18216287497367692",
   "ig/drakon_v_drakone/18106212437550597",
   "ig/kloperisos/18018017186763519",
-  "ig/bambucorne/18036479471689118"
+  "ig/bambucorne/18036479471689118",
+  "ig/reelvaultru/18108713285542207"
  ]
 }
