@@ -59,15 +59,29 @@ def seed_ig_cache(state):
 
 
 def other_short(state):
-    """Memes our other channels skipped as shorter than their minimum (only long-only channels keep such a list)."""
-    out = set()
+    """Memes our other channels skipped as shorter than their minimum, and the real length of those we measured."""
+    out, secs = set(), {}
     for f in BASE.glob("state*.json"):
         if f.resolve() != state.path.resolve():
             try:
-                out |= set(json.loads(f.read_text(encoding="utf-8")).get("short", []))
+                d = json.loads(f.read_text(encoding="utf-8"))
+                out |= set(d.get("short", []))
+                secs.update(d.get("short_s", {}))
             except Exception:
                 pass
-    return out
+    return out, secs
+
+
+def known_short(c, cfg, listed, secs):
+    """Is this meme known to be shorter than THIS channel needs? The bar differs between banners (2koda 20 s, Disco 15 s,
+    Playerok 13.5 s), so a meme once too short for one of them must stay available for the others.
+    Real length if we measured it, otherwise the whole seconds Instagram puts into the download link."""
+    if c["post"] not in listed:
+        return False
+    if c["post"] in secs:
+        return secs[c["post"]] < cfg.min_seconds
+    d = sources.link_seconds(c.get("video"))
+    return d is None or d + 1 <= cfg.min_seconds
 
 
 def taken_elsewhere(state):
@@ -239,10 +253,16 @@ def make(cfg, state, want, cache_state=None):
     other_used, other_hashes, other_frames = taken_elsewhere(state)
     short = state.data.setdefault("short", [])  # shorter than THIS channel's min_seconds: still fine for the others
     # the «too short» list only matters while this channel is long-only (2koda); otherwise those memes are fine again
-    done = set(state.data["used"]) | set(state.data["rejected"]) | (set(short) if cfg.min_seconds > 12 else set()) \
-        | other_used
-    if cfg.min_seconds > 12:  # another long-only channel already found these too short — no need to download them again
-        done |= other_short(state)
+    done = set(state.data["used"]) | set(state.data["rejected"]) | other_used
+    secs = state.data.setdefault("short_s", {})
+    if cfg.min_seconds > 12:  # a channel already found these too short — no need to download them again
+        listed, all_secs = other_short(state)
+        listed, all_secs = listed | set(short), {**all_secs, **secs}
+        back = [c["post"] for c in cands if c["post"] in listed and c["post"] not in done
+                and not known_short(c, cfg, listed, all_secs)]
+        if back:
+            log.info("Из списка «коротких» этому каналу по длине подходят: %d", len(back))
+        done |= {c["post"] for c in cands if known_short(c, cfg, listed, all_secs)}
     made, tries, loads = [], 0, 0
     for c in cands:
         if len(made) >= want or tries >= want * 12 or loads >= want * 40:
@@ -264,7 +284,9 @@ def make(cfg, state, want, cache_state=None):
         if 0 < sdur0 < cfg.min_seconds and cfg.min_seconds > 12:
             # a channel with a higher bar (2koda: from 20 s) — skip it only for itself, the meme stays for the others
             log.info("  %s: %.0f с — коротковат для этого канала", c["post"], sdur0)
-            short.append(c["post"])
+            if c["post"] not in short:
+                short.append(c["post"])
+            secs[c["post"]] = round(sdur0, 2)
             tries -= 1  # cheap skip (no AI, no cut) — does not use up the attempts
             continue
         if c.get("cut") and c.get("check_banner"):
@@ -338,6 +360,7 @@ def make(cfg, state, want, cache_state=None):
         log.info("Готово: %s", out.name)
     state.data["rejected"] = state.data["rejected"][-3000:]
     state.data["short"] = state.data["short"][-3000:]
+    state.data["short_s"] = dict(list(secs.items())[-3000:])
     state.save()
     return made
 

@@ -66,6 +66,20 @@ def _link_alive(url, now, margin=1800):
     return not m or int(m.group(1), 16) > now + margin
 
 
+def link_seconds(url):
+    """Whole seconds of the video (rounded down) from Instagram's own download link; None if the link does not say."""
+    import base64
+    import json
+    import re
+    from urllib.parse import unquote
+    m = re.search(r"[?&]efg=([^&]+)", url or "")
+    try:
+        e = unquote(m.group(1))
+        return json.loads(base64.urlsafe_b64decode(e + "=" * (-len(e) % 4))).get("duration_s")
+    except Exception:
+        return None
+
+
 LIST_BUDGET = 70   # listing pages one run may ask Meta for; the rest of the accounts are refreshed in later runs
 _list_calls = 0
 
