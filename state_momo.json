@@ -362,7 +362,8 @@
   "ig/krugooc/18136941733764334",
   "ig/moatdipamir/17998665261118258",
   "ig/funasta02/18126484189943959",
-  "ig/iiamemas/17981999757141685"
+  "ig/iiamemas/17981999757141685",
+  "ig/reel_flux/18121961356911891"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -728,7 +729,8 @@
   "f0d0c4c64747c6e4",
   "91948c0c36f17177",
   "e48cb30d59c9c9fc",
-  "fcfce9e970a2b2b1"
+  "fcfce9e970a2b2b1",
+  "0b2b92dd152f0e0c"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1125,7 +1127,9 @@
   "ig/moatdipamir/18138686296686553",
   "ig/wedmydblya/18125773849972047",
   "ig/crugomem/18134626870844281",
-  "ig/crugomem/18123735320085070"
+  "ig/crugomem/18123735320085070",
+  "ig/gabrielriley590/18351116245269274",
+  "ig/reel_flux/18093324914222051"
  ],
  "posted": [
   {
@@ -3100,52 +3104,23 @@
    "media_id": "17950426410086728",
    "link": "https://www.instagram.com/reel/DhXsl1DSY0I/",
    "time": "2026-12-25 12:40"
+  },
+  {
+   "post": "ig/iiamemas/17981999757141685",
+   "media_id": "17914869975605936",
+   "link": "https://www.instagram.com/reel/DhXzV9snbrt/",
+   "time": "2026-12-25 13:40"
   }
  ],
  "token_checked": "2026-12-25",
- "runs": 320,
+ "runs": 321,
  "ready": {
-  "cid": "17961379869055818",
-  "post": "ig/iiamemas/17981999757141685",
-  "caption": "Когда катка идёт по плану",
-  "at": 1798202529.3520474
+  "cid": "17961401967055818",
+  "post": "ig/reel_flux/18121961356911891",
+  "caption": "POV: пытаешься научить друга петь",
+  "at": 1798206144.0574012
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18462054922192123",
-   "h": [
-    "313131312331b0e3",
-    "c1c1c1612389f8e2",
-    "490d3d7163e1bca6",
-    "010303c3130f4bcb",
-    "0103c3031f3d5c87",
-    "410303131f31cc8e",
-    "010323332f9f9c8f",
-    "4183131f67f39383",
-    "0103731b6ba98c17",
-    "01013b2b33248c27",
-    "41012b37b3b48e57",
-    "41012d3ba3ac8e53",
-    "411135b3b3bcc71b",
-    "1119796368e6c3c9",
-    "0119796b683cf8d2",
-    "09093963b8d8d86e",
-    "41391d3db0c6bc29",
-    "0d3db1b330f4e638",
-    "41392d31b2b694cc",
-    "4131393756d69eab",
-    "41292d33f4e6be69",
-    "41713b2be5aca8bc",
-    "41617b2ffda4be4a",
-    "017159abe9ecee36",
-    "0119597ba8ac3830",
-    "4121795b7c7afac6",
-    "0d316149595edeb8",
-    "6000206060667ee0",
-    "0100000000001ff8"
-   ],
-   "a": "rbbbjwS1ZVI6qYVR0rRtHVNmTrmluklcs8zWtXUipo1pZFST29RWaylh0laWlF1pq5TsllZLU8mSdn0lI9tFha5lm+pWmill1taprDY1mkutnFVG2lqlla2jso2thVIzqVQ87coqLdXfqqFSrHVyrIaMdayKdRRncmpKbXerrZSta9PUrsqslFNJTiqVlVMJYkstRaO02ypsla3lyUorrxKlRUuxskxV2pq2lbmz1WS1jHprq1ZKx2iqqrkkVolKVdUuJRGcbrTTVkzLamtZCY5qp5YTZa3alJbqilZq8kytlUVK"
-  },
   {
    "post": "ig/funasta02/18446654914181122",
    "h": [
@@ -11521,6 +11496,43 @@
     "cc88bcac1e1c3c39"
    ],
    "a": "Wk7BlC5xvalHjqVm0NpWsUaiiW2RMm2FqMtqeoUz0Ko6dT3Vogwl21TO1TlqoSnarU7WRNAZJnPVTrSxa0mq4pvkLZtcBlVtio1StuValXvK0zpshkQJCTv9tSts0FOvqHCKODCvdVxLg6R1SGun1aXUwrJ5ixs0O8meXlUqmLLWTLN1bdPK5JWSWGUqq2ydETeuyBNH5VgvipcwLc+U8mkdRvmdgZhnc4jWTWJrjTRmwo1u1uZ0Wq2VjDX528fCaJgDpcRSZ8+ONFPrhrhbv2GZl64mVZiLYjre7NgSL2xJk4ZsseYtGEy0"
+  },
+  {
+   "post": "ig/reel_flux/18121961356911891",
+   "h": [
+    "ad4c6c3936ac9232",
+    "5bd953671cb0b41e",
+    "6c69b386585b0f67",
+    "2f7366c6b161c8c9",
+    "3366ce9161c8c97f",
+    "5b99d9736c18b2b2",
+    "db9991f36c5832b6",
+    "7155d3939b93c66c",
+    "e7b9ad8e9b396767",
+    "5b99d97364089292",
+    "5666349ddbc62c2c",
+    "66263499cba6a50f",
+    "65662499d36c6d0f",
+    "56979993674c18b6",
+    "539999d36458b2b6",
+    "b34f6a674ed5b163",
+    "53939993e74c5836",
+    "b531b3e3cc906466",
+    "514e5be6cecc9131",
+    "07673c2eab999b33",
+    "751c356d6d99964c",
+    "f174579593b34a59",
+    "6c6b6366ce3161d1",
+    "6f6b6362c6103161",
+    "9ad8db656e5832b3",
+    "c66c7833278cd959",
+    "ddf0634e4c39b93e",
+    "1eb393ce4c4f63e1",
+    "7925662e989c9ec7",
+    "d973672c99999dc7",
+    "36ac9a134f673f1f"
+   ],
+   "a": "Tok1wolnky+sODbTnWIzXlVWp6iWy0qpDTvM1kjpWsWsbbKUVUZoUpOxdq2LVuPZSrJNEco2NK10gTW6brKLSxXFNfSKGFpvsTps7G4VkdqVkS1jmGjOXGTFpORSW0tVpFInrbCkbMwbl1eLWV5E4HswtdfIfG6iZOebWlHZgqaFZCyzg8mOa6rMNFZjFZWmba1jzqxRjetaQlqGJ3VVu7cM2p1HQxrL5Wwpe3CSopSebY2kVHnWWZW+KuvKxAr3UBuoVKmuVjW1DkvpmqJqyhxVqhxxQGa1VURLUspYFqaqplU9p0w2jVVsq/GFVq6mYnFTUg=="
   }
  ],
  "short": [
@@ -11636,6 +11648,7 @@
   "ig/gabrielriley590/18190753534419907",
   "ig/moatdipamir/17922982671265386",
   "ig/crugomem/17963385621290217",
-  "ig/moatdipamir/18353575036256448"
+  "ig/moatdipamir/18353575036256448",
+  "ig/reel_flux/17990856747097524"
  ]
 }
