@@ -279,7 +279,8 @@
   "ig/kloperisos/18123559049019831",
   "ig/cool_kryg/18362054902172822",
   "ig/kazinak2026/18637419718020952",
-  "ig/yavkruge/17968948716249952"
+  "ig/yavkruge/17968948716249952",
+  "ig/kinodavalko/17945941071092545"
  ],
  "hashes": [
   "181c181818183c30",
@@ -561,7 +562,8 @@
   "3159d8c9dafa3b17",
   "cc683c2937ceced8",
   "264666647c78e064",
-  "4c6c4cb5a3368df1"
+  "4c6c4cb5a3368df1",
+  "8a8c848448e22272"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2486,44 +2488,23 @@
    "media_id": "18617339350067129",
    "link": "https://www.instagram.com/reel/DhaLKaRhxlv/",
    "time": "2026-12-26 11:41"
+  },
+  {
+   "post": "ig/yavkruge/17968948716249952",
+   "media_id": "17927365287460119",
+   "link": "https://www.instagram.com/reel/DhaRlfXM-F7/",
+   "time": "2026-12-26 12:41"
   }
  ],
- "runs": 302,
+ "runs": 303,
  "token_checked": "2026-12-26",
  "ready": {
-  "cid": "18008469731840354",
-  "post": "ig/yavkruge/17968948716249952",
-  "caption": "POV: когда не хочешь спарринговаться",
-  "at": 1798285497.3346179
+  "cid": "18008484962840354",
+  "post": "ig/kinodavalko/17945941071092545",
+  "caption": "Когда включил свой любимый трек",
+  "at": 1798289181.6317396
  },
  "frames": [
-  {
-   "post": "ig/smeshnyavki.01/18159490708534220",
-   "h": [
-    "f3f3bbbbb363beb3",
-    "bbfbfb9bb173b7b9",
-    "b3f3f3f3fb67a3b3",
-    "b3fbfbff39b1b1ad",
-    "9f1f87a596b039b5",
-    "dfffffdec2f0b9b9",
-    "ef8f07b292183cb2",
-    "9fffffdc1684e0e2",
-    "b3bb1b9b3b2173a9",
-    "b3f3f3b39b83f363",
-    "dbffffddc9c5b9b5",
-    "dfffff5cc0ccf8b2",
-    "dfffdf1d3490c8c5",
-    "dbfbfbdb2da1b1a9",
-    "b3f3f3fbf3e3e3bb",
-    "b3fbfb9b8be5f6af",
-    "bfffdf9db590c9f8",
-    "afffeedbdad8c8f0",
-    "9fefcedb989898ca",
-    "f3f3f3f3d3d1c3cb",
-    "63ebc7e763a3838b"
-   ],
-   "a": "alayKbRZzbZSvW0tVBqr6Ja2bcnSRGy6VVstpIbZK3FRhqprp16TZkShpVaYqkFF2qqlcVoH5R6aJpjbN4FdW4xiepalKFpN5755jVrDkaSPmdKVOWmFbjqWTLXdauLAVPvL1jnbpSiSVUyaOiX5eKS4RJ0JZfrBujVWayzQx6Q6y7Itb1vlZNuWGmvzp0iyZk3ZSr4zEWFRla9q9JzDHA=="
-  },
   {
    "post": "ig/cool_kryg/17961587289015354",
    "h": [
@@ -11295,6 +11276,60 @@
     "4e8e60e6cc4e064f"
    ],
    "a": "odmWs7Vya4VSJCvNPAo1c9KELV3Wg6tJLblCJjjfjZXGmDHNqUxCtTVSqmklxlYqOpasUaO7itNkD1gnFRuK5VJGrZqnqVT1uSqrWEFmVNVrL7KsXhHS5m0flDaq6ceBIXNzZL3oV8QqPsKTdOwpZpo8VeEnX4yiUqyy8G/LSTWkkEVam6Mkr0NavuUWlbF6aiXkpD1bmxNA246No1TWqk5quJWV1KWZaXY3KbDWWEWl2lQ/lDZuSUs5ra5IY1Mdtpaxz7MkTtNP0k7yu64wOa2cNlKVJWnICjCWTq3ZFKcpdEaT15hSratSLXZSmGVVj+Kwva2OKRk2LFJEx/PO+jnFI0/UFuYgEt6kYYlsaVu2klR2rTni1VgpCoaqyLaWWSRIkiGtKSGzQlKcLaHWUrJ+7akpLVZS07Sty2ZdrYBawqS3W2avw5LxlJgWf6lqVNW1KkqrcjWkottVW0MUjqm1cqJVK5tesKs="
+  },
+  {
+   "post": "ig/kinodavalko/17945941071092545",
+   "h": [
+    "982425640c17d6e2",
+    "24a606c088d3d3c3",
+    "0626924288c853f3",
+    "86b25321c4c86969",
+    "c0e46544d6e09a9a",
+    "e03be0a879d6a666",
+    "e439f8ac79d29636",
+    "e8297a48d9d0b626",
+    "8952f791b2e06d4d",
+    "5192e484a2e648da",
+    "23a0c80e44c8b2b4",
+    "43111808d8846969",
+    "03b131109040c9c9",
+    "e362306060e0b498",
+    "e142686060e0b498",
+    "e16360e0e0c0a4b0",
+    "331a5810b0a01498",
+    "c370b0202060c448",
+    "c072c8d8e0303935",
+    "4accc8ccb4343430",
+    "7a9e9a9e8ca6e6c6",
+    "f76f5cdc9c989898",
+    "e468d99a9898b8b8",
+    "f5c7e7ad79717070",
+    "fbe783e969616171",
+    "e3e796e969616171",
+    "e2c796e969616171",
+    "c29396eb69616161",
+    "d9e993d39d1d31a1",
+    "d9c9c79bcda40cc1",
+    "6e7bf23c34323918",
+    "4e7bd23cb4361393",
+    "4efbd2bc242727b1",
+    "ec699a3626273332",
+    "795eda898ccc8c06",
+    "cfd3d36363f3d3e3",
+    "d7b6e6c6c3c3e383",
+    "d7a7e6c6c6e3e383",
+    "b7b7e6c6c7e3e3c3",
+    "ef6979716969f1f1",
+    "519a9818183c347c",
+    "63b5343030303921",
+    "e76931796971e1e1",
+    "f7b5313931313969",
+    "e725393131796971",
+    "e7b5381838313979",
+    "cb49616161616151",
+    "ad26a6e686a6a6a6"
+   ],
+   "a": "VYGmBlnIvXFJmgoefaWqSiTSpWuVlFKp+nGcyKU2UE9WVWibvyWbkUrH7TR3c6o6TL1peiqKWhVlWqVSteQsi5K0lnRJiYIaK+OVieTWGrHZGC1n1PmysalaLi9Tp6SiU1XMKkpa2BrVUaOlLLlaqWl0hBKUrGNyve2tVq0qURXJWir7WpVbpaVKt2JGU4u2tUkorUk11joWh1Ij1eVZuK1TaShaJWO1pVaVlLooWVu1Nk4qEu0s1oW8XNXqFIVSlLJrSXGcJqzc5rV6yqkSTqSWUlEp16uFXHXLqjdbltTGwTlzsTxsWaVGW6WsmTJSSi2lxlrpxSqWUmGlI9eYqpaiXkm5QS6kRRlbrazzpCxmnNLDUxuxdJraTSmtolc2YumNFe32WtpYLqUpW5xXSa2DtuUTWWm0UkutEKrKqdbVHE6jVWWqc7lUVN+rutStnNsmVNMWWOmq47UUQ5lmd6lmWLlsS7eVi+RsX6UKUqTJ8tOsmtUkaVvdbQq3Ijzd0zpKopGtSX4u/b1ZLWfmZlmlpJquXCS9WzNy7IYmbRTTxRRqbGKqlRLPk70="
   }
  ],
  "short": [

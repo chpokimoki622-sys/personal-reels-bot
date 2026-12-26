@@ -354,7 +354,8 @@
   "ig/crugomem/18003894999029126",
   "ig/crugomem/18104860544547433",
   "ig/wedmydblya/18119832206145988",
-  "ig/kinodavalko/18002178774034784"
+  "ig/kinodavalko/18002178774034784",
+  "ig/vikunyamil/18136045226500529"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -711,7 +712,8 @@
   "b8b831a4b4303993",
   "8e7e2a69d2969292",
   "4333333524253337",
-  "d8ac21e7def89868"
+  "d8ac21e7def89868",
+  "9898989808a98988"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1037,7 +1039,10 @@
   "ig/iiamemas/18121984579816106",
   "ig/yavkruge/18106532171193267",
   "ig/wedmydblya/17882794173633862",
-  "ig/moatdipamir/17972807148229398"
+  "ig/moatdipamir/17972807148229398",
+  "ig/kinodavalko/17981559587915541",
+  "ig/kinodavalko/18076205513732943",
+  "ig/vikunyamil/18056532938810301"
  ],
  "posted": [
   {
@@ -2989,53 +2994,27 @@
    "media_id": "17914072035326173",
    "link": "https://www.instagram.com/reel/DhaLDmah_ps/",
    "time": "2026-12-26 11:41"
+  },
+  {
+   "post": "ig/kinodavalko/18002178774034784",
+   "media_id": "18131539822912892",
+   "link": "https://www.instagram.com/reel/DhaRfrBMu9a/",
+   "time": "2026-12-26 12:41"
   }
  ],
- "runs": 333,
+ "runs": 334,
  "token_checked": "2026-12-26",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18121028554946617",
-  "post": "ig/kinodavalko/18002178774034784",
-  "caption": "Когда батя делает ремонт",
-  "at": 1798285449.551927
+  "cid": "18121043197946617",
+  "post": "ig/vikunyamil/18136045226500529",
+  "caption": "POV: ты на дискотеке в девяностых",
+  "at": 1798289098.8105333
  },
  "frames": [
-  {
-   "post": "ig/kinodavalko/17915029479475422",
-   "h": [
-    "b0b1b7a48da38088",
-    "8582808ccc8fc3c3",
-    "868f9191999b8f8e",
-    "82879591999bbf8e",
-    "838486cece869694",
-    "d1c9cbe3d3f164a6",
-    "34b62630b8f8d949",
-    "dd9d190d2c3c6c24",
-    "e4cec8c6a6983f76",
-    "0000009ceef37328",
-    "a2f676088c840080",
-    "fdfcf0e9adf3c438",
-    "ecf03410b19983f1",
-    "3dbe1e5ece8f1f1f",
-    "fc7c1e4bb9a6c630",
-    "04cd0226cf949783",
-    "fdf03733b7bb34b0",
-    "ddd83537b7bb5cd0",
-    "feb1b336b7bb6cdc",
-    "feb3b73aadaf4cdc",
-    "f476677befcecedc",
-    "f2f85e5e77763338",
-    "f67667d5b93e191d",
-    "f8f8cc87e7db9d8c",
-    "b1b07232bbe7c29b",
-    "b635f17dbc37a72b"
-   ],
-   "a": "JyfZWs6wU86u+VM2q+EW6mEVTpKVTFi1pEK25mM6JU2Zolh6L4wt/drC1UGWqWsCabVWbqmqpNOs1VnSpJJbazMtLJLJblNJVVWJompvf0qitDU1y+pZ1KRp1L5qppXbVdp0NivJmma1WKoXXekVRdBSqu9mp0salZNrTaqYWrcVZ/XL1TQq0a1pUZKURaO4SVHaTk+3SjS9sUJO0VKtISayRc9yTdSwOhMvTtGaamaqpVDZVk7xsZS3KlxXMdVaqi1Us6llVkrVmQ=="
-  },
   {
    "post": "ig/krugooc/18124507084961734",
    "h": [
@@ -11598,6 +11577,42 @@
     "e4a585953e0f8d05"
    ],
    "a": "a4ZxWZzWKVVpVEZrmMWa1pm0YjXTZqXL6qkktMbUWStryvUy1lAmW6q0q5XWCkiteUOrtNJI1Cxtu77XTTO31GpqzFFsHmeX1dODqao46uZVoneZtlporUlX12AuSXSyvmRovl2d21GSWSq3hLbSTjELp1waJcXNlLBZVWsoF1q6KxK2SY2piDI5VsLZT+0tULrvkYZqGaMtzVZTImbKlK3Eu7rVLXimpliXySmVSc2W9CbUWkupaqm8VrHrNdJWLUulclI8dZpE0UvpoymlWvqwi1DbWmYtSYnJ8JRlJc4oWderm1xrnI7m"
+  },
+  {
+   "post": "ig/vikunyamil/18136045226500529",
+   "h": [
+    "a2a2e248583878b8",
+    "f8f8f072627396d6",
+    "ccdcde1e06159787",
+    "f0b2f0f0f0f07479",
+    "ecfc7aeacb9bcbed",
+    "e9f172464c4878e4",
+    "cee6475363c7c7f3",
+    "8920e677e3f2b2f0",
+    "dfe0f0f8e0d0f0e0",
+    "d8f8d8d8d868595b",
+    "d1e0e8a1b1d1d193",
+    "d6d2c3c3d6d23616",
+    "aea6a4866f4dc5dc",
+    "e4a6b696c3cdcded",
+    "d4f46466656444e4",
+    "f8dc9dede9fbe1f3",
+    "fcfc9c767a7ab130",
+    "efe4d9561213376f",
+    "a63a99898372d224",
+    "c8f9d9fcfcf99752",
+    "80875adf5f0f3537",
+    "b3c61c3d1c9c9c4e",
+    "a4235399393120c0",
+    "96cecdaf96b3c0c9",
+    "c1c4602ab0303039",
+    "d89098dcb4f4f6fa",
+    "f456667b70c4d8d8",
+    "988ae3f8d8e8d8dc",
+    "b9b1b1fcf4c48ece",
+    "7a7acad9f0b091a9"
+   ],
+   "a": "pR6mXVuoFT4k19K6R2MZnF2eLGPSsduwFc/Suea602lZFCXf0jASPh2PYnLsYRNjHZz3YwRn47ANXuPBJjxRV9pJrLJbjWKsmVNMnFNDLdnarMQzG0fwVAapwtqVFWNKGCOlkhpHnfRqi0te3iM1VeqM5zMqTdX6OEW0MuStSzq0ZfdQPq3h1BwrWluVnGUzFr2XVG0bei3DmhvGkylqJBHbpIkNNVpkc5bEyhhqPXfyGkqZHNwsTlOT5smYKHkXljHN2qsqKYyBUtLtGYoMdTamZ1kG5y3c9hMK79IgfFrnGYjeU9EaJQ=="
   }
  ],
  "short": [
@@ -11693,5 +11708,7 @@
   "ig/reel_flux/18126024550924227",
   "ig/reel_flux/17960464827253790"
  ],
- "short_s": {}
+ "short_s": {
+  "ig/kinodavalko/17956930686036296": 13.46
+ }
 }

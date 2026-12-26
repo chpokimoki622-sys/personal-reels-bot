@@ -23,7 +23,8 @@
   "ig/crugomem/18122553331821046",
   "ig/krugooc/17899972476621469",
   "ig/vr.zver/18102879251673175",
-  "ig/krugooc/17871614553674996"
+  "ig/krugooc/17871614553674996",
+  "ig/kinodavalko/18290529085290840"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -49,7 +50,8 @@
   "e48eb233664c8af8",
   "86033171d055168c",
   "7cbe1f783c9cc6e6",
-  "eecee7484bcbccc4"
+  "eecee7484bcbccc4",
+  "0368f0e0e0e0e121"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -215,9 +217,15 @@
    "media_id": "18140306254580754",
    "link": "https://www.instagram.com/reel/DhZ9AiFxngP/",
    "time": "2026-12-26 10:41"
+  },
+  {
+   "post": "ig/krugooc/17871614553674996",
+   "media_id": "17975523801195712",
+   "link": "https://www.instagram.com/reel/DhaLQDRh24U/",
+   "time": "2026-12-26 12:41"
   }
  ],
- "runs": 23,
+ "runs": 24,
  "token_checked": "2026-12-26",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -1253,13 +1261,46 @@
     "28445bf1ac2c0c33"
    ],
    "a": "TNRTSpy7l9Rj6yl6JctcpVSf1VWiKIgUZypnz4yamGVrqzFNsLhGTU7aY2SEVl0lta2S+l2katinX06KT0ohFTpiVpIpvU85bYWbapRSXIm12Fdz2iBJhrYtSVlqspykqkXGbLkTSet3GVI64e4RO5lQRiurt4RMaVm1shQuah0NsVbeWQGotcZayk4l1Wu7s4RhYdZK3pIj7bmabkUppbWaSpPSwrVkWg3vTTHb2SaamiRtTL1vxbEq3hojRfZqWhYxtZasCKE2GtbdarH1YAxSUp2JanaZzZkrr4pEZK2QHLFKlNZJNVozpWulwin1pq7aGmVRmIZnLdh7WuKV2nLXXUqjLFVrZpXODmcT"
+  },
+  {
+   "post": "ig/kinodavalko/18290529085290840",
+   "h": [
+    "f0f0f0e4ac36a6a0",
+    "ccd8d0e0e0e0c0e0",
+    "ccd8d0e0e0e0e0e8",
+    "d8d0c0e0e0e0e0a0",
+    "d8d0e0e0e0e0e8a4",
+    "d8d0e0e0e0e0e0a0",
+    "c8d0d0e0e0c0e0a8",
+    "e0c0e0c0d8b8a8ac",
+    "d0c0e0e0e0e0a8a8",
+    "d0d0e0e0e0e0e8a8",
+    "d0e0e0e0e0a0a8ac",
+    "d0d0e0e0e0e0a8a8",
+    "d0e0e0e0e0e8a8ac",
+    "d0e0e0e0e0e8a8ac",
+    "c0e0c0e0e0e8a8ac",
+    "c0e0e0e0e0a888a4",
+    "c0e0e0e0e0e8a8ac",
+    "e0e0c0e0c0d8b8a8",
+    "d0e0e0e0e068a8ac",
+    "e0c0c0e0c0d8b8a8",
+    "e0c0c0e0c0f8a8a8",
+    "c0e0e098b888a4e4",
+    "c088ccccb2b282a0",
+    "eee6cad9e3d0f0e0",
+    "eecac9f8c1d0f2e0",
+    "cec6d299e691f4e2",
+    "e6e6f2ddbcb7a6a4"
+   ],
+   "a": "rXFT2tpwdMUtm6kyUk+UhuO5S140jbnB2lKkvazqW1wkJ6zgtpxJLrahVptqZ7ckpcpLKqQxsspahXS3qUjNhaZP27KVpWRUirakZlqerUWtNVKqK1qtTbWlrdJStJAlahuf3LRP0pWscqR5Uo3SciROLb6pMVvOtjDWsSvK2EyyoltTpJlabVvOJCXlKiKRSW62olZZaWava9SFS0Ss0+Vi0rk9zuQElJG1U2uuRjmlU5pURGebEi3VpE1SMi2uq2NVlazQmjZgTUlhTme0CAAAAAA="
   }
  ],
  "ready": {
-  "cid": "17931085794241188",
-  "post": "ig/krugooc/17871614553674996",
-  "caption": "POV: перепутал могилу с берлогой",
-  "at": 1798282175.5973632
+  "cid": "17931110901241188",
+  "post": "ig/kinodavalko/18290529085290840",
+  "caption": "POV: ты забыл закрыть фронталку",
+  "at": 1798289225.9997673
  },
  "short_s": {}
 }

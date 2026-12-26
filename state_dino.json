@@ -6,7 +6,8 @@
   "ig/boriscinov/18430047769159540",
   "ig/bambucorne/18108699752344436",
   "ig/matvey_goshov/17886380688631208",
-  "ig/crugomem/18089684516708857"
+  "ig/crugomem/18089684516708857",
+  "ig/kinodavalko/18120097102996909"
  ],
  "hashes": [
   "5c4e4fcdccca4e0e",
@@ -15,7 +16,8 @@
   "5b9e5cd7e6ecf670",
   "c88a496971454c1c",
   "078383870f0e8686",
-  "e0e479997df993f2"
+  "e0e479997df993f2",
+  "e0989818998f9eb8"
  ],
  "rejected": [
   "ig/dojiaaaaan/18125032070091790",
@@ -59,9 +61,15 @@
    "media_id": "18122809498805900",
    "link": "https://www.instagram.com/reel/DhZ9HbUxkN7/",
    "time": "2026-12-26 10:41"
+  },
+  {
+   "post": "ig/crugomem/18089684516708857",
+   "media_id": "17907858579377021",
+   "link": "https://www.instagram.com/reel/DhaLUylBtVP/",
+   "time": "2026-12-26 12:41"
   }
  ],
- "runs": 6,
+ "runs": 7,
  "token_checked": "2026-12-26",
  "short": [
   "ig/reel_flux/18129013945867067",
@@ -395,13 +403,50 @@
     "9a983818fefcfc24"
    ],
    "a": "j6FLc6NNtjYJyigvmaNWRKa40pRYZtXibtwbiadSUb0mx6xgU9LknAkvrVCmndsibTE2y6mUTHmrnNaiLd1qZZgaUhm1JBWX6phgd7fKclUdsYssOPGGo3NFpkupztOKa1OUrg3ZamWhhcw2dtGNLCuz3kpTuVbOiWG6Rky7v6QkVVbauRy1llJxSk+pOVa2qdxTSyif9ihb4UySM28xU5qyZ6UcbtdSIbXMynYquc3W+UMzqL5pQrY82oFR65r2VLOpDdP4zmdxUi5RZcT4okdJlpYXKWxUswtJr6fQWv61Y6zdU7+LbjGcq6NNbiIYnhdFa6i0"
+  },
+  {
+   "post": "ig/kinodavalko/18120097102996909",
+   "h": [
+    "90b0b1b1fc3e37a7",
+    "3c0c0c1cba4d0f1d",
+    "1c1c0c0c1ee60daf",
+    "c0183818183cf21f",
+    "18b8f838383c7e7b",
+    "565e0e1e1e1e7efe",
+    "ca8f8f9f1f1f2f7e",
+    "5b2f8f9f1f1f0ffe",
+    "978f9f1f1f277ffb",
+    "0747570f0f3f7bfe",
+    "3c0c0c0c1ee70d2f",
+    "3c3c1c1c1eea0d1f",
+    "2c1c0c0c0c1e6e8d",
+    "f00c1c0c0c0ff50f",
+    "5e5e5e0e1e1e1e2e",
+    "caca8e8e9e1f3f7f",
+    "5ba78f9f9f1f0f7f",
+    "7b170f9f1f1747ff",
+    "37078f9f1f1f67fe",
+    "979f97971f077f0b",
+    "959f97171707ff33",
+    "0f9f97171747ff73",
+    "2f3f2f3f374fff12",
+    "2f1f3f3f375f7f82",
+    "271f179717176ffa",
+    "45474f4f0b0b377d",
+    "e0183818181eea0d",
+    "80a0e0606060f233",
+    "d0c08080808193cc",
+    "a810c0e0c0c0c4d6",
+    "80b030b13c3c37a7"
+   ],
+   "a": "EzghkZxSTqtZTSWGxvIUU+Ql6qwVU/xMGfmnNmqOY81k5p9zWTtq7LV2ikkPhsTBHHXmikZqIxXZTOApjLXSUmOtVlY7Ul5bKann1KxW5y1JWtgzjJJ57Sk5plQmTEzrk7ClsjxM1plvLbOJTtKcSmNRiTK8LTHMJ61BdbKqxGvM1nPI2rYc8TCrwVSvrVrrxLRzTXWK4zsIaTzlW5lNlqdiDL1yVs+tTNulkgIlTsaxyGOUZ22QUtjOWKlvYUSTqs4U7KcSTiFQUjBWo6y9W06bjK3OVlNqb5NjkZWMqurtTVRTtqQLZ6oOaGVBxT1txpQ="
   }
  ],
  "ready": {
-  "cid": "18079473554495616",
-  "post": "ig/crugomem/18089684516708857",
-  "caption": "Когда случайно включил микрофон на совещании",
-  "at": 1798282215.4326682
+  "cid": "18079491638495616",
+  "post": "ig/kinodavalko/18120097102996909",
+  "caption": "POV: празднуешь день рождения кота",
+  "at": 1798289274.086264
  },
  "short_s": {
   "ig/playr.ok/18072076583795811": 13.16
