@@ -7,7 +7,8 @@
   "ig/kinodavalko/18013673879994542",
   "ig/kloperisos/18116973884334273",
   "ig/bambucorne/18405464599165296",
-  "ig/boriscinov/18156618286552525"
+  "ig/boriscinov/18156618286552525",
+  "ig/kinodavalko/18139736080639621"
  ],
  "hashes": [
   "c6a28c6ce41623e1",
@@ -17,12 +18,14 @@
   "d4bc6e46a7f65068",
   "cb999d8e1e9e334b",
   "f4b4343033337434",
-  "67634909000021c3"
+  "67634909000021c3",
+  "b052663c98908de9"
  ],
  "rejected": [
   "ig/kazinak2026/18046070129820350",
   "ig/reel_flux/18035290205889902",
-  "ig/yavkruge/18132029891508436"
+  "ig/yavkruge/18132029891508436",
+  "ig/krugooc/17885636478548105"
  ],
  "posted": [
   {
@@ -66,14 +69,21 @@
    "media_id": "18145845184625164",
    "link": "https://www.instagram.com/reel/DhZ2awbgPnB/",
    "time": "2026-12-26 08:41"
+  },
+  {
+   "post": "ig/boriscinov/18156618286552525",
+   "media_id": "18148508422610535",
+   "link": "https://www.instagram.com/reel/DhZ9NQ1xoRe/",
+   "time": "2026-12-26 10:41"
   }
  ],
- "runs": 7,
+ "runs": 8,
  "token_checked": "2026-12-26",
  "short": [
   "ig/yavkruge/18129379705894014",
   "ig/yavkruge/18147713998560099",
-  "ig/kloperisos/17922235530265014"
+  "ig/kloperisos/17922235530265014",
+  "ig/boriscinov/18111665138201346"
  ],
  "frames": [
   {
@@ -391,15 +401,52 @@
     "b69696d6d6e6a68e"
    ],
    "a": "tFRRi8zgy1lUyaqmsTQqvqmw0UGWpyWV2JK65kVNSflumq0lrdTGHRILJ6IpT7Y1TVV1KmqmKzVUWnsjW1KSkyS13Qqllm6lLu2iWlSSGmmkplaPq/HTZK3a0JNUqwlE0XppqaosNc2SkmupprJWG0jylJ6dL3JoVl7p8KNBKa18aUmps5bWxhV+6WqUgav7ildpLdPNKtOVuqunVhRN65bUnPVBnsI+KVEt7GLxkxSc6mcU0oy3y6QXUmFJd7eY1WCaXKKSb0EDn62oVk66m2rQlXhssaEewWEdUE3KO7SsTjbOE9tpMu+htlVVLYmRaaQaGp1S5GVREpHq78VSXuR5iqN5MQHyO0zlbC/ZrfU="
+  },
+  {
+   "post": "ig/kinodavalko/18139736080639621",
+   "h": [
+    "d1c166363b531604",
+    "d9c6e664361e4c1c",
+    "93c5e666361a641c",
+    "d3c4e663361a2006",
+    "e7f3727cce404848",
+    "93c5e6848feef0c0",
+    "83c7e7978eccf0c0",
+    "d9e275333edc4020",
+    "2306c6c467be4c01",
+    "6706c7cf6c345401",
+    "93c5e7e6e4f8f064",
+    "b7c9ef8c8486c4c4",
+    "b7c4c664663e5c05",
+    "a38dcfe666b65801",
+    "23c9c3e664b05801",
+    "2389cfee66b45001",
+    "6932d3cfccf0c048",
+    "6b766372b0787c46",
+    "cb662636761604c0",
+    "87cb6f7676527831",
+    "13d0e56f76b07831",
+    "5b11b7ec64b47071",
+    "5b19b7ccecb46045",
+    "278685476eac5030",
+    "2f8fcb6a26760082",
+    "2e9ad26266363011",
+    "7f9a934367773001",
+    "6f9a924266763001",
+    "7f9a924266763001",
+    "7e92924627561001"
+   ],
+   "a": "xkYykzXVRjnc5idkLYuWbanrMRa12dISrKlltd7KGfknRbW2oSpKSnOtuZMOZ9nZtdQurY5piaJLEcomFS2UhbW0Y2OliUp3Slq1tTo9JaWyatjKJrJkVcLpO7Y+yqc0ZddPN5mJSrlVM+ZWOkbescvMlS3EnmrRO4ktTdGSKnUpV5KqDCgiRVNV6bU0uFxawjGraLKKLQscpSuNUca0VJZjUWoSjWgzXJXNO5dqDtdqaTtVXHqljCtlbZpWVVW3UqWlyikqZdHKl7Iqtdpdt0ItFjmp0jRDS72p5lbU0HQvq83Wr220MmndWig="
   }
  ],
  "ready": {
-  "cid": "18012247787792757",
-  "post": "ig/boriscinov/18156618286552525",
-  "caption": "Когда думал, что разбираешься в шахматах",
-  "at": 1798274813.6164587
+  "cid": "18012264059792757",
+  "post": "ig/kinodavalko/18139736080639621",
+  "caption": "Когда везёшь друга в машине",
+  "at": 1798282258.858807
  },
  "short_s": {
-  "ig/kloperisos/17922235530265014": 13.0
+  "ig/kloperisos/17922235530265014": 13.0,
+  "ig/boriscinov/18111665138201346": 12.24
  }
 }
