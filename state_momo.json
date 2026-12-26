@@ -381,7 +381,8 @@
   "ig/vr.zver/18421616977095468",
   "ig/wedmydblya/18142953958641515",
   "ig/funasta02/18129681713506678",
-  "ig/kinodavalko/17940995472128496"
+  "ig/kinodavalko/17940995472128496",
+  "ig/kinodavalko/18124148702289827"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -766,7 +767,8 @@
   "d9d998a8efed6d4f",
   "39323041a0c02107",
   "58b6a775949685e5",
-  "f8f2e3d383879b1d"
+  "f8f2e3d383879b1d",
+  "367672f9fd7d3816"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3256,51 +3258,23 @@
    "media_id": "17947558665101089",
    "link": "https://www.instagram.com/reel/DhaRUDgsPUj/",
    "time": "2026-12-26 12:40"
+  },
+  {
+   "post": "ig/kinodavalko/17940995472128496",
+   "media_id": "17924540592540436",
+   "link": "https://www.instagram.com/reel/DhaYUaOIOKm/",
+   "time": "2026-12-26 13:41"
   }
  ],
  "token_checked": "2026-12-26",
- "runs": 335,
+ "runs": 336,
  "ready": {
-  "cid": "17961721923055818",
-  "post": "ig/kinodavalko/17940995472128496",
-  "caption": "POV: позвали гулять, когда нет денег",
-  "at": 1798289034.1092844
+  "cid": "17961737394055818",
+  "post": "ig/kinodavalko/18124148702289827",
+  "caption": "POV: твоя мама пытается успокоить",
+  "at": 1798292561.2117379
  },
  "frames": [
-  {
-   "post": "ig/wedmydblya/18032551817926571",
-   "h": [
-    "4a28382a0ee48183",
-    "5e5c5dcdcc4d8fd3",
-    "4c5c5dcdcc0c8e42",
-    "4c5c5ccccc4dcdc3",
-    "4c7c5dcded4d4d9b",
-    "4c7c5dd5d9191a47",
-    "0c7c5959cd090ac2",
-    "c3c6cfcd21adadfd",
-    "43c787c5c5e0e2ea",
-    "8e0c0c8fcfcf9933",
-    "8e1c0cadcfc39919",
-    "8e1c0cafcfc79919",
-    "8e1c0cafcf879911",
-    "0e1e0dafc78f9911",
-    "0e1e0cafc78b9131",
-    "0e1e0da7c7939139",
-    "0e1e0587c3999131",
-    "0e1e0dafc79b9911",
-    "0e1c87a7c78b9919",
-    "0e0c07a7c799991d",
-    "0e0c87a7c7999919",
-    "0e1c87a7c78b9919",
-    "0e1c87a7c78b9919",
-    "0e0c07a7c78b9919",
-    "0e0c86a7e78b9919",
-    "0e0c06a7e78b9919",
-    "0e0c86a7e78b9919",
-    "0e1c06a7e78b9919"
-   ],
-   "a": "W6TtwKRfWR+pmTY0U2el0pmQSiu1qMXNzgaZhwF5MTLW5msd6ue1V2u9FS3skpNlKVLSGif1kf7qgc2PnXh4eCfHS6biipoZ75XUKBxT4qxdc7oRZaeyCksVpMs6Jlvh1pwmL63YPcX1gqvUIXnK64u3VRqW7Q5HqLbFSVuitpNrZFS2qRtYrOXxDpOyTCqPzXfLC3WnLNDEZhkbq6DWQTlcRi82NKxOW3ll5aq0FV6iRsSxFtmZO2osVlPrUQ2vNobBJYZoJtFdk2vspVuWh5Kna1iVVw=="
-  },
   {
    "post": "ig/wedmydblya/18113447648191412",
    "h": [
@@ -11769,6 +11743,45 @@
     "c187074d0f17393c"
    ],
    "a": "aVRUtoqKFSWpXkvJtt2bIUoeleI1QyrZVeRhWYray3EWnCKjuCenWl/MbIdRMYouc9S+uAlFZoyMTkonsLNSbFRDpRKcnnv56lRVC6oUNKWrK2umVmo9WcaaKdX6s3Vcy3U0jUle62OumR1mmhnFzrSna16uxUp7pV6tq9ckIF3xCSIOT6WVbmrTRem9KFIZB+YzSbcZTaTr1k5pOouVeqV18bi6o05XtappBBZdsf9aWaqiRNwFm6JF1caqrastVddrWsygraPqSDW30rKdampR5co2rVqTknTtehTHqqVXWFnDqzvWJFWM+rwtSdqSLSzW1rSly1tTuIVWWtOsqGumlZJKWiI99Fq7yMHUuTJO2rT6"
+  },
+  {
+   "post": "ig/kinodavalko/18124148702289827",
+   "h": [
+    "f0b1b51c3e27a426",
+    "f0f3e8eceea7ae2c",
+    "72f1f2d0d8dbde7e",
+    "f4b6f3d8989abeb6",
+    "f792bbbb9b9b9b94",
+    "fef4b632b797b33c",
+    "f3f3f3d3b373f171",
+    "f8f1f04950b0b135",
+    "f93f96b6b4d8f0f3",
+    "73f3f27c6c6870f0",
+    "8d93e16564c08191",
+    "68f8d1d1e0608416",
+    "efbafdd9eef6f8f1",
+    "fdf37dfbfd7e7f7e",
+    "8fe37bf3f9fdfe7e",
+    "bdc76bfbf3fdfe7e",
+    "3fbdffebfbfbfd7e",
+    "fbffd7eee6f3ff7c",
+    "dfd7edf7fafc7162",
+    "08497939b9f5d979",
+    "0d0139bcbcf8c071",
+    "1b6d72fb727b7f39",
+    "f6cfede9e6f4f066",
+    "3e9fcfede7f67872",
+    "be8fefede6f67866",
+    "7e72f6f67bfe3b33",
+    "9fd97bbd7ddf9d99",
+    "df5d7ffd3f7f9dcc",
+    "e0fcdafadaecf8e9",
+    "60f89cdedadcf8e8",
+    "70f8cbefdaecf8c8",
+    "70b0e2edeaeefc6c",
+    "f0f1f76c3e37a424"
+   ],
+   "a": "2iJLqWwp5aakVLaWmUlqLlVNUqtqdgJILLOTSq10u2NOjadWs7YsSdY0S5FkaYlmFhWzKKSSTBhL5jihlh5GUrlSWq+svPJh0kVbngP3tjmYRjcabJVr65YFtXRJTZFaiK2TZGymR9jLMy6qkcZNJelW66kUmDJmnLVrenJSiaYNq0ppja3rZRQRtF60prXWjKpKUlIp5CVL6SWLrD1TIZPCpp0rQ6l1VJxKbbZyqVJkjV2lx1sV1SlLKjnW9O2uvmZbwYaylF1rjCdx2YZsdsmWNnHdnYLGNzx2oLnTbZ0aT8yEkRRn+5L2Jo3KuuPMjDIYjWNO1NabUjViKbTKtGjpaUs="
   }
  ],
  "short": [
