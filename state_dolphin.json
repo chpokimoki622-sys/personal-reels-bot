@@ -348,7 +348,8 @@
   "ig/iiamemas/18125488387753318",
   "ig/kinodavalko/17883150768549086",
   "ig/kinodavalko/17978449062167786",
-  "ig/wedmydblya/18140060428769631"
+  "ig/wedmydblya/18140060428769631",
+  "ig/moatdipamir/18119155172182166"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -699,7 +700,8 @@
   "f0e8cdc446063696",
   "eea23a168f4fcee8",
   "e1e16018d8f83c1c",
-  "3f1e262555992517"
+  "3f1e262555992517",
+  "cb8b030f091b8e4e"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2939,75 +2941,27 @@
    "media_id": "18047527004840248",
    "link": "https://www.instagram.com/reel/DhYj5zWPZux/",
    "time": "2026-12-26 05:41"
+  },
+  {
+   "post": "ig/wedmydblya/18140060428769631",
+   "media_id": "18019167932762571",
+   "link": "https://www.instagram.com/reel/DhZoYgKhdD5/",
+   "time": "2026-12-26 06:41"
   }
  ],
- "runs": 327,
+ "runs": 328,
  "token_checked": "2026-12-26",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120954259946617",
-  "post": "ig/wedmydblya/18140060428769631",
-  "caption": "Когда учились в одной группе",
-  "at": 1798263894.2987766
+  "cid": "18120968137946617",
+  "post": "ig/moatdipamir/18119155172182166",
+  "caption": "POV: зашел в магазин с русской вывеской",
+  "at": 1798267400.6771445
  },
  "frames": [
-  {
-   "post": "ig/vikunyamil/18111890581916655",
-   "h": [
-    "0637597171e0f0f8",
-    "c3d3c5f1e71d1938",
-    "d7d7c38b07070391",
-    "3dfd3d1b277e7876",
-    "000c0e4edfc7e387",
-    "000303733730b078",
-    "000131f177627072",
-    "8001717073733179",
-    "0000183839399838",
-    "00002c2c19195818",
-    "0000382839199838",
-    "0000393839199818",
-    "0000003039119938",
-    "0000383039119938",
-    "c000187839309838",
-    "c000103839109838",
-    "c000303039119838",
-    "c000083839319838",
-    "c0801830392a3939",
-    "c080103031309838",
-    "80800030098a0e1c",
-    "0080002a2026c6ce",
-    "00800021292dc6cc",
-    "000003c3e1899fc0",
-    "000141e1e1cdc8cc",
-    "000101d1a1e5e6c0",
-    "000101e191e7e2c2",
-    "04030343e3cfc4c1",
-    "000101e1e1e7e0c0",
-    "000101e1e1e3c1c0",
-    "000141e1e1e760c0",
-    "800141e1e16361e1",
-    "000101f1f1e1e160",
-    "000161e1f1a12160",
-    "8001e1f1f3a32160",
-    "0181f171696161e1",
-    "883062606043f2f0",
-    "18c3c4e082a4e4c0",
-    "82c0c040c3c8c084",
-    "c4c0a041c1c0c8c0",
-    "0242c2a868606064",
-    "0242c28860606064",
-    "0442c2e060606064",
-    "044452d262616064",
-    "0844549262606064",
-    "008ca4b61291c0e0",
-    "008890c4521100e0",
-    "004cc0d29a88c070"
-   ],
-   "a": "Opd1SpzVyxZRqaVUnapTs2jKcFKGreELurzCQ50oas8FM2rM0+rkaK2UW2q8VbI5x0pstRmtJtNZjSex2gqWrDNTic7d/SYjtjTJxG/aLROyPZV60s3JGkwnUxiGayNduOo2IcmcSlchqylTlCttpdpqnJSWJW3b6KzaciYF2e0nZdxSJqwj1ZHeXTkuKdqHYWVjWbSLsijO1pusaSUlE1LVlUqmdhzJSqWlA9tKTJeWOC12zkpYiRaVUmq3VC22Go3WWrmlJyTO06Kmdc1bEpz8NpPzpUhbVQmt1mKsNdXZZCnWJl7ZS01tYrrOabNWTO1NqW6T0lJtM9ZcWY02o9NapGlttjqtUlq9pGYiGNOiLGbNnTjd9Sar0iQJS9RaDdJjLVyV22Qt2qZWUa2vreZWGqmxdmatybg1FdaqYxNtctZJGaPGS6pgpZbsVpZJ2am1pWYolFNrpJ1d2Ww2ljKuyUkOrVFbq7K0rRhT22Sk1nEwje1nskJdeWKT14yvjenEknInbHjTSTWm"
-  },
   {
    "post": "ig/black_stasik/17893838649688379",
    "h": [
@@ -11578,6 +11532,42 @@
     "01010933000d974f"
    ],
    "a": "KBU5mXQsi2wtQ7aqlRFplctpNGrUvLZSa6GseBKXw4rScGkmlc1W06kcTDtSjz15km2MUsul5kULz3Kc5qJUjEtTK625kZoYFS4kZs3oKZyWNxR5z7KqaOOe0iRtI6ncVnvWRhI5Srd10JWjohzGY1YGqg1JQ9eauPFAPYeyrO5Zy7Mmp/GynkpxzES8qiO5Zr3edrmZT0auiXSSuyHQsEnZtaw1Ro6TSllx1pKkpmMVYWqCW0fSmodvUM54nM9ILSek0dNt6SDTn2p0FaA6f/GYUmWtXCmS92Q="
+  },
+  {
+   "post": "ig/moatdipamir/18119155172182166",
+   "h": [
+    "69d3adb6b4c7dff9",
+    "010183899013161e",
+    "6d49051313160e1b",
+    "dede7efedcdc6567",
+    "b2969edededccce4",
+    "d8db6f7f3e1a1c10",
+    "dcdabefefef8f8c1",
+    "161e1e1c18100587",
+    "dededede98108587",
+    "67676767f37e64e1",
+    "7078d8fc72e2e2f3",
+    "33f3f393d39a8888",
+    "33f373b3f3d8c8c8",
+    "f9d999b179f8ecec",
+    "f7ffddd9d9188c0c",
+    "bde7e7ffbb1a3a19",
+    "6bbb9bff7730525a",
+    "fb3bbbfb6364b672",
+    "db7b7bffe264a4e6",
+    "d39bdbdfcae8eca8",
+    "ebebcbebebe86838",
+    "e56d69ebebea66b0",
+    "95d57535edf565e4",
+    "afafeb6bdbebeae8",
+    "bdb5f979ebebe2e4",
+    "2bfbdbd3dfc6c5cc",
+    "ababfbdbdec6c549",
+    "fb7bdbdbd7d8d870",
+    "d9d9dfd7ce4c88e8",
+    "f5b5b5ef6b62e644"
+   ],
+   "a": "pLwtXlMDWa+0Mi/1WoZW8askJU9MtaYxodxbQ2jElznRnkZhrEk8LlBbrq3SpG1SvM5Uw1sla7SViizBq0JW2d0oqTQ+h1mxpi6lVdKsW7StwyM6THXZSibelFVbJeTKaImlNLZUUquk21O/a2IHdpw0ScnCamWVs7XUapjEMwWc8kIab3+p2ZSkpTQLpdXVYzKafJSZDLHmlrll1Yq+GCWjQHVbCjdZCPfX3K01Qjs7Q3PElopqMVVOQodIabaWMe3aetXEeqqpOZaknFQpKVPUjKuRVk7shVScUNOmeEpznAwbMcvv9Cqx"
   }
  ],
  "short": [
