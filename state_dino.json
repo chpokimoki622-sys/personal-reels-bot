@@ -7,7 +7,8 @@
   "ig/bambucorne/18108699752344436",
   "ig/matvey_goshov/17886380688631208",
   "ig/crugomem/18089684516708857",
-  "ig/kinodavalko/18120097102996909"
+  "ig/kinodavalko/18120097102996909",
+  "ig/kinodavalko/18455069137121902"
  ],
  "hashes": [
   "5c4e4fcdccca4e0e",
@@ -17,13 +18,15 @@
   "c88a496971454c1c",
   "078383870f0e8686",
   "e0e479997df993f2",
-  "e0989818998f9eb8"
+  "e0989818998f9eb8",
+  "e0cc4b0d6973d967"
  ],
  "rejected": [
   "ig/dojiaaaaan/18125032070091790",
   "ig/vrumkrug/18127881733845766",
   "ig/kazinak2026/17978530128128359",
-  "ig/boriscinov/18231196150339198"
+  "ig/boriscinov/18231196150339198",
+  "ig/kinodavalko/18112608032628024"
  ],
  "posted": [
   {
@@ -67,9 +70,15 @@
    "media_id": "17907858579377021",
    "link": "https://www.instagram.com/reel/DhaLUylBtVP/",
    "time": "2026-12-26 12:41"
+  },
+  {
+   "post": "ig/kinodavalko/18120097102996909",
+   "media_id": "18114897665363801",
+   "link": "https://www.instagram.com/reel/DhaYyOQIumi/",
+   "time": "2026-12-26 14:41"
   }
  ],
- "runs": 7,
+ "runs": 8,
  "token_checked": "2026-12-26",
  "short": [
   "ig/reel_flux/18129013945867067",
@@ -440,13 +449,49 @@
     "80b030b13c3c37a7"
    ],
    "a": "EzghkZxSTqtZTSWGxvIUU+Ql6qwVU/xMGfmnNmqOY81k5p9zWTtq7LV2ikkPhsTBHHXmikZqIxXZTOApjLXSUmOtVlY7Ul5bKann1KxW5y1JWtgzjJJ57Sk5plQmTEzrk7ClsjxM1plvLbOJTtKcSmNRiTK8LTHMJ61BdbKqxGvM1nPI2rYc8TCrwVSvrVrrxLRzTXWK4zsIaTzlW5lNlqdiDL1yVs+tTNulkgIlTsaxyGOUZ22QUtjOWKlvYUSTqs4U7KcSTiFQUjBWo6y9W06bjK3OVlNqb5NjkZWMqurtTVRTtqQLZ6oOaGVBxT1txpQ="
+  },
+  {
+   "post": "ig/kinodavalko/18455069137121902",
+   "h": [
+    "30e133bda7a4a422",
+    "484ecec805e772dc",
+    "4c829819d8f3a395",
+    "09c35356361676d4",
+    "43637986ff48d9d4",
+    "c6f4d98d8c1b30d4",
+    "e460061a3efa8bd4",
+    "1158e8f9794b4a5c",
+    "31334b033fb107de",
+    "e2e62d32978e8fdc",
+    "6571e3a61a0b8e04",
+    "9d1c3c2dc313b1d8",
+    "1e1c3749b0c067e5",
+    "1c3c25cb31f165e6",
+    "8c3c2c4b932188d8",
+    "97c3e7878f1b2644",
+    "95c58391c36640d0",
+    "663ff1a64e49dbdc",
+    "ab6137e3cd89d2c4",
+    "a6a08edece322464",
+    "e3bc868e8e8632d4",
+    "7087a487cbc73350",
+    "63e761451c0c3c58",
+    "d9724067e1e7e35c",
+    "2e78f77fdb7083cd",
+    "194718430926301c",
+    "bb7bb967996e3ad8",
+    "ff939be0d31b0e5d",
+    "30d8c8987878bcd7",
+    "f0f5f7dc3ea7a4a4"
+   ],
+   "a": "ctzVLCsjwsQdmWZTuq9NrJbUUFErt5WAa1paLVXVWm5lgDx4qqaVWk5VMbkuRtVtWHYnkSst6MJwdSObSnW/ijG0c2PFYXpuZXaPibzwq45ERZtW6bXWqyREW7Op6kS1cGqWAN22Imlp09PFrlh1rnNejYRWN644epdXvCSNyWuS6O+mgl5qE7XYxWaUbbyUa1q2YFmNXdkvFZLsSjqz0u+9Gh45u1KMpHSrUaUvWKVp2512Epkt5kktBFfemKmuM8JUDcvSJWVV9+mqipA12tJlpbpSY6meLSVRmQ2i3hFyyrYoTDmT1jPF"
   }
  ],
  "ready": {
-  "cid": "18079491638495616",
-  "post": "ig/kinodavalko/18120097102996909",
-  "caption": "POV: празднуешь день рождения кота",
-  "at": 1798289274.086264
+  "cid": "18079517852495616",
+  "post": "ig/kinodavalko/18455069137121902",
+  "caption": "POV: когда задолбала эта машина",
+  "at": 1798296380.928282
  },
  "short_s": {
   "ig/playr.ok/18072076583795811": 13.16

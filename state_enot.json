@@ -24,7 +24,8 @@
   "ig/krugooc/17899972476621469",
   "ig/vr.zver/18102879251673175",
   "ig/krugooc/17871614553674996",
-  "ig/kinodavalko/18290529085290840"
+  "ig/kinodavalko/18290529085290840",
+  "ig/kinodavalko/17977336632212805"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -51,7 +52,8 @@
   "86033171d055168c",
   "7cbe1f783c9cc6e6",
   "eecee7484bcbccc4",
-  "0368f0e0e0e0e121"
+  "0368f0e0e0e0e121",
+  "ce98584864b2738b"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -77,7 +79,8 @@
   "ig/reel_flux/18075043829762159",
   "ig/vrumkrug/18119715505981620",
   "ig/krugooc/17918300007663990",
-  "ig/wedmydblya/18159625093532172"
+  "ig/wedmydblya/18159625093532172",
+  "ig/kinodavalko/17977794966169863"
  ],
  "posted": [
   {
@@ -223,9 +226,15 @@
    "media_id": "17975523801195712",
    "link": "https://www.instagram.com/reel/DhaLQDRh24U/",
    "time": "2026-12-26 12:41"
+  },
+  {
+   "post": "ig/kinodavalko/18290529085290840",
+   "media_id": "18159270313530327",
+   "link": "https://www.instagram.com/reel/DhaYsP4I3w2/",
+   "time": "2026-12-26 14:41"
   }
  ],
- "runs": 24,
+ "runs": 25,
  "token_checked": "2026-12-26",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -1294,13 +1303,49 @@
     "e6e6f2ddbcb7a6a4"
    ],
    "a": "rXFT2tpwdMUtm6kyUk+UhuO5S140jbnB2lKkvazqW1wkJ6zgtpxJLrahVptqZ7ckpcpLKqQxsspahXS3qUjNhaZP27KVpWRUirakZlqerUWtNVKqK1qtTbWlrdJStJAlahuf3LRP0pWscqR5Uo3SciROLb6pMVvOtjDWsSvK2EyyoltTpJlabVvOJCXlKiKRSW62olZZaWava9SFS0Ss0+Vi0rk9zuQElJG1U2uuRjmlU5pURGebEi3VpE1SMi2uq2NVlazQmjZgTUlhTme0CAAAAAA="
+  },
+  {
+   "post": "ig/kinodavalko/17977336632212805",
+   "h": [
+    "10b0f0f1e56c33a3",
+    "0c9898dce66261f1",
+    "3abc98dcce666361",
+    "c3c7c3c365d5c31a",
+    "0f1e9f1b7ede9898",
+    "8303c3079b53736b",
+    "8383c39f9b53636b",
+    "0703873f33b6868a",
+    "0303830f3bb3b68b",
+    "8383c3473f9393cb",
+    "838383c73f1393cb",
+    "833331113b0b8bcb",
+    "83133331330b8ecb",
+    "83133331330b8e8b",
+    "831331313b0b8fcb",
+    "831311313b0b8ecb",
+    "831b1131398bcecb",
+    "831313313b9786ce",
+    "0b072767e72e0c9c",
+    "733b195c4c1cb693",
+    "30b89cccc6c3c233",
+    "30b098ccc6c2c632",
+    "3c1c787cdab87061",
+    "03030f1c7fcf8c2c",
+    "030f0f1ef7cc0c2c",
+    "01070f1f67c61c94",
+    "05070e3f67ce0c94",
+    "030f1f3fcd8c2c2c",
+    "030f3f3ecb981818",
+    "c0b070b1f59c37a7"
+   ],
+   "a": "NpSb7WEzmlpkJNNaLbVazjbXrWmVrlqrbiGlbtJWK13VpjVjVlqSailVZWyatbTYZU1LSpi00qgkNSxVk6lbatKcVlqtadqOaCbSlbLULVvIKj7V0jzd1qTVKClz1sScxFNTWqvlLivQ1K3VYytaqjU1r0qoFGalu9baK4ZLrsVLOrWGqdRScq3VJStckkpUreya0rZU/aprpVK7rXVTGiqliaZWiitVTepLY55KZPWlVFMpWGrWWtJSLSnSminn07R2VC0FiSo+hVKs3VamVCmpc5bVlsRaU0srxSoz1NSt1GOrWio1NYaGq1o="
   }
  ],
  "ready": {
-  "cid": "17931110901241188",
-  "post": "ig/kinodavalko/18290529085290840",
-  "caption": "POV: ты забыл закрыть фронталку",
-  "at": 1798289225.9997673
+  "cid": "17931142665241188",
+  "post": "ig/kinodavalko/17977336632212805",
+  "caption": "POV: ты едешь на заднем сиденье",
+  "at": 1798296331.646165
  },
  "short_s": {}
 }

@@ -10,7 +10,8 @@
   "ig/boriscinov/18156618286552525",
   "ig/kinodavalko/18139736080639621",
   "ig/kinodavalko/18123350356976042",
-  "ig/kinodavalko/17903305851673954"
+  "ig/kinodavalko/17903305851673954",
+  "ig/kinodavalko/18139284814648215"
  ],
  "hashes": [
   "c6a28c6ce41623e1",
@@ -23,7 +24,8 @@
   "67634909000021c3",
   "b052663c98908de9",
   "96960e0e8c060a60",
-  "70f1f0e0d4d47171"
+  "70f1f0e0d4d47171",
+  "e8a2a383133979b0"
  ],
  "rejected": [
   "ig/kazinak2026/18046070129820350",
@@ -94,9 +96,15 @@
    "media_id": "18135317950864175",
    "link": "https://www.instagram.com/reel/DhaRrLDMQ7-/",
    "time": "2026-12-26 13:41"
+  },
+  {
+   "post": "ig/kinodavalko/17903305851673954",
+   "media_id": "18129782708472081",
+   "link": "https://www.instagram.com/reel/DhafqG3h1aG/",
+   "time": "2026-12-26 14:41"
   }
  ],
- "runs": 10,
+ "runs": 11,
  "token_checked": "2026-12-26",
  "short": [
   "ig/yavkruge/18129379705894014",
@@ -528,13 +536,48 @@
     "f0f0f1e49c36a4a4"
    ],
    "a": "dZsmJSnLB5VZy7XSUjPsJJPcZCrZnS8i1sotc5UVyso+KylVWOKiTGenqRxOUXNYGa93NRhLWCWK0zUqVtuJrKaeFzeradTcljpqbcGSK4qHJXFSirFGJYlaFuV4KhDRp7ypYXaaAzU26qlUlBNihVdmSV2yZUWyssq7ZWrakZxWUqqYhtGtNlU1oqqLUXWuqBkm9Zmip25YWbWUKKVK0dXKdzMy0knclKxqsrcpilx3ydmkYzt0XZS2puFZq/ZMajGVzhgpTo9pUYXmeFvMhqOqbR2Y06Moh1l5VpYpaZ32RJWeiSN6TUZa"
+  },
+  {
+   "post": "ig/kinodavalko/18139284814648215",
+   "h": [
+    "e16121337c3c36a6",
+    "6561411b356abafe",
+    "6561411b356abafe",
+    "81878e6772d6cecc",
+    "858f8e87b296868c",
+    "81878e8e22868c29",
+    "81878e8732168c89",
+    "81c746e6b69c8989",
+    "61b7f6eef276eca9",
+    "a1b7e6e6e2666661",
+    "c1c7c6e6f2d6cec9",
+    "c5cfc6e6e2d6cec9",
+    "c5c7c6e6f2f2fec1",
+    "45c7c6eef272fec0",
+    "c5c7c6eee2d6d6c8",
+    "e5c7ceeef2dac6c8",
+    "e5c7c6eef2fac6c1",
+    "e5cfc6eef2e6c6c9",
+    "e5cfc6eff2e8c6cd",
+    "e5cfc6efea76d6c9",
+    "3567e6ee72f2ee69",
+    "f5e7e6e672666661",
+    "8d1f3e1e1e2e2e26",
+    "9880018131888801",
+    "958f068e3238f68c",
+    "85870e8f3212cc0c",
+    "958f0e8f2a12968c",
+    "819133b33c1c8686",
+    "d03031737c3c27a6"
+   ],
+   "a": "ZUKqk1Y1KcqSeayqXNWjck3jJi1bZFJQRKqKFSustHwnj1k5lNIuLxLmZZkdbNJLbjahmkhcs5Wuq4ZGajVFZ4qCVGgTOapVWSnkkS9GOInB7FZVyir0WatpXWZUhvXizSUyO7WXSllLbKtWkmlmlqkpzF0zh05SLqEpVdbKsS2WtcwfW3W1SrK5TbODLqBJJ7TdmjqFsLpblbQOWUxM4bJrOR5EPabSF7spLFRF4+TUwxKfISGl+BpUW8XOITSO2dFmk1dMtGsplk25tlzapquSdG2ickXpRwmpdlbKunhN7+k1"
   }
  ],
  "ready": {
-  "cid": "18012286040792757",
-  "post": "ig/kinodavalko/17903305851673954",
-  "caption": "POV: ты забыл выключить фронталку",
-  "at": 1798292876.4924989
+  "cid": "18012296363792757",
+  "post": "ig/kinodavalko/18139284814648215",
+  "caption": "Когда не туда наехал",
+  "at": 1798296420.4651895
  },
  "short_s": {
   "ig/kloperisos/17922235530265014": 13.0,
