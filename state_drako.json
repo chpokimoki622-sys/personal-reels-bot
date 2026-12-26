@@ -2526,16 +2526,17 @@
    "media_id": "18114430043565749",
    "link": "https://www.instagram.com/reel/DhatVMxgiWu/",
    "time": "2026-12-26 16:41"
+  },
+  {
+   "post": "ig/wedmydblya/18138989960500126",
+   "media_id": "18480072286136027",
+   "link": "https://www.instagram.com/reel/Dha0kDKBsWw/",
+   "time": "2026-12-26 17:41"
   }
  ],
- "runs": 307,
+ "runs": 308,
  "token_checked": "2026-12-26",
- "ready": {
-  "cid": "18008551193840354",
-  "post": "ig/wedmydblya/18138989960500126",
-  "caption": "POV: сначала суп, а потом десерт",
-  "at": 1798303835.85535
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/kinodavalko/18484712860113439",

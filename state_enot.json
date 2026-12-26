@@ -241,9 +241,15 @@
    "media_id": "18227511766344776",
    "link": "https://www.instagram.com/reel/DhamPjOoEcs/",
    "time": "2026-12-26 16:41"
+  },
+  {
+   "post": "ig/kazinak2026/17997887307054021",
+   "media_id": "17971312814982605",
+   "link": "https://www.instagram.com/reel/Dha0qS_ssiW/",
+   "time": "2026-12-26 17:41"
   }
  ],
- "runs": 26,
+ "runs": 27,
  "token_checked": "2026-12-26",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -1386,11 +1392,6 @@
    "a": "1S5qipUUNZuKYa1L07CKbkVJYPNWpdVsuZ1psR4jhU5JWGwhlkSnnVJGrJUxV9G5aM4OTDV5yKa0Ymq5nV04I7N2cZSmJBpTKKl01s9L4UQshZGrzpmrt1XMftMrFblb4aRZS5bWM5JLq4ZtjG3k2HObNAvSmKnlViZUT1JNqbLpW0RInvYzkTi1SbvDMnJSt6zCUtxaM4yKW2WmNoVzX2P0HZ6kUZqQu1RTKs7VJDye1GMhs+qRytJYjKZzQg2juMlmonM1uZrGZHFa9ywlmfyJzHaZcbcyUUmsLdbWY/ZnNfEkxlkytA9P"
   }
  ],
- "ready": {
-  "cid": "17931176262241188",
-  "post": "ig/kazinak2026/17997887307054021",
-  "caption": "POV: когда показал другу его фото в паспорте",
-  "at": 1798303887.320153
- },
+ "ready": null,
  "short_s": {}
 }

@@ -3035,20 +3035,21 @@
    "media_id": "17964818175261065",
    "link": "https://www.instagram.com/reel/DhatODrl8e1/",
    "time": "2026-12-26 16:41"
+  },
+  {
+   "post": "ig/kazinak2026/18107233244458190",
+   "media_id": "18163192432514955",
+   "link": "https://www.instagram.com/reel/Dha0WNbg7f2/",
+   "time": "2026-12-26 17:41"
   }
  ],
- "runs": 338,
+ "runs": 339,
  "token_checked": "2026-12-26",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
- "ready": {
-  "cid": "18121117492946617",
-  "post": "ig/kazinak2026/18107233244458190",
-  "caption": "POV: решил пошутить над бабушкой",
-  "at": 1798303718.0916505
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/bersokrug/17949575121363470",
