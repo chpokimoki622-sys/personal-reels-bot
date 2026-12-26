@@ -25,7 +25,8 @@
   "ig/vr.zver/18102879251673175",
   "ig/krugooc/17871614553674996",
   "ig/kinodavalko/18290529085290840",
-  "ig/kinodavalko/17977336632212805"
+  "ig/kinodavalko/17977336632212805",
+  "ig/kazinak2026/17997887307054021"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -53,7 +54,8 @@
   "7cbe1f783c9cc6e6",
   "eecee7484bcbccc4",
   "0368f0e0e0e0e121",
-  "ce98584864b2738b"
+  "ce98584864b2738b",
+  "f89c0f011104e3f3"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -80,7 +82,8 @@
   "ig/vrumkrug/18119715505981620",
   "ig/krugooc/17918300007663990",
   "ig/wedmydblya/18159625093532172",
-  "ig/kinodavalko/17977794966169863"
+  "ig/kinodavalko/17977794966169863",
+  "ig/kazinak2026/18127416515480966"
  ],
  "posted": [
   {
@@ -232,9 +235,15 @@
    "media_id": "18159270313530327",
    "link": "https://www.instagram.com/reel/DhaYsP4I3w2/",
    "time": "2026-12-26 14:41"
+  },
+  {
+   "post": "ig/kinodavalko/17977336632212805",
+   "media_id": "18227511766344776",
+   "link": "https://www.instagram.com/reel/DhamPjOoEcs/",
+   "time": "2026-12-26 16:41"
   }
  ],
- "runs": 25,
+ "runs": 26,
  "token_checked": "2026-12-26",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -1339,13 +1348,49 @@
     "c0b070b1f59c37a7"
    ],
    "a": "NpSb7WEzmlpkJNNaLbVazjbXrWmVrlqrbiGlbtJWK13VpjVjVlqSailVZWyatbTYZU1LSpi00qgkNSxVk6lbatKcVlqtadqOaCbSlbLULVvIKj7V0jzd1qTVKClz1sScxFNTWqvlLivQ1K3VYytaqjU1r0qoFGalu9baK4ZLrsVLOrWGqdRScq3VJStckkpUreya0rZU/aprpVK7rXVTGiqliaZWiitVTepLY55KZPWlVFMpWGrWWtJSLSnSminn07R2VC0FiSo+hVKs3VamVCmpc5bVlsRaU0srxSoz1NSt1GOrWio1NYaGq1o="
+  },
+  {
+   "post": "ig/kazinak2026/17997887307054021",
+   "h": [
+    "e078fccf2796bb9a",
+    "d13c99c671d87cce",
+    "9a12ecf8cc330a02",
+    "2623033531596892",
+    "1e8f86a6a6a3b392",
+    "5c2c2e4746869747",
+    "4c9e4617a6e26323",
+    "9e1e2fc78793a36b",
+    "077343c399915127",
+    "53c3c39999913137",
+    "62838787330ba32b",
+    "873333692b6a2126",
+    "91a5a5a57474941a",
+    "98aa94553034980b",
+    "988ab4d554345498",
+    "99aab4d550349498",
+    "cccad24a28189a0b",
+    "6341c8da59199832",
+    "6361c9d2d9b99832",
+    "2363495091999892",
+    "6363595555753132",
+    "315159659bb2064f",
+    "3018a988c263b1e3",
+    "a3b339505445cb3f",
+    "43838326366ac849",
+    "8923216176664e48",
+    "174bc3e2eccc9cb0",
+    "8cc445e9d9d99990",
+    "8426e3596d495ddc",
+    "eec95f1f5b77b6b6"
+   ],
+   "a": "1S5qipUUNZuKYa1L07CKbkVJYPNWpdVsuZ1psR4jhU5JWGwhlkSnnVJGrJUxV9G5aM4OTDV5yKa0Ymq5nV04I7N2cZSmJBpTKKl01s9L4UQshZGrzpmrt1XMftMrFblb4aRZS5bWM5JLq4ZtjG3k2HObNAvSmKnlViZUT1JNqbLpW0RInvYzkTi1SbvDMnJSt6zCUtxaM4yKW2WmNoVzX2P0HZ6kUZqQu1RTKs7VJDye1GMhs+qRytJYjKZzQg2juMlmonM1uZrGZHFa9ywlmfyJzHaZcbcyUUmsLdbWY/ZnNfEkxlkytA9P"
   }
  ],
  "ready": {
-  "cid": "17931142665241188",
-  "post": "ig/kinodavalko/17977336632212805",
-  "caption": "POV: ты едешь на заднем сиденье",
-  "at": 1798296331.646165
+  "cid": "17931176262241188",
+  "post": "ig/kazinak2026/17997887307054021",
+  "caption": "POV: когда показал другу его фото в паспорте",
+  "at": 1798303887.320153
  },
  "short_s": {}
 }
