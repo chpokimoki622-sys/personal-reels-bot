@@ -349,7 +349,8 @@
   "ig/kinodavalko/17883150768549086",
   "ig/kinodavalko/17978449062167786",
   "ig/wedmydblya/18140060428769631",
-  "ig/moatdipamir/18119155172182166"
+  "ig/moatdipamir/18119155172182166",
+  "ig/moatdipamir/17874483789661884"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -701,7 +702,8 @@
   "eea23a168f4fcee8",
   "e1e16018d8f83c1c",
   "3f1e262555992517",
-  "cb8b030f091b8e4e"
+  "cb8b030f091b8e4e",
+  "59a12447cecd6c6d"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2947,55 +2949,27 @@
    "media_id": "18019167932762571",
    "link": "https://www.instagram.com/reel/DhZoYgKhdD5/",
    "time": "2026-12-26 06:41"
+  },
+  {
+   "post": "ig/moatdipamir/18119155172182166",
+   "media_id": "18151309807717093",
+   "link": "https://www.instagram.com/reel/DhZvDu-vKi0/",
+   "time": "2026-12-26 07:41"
   }
  ],
- "runs": 328,
+ "runs": 329,
  "token_checked": "2026-12-26",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120968137946617",
-  "post": "ig/moatdipamir/18119155172182166",
-  "caption": "POV: зашел в магазин с русской вывеской",
-  "at": 1798267400.6771445
+  "cid": "18120979453946617",
+  "post": "ig/moatdipamir/17874483789661884",
+  "caption": "POV: ты попытался вынести ящик колы",
+  "at": 1798271156.5683699
  },
  "frames": [
-  {
-   "post": "ig/black_stasik/17893838649688379",
-   "h": [
-    "1e387cc4a4c672c2",
-    "470e386ce4c67667",
-    "1d386ee6e626b6c0",
-    "070e1f3373d3dbc3",
-    "870f9b3273dbc9e1",
-    "870f1f3a3b49e9e1",
-    "43070f1b396961f1",
-    "0183061d356575f8",
-    "81074f9d3165f5f8",
-    "038e193061e5e4e0",
-    "193060e1a145e5e0",
-    "3071c09118c9edc1",
-    "6cc8881959c9c981",
-    "e2c8821921c9c981",
-    "64e5e38b11c9c991",
-    "d4d1812121898909",
-    "65c5816171319199",
-    "c981c16171602424",
-    "c680c1e971d14960",
-    "8601c1e170916478",
-    "8201c1e158d0c87c",
-    "8b11e1e5d891f4dc",
-    "c398e0e5e1c05848",
-    "c39860e1e9c14454",
-    "c39860e1e1e1c1c1",
-    "8f18e2f3e9e1a1c9",
-    "8f18f2f3e1f1d9d1",
-    "8f10f2c3e1e1e9b9"
-   ],
-   "a": "7AMy7VnCpjRaaaVVWqOttEJtHcuitJ7aVpI5bcpKpbVUKaVzWlarDdfiLL1TYmlOFLWp2cYqkkxNUWrmzFCzrawjUstb1KQ5Cav2rlkhtNRILBdDVLCri06zs25KqfXUTKOiKVPeqEdXw4m2UuBlXsvEO7OmqMgqKVX2PlpJp96sglLladBmFVoqtd3GkrEUbWxaa1S1qgrEkitPlsoptdSCplFbTK0k16JqN5ZIaZ6pmTMTRryBbDsqZKeaUHWMrAM2TVvS4B0JKtarO2u1lGlMlkdUoaoaTrM="
-  },
   {
    "post": "ig/kloperisos/18144171559730598",
    "h": [
@@ -11568,6 +11542,42 @@
     "f5b5b5ef6b62e644"
    ],
    "a": "pLwtXlMDWa+0Mi/1WoZW8askJU9MtaYxodxbQ2jElznRnkZhrEk8LlBbrq3SpG1SvM5Uw1sla7SViizBq0JW2d0oqTQ+h1mxpi6lVdKsW7StwyM6THXZSibelFVbJeTKaImlNLZUUquk21O/a2IHdpw0ScnCamWVs7XUapjEMwWc8kIab3+p2ZSkpTQLpdXVYzKafJSZDLHmlrll1Yq+GCWjQHVbCjdZCPfX3K01Qjs7Q3PElopqMVVOQodIabaWMe3aetXEeqqpOZaknFQpKVPUjKuRVk7shVScUNOmeEpznAwbMcvv9Cqx"
+  },
+  {
+   "post": "ig/moatdipamir/17874483789661884",
+   "h": [
+    "68d6bdb6f4c6dcf9",
+    "69484ed55c4dcecd",
+    "424ac3624849cbeb",
+    "4949753394849727",
+    "8e8757f5a653331b",
+    "8e46ce3064771b0d",
+    "0b1920693b11c3ca",
+    "6547981a0e6c54e2",
+    "8918313119e9c9e2",
+    "8930293191eb82e6",
+    "7202667678c29a8f",
+    "c9c9c1d258795979",
+    "46710333273c6145",
+    "33340131b11ee046",
+    "33b40131b19ee045",
+    "33380133b39ec145",
+    "23a90333333cc1cd",
+    "2ba113733f39c3ab",
+    "3a013bb3bed1c5d5",
+    "d80119935c605e4b",
+    "801dd9d760222b6e",
+    "09319f3c61554f78",
+    "c00931937c4055cf",
+    "39033333bcc195b7",
+    "2c656565a527b7d7",
+    "49cecacb2b6f6fad",
+    "9294949694949c54",
+    "34382834acbdbda9",
+    "b090b4349c949cb4",
+    "b4382d34bdbc9db1"
+   ],
+   "a": "VTGqam1lqtq2XXmE3oh2d6vOUuekuFvzVnVST0nJr5a2KlQFCxwm7pl5qNS0BqStUzdV2ruoSVVJSrfCjRQG2nWultXrSG0auipU1YvzZhw5sUlry5WjVtKoLQO13Fblqr5pUZJYaiMV9aTuyiUlY+8cEd+mrGtR51K6qlAFmfeq/DdjvN5WcZUpqvJrSjoOVEmZ1WdSa4W6tdE2Uo6pqNHRrQ4NI1TbtKu5XErNyyrVTmeSbxW4qlRpm5VSLaTkdEPLNZWabMp1VWqKhN6bdO2hNIuLSW3NliZKKfkGLtuR3jbVS2nrgrmt0C1VUQ=="
   }
  ],
  "short": [

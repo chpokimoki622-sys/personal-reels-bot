@@ -5,7 +5,8 @@
   "ig/reel_flux/18081705884341894",
   "ig/vrumkrug/18139698655529565",
   "ig/kinodavalko/18013673879994542",
-  "ig/kloperisos/18116973884334273"
+  "ig/kloperisos/18116973884334273",
+  "ig/bambucorne/18405464599165296"
  ],
  "hashes": [
   "c6a28c6ce41623e1",
@@ -13,7 +14,8 @@
   "06c686436d595c38",
   "33919a9a929e8ce8",
   "d4bc6e46a7f65068",
-  "cb999d8e1e9e334b"
+  "cb999d8e1e9e334b",
+  "f4b4343033337434"
  ],
  "rejected": [
   "ig/kazinak2026/18046070129820350",
@@ -50,9 +52,15 @@
    "media_id": "18393772372229228",
    "link": "https://www.instagram.com/reel/DhYj_zfhRQ_/",
    "time": "2026-12-26 05:41"
+  },
+  {
+   "post": "ig/kloperisos/18116973884334273",
+   "media_id": "18008488905044063",
+   "link": "https://www.instagram.com/reel/DhZouNuBDe7/",
+   "time": "2026-12-26 07:41"
   }
  ],
- "runs": 5,
+ "runs": 6,
  "token_checked": "2026-12-26",
  "short": [
   "ig/yavkruge/18129379705894014",
@@ -301,13 +309,46 @@
     "333c1e6acafb3b3b"
    ],
    "a": "oqXYwZppNRKh8y0tNdZJWYotJY6aXeo31eBtxN2hUlqtsVJ8tQ464MUZSg61yJyxLlqSJVrVrTjlfPXSqtGfKVAWjv9TbNdq6yFDsbjdSZM1T8YkZPDWGVKlnd2rxqWCeHOEHlqlLel3hSId2+JWupIdJNG0dmtGa4AsjEFs4t4xB8YpqdxVw0otpKJKVVUr41qqllxalYVUuopYJYZFL5p6ZU665BcpWamq1kW9pFNCpnlasKVK6oU0aguVtDVJSrYFRBib/cauOdYEDWscYWa9oYo="
+  },
+  {
+   "post": "ig/bambucorne/18405464599165296",
+   "h": [
+    "b67672726262e266",
+    "b676727261616165",
+    "b676707161616165",
+    "b67632726362e266",
+    "b272362627662626",
+    "b272266e666eceee",
+    "b232266e6766e6ee",
+    "b2322e0e074e4ec6",
+    "7c19194323793171",
+    "8383938b8396f090",
+    "2221303089d0f999",
+    "9c8c8c8c862fcb98",
+    "99989899c0617931",
+    "6676767630da4e2c",
+    "3333333a186f0766",
+    "3b3b3b3b2c2717e7",
+    "373b333a1c6f17e7",
+    "3333333a186f0666",
+    "3333333a184f2766",
+    "32323232385c4f26",
+    "2232323232584f2e",
+    "8232323232184f2e",
+    "f1f1717179b85ecf",
+    "b070707078989847",
+    "3c3c1c58383ccc4e",
+    "1c1e1e0c3c1e6e27",
+    "9e1e060e1c1e6627"
+   ],
+   "a": "GPky0+Yus1WxhGNkjvEY6/EJexpS2o2tzlTlDqnMGKlzImLrSem2JD2bo6ulVcbUjFRxZsKsHFNzFegintsH7YvaTqXWdKOuulFrttKomEw1s75JWv1sktZJKdZjKZze/jIwulUGKKnS+mn11VUtAhCOx7hYY6ekSJmz9kyJOWmVj4MkJRlUfIonOcnntrXc0jNJsa0Wkm5nZU7b1Z5LwacG1GySapnUbitnvSVFTHLaOhqaDC2plJTHbM44aV+r6J6zUkitISvWTK2VXErSfh1J1LHzhkJuS1tlvJqrVvLjWrOl"
   }
  ],
  "ready": {
-  "cid": "18012229367792757",
-  "post": "ig/kloperisos/18116973884334273",
-  "caption": "POV: мужик свалил на рыбалку во время родов",
-  "at": 1798264073.2750967
+  "cid": "18012242939792757",
+  "post": "ig/bambucorne/18405464599165296",
+  "caption": "Когда папа попался",
+  "at": 1798271253.7782125
  },
  "short_s": {
   "ig/kloperisos/17922235530265014": 13.0
