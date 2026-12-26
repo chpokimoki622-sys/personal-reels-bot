@@ -203,14 +203,43 @@ def loudness(path):
     return float(m.group(1)) if m else -91.0
 
 
+_tg_unsent = []  # messages Telegram did not take at once: sent again when the run is over
+
+
+def _tg_send(url, body, timeout=20):
+    get(url, data=body, timeout=timeout)
+
+
+def _tg_flush():
+    """End of the run: one Telegram hiccup must not lose the owner's report about a new Reel."""
+    import time
+    for pause in (0, 5, 15, 30):
+        if not _tg_unsent:
+            return
+        time.sleep(pause)
+        for m in list(_tg_unsent):
+            try:
+                _tg_send(*m)
+                _tg_unsent.remove(m)
+            except Exception as e:
+                log.warning("Telegram (повтор): %s", e)
+                break
+
+
 def tg(cfg, text):
-    """Message to the owner's Telegram; never breaks the bot."""
+    """Message to the owner's Telegram; never breaks or delays the bot."""
     if not (cfg.telegram_token and cfg.telegram_chat):
         return
+    import atexit
     import urllib.parse
+    url = f"https://api.telegram.org/bot{cfg.telegram_token}/sendMessage"
+    body = urllib.parse.urlencode({"chat_id": cfg.telegram_chat, "text": text[:4000],
+                                   "disable_web_page_preview": "true"}).encode()
     try:
-        body = urllib.parse.urlencode({"chat_id": cfg.telegram_chat, "text": text[:4000],
-                                       "disable_web_page_preview": "true"}).encode()
-        get(f"https://api.telegram.org/bot{cfg.telegram_token}/sendMessage", data=body, timeout=20)
+        _tg_send(url, body)
     except Exception as e:
-        log.warning("Telegram: %s", e)
+        log.warning("Telegram: %s — отправлю ещё раз в конце запуска", e)
+        if not _tg_unsent:
+            atexit.unregister(_tg_flush)
+            atexit.register(_tg_flush)
+        _tg_unsent.append((url, body))
