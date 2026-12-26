@@ -347,7 +347,8 @@
   "ig/bambucorne/18042765920893575",
   "ig/iiamemas/18125488387753318",
   "ig/kinodavalko/17883150768549086",
-  "ig/kinodavalko/17978449062167786"
+  "ig/kinodavalko/17978449062167786",
+  "ig/wedmydblya/18140060428769631"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -697,7 +698,8 @@
   "f1e51e1b1b1e68d8",
   "f0e8cdc446063696",
   "eea23a168f4fcee8",
-  "e1e16018d8f83c1c"
+  "e1e16018d8f83c1c",
+  "3f1e262555992517"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2931,54 +2933,27 @@
    "media_id": "18104895236416188",
    "link": "https://www.instagram.com/reel/DhYjsyfvf59/",
    "time": "2026-12-25 19:44"
+  },
+  {
+   "post": "ig/kinodavalko/17978449062167786",
+   "media_id": "18047527004840248",
+   "link": "https://www.instagram.com/reel/DhYj5zWPZux/",
+   "time": "2026-12-26 05:41"
   }
  ],
- "runs": 326,
- "token_checked": "2026-12-25",
+ "runs": 327,
+ "token_checked": "2026-12-26",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120841159946617",
-  "post": "ig/kinodavalko/17978449062167786",
-  "caption": "POV: Батя после тяжелой недели",
-  "at": 1798227999.0541875
+  "cid": "18120954259946617",
+  "post": "ig/wedmydblya/18140060428769631",
+  "caption": "Когда учились в одной группе",
+  "at": 1798263894.2987766
  },
  "frames": [
-  {
-   "post": "ig/kinodavalko/18121329017322382",
-   "h": [
-    "d07032b2ac864420",
-    "10201212d0c66424",
-    "1030121292c66424",
-    "00000819012330a1",
-    "0000001901232261",
-    "0100101911026221",
-    "00180809495266b2",
-    "08181219515266a6",
-    "18120a52426624b0",
-    "183010929280c464",
-    "31703032a0a4cc45",
-    "316030302024cc4c",
-    "316030103020cc44",
-    "316030103084cc44",
-    "316030342004cc4d",
-    "316030303024cc4c",
-    "1838094950466624",
-    "060e16242433b392",
-    "083870131390b244",
-    "1830701313b0e24c",
-    "3030121286464664",
-    "70e022323022064c",
-    "7042323230224e64",
-    "6042323220224c6c",
-    "6042323222224c6c",
-    "6002131292264624",
-    "f03033301c3646a4"
-   ],
-   "a": "WFumrPdgU8akSRq6WZsrXddGJJVTpySyq8yaIURTOY7maaYqGae0XXQj6lSUrs7eF0tjMGmpopFdZp2W4KRSzvzKsTJJrW6xtkKhdEhDUtm3pqwmaZpY07dmW9UtsobaEU3lgTqkaV2ruFJmNKWMol5eJ7uq29VE/bEybKReSZu5cLbWWWaquFJLLcXyWaaKH+9LS5VQdo2sa092uYArI1RW6UAqqVY16ZI4J5Pb0VxEs7GWQm21im1X0ugtFROqbEyLNJIr/TSOE/IR5ayHShynu8o="
-  },
   {
    "post": "ig/vikunyamil/18111890581916655",
    "h": [
@@ -11569,6 +11544,40 @@
     "f0f1b5ccc6868c08"
    ],
    "a": "mx8potY5FMfp2rp17agUY6uWCA9p65ZWUrFOU6kUoutVl6pK/aQVW9YqKR1Vi3pSrrbNTKs5dCW2XtnpKpNxJF3pptfrg1U4LHpbbFsJ4emug5VWo6qpCUZhdLublgdfdEnKxiU5nSJMhiJ+StmaxNUzW1doItVEajHjXJeyNE1rcSrKlLXVSKomIh2fUujs4bnSajmTLcvWDFLlKVXRNybrlhnItCOcndJeByJpqz7a5TXRnRZdTyaxyHoVtKGZTQ+22WvNlmJKR7WzytlZs6GsVmLTWlila9tFWrK2rdVSi2LEqTaritZxteRtVTGm1krPsaHOG3lmqCmLilZlUJQGTUEnqI8yEt2xaEqThrUxSd68tbJ4SU4nottO6leWucheVbU0iMtJdQ=="
+  },
+  {
+   "post": "ig/wedmydblya/18140060428769631",
+   "h": [
+    "4828341e66e08183",
+    "0b6d6372f2183e4d",
+    "223011c084848c20",
+    "393819888282c38a",
+    "393819898282e38a",
+    "1b6de6c6e6183876",
+    "1b6de6c6e618387e",
+    "1118198b8282e38e",
+    "1938198a8282e38e",
+    "3938198a8282e7a6",
+    "793818828282c7a2",
+    "597858808282e684",
+    "583258808282e684",
+    "58525ac28282c6b6",
+    "18125a828282c78e",
+    "181858828282e7a6",
+    "585058808282c6b6",
+    "585058808282c796",
+    "587058808282c7b2",
+    "59785a928282e7a6",
+    "717058808082e7a6",
+    "517050808486e786",
+    "597858828086c6ae",
+    "797878828082e6a6",
+    "797858828082e6a2",
+    "797859828282e692",
+    "79787a828086c6a2",
+    "01010933000d974f"
+   ],
+   "a": "KBU5mXQsi2wtQ7aqlRFplctpNGrUvLZSa6GseBKXw4rScGkmlc1W06kcTDtSjz15km2MUsul5kULz3Kc5qJUjEtTK625kZoYFS4kZs3oKZyWNxR5z7KqaOOe0iRtI6ncVnvWRhI5Srd10JWjohzGY1YGqg1JQ9eauPFAPYeyrO5Zy7Mmp/GynkpxzES8qiO5Zr3edrmZT0auiXSSuyHQsEnZtaw1Ro6TSllx1pKkpmMVYWqCW0fSmodvUM54nM9ILSek0dNt6SDTn2p0FaA6f/GYUmWtXCmS92Q="
   }
  ],
  "short": [

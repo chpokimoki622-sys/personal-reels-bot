@@ -4,14 +4,16 @@
   "ig/yavkruge/18139937140537422",
   "ig/reel_flux/18081705884341894",
   "ig/vrumkrug/18139698655529565",
-  "ig/kinodavalko/18013673879994542"
+  "ig/kinodavalko/18013673879994542",
+  "ig/kloperisos/18116973884334273"
  ],
  "hashes": [
   "c6a28c6ce41623e1",
   "9c36371d3f37f6f4",
   "06c686436d595c38",
   "33919a9a929e8ce8",
-  "d4bc6e46a7f65068"
+  "d4bc6e46a7f65068",
+  "cb999d8e1e9e334b"
  ],
  "rejected": [
   "ig/kazinak2026/18046070129820350",
@@ -42,13 +44,20 @@
    "media_id": "18030447692933991",
    "link": "https://www.instagram.com/reel/DhYW9lsI3I8/",
    "time": "2026-12-25 19:41"
+  },
+  {
+   "post": "ig/kinodavalko/18013673879994542",
+   "media_id": "18393772372229228",
+   "link": "https://www.instagram.com/reel/DhYj_zfhRQ_/",
+   "time": "2026-12-26 05:41"
   }
  ],
- "runs": 4,
- "token_checked": "2026-12-25",
+ "runs": 5,
+ "token_checked": "2026-12-26",
  "short": [
   "ig/yavkruge/18129379705894014",
-  "ig/yavkruge/18147713998560099"
+  "ig/yavkruge/18147713998560099",
+  "ig/kloperisos/17922235530265014"
  ],
  "frames": [
   {
@@ -259,13 +268,48 @@
     "79715ce4b7393d26"
    ],
    "a": "6pg0TW1WliIrlVHIm6FljlVziwml00qNyiGjUrXaXid9oqrClU2Z2eV2oZpay8Inx0442cHSPiWnjDn1imu0sFvdbqYhndV6q5UmztEyak1DbpjZ0dEmJi0tmhbBkepKrCe0bkuZ76Fq7qtIXRWy8RXepTHqmtVmTy0w8x9r7xX2GGuEVWO1a3K16lzq2Z2zlQmyXE+mFVnmMKrZrXVerlljNV1uMputInJVTSut0sKVLW2WHNIVY165q9XS2C0vdCbqWWrcMS6dTXVyniYq26Iz22SFzOduTs442VkztLSqlpFp"
+  },
+  {
+   "post": "ig/kloperisos/18116973884334273",
+   "h": [
+    "8793195c0e9e3763",
+    "89980e0e179f3b61",
+    "361e1f27373f7bf1",
+    "1f1f2337373f7bf2",
+    "9a8f8f33333f3dfb",
+    "cd8f8d131b9b2d69",
+    "ce8f8d131b9b9db1",
+    "ce8f8f131b9b39e1",
+    "8a8e8f33133f73ca",
+    "988e0f2737371f7b",
+    "989e1e2737371f3b",
+    "989e1e2727371f3b",
+    "90961e2f27371f1f",
+    "989e1e0b27331f1f",
+    "989e1e0b27331f1f",
+    "94861e0b27371f1f",
+    "38141e8b27371f1f",
+    "38341e1b27371f1f",
+    "38161e1b27371f1f",
+    "989e8fa333339f9f",
+    "989e9e1ba383a7c7",
+    "31301c1e26673e1f",
+    "89880e253579351d",
+    "33311e0a4aea733b",
+    "33340e6acaeb3b32",
+    "333c0e6acafb3737",
+    "333c1e6acafb3b3b"
+   ],
+   "a": "oqXYwZppNRKh8y0tNdZJWYotJY6aXeo31eBtxN2hUlqtsVJ8tQ464MUZSg61yJyxLlqSJVrVrTjlfPXSqtGfKVAWjv9TbNdq6yFDsbjdSZM1T8YkZPDWGVKlnd2rxqWCeHOEHlqlLel3hSId2+JWupIdJNG0dmtGa4AsjEFs4t4xB8YpqdxVw0otpKJKVVUr41qqllxalYVUuopYJYZFL5p6ZU665BcpWamq1kW9pFNCpnlasKVK6oU0aguVtDVJSrYFRBib/cauOdYEDWscYWa9oYo="
   }
  ],
  "ready": {
-  "cid": "18012175895792757",
-  "post": "ig/kinodavalko/18013673879994542",
-  "caption": "Когда согласился на все условия",
-  "at": 1798228041.778992
+  "cid": "18012229367792757",
+  "post": "ig/kloperisos/18116973884334273",
+  "caption": "POV: мужик свалил на рыбалку во время родов",
+  "at": 1798264073.2750967
  },
- "short_s": {}
+ "short_s": {
+  "ig/kloperisos/17922235530265014": 13.0
+ }
 }
