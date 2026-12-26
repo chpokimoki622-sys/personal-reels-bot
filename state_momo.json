@@ -379,7 +379,8 @@
   "ig/reelvaultru/18348393979258384",
   "ig/moatdipamir/18120763460104249",
   "ig/vr.zver/18421616977095468",
-  "ig/wedmydblya/18142953958641515"
+  "ig/wedmydblya/18142953958641515",
+  "ig/funasta02/18129681713506678"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -762,7 +763,8 @@
   "0d8c8c9c1c86c333",
   "e333333d9c563447",
   "d9d998a8efed6d4f",
-  "39323041a0c02107"
+  "39323041a0c02107",
+  "58b6a775949685e5"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3240,71 +3242,23 @@
    "media_id": "18024547061972332",
    "link": "https://www.instagram.com/reel/DhaDp_FTO8F/",
    "time": "2026-12-26 10:40"
+  },
+  {
+   "post": "ig/wedmydblya/18142953958641515",
+   "media_id": "18669918229049492",
+   "link": "https://www.instagram.com/reel/DhaK6dlBkc_/",
+   "time": "2026-12-26 11:41"
   }
  ],
  "token_checked": "2026-12-26",
- "runs": 333,
+ "runs": 334,
  "ready": {
-  "cid": "17961693630055818",
-  "post": "ig/wedmydblya/18142953958641515",
-  "caption": "Когда решил объехать ямку",
-  "at": 1798282008.7755027
+  "cid": "17961708582055818",
+  "post": "ig/funasta02/18129681713506678",
+  "caption": "POV: ты летишь на метле",
+  "at": 1798285348.9113822
  },
  "frames": [
-  {
-   "post": "ig/wedmydblya/18135660241748511",
-   "h": [
-    "5868682e66e48183",
-    "b0476c828286e1e4",
-    "3ff7afa9ac4fc390",
-    "7dcc0653589f17f1",
-    "ffba5a51593f3f78",
-    "7a96b4b5b11f1f7d",
-    "fe94b5b6b12d1ffe",
-    "fe3434b6b0660e7e",
-    "fe34342571670f3e",
-    "e6a633a970630f1e",
-    "b430399964640c1c",
-    "fc3031a1a17972e4",
-    "fc3131a0a97a7272",
-    "fe3434ac78f979e9",
-    "feb4342c6cdcfcf0",
-    "fe34346c79f9f9f9",
-    "fe34b464787cf8e9",
-    "fc38b1613173f2d2",
-    "f873b2f175e5e5c5",
-    "f8f1b3e368f3f1e5",
-    "fcf93332256372f2",
-    "fce83131297af2f2",
-    "fef031b139b1f8e2",
-    "fcf931b1a46272f2",
-    "f3f03237a5e373f2",
-    "efcc8e9f8f67079f",
-    "77db9c1d2e4e8f9d",
-    "7f5d5f1c9c1e4d8d",
-    "dfdecbcedfdfedcc",
-    "bffeebdad3bfeccc",
-    "9febf313533790cd",
-    "1fe3b3130b3798cd",
-    "5ff3b31b03bf98cd",
-    "7fe99b13339fd8cd",
-    "6f71891b33dbd8c4",
-    "b1034b71f1e1c2c0",
-    "b0a1abb1f171e1e9",
-    "b9a283a0b5f1e1e9",
-    "bca129117272f0e0",
-    "f9a168e1f2b27262",
-    "f7d8e5f4e56c7abc",
-    "eedcdc6cc4ec78f8",
-    "8cb97040c2d3f3f3",
-    "1f3e74c8a82e20e4",
-    "bf3e74d8082860e0",
-    "bf4e74da8a2a68e0",
-    "bc4c7cb41b0b64e9",
-    "795973b2121025e4"
-   ],
-   "a": "WMUzEuvyRF3xlCrhlJvbdnasl1Vnpkl7kx5u4eS8x50ZsU0nXkGzOmQPu+ArBkT5lUPUBmqxqTaqOFesLXPVna0HU5h6bcvCJnS9ufLG6iEGJkjrvWyRlq3hUmU1WQMyrNbsjElrUtCVGqZ1U9VT05umLN1hFbfGFk7dw0M4JgySw7uqZlU7lozKs/LeuWxFD6mTXC+zWQuEvnJUrMJJcai+xg9x0K5nUkezmo7tzSZiohZZGp3UplsqraZFX9gUJ6LJX6qcRpWlaphEGzlmnTVjyk6zvb3g0rlmTh1jmkBpvTWxls5Ni0sdt0aJ7CS8WkEqPkf5K/Slh8uwHOBiXpUWC2HsjlM1pWUynUpmrJpaSZ0Crb1T9yckR8GZyryapj0zVVrjJTGcjKUcEutShVJaqaGp3KMDVbScGXbmU6KoUVaun9IeZVY50pFo1pWtlWsKT1HYx2mVFCwlxrDoislFZ9Tue7METZHrZ8NUNKe2a1rwhS2pkhzVkjln4uZGD6moWMImx8TcuzqzZ0S1EshIZrc5T4CqWU1HdKypk2IpWaS81UJaZik4ZbuE9DNjWdUmKynE1pxpsphfjk1y8N2wZJubTCbiVB1KZa6K6rWduClH1LuLPXnF"
-  },
   {
    "post": "ig/lampkrug/18028503470947472",
    "h": [
@@ -11770,6 +11724,39 @@
     "0038080c1c96c381"
    ],
    "a": "OhNN55JQLY82pVtVNq3V3aoqSyqGQV1khJ57SKmx1BweR+sgItyUk/ZgbEKauGtNEYNpkJRsnq5LXbEnqif1WM4PNbar2ErLtSA+8hePuljqAcVsK6PWoi1cKx9NdJLL7TFUp5ZcahXGy2iqMnXrjFVJRW6x8ooaOqsVZVaTK2uTrmiSxSQdOaJZsLJOURonLC6n6VIytVTvi1zWsylK2WnSWqYlWtXsK3G0q2zOljXr4KkdVEqGRFerila1rGO1lBotbcvaFRRSqWm3UpbMSTbIprOFnlelqll0lFtqnhWlNZFirlp0u5rIxO1r0dnwOrSsTnZd2ymkqltSSKe2Q21qN7RSC7G6biVTWqzVtyA2uoldKqUVbu3a0nN9nLYGjVIzi0BkzZ1nXtiYK9GGRhR8DGtultNtiRJm61P1qCxcVtEakvVuLViSpmpb2a0mcewWU+mMjbJS028tmVRamrNETmmXG2HxapYmrkPVsFtnLsuspNKarSUbO+RIV6SIUDMppRVaWqWtVC4qm9R1o8hIki9UtisNyrJNXRNjpdkuh9xoViYp291UD6dRymp1hCWpjFahBVEOy9MgtTZrpZqallbNtSXauq1Smm0sZyMA36m5JkT1hrQw"
+  },
+  {
+   "post": "ig/funasta02/18129681713506678",
+   "h": [
+    "cccccccc6f2feeb4",
+    "640232f6b69296c2",
+    "7a6263b2121352c2",
+    "c66c2c0ccc243060",
+    "3819033301411122",
+    "32f3f3c7c7a367f7",
+    "1607064606468239",
+    "4d18180c07c7e302",
+    "118f860723e313c3",
+    "410a8627231333f1",
+    "634e0e66d3838b5b",
+    "4e4e06b2b2333430",
+    "230909c89e3b3939",
+    "2d332222210909cf",
+    "14182c01070f3b32",
+    "ef6bf199133366c4",
+    "9e8fb3b0222c6167",
+    "337378f8fbfca766",
+    "c6c68e8f37b676f5",
+    "c7899c3c7ef4d7cb",
+    "e38f1d1c767efaf8",
+    "7838d3e7ccce5f1e",
+    "1c64e1e36727276d",
+    "0e7173325353decc",
+    "2e30303333b33629",
+    "0f10199bab2f6d71",
+    "2e119909498f167e"
+   ],
+   "a": "0rylTGhnWFC3g0K9rWqkElIBW/WsxgujSftWzKsmLWPSecQSWuS8hTO0kVrnLGUxtc7acu7nU5wtSrEiZY0npWtllKpaeSxdI7WSelgVr61SU1kGI62aRpScsXptbXPRarbcekzNtgrhpG+ssNYcS84sc5XodNyKIUuSuiZuaT2Y0tYuplZtrTdp2tJNibJCZYVcJ24ZlyPFlLFsJx6YGiFVXKleppN6LW24u9rWTImjWCMxTWWZ2jJqbQVK6ZN6papvZWmd3HqdC7JgZxWUrkrxuzXe6g=="
   }
  ],
  "short": [
