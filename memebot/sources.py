@@ -198,6 +198,92 @@ def candidates(cfg, state=None):
     return ig + allp
 
 
+def _reel_code(link):
+    import re
+    m = re.search(r"/(?:reel|p)/([^/?]+)", link or "")
+    return m.group(1) if m else None
+
+
+def own_views(cfg, state, names):
+    """Views of the Reels on our own channels: {reel code: (views, published, channel)}. The whole channel is read about
+    once a day, in between only its newest 50 Reels every 6 hours (Meta's limit is shared by all the channels)."""
+    import time as _t
+    from . import insta
+    global _list_calls
+    cache = state.data.setdefault("own_views", {})
+    now = _t.time()
+    for u in names:
+        got = cache.get(u) or {"t": 0, "full_t": 0, "reels": {}}
+        if now - got["t"] < 6 * 3600:
+            continue
+        full = now - got["full_t"] > 24 * 3600
+        reels, after, ok = dict(got["reels"]), None, False
+        for _ in range(10 if full else 1):
+            if _list_calls >= LIST_BUDGET:
+                ok = False
+                break
+            _list_calls += 1
+            page = f".after({after})" if after else ""
+            try:
+                d = insta.api(cfg, insta.user_id(cfg), fields=f"business_discovery.username({u}){{media.limit(50){page}"
+                              "{id,view_count,permalink,timestamp}}")["business_discovery"].get("media", {})
+            except Exception as e:
+                log.warning("Наш канал %s: %s", u, str(e)[:160])
+                ok = False
+                break
+            for m in d.get("data", []):
+                if _reel_code(m.get("permalink")):
+                    reels[_reel_code(m["permalink"])] = [m.get("view_count") or 0, m.get("timestamp") or ""]
+            ok = True
+            after = d.get("paging", {}).get("cursors", {}).get("after")
+            if not after or not d.get("data"):
+                break
+        if reels != got["reels"] or ok:
+            cache[u] = {"t": now if ok else got["t"], "full_t": now if ok and full else got["full_t"], "reels": reels}
+            state.save()
+    return {c: (v[0], v[1], u) for u in names for c, v in (cache.get(u) or {}).get("reels", {}).items()}
+
+
+def own_hits(cfg, state, posted):
+    """For a channel that repeats what took off on OUR other channels (repost_own): the original memes behind those
+    Reels, the most viewed first. posted — {reel code: source post} from the channels' states. The original is taken
+    again from its source (clean, without our banner); a Reel whose original is no longer listed is skipped."""
+    import calendar
+    import time as _t
+    opt = cfg.repost_own or {}
+    need, age = int(opt.get("min_views") or 10000), float(opt.get("min_age_days") or 0) * 86400
+    now = _t.time()
+    cache = state.data.get("ig_cache") or {}  # only sources still in use: the owner drops those with banners in the circle
+    listed = {f"ig/{u}/{m['id']}": (u, m) for u in cfg.ig_accounts or [] for m in (cache.get(u) or {}).get("media", [])}
+    out, hits, gone, length = {}, 0, 0, 0
+    for code, (views, when, chan) in own_views(cfg, state, opt.get("channels") or []).items():
+        if views < need or code not in posted:
+            continue
+        try:
+            born = calendar.timegm(_t.strptime(when[:19], "%Y-%m-%dT%H:%M:%S"))
+        except ValueError:
+            born = 0
+        if now - born < age:  # let it finish growing on the channel it was made for
+            continue
+        hits += 1
+        u, m = listed.get(posted[code], (None, None))
+        if not m or not _link_alive(m.get("media_url"), now):
+            gone += 1
+            continue
+        d = link_seconds(m.get("media_url"))
+        if d is not None and (d + 1 <= cfg.min_seconds or d > cfg.max_seconds):  # too short / long for this banner
+            length += 1
+            continue
+        if posted[code] not in out or out[posted[code]]["views"] < views:
+            out[posted[code]] = {"post": posted[code], "video": m["media_url"], "views": views, "text": "", "round": True,
+                                 "cut": True, "check_banner": False, "channel": u, "link": m.get("permalink"),
+                                 "when": when, "score": views / need, "own": chan,
+                                 "trim_top": float((cfg.ig_trim_top or {}).get(u, 0))}
+    log.info("  Хиты наших каналов от %d просмотров: %d; не подходят по длине: %d; оригинал сейчас недоступен: %d; "
+             "годятся: %d", need, hits, length, gone, len(out))
+    return sorted(out.values(), key=lambda c: -c["views"])
+
+
 def insta_ready(cfg):
     from . import insta
     return bool(insta.token(cfg))

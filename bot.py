@@ -241,6 +241,21 @@ def make_clips(cfg, state, want):
     return made
 
 
+def posted_by_us(state):
+    """{Reel code: source meme} of everything our other channels have published."""
+    out = {}
+    for f in BASE.glob("state*.json"):
+        if f.resolve() == state.path.resolve():
+            continue
+        try:
+            for p in json.loads(f.read_text(encoding="utf-8")).get("posted", []):
+                if sources._reel_code(p.get("link")) and str(p.get("post", "")).startswith("ig/"):
+                    out[sources._reel_code(p["link"])] = p["post"]
+        except Exception:
+            continue
+    return out
+
+
 def make(cfg, state, want, cache_state=None):
     """Finds and renders `want` memes. Returns [(file, meta)]."""
     if cfg.source == "twitch":
@@ -249,11 +264,17 @@ def make(cfg, state, want, cache_state=None):
         return make_compilation(cfg, state, want, cache_state)
     ban, info = banner.prepare(cfg)
     log.info("Ищу мемы…")
-    cands = sources.candidates(cfg, cache_state or state)
-    other_used, other_hashes, other_frames = taken_elsewhere(state)
+    if cfg.repost_own:  # this channel repeats the hits of our other channels: only its own past Reels count as «already was»
+        cands = sources.own_hits(cfg, cache_state or state, posted_by_us(state))
+        other_used, other_hashes, other_frames = set(), [], []
+        rejected = state.data.setdefault("rejected_own", [])
+    else:
+        cands = sources.candidates(cfg, cache_state or state)
+        other_used, other_hashes, other_frames = taken_elsewhere(state)
+        rejected = state.data["rejected"]
     short = state.data.setdefault("short", [])  # shorter than THIS channel's min_seconds: still fine for the others
     # the «too short» list only matters while this channel is long-only (2koda); otherwise those memes are fine again
-    done = set(state.data["used"]) | set(state.data["rejected"]) | other_used
+    done = set(state.data["used"]) | set(rejected) | other_used
     secs = state.data.setdefault("short_s", {})
     if cfg.min_seconds > 12:  # a channel already found these too short — no need to download them again
         listed, all_secs = other_short(state)
@@ -294,7 +315,7 @@ def make(cfg, state, want, cache_state=None):
             pk = judge.playerok_banner(cfg, src, sdur) if sdur else None
             if pk is not False:  # Playerok banner (or the AI could not tell) — that author is a Playerok participant
                 log.info("  %s: в исходнике баннер Playerok — не берём", c["post"])
-                state.data["rejected"].append(c["post"])
+                rejected.append(c["post"])
                 continue
         if c.get("cut"):  # their circle without their background, banner and captions
             cut = work / "cut.mp4"
@@ -305,17 +326,17 @@ def make(cfg, state, want, cache_state=None):
                 found = False
             if not found:
                 log.info("  %s: круг не найден — пропускаю", c["post"])
-                state.data["rejected"].append(c["post"])
+                rejected.append(c["post"])
                 continue
             src = cut
         dur, w, h, has_audio = probe(src)
         if not has_audio or loudness(src) < -50:  # Instagram gives some Reels without their music — skip those
             log.info("  %s: без звука — пропускаю", c["post"])
-            state.data["rejected"].append(c["post"])
+            rejected.append(c["post"])
             continue
         if not (cfg.min_seconds <= dur <= cfg.max_seconds):
             log.info("  %s: %.0f с — не подходит по длине", c["post"], dur)
-            state.data["rejected"].append(c["post"])
+            rejected.append(c["post"])
             continue
         fp = sources.fingerprint(src, min(1.0, dur / 2))
         # the same meme re-uploaded by another account (trimmed, framed differently): by picture and by sound
@@ -326,18 +347,18 @@ def make(cfg, state, want, cache_state=None):
                 any(sources.same_meme(dense, x.get("h")) for x in seen) or \
                 sources.audio_match(sound, [x.get("a") for x in seen]):
             log.info("  %s: этот мем уже был", c["post"])
-            state.data["rejected"].append(c["post"])
+            rejected.append(c["post"])
             continue
         verdict = judge.check(cfg, src, dur, c["text"])
         log.info("  %s (%d просм., ×%.1f): %s, смешно %s/10 — %s", c["post"], c["views"], c["score"],
                  "OK" if verdict.get("ok") else "НЕТ", verdict.get("funny"), verdict.get("reason"))
         if not verdict.get("ok") or float(verdict.get("funny") or 0) < float(cfg.min_funny if cfg.min_funny is not None else 5):
             if "ИИ не ответил" not in str(verdict.get("reason")):
-                state.data["rejected"].append(c["post"])
+                rejected.append(c["post"])
             continue
         if cfg.require_games and not verdict.get("games"):  # FunPay pays only for videos about games
             log.info("  %s: не про игры — не для этого канала", c["post"])
-            state.data["rejected"].append(c["post"])
+            rejected.append(c["post"])
             continue
         out = OUT / f"{key}.mp4"
         OUT.mkdir(exist_ok=True)
