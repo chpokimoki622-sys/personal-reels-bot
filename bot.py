@@ -262,9 +262,18 @@ def make(cfg, state, want, cache_state=None):
         return make_clips(cfg, state, want)
     if cfg.compile_to:
         return make_compilation(cfg, state, want, cache_state)
+    if cfg.repost_own:  # first what took off on our own channels, then (then_sources) new memes from the common sources
+        made = make_memes(cfg, state, want, cache_state, own=True)
+        if made or not cfg.repost_own.get("then_sources"):
+            return made
+        log.info("Хиты наших каналов кончились — беру новый мем из обычных источников")
+    return make_memes(cfg, state, want, cache_state)
+
+
+def make_memes(cfg, state, want, cache_state=None, own=False):
     ban, info = banner.prepare(cfg)
     log.info("Ищу мемы…")
-    if cfg.repost_own:  # this channel repeats the hits of our other channels: only its own past Reels count as «already was»
+    if own:  # this channel repeats the hits of our other channels: only its own past Reels count as «already was»
         cands = sources.own_hits(cfg, cache_state or state, posted_by_us(state))
         other_used, other_hashes, other_frames = set(), [], []
         rejected = state.data.setdefault("rejected_own", [])
