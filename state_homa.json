@@ -5,7 +5,8 @@
   "ig/wedmydblya/18141400237709890",
   "ig/moatdipamir/18134496979862001",
   "ig/boriscinov/18165088693510977",
-  "ig/kinodavalko/17898854055681312"
+  "ig/kinodavalko/17898854055681312",
+  "ig/kazinak2026/17917864587542047"
  ],
  "hashes": [
   "9cb2f7767bde4ee2",
@@ -13,7 +14,8 @@
   "c9c2c66cb4856107",
   "ccc4c4d4d4ca7357",
   "3b79787a727864f4",
-  "98b931f9e0e4ba38"
+  "98b931f9e0e4ba38",
+  "07171226240d191b"
  ],
  "rejected": [
   "ig/vr.zver/18086262182561859"
@@ -48,9 +50,15 @@
    "media_id": "18037709384871305",
    "link": "https://www.instagram.com/reel/DhaD8hwz1z4/",
    "time": "2026-12-26 12:42"
+  },
+  {
+   "post": "ig/kinodavalko/17898854055681312",
+   "media_id": "18139057429786370",
+   "link": "https://www.instagram.com/reel/DhaY4LQIr8w/",
+   "time": "2026-12-26 15:41"
   }
  ],
- "runs": 5,
+ "runs": 6,
  "token_checked": "2026-12-26",
  "short": [
   "ig/dojiaaaaan/18084052481391806",
@@ -321,13 +329,51 @@
     "f0f0f1cc3e27a624"
    ],
    "a": "jYqSVmold800WdmiYlSUa2qUkzzsC23oMn9FopMVrZIUb8pUJmviroWBXlEZXDKL5TjSxlzVtCkjWV3C6uaKSXU8NbFFRrnIRCmO1TW/2KbqSjLJ0ralW7ElTNauWZW711XqtkyqlbfXkplLKhEaKijdVuRPullVpNi2sllt06tLRdbVaVUuOlSrqSWrnlUlzWnqsjhnxqgpFS5Z1MqY1ilZVqqUUZGKa2WWqmpWyq4tdUnJdYqmVtlJKpWSIlbIZWUu2klVpLqyM1jJ0zabTcbLabWOUlSvaU2rulV1jc3qklAnxigxVSY5WMqYJClZVnK0WZmia2eWuurUyCotVU3stbLTppdRqpYGVUri/Zg="
+  },
+  {
+   "post": "ig/kazinak2026/17917864587542047",
+   "h": [
+    "35352547461e2c18",
+    "37352547461e6c18",
+    "37352547c61e6c18",
+    "35352546c61eec18",
+    "35742546c61e6c58",
+    "347525c6461eac98",
+    "35752546461eac98",
+    "34742547469cdc98",
+    "36752547469cac98",
+    "35742546461cac98",
+    "35752546461cec98",
+    "36752546461cec98",
+    "37752547461cec98",
+    "37752547461cec98",
+    "35752547461eec98",
+    "35752547461eec98",
+    "37752547461eec98",
+    "37752547461eec98",
+    "37752547461eec98",
+    "37752547461eec98",
+    "37752547461eec98",
+    "676d6d83c616ccdc",
+    "676d6d83c616dcdc",
+    "676d6d83c616dcdc",
+    "676d6d83c616ecdc",
+    "676d6d83c616ecdc",
+    "676d6d83c616ecdc",
+    "67696c88b0e596cf",
+    "4e3b8f4e9cbededb",
+    "3a0e7e3ebefcf8df",
+    "791983223fbd6f7f",
+    "646fefe387536878"
+   ],
+   "a": "s+oNRZSUp7ZaamtTsTWOqnqd1lJSm1ZhqWbkqZVKlF2yVqTrWarpVGVzauSUJVJrbS11k2mt8txrIx5r1Z3uNqq0NcVxos6aKemkdJZUaYumVtWyudWn1FMqGKlhnsSlGlvSEm1tzkLaXKW1nYWuaSaSUqpsCYnWeTuNtIbEtVVKKvKmW1tw4bTES1MYiWKqpnUyEbVmpEqNpMLUlDVr6mlLUS3a2msjjNXRdM4uUquxiZ520iot1VTJYxu0pJRVSipr61VTlXxSNCqNSpmkraZUY6opMTnL8k7W1t2SreohtS0dVcLKjEJ6MeW1JVIcKqMtS6W11mbKl9pcIQw="
   }
  ],
  "ready": {
-  "cid": "17936030067216679",
-  "post": "ig/kinodavalko/17898854055681312",
-  "caption": "POV: пришел в ресторан с девушкой",
-  "at": 1798289318.1880019
+  "cid": "17936077581216679",
+  "post": "ig/kazinak2026/17917864587542047",
+  "caption": "POV: забыл выпить таблетки",
+  "at": 1798300137.7037597
  },
  "short_s": {
   "ig/krugooc/18021188762971741": 12.12
