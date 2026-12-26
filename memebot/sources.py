@@ -80,15 +80,24 @@ def link_seconds(url):
         return None
 
 
-LIST_BUDGET = 70   # listing pages one run may ask Meta for; the rest of the accounts are refreshed in later runs
+# Meta's app-wide limit is one for all our channels and counts, over a rolling hour, the calls AND the time its servers
+# spend on them; long listings are what costs time (27.12: 22 % of the calls, 103 % of the time — nothing could go out).
+# So listings are read only at the end of a run, a few at a time, and stop at LIST_USAGE % of the limit.
+LIST_BUDGET = 30   # listing pages one run may ask for at most
+LIST_USAGE = 45    # … and none above this share of the limit: the rest is for publishing
 _list_calls = 0
+
+
+def _may_list():
+    from . import insta
+    return _list_calls < LIST_BUDGET and insta.USAGE < LIST_USAGE and not insta.BUSY
 
 
 def _ig_page(cfg, username, after=None):
     """One page (50 newest after the cursor) of an account's videos: (media, next_cursor). Raises on API errors."""
     global _list_calls
     from . import insta
-    if _list_calls >= LIST_BUDGET:
+    if not _may_list():
         raise RuntimeError("(#4) свой лимит списков на этот запуск — обновлю в следующий")
     _list_calls += 1
     page = f".after({after})" if after else ""
@@ -102,34 +111,71 @@ def _ig_page(cfg, username, after=None):
 
 
 def ig_posts(cfg, username, pages=6, state=None, check_banner=False):
-    """Videos of an Instagram «кружок» account with their view counts (newest ~300: our channels use up
-    the fresh hits, so older ones that took off are taken too — still only from min_views).
-    Meta allows the app ~200 calls an hour for all our bots together, so the listing is kept in state:
-    a full listing (up to 6 pages) about once a day per account (spread over 6 hours), in between only the
-    newest page every 12 hours, merged into what is known; videos whose download link has expired are skipped. An account Instagram does not show is remembered
-    as empty for 12 hours too. When Meta refuses for a while, the last known listing is used."""
+    """Videos of an Instagram «кружок» account with their view counts, from the listing kept in state (refresh() keeps
+    it up to date at the end of every run). Videos whose download link has expired are skipped."""
     import time as _t
-    import zlib
-    cache = state.data.setdefault("ig_cache", {}) if state is not None else {}
-    got = cache.get(username)
     now = _t.time()
-    if (got and now - got["t"] < 12 * 3600 and got.get("pages", 2) >= pages
-            and all("timestamp" in m for m in got["media"])):
-        media = got["media"]
-    else:
-        full_t = (got or {}).get("full_t", (got or {}).get("t", 0))
-        spread = zlib.crc32(username.encode()) % (24 * 3600)
-        # Instagram's video links live ~1.5 days, so the whole listing is re-read about daily (spread over 6 hours)
-        full = (not got or got.get("pages", 2) < pages or not all("timestamp" in m for m in got["media"])
-                or now - full_t > 30 * 3600 - spread % (6 * 3600))
-        fresh, after, err = [], None, None
-        for _ in range(pages if full else 1):
+    media = ((state.data.get("ig_cache") or {}).get(username) or {}).get("media", []) if state is not None else []
+    media = [m for m in media if _link_alive(m.get("media_url"), now)]
+    return [{"post": f"ig/{username}/{m['id']}", "video": m["media_url"], "views": m.get("view_count") or 0,
+             "text": "", "round": True, "cut": True, "check_banner": check_banner, "channel": username,
+             "link": m.get("permalink"), "when": m.get("timestamp") or ""} for m in media]
+
+
+def _link_left(url, now):
+    """Hours the download link still works (Instagram's links live ~1.5 days); 99 if it does not say."""
+    import re
+    m = re.search(r"[?&]oe=([0-9A-Fa-f]+)", url or "")
+    return (int(m.group(1), 16) - now) / 3600 if m else 99
+
+
+def _pages_needed(cfg, username, got, taken, own, now):
+    """How many pages of the account are worth reading now: 0 — nothing, 1 — only the newest 50, more — older memes
+    that are still wanted (nobody has used them, or our own hit is made of them) have links about to die."""
+    if not got:
+        return 6  # a new source: read it whole
+    age = (now - got.get("t", 0)) / 3600
+    need = int((cfg.ig_min_views or {}).get(username, int(cfg.min_views or 0)))
+    last = -1
+    for n, m in enumerate(got.get("media", [])):
+        post = f"ig/{username}/{m['id']}"
+        d = link_seconds(m.get("media_url"))
+        fits = d is None or 13 <= d <= float(cfg.max_seconds or 60)
+        if ((m.get("view_count") or 0) >= need and post not in taken and fits) or post in own:
+            if _link_left(m.get("media_url"), now) < 14:
+                last = n
+    if last >= 50:
+        return min(6, (last + 10) // 50 + 1)
+    return 1 if age > 12 or (last >= 0 and age > 3) else 0
+
+
+def refresh(cfg, state, taken=(), own=()):
+    """End of a run: brings the listings up to date for the next runs — the most urgent first, only as far as Meta's
+    limit allows (see LIST_USAGE). What did not fit is done in the following runs."""
+    import time as _t
+    now = _t.time()
+    if not insta_ready(cfg):
+        return
+    refresh_own_views(cfg, state, now)
+    cache = state.data.setdefault("ig_cache", {})
+    todo = []
+    for u in cfg.ig_accounts or []:
+        got = cache.get(u)
+        n = _pages_needed(cfg, u, got, taken, own, now)
+        if n:
+            todo.append((0 if not got else 1 if n > 1 else 2, (got or {}).get("t", 0), u, n))
+    done = 0
+    for _, _, u, pages in sorted(todo):
+        if not _may_list():
+            break
+        got, fresh, after, err = cache.get(u), [], None, None
+        for _ in range(pages):
             try:
-                m, after = _ig_page(cfg, username, after)
+                m, after = _ig_page(cfg, u, after)
             except Exception as e:
                 if "Cannot call API" in str(e):
                     raise MetaBlocked(str(e)) from None
-                log.warning("Instagram %s: %s", username, str(e)[:160])
+                log.warning("Instagram %s: %s", u, str(e)[:160])
                 err = e
                 break
             fresh += m
@@ -137,26 +183,17 @@ def ig_posts(cfg, username, pages=6, state=None, check_banner=False):
                 break
         transient = err is not None and ("(#4)" in str(err) or "limit" in str(err).lower()
                                          or "is_transient\":true" in str(err))
-        if transient:
-            media = (got or {}).get("media", [])  # Meta is busy — the last known listing will do
-        elif err is not None and not fresh:  # Instagram does not show the account (any more): empty for 12 hours
-            media = []
-            cache[username] = {"t": now, "media": [], "pages": max(pages, (got or {}).get("pages", 0)),
-                               "full_t": full_t}
-        else:
-            if full:
-                media = fresh
-            else:  # newest page merged into the known listing: new videos added, view counts refreshed
-                ids = {m["id"] for m in fresh}
-                media = fresh + [m for m in got["media"] if m["id"] not in ids]
-            cache[username] = {"t": now, "media": media, "pages": max(pages, (got or {}).get("pages", 0)),
-                               "full_t": now if full else full_t}
-        if state is not None:
-            state.save()  # a run that gets stopped later still keeps what it has read (no re-reading next time)
-    media = [m for m in media if _link_alive(m.get("media_url"), now)]
-    return [{"post": f"ig/{username}/{m['id']}", "video": m["media_url"], "views": m.get("view_count") or 0,
-             "text": "", "round": True, "cut": True, "check_banner": check_banner, "channel": username,
-             "link": m.get("permalink"), "when": m.get("timestamp") or ""} for m in media]
+        if err is not None and not transient and not fresh:  # Instagram does not show the account (any more)
+            cache[u] = {"t": now, "full_t": now, "media": []}
+        elif fresh or err is None:
+            ids = {m["id"] for m in fresh}  # what was read replaces the old records, older videos stay known
+            cache[u] = {"t": now, "full_t": now if pages > 1 and err is None else (got or {}).get("full_t", 0),
+                        "media": (fresh + [m for m in (got or {}).get("media", []) if m["id"] not in ids])[:400]}
+        state.save()
+        done += 1
+    from . import insta
+    log.info("Списки источников: нужно обновить %d, обновлено %d, страниц %d, лимит Meta занят на %d %%",
+             len(todo), done, _list_calls, insta.USAGE)
 
 
 def candidates(cfg, state=None):
@@ -204,22 +241,25 @@ def _reel_code(link):
     return m.group(1) if m else None
 
 
-def own_views(cfg, state, names):
-    """Views of the Reels on our own channels: {reel code: (views, published, channel)}. The whole channel is read about
-    once a day, in between only its newest 50 Reels every 6 hours (Meta's limit is shared by all the channels)."""
-    import time as _t
+def refresh_own_views(cfg, state, now):
+    """Views of the Reels on our own channels, for the channels that repeat our hits (repost_own): the newest 50 twice
+    a day, the whole channel every 4 days — old Reels hardly gain any more."""
     from . import insta
+    from .common import load_config
     global _list_calls
+    names = []
+    for n, p in (cfg.profiles or {}).items():
+        if p and p.get("repost_own") and not p.get("paused"):
+            names += [u for u in p["repost_own"].get("channels") or [] if u not in names]
     cache = state.data.setdefault("own_views", {})
-    now = _t.time()
-    for u in names:
+    for u in sorted(names, key=lambda u: (cache.get(u) or {}).get("t", 0)):
         got = cache.get(u) or {"t": 0, "full_t": 0, "reels": {}}
-        if now - got["t"] < 6 * 3600:
+        if now - got["t"] < 12 * 3600:
             continue
-        full = now - got["full_t"] > 24 * 3600
+        full = now - got["full_t"] > 96 * 3600
         reels, after, ok = dict(got["reels"]), None, False
         for _ in range(10 if full else 1):
-            if _list_calls >= LIST_BUDGET:
+            if not _may_list():
                 ok = False
                 break
             _list_calls += 1
@@ -233,20 +273,20 @@ def own_views(cfg, state, names):
                 break
             for m in d.get("data", []):
                 if _reel_code(m.get("permalink")):
-                    reels[_reel_code(m["permalink"])] = [m.get("view_count") or 0, m.get("timestamp") or ""]
+                    reels[_reel_code(m["permalink"])] = [m.get("view_count") or 0, m.get("timestamp") or "", m["id"]]
             ok = True
             after = d.get("paging", {}).get("cursors", {}).get("after")
             if not after or not d.get("data"):
                 break
-        if reels != got["reels"] or ok:
+        if ok or reels != got["reels"]:
             cache[u] = {"t": now if ok else got["t"], "full_t": now if ok and full else got["full_t"], "reels": reels}
             state.save()
-    return {c: (v[0], v[1], u) for u in names for c, v in (cache.get(u) or {}).get("reels", {}).items()}
 
 
-def own_hits(cfg, state, posted):
+def own_hits(cfg, state, posted, any_link=False):
     """For a channel that repeats what took off on OUR other channels (repost_own): the original memes behind those
-    Reels, the most viewed first. posted — {reel code: source post} from the channels' states. The original is taken
+    Reels, the most viewed first. posted — {reel code or media id: source post} from the channels' states. any_link —
+    only their posts, also those whose download link is dead (refresh() must bring it back). The original is taken
     again from its source (clean, without our banner); a Reel whose original is no longer listed is skipped."""
     import calendar
     import time as _t
@@ -256,8 +296,12 @@ def own_hits(cfg, state, posted):
     cache = state.data.get("ig_cache") or {}  # only sources still in use: the owner drops those with banners in the circle
     listed = {f"ig/{u}/{m['id']}": (u, m) for u in cfg.ig_accounts or [] for m in (cache.get(u) or {}).get("media", [])}
     out, hits, gone, length = {}, 0, 0, 0
-    for code, (views, when, chan) in own_views(cfg, state, opt.get("channels") or []).items():
-        if views < need or code not in posted:
+    ours = [(code, v, u) for u in opt.get("channels") or []
+            for code, v in ((state.data.get("own_views") or {}).get(u) or {}).get("reels", {}).items()]
+    for code, v, chan in ours:
+        views, when = v[0], v[1]
+        src = posted.get(code) or (posted.get(str(v[2])) if len(v) > 2 else None)
+        if views < need or not src:
             continue
         try:
             born = calendar.timegm(_t.strptime(when[:19], "%Y-%m-%dT%H:%M:%S"))
@@ -266,19 +310,21 @@ def own_hits(cfg, state, posted):
         if now - born < age:  # let it finish growing on the channel it was made for
             continue
         hits += 1
-        u, m = listed.get(posted[code], (None, None))
-        if not m or not _link_alive(m.get("media_url"), now):
+        u, m = listed.get(src, (None, None))
+        if not m or not (any_link or _link_alive(m.get("media_url"), now)):
             gone += 1
             continue
         d = link_seconds(m.get("media_url"))
         if d is not None and (d + 1 <= cfg.min_seconds or d > cfg.max_seconds):  # too short / long for this banner
             length += 1
             continue
-        if posted[code] not in out or out[posted[code]]["views"] < views:
-            out[posted[code]] = {"post": posted[code], "video": m["media_url"], "views": views, "text": "", "round": True,
+        if src not in out or out[src]["views"] < views:
+            out[src] = {"post": src, "video": m["media_url"], "views": views, "text": "", "round": True,
                                  "cut": True, "check_banner": False, "channel": u, "link": m.get("permalink"),
                                  "when": when, "score": views / need, "own": chan,
                                  "trim_top": float((cfg.ig_trim_top or {}).get(u, 0))}
+    if any_link:
+        return list(out)
     log.info("  Хиты наших каналов от %d просмотров: %d; не подходят по длине: %d; оригинал сейчас недоступен: %d; "
              "годятся: %d", need, hits, length, gone, len(out))
     return sorted(out.values(), key=lambda c: -c["views"])

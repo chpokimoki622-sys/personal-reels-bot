@@ -7,6 +7,7 @@ import json
 import logging
 import os
 import random
+import re
 import sys
 import time
 import traceback
@@ -249,8 +250,10 @@ def posted_by_us(state):
             continue
         try:
             for p in json.loads(f.read_text(encoding="utf-8")).get("posted", []):
-                if sources._reel_code(p.get("link")) and str(p.get("post", "")).startswith("ig/"):
-                    out[sources._reel_code(p["link"])] = p["post"]
+                if str(p.get("post", "")).startswith("ig/"):
+                    for key in (sources._reel_code(p.get("link")), str(p.get("media_id") or "")):
+                        if key:
+                            out[key] = p["post"]
         except Exception:
             continue
     return out
@@ -462,26 +465,46 @@ def post_ready(cfg, state, who):
     st = insta.status(cfg, p["cid"]) if age_h < 20 else "EXPIRED"
     if st == "IN_PROGRESS":  # uploaded without waiting last time — normally long done, but give it a moment
         st = insta.wait_ready(cfg, p["cid"], 120)
-    if st is None and insta.BUSY:  # Meta is busy — keep the Reel for the next run
-        state.data["ready"] = p
-        state.save()
-        return False
-    if st != "FINISHED":
+    blind = st is None and insta.BUSY  # the status cannot be asked now, but an hour-old upload is long processed
+    if st != "FINISHED" and not blind:
         log.warning("%s: заготовленный ролик %s не годится (%s) — сделаю новый", who, p["post"], st)
         state.data["rejected"].append(p["post"])
         state.save()
         return False
     try:
         mid, link = insta.finalize(cfg, p["cid"])
-    except insta.MetaBusy:
+    except (insta.MetaBusy, insta.NotReady) as e:
         state.data["ready"] = p
         state.save()
+        note(who, e)
         return False
     except Exception as e:
         log.warning("%s: заготовленный ролик не опубликовался (%s) — сделаю новый", who, e)
+        note(who, e)
         return False
     _posted(cfg, state, who, p["post"], mid, link, p.get("caption"))
     return True
+
+
+def unuse(state, post):
+    """The meme was made but never reached Instagram: give it back, or it would be lost for every channel."""
+    d = state.data
+    if post in d["used"]:
+        d["used"].remove(post)
+        fr = d.get("frames") or []
+        if fr and isinstance(fr[-1], dict) and fr[-1].get("post") == post:
+            fr.pop()
+        if d.get("hashes"):
+            d["hashes"].pop()
+        state.save()
+
+
+ERRORS = []  # what went wrong in this run; kept in state.json, so that it can be seen without the GitHub log
+
+
+def note(who, e):
+    ERRORS.append({"time": time.strftime("%Y-%m-%d %H:%M"), "who": who, "usage": round(insta.USAGE),
+                   "error": re.sub(r"(access_token=|OAuth |EAA)[^&\s\"]+", r"\1***", str(e))[:260]})
 
 
 def prepare(cfg, state, who, cache_state=None, publish_now=False):
@@ -495,17 +518,18 @@ def prepare(cfg, state, who, cache_state=None, publish_now=False):
             return False
         out, meta = made[0]
         caption = (random.choice(cfg.post_captions or [meta["caption"] or ""]) + "\n\n" + (cfg.hashtags or "")).strip()
+        blind = False
         try:
             cid = insta.upload(cfg, state, out, caption, cover=cover, wait=publish_now)
         except insta.MetaBusy as e:
-            if e.cid:  # uploaded already — publish it in the next run
-                state.data["ready"] = {"cid": e.cid, "post": meta["post"], "caption": meta["caption"], "at": time.time()}
-                state.save()
-                log.info("%s: Meta просит подождать — ролик загружен, выйдет в следующий запуск", who)
-                return True
-            raise
+            if not e.cid:
+                unuse(state, meta["post"])  # the meme itself is fine: it stays for the next run
+                raise
+            cid, blind = e.cid, True  # uploaded, only its status cannot be asked
         except RuntimeError as e:
+            note(who, e)
             if "ProcessingFailed" not in str(e):
+                unuse(state, meta["post"])
                 raise
             log.warning("%s: Instagram не принял ролик %s — беру другой", who, meta["post"])
             state.data["rejected"].append(meta["post"])
@@ -513,11 +537,12 @@ def prepare(cfg, state, who, cache_state=None, publish_now=False):
             continue
         if publish_now:
             try:
-                mid, link = insta.finalize(cfg, cid)
-            except insta.MetaBusy:
+                mid, link = insta.finalize(cfg, cid, patience=9 if blind else 1)
+            except (insta.MetaBusy, insta.NotReady) as e:
                 state.data["ready"] = {"cid": cid, "post": meta["post"], "caption": meta["caption"], "at": time.time()}
                 state.save()
-                log.info("%s: Meta просит подождать — ролик загружен, выйдет в следующий запуск", who)
+                note(who, e)
+                log.info("%s: Instagram просит подождать — ролик загружен, выйдет в следующий запуск", who)
                 return True
             _posted(cfg, state, who, meta["post"], mid, link, meta["caption"])
         else:
@@ -720,8 +745,9 @@ def run_all(cfg, state):
             except Exception:
                 log.error(traceback.format_exc())
                 done_now[name] = False
+    refused = 0
     for name, c, st, cache, who in live:  # step 2 — preparing
-        if insta.BUSY and c.platform != "youtube":  # YouTube does not depend on Meta
+        if refused >= 2 and c.platform != "youtube":  # two channels in a row may not publish — it is Meta, not them
             log.info("%s: Meta просит подождать — продолжу в следующий запуск", who)
             continue
         try:
@@ -730,15 +756,49 @@ def run_all(cfg, state):
             else:
                 if not done_now.get(name):  # nothing was ready — publish now, then prepare the next one
                     prepare(c, st, who, cache, publish_now=True)
-                if not insta.BUSY and not st.data.get("ready"):
+                if not st.data.get("ready"):
                     prepare(c, st, who, cache, publish_now=False)
+                refused = 0
         except sources.MetaBlocked:
             raise
-        except insta.MetaBusy:
+        except insta.MetaBusy as e:
+            refused += 1
+            note(who, e)
             log.info("%s: Meta просит подождать — продолжу в следующий запуск", who)
-        except Exception:
+        except Exception as e:
+            note(who, e)
             log.error(traceback.format_exc())
             tg(cfg, f"⚠️ {who} упал:\n" + traceback.format_exc()[-1200:])
+    # step 3 — only now, with everything published: refresh the listings for the next runs, within Meta's limit
+    before = insta.USAGE
+    try:
+        sources.refresh(cfg, state, *wanted_memes(cfg, state))
+    except sources.MetaBlocked:
+        raise
+    except Exception as e:
+        note("списки", e)
+        log.error(traceback.format_exc())
+    state.data["meta_usage"] = ((state.data.get("meta_usage") or []) + [
+        [time.strftime("%Y-%m-%d %H:%M"), round(before), round(insta.USAGE), sources._list_calls]])[-40:]
+    state.data["errors"] = ((state.data.get("errors") or []) + ERRORS)[-40:]
+    state.save()
+
+
+def wanted_memes(cfg, state):
+    """(taken, own): posts no channel needs any more, and the originals behind our own Reels (repost_own needs their links)."""
+    taken, own = set(), set()
+    for f in BASE.glob("state*.json"):
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        taken |= set(d.get("used", [])) | set(d.get("rejected", []))
+    for name, p in (cfg.profiles or {}).items():
+        if p and p.get("repost_own") and not p.get("paused"):
+            c, st = load_config(name), State(f"state_{name}.json")
+            have = set(st.data["used"]) | set(st.data.get("rejected_own", []))
+            own |= {x for x in sources.own_hits(c, state, posted_by_us(st), any_link=True) if x not in have}
+    return taken, own
 
 
 def main():

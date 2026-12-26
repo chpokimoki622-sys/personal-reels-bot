@@ -8,20 +8,27 @@ import os
 import time
 import urllib.error
 import urllib.parse
+import urllib.request
 
-from .common import BASE, get, log
+from .common import BASE, UA, get, log
 
 GRAPH = "https://graph.facebook.com/v27.0"
 
 
-BUSY = False   # Meta said «too many calls» during this run: no more calls until the next run
+BUSY = False   # Meta refuses READS for now (listings, statuses): none are asked until the next run. Publishing goes on.
+USAGE = 0      # how full Meta's app-wide limit is, % (the largest of calls / time / CPU in the x-app-usage header)
 
 
 class MetaBusy(RuntimeError):
-    """Meta's app-wide limit (~200 calls an hour for all our channels) is used up. Every further call only keeps
-    the limit shut, so the run stops calling Meta and the channels go on in the next run. cid — a Reel that was
-    already uploaded when this happened: it is kept as «ready» and published next time."""
+    """Meta's limit is used up. There are two separate ones: the app-wide one for reads (other accounts' videos, the
+    status of an upload) — counted in calls AND in the time Meta spends on them, over a rolling hour — and each
+    account's own one for publishing. The first must never stop publishing.
+    cid — a Reel that was already uploaded when this happened: it is kept as «ready» and published next time."""
     cid = None
+
+
+class NotReady(RuntimeError):
+    """Instagram is still processing the uploaded video."""
 
 
 def _busy(body):
@@ -29,21 +36,40 @@ def _busy(body):
             or '"code":613,' in body or "request limit" in body.lower())
 
 
-def _call(url, data=None, headers=None, timeout=120):
-    global BUSY
-    if BUSY and "graph.facebook.com" in url:
-        raise MetaBusy("(#4) Meta просит подождать: лимит запросов этого запуска исчерпан")
+def _note_usage(headers):
+    global USAGE
     try:
-        return json.loads(get(url, data=data, headers=headers, timeout=timeout))
+        u = json.loads(headers.get("x-app-usage") or "{}")
+        if u:
+            USAGE = max(float(v) for v in u.values())
+    except Exception:
+        pass
+
+
+def _call(url, data=None, headers=None, timeout=120, publish=False):
+    """publish — a publishing call (upload, media_publish): it has the account's own limit, so a full app-wide limit
+    does not hold it back."""
+    global BUSY
+    if BUSY and not publish and "graph.facebook.com" in url:
+        raise MetaBusy("(#4) Meta просит подождать: лимит чтения этого запуска исчерпан")
+    try:
+        req = urllib.request.Request(url, data=data, headers={**UA, **(headers or {})})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            _note_usage(r.headers)
+            return json.loads(r.read())
     except urllib.error.HTTPError as e:
+        _note_usage(e.headers)
         body = e.read().decode("utf-8", "ignore")
         tok = os.environ.get("IG_TOKEN") or ""
         if tok:
             body = body.replace(tok, "***")
+        if '"code":9007' in body or "not ready for publishing" in body.lower():
+            raise NotReady(f"Instagram API {e.code}: {body[:300]}") from None
         if _busy(body):
-            if not BUSY:
-                log.warning("Meta: лимит запросов приложения исчерпан — до следующего запуска больше не обращаюсь")
-            BUSY = True
+            if not publish:
+                if not BUSY:
+                    log.warning("Meta: лимит чтения исчерпан (%d %%) — списки обновлю в следующий запуск", USAGE)
+                BUSY = True
             raise MetaBusy(f"Instagram API {e.code}: {body[:300]}") from None
         raise RuntimeError(f"Instagram API {e.code}: {body[:500]}") from None
 
@@ -62,7 +88,7 @@ def api(cfg, path, data=None, **params):
     params["access_token"] = token(cfg)
     q = urllib.parse.urlencode(params)
     if data is not None:
-        return _call(f"{GRAPH}/{path}", data=q.encode())
+        return _call(f"{GRAPH}/{path}", data=q.encode(), publish=True)
     return _call(f"{GRAPH}/{path}?{q}")
 
 
@@ -130,7 +156,7 @@ def _upload_once(cfg, uid, tok, data, caption, cover, wait=True):
     cid = c["id"]
     uri = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v27.0/{cid}"
     _call(uri, data=data, headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data))},
-          timeout=600)
+          timeout=600, publish=True)
     if not wait:
         return cid
     st = wait_ready(cfg, cid)
@@ -211,9 +237,18 @@ def status(cfg, cid):
         return None
 
 
-def finalize(cfg, cid):
-    """Publishes an uploaded container. Returns (media_id, permalink)."""
-    mid = api(cfg, f"{user_id(cfg)}/media_publish", data=True, creation_id=cid)["id"]
+def finalize(cfg, cid, patience=0):
+    """Publishes an uploaded container. Returns (media_id, permalink). patience — how many more times (every 20 s) to
+    try while Instagram is still processing the video: used when its status cannot be asked."""
+    while True:
+        try:
+            mid = api(cfg, f"{user_id(cfg)}/media_publish", data=True, creation_id=cid)["id"]
+            break
+        except NotReady:
+            if patience <= 0:
+                raise
+            patience -= 1
+            time.sleep(20)
     try:
         link = api(cfg, mid, fields="permalink").get("permalink", "")
     except Exception:
