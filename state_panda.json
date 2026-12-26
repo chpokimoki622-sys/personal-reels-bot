@@ -6,7 +6,8 @@
   "ig/vrumkrug/18139698655529565",
   "ig/kinodavalko/18013673879994542",
   "ig/kloperisos/18116973884334273",
-  "ig/bambucorne/18405464599165296"
+  "ig/bambucorne/18405464599165296",
+  "ig/boriscinov/18156618286552525"
  ],
  "hashes": [
   "c6a28c6ce41623e1",
@@ -15,7 +16,8 @@
   "33919a9a929e8ce8",
   "d4bc6e46a7f65068",
   "cb999d8e1e9e334b",
-  "f4b4343033337434"
+  "f4b4343033337434",
+  "67634909000021c3"
  ],
  "rejected": [
   "ig/kazinak2026/18046070129820350",
@@ -58,9 +60,15 @@
    "media_id": "18008488905044063",
    "link": "https://www.instagram.com/reel/DhZouNuBDe7/",
    "time": "2026-12-26 07:41"
+  },
+  {
+   "post": "ig/bambucorne/18405464599165296",
+   "media_id": "18145845184625164",
+   "link": "https://www.instagram.com/reel/DhZ2awbgPnB/",
+   "time": "2026-12-26 08:41"
   }
  ],
- "runs": 6,
+ "runs": 7,
  "token_checked": "2026-12-26",
  "short": [
   "ig/yavkruge/18129379705894014",
@@ -342,13 +350,54 @@
     "9e1e060e1c1e6627"
    ],
    "a": "GPky0+Yus1WxhGNkjvEY6/EJexpS2o2tzlTlDqnMGKlzImLrSem2JD2bo6ulVcbUjFRxZsKsHFNzFegintsH7YvaTqXWdKOuulFrttKomEw1s75JWv1sktZJKdZjKZze/jIwulUGKKnS+mn11VUtAhCOx7hYY6ekSJmz9kyJOWmVj4MkJRlUfIonOcnntrXc0jNJsa0Wkm5nZU7b1Z5LwacG1GySapnUbitnvSVFTHLaOhqaDC2plJTHbM44aV+r6J6zUkitISvWTK2VXErSfh1J1LHzhkJuS1tlvJqrVvLjWrOl"
+  },
+  {
+   "post": "ig/boriscinov/18156618286552525",
+   "h": [
+    "dfe561c985044844",
+    "c390186d23140840",
+    "d19a2c2493064840",
+    "d18d2c3411028c88",
+    "c398186d231c40f0",
+    "1929a1e1e0717164",
+    "1929a1e1e07171e4",
+    "1929e1e1e07171e4",
+    "1921a1f1e07171e4",
+    "1c5450383879ddf4",
+    "2e181838dcd679f1",
+    "0f0a0c4c7c342fff",
+    "2e2a1c2ce89819b9",
+    "0b696362e2e363e5",
+    "090f99313953272c",
+    "290d993931532728",
+    "290f993931532728",
+    "46347c496963e2e2",
+    "53123a2e2c3373b3",
+    "53323e2a2d237363",
+    "d3123a2a2c317333",
+    "df123e2e2c257363",
+    "d6123e6e6921e363",
+    "df333a6a6ce5f363",
+    "d3327a6a6c61e3e3",
+    "d3327a6a6d61e3e3",
+    "db3b3a2a2c257363",
+    "862474dcc9c3c2c2",
+    "d6a674dcc9c3c6c2",
+    "c42474ddc9c3c2c2",
+    "8a28d9d9c3d2c287",
+    "ba3ed1c9c0c3c2c7",
+    "da2a6c66e2e4c8f1",
+    "7270b899d8723919",
+    "b69696d6d6e6a68e"
+   ],
+   "a": "tFRRi8zgy1lUyaqmsTQqvqmw0UGWpyWV2JK65kVNSflumq0lrdTGHRILJ6IpT7Y1TVV1KmqmKzVUWnsjW1KSkyS13Qqllm6lLu2iWlSSGmmkplaPq/HTZK3a0JNUqwlE0XppqaosNc2SkmupprJWG0jylJ6dL3JoVl7p8KNBKa18aUmps5bWxhV+6WqUgav7ildpLdPNKtOVuqunVhRN65bUnPVBnsI+KVEt7GLxkxSc6mcU0oy3y6QXUmFJd7eY1WCaXKKSb0EDn62oVk66m2rQlXhssaEewWEdUE3KO7SsTjbOE9tpMu+htlVVLYmRaaQaGp1S5GVREpHq78VSXuR5iqN5MQHyO0zlbC/ZrfU="
   }
  ],
  "ready": {
-  "cid": "18012242939792757",
-  "post": "ig/bambucorne/18405464599165296",
-  "caption": "Когда папа попался",
-  "at": 1798271253.7782125
+  "cid": "18012247787792757",
+  "post": "ig/boriscinov/18156618286552525",
+  "caption": "Когда думал, что разбираешься в шахматах",
+  "at": 1798274813.6164587
  },
  "short_s": {
   "ig/kloperisos/17922235530265014": 13.0

@@ -350,7 +350,8 @@
   "ig/kinodavalko/17978449062167786",
   "ig/wedmydblya/18140060428769631",
   "ig/moatdipamir/18119155172182166",
-  "ig/moatdipamir/17874483789661884"
+  "ig/moatdipamir/17874483789661884",
+  "ig/crugomem/18003894999029126"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -703,7 +704,8 @@
   "e1e16018d8f83c1c",
   "3f1e262555992517",
   "cb8b030f091b8e4e",
-  "59a12447cecd6c6d"
+  "59a12447cecd6c6d",
+  "b8b831a4b4303993"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2955,55 +2957,27 @@
    "media_id": "18151309807717093",
    "link": "https://www.instagram.com/reel/DhZvDu-vKi0/",
    "time": "2026-12-26 07:41"
+  },
+  {
+   "post": "ig/moatdipamir/17874483789661884",
+   "media_id": "18091110089740574",
+   "link": "https://www.instagram.com/reel/DhZ2Px9AVjo/",
+   "time": "2026-12-26 08:41"
   }
  ],
- "runs": 329,
+ "runs": 330,
  "token_checked": "2026-12-26",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120979453946617",
-  "post": "ig/moatdipamir/17874483789661884",
-  "caption": "POV: ты попытался вынести ящик колы",
-  "at": 1798271156.5683699
+  "cid": "18120989452946617",
+  "post": "ig/crugomem/18003894999029126",
+  "caption": "POV: зашел к другу в гости",
+  "at": 1798274616.917506
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18144171559730598",
-   "h": [
-    "7170b0b0b0939991",
-    "1733b0b074b08313",
-    "3a3bb89c51938313",
-    "1f0f8784499b8b0d",
-    "1f0f8b895b9b8301",
-    "160fa3a363839313",
-    "4e4cc2c6c6262626",
-    "9e82860666260646",
-    "060e064646c6c646",
-    "c6caa6363646e6e6",
-    "d68e062626460646",
-    "ce8e263636460646",
-    "c68f473636460646",
-    "c4ce4e3434440446",
-    "8ccc4e3c3c4c0c4c",
-    "accc2e3c1c0c0c4c",
-    "accd2e3c1c0c0c4c",
-    "a4cd4e1c1c0c0c4c",
-    "a4cd4e3c1c0c0c4c",
-    "a48c4e1c3c0c0c4c",
-    "a48c8e1c3c8c0c4c",
-    "a48c8f1c1c8c0c0c",
-    "a48daf9c9c8c0c2c",
-    "a48d971c9c8c2c6c",
-    "8c991b1c98888c8c",
-    "3835333332707058",
-    "3e3f1999d4969293",
-    "3f3f3337377e5e7e"
-   ],
-   "a": "tt5dhYRMZnmxk54SQ5s0dkubzq221tu2bcgqW1RSiq2xpnZysbZlLgnZknJdV66txFgNTTuTXCuETrmtI5lUV3PSslIkUjypSqmkzY0k46SWuyKH2EtlZO9m41UcrcvSlVRvpCcplJTKW3BjxkytUlo5jUpTp2yYknZY1S1LtJIjJUtd1EkstqWeWrla6qo7pdqkdJNEUyOqpRjnpXomIxNn5J64GWmj0FiRLiUV2hou233WBFGylEyqjdbiLDdrNCOsktHcfZ2eEutYUZeZzJaYbcRVVaqrM5nURYhc"
-  },
   {
    "post": "ig/kloperisos/17999729321841999",
    "h": [
@@ -11578,6 +11552,47 @@
     "b4382d34bdbc9db1"
    ],
    "a": "VTGqam1lqtq2XXmE3oh2d6vOUuekuFvzVnVST0nJr5a2KlQFCxwm7pl5qNS0BqStUzdV2ruoSVVJSrfCjRQG2nWultXrSG0auipU1YvzZhw5sUlry5WjVtKoLQO13Fblqr5pUZJYaiMV9aTuyiUlY+8cEd+mrGtR51K6qlAFmfeq/DdjvN5WcZUpqvJrSjoOVEmZ1WdSa4W6tdE2Uo6pqNHRrQ4NI1TbtKu5XErNyyrVTmeSbxW4qlRpm5VSLaTkdEPLNZWabMp1VWqKhN6bdO2hNIuLSW3NliZKKfkGLtuR3jbVS2nrgrmt0C1VUQ=="
+  },
+  {
+   "post": "ig/crugomem/18003894999029126",
+   "h": [
+    "bbf9fab3cd8b839b",
+    "cbcb8baf8fcf8795",
+    "6a63292d2cac2931",
+    "6763292d292c3830",
+    "6c6c2c2d2e2c2d22",
+    "67672f2e24202020",
+    "636f2e2621242222",
+    "67c7c3cbd6d6ccc7",
+    "67c7d7dfceced6cc",
+    "27cfdddddddddc9c",
+    "6eeb9b9b9a9888b8",
+    "5f56b6b6b5349131",
+    "df2c6c646d692161",
+    "dcf6f6f4dcdc1a32",
+    "77bdfd7d7ea68eb3",
+    "999b9b1a9e9e8d95",
+    "bcbd353135362626",
+    "bc3d3735b5252c6c",
+    "1b171e1f1e0c1c1d",
+    "181a1a0606163636",
+    "f1f0b4d9d97978cc",
+    "f8f898ece839386c",
+    "f8f8d8ecac393864",
+    "f8d8ececbc993864",
+    "f0f8e8e9f9b338cc",
+    "f16368696decf0f1",
+    "1b1818585879686c",
+    "fcdcf4f4f4591c76",
+    "f8e8ececb9b93864",
+    "3b3030b2b2f29298",
+    "fdddcbcbcbcd6161",
+    "f9d4d6c3cbc94161",
+    "f9d4dacbc9c94161",
+    "ffbc3c26e7e7e777",
+    "fa782d6de7cfc7ef"
+   ],
+   "a": "RpZELv5ticQ3mcZcM+q5slwLyuUn2nU7rGZLW7OVVF3Jrlo5sWdbuKzLEuqzlT2pzhmqZsCaVX02ZdvikrNNSEzNlpKrtSVKlo9VfKkK6vFcw9KkbEpRnYtMljPx3GqTv5NjQZlnrKxT2+WY03SIqizkrjFTS4lV0cp8tbIeTJlSFpqTr+BtUU1mdMmqmwd20tk86JQ3q5y6WkqVNaVdY66IAtXwulo5i0R1+iqP8jEN42aMZXaZDMDKb+WaE0s4hUQiy333q/TSoql0wXMeLwvfVNixxFkprjJj2rNMUMaSn230rPJa3dU4TMpa4qs1uVaRbG6lN8aYsnWXQhyFeYu3MsvlnB+XAOLtmtgVUoo="
   }
  ],
  "short": [

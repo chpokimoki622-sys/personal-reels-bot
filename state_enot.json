@@ -21,7 +21,8 @@
   "ig/kazinak2026/18068496161784385",
   "ig/dojiaaaaan/18131279908921939",
   "ig/crugomem/18122553331821046",
-  "ig/krugooc/17899972476621469"
+  "ig/krugooc/17899972476621469",
+  "ig/vr.zver/18102879251673175"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -45,7 +46,8 @@
   "52989d0f47676307",
   "d07a2e637138f060",
   "e48eb233664c8af8",
-  "86033171d055168c"
+  "86033171d055168c",
+  "7cbe1f783c9cc6e6"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -198,9 +200,15 @@
    "media_id": "18460305385133136",
    "link": "https://www.instagram.com/reel/DhZvRK5zJ59/",
    "time": "2026-12-26 06:45"
+  },
+  {
+   "post": "ig/krugooc/17899972476621469",
+   "media_id": "18139176457669253",
+   "link": "https://www.instagram.com/reel/DhZvYMXPO-d/",
+   "time": "2026-12-26 08:41"
   }
  ],
- "runs": 21,
+ "runs": 22,
  "token_checked": "2026-12-26",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -1163,13 +1171,46 @@
     "ee64388a6a050707"
    ],
    "a": "rUXaJufUbMspW8q0tmo7FQyr0tetqSZ2ylBl50hZkactLNmoMjFty5p0lIqyOGvnRF2dthats3qsJkTLW14LLbI2oqZUHVzpsmfX4CiN5lKbaU61tElXmqoljdnxIs7U1ajVJFjRbKvlNkrbaS0SRi6hlssdRUuyie12XrYUnibJHWPirFi65VEWrHFXualCmjZCKTSUOxPMTumiUbFk1dNaru2qipI1Zc3JMhYN8pJVdSrNlgRV0UbubA/p20a1NWsYJ6opZNLZlLamOyXGmmVKy9SVs7YkpJ5LszHkWkvPG+K8lka2skXJmlE="
+  },
+  {
+   "post": "ig/vr.zver/18102879251673175",
+   "h": [
+    "7a303939691d8d09",
+    "4f4f57955f3e9bcb",
+    "be3f39fcee6c2586",
+    "5b9f9b5d5cbe6c25",
+    "e77e7e7c7cfaee6d",
+    "b8a8eff8f8dc9a08",
+    "7a9c1d1e9e7f3692",
+    "73787c98da2c8c44",
+    "79f8dc58088c4c6c",
+    "777c7cf8fa0c0c8c",
+    "6ce5ecf8ee6c0486",
+    "9a3a723efd743686",
+    "dadbbcecedfe7602",
+    "7333b9cdf7f67e1b",
+    "3939ddb6e3fb7f0d",
+    "9cdceedbf9793f86",
+    "e7e777775f3e3e9f",
+    "f37337d5573d1f9e",
+    "76369e2f3d3d1f9e",
+    "8decee4933dc78f2",
+    "ccccc958b4d82ebe",
+    "0a0a4e26337e36bb",
+    "59797931c67cddcf",
+    "496d3193ee75cd67",
+    "584c275efe70c40d",
+    "4965def693990189",
+    "5b391b74125b2181"
+   ],
+   "a": "GWj1DKnMVDPWYzoh3JglJktVUhFl7jsxpHHZihZre8VB184IKaS9VmqjlQzIXjSRT2lxPioHzlM1KZzOizVl6tCZqtUV7bUmqi0VyfXmOjKXLMbYMS8NWvKlMXNnPbA22OpMUaYKYrVLzJiqtkXL0kqF9cw6LwUjqh3T1vaYS1Ulr5YzK6XV3NgcJyUn7ZSCkHpZ1W4hrpbVYmMNpyQotOYTFw0Yw4ngKqvbCiTTy59WR8U4pbUqPtXDzo8iUzG+tcWqi9lSZXkZpaasmupvVpG2bXWcSQ=="
   }
  ],
  "ready": {
-  "cid": "17931032631241188",
-  "post": "ig/krugooc/17899972476621469",
-  "caption": "Когда сидишь в майнкрафте",
-  "at": 1798267562.9473574
+  "cid": "17931054813241188",
+  "post": "ig/vr.zver/18102879251673175",
+  "caption": "POV: когда ты карапуз, а не самолет",
+  "at": 1798274709.3151724
  },
  "short_s": {}
 }
