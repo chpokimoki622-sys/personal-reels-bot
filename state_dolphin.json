@@ -351,7 +351,8 @@
   "ig/wedmydblya/18140060428769631",
   "ig/moatdipamir/18119155172182166",
   "ig/moatdipamir/17874483789661884",
-  "ig/crugomem/18003894999029126"
+  "ig/crugomem/18003894999029126",
+  "ig/crugomem/18104860544547433"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -705,7 +706,8 @@
   "3f1e262555992517",
   "cb8b030f091b8e4e",
   "59a12447cecd6c6d",
-  "b8b831a4b4303993"
+  "b8b831a4b4303993",
+  "8e7e2a69d2969292"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -2963,61 +2965,27 @@
    "media_id": "18091110089740574",
    "link": "https://www.instagram.com/reel/DhZ2Px9AVjo/",
    "time": "2026-12-26 08:41"
+  },
+  {
+   "post": "ig/crugomem/18003894999029126",
+   "media_id": "17982047856160701",
+   "link": "https://www.instagram.com/reel/DhZ809Dxm_h/",
+   "time": "2026-12-26 09:41"
   }
  ],
- "runs": 330,
+ "runs": 331,
  "token_checked": "2026-12-26",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18120989452946617",
-  "post": "ig/crugomem/18003894999029126",
-  "caption": "POV: зашел к другу в гости",
-  "at": 1798274616.917506
+  "cid": "18121001128946617",
+  "post": "ig/crugomem/18104860544547433",
+  "caption": "Когда задали тупой вопрос",
+  "at": 1798278247.4320295
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/17999729321841999",
-   "h": [
-    "e04c4c3438ccc08c",
-    "cecd0d3779ccd289",
-    "33898cb7a3279686",
-    "b3a9cd8f97276696",
-    "39b3a356dccc67c1",
-    "7b1b1d3333038606",
-    "f073660b0f6fa627",
-    "f179330b0f6eef23",
-    "a1721b1b1b59992b",
-    "e57239311838d814",
-    "c3dbb93530789014",
-    "1d8d4c5e7363c387",
-    "73374f4bd9e3c307",
-    "b637cfcf99b1e302",
-    "a226ce8e9d986146",
-    "aab66ecec9583121",
-    "0d6cf2e1e1e0e169",
-    "189844c1c0f2f2f3",
-    "06e490b1247c7c6c",
-    "a666696943c38342",
-    "a66e6e6bd3c7c347",
-    "f4bc9c9474649c0e",
-    "b4bc8e367c5c0c06",
-    "31f24b494f6dc796",
-    "66ec4ecdcdc6c696",
-    "387d4c6ccccc0c0c",
-    "6cdc444346c4d484",
-    "62ed4543a767c7c6",
-    "5cdd5c4c4ced2d3c",
-    "ba7e2cbe3e7eba1c",
-    "9a3e3cbebc2eae9e",
-    "9a3e3cbefcfe9a1a",
-    "ba2e2cae0c3cb494",
-    "9a8e2eaeceb737f6"
-   ],
-   "a": "m9LMI2pFIxy+49XT3LUxK3KozUzSNi2j3qEp03QfGHqPYVWeqnhqx9rwmqW1VVVO4+5JURC+tNb27Um7k1K0tVrYq2JlraT1mWYmWo1UdqvNiqpErShW22qk7OKRWbEaTlYJbbW2+0vmiR3wavfYnrdZJqVPhzGiUinFVP0jpopdnSkuqpNU2arwVo7GY61rE1yUtGpry5lVHG7kkjursmR3SWySykwxrYq2jFNhU/dSG6xYy2SrjVRyVpupdEF5NrONxDYziVqLhivm3FxUlysra9iCRTQ066BLmoRLLQ1VV7O0tKhLV9u66A2W6CEW3WkqedOXqmpdUTEtS1IustCtpBtKJjePKNHZKl1Gp+G4tQ=="
-  },
   {
    "post": "ig/kloperisos/18121677199755789",
    "h": [
@@ -11593,6 +11561,43 @@
     "fa782d6de7cfc7ef"
    ],
    "a": "RpZELv5ticQ3mcZcM+q5slwLyuUn2nU7rGZLW7OVVF3Jrlo5sWdbuKzLEuqzlT2pzhmqZsCaVX02ZdvikrNNSEzNlpKrtSVKlo9VfKkK6vFcw9KkbEpRnYtMljPx3GqTv5NjQZlnrKxT2+WY03SIqizkrjFTS4lV0cp8tbIeTJlSFpqTr+BtUU1mdMmqmwd20tk86JQ3q5y6WkqVNaVdY66IAtXwulo5i0R1+iqP8jEN42aMZXaZDMDKb+WaE0s4hUQiy333q/TSoql0wXMeLwvfVNixxFkprjJj2rNMUMaSn230rPJa3dU4TMpa4qs1uVaRbG6lN8aYsnWXQhyFeYu3MsvlnB+XAOLtmtgVUoo="
+  },
+  {
+   "post": "ig/crugomem/18104860544547433",
+   "h": [
+    "b9f8f8b3cd9f9f39",
+    "d72d64cacb3b2b1b",
+    "ee6b49c9ba333313",
+    "b8f898983b676727",
+    "bab8b0b03456c64f",
+    "bab8ac252525cdde",
+    "bab824256531ed8c",
+    "bab8246575b1ad8c",
+    "bab834217179ac8e",
+    "aab8b43531b1c5ce",
+    "aabab4b525b055c6",
+    "aababcb525b1658e",
+    "2ab8282165316d8e",
+    "547169216121ed8e",
+    "e9e9a2a1313467ce",
+    "b3c3e2b1115547ce",
+    "76c6c5a73369cccf",
+    "ecade3a3316d4c4d",
+    "c84d53d31a376e6c",
+    "c84953d692156e2c",
+    "c84953b6921d666c",
+    "c8481916921a356c",
+    "c8480953d29a2d26",
+    "cc480dd3db192666",
+    "c46c8ddbd98cb227",
+    "e4a489cbc98c9337",
+    "e4a489e9cd8e9313",
+    "e4a489e9cdde9313",
+    "e4a489e9cd9a1313",
+    "e4a4a9c9cd963333",
+    "c84c0bc78a9e3233"
+   ],
+   "a": "zq1jYrhNs51M4tmSjF1rb3PSQ5q5KFgxrc6KMTKjTayTFLXSTGeWkuyMs8kdaXUxiqynU0yyE1taSbSk01SphtRqOuUpN8bUYytIdW4KkYowdU7FSOnnlJBaJa3ahk5hOdNPjpYoqRkSZWXFyxZRG6oR7qpVu2tDpD3ilpNkVdLKqTbrOdZrltYKRiOz1Cn10GNUlKm5tbNWbqJcu9tKbTUukZjqvUxx02pZyzZW5Z2ZKXTCWualuWS9klYtt5pcmevE02jKviQkEUqO9SjKfTXGTlOSlLUpTsSR2ik1VRpr5NrpJFrFGnLkqIulOVpTk4vZEqbM"
   }
  ],
  "short": [

@@ -3,13 +3,15 @@
   "ig/vr.zver/18224164249358726",
   "ig/vr.zver/18120247247604485",
   "ig/wedmydblya/18141400237709890",
-  "ig/moatdipamir/18134496979862001"
+  "ig/moatdipamir/18134496979862001",
+  "ig/boriscinov/18165088693510977"
  ],
  "hashes": [
   "9cb2f7767bde4ee2",
   "793a43030e0e378f",
   "c9c2c66cb4856107",
-  "ccc4c4d4d4ca7357"
+  "ccc4c4d4d4ca7357",
+  "3b79787a727864f4"
  ],
  "rejected": [
   "ig/vr.zver/18086262182561859"
@@ -32,12 +34,19 @@
    "media_id": "18395731831228786",
    "link": "https://www.instagram.com/reel/DhZvuVnTj0K/",
    "time": "2026-12-26 06:49"
+  },
+  {
+   "post": "ig/moatdipamir/18134496979862001",
+   "media_id": "17916914184570608",
+   "link": "https://www.instagram.com/reel/DhZv1XDPZRv/",
+   "time": "2026-12-26 09:41"
   }
  ],
- "runs": 3,
+ "runs": 4,
  "token_checked": "2026-12-26",
  "short": [
-  "ig/dojiaaaaan/18084052481391806"
+  "ig/dojiaaaaan/18084052481391806",
+  "ig/krugooc/18021188762971741"
  ],
  "frames": [
   {
@@ -209,13 +218,69 @@
     "a8290e4e440703c7"
    ],
    "a": "q8q232mkRVVSqbx4kypGBiy8i0ZnqxRNnZ+mbCjZa6JTw7Lk6VGW8e4ONCXJ+hnYVqUnR6muU3OGBZj5KtWdZHeOlelp8MbSwwZFCepusbbQOK0hE88Xliktx0K1PRor1dSC/kqZtWzZyZuWZWmqrb/uU5Vsa9DSU4rI9FY1pa1GxjOCq1lVaiph0dbN6KjUaiPVMClX/ejGdrSrU0fWPatkzaVW2nKeBTTJdHSLFm+qpdPGtXYOubVFtwpLGNRoYdE6daWqKw1dg0+58mUFmsss5lvqchqM3ZWr61az1Ex0cuhUupoMTVsrpRZM7211tJSmkjZt02tTnlIcr2Upxh1V46RVkg=="
+  },
+  {
+   "post": "ig/boriscinov/18165088693510977",
+   "h": [
+    "44a4e4d4e4a6ef3b",
+    "ecececf9f9d9dcf6",
+    "ecececf9f9d9dcf6",
+    "e66cecf9f9f9dcf6",
+    "eeececf9f9f9dcf6",
+    "ececec79f9f9fcf6",
+    "ececec79f9f9fcf6",
+    "ececec79f9f9fcf6",
+    "ece8dcf9f9c9dcf6",
+    "ece8cc79f9f9fcf6",
+    "ececcc79f9c9dcf6",
+    "f9f0f1e170b8f926",
+    "e7dabcb4b2b1961e",
+    "bbd19e1e39ecd8f8",
+    "b6d99e1e3eec58b8",
+    "b9d99e1ebde858b8",
+    "fdb1b7d99e363b7c",
+    "edf4b6b3d91e2359",
+    "ede5b3bbda1a1b7f",
+    "bdf4b5b3d316375d",
+    "bdf4b2bbd5162f19",
+    "b9f8f2add996bf1d",
+    "91fbbab9d7161e1e",
+    "93fdbaa3d796bb19",
+    "93e3bba3db163b1d",
+    "9bd3bbb9d79e3f76",
+    "b3d3bbabdf1e3b19",
+    "91f9b6b3c99e1d1d",
+    "aeca9b8d2970fcf9",
+    "b289988d2170f9f9",
+    "ac999a1e2de8d9b8",
+    "fbfb71e5cf8f9e16",
+    "3b7ec4e2c7e7e5da",
+    "7e3e3e3b7666d6fa",
+    "c44e6e3c787c65d3",
+    "58296f6aecb4d9da",
+    "e88c8cc94c6e7e33",
+    "e78484c46c6e6e33",
+    "9e9a0a2a30303060",
+    "b4b858dce8ed9959",
+    "d834746e6ccced5c",
+    "f0dacc0c1a17b322",
+    "14686c6cbcdd6b6e",
+    "747459fc6cdeee6d",
+    "59dbeea3d9b3a4da",
+    "d9dabc99dbbbb9d9",
+    "dadad9f3a9c8a7a7",
+    "b87bf1f27297872c"
+   ],
+   "a": "rNE0K0vmeYHWWYc2IQXcmsozC31WTnt6bYfWoFcTq2nV21x0oTtk5dxAhrbre1YmtYwpWdTmlotW3Xo0k8JTGqmJVGJWdavcaVhUgzY2yfsyiBRlmj5NmKhOTeKTMUrrLs6RPkidJkJZMa2Oty5JHMql2oNJbUh8pLJK1qRuJNVZI1qtpM61QqO+qgxZIZP6rN2mbyy69aBT8QMbbVusTEmZot6SpWQFrELSALND2Laum1MtWlwFW+Vu3kaV5TmYx2KqlBCQs0JOahndTLW3AqzbrLaWy1sFu6JyoVQ/rVil7tsWV4msQ9twLIjRx6t7urVUDy1gc5zZa1jlr8BWW1S/oWBqYNcYkqdsXpuRjRZWGDKvmGQu21O1jV5ytaRL6SRVE6qO3XQWEWd0mcuS7mS7pwR1ZptQUqwnO2yRzwaSJKL+WY1YSa2iUvCxom1Wb0lS2a02SOumXmSKWUVZoZMcTnlrt7ecktZsK61SCNySsaU8tE9bI1unSU+XOg=="
   }
  ],
  "ready": {
-  "cid": "17935951533216679",
-  "post": "ig/moatdipamir/18134496979862001",
-  "caption": "POV: астрологию ебашут",
-  "at": 1798267801.8901827
+  "cid": "17935985421216679",
+  "post": "ig/boriscinov/18165088693510977",
+  "caption": "POV: кто-то припарковался прямо на твоем кемпе",
+  "at": 1798278346.9679365
  },
- "short_s": {}
+ "short_s": {
+  "ig/krugooc/18021188762971741": 12.12
+ }
 }
