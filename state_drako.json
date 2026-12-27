@@ -2558,16 +2558,17 @@
    "media_id": "18355236700250794",
    "link": "https://www.instagram.com/reel/DhcUAopPrDE/",
    "time": "2026-12-27 07:41"
+  },
+  {
+   "post": "ig/cool_kryg/18069636851793698",
+   "media_id": "17980690380173348",
+   "link": "https://www.instagram.com/reel/DhcbQNIKW1y/",
+   "time": "2026-12-27 08:41"
   }
  ],
- "runs": 313,
+ "runs": 314,
  "token_checked": "2026-12-27",
- "ready": {
-  "cid": "18008724644840354",
-  "post": "ig/cool_kryg/18069636851793698",
-  "caption": "POV: пришел за зарплатой",
-  "at": 1798357676.9077127
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/kloperisos/17882474847567087",

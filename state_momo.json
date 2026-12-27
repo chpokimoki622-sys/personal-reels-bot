@@ -3331,16 +3331,17 @@
    "media_id": "18039676151884334",
    "link": "https://www.instagram.com/reel/DhcTwzhvcJm/",
    "time": "2026-12-27 07:41"
+  },
+  {
+   "post": "ig/vr.zver/18001233288027889",
+   "media_id": "18114703582936116",
+   "link": "https://www.instagram.com/reel/Dhca8hUK1nr/",
+   "time": "2026-12-27 08:41"
   }
  ],
  "token_checked": "2026-12-27",
- "runs": 345,
- "ready": {
-  "cid": "17961965493055818",
-  "post": "ig/vr.zver/18001233288027889",
-  "caption": "Когда крышуешь район в новогодней шапке",
-  "at": 1798357519.8601844
- },
+ "runs": 346,
+ "ready": null,
  "frames": [
   {
    "post": "ig/kinodavalko/18122724874964222",

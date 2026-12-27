@@ -269,9 +269,15 @@
    "media_id": "17922146814552852",
    "link": "https://www.instagram.com/reel/DhcON7oBJzI/",
    "time": "2026-12-27 07:41"
+  },
+  {
+   "post": "ig/vikunyamil/17910057180605024",
+   "media_id": "18124037438517348",
+   "link": "https://www.instagram.com/reel/DhcbYVuK9KJ/",
+   "time": "2026-12-27 08:41"
   }
  ],
- "runs": 30,
+ "runs": 31,
  "token_checked": "2026-12-27",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -1555,12 +1561,7 @@
    "a": "kraSrFwdZLaPTlNbMTNplWzMk07kQsmwFZm6YmnFiZvWKMJWFbkjVdOOzOyMk2ktJR5qWZy4Zk1VtI5ivVZWu9qolm56U6pVpUlbc1K7tqZFSynVuMTUmFRqSy+tkSVpWinQ1oNiZoW1itRiSqux1EpipXrGlhmtI5QxSsftnFJKuZOtpUrO2s4mK1kzNaNabqkqpUxK0OKZNWUq0lpNSyuVK7WylWiprUZQlZimdWSld2uK0lo+s9JatLodvUona+2UrFqrokokVa+1VclOs6yU"
   }
  ],
- "ready": {
-  "cid": "17931345693241188",
-  "post": "ig/vikunyamil/17910057180605024",
-  "caption": "Когда телефон упал на лицо",
-  "at": 1798357744.1787305
- },
+ "ready": null,
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63
  }

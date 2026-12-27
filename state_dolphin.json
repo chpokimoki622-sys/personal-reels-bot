@@ -3071,20 +3071,21 @@
    "media_id": "18219574387366713",
    "link": "https://www.instagram.com/reel/DhcT5clvLMi/",
    "time": "2026-12-27 07:41"
+  },
+  {
+   "post": "ig/bambucorne/18130984601476532",
+   "media_id": "18081434306766739",
+   "link": "https://www.instagram.com/reel/DhcbCTWqqME/",
+   "time": "2026-12-27 08:41"
   }
  ],
- "runs": 344,
+ "runs": 345,
  "token_checked": "2026-12-27",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
- "ready": {
-  "cid": "18121299874946617",
-  "post": "ig/bambucorne/18130984601476532",
-  "caption": "POV: когда заболел",
-  "at": 1798357563.0319169
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/wedmydblya/18120697886326629",
