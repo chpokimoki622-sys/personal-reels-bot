@@ -291,7 +291,8 @@
   "ig/cool_kryg/18069636851793698",
   "ig/kinodavalko/18220215976356922",
   "ig/funasta02/17898274143618267",
-  "ig/funasta02/18105503345423360"
+  "ig/funasta02/18105503345423360",
+  "ig/kinodavalko/18233551936334724"
  ],
  "hashes": [
   "181c181818183c30",
@@ -585,7 +586,8 @@
   "16469c99d195b8f8",
   "f2eaf2e0f4929a08",
   "e0ca9b3139317176",
-  "06091818787069ae"
+  "06091818787069ae",
+  "c4a271f8e5c6cadd"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2582,52 +2584,23 @@
    "media_id": "17947239939402660",
    "link": "https://www.instagram.com/reel/DhcwFuYMtpY/",
    "time": "2026-12-27 11:41"
+  },
+  {
+   "post": "ig/funasta02/18105503345423360",
+   "media_id": "18118645730132937",
+   "link": "https://www.instagram.com/reel/Dhc2W3mN16q/",
+   "time": "2026-12-27 12:41"
   }
  ],
- "runs": 317,
+ "runs": 318,
  "token_checked": "2026-12-27",
  "ready": {
-  "cid": "18008781536840354",
-  "post": "ig/funasta02/18105503345423360",
-  "caption": "POV: знакомишься с парнем на улице",
-  "at": 1798371885.3854194
+  "cid": "18008799491840354",
+  "post": "ig/kinodavalko/18233551936334724",
+  "caption": "Когда загадал тупую загадку",
+  "at": 1798375505.041711
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18092836280319940",
-   "h": [
-    "703333323325b2d1",
-    "220a8e8b8984c4c0",
-    "340f878b89846080",
-    "52248e95038480a2",
-    "6b4fce960a8880e2",
-    "a169ad9e138880c2",
-    "ce6ead8a178980e2",
-    "ec6dad8a9669a082",
-    "626e8d8f838980c3",
-    "388aca8683878080",
-    "04b7d6ceef0b7392",
-    "c8dd363e9ec36ba8",
-    "9c9566be5a436968",
-    "1435666cde9b0f32",
-    "2e034108c993612a",
-    "9484434170736426",
-    "dd0d80918893e22a",
-    "390c8cc3f091cc46",
-    "310606682ca7ce66",
-    "46460604ac857999",
-    "319181c1d3597133",
-    "6813901868f1cac6",
-    "a800f0f1c08688db",
-    "81067e1f6f64537b",
-    "4d46ecf0c08769a6",
-    "64070c70060a6af6",
-    "275b3ac0cdcdcfe6",
-    "298c3480c3c1d2c1",
-    "e3b014414fcfccd9"
-   ],
-   "a": "Wrv1yEcHVqrqUjlltZFKNpVa+qJFDSXlSl2wGppKZYaKeZVySsV1BXaqk9tQNQrurQTKOpVZWhdtaaa2TVL3iRp15VqsllP1MQ3SELLmpYVaatTaqvHUSiG1c/bQWyidmWpn3BQrSKX0ImvRCtb1DSU1T1WV6pa2qopERCk5qko3ud7g3dJjNFNvWJKUGmlxTNWRrCNGJVVqqZQo2jrElqPFXVSoAZK7vFpkTdESTqdci8mxVs+rEM1cJZWa6pVRbLyKQluqUyoCiW1j1lxpcVyqu7RUbCmTLs9pNdv1NFNapNMKlLqUUbAqTtK1JA=="
-  },
   {
    "post": "ig/funasta02/18085498454359627",
    "h": [
@@ -11617,6 +11590,60 @@
     "80c8a9f878e8d0c9"
    ],
    "a": "KzSWo1ZWqEjL0JWiLWVCVpPUSsv1MD/Pio1SFWlwja7HFXXaPlzLw0a8jB62YQuibW28Vm6bcmGdJ1gZkfamQm2dSfOmHFNVk8JuqXS6KzMqdvWMZcoZsZJKVlyprS5q1hlr1KtUlKNLKXTRWrKVJIJYrGxbKba6L8dIVWxxrWdbcs5ekpSlakotrZnWXlJi56yn2cRIGrcej+QElRWrqRZ2W0qtpZReoxhEx2lP8qgQM69s1pIYseScOVNNSZqzVq6aYTSzOtDFGirnPc0mXvU5QqSdhkpjNEHLFII7Zq7hmOrWHSlqZxffNE2tdlstUjWzimeV2AtW5UO1rfUtW1pqKY2yrsqxbUWVO3IelOKVxWmBinxleuaYWEcTdiOwlaonjU7FmYbYOqy4UlWvauZMOFKMLcXSLm5zN8KcqSXC8bXGDZmicZg6a2mUIElnLUmSlIXU5hZCq7lUoXRaKsqqe1tl072N2mojdbG0SjqUqLHV2k8jzcxaSLyxcjr8bs2kO+FsPJSTmo8UXMxKZlIttZhdmuRxCyVl15E66qwbRuqhddhTHZ8HtcpIO/HchmNWkaxq"
+  },
+  {
+   "post": "ig/kinodavalko/18233551936334724",
+   "h": [
+    "b1b3fd3c27868719",
+    "e0e1e1f9ccc6871b",
+    "81c3e1ccd6564367",
+    "8e9b1b93b96c6466",
+    "9e1b1733396c6464",
+    "1637276359486c61",
+    "363f267358686471",
+    "3737335968646471",
+    "6c6e4fc7f3939bc3",
+    "6cdececef3a392c7",
+    "6c7ecee7f39392c7",
+    "6c7ecec7f39393c3",
+    "686edece63a39283",
+    "6c76dace67b39293",
+    "787c5ece67b39293",
+    "1c1e3f274359c969",
+    "1c3e3f67b3d1c9c9",
+    "1c3e3f67e3f1c9c9",
+    "70f0f256c7b39399",
+    "7078766f67b1d1c9",
+    "9c3c3d3733596864",
+    "9c3c3d3733596864",
+    "9c3c3d3733596864",
+    "bc383d3723596864",
+    "38383d372359486c",
+    "38383d372359486c",
+    "38383d372359486c",
+    "38383d3723594864",
+    "38383d3723596864",
+    "3c383d3723596864",
+    "38387d3723594864",
+    "183f39266359c96c",
+    "1c1f3d266779c94d",
+    "1c3c3f6567f1c9c9",
+    "1c3c3f6767f1c9c9",
+    "1c3c3f6767f3c9c9",
+    "1c3c3e6f67f3c1c9",
+    "1c3c3b6de7b1d1c9",
+    "181c3e6f47b3d1c9",
+    "581c3e6f4db3d1c9",
+    "183c7e4ecff3939b",
+    "183c3e6ecfb3d3cb",
+    "70386c7ecea793c3",
+    "70386c7ecfe7b393",
+    "70386c6ecfe7b393",
+    "50386c6e4fa7b3d3",
+    "380c163727635948",
+    "301d143f37671949"
+   ],
+   "a": "i85wJfiwsXs9o8LcVUtsxc1aIZVfbms2lEKypS1CWTGymrOlVJc58KKWSnW0J02qemqa3c0StuNTLq1diPNZJHKKTtu1N0vOsjFMQtJlKr6V9qW9R2hMyrVRaqoVaqmN3lY6QnMxwVSsraSeWum2l1JSjW1ZtWyYyqtmyCUVyEkldtogbQ+a7mFmttVSO6gsks6tISlNs6vq/i9EVTOcmlatnTKzcC3ejC2Yo8fColzD6rv3tDNPtVYJZUmqNpq1J7bVxStKTrWmVNrKaaWW4mtXlrpF1qlpY0Y2C8Y5MYaxTC8zvPPaGWbmQWnsiphKJ3WmrFbVqRpL57ZUmrhOJdVScRSOS01nq8r0tirLWvK1YrYsS7OtbbQVZsZS+cs6lXKlja31Una7W0rlspbbSHuiKkvLdEW7rVISjDUl0qqYsjfHs21NMqx32Flmp1MpzUysMhKFqbRVV6lK2sZ2JplRSqa1KWmk1ltbpiUKWuaF3ek2npW1aXWSKFHKZAWaynNtkVyI6Ua0a06UtXmara3cUnB2o6lMpLOpplfdsr1NVsqzlo1TaSyymA6dJG3b5iRKbW7SkcIivVpzoVaFkkmOZEmYP7KmucnVmkhV1ZiqKTI317a6jTRO"
   }
  ],
  "short": [
