@@ -164,7 +164,7 @@ def refresh(cfg, state, taken=(), own=()):
         n = _pages_needed(cfg, u, got, taken, own, now)
         if n:
             todo.append((0 if not got else 1 if n > 1 else 2, (got or {}).get("t", 0), u, n))
-    done = 0
+    done, fails, errors = 0, 0, []
     for _, _, u, pages in sorted(todo):
         if not _may_list():
             break
@@ -183,17 +183,27 @@ def refresh(cfg, state, taken=(), own=()):
                 break
         transient = err is not None and ("(#4)" in str(err) or "limit" in str(err).lower()
                                          or "is_transient\":true" in str(err))
-        if err is not None and not transient and not fresh:  # Instagram does not show the account (any more)
-            cache[u] = {"t": now, "full_t": now, "media": []}
+        if err is not None and not fresh:
+            errors.append(f"{u}: {str(err)[:200]}")
+            if not transient and not (got or {}).get("media"):  # a source Instagram has never shown
+                cache[u] = {"t": now, "full_t": now, "media": []}
+            # a listing we have is never dropped because of an error; the same error again and again is not the
+            # source's fault — stop and try in the next run
+            fails += 1
+            if fails >= 3:
+                break
         elif fresh or err is None:
             ids = {m["id"] for m in fresh}  # what was read replaces the old records, older videos stay known
             cache[u] = {"t": now, "full_t": now if pages > 1 and err is None else (got or {}).get("full_t", 0),
                         "media": (fresh + [m for m in (got or {}).get("media", []) if m["id"] not in ids])[:400]}
+            fails = 0
+            done += 1
         state.save()
-        done += 1
     from . import insta
     log.info("Списки источников: нужно обновить %d, обновлено %d, страниц %d, лимит Meta занят на %d %%",
              len(todo), done, _list_calls, insta.USAGE)
+    if errors:
+        raise RuntimeError("списки источников: " + " | ".join(errors[:3]))
 
 
 def candidates(cfg, state=None):
