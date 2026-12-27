@@ -29,7 +29,9 @@
   "ig/kazinak2026/17997887307054021",
   "ig/crugomem/18401835250228499",
   "ig/krugooc/18128510329995308",
-  "ig/vikunyamil/17910057180605024"
+  "ig/vikunyamil/17910057180605024",
+  "ig/wedmydblya/18106058834561292",
+  "ig/gabrielriley590/17919071649462522"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -61,7 +63,9 @@
   "f89c0f011104e3f3",
   "e0c283c6c4c682cc",
   "e261e1d960633b8f",
-  "de8f070313130306"
+  "de8f070313130306",
+  "79bce6e2e1f8791f",
+  "6de33332b29b9acc"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -93,7 +97,8 @@
   "ig/moatdipamir/17996280179866871",
   "ig/moatdipamir/18007873571809570",
   "ig/krugooc/18138292408780942",
-  "ig/vikunyamil/18109537462953183"
+  "ig/vikunyamil/18109537462953183",
+  "ig/vikunyamil/18194461159401328"
  ],
  "posted": [
   {
@@ -275,9 +280,15 @@
    "media_id": "18124037438517348",
    "link": "https://www.instagram.com/reel/DhcbYVuK9KJ/",
    "time": "2026-12-27 08:41"
+  },
+  {
+   "post": "ig/wedmydblya/18106058834561292",
+   "media_id": "17892705246491669",
+   "link": "https://www.instagram.com/reel/DhcwNI2Ba5M/",
+   "time": "2026-12-27 10:51"
   }
  ],
- "runs": 31,
+ "runs": 32,
  "token_checked": "2026-12-27",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -1559,9 +1570,104 @@
     "3723232357772f6e"
    ],
    "a": "kraSrFwdZLaPTlNbMTNplWzMk07kQsmwFZm6YmnFiZvWKMJWFbkjVdOOzOyMk2ktJR5qWZy4Zk1VtI5ivVZWu9qolm56U6pVpUlbc1K7tqZFSynVuMTUmFRqSy+tkSVpWinQ1oNiZoW1itRiSqux1EpipXrGlhmtI5QxSsftnFJKuZOtpUrO2s4mK1kzNaNabqkqpUxK0OKZNWUq0lpNSyuVK7WylWiprUZQlZimdWSld2uK0lo+s9JatLodvUona+2UrFqrokokVa+1VclOs6yU"
+  },
+  {
+   "post": "ig/wedmydblya/18106058834561292",
+   "h": [
+    "0848141222e08183",
+    "3ecfc3c3c1c0d0f8",
+    "0fe3c1e1c0c0d8e8",
+    "0fe3c1e1c0a4d8e8",
+    "4fe3c1e1e0f8d8e8",
+    "cfe3c1e1e0f8e8e8",
+    "efe3c1e1e0f8e8e8",
+    "efe3c1e0e0f8c8e8",
+    "cfe3c1e0e4f8e8e8",
+    "cfe3c1e0e4f8c8ec",
+    "e7e3c1e0e4f8c8e8",
+    "c7e3c1e0e0e0c8ec",
+    "c7e3c1e0e4f8c8e8",
+    "e7e3c1e0e4f8c8e8",
+    "e7e3c1e0e4f8c8ec",
+    "efe3c1e0e4f8c8e8",
+    "e7e3c1e0e4f8c8ec",
+    "efe3c1e0e4f8c8ec",
+    "e7e3c1e0e4f8c8ec",
+    "e7e3c1e0e4f8e8e8",
+    "cfe3c1e1e4d8c8e8",
+    "83e0e0c0f0f8180c",
+    "ffff3f07c0c0c0e0",
+    "9ccfe371d0138181",
+    "8e83909c29f7fcad",
+    "c08821c818000000",
+    "11c06163b4f66e3e",
+    "71e0f0f0e064767a",
+    "e1e0e0e0c86cf43e",
+    "e0e0a2c8ecf4fe4c",
+    "c1e0e4f8e8ecb4dd",
+    "c3c1c04090f8e9bd",
+    "c3c3c1c0d0d8f8e9",
+    "0c8e870311e0a3f3",
+    "86d46cb003696f8c",
+    "86c46cb003696f8c",
+    "00030caa1b000000",
+    "00030caa1b000000",
+    "00010caa1b000000",
+    "00020caa1b000000",
+    "00020ca81b000001",
+    "008c30710e000001",
+    "008430714e000001",
+    "108430714c000001",
+    "008430710c000001",
+    "808430700c000001",
+    "218630700c000001",
+    "e62349ca60601c03"
+   ],
+   "a": "A/exy2YzT8rKQtg8FpVyea1mqZitq1odWMkk8lMWo7EdrZhYZUm3t7GJSJKmCFu9bFtaJravNx2pVsY6VKVTa5okqp5l1q16Pa00o1uN9qjbVAwbk4wjSdkWTGay26hjR7HZH7bzqdyTM2bvTOnD0Rg/nI0zK2lr1hRWe620W8lmUi6ZqaYpqbJ1rYteEF1ZM2qSNEjG+ZAlK0yyZVeiS5/0WC+2aqWVGyNkkjIJyqYzTlQRrmU1XWLKcKapU89EmZ01JxhbSl1di55IiaSSYkXxq/p/NeleO3GFTMaieXV8WSSSQm40bYdc6qJWmdh0Cx2lrq1aJ+VSJ5ib1VHq3EtULYpib5WUq2yUtktsOBHdclZMDpHiIps97UiilpiceaptU8eslXBOm3NN6xHs2js1FuVF3HMvU8u0UrwOzTMLxPoYCodSSTZpabbxOhJbi6RXW4nUzXI2O0pEM6/NQmmelil6p6qaKMXVnK5zUEqTtG1rzFjbNTWtlptKZMWbXCm1V1oyqdN2jJtWlqiyelyn60ydUEYutNsRZeWUGlup5TaazXKqZZ1RxkgbzsixfAw7S1Lp5facdXNax6TnWJKEKjt5280p5zCZDBy0sdOcXW+qUvKMFHNL"
+  },
+  {
+   "post": "ig/gabrielriley590/17919071649462522",
+   "h": [
+    "d9c6f8f46273c865",
+    "a76773c5e6535919",
+    "d87379707138143d",
+    "b1a763e3c7f31b7b",
+    "b18fe3f3c7f35f7d",
+    "b18fe7e787f39f5f",
+    "634fe7c7a3bb7d9a",
+    "b8a7e7e7c3d3dd6c",
+    "b8a7e7e3c1db56ae",
+    "dcd3637363696e76",
+    "eedc63717163796d",
+    "eedc4b717163796f",
+    "dcd8677363c7f37b",
+    "dcd8c77373e5f356",
+    "f2dcdc7b7b3d0e01",
+    "f0d8b97373516c76",
+    "e4b8a3e7c74472b3",
+    "e0b8a7f7f3dc9e9f",
+    "f2dcd1f6a3a1b5df",
+    "f2dc9573726a6969",
+    "f9ecda58ccc74be3",
+    "479f4f1b0f032000",
+    "010024828060400c",
+    "80a02020181a0c0d",
+    "c0c0e0f0f070301c",
+    "8e6c0ece66e7c7c3",
+    "8ece4ccececfc7c7",
+    "8e4e4c8ccececec7",
+    "8ece588ccccecec7",
+    "cdccd0e6e663cce9"
+   ],
+   "a": "iiopV4/sVnF4NuacM+pJSZkF9Dqp01qppdHaVCWxV1ckrVJKrJYitZ1JJBrT1sypG2FCvGRqtcZq07MMTZpC9TJNraP1WjN3SomcoVO6ok2NklJ1pLJsbcvexCM1FStjdc6F61kZZaaqXpYlKxNngtoW6So2itNMrnfdLYSSUtWtO2ZLqbNNtDMK1q20UpMmaVMbNczklg5r6ZSVRrvJlDdz05GsnGCMx3Cq26UlNnFVRquSJ8tcalrdLbSQC9bhaqpVVVVRuPSGC9qZpXas7XNV7boKSdVUuk6PiUpuVTFIcpbNqI4oMw=="
   }
  ],
- "ready": null,
+ "ready": {
+  "cid": "17931384777241188",
+  "post": "ig/gabrielriley590/17919071649462522",
+  "caption": "Когда починил тачку бати",
+  "at": 1798368723.130739
+ },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63
  }
