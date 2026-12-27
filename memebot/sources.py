@@ -149,14 +149,17 @@ def _pages_needed(cfg, username, got, taken, own, now):
     return 1 if age > 12 or (last >= 0 and age > 3) else 0
 
 
-def refresh(cfg, state, taken=(), own=()):
+def refresh(cfg, state, taken=(), own=(), reader=None):
     """End of a run: brings the listings up to date for the next runs — the most urgent first, only as far as Meta's
-    limit allows (see LIST_USAGE). What did not fit is done in the following runs."""
+    limit allows (see LIST_USAGE). What did not fit is done in the following runs.
+    reader — the config of a working channel whose account asks Instagram (the main one may be paused and have lost
+    its access: on 27.12 every listing asked through it was refused)."""
     import time as _t
     now = _t.time()
-    if not insta_ready(cfg):
-        return
-    refresh_own_views(cfg, state, now)
+    reader = reader or cfg
+    if not insta_ready(reader):
+        raise RuntimeError("нет аккаунта для чтения списков")
+    refresh_own_views(cfg, state, now, reader)
     cache = state.data.setdefault("ig_cache", {})
     todo = []
     for u in cfg.ig_accounts or []:
@@ -171,7 +174,7 @@ def refresh(cfg, state, taken=(), own=()):
         got, fresh, after, err = cache.get(u), [], None, None
         for _ in range(pages):
             try:
-                m, after = _ig_page(cfg, u, after)
+                m, after = _ig_page(reader, u, after)
             except Exception as e:
                 if "Cannot call API" in str(e):
                     raise MetaBlocked(str(e)) from None
@@ -251,7 +254,7 @@ def _reel_code(link):
     return m.group(1) if m else None
 
 
-def refresh_own_views(cfg, state, now):
+def refresh_own_views(cfg, state, now, reader):
     """Views of the Reels on our own channels, for the channels that repeat our hits (repost_own): the newest 50 twice
     a day, the whole channel every 4 days — old Reels hardly gain any more."""
     from . import insta
@@ -275,7 +278,7 @@ def refresh_own_views(cfg, state, now):
             _list_calls += 1
             page = f".after({after})" if after else ""
             try:
-                d = insta.api(cfg, insta.user_id(cfg), fields=f"business_discovery.username({u}){{media.limit(50){page}"
+                d = insta.api(reader, insta.user_id(reader), fields=f"business_discovery.username({u}){{media.limit(50){page}"
                               "{id,view_count,permalink,timestamp}}")["business_discovery"].get("media", {})
             except Exception as e:
                 log.warning("Наш канал %s: %s", u, str(e)[:160])

@@ -771,13 +771,24 @@ def run_all(cfg, state):
             tg(cfg, f"⚠️ {who} упал:\n" + traceback.format_exc()[-1200:])
     # step 3 — only now, with everything published: refresh the listings for the next runs, within Meta's limit
     before = insta.USAGE
-    try:
-        sources.refresh(cfg, state, *wanted_memes(cfg, state))
-    except sources.MetaBlocked:
-        raise
-    except Exception as e:
-        note("списки", e)
-        log.error(traceback.format_exc())
+    readers = [(who, c) for name, c, st, cache, who in live if c.platform != "youtube"]
+    if not readers:  # nobody posts in this run — any working channel will do
+        readers = [(c.name, c) for name, c, st, cache in chans
+                   if not c.paused and c.platform != "youtube" and insta.token(c, st)]
+    for who, c in readers[:3]:  # refused through one account — ask through the next one
+        try:
+            sources.refresh(cfg, state, *wanted_memes(cfg, state), reader=c)
+            break
+        except sources.MetaBlocked:
+            raise
+        except Exception as e:
+            note(f"списки через {who}", e)
+            log.error(traceback.format_exc())
+    left = sum(sources._link_left(m.get("media_url"), time.time()) > 2
+               for u in cfg.ig_accounts or [] for m in ((state.data.get("ig_cache") or {}).get(u) or {}).get("media", []))
+    if left < 300 and state.data.get("lists_told") != time.strftime("%Y-%m-%d"):  # normally several thousand
+        state.data["lists_told"] = time.strftime("%Y-%m-%d")
+        tg(cfg, f"⚠️ Списки мемов не обновляются, в запасе ссылок: {left}. Скажи Claude, чтобы проверил.")
     state.data["meta_usage"] = ((state.data.get("meta_usage") or []) + [
         [time.strftime("%Y-%m-%d %H:%M"), round(before), round(insta.USAGE), sources._list_calls]])[-40:]
     state.data["errors"] = ((state.data.get("errors") or []) + ERRORS)[-40:]
