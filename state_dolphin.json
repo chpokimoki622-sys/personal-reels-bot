@@ -369,7 +369,8 @@
   "ig/reelvaultru/18082055966456426",
   "ig/kazinak2026/18153612481543907",
   "ig/reelvaultru/18137324804499414",
-  "ig/wedmydblya/18092971091315087"
+  "ig/wedmydblya/18092971091315087",
+  "ig/wedmydblya/18118343971869176"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -741,7 +742,8 @@
   "33797eff9ff73233",
   "f0c1a8231ab8e3f3",
   "137363b1a1c1c103",
-  "0124ad8f1d130f0f"
+  "0124ad8f1d130f0f",
+  "595b3e1f3fa76727"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1080,7 +1082,10 @@
   "ig/black_stasik/18099874250166949",
   "ig/matvey_goshov/17975232063243756",
   "ig/krugooc/18043319324894708",
-  "ig/krugooc/18126712163057601"
+  "ig/krugooc/18126712163057601",
+  "ig/crugomem/18122215346026812",
+  "ig/wedmydblya/18133115845852264",
+  "ig/wedmydblya/18140882872670110"
  ],
  "posted": [
   {
@@ -3116,67 +3121,27 @@
    "media_id": "18142413244643441",
    "link": "https://www.instagram.com/reel/Dhc9J1ivwga/",
    "time": "2026-12-27 13:41"
+  },
+  {
+   "post": "ig/wedmydblya/18092971091315087",
+   "media_id": "18007930980010393",
+   "link": "https://www.instagram.com/reel/DhdEHnGlZNc/",
+   "time": "2026-12-27 14:41"
   }
  ],
- "runs": 350,
+ "runs": 351,
  "token_checked": "2026-12-27",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18121382758946617",
-  "post": "ig/wedmydblya/18092971091315087",
-  "caption": "POV: решил приревновать девушку",
-  "at": 1798379098.9022346
+  "cid": "18121398502946617",
+  "post": "ig/wedmydblya/18118343971869176",
+  "caption": "Когда пошел не по той дорожке",
+  "at": 1798382760.373673
  },
  "frames": [
-  {
-   "post": "ig/vikunyamil/18136480363738626",
-   "h": [
-    "d898d093030e31c1",
-    "99981838b023071b",
-    "c94d5c1cbcbe1c1c",
-    "44444c8c9c9c9cc8",
-    "f3cf9e1e6ecf8f1c",
-    "3fbcd833305c9efc",
-    "fecf70b4767d8c0c",
-    "7878fabc389f3fbf",
-    "62b0797934363231",
-    "2303a3849926c810",
-    "e164830101800c00",
-    "042010104498f870",
-    "12020c1d1c0e9eff",
-    "89e1030f19393c1c",
-    "834b41f03038fcbf",
-    "0383838387c1d189",
-    "38380a2e0f1ccc0c",
-    "635138181a1f1d1c",
-    "d81c020607070707",
-    "ffc089450d230501",
-    "181807ffe5868301",
-    "7370303133360fff",
-    "0d090f0f0e0ec6ff",
-    "b119191987875fff",
-    "898846474747833b",
-    "62686926303c1c9b",
-    "f272309e3773b193",
-    "1f03030300030303",
-    "3e7c3d2506040107",
-    "8080808080c0c0c0",
-    "30886432e6fecfd3",
-    "fcfffffef9e78786",
-    "189000208060707c",
-    "8f65fcf8e6c64301",
-    "2322fc7e7e002440",
-    "060e340d0fc7cb56",
-    "ff1818041408643e",
-    "f81f206ffa728100",
-    "feff00069b6f0500",
-    "0e31206068622020"
-   ],
-   "a": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiSgmllUk67Q1rUpV9SoZWc6mHorrXAVbpXRaWSUT1qwlXutp0lRerpvCLlpUJaNWJNuo1SqKVnJRpZS6aUqSWlU1qe2KtnWKGFVmqppahaR1dSrS861eW6py5WzclqqpZs2YUjWYSqq2o9FkYoVN2ppTTeItKxqLo+TTUucNrLrSrS0Sn9JIp2NZlKY6U2ZWXaqNXXVUKr3UUkq0N1OcKjk1eJtXi6nmxprblLRta04Ms2kMkoPdubKXTGWFjVjRqmQlqk9Z0qK1VmpKGtMtLZZaqq3dlW2KMDOVyEpWiuc1FWoundUlK9LUtJZEEmvJXVq2ZHOLrVm4PclJNalSkqwoXdSq9FVLulRFKltTu9WLKsytJHdTl6rRVamqtFXsIqVcWmllpBmP0pZWsqI="
-  },
   {
    "post": "ig/playr.ok/18105089825063831",
    "h": [
@@ -11721,6 +11686,60 @@
     "b9fbed7594341e2d"
    ],
    "a": "bLKJPNLqrZIku0tmixVW3bx4Mo3tAqybFEqTdUiWZOOAk5es6z3KVlbLrZWtp1TI43k4xkqLlZSEa0xrpkZzd267pOSFWlOQy8VYtrZ6aHP2xBTO6+EBGt4ipZWkvnvYlmJpVZMOZLVZ2ZsXKNyVLerZt3RdqZJb0aRmck2PuV5PtSUxuaYbyZRFUtXinKljVlNDmk7tJhup1FVNlrocp/U2K8/M01VkljgV49dVKrvdcYpOLYVW4KzVWKu11cbqmJXHHmPLJdHIasKKsR2zpQmXZldLK9pataXa0qcmZqFGVpqlnJqPSZsm1dApJ46UxqJpmzeeKXVWtJpiNCXMimPdsXRei06quTXw2INPSbNpH424VmHz2hSyq03UzpQSO3WsyfE46udLpAVcapa0WNGlLXXkuwGy88yEqWtBlMM0JsqZlNpUFavaNiVIVnXlKbCSNZXLYSuuUt2tKWeiWFZTqZwewYpmMh9ZkvUgFY/lWIrgSpVxR9XZLY7SM5VgmrZtnNpYq2MUTEsf1sk="
+  },
+  {
+   "post": "ig/wedmydblya/18118343971869176",
+   "h": [
+    "48381a1a42c08183",
+    "b93f3f2f27377373",
+    "b93f3f2f27376363",
+    "941797171733332b",
+    "4e8fcb0b0b899994",
+    "4f8f4b0b0989d81c",
+    "c313420222f787d6",
+    "a279f9e3c55540db",
+    "3979d93130311399",
+    "3cf0b80c03134983",
+    "c6e6368723839391",
+    "7831131b1b0e3736",
+    "8f961f376f3d5e2c",
+    "379f0f1b173bb316",
+    "27171f271f2f3632",
+    "e5a6030c050ecfcd",
+    "f3d32104832766e6",
+    "e969910242b66162",
+    "c2e2e4f4f3e3e7e3",
+    "8486040800229838",
+    "2713d294706169c9",
+    "e1e8c0cc82b624dc",
+    "6363e7831311192e",
+    "79e39391090945a4",
+    "d3e323111129ac2c",
+    "e3231111292c4820",
+    "8f4743271618b152",
+    "472331030a483828",
+    "e7e3f3d0d8983c6c",
+    "2f3478121c8fcfa7",
+    "6b3a363e9e8e4d66",
+    "9e260e0e0c1d1f27",
+    "2c664c0e0e1f8787",
+    "33b5644f49676372",
+    "7863372d9b9fcecf",
+    "18496c6c2e1b8bc1",
+    "494c9c383379e0f4",
+    "37273f6c60c0c668",
+    "485b1f9eccc0b0d4",
+    "ca6b1e1e4cc0b8d4",
+    "b4a539b182613028",
+    "d7f6668f0b0d4603",
+    "9e96b33d4d26320e",
+    "9898fc7436da733f",
+    "b7c5cb8ca072331e",
+    "d1b1f88c160386a3",
+    "cfe6a7777122260f",
+    "9e9c4e4de67371f8"
+   ],
+   "a": "mm1apbVQllK5/OO7BtdSramaBVGE5XExmtjmjiljaslLlpV0lSkKr3iUuqxFYZaabCPT3Lmt2mJqlGX7WlWyZi69tEPWLEl22ClLPHZCLY2V6UoXTfw2VpNDpKhxE7UWTtCzbIR2FInqAk9FQ2sLsn3drZXWtohlN9uM2Xtut7WNSFc17qTqXnXlmxSVqkpldjqlyGqlUUngtBdLjz5zZYyqdoWtDlOasZ5sIVNnydAzq37cpCHbTlZYpK7JllOhWWuUHGux4XMPTqK0XF1q8rWnsIZuw056ud++pHPxlAzTGMSZCS02xlo9bTva8AVLcp3186ZOD8fpKZZW/aFmQsRqWuXFutJ2a2U1FSnV1KJLwzNtvppvNUgCQ5rWjrmNXTor5xJL5bCETFMrxI5y4FK8pHLtB7S8QyzSGFvDMa0NGmcllClO07OZWpqZRsmd3HEzSpjyL11KZfeRIDFMsdxK6wQjbtn+TtEnfdiitoXL+HDO2thSmmZlTUu0WDunpA4tQdIyjM+ZpU8blu7bVJGNJGJpWrMkN5HauCUzVM3bUoY7TKQlVQ=="
   }
  ],
  "short": [
@@ -11816,11 +11835,13 @@
   "ig/reel_flux/18126024550924227",
   "ig/reel_flux/17960464827253790",
   "ig/moatdipamir/17951535552389593",
-  "ig/krugooc/18115237603908603"
+  "ig/krugooc/18115237603908603",
+  "ig/crugomem/17979179909948311"
  ],
  "short_s": {
   "ig/kinodavalko/17956930686036296": 13.46,
   "ig/moatdipamir/17951535552389593": 9.12,
-  "ig/krugooc/18115237603908603": 12.93
+  "ig/krugooc/18115237603908603": 12.93,
+  "ig/crugomem/17979179909948311": 12.93
  }
 }

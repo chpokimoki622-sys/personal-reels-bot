@@ -33,7 +33,8 @@
   "ig/wedmydblya/18106058834561292",
   "ig/gabrielriley590/17919071649462522",
   "ig/vikunyamil/18146638474501860",
-  "ig/wedmydblya/18137570194835447"
+  "ig/wedmydblya/18137570194835447",
+  "ig/kazinak2026/17873744565640664"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -69,7 +70,8 @@
   "79bce6e2e1f8791f",
   "6de33332b29b9acc",
   "cccc4cc3e0e1d960",
-  "57919387838d3323"
+  "57919387838d3323",
+  "f2f2e2f2f2d9c0e0"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -102,7 +104,10 @@
   "ig/moatdipamir/18007873571809570",
   "ig/krugooc/18138292408780942",
   "ig/vikunyamil/18109537462953183",
-  "ig/vikunyamil/18194461159401328"
+  "ig/vikunyamil/18194461159401328",
+  "ig/wedmydblya/18199426513394016",
+  "ig/wedmydblya/17870974557679947",
+  "ig/reelvaultru/18151528798569543"
  ],
  "posted": [
   {
@@ -302,9 +307,15 @@
    "media_id": "17984981520137348",
    "link": "https://www.instagram.com/reel/Dhc2b2Dh11d/",
    "time": "2026-12-27 13:41"
+  },
+  {
+   "post": "ig/wedmydblya/18137570194835447",
+   "media_id": "17916404805602811",
+   "link": "https://www.instagram.com/reel/DhdEpOrhrxa/",
+   "time": "2026-12-27 14:41"
   }
  ],
- "runs": 34,
+ "runs": 35,
  "token_checked": "2026-12-27",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -312,7 +323,8 @@
   "ig/moatdipamir/17950615215396011",
   "ig/moatdipamir/18125046305052728",
   "ig/gabrielriley590/18015106613763857",
-  "ig/chamel1x/18138636493800885"
+  "ig/chamel1x/18138636493800885",
+  "ig/crugomem/17991164976093481"
  ],
  "frames": [
   {
@@ -1763,15 +1775,57 @@
     "cac0a065f1395173"
    ],
    "a": "TYS1tiq53WBUd1WeKyGi16tPNGpaNakKVKBm+9SWO2CKyyrO0kjVldUzKzwyx2Xw1cxm2xUn6jitoBVHVVpqsZ04WqBq0zYohVdRnFggttwLP6rrFPnpWFUCEkZtmSu32M5LCpaucXPbiifF2nA1o6wkY9s5NUpqleGlVWuLVlpI6iUlsEVb2ZymLU1HVkapmb3mStSVqONSPq+eunWVmOXPWjU1Y8bSu5t1eSqto9ZKObFWWkimeFE1o6ZNW6JVxSnYaqv11Nza4SVLIZ6cYK0BWbzFz85BIjLrvNZTrC57s1yZtenNGmzmUkdJXoeWu5GobLL1VhpXr5uyrZlrU5CskLpaXWxHraZJs1pUpSpBizd5smQ3t8zUUzulHiqlUsPSXFnjkWJs1a2qSFYiKNZytc3aniWlJVS6qpsxJQX6+KUoXgbCaJ0jU9WqKlWXady6YsWWJNnLtavqXlNFqDK6lN8ug8vwRg41UdVs3kQKJqW5yaQlE1JYSjGVzivFWS02GIrOnVVmI6wheeYqS13L1HgXDfXEIr/lZDo7gpfWRg6hNVpLJVBKpTmYttjhSk/sSKyTW+2SKJJKJ54kt5TrNV2TCkvwVCWGbGEaGnuNpe9UY+raEdUt"
+  },
+  {
+   "post": "ig/kazinak2026/17873744565640664",
+   "h": [
+    "e4e8f9f9edef1b03",
+    "e4e8f9f9fcfa1303",
+    "9d8cade999b4b101",
+    "e5687939697c5f01",
+    "e568f9f9e9af3b01",
+    "e5e8f9f9f8b23601",
+    "e5e8f9b9e1e91b01",
+    "eee8f9fdc7b72f01",
+    "aea8797de5dd5d01",
+    "eae8fcfeacb61c0c",
+    "eae8fcfd8d4d4d01",
+    "eae8fcbd1d9dbd01",
+    "eae8fcbd8dbd3501",
+    "eae8fcfd8ded1d01",
+    "eaecfcfde5e53681",
+    "eae8fcfdf5fc3c81",
+    "eae8fcfdfdfe1f81",
+    "eae8fcfdfdfd1d81",
+    "eae8fcfdfdff1b01",
+    "e3ebcbf1e4e63303",
+    "baccc4c5989ec781",
+    "9e8ccccdb99c8601",
+    "9ea6e5ed8dd5d501",
+    "bad8cc8d6dada501",
+    "f2d8cca565cc8511",
+    "faf8fc9999b61626",
+    "fefcfc9ccdec0100",
+    "fefcfc1c959c0190",
+    "f6fcfc9c94bc0130",
+    "fefcfc9cc4ac0104",
+    "f6fcfc9cdcdc0114",
+    "f6fcfc9cdcbc0194",
+    "f6fcfc9cccbe0104",
+    "f6fcfc9cdcde0194",
+    "f6fcfc9c9cfe0134"
+   ],
+   "a": "rhG15EMznkqldGxCS7Ga62MkxLtcra1I31CSsiBEfm/HUpiTZUxaro11cWqepjvKQezHeYhbNKbPlbwUszRiamFtVtKTKtYKKWGpmW5WEzH2ttTaK6VqndVCnWNOtpYJ2x6pcoS0M0NRUuYpaabp2IVllbpLzTM2nFRjm3JSVbkqat3IKMsxdMapuVsKN8FIZezSWpSQmbdqXHNup+3YU81acq28pw81+NI9pjbkwWjKWTVbPKeftWH0pqzNidpSzzsY3zkz85KPNcfmrHxWnKnhozSPs5NBbL6J2ZMnZ1AUXyq6YWlH15gugh01Ql5rNN7OoPhSIeRkqZsbhhpjR938qsJw8aJ8dSWecFHrvNZN05ox"
   }
  ],
  "ready": {
-  "cid": "17931427488241188",
-  "post": "ig/wedmydblya/18137570194835447",
-  "caption": "POV: ты попытался заказать хот-дог",
-  "at": 1798379376.1023614
+  "cid": "17931441360241188",
+  "post": "ig/kazinak2026/17873744565640664",
+  "caption": "POV: заставляешь кота заниматься спортом",
+  "at": 1798382876.7847223
  },
  "short_s": {
-  "ig/chamel1x/18138636493800885": 12.63
+  "ig/chamel1x/18138636493800885": 12.63,
+  "ig/crugomem/17991164976093481": 12.12
  }
 }
