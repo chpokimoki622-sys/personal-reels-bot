@@ -1,0 +1,110 @@
+{
+ "used": [
+  "ig/kazinak2026/18162464341504041",
+  "ig/vikunyamil/18108630175973042"
+ ],
+ "hashes": [
+  "646ada69652b7b36",
+  "f6f0d08a2e1e9a9c"
+ ],
+ "rejected": [
+  "ig/vikunyamil/17909485008664028"
+ ],
+ "posted": [
+  {
+   "post": "ig/kazinak2026/18162464341504041",
+   "media_id": "18006467964020232",
+   "link": "https://www.instagram.com/reel/Dhdtqx-xM4D/",
+   "time": "2026-12-27 19:48"
+  }
+ ],
+ "runs": 1,
+ "token_checked": "2026-12-27",
+ "short": [
+  "ig/kazinak2026/18115986455579460"
+ ],
+ "short_s": {
+  "ig/kazinak2026/18115986455579460": 13.4
+ },
+ "frames": [
+  {
+   "post": "ig/kazinak2026/18162464341504041",
+   "h": [
+    "c6c8eecdcd56cf85",
+    "29d8c6c2eacd8dd7",
+    "c38d8bfac4c6eacf",
+    "c689c992d0ccc2cf",
+    "c48b9bf6d0ccc4cf",
+    "cc8e9296d1c9c4cf",
+    "c4c6c396f0c9c4ef",
+    "c6c38b53d0ccc6ee",
+    "c2a589fad4c6c3ee",
+    "c6849b97f489cce6",
+    "7bb67669dbd2c466",
+    "5b74666bd7d0ccb2",
+    "7f76696cd684c8e9",
+    "766d6652c6c9cdf6",
+    "346a5bd6c0cce2cf",
+    "b66bc3d2c4e6aead",
+    "363c66d2c6c1cded",
+    "f5f6bc24c2c4c965",
+    "f6f3d6366be2c4a6",
+    "f4f676f41a46c124",
+    "f67376d60a62c426",
+    "66f264565ac6c94c",
+    "f766dbd9d7c0cc66",
+    "0eb7316d4f40981c",
+    "c6629b9f9931b03c",
+    "0da3b1cd4ece9018",
+    "86f1f0e46a46d808",
+    "a6c653d8f6a62748",
+    "e13d7663699896a7",
+    "37e5d9dac3ccc8cb",
+    "b9c3e5da23e4ecc9",
+    "b733b568eaede9d3"
+   ],
+   "a": "q/FUuDJcjafrMLUpePJCa4lUdqrKsEbGSNsxlimo3mI0VYX1Y2o5RtKIJ8/kaFazWtirBClj3ZJJUrbFm3BSr2SWninrUCpjHZUWc6NsGpLlLJOlTH41oenTJiPp1ZYu31yBNFtL8damjWlz9oygRE27SF2nslLKl+daOEvRdTXlqirNSmMrqbX9XFCl8fOOXsa1OEh/6+nRsjZ+Q5UeOfmEOG7GSFF6jlVjOsyFWjqv1bE1Qsup5mtHQW6dkSkliMp2tKWj0k45EDOYhC5rbZJO2FKsFLerUlVJxrGyOdXSMkjNtZFrqKwyWzWlaluVpWwtEtYousytIg=="
+  },
+  {
+   "post": "ig/vikunyamil/18108630175973042",
+   "h": [
+    "e23011216d4f6f3f",
+    "e03015256f4f6f2d",
+    "e02001256f6f2f2d",
+    "e0b001252f6f2f2f",
+    "e0d8a1252f272f2f",
+    "c84889153626ac3c",
+    "d299214fc78752c3",
+    "9299af2f278f8e9f",
+    "90892f67270f2e2f",
+    "78e8682e2e2d2f2e",
+    "afa56c2c260f0f8c",
+    "b5712517271f1e1f",
+    "b030351727171e1f",
+    "b0f0711727171e17",
+    "b0f0731723971697",
+    "b870721733939796",
+    "b1b1733737239787",
+    "91b1733737233796",
+    "5f92733327378fce",
+    "4f3425332f0f8fce",
+    "591025a32f2ebfdf",
+    "db5929a62e2e3d1d",
+    "f35929a62e2c3d1d",
+    "325b2fe6cc8c9d8f",
+    "365c6c6e6e4ecfe7",
+    "365c6c7a6e4ecfe7",
+    "345cbcfc246cee64",
+    "345ca8dc342c6620",
+    "743c78d8346c6421"
+   ],
+   "a": "0w154lkdtGKjulpX1iyv4FXL0IKrXS03eX2GsJzCorIDXVpK6lWtqnIGs4lae1EWrrmUUsmN0uItlXJWmkrOqcVYLaXaSjOF2+VkN2sptsKSXi4hLF1bk6V981JJuSU9tEpLjVmxpk41Mku9Ca/LUjDSqaUmfJlLWlJkZ7SY12YpqeVatg5Kqd1UbLWyW4kte+LMgqG7v+RmjAo1a+I1vdSa50QZuSTsy1GUsjqnix0yXm+j0kittNwKo/0ji1hjtXBLq+VI0lg1ttZKe5qytrVaScWyTc6zNVasqcMyWsQ="
+  }
+ ],
+ "ready": {
+  "cid": "18143770213584923",
+  "post": "ig/vikunyamil/18108630175973042",
+  "caption": "POV: приехал в лагерь с пацанами",
+  "at": 1798400942.9363413
+ }
+}

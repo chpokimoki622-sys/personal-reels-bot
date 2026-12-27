@@ -298,7 +298,8 @@
   "ig/gus_krug/18131469689488402",
   "ig/wedmydblya/17942381628126399",
   "ig/yavkruge/18341376655262238",
-  "ig/reelvaultru/18421412419092611"
+  "ig/reelvaultru/18421412419092611",
+  "ig/wedmydblya/17949432891391119"
  ],
  "hashes": [
   "181c181818183c30",
@@ -599,7 +600,8 @@
   "f0aeac8daea686c4",
   "5b4b1b9e1e7b3b1f",
   "e43a717cfcbcbcb0",
-  "3319ccd0e0e0e863"
+  "3319ccd0e0e0e863",
+  "696939894969191f"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2638,71 +2640,23 @@
    "media_id": "18120029198521658",
    "link": "https://www.instagram.com/reel/DhdfqCJg0_3/",
    "time": "2026-12-27 18:41"
+  },
+  {
+   "post": "ig/reelvaultru/18421412419092611",
+   "media_id": "18029539799973947",
+   "link": "https://www.instagram.com/reel/Dhdmps8s5hi/",
+   "time": "2026-12-27 19:41"
   }
  ],
- "runs": 324,
+ "runs": 325,
  "token_checked": "2026-12-27",
  "ready": {
-  "cid": "18008901986840354",
-  "post": "ig/reelvaultru/18421412419092611",
-  "caption": "Когда энергетик ударил слишком сильно",
-  "at": 1798397205.3374875
+  "cid": "18008912765840354",
+  "post": "ig/wedmydblya/17949432891391119",
+  "caption": "POV: объясняешь друзьям мем",
+  "at": 1798400785.685725
  },
  "frames": [
-  {
-   "post": "ig/playr.ok/18104106482393235",
-   "h": [
-    "e000309ce0e2c252",
-    "8241381c28264243",
-    "9202181c34264041",
-    "8602511c38260241",
-    "a422101c18260241",
-    "c9c8d8c8d0c8d0f0",
-    "98f071f0bfa778fe",
-    "d9c343400707c2c9",
-    "e598602018885819",
-    "86031113e3909282",
-    "8503018383838301",
-    "830e1c10e3838701",
-    "ce0e1f57060f3f1e",
-    "cd0e1f1f270b071e",
-    "a7034f0f392b0107",
-    "d10b0b873925000f",
-    "d90105471b130003",
-    "d90105430b030009",
-    "d90105430c010001",
-    "712333074e080521",
-    "3133336769010220",
-    "3033332748000320",
-    "2049c273a8221201",
-    "2463d0c064641000",
-    "e90943464d032705",
-    "e909034305074606",
-    "e90903436e390304",
-    "e909034367212306",
-    "e10d054322210607",
-    "e009034303032605",
-    "2125050c28313103",
-    "41091d1c38391b07",
-    "f8f8787e76c38383",
-    "0c1f929098901422",
-    "a78fffff78288100",
-    "2767f6fdf3ad821a",
-    "e1f1e0e2ff7faff3",
-    "1e3e3e765de3a268",
-    "0f1f0f1b68d9d010",
-    "868f9f9f2ca9e800",
-    "0c1f1f9eaeeac000",
-    "0c1f1e1ebe32a000",
-    "3c3a3f7d3743830f",
-    "c5c7870b0b194000",
-    "90b1b1c308091000",
-    "0c8c08400401c840",
-    "0c4448e00221c402",
-    "f09840c0e0f0f072"
-   ],
-   "a": "dNGYMmYl19lYN7ROpypvWZm6TJW2ZF34JgVbfa3StuJbHcpISrSxubHiSRW3T2WrpLYmStOGbPFWW1tl0eCmGrdkcqGyHGBnzdhhsJZjnDlSUlOtqI0maremxgo0VVKVrOJ3HZMyamOVoFtdCbdkmLfhxlbJyWIqNqR80h0XiU/T3mw5pMZW01LanKGbX+myRGUbOE6k7Q6Wd+Sp81K/Wkysq40WqasraxyU0N7CdnVFWCsrlOCsyVu5Wca2Rvk8UvSsGWmj1mw1k7mck24uT9HkkiOielidTE2zorVeWF1LjbJqrNGm1lZN2SrjOkqWFsm0Idk+Tce1Sxa1U79xOepWrazKTHdzuSysRlOwRV0r+F1iqYvndJy5Sg/WOya80YRvzJRzPSvOSKuVTDM6r1nhtl6lDGhhT9e2HUIuUdQWK7ykxTma8idJWSPYtmStJ8PZeVbTfcSqThTRnYpZXcqjs6o4lUxZo7xYIj9XUGaiqkpVUWxjkq2ydqVLWdtKrcYS+cs+bY+iXFWxVKMrX/RataCK3vYs"
-  },
   {
    "post": "ig/krugooc/18647744842025875",
    "h": [
@@ -11796,6 +11750,60 @@
     "4e31038606464456"
    ],
    "a": "VKVbHLjS1lNrJGStiSJaVLUNI0XWcq2KW3WriZVC461OCzG13O5q9JRiTw5Fm6Z8qcK0UVvVJa+qJqn0TGM0nEvL0ygpM5LSZcmuTjZSM6pKmaQl2V1jiptNTK9lsPKrU2wmmdn51Uqkok1stp1ryxmnvVjXc4qtZF3WUqldpIRaSMU3Leb3SQgXpHK5zFu5qMZWMSAc9dmOplzak1F0eVeVqiuamnV1aeVbTawyk6NZJapLtZWvlKijKYxCKlVrOI+qUNaMTRK+tqrE1nxlKqN7Weo5p7SUTEu2tKvaiU0xKpYDX1AgJbbIndYryfQ00sdye8qiqU4q1JSt0ZYLDxN/MWfMmPqSxMiNJJYxevZ4kkYvpESZ59YRKb7FRqtNNryYpbVO0ks4964GQoixVddcsuYdh0i5p1YbJeomc1tVro1OklOltEbJ2yO53UX+LpjnayVVmup4Y1lso5uIuVMlUarONDWZIkY="
+  },
+  {
+   "post": "ig/wedmydblya/17949432891391119",
+   "h": [
+    "c848581a64c08183",
+    "cc786888d8c9ad30",
+    "c8786888d9c9ad30",
+    "c8586888d9c9ad30",
+    "c8586828d8c92d30",
+    "c898a848c9a92d30",
+    "ccecccccdc992d30",
+    "7cd9992202044d29",
+    "f9b9933700050d29",
+    "fbfbb2260601452b",
+    "726346af87c7cf1d",
+    "b126642021291f83",
+    "3126643421391f83",
+    "3167e42421399f43",
+    "3127242421391b83",
+    "3167646421391b93",
+    "2167602421393f83",
+    "3163603031391d83",
+    "2123607031291d93",
+    "3143626461593d93",
+    "9923222421393993",
+    "23c6444941233b86",
+    "9123226061793d83",
+    "1963303031191d93",
+    "3163223020391d93",
+    "f1e3623030393d93",
+    "3123c21410393d93",
+    "31e3023020393d93",
+    "e163623020491d93",
+    "f163423420213d9b",
+    "3133127030381c9d",
+    "10e3733030303c19",
+    "3063633010303c19",
+    "30e1717230303c9d",
+    "4823737032300c9d",
+    "32e3637072303c1d",
+    "92e1e17072f0383c",
+    "12b1f172b0f0783d",
+    "30b1717270307c3d",
+    "3011717270707c3d",
+    "3113707070307e3d",
+    "3011713270307e3f",
+    "3011713270307c3e",
+    "3211513270383c3e",
+    "9251313271787c3e",
+    "9251313271783c3e",
+    "3ae1513231383c3e",
+    "3a91317271383436"
+   ],
+   "a": "pFBbrSyht8VSGqlGpNTCT8m4WdysM1MzvMzNq1Jin5FhFuouFJZ5YyoeVeGYVWPO1Xm8lkJGoOsDvHheIjOVo8lMEqs5sF1cpZHLSx62JLqaUWoMFbZt7OTcGmvLVqm1rHF1m1dDq7NRvNLiCEnJiywbllapBgTgSNrDLLe8nYVT2eWmSEhbnDRzvsKTqWP5Bn8fj7G8aLmmQhtFpJkSN8b5ZlDZCLO0WlZsy9Tpb1A0MkitrvK5Qrefa9SWccilWkq3pVE+phpuNZXsSJlKbbTSU0JnvEgXRcaz8pxFLjyF0ljFsUquskwvU52j8H1ImySkRVurRlitRUgqEh1M1bnUTi27wVYdaXqn0tMJNj3bcM3CGk0ZzaYyy8ipZeSShm26tnwEsUresmwvE13emSvK5dF4RrEHEtxLKC8lZLK3wJHkTrtNnrZQpEFJtac2uFc23LcgW0NZB+XytqYTbyuYV5NFZ+mYbGBaTqyPtqRzWKxH2nhIvZq1ZkYxSqa1hYxqlkqsy+xHNXSVPVo="
   }
  ],
  "short": [
