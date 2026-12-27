@@ -34,7 +34,8 @@
   "ig/gabrielriley590/17919071649462522",
   "ig/vikunyamil/18146638474501860",
   "ig/wedmydblya/18137570194835447",
-  "ig/kazinak2026/17873744565640664"
+  "ig/kazinak2026/17873744565640664",
+  "ig/kazinak2026/18072425894780017"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -71,7 +72,8 @@
   "6de33332b29b9acc",
   "cccc4cc3e0e1d960",
   "57919387838d3323",
-  "f2f2e2f2f2d9c0e0"
+  "f2f2e2f2f2d9c0e0",
+  "e1e463e3fec4c6e8"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -107,7 +109,10 @@
   "ig/vikunyamil/18194461159401328",
   "ig/wedmydblya/18199426513394016",
   "ig/wedmydblya/17870974557679947",
-  "ig/reelvaultru/18151528798569543"
+  "ig/reelvaultru/18151528798569543",
+  "ig/crugomem/18085614218767576",
+  "ig/crugomem/17922692409506569",
+  "ig/crugomem/17906394966610834"
  ],
  "posted": [
   {
@@ -313,9 +318,15 @@
    "media_id": "17916404805602811",
    "link": "https://www.instagram.com/reel/DhdEpOrhrxa/",
    "time": "2026-12-27 14:41"
+  },
+  {
+   "post": "ig/kazinak2026/17873744565640664",
+   "media_id": "18125977991079204",
+   "link": "https://www.instagram.com/reel/DhdLUigBDuo/",
+   "time": "2026-12-27 16:41"
   }
  ],
- "runs": 35,
+ "runs": 36,
  "token_checked": "2026-12-27",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -1816,13 +1827,51 @@
     "f6fcfc9c9cfe0134"
    ],
    "a": "rhG15EMznkqldGxCS7Ga62MkxLtcra1I31CSsiBEfm/HUpiTZUxaro11cWqepjvKQezHeYhbNKbPlbwUszRiamFtVtKTKtYKKWGpmW5WEzH2ttTaK6VqndVCnWNOtpYJ2x6pcoS0M0NRUuYpaabp2IVllbpLzTM2nFRjm3JSVbkqat3IKMsxdMapuVsKN8FIZezSWpSQmbdqXHNup+3YU81acq28pw81+NI9pjbkwWjKWTVbPKeftWH0pqzNidpSzzsY3zkz85KPNcfmrHxWnKnhozSPs5NBbL6J2ZMnZ1AUXyq6YWlH15gugh01Ql5rNN7OoPhSIeRkqZsbhhpjR938qsJw8aJ8dSWecFHrvNZN05ox"
+  },
+  {
+   "post": "ig/kazinak2026/18072425894780017",
+   "h": [
+    "1ec4cc98387cecc7",
+    "ef6fd7db9f3c9c1e",
+    "71380e0c1cf03234",
+    "716170b2733b3fa0",
+    "06c6c543caceecfe",
+    "816163d27173733e",
+    "b0e4981ad48ecece",
+    "7f7c9bf1415c3c1c",
+    "f1715b69ed68d850",
+    "1f9b9991c183e1c8",
+    "3071d3301c6ecc3c",
+    "3002a68636173b38",
+    "3a1b17b6b7fffbf1",
+    "c6a7226e6d6c7a1c",
+    "f04c8d499d5d7fe3",
+    "deef6be7cf879e1c",
+    "8ece5e3e341c4e07",
+    "eded70b1dc6c58e0",
+    "92c062d0d9f19084",
+    "d2da4262b9e3b185",
+    "959dc367b2f6e781",
+    "e3b5914372a6e703",
+    "2b2b83cb6686e743",
+    "4b59898be786e341",
+    "5b6b8b93a6c76321",
+    "d39383e786c76301",
+    "3613313160607119",
+    "e8280cf2a086868e",
+    "e2bcbafa73b08806",
+    "c667636a6eccfe76",
+    "0c8ccac6cdcdacee",
+    "86cce56b6ac6ccd7"
+   ],
+   "a": "VrNBKcKqOTWy0VaqLTbp1VQI1B1Jota0otmUIcmxq1hUpirHq0VULXQeO4eaGWzHreI0PZOzdIxbJoLaNd1aaIkyN7t8WirNVWNpNlXN5hqWkWXUWie7Y2kllNtpNpSMKrftbGJJlJK64Rl/pZfmxFnWH6mOGe1oSs/apzc0sZlsa1fhzs4wVV06Z9GyVlKtSKnuIrMkTVsXVrC62tRlJ5polaRsW0ptJ+tq4l2okl2kXGuj1gg4WWl7hpTGTmfrMXVazmg1ti59GDK3adXJs7a7VFirRY5kcPFlGYpPQ8q9NhW0T0uYsKHiYxNeIaTwWx9Kjk1h1tyhuouF"
   }
  ],
  "ready": {
-  "cid": "17931441360241188",
-  "post": "ig/kazinak2026/17873744565640664",
-  "caption": "POV: заставляешь кота заниматься спортом",
-  "at": 1798382876.7847223
+  "cid": "17931471951241188",
+  "post": "ig/kazinak2026/18072425894780017",
+  "caption": "Когда съездили отдохнуть",
+  "at": 1798390201.2207477
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
