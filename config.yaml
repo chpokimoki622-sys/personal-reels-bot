@@ -249,7 +249,7 @@ profiles:
       min_views: 10000
       then_sources: true
       min_age_days: 2
-      channels: [momo.vkruge, delfi.vkruge, panda.vkruge1, gazelle.3149066, slonikvkruge, rubiiiish6,
+      channels: [momo.vkruge, delfi.vkruge, panda.vkruge1, gazelle.3149066, slonikvkruge, rubiiiish6, gururu503,
                  dinosaur.83103180, hamster.8580494]
     hashtags: "#2koda"                     # обязателен по регламенту 2koda
     post_captions:
@@ -370,6 +370,34 @@ profiles:
       - "友達に送ってあげて😂📲"
     post_hours: [11, 14, 17, 20, 23]         # 5 роликов в день — в запуски 11:40, 14:40, 17:40, 20:40, 23:40
     paused: true      # 26.12 по просьбе владельца: выключен, вместо него будут другие каналы
+    every: 1
+  # 27.12: пятый аккаунт брата — «Лис в круге» (Instagram @gururu503). Новогодний баннер Playerok (до 10.01),
+  # 10 роликов в день по просьбе владельца. Пока Instagram не привязан к странице Facebook, канал тихо ждёт.
+  lis:
+    name: "Лис"
+    instagram_user_id: "17841417547674700"     # gururu503
+    backgrounds: backgrounds/lis             # свои фоны: осенний лес, северное сияние, зимняя деревня, водопад, озеро
+    cover_file: brand/lis_cover.jpg
+    cover_url: "https://chpokimoki622-sys.github.io/covers/lis.jpg"
+    ad_banner:
+      file: brand/playerok_ny.webm
+      alpha: true
+      scale: 1.0
+      speed: 1.0
+      anchor_y: 333
+      screen_cy: 360
+    min_seconds: 13.5                        # баннер 13 с должен пройти целиком хотя бы раз
+    post_captions:
+      - "今日もキツネくんと一緒に笑おう🦊✨"
+      - "最後まで見てね👀🔥"
+      - "これは笑うしかない🤣"
+      - "キツネくんの今日のおすすめ動画🦊🔥"
+      - "思わず二度見した…😳"
+      - "毎日更新中！フォローしてね🦊"
+      - "あなたならどうする？🤔"
+      - "友達に送ってあげて😂📲"
+    post_hours: [10, 12, 13, 15, 16, 18, 19, 21, 22, 0]  # 10 роликов в день — 10:40, 12:40, 13:40 … 22:40, 00:40
+    paused: false
     every: 1
   # 25.12: четвёртый канал владельца к Момо, Дельфи и Дракоше — «Панда в круге» (Instagram @panda.vkruge1).
   # Новогодний баннер Playerok (до 10.01), 10 роликов в день для начала.
