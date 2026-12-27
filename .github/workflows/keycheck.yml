@@ -1,0 +1,25 @@
+name: keycheck
+on:
+  push:
+    branches: [keycheck]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - run: python tools/key_check.py
+        env:
+          BOT_CONFIG: ${{ secrets.BOT_CONFIG }}
+      - name: Result (yes / no per channel, nothing secret)
+        if: always()
+        run: |
+          mkdir -p /tmp/res && cp key_check.txt /tmp/res/ && cd /tmp/res && git init -q && git checkout -q -b keycheck-out
+          git config user.email bot@users.noreply.github.com && git config user.name bot
+          git add -A && git commit -qm "keycheck" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" keycheck-out
