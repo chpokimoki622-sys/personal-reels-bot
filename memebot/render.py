@@ -53,9 +53,22 @@ def _circle_png(d, path):
     big.resize((d, d), Image.LANCZOS).save(path)
 
 
-def render(src, out, banner_mov, banner_info, caption="", round_video=None, work=None, background=None):
+def _ring_png(d, width, color, path):
+    """A coloured outline around the meme circle; it covers the circle's edge by 2 px, so that no gap shows."""
+    pad = width + 2
+    size = d + 2 * pad
+    m = Image.new("L", (size * 4, size * 4), 0)
+    ImageDraw.Draw(m).ellipse((8, 8, size * 4 - 9, size * 4 - 9), outline=255, width=(width + 2) * 4)
+    img = Image.new("RGBA", (size, size), color)
+    img.putalpha(m.resize((size, size), Image.LANCZOS))
+    img.save(path)
+    return pad
+
+
+def render(src, out, banner_mov, banner_info, caption="", round_video=None, work=None, background=None, ring=None):
     """Meme in a circle over a slowly moving background picture (Minecraft-style landscapes);
-    the Playerok banner loops at the top. Without a background picture, the blurred meme itself is used."""
+    the Playerok banner loops at the top. Without a background picture, the blurred meme itself is used.
+    ring — {width, color}: an outline around the circle (config: ring)."""
     dur, vw, vh, has_audio = probe(src)
     work = work or out.parent
     ar = vw / vh if vh else 1
@@ -85,6 +98,12 @@ def render(src, out, banner_mov, banner_info, caption="", round_video=None, work
     vf += (f"[0:v]{crop},scale={d}:{d},setsar=1,format=rgba[sq];[{mk}:v]format=gray[mk];[sq][mk]alphamerge[fg];"
            f"[bg][{sh}:v]overlay=(W-w)/2:{cy - 30}[bs];[bs][fg]overlay=(W-w)/2:{cy}:shortest=1[v1];")
     last = "v1"
+    if ring:
+        pad = _ring_png(d, int(ring["width"]), ring["color"], work / "ring.png")
+        inputs += ["-i", str(work / "ring.png")]
+        vf += f"[v1][{idx}:v]overlay=(W-w)/2:{cy - pad}[v2];"
+        last = "v2"
+        idx += 1
     by = banner_info.get("screen_cy", BANNER_CENTER_Y) - banner_info["center_y"]
     vf += (f"[1:v]setpts=PTS-STARTPTS[ban];[{last}][ban]overlay={banner_info['x']}:{by}:shortest=1,"
            f"fps=30,format=yuv420p[v]")

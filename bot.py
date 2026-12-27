@@ -378,7 +378,7 @@ def make_memes(cfg, state, want, cache_state=None, own=False):
         bg = random.choice(bgs) if bgs else None
         render.render(src, out.resolve(), ban, info, background=bg,
                       caption=(verdict.get("caption") or "") if cfg.caption_on_video else "",
-                      round_video=c["round"], work=work.resolve())
+                      round_video=c["round"], work=work.resolve(), ring=cfg.ring)
         meta = {"post": c["post"], "views": c["views"], "caption": verdict.get("caption") or "",
                 "funny": verdict.get("funny"), "seconds": round(dur, 1)}
         (OUT / f"{key}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -103,6 +103,7 @@ max_seconds: 36        # Instagram через API отклоняет почти 
 min_funny: 0           # берём все подряд (ИИ проверяет только запрещёнку: рекламу, 18+, политику, наркотики, насилие)
 posts_per_run: 1
 caption_on_video: false
+ring: {width: 12, color: "#1E6BFF"}   # 27.12 по просьбе владельца: синяя полоска вокруг мема (толщина в пикселях при ширине кадра 1080)
 banner_paths:          # баннер Playerok по их регламенту
   default: "/MP4/Стандартный баннер/instagram1.mp4"
 backgrounds: backgrounds
