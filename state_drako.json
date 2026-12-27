@@ -296,7 +296,8 @@
   "ig/bersokrug/17927107830224743",
   "ig/reelvaultru/18095213411288476",
   "ig/gus_krug/18131469689488402",
-  "ig/wedmydblya/17942381628126399"
+  "ig/wedmydblya/17942381628126399",
+  "ig/yavkruge/18341376655262238"
  ],
  "hashes": [
   "181c181818183c30",
@@ -595,7 +596,8 @@
   "d4ac3c9c9e2b99d8",
   "1c069eb27cfcdc87",
   "f0aeac8daea686c4",
-  "5b4b1b9e1e7b3b1f"
+  "5b4b1b9e1e7b3b1f",
+  "e43a717cfcbcbcb0"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2622,56 +2624,23 @@
    "media_id": "18097696295697741",
    "link": "https://www.instagram.com/reel/DhdSFDypDjH/",
    "time": "2026-12-27 16:41"
+  },
+  {
+   "post": "ig/wedmydblya/17942381628126399",
+   "media_id": "18238216582324039",
+   "link": "https://www.instagram.com/reel/DhdZL38hjwu/",
+   "time": "2026-12-27 17:41"
   }
  ],
- "runs": 322,
+ "runs": 323,
  "token_checked": "2026-12-27",
  "ready": {
-  "cid": "18008876546840354",
-  "post": "ig/wedmydblya/17942381628126399",
-  "caption": "POV: Ведут на сюрприз",
-  "at": 1798390145.8654354
+  "cid": "18008890445840354",
+  "post": "ig/yavkruge/18341376655262238",
+  "caption": "Когда тюнинг вышел из под контроля",
+  "at": 1798393538.2748508
  },
  "frames": [
-  {
-   "post": "ig/smeshnyavki.01/17899959597411116",
-   "h": [
-    "f4f0b2b0383edcfa",
-    "7a66e4f0ece8e8a0",
-    "ccccc0c8d9d06062",
-    "dcfdfd7d7f746e3f",
-    "f01c202628f89081",
-    "7e93c4cc4887c4e0",
-    "9b80c6cc440da0c9",
-    "00b3878a89c444c8",
-    "318b8035018a9250",
-    "018544164a8b9350",
-    "058556064a8b9398",
-    "238454064a83935a",
-    "2a0c44040a8b93b0",
-    "0a08452c0a03b3f0",
-    "0a084d2d981323a0",
-    "0b0a892d959722a2",
-    "154c8b6995942622",
-    "3514127b01b42666",
-    "c515109b5b282646",
-    "c515149b5b282646",
-    "15141b5905352646",
-    "b432db1b696ccee4",
-    "ce1e1434084ae060",
-    "16222c16509bb0e0",
-    "2927b615501d99e4",
-    "2935b622680d8de0",
-    "2817d22a688ccde0",
-    "1b11961bac4de0f8",
-    "678b021a4dace0f0",
-    "678b0a1945a5f070",
-    "678f0e0bc5a5d0e2",
-    "678f0a0bc5a5d0e2",
-    "6785021105a69d8e"
-   ],
-   "a": "LrOSmSndXeJlH7oOxXDqqRTcpSfC6U2TYka5idZt0oAx01y99HI0hdV0K6uJi3ZWinSXmmzLOQuOJCIknUJkmdvmpWrqFJbrrZ0Qn2tSM4VNYbImlNhKipRqsTW5Ni7VA2sxJkmRtoxMuptJS+OytcSYw3ZpSVarmHXOValVlJR882NquRUetYdo0+ikR2J2PbnaWpTVOmZmqskNY9s4NY9uY0vDnZXWTFKqZlar5cqstZ2fOGiIifeWfSQHZaJcaDoVp2pKfbSrWnTTt+WbWs6NOKmTnufWedCOYkM0JZuiIlWTXW++dEyqvUcYqXOahtR7NjlFzaqkXDamcFoRJmuxUpI="
-  },
   {
    "post": "ig/kinodavalko/17907416679671873",
    "h": [
@@ -11736,6 +11705,55 @@
     "1e1b9294b5b3b7b3"
    ],
    "a": "iipWr6RSrZylLFJRW+KrRa2YVkol1VPLUixlJZpYkqh0VumxSmVps1TISzYW6aRWVYrJZKILyyWVEKLqXNWwHZWxrlbAi64z0vJNB71NFTPkkpvE0gZSqpZZJZQpDdrjeNCmHSki1nmszFO9kWIp8ULvWB2kWMkm0lk7QqWkieY0i+dGyjAxpGGWnFpayackHNOjtIQJ8yaO21mJdq3FZZxRSyqxlTosbNcXFIpqlFFLrRPT6bg2RZSYJk1r1tpiOSnWlirqo2FhDJaSTOOhrsvJHN9vcOMiVNtW0YavqWBbZRVja94cmaWwVk5b2pQybi2dY1LeGM2tilMm21ZOraVYSNIyMamOVkFSarnXoCyZolzNJRnOYvMkMV5U68+cvXJMjMOXKbW1kNlKZmlPSjKlubpzhs57cI2bh4YySq+pXJv1rZJjqfJSR56YSmMljKVxundEDrXnyqwKlpkx2W+tWnTUmivV02rcpE4mG6shlbFZ1KqbVGylbm8KliXBlEqbNCEVzFRaqlyra5rWqmlHy52+yNCybm3W4geVLEaRbi1xOJVTbLRSSbVsaaqWE0vKtFkrtNRLKg=="
+  },
+  {
+   "post": "ig/yavkruge/18341376655262238",
+   "h": [
+    "0ecdce4f3b333933",
+    "988f8fce3e363626",
+    "4c7273333339393c",
+    "4763259c0c8d999b",
+    "b1b1dacec64ecce4",
+    "a3b28e8e8ccec7e1",
+    "c0c8f0d058606306",
+    "4646e6727c7e7c78",
+    "474766677b7e7e3c",
+    "2939393d1e8f1f1f",
+    "dae6e2fecfe5b7f3",
+    "7693939bd9706181",
+    "3c7c1d1939408180",
+    "8c9c3c0c0c0c8810",
+    "bdb7a6e7073603c7",
+    "bd77a2e7072763cf",
+    "6d77e0e707b333e3",
+    "5c36e6e7063663e7",
+    "5ef6e4e706b61347",
+    "be77e2c706b653c6",
+    "7ee7c8cf26664b4f",
+    "beb7b0b747c68306",
+    "fcb7f01f0ec7c345",
+    "3cd7c06747c78385",
+    "fcb78a9f0eb23365",
+    "fc57e0e76e66c287",
+    "fc3770676766c685",
+    "dcd7e8e76666c687",
+    "bc3760e706ac1a53",
+    "fc7760c706b61252",
+    "dc97b0e746ac1852",
+    "fa9d98df07334386",
+    "cf4d58cf06664386",
+    "cf4d6ac766c6930e",
+    "dd0faac72646430e",
+    "9d8e6ac70626434e",
+    "bd2c6ae72626438e",
+    "bd8ceec72766ca86",
+    "79959e8d4fc2c305",
+    "f955cccd2f266345",
+    "cd0d58d7064e4305",
+    "cc8dc8d726664b4f",
+    "cc6d6c6786969346"
+   ],
+   "a": "kLNVzSopEpO1VE1y85JsqZXaYacqR5K44xnMzhf1rmtVilM1PSwHZ7iSZ9tOYjNVxauatA3X5ix42jU1qlSSW8fKWXViq12kq1lCoiUXZOnRRp4Uidx6s25iZ2IezyIxjqfV0k7J7yzMUrMsGMeSPOUxarYzWaDRcxL1shaNmmbKqGUXhGy7KpKVNF7b5mWhLl2RakjtTaVSmuiylUadsGNRa3JZqFVxplb4ugmqpBwccRUl+tpTMiypSa6iV4eWaG1rq5SaVnWVVKbpSrqtTFHytl3TlaViWqnq6qiptVJMXCajddSDram5TE7aUUcqKZoWdfWQS8I8pdZNqVJbmKqqVUWzFczMrW1SE8basaZy20q9pWzKUk2nqinU3rs5UqPobE2pNl9YKTIXobZUW1pFpTKnqJofberSkOVsui9Wqkl15ciftCJPIDl1qCVHkpjLtJ0rm0yl1GIp"
   }
  ],
  "short": [

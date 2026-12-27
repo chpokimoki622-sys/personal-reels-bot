@@ -400,7 +400,8 @@
   "ig/wedmydblya/18670136227007700",
   "ig/wedmydblya/18013939103785759",
   "ig/vikunyamil/18110364866521407",
-  "ig/kloperisos/17876804970647688"
+  "ig/kloperisos/17876804970647688",
+  "ig/kazinak2026/17915059425514098"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -804,7 +805,8 @@
   "635b7f7f6c707917",
   "7cbcf6f6b6bc2d17",
   "06010060a0f9e0f4",
-  "d9dbbd3c18781107"
+  "d9dbbd3c18781107",
+  "f8f2e36924cde737"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1250,7 +1252,8 @@
   "ig/krugooc/18117669269303887",
   "ig/krugooc/18109278347528116",
   "ig/kloperisos/18139437871707634",
-  "ig/kloperisos/18011720063793914"
+  "ig/kloperisos/18011720063793914",
+  "ig/kazinak2026/18467788291184310"
  ],
  "posted": [
   {
@@ -3405,68 +3408,23 @@
    "media_id": "18355135744282341",
    "link": "https://www.instagram.com/reel/DhdRjobpFCm/",
    "time": "2026-12-27 16:40"
+  },
+  {
+   "post": "ig/kloperisos/17876804970647688",
+   "media_id": "18126563384082361",
+   "link": "https://www.instagram.com/reel/DhdYsaNwOAK/",
+   "time": "2026-12-27 17:40"
   }
  ],
  "token_checked": "2026-12-27",
- "runs": 354,
+ "runs": 355,
  "ready": {
-  "cid": "17962109664055818",
-  "post": "ig/kloperisos/17876804970647688",
-  "caption": "Когда бабушка передала орешки",
-  "at": 1798389895.9458337
+  "cid": "17962124979055818",
+  "post": "ig/kazinak2026/17915059425514098",
+  "caption": "Когда друг устроил истерику",
+  "at": 1798393391.0285811
  },
  "frames": [
-  {
-   "post": "ig/kazinak2026/17973293385183754",
-   "h": [
-    "b9e1e1e5c37969db",
-    "79e1e1e7f97169db",
-    "79e1e1c3d97ceccc",
-    "e1e165c358746ccc",
-    "e1e1e5d139b99878",
-    "e1e165c1b9f9fabb",
-    "e1e165c3f1f9b9b9",
-    "e1e165d1f8b8b8b8",
-    "e1e1d5f3f3d27270",
-    "c3c3c2c6e686c2c8",
-    "c3cb96b6eecce424",
-    "1ffee2c4c672381c",
-    "3e18183020200000",
-    "1636342bd4a9badc",
-    "e060b030c0400008",
-    "1a1c3e1e0e001080",
-    "49c989193b2b899a",
-    "c5e32998189898c7",
-    "0e06849c58383a3a",
-    "3c1b31311959f9fb",
-    "2c2c09391446eeee",
-    "161c041819a3e765",
-    "1616049898ac6c6c",
-    "1616049c88907464",
-    "1616049c88f27076",
-    "0b0a06cccc0a1212",
-    "828063638312948d",
-    "e0c1d6d6c2c1e2a4",
-    "303032bebc781851",
-    "381c1a1e1c981820",
-    "1818161519b0b9a5",
-    "18101c161998b238",
-    "3030383632383032",
-    "3038383436303038",
-    "3068683464303170",
-    "7060686c64303070",
-    "3060202860306876",
-    "3030303836706076",
-    "3830143a3a303032",
-    "3838181232123432",
-    "3838381432163662",
-    "3838383c36363466",
-    "3038383c36362466",
-    "3030383636326466",
-    "3030383636326466"
-   ],
-   "a": "bFNyK7XcaCfTzCay1aQ2GbFS4qEtTpEF7Fsz+pu1rc6kOjrUbKZZ0VaxS26OiZKeqSAo5WU4U1ONL9ZCVLWtHCsduYraOoWtzH62Sna1K+NZQSqkLxXFmLt0QyJa5XaCpPLMNcOYtoYZg9Xiqlzmrlsztqq3EMm1UsmlGKbjaaU2X5ujqcZQH+q4WCUkwqzhWRwmUTtNWI6nErXFrqRT83ZMLLJTD93hIl1cppiqpTx6CVjTtqBJQaYaMXzILlunHdrF4qMNlthKKzWVVkbrsncpSbUyBIUWruJSVW2tWdWxqndRc5acKGq5kZhsZptsLbBGj94SNGe4yFZ9RXuqpceGWCynlEOspVBamqW1Xlut8HghbSzSViej8BysWU6SJU7xq2MkSlqXlIhipLGabxRuY5Vhmcp8lROTp2zZsQRMSs62U62EvLZNatOWqWGJUFJL5ZRMVrJrTZfbVN6pmUtlUs0it79QUSJKa/b+xdK0VaovV5CqblEbVaVqMpWYCufXKaam"
-  },
   {
    "post": "ig/vikunyamil/17932683381162310",
    "h": [
@@ -11808,6 +11766,39 @@
     "7f37577c3d0f7efc"
    ],
    "a": "XFWmCqXmUzFbR7+am/oknWgWWWGkckk9tORbQVsYluNTVqm8VJsayli7w1JtrZKUNSlpo6JX0nBdUSJGuZjGJU6gKl+pnFQh1nZ5naxCSY2zdKuY1Iplh5hYs7acqe3UllplL06VS/Kt5VRMkbJKJ9LIKp8ycXW2C0+2UM26Mo3FKmFGElXDJjWUR020J5zrVZYrFqonW+FQTeQZiUuKqifWFZSq0fIsXVQqZtXQbIvJp6ht0ZojNBXHbtPSZAmqMo3UdEkasc1xgox9a/PKADRX5dlMtJbHpTpLKcfWW1NV4rauKg1NUjUyjk1nrZtyVKttTZrV7wy06SvjK1tp7smgR0e6WZu0H1vFYiKnS1JYOafUkWasS7aG3ZxZKWPBjHo0ZaQ+25BaTdWKOjEsx9NyZJy1R5aqK1o1z0IVncTpkzZf+ZIqmZVkVe9rF5DcVrCKbGdz66o4l6WkTHuz4FZTpLxbcaajUU66EaxiW5la7WV6tZZsYzMtrVXaCmQ8U+OmyqvkLbRUXinx0kewCmu9Wp7naIwaPKWTwulClVZarUx1ZVK1nFPlssvtGlIW"
+  },
+  {
+   "post": "ig/kazinak2026/17915059425514098",
+   "h": [
+    "f1c1c8cc4a0aacc9",
+    "f1e1ccce4a0aace9",
+    "f1e1ccce4a0aa4e9",
+    "f1c1ccca4a0aa6e9",
+    "e7c5dcde54048bad",
+    "e7cddcde4d8d87ed",
+    "e1c9c8ca4a8e8dc9",
+    "e1c9c8ca4a8e8dc9",
+    "e1c1ccca4a8eade9",
+    "e1c5ccca4a8aafe9",
+    "e1c1ccca4a8a8fe9",
+    "e1c1c8ca4a0a8ec9",
+    "e1c9c8ca4b0a8ec9",
+    "f1e5ccea4a06a7e1",
+    "f1e5ccee4b0aa6a1",
+    "f1c1ccca4a0aafa9",
+    "f3c1c8ce4206aba9",
+    "d3c9d8c65606ade9",
+    "c3c9d8ca4a0aa6a9",
+    "e1cdccce4909a6a5",
+    "e1c9c8ca4b0ba6e9",
+    "e5c5ccce4909a6e5",
+    "f1e5ccce6d25a6e5",
+    "f1e5ccce4b03a6e5",
+    "f1c5ccce490ba6e5",
+    "e1c5ccca4b0aa6e1",
+    "e1c1ccca4a0aaee9"
+   ],
+   "a": "zfKXlaxKsvVdpTVb0q8qUfWWSkkLT2Wm6FGjW9IotU4bt+lMnFN2qWEznkWqTKQ7E4alMQznT47D6Bx/4yYxXVXL6gCU9/M8LcHisz0FGs6Nk/bhbaZKGxSR1PmqToondYHqjBWy1nJrSddYuLQds1KPRKepcWse9OGKV8ee4VpsLZPkmUp2ul1pZbW6bdi4OZenDspO9SDVsHUdipmN3CpLFTZmJEmKFFqyttUpa+kKTjW1i8WrUlWxSc51czTtlpuQompNt7DNFj1C0shN1qbsSrI="
   }
  ],
  "short": [
@@ -11957,6 +11948,7 @@
   "ig/krugooc/18097911707695010": 12.12,
   "ig/funasta02/17939308539424259": 11.03,
   "ig/moatdipamir/18158365534552994": 12.65,
-  "ig/vikunyamil/18000499874826208": 13.26
+  "ig/vikunyamil/18000499874826208": 13.26,
+  "ig/kazinak2026/18119921626785951": 13.28
  }
 }
