@@ -28,7 +28,8 @@
   "ig/kinodavalko/17977336632212805",
   "ig/kazinak2026/17997887307054021",
   "ig/crugomem/18401835250228499",
-  "ig/krugooc/18128510329995308"
+  "ig/krugooc/18128510329995308",
+  "ig/vikunyamil/17910057180605024"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -59,7 +60,8 @@
   "ce98584864b2738b",
   "f89c0f011104e3f3",
   "e0c283c6c4c682cc",
-  "e261e1d960633b8f"
+  "e261e1d960633b8f",
+  "de8f070313130306"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -90,7 +92,8 @@
   "ig/kazinak2026/18127416515480966",
   "ig/moatdipamir/17996280179866871",
   "ig/moatdipamir/18007873571809570",
-  "ig/krugooc/18138292408780942"
+  "ig/krugooc/18138292408780942",
+  "ig/vikunyamil/18109537462953183"
  ],
  "posted": [
   {
@@ -260,16 +263,23 @@
    "media_id": "17904362670683141",
    "link": "https://www.instagram.com/reel/DhcOF_aBEuk/",
    "time": "2026-12-27 05:53"
+  },
+  {
+   "post": "ig/krugooc/18128510329995308",
+   "media_id": "17922146814552852",
+   "link": "https://www.instagram.com/reel/DhcON7oBJzI/",
+   "time": "2026-12-27 07:41"
   }
  ],
- "runs": 29,
+ "runs": 30,
  "token_checked": "2026-12-27",
  "short": [
   "ig/funasta02/17925660774241034",
   "ig/moatdipamir/17950787100383332",
   "ig/moatdipamir/17950615215396011",
   "ig/moatdipamir/18125046305052728",
-  "ig/gabrielriley590/18015106613763857"
+  "ig/gabrielriley590/18015106613763857",
+  "ig/chamel1x/18138636493800885"
  ],
  "frames": [
   {
@@ -1511,13 +1521,47 @@
     "f0f0e8f1747e7e7e"
    ],
    "a": "MJKlZUrlVZegOENbvKRZYw/MY6+TIpx5sVlkW1ozZQQ64pmSlmx/L+WZutZJXmLpFW5KHc0zck40+Y3UmTs4p1VQohmdPulDmpI9JRpL0lrmpZPWcdaKZ5aM5XF15boyzk4lP300eJ5icdoP5aik3XZkvtxRs63MlSPCjzl0eY7Waash3ILCymO1OGqINFVVeq7GijRdOVVUc3mkLsunhuswJ+nVelw6rc2zPKKaTeYtORLPbtKZJFI9gy26itXFZjnbZjXHtYFCMqKELeWSmtmtXBNn8eLqmVZmxWa9mXpEgaumonhd5cSWqkxTMx3Pc4EmdYi638Np0m6NW3KhKvG8GavVVS+Yy0ymJkabeemZfHyXkbwmW6maRk+xtTxDRpWaytmu38M2QK+URm26sr3kAhvmpUYluVpNxeSek0Nv6kapuKT0UUfHwz6IsJnuTLWkyj8DU8ibPE6rvkfXKlCclbxs6l7BsXRmPary2Wqkgjtcf2XSkl0WatKzJUatZVHZOsYKe725lUb1uLKdSm7VyiKxzLZSbsVHOcpSMaWdzIw+suNOWVeaOaGuRka6QxS58R+EZnKoLJHkTR2rKyTOZoXWWmmyOQwXbUa1OV3d+swquZdeQebK"
+  },
+  {
+   "post": "ig/vikunyamil/17910057180605024",
+   "h": [
+    "0b0303430b1d0903",
+    "070747071b391a06",
+    "2e2f0f0f77b7270d",
+    "07072707272e735b",
+    "05050109090b2333",
+    "0404044405010109",
+    "0303030303060606",
+    "8e861a1e6e3b3909",
+    "cc98cc14841a1c6d",
+    "2806cec9cd61b1c5",
+    "405218586422a262",
+    "4301a49230b19c8e",
+    "c2311043b3a9acd8",
+    "c2d2f09828693303",
+    "f8fa7a3f12018d9d",
+    "0f011066cc9f7fcf",
+    "07875b5a3fa7bf7e",
+    "5c3c3ef6f171f23b",
+    "e1e6e6ee7efcfcfc",
+    "e6e6eefcfcfcfcd6",
+    "fefcfcdcc8e8e8e8",
+    "fcbc9c00c0202060",
+    "9e6682a0a8c88888",
+    "fefe0e02d0d09090",
+    "ffcf8f0f03003030",
+    "3723232357772f6e"
+   ],
+   "a": "kraSrFwdZLaPTlNbMTNplWzMk07kQsmwFZm6YmnFiZvWKMJWFbkjVdOOzOyMk2ktJR5qWZy4Zk1VtI5ivVZWu9qolm56U6pVpUlbc1K7tqZFSynVuMTUmFRqSy+tkSVpWinQ1oNiZoW1itRiSqux1EpipXrGlhmtI5QxSsftnFJKuZOtpUrO2s4mK1kzNaNabqkqpUxK0OKZNWUq0lpNSyuVK7WylWiprUZQlZimdWSld2uK0lo+s9JatLodvUona+2UrFqrokokVa+1VclOs6yU"
   }
  ],
  "ready": {
-  "cid": "17931323325241188",
-  "post": "ig/krugooc/18128510329995308",
-  "caption": "POV: объясняешь нейросети задачу",
-  "at": 1798350841.252392
+  "cid": "17931345693241188",
+  "post": "ig/vikunyamil/17910057180605024",
+  "caption": "Когда телефон упал на лицо",
+  "at": 1798357744.1787305
  },
- "short_s": {}
+ "short_s": {
+  "ig/chamel1x/18138636493800885": 12.63
+ }
 }
