@@ -390,7 +390,8 @@
   "ig/kazinak2026/18125702146934598",
   "ig/kloperisos/18130447564904650",
   "ig/bambucorne/17936959818164103",
-  "ig/wedmydblya/18084321119419121"
+  "ig/wedmydblya/18084321119419121",
+  "ig/vr.zver/18139890613841505"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -784,7 +785,8 @@
   "eb4b19f819190107",
   "3311c8c860d03117",
   "f0323012151d3833",
-  "191931e7e6d37117"
+  "191931e7e6d37117",
+  "d89c39c9c9cc9cb6"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3314,15 +3316,21 @@
    "media_id": "18234108601327845",
    "link": "https://www.instagram.com/reel/DhcM4renJyb/",
    "time": "2026-12-27 05:42"
+  },
+  {
+   "post": "ig/wedmydblya/18084321119419121",
+   "media_id": "18055650407818675",
+   "link": "https://www.instagram.com/reel/DhcNGRHHWEp/",
+   "time": "2026-12-27 06:41"
   }
  ],
  "token_checked": "2026-12-27",
- "runs": 343,
+ "runs": 344,
  "ready": {
-  "cid": "17961942906055818",
-  "post": "ig/wedmydblya/18084321119419121",
-  "caption": "Когда заказал лавандовый раф",
-  "at": 1798350259.3027775
+  "cid": "17961954834055818",
+  "post": "ig/vr.zver/18139890613841505",
+  "caption": "Когда вместо киндер сюрприза дали вареное яйцо",
+  "at": 1798353749.8130898
  },
  "frames": [
   {
@@ -11700,6 +11708,60 @@
     "01011923000dc74f"
    ],
    "a": "zIZneplNbIWk2hIlN6XO2lIOqa2tWlHlttyj2Q4n0bCsTlW5jkOT2YNsuTJOxZB8YqK1GmVtIynY1s3SWjEnTMySWcFMOrVlrsQtzkMynGx2i1NHRXipxSU705I3TkyzttRLuLRFuYqoZUSyU0NLR7GutdAkp0qI0lIlrR+rElXKom5L0Xwmn1hhJbCSQnHdhu5vcjWZa6Y09dhyrcha26au4jhVxUpOk7ikgklVtzNWTJ2ATlbjUDci2Y0m4kc7uYWlRbhqWJaScmzFS623FpB0bLurwpOOJmPZvEiNrEJLc7aNUw2l4qa2W2mkQ0udt7JrRZQqSEWRmkVlbrlKsWUOpmqWcFunacGTvHIht1a3Y2idTA23SjdUSLWUakeoOhJMbVuepxdY+axOtiJZpU1ztnO0TFOfahmVWq0cSfuSxqdytTpbzUjNWz2mW2yL0ratR6ytW+qRHmYVW3W1Qki1s0pKtSVLWpZtGbZ6rIcxPbbi2KJKXbXBkUZuuVgZt8Zpxdq0ploWQ6tubLusxVB1k7myZidZb4toeayDGj1TQKU6bFq2hazGtgZbUVhFUbyaO2SyrUqzbZYZUgbtwKfimthONZHx5oZYHc3SrAqtulJFk2Zs0yWM"
+  },
+  {
+   "post": "ig/vr.zver/18139890613841505",
+   "h": [
+    "303939e9fd699998",
+    "6f3658c498990d1e",
+    "da685ccc8c8e0e0e",
+    "e16e9f89c8668ffb",
+    "3c1ccc8c26260e98",
+    "2613cb8616339e8c",
+    "8cceccc98f0f1b72",
+    "9c9c9e97c7a71134",
+    "c77331642f2746c1",
+    "290e0c0786410701",
+    "513a1e9c4f3e0f0f",
+    "335f497979dcbc64",
+    "33d39bdadae5fdd9",
+    "c1c2e4470f302627",
+    "1bcd797cbcdcbc72",
+    "51f9d9a93b5905ed",
+    "69c8522433830d19",
+    "4fc9ccccc7032343",
+    "4cc9cf8f97130944",
+    "43ce84076b7d0f0f",
+    "e0e1e8b191c9c20f",
+    "94346d4d09971d67",
+    "181d3f72e37362e0",
+    "1941130304e4c070",
+    "01f06231380c0c86",
+    "be0e04c461b1d8f8",
+    "f0b8bcf8f1dcf87c",
+    "03c0e2633738189e",
+    "060687c7d0dc6c78",
+    "e0b024010020049c",
+    "d2c0c080c6e6723f",
+    "70f1818181c9e93b",
+    "38e1e1f0bf9d0e06",
+    "a6b7e76d1f3713e3",
+    "33f4c687e6677464",
+    "a6b87c67373737bc",
+    "98e071379f9f8632",
+    "07869e3e7eda7121",
+    "63071f9bd93902c4",
+    "2021a10383636766",
+    "d9e5eece96362d3b",
+    "2220333226378dcc",
+    "f5e5e4f058581a33",
+    "48452420a29091c3",
+    "6f6333317173f3d3",
+    "c7e363049e8d8333",
+    "33138d130383f008",
+    "63211dfb38388d89"
+   ],
+   "a": "q072RRpjqYWWMFLeJDOo0VUsmkbKcIUbo85Y8FEtVHru8As0yMOlGraxWZkqFm3+kkRVqyvhtF3OQtsOYZ/08Z4TOkwlOZTSa+5HrY5T1O5rliw3ZXCSGQpOVSK1bGCZnjSXFGKLrmmWU6VoasdVmWUtmkbV4VSdKtKVLcTY10Ytq6h81dORVEqpZWq15lKbLU1WpdFeqvlaYoUpXU1qRjqapZPNKNYuMNIr5unRljRta2r5Xi2hkmWsGlkWtTVaxwrSiSq2tTFSbq2HVk4qTrWlKjfSUG3J8SbmZhfFdbmmzolpVtWFNfWKWuqpmboKzlFdhiRuraZpmZJVZkvWOaulsuKVTk3TNqXT3owr1egttCzGkQ9rM45Z4pxLYZRoopxnNOkKU+eqZhOnOrK1S0EVpF3ZXFqOSmalk7IUwWKOfXY2E7Usy13NY0qcVGcyHKQMuTp7tmLsmhmWrKnnJFnWmBthTZqzWcuihJZWTWhihVl7tgqNpVYXi5RxW6yp46Tcq/0ssuWL+RVUKL7Iuugo21WvrSQnk96MlZQkYspR2aQx3qJazlifp22lM2Vo0pZWJpukVZuqZ6ZQc+SVYqxMy5g5tc6y10rD6m9TcVNli6tSlOQ="
   }
  ],
  "short": [
