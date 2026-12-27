@@ -297,7 +297,8 @@
   "ig/reelvaultru/18095213411288476",
   "ig/gus_krug/18131469689488402",
   "ig/wedmydblya/17942381628126399",
-  "ig/yavkruge/18341376655262238"
+  "ig/yavkruge/18341376655262238",
+  "ig/reelvaultru/18421412419092611"
  ],
  "hashes": [
   "181c181818183c30",
@@ -597,7 +598,8 @@
   "1c069eb27cfcdc87",
   "f0aeac8daea686c4",
   "5b4b1b9e1e7b3b1f",
-  "e43a717cfcbcbcb0"
+  "e43a717cfcbcbcb0",
+  "3319ccd0e0e0e863"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2630,35 +2632,23 @@
    "media_id": "18238216582324039",
    "link": "https://www.instagram.com/reel/DhdZL38hjwu/",
    "time": "2026-12-27 17:41"
+  },
+  {
+   "post": "ig/yavkruge/18341376655262238",
+   "media_id": "18120029198521658",
+   "link": "https://www.instagram.com/reel/DhdfqCJg0_3/",
+   "time": "2026-12-27 18:41"
   }
  ],
- "runs": 323,
+ "runs": 324,
  "token_checked": "2026-12-27",
  "ready": {
-  "cid": "18008890445840354",
-  "post": "ig/yavkruge/18341376655262238",
-  "caption": "Когда тюнинг вышел из под контроля",
-  "at": 1798393538.2748508
+  "cid": "18008901986840354",
+  "post": "ig/reelvaultru/18421412419092611",
+  "caption": "Когда энергетик ударил слишком сильно",
+  "at": 1798397205.3374875
  },
  "frames": [
-  {
-   "post": "ig/kinodavalko/17907416679671873",
-   "h": [
-    "7efce4cc809a6050",
-    "7efce4d4c88a6050",
-    "7efce47440ca2850",
-    "3efce470602da840",
-    "1e327543c2e6dfb4",
-    "030990b021060747",
-    "323085cdd68e8f0f",
-    "399080e16a474707",
-    "975b86326345d0d8",
-    "f8f090d07428c040",
-    "e0e0a0a8e0508080",
-    "c1c062c0e1a00901"
-   ],
-   "a": "qi61VGbjUdWioyQM2Iik8Cll2pI1R+oml12YomzhJb2bWl6hRn8pYrSmrVZJWbZDs4xO+aRn25wpUoc9tBVSa0mfW2TmypM2RHupQy0pcqS/asmRJmaaTg258sMkVQ=="
-  },
   {
    "post": "ig/playr.ok/18104106482393235",
    "h": [
@@ -11754,6 +11744,58 @@
     "cc6d6c6786969346"
    ],
    "a": "kLNVzSopEpO1VE1y85JsqZXaYacqR5K44xnMzhf1rmtVilM1PSwHZ7iSZ9tOYjNVxauatA3X5ix42jU1qlSSW8fKWXViq12kq1lCoiUXZOnRRp4Uidx6s25iZ2IezyIxjqfV0k7J7yzMUrMsGMeSPOUxarYzWaDRcxL1shaNmmbKqGUXhGy7KpKVNF7b5mWhLl2RakjtTaVSmuiylUadsGNRa3JZqFVxplb4ugmqpBwccRUl+tpTMiypSa6iV4eWaG1rq5SaVnWVVKbpSrqtTFHytl3TlaViWqnq6qiptVJMXCajddSDram5TE7aUUcqKZoWdfWQS8I8pdZNqVJbmKqqVUWzFczMrW1SE8basaZy20q9pWzKUk2nqinU3rs5UqPobE2pNl9YKTIXobZUW1pFpTKnqJofberSkOVsui9Wqkl15ciftCJPIDl1qCVHkpjLtJ0rm0yl1GIp"
+  },
+  {
+   "post": "ig/reelvaultru/18421412419092611",
+   "h": [
+    "762e3919283d9c8c",
+    "6474396c7ae6c689",
+    "aef666450a03234b",
+    "9c1c1b3b8cb6ba31",
+    "3c2c183c3c3c78f0",
+    "8c8cfe3c5e4f2b0f",
+    "80901c0ecc016603",
+    "0070381990011c27",
+    "e38c0c730ec0f0f0",
+    "e7e1ebebdbdbebab",
+    "c6ca6b733a3abf15",
+    "dad87636f8e026ac",
+    "a3ebdcdce38999b3",
+    "2e7431388f666eed",
+    "d7d0b8f0cc073367",
+    "abaafc78e6839999",
+    "cb686c78e6c3db99",
+    "dbdd6c38b0c3c9dc",
+    "91fc7c38b1004e9e",
+    "b5fc3ebcb1064c98",
+    "f1666ebcc3a2a1c6",
+    "6ad2c7e4c1a0a7c6",
+    "eacb67e6f0f05369",
+    "989bf37bd8d0e9a9",
+    "656e3f19cbf3e3a7",
+    "db793999f1d3a3c7",
+    "e4673d1dc9f1e1c3",
+    "64653b3fdce8eae9",
+    "ec6d7b3fdcf0d2d9",
+    "c8da773ed8e0d2d3",
+    "d1def67cb9e1a5b3",
+    "1843e0dc3e7c6c90",
+    "a6787c9d97dbdb5e",
+    "8bc5041090c7d6df",
+    "00c08e977cc000e0",
+    "2ebce10121840105",
+    "f88c0130c5a40d07",
+    "dcfabaf0e080fe3f",
+    "d8f8f4d090000000",
+    "f3f0800000010000",
+    "34f08141444480c2",
+    "58fcc21310324232",
+    "3437a5a5c4c6d6ce",
+    "3b1b1b4aceaf3c5c",
+    "9e250d850f095353",
+    "4e31038606464456"
+   ],
+   "a": "VKVbHLjS1lNrJGStiSJaVLUNI0XWcq2KW3WriZVC461OCzG13O5q9JRiTw5Fm6Z8qcK0UVvVJa+qJqn0TGM0nEvL0ygpM5LSZcmuTjZSM6pKmaQl2V1jiptNTK9lsPKrU2wmmdn51Uqkok1stp1ryxmnvVjXc4qtZF3WUqldpIRaSMU3Leb3SQgXpHK5zFu5qMZWMSAc9dmOplzak1F0eVeVqiuamnV1aeVbTawyk6NZJapLtZWvlKijKYxCKlVrOI+qUNaMTRK+tqrE1nxlKqN7Weo5p7SUTEu2tKvaiU0xKpYDX1AgJbbIndYryfQ00sdye8qiqU4q1JSt0ZYLDxN/MWfMmPqSxMiNJJYxevZ4kkYvpESZ59YRKb7FRqtNNryYpbVO0ks4964GQoixVddcsuYdh0i5p1YbJeomc1tVro1OklOltEbJ2yO53UX+LpjnayVVmup4Y1lso5uIuVMlUarONDWZIkY="
   }
  ],
  "short": [
