@@ -370,7 +370,8 @@
   "ig/kazinak2026/18153612481543907",
   "ig/reelvaultru/18137324804499414",
   "ig/wedmydblya/18092971091315087",
-  "ig/wedmydblya/18118343971869176"
+  "ig/wedmydblya/18118343971869176",
+  "ig/kazinak2026/18104855426048139"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -743,7 +744,8 @@
   "f0c1a8231ab8e3f3",
   "137363b1a1c1c103",
   "0124ad8f1d130f0f",
-  "595b3e1f3fa76727"
+  "595b3e1f3fa76727",
+  "f0f485767a7abeb4"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3127,71 +3129,27 @@
    "media_id": "18007930980010393",
    "link": "https://www.instagram.com/reel/DhdEHnGlZNc/",
    "time": "2026-12-27 14:41"
+  },
+  {
+   "post": "ig/wedmydblya/18118343971869176",
+   "media_id": "18193025002419037",
+   "link": "https://www.instagram.com/reel/DhdLFi7hMK6/",
+   "time": "2026-12-27 15:41"
   }
  ],
- "runs": 351,
+ "runs": 352,
  "token_checked": "2026-12-27",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18121398502946617",
-  "post": "ig/wedmydblya/18118343971869176",
-  "caption": "Когда пошел не по той дорожке",
-  "at": 1798382760.373673
+  "cid": "18121413985946617",
+  "post": "ig/kazinak2026/18104855426048139",
+  "caption": "Когда собак больше чем друг",
+  "at": 1798386249.1237886
  },
  "frames": [
-  {
-   "post": "ig/playr.ok/18105089825063831",
-   "h": [
-    "f03c2008e0e181b3",
-    "4c5010510521021a",
-    "a160e1e12b33c784",
-    "908b83828665c581",
-    "0141636362e1c160",
-    "0041c36262c1c141",
-    "8182c2c2e66767c1",
-    "a088e1e1310d9c38",
-    "fc9f406461c18919",
-    "c43f1f9388f0e848",
-    "378b4d8f890a0282",
-    "4b193cc6c5480280",
-    "67c5cc97e3e085c1",
-    "ede7f3e6c773d2d2",
-    "e3e6d3626773f0c2",
-    "e7cfe3e6e673f2d0",
-    "99c7c5ccc6e2c4c3",
-    "e5c4ce73f2c1c1c0",
-    "3e4e4f9a8c9c9cb8",
-    "23274ccd464edebe",
-    "c6e7e3a2c2c081c0",
-    "3a171280cc040123",
-    "2f24209c0d21c30a",
-    "e7c484b08181c8c0",
-    "e139f1696cc0f0e0",
-    "c771f1d3ddc8a0a4",
-    "1c0cc7cd04a30389",
-    "47f23f1712c28604",
-    "0f931c4ec54cb083",
-    "3e1f113dcfcd04a3",
-    "1e17993cc7cd04a3",
-    "2739598b89406393",
-    "701f1630c08e0610",
-    "772fc2d2408c1421",
-    "f233171210c28600",
-    "17313dcfc94c6103",
-    "9f1138cdc94c6003",
-    "9f113ccfc94c7003",
-    "8d9e0c36777b7757",
-    "fcf3933133165273",
-    "33330f4fb3b6cc47",
-    "33330f4fb3b6dc45",
-    "33334f0fb3b65c81",
-    "3333074fa3b6dcf1"
-   ],
-   "a": "rZbMbTXJ2pQ0a52Wak1c2YpuJbYa45Ja5cUFK0tZWGdLSZbWpKmnVXGciqvVlpoVVGW1qs3mqqZNaLLRS1ttCbbG884NMUyKlSWl1motaxuVkmpN2YamK1uWdq21aQuZqVYUtvXClV3uqitN3aK3PULWiWxCkzVd1mW52mWj32taPcVKNR1KirOSfG9juUkVfVIShVB1iW2S8qzMlRxSq4OyVLPrLWVa1sWtZkgysymKmkhlc6lUzQpVKqrVZHK2GMumlO1YUotHo0nGtjGtKppXTauytkxRmba3mUppNdc4rdNzKYvmeElOsrVck2sn5GoalZSaLcyaqjBdSltNpnvJ5TkWV5kjy66iVVSimXLpk1ZtdZaCNmlNdlKmLTm11CpKapXSjJ06K21FfUOiwrJZTbISr+o09RFIC+RpRqOReqaUMw2JZnNmzppxU8yts2RLiyY728EsXtLBSVo="
-  },
   {
    "post": "ig/kinodavalko/18072616220501176",
    "h": [
@@ -11740,6 +11698,48 @@
     "9e9c4e4de67371f8"
    ],
    "a": "mm1apbVQllK5/OO7BtdSramaBVGE5XExmtjmjiljaslLlpV0lSkKr3iUuqxFYZaabCPT3Lmt2mJqlGX7WlWyZi69tEPWLEl22ClLPHZCLY2V6UoXTfw2VpNDpKhxE7UWTtCzbIR2FInqAk9FQ2sLsn3drZXWtohlN9uM2Xtut7WNSFc17qTqXnXlmxSVqkpldjqlyGqlUUngtBdLjz5zZYyqdoWtDlOasZ5sIVNnydAzq37cpCHbTlZYpK7JllOhWWuUHGux4XMPTqK0XF1q8rWnsIZuw056ud++pHPxlAzTGMSZCS02xlo9bTva8AVLcp3186ZOD8fpKZZW/aFmQsRqWuXFutJ2a2U1FSnV1KJLwzNtvppvNUgCQ5rWjrmNXTor5xJL5bCETFMrxI5y4FK8pHLtB7S8QyzSGFvDMa0NGmcllClO07OZWpqZRsmd3HEzSpjyL11KZfeRIDFMsdxK6wQjbtn+TtEnfdiitoXL+HDO2thSmmZlTUu0WDunpA4tQdIyjM+ZpU8blu7bVJGNJGJpWrMkN5HauCUzVM3bUoY7TKQlVQ=="
+  },
+  {
+   "post": "ig/kazinak2026/18104855426048139",
+   "h": [
+    "3e3d3d773f7e7e3f",
+    "792946787cee7656",
+    "676420f6f3b1b3bb",
+    "4c4e4e3099997860",
+    "73f22433bf3dbd65",
+    "c927cfcfc7cf9193",
+    "1fdbcffc32170f9b",
+    "837f726c1f1a1b3f",
+    "08002e787168cc9e",
+    "271e1e3f33f73333",
+    "030e0fd95727e377",
+    "854323a48c3c1c1f",
+    "4b971f379f9c393f",
+    "161e3b39393337f6",
+    "02061c3232333fbe",
+    "0833b31b191c0525",
+    "0833b313331b0b1b",
+    "0081870606c7e377",
+    "02c0c1c8c8c1c386",
+    "12928080b0c50521",
+    "2303010a585b1d8f",
+    "15111232b3f96d1d",
+    "0c2e0e1bb78f1b19",
+    "61499d39db4ecf66",
+    "6949bd39cb4fcf66",
+    "396d3dd867676f66",
+    "1e33b63767676767",
+    "9bbeb64e18303138",
+    "6170de97dc312379",
+    "6170de97dc316361",
+    "6171de97ed716767",
+    "6070de97cc7eba71",
+    "92056763c3306c9f",
+    "f0f0ecdaf6eed8f9",
+    "01070e0f6f1e1d1b",
+    "03923474642d1ff6"
+   ],
+   "a": "MZVnWg1p1rZTy2VZ6lopvdRKtNXaqilFc7vOBdyCMfSVmWpsI5FdbKLXkL5acUURuv1jKxnVI3XdqpRa2B5skDZZWyat2Wkns6ROWZnCmYJGsruV0nosRek5l0MayhWtipMulGVeuiq1tGxeEyXm+rMnzBpbidR6O4UddNILTPYZ45J/bVGkqlPWrWmz0pwYSilshashFnaRoXwa0Qlj8yXJRpa7MCOxzB7SdpFkbJpW/dtKknqtdGnLtjWujpRnWZMkibKWtCFI0qVG0qUtW2GkpApb5qsZPNLrNETx8mhLluSrW34vXS0Z1LOZzjPJtCzI3WVyGqq3Pg53lahanboEpeqnmSbX5U3KMnXLWmOhjt4sgRJhucvWJHPGyA=="
   }
  ],
  "short": [

@@ -398,7 +398,8 @@
   "ig/kazinak2026/17915568684490945",
   "ig/reelvaultru/18116850326576239",
   "ig/wedmydblya/18670136227007700",
-  "ig/wedmydblya/18013939103785759"
+  "ig/wedmydblya/18013939103785759",
+  "ig/vikunyamil/18110364866521407"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -800,7 +801,8 @@
   "f1c387a6c3e3d8d8",
   "070302693131050b",
   "635b7f7f6c707917",
-  "7cbcf6f6b6bc2d17"
+  "7cbcf6f6b6bc2d17",
+  "06010060a0f9e0f4"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1242,7 +1244,9 @@
   "ig/krugooc/17917978749481517",
   "ig/wedmydblya/18158282548544314",
   "ig/crugomem/18148554817714753",
-  "ig/wedmydblya/18117811379245170"
+  "ig/wedmydblya/18117811379245170",
+  "ig/krugooc/18117669269303887",
+  "ig/krugooc/18109278347528116"
  ],
  "posted": [
   {
@@ -3385,68 +3389,23 @@
    "media_id": "17984570397141321",
    "link": "https://www.instagram.com/reel/DhdEAb7FPeT/",
    "time": "2026-12-27 14:40"
+  },
+  {
+   "post": "ig/wedmydblya/18013939103785759",
+   "media_id": "17923760241538832",
+   "link": "https://www.instagram.com/reel/DhdKv8EBD1d/",
+   "time": "2026-12-27 15:40"
   }
  ],
  "token_checked": "2026-12-27",
- "runs": 352,
+ "runs": 353,
  "ready": {
-  "cid": "17962070124055818",
-  "post": "ig/wedmydblya/18013939103785759",
-  "caption": "POV: объясняешь другу план на вечер",
-  "at": 1798382580.7765315
+  "cid": "17962087638055818",
+  "post": "ig/vikunyamil/18110364866521407",
+  "caption": "Когда поставил китайские фары дальнего света",
+  "at": 1798386149.5897486
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/17968483857251575",
-   "h": [
-    "f078f00009838c8e",
-    "e3617d7cfc3c7c9d",
-    "6343591c9006b4cc",
-    "70e4a1c732303438",
-    "80805bcbe6636331",
-    "983930bb8b8dccc4",
-    "63417e7fc528b19d",
-    "6341765dc469f59d",
-    "6350761cc409d59e",
-    "4352769cc42bb59c",
-    "43507e1dc509d59f",
-    "63517c0ec600949c",
-    "6341760dc400979d",
-    "c341762d8408129d",
-    "cc1c347079c985c4",
-    "cc1c183879c144c2",
-    "c44c1818758101c2",
-    "cc9c3439f98185c0",
-    "cc9c3439f981c5c0",
-    "8c983471e98385c5",
-    "8c98b0b1e98b8cc5",
-    "8c98b4b1e98b84c5",
-    "983868e3930b8ac1",
-    "31383831b3f3f232",
-    "31342c38b3b3f335",
-    "31343c38b1b3b331",
-    "8cce9c9c71c1a3b1",
-    "ffcf6373eb8ae321",
-    "ffcf6372e983c361",
-    "ffcf6372e8886161",
-    "ffcf6372e8986161",
-    "8c98b9bd6dc78766",
-    "f9fbf98ecf433313",
-    "f9fbf98ecf4b3113",
-    "0c1c39bca4840402",
-    "e0c8e9f537656412",
-    "90901109898dcc8c",
-    "a2a2c3c1c9e3e666",
-    "3e3cbeec84080c8c",
-    "f8f0f99989213033",
-    "02c0819195353616",
-    "1b1c1887a7a68942",
-    "1b181887a6a3a942",
-    "1b191887a7a19942",
-    "f878701019818c8e"
-   ],
-   "a": "Gq3XFLgoUlW3rY9KfDPr2VXGIk3X7OKSSGdV8Q2rs9RUScqaMtUlTdoqbjJDC5GHbHVD77UwagdMi2PWMSWhmthzTpyp49KWt0kjKf0klh5Ix6zq9TSbLqeUTisx4bF72OZsi1M0mFk3bW4z0ZrV3T6n6nCqcNHspQdOsSpuFQ+1uc2XrjU1DlGK62m10VYvV5PoeJXMTkUqLJayqVlHK92ls9oltVptrGjWsnGRxfktZJpMJs9l8ZoGlqdpkZpsnHw1EkrPFdN0+cqlHcW0WmfWirUppdTbI1qoDUrz9KVKztUYVPGLD610Rqtb46Wal01qudTuLbGqnoUoafwWIUtH0filkkpHqllFhMpDubTUrXJq1TYsXbOqTdbt6BI1auMVGeq01mLqWFUPssrLKpVV1Ixro5FvRpR8UaooVZ10H+D6XUemnuV52qwdtdKqU62tU8lOKqe1vsNxFmPb3ArS"
-  },
   {
    "post": "ig/kazinak2026/17914555119555960",
    "h": [
@@ -11799,6 +11758,42 @@
     "cc9933e1e0d0c1c3"
    ],
    "a": "1OBanbXI7EtxgzT1L3rRumJ1m0uUlZ1mqpTNY1YHFj/JrLtSyrNNUqpWNu1ULauW7iw1gaRC2lnlZ1uyLYUUWaPiWXl2XLAzHZZq8ZUMaePitJpdvVxmg1RvgjqrnLqMHUFuh+NtRamaGG4Ks1pQiWp2lQ1amlKNq7nOI2TcY9dMq9VwYTmqTBxGbXCWIFXHJuviHXskUtMpbJUWiujkdRsasgro1EkqNJVFUcqGaXVanadimVqoPlKtdI/qZFtWLJ3h2cajnUYqje3QSXqCySqnjqKUTDFzio8y1tV4x6WqNlcNJOyUI1tcj5JtpvqxaunjEVjOknZniZxpcdtUc22Wm1fPqRQJkqRk2VZmmtxXo0otrVwp7+RIjba1Ujmjl01K7S3ZlqNJN7RcjidC3E2jv3mqtr7aOo5Tq6k2Jq6kJSRaW7mLyVrCpASm91M9qYBJfa3CkuJB9TQayIxRYc1Ztq20UsxDeapDOpS8Sm21QkiiSm23lJB9bIG8Aqb1qWJKmdPlbYpKbKQSNX/LoYxVtc7GvF4HqzOzSW1khPcv6G5bXNh66ruKlTVKupyaTIXFSg=="
+  },
+  {
+   "post": "ig/vikunyamil/18110364866521407",
+   "h": [
+    "808290c2e565f8e8",
+    "8082a0c2e525d8f8",
+    "808080c1e434d8f8",
+    "8080c0c1e434f8e8",
+    "8080e0c1e436f8f8",
+    "8080a0c1e636f8f8",
+    "8080a0c1e236f8f8",
+    "8082a8e0e232f8ec",
+    "82c0b4e3e333f9fc",
+    "8180c8e1e133f8fc",
+    "808090e0e133f8fc",
+    "808090c1e133f8fc",
+    "8000e8c06033f8f8",
+    "8082d8c0e033f8f8",
+    "8385d8c0e133f8fc",
+    "8606d2c16133fcfc",
+    "83c3d9c06233fcfc",
+    "818598c06273f8f8",
+    "848cbec66373f8e8",
+    "ce8fbac26373f8ec",
+    "87c1b9e26373fcfc",
+    "c0c1b1e16363fcfc",
+    "01e6f078f8ec1e37",
+    "81e5f078f8ec1f20",
+    "c1c5f470f8ec1f23",
+    "81e5f47078ec8f34",
+    "01e4f4f079ec8f23",
+    "80e4f4f8f9ec8f23",
+    "80e4f6f8f9ec0f0f",
+    "c0e6e6f8d9cd0747"
+   ],
+   "a": "0qppnaxm1NWJqiRcSdWHqtZyWSar1VaJrXAmQ1XrUpyreFTOaoOVYzmxllptT2uxlcqmXlKsybPUMWprItYlr+agmdbMTFaKOi2kaqoiURG2vEvCqzb13VPZlaOqJRgqbfmUpUktlspqkzViVKOrfEff2sysxTWraUncVlDbpqSVakrRqhK19FUqqNISHKm5ZE2UYnZjSCZTzY1LpJ7XomRlmlwu49EMMdkityXLWjSQ2nWZDpUmWr0taz3U2vA5a9WVZtiuO8tk3MilBlV1SpIp1dgj00yso0hal82kMVHHaq5U1J0ZpKtx"
   }
  ],
  "short": [
@@ -11947,6 +11942,7 @@
   "ig/vikunyamil/18043849916833977": 13.46,
   "ig/krugooc/18097911707695010": 12.12,
   "ig/funasta02/17939308539424259": 11.03,
-  "ig/moatdipamir/18158365534552994": 12.65
+  "ig/moatdipamir/18158365534552994": 12.65,
+  "ig/vikunyamil/18000499874826208": 13.26
  }
 }
