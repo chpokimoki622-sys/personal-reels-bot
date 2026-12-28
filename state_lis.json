@@ -3,16 +3,22 @@
   "ig/kazinak2026/18162464341504041",
   "ig/vikunyamil/18108630175973042",
   "ig/kazinak2026/17915045415553363",
-  "ig/vikunyamil/17870364636662808"
+  "ig/vikunyamil/17870364636662808",
+  "ig/vr.zver/18114314113933599"
  ],
  "hashes": [
   "646ada69652b7b36",
   "f6f0d08a2e1e9a9c",
   "3c3e3e1e333c1e0e",
-  "c28d9b07076cacd8"
+  "c28d9b07076cacd8",
+  "d3d1d0c0603bbad8"
  ],
  "rejected": [
-  "ig/vikunyamil/17909485008664028"
+  "ig/vikunyamil/17909485008664028",
+  "ig/moatdipamir/18408825547205003",
+  "ig/moatdipamir/17918429355578507",
+  "ig/moatdipamir/18614096581067012",
+  "ig/moatdipamir/17925961272241662"
  ],
  "posted": [
   {
@@ -32,9 +38,15 @@
    "media_id": "17915905866413433",
    "link": "https://www.instagram.com/reel/DheyeDoh3nF/",
    "time": "2026-12-28 07:41"
+  },
+  {
+   "post": "ig/vikunyamil/17870364636662808",
+   "media_id": "17919253245605710",
+   "link": "https://www.instagram.com/reel/DhfAC0JByC-/",
+   "time": "2026-12-28 08:41"
   }
  ],
- "runs": 3,
+ "runs": 4,
  "token_checked": "2026-12-28",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -182,12 +194,46 @@
     "8d878b83c3627367"
    ],
    "a": "tBXmTTu6EbM5qmdbeOad5E4xbJvVXGLOhmprlDaTWam1Oy7eJRWKWciqe5QnV+y1E0rEJDQSyURK+ZnGpqHcpUtOoboZk9LYztolZ6oyElXZbJyXp6NJNVrata48GqK1aVy/a5br2kwpklZ1rSvSUtqoNRaVRa1Vri32HhvjR1vZ0KJ2VSomyRY1rCKZ3pbKJSVUjKeKmm7zus1lcTHuu8LmKVywzbrKxTCdkqpk3ZdCZrtIpZBWb+jZHzf0IorZNWpPt7pIpcpCbcLGdZKMyTEuJBVSZu2xWsjlrKq2Ntt65g=="
+  },
+  {
+   "post": "ig/vr.zver/18114314113933599",
+   "h": [
+    "302031a9c9e5f179",
+    "b2b3309cccf1797c",
+    "44ccc788d4e9e1f3",
+    "f2656168dae5f0f9",
+    "a4c8cec130cac3e3",
+    "ca9a8f81409282c6",
+    "cc4e0c0c16333757",
+    "fede66a6959fdb71",
+    "96b4e4ce7f777f6f",
+    "272f7773f9f97cbe",
+    "6f4f67f7f3f8fc3e",
+    "3b7b7be3f0fcfebe",
+    "9fdd1d7df9fcffff",
+    "6f45c7efcf1e3c7e",
+    "be961fbd9d3df1f8",
+    "ff3e1f1fbd3d73f2",
+    "a1f08f9f3f1f9b99",
+    "0783a3bfecc7c78b",
+    "c2c70f1173eee632",
+    "c3e3c51131fbe6f6",
+    "c2e7c58193cae6f6",
+    "c2e7c7d5938ee6f6",
+    "84cf9ea2a61c8ce4",
+    "899e96eeeca8180c",
+    "898e96aeeeac0c2c",
+    "898c9eae6c280c28",
+    "db199e3c44481848",
+    "181939b9c94d3989"
+   ],
+   "a": "2jWh2bcq2UWhWUS9O7a9S5cEaJXS+C9GaiZHozWuvFVXolbLilokPZuUhhZq23ZVrSyanGGz1oi5ZFDarbYxRdIpYtcdQqtiaplJp9V1JVGrdlbi06+uqmmt1EDKuDXdnUoVU29mojNQjbGTTDW16ppUa2XUxh67tVwVlEqxSke0TdmudlOma5XUMqxdWNJLtTNP5zOOapnTzmU5a/KaMrXNxb3aWhtnRo5ZNK7YOUWVOCnDl4plc7U6Wk22glkpSuWtElCdSki1lrItW9BaKZumLZuMRtIcpQo="
   }
  ],
  "ready": {
-  "cid": "18143874205584923",
-  "post": "ig/vikunyamil/17870364636662808",
-  "caption": "POV: ты в майнкрафте добываешь дерево",
-  "at": 1798444073.2532055
+  "cid": "18143889604584923",
+  "post": "ig/vr.zver/18114314113933599",
+  "caption": "Когда поймал маму за рулем",
+  "at": 1798447803.8675401
  }
 }

@@ -407,7 +407,8 @@
   "ig/boriscinov/17969321364251852",
   "ig/kinodavalko/18123405787981109",
   "ig/kazinak2026/17984931113902812",
-  "ig/yavkruge/18110549396191628"
+  "ig/yavkruge/18110549396191628",
+  "ig/wedmydblya/18460180336133432"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -818,7 +819,8 @@
   "1d9a9e9fe7f2d6f8",
   "e4e466e686961959",
   "384cc4e492d06c18",
-  "3c3c3c38bcac9cb8"
+  "3c3c3c38bcac9cb8",
+  "73633a1a0efc7b1f"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1274,7 +1276,8 @@
   "ig/bambucorne/18492064312118516",
   "ig/menbomz67/18153394624566684",
   "ig/kinodavalko/18123405787981109",
-  "ig/reelvaultru/18037037951882443"
+  "ig/reelvaultru/18037037951882443",
+  "ig/wedmydblya/17919013815577608"
  ],
  "posted": [
   {
@@ -3465,50 +3468,23 @@
    "media_id": "17972757294210314",
    "link": "https://www.instagram.com/reel/Dhe5BQ4hFhW/",
    "time": "2026-12-28 07:40"
+  },
+  {
+   "post": "ig/yavkruge/18110549396191628",
+   "media_id": "18044458481892470",
+   "link": "https://www.instagram.com/reel/Dhe_cl3FRdo/",
+   "time": "2026-12-28 08:41"
   }
  ],
  "token_checked": "2026-12-28",
- "runs": 360,
+ "runs": 361,
  "ready": {
-  "cid": "17962283907055818",
-  "post": "ig/yavkruge/18110549396191628",
-  "caption": "POV: решил посмотреть что под лифтом",
-  "at": 1798443766.6862385
+  "cid": "17962299636055818",
+  "post": "ig/wedmydblya/18460180336133432",
+  "caption": "Когда попросил жену в последний раз",
+  "at": 1798447472.6065426
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18138208558765737",
-   "h": [
-    "3333b3b1b1b990d8",
-    "6667636361717131",
-    "1c1c1c9c181c1939",
-    "8eefedcd9b93dc66",
-    "32323626a6966636",
-    "d9d99bd3c3b39b9c",
-    "cccccbc3e9d9decd",
-    "989a96c3b39e9c96",
-    "1126c6323098ac91",
-    "9196c6d2b2989694",
-    "9186c6b6b89c9590",
-    "cacfe79098cecdd8",
-    "cfc7cd94989cd858",
-    "8ec7cebc989c9258",
-    "9a8ece2c381c161a",
-    "9e8e8e38181c1248",
-    "9ec6b2b2181c5048",
-    "9ec6f232585c584c",
-    "9ec6f632181c5448",
-    "9ec6c2b2185c5c58",
-    "96c6c2b2185c5c58",
-    "9ac6c6b218585c58",
-    "dac6c6b2185c5c58",
-    "dac6c6b2585c4c58",
-    "cbc7e3515c4c4e28",
-    "ccc9e3dcd84e0c0e",
-    "cec6e9e1ded94f4e"
-   ],
-   "a": "ZZOxqBrPTipzdSnVnYrOOBhrx9QhHZTKe68nJdiIHbvW1KXIrTOMVlqPunV1XbFqazXMIr1V96rMSnG9ntVjShC6YdYueWMnS9K5bZRaTiqsvWF2scRei6F9ToWxwhh6prxZAeFoWltOBm/XsUnU+ti8Z2OYnUwrV31beaeGjeKSLWpaUclZRaPTSK23xpWxWB9OebMxRmaxyVh5rIatPKdISuakFaRi27CtlqTAUmkblaxactyJp1xbpWRbve1CWr2WzKcz27CVReujJNGWDEld5LC1Rg=="
-  },
   {
    "post": "ig/kloperisos/18124269277967687",
    "h": [
@@ -11755,6 +11731,40 @@
     "1c4c4c48581836b0"
    ],
    "a": "7kpvsalpsY+WVu3Yw2IKBTy6Vd2F2FSnanCJRfK+nYYyN0pxtRwrjnzB1HdJUDI7qvcyD02C1VIo/ZN5joaBdc6UdRmheQaeKkTVAyr7UqGF1NQ+K8EVId7xaYSYeiXfURyeatWear2aJ0qdlWJLwUm7SSVC2bTYWssLs0pZmTZC07TNp0R0Cat0V6dWraNYGyzG26XSEDPLSkuFlGKxGSqvpVNSrEvnsljYlKVkZKaXi1t16zqoZkLGpY20Y5OdoTqqpzWZZeLaRrREt9loMbyqw617NcWc1JQ="
+  },
+  {
+   "post": "ig/wedmydblya/18460180336133432",
+   "h": [
+    "c8781a1a66e08183",
+    "c1731a0f8e4cc686",
+    "c173180ecc18b1a2",
+    "c372381c8e0ecf8e",
+    "c676181c4e8e8e4c",
+    "c0781c4733b0c41b",
+    "c0f81c073130c48b",
+    "c0f0180e23b1c08b",
+    "c1f3391e4eb6c784",
+    "c1f1391d4fb7c588",
+    "c0f0385c47b7c589",
+    "c0f0385c47b7c589",
+    "c0f0389c4fb7c509",
+    "c4f0389c4eb3cf0e",
+    "c3f3399d4fa7c60d",
+    "c6f6f9f1ed8ec604",
+    "c6f43467e58ec604",
+    "c6ec79adcd0ec6c4",
+    "c6f4389dce8ec6c4",
+    "c3f139984c0ec6c6",
+    "c4f4381c4e0ec6c6",
+    "c6f6b8595d8fc7c6",
+    "c7f3b95cdc0cc686",
+    "c4f0b5fbdb8fc686",
+    "c4f0b8dcde8fc686",
+    "c470b8dcde0fc686",
+    "c470b8dcde4fc686",
+    "c060b8dc5e0fc686"
+   ],
+   "a": "nuvqUFWftkAFlkEttep0lXpJxcY5VmHR1iq6q82R1lwovldq9cULI67MVTupNoqRUpxVZqRCaZOsvEsyKe5SZTWTGhurmKqeDWcWEtbRqi7LcZUeVQsq9S3JukSfWkVxkpuqrkFJiGOqXl06UqWqS7X2Sr0KJdViKovWVKtoHZPWUmNtnDKegird2U2usWZFCU3ArvSyqzZQHjdDtPCSy2VKq2FKznFb/ieZJTLbZrxN4JOCOVvoTUZnkZqmJRKJ2kh1UYeaDW/xrCryVRCaJUSqJUnaTCq1sWtMlg=="
   }
  ],
  "short": [
