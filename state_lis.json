@@ -8,7 +8,8 @@
   "ig/yavkruge/18120925234752839",
   "ig/kazinak2026/18038145608894279",
   "ig/kazinak2026/17951967462324085",
-  "ig/kazinak2026/17963582490231988"
+  "ig/kazinak2026/17963582490231988",
+  "ig/wedmydblya/18125712848069325"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -19,7 +20,8 @@
   "e5a4c6ce4ccfcce6",
   "cc94b6b9d9c96c3c",
   "642464666eee4a36",
-  "07313185a1216113"
+  "07313185a1216113",
+  "716d33b39f9f1d1d"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -28,7 +30,8 @@
   "ig/moatdipamir/18614096581067012",
   "ig/moatdipamir/17925961272241662",
   "ig/kazinak2026/18440007046179034",
-  "ig/kazinak2026/18052750151811022"
+  "ig/kazinak2026/18052750151811022",
+  "ig/sedonaboise/18405796720203248"
  ],
  "posted": [
   {
@@ -78,9 +81,15 @@
    "media_id": "18142501582638334",
    "link": "https://www.instagram.com/reel/Dhfp-9kIsQu/",
    "time": "2026-12-28 14:41"
+  },
+  {
+   "post": "ig/kazinak2026/17963582490231988",
+   "media_id": "18127065653468820",
+   "link": "https://www.instagram.com/reel/DhfwQh_ClQh/",
+   "time": "2026-12-28 16:41"
   }
  ],
- "runs": 8,
+ "runs": 9,
  "token_checked": "2026-12-28",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -411,12 +420,54 @@
     "62faa6060964e083"
    ],
    "a": "aQzO8CqvF1L4siZpdZ6LQVYs9rp5RYrHojm0sWvZVUwa2kTnpqRLdVqZhS6PQmi5j7coFfF6nqL06XrcjVfWkiVslwhq+mZlsWvJtlrTcZq2KW2dUlLpMFWJmq2lT1RzSgs8tcfsZK0b03FtCde2ILHc3aYNy8pRM14rNnWqyr21RybiOc1YMqj0Rs8ty1I1ketGebHGjBnU1nNrKFeVuItOLCmTwm8ktj2VlnMrqLViSXWo68FPRpSzqzbGyl0ocFmVx6kkariF1trx1SIpmzAfxJm9skoFiWpvhZF07IrJ5BZjlKJL27VWbqFRX6oopXRazkE5"
+  },
+  {
+   "post": "ig/wedmydblya/18125712848069325",
+   "h": [
+    "682c321a66e0c183",
+    "b056c6ce7f7f0d3c",
+    "dcd051713f3f073c",
+    "6e6838b99f8f161e",
+    "33b49cdccfc78e3e",
+    "33369edecf33f1f1",
+    "1b9a5eceefe78686",
+    "1e9b8e6ee7f3e2ce",
+    "8f8dc73773fb467e",
+    "d25f6f64d1d15999",
+    "d9587cb8a68fcf46",
+    "c7c7c3133b793c31",
+    "e3f3c9193c3c9890",
+    "2d87c796337b7930",
+    "5e0e8dc62676f379",
+    "9e9a0f8d8c64e7f3",
+    "9bde0f0fc52676f3",
+    "99cd8f8fe7c63673",
+    "9fcdcfcfe596367b",
+    "9fdb8f8fc5457773",
+    "b69a1f8d8dede5d3",
+    "349c1d9f8d6de5f3",
+    "7cb6fdbfaa8dcde7",
+    "a7fbeb6737efd893",
+    "cd0c848f8226fefe",
+    "4b2b25949390fbef",
+    "59cdac4c1719129f",
+    "cc8c2e4606aba903",
+    "9f4e0d2597979b98",
+    "1c6fcd37361f9998",
+    "0e0f27868fcf4d4c",
+    "0e362327371f9414",
+    "0d05262e1f333434",
+    "0d0d272e1f3336fc",
+    "0d090f6e1f373618",
+    "190b0e2e3f9f929c"
+   ],
+   "a": "1DYpI1pqKR29sdpaJyOcyhudpSmntspaZ2c5bTWTzkyytkxJurU5CleyKKW8apWdy7bWVlttyqmsntadWm6LcatarmtayqtrKzVVk9baKbuWZayha5nXllQmrU1TWiuxraneZlOfqLilrFKqirZtVTVJ6HLTRldmrsgVlQzW6zJKnTRkNkfalUmxKGy0xnanwxwVutqOJdWSOWmSsWg7ZsxaqaZWazZ/i9z1SkmVVqvlSlvKpFW5FZaZS5JSZq21Qt4mzdky1nKpqUufsyZlbZmFlrprY06S0tZMcawSGce7eMcyUGWpyrWxVtqMbWur1bZKSnGFsxWcrFJeIfWUMijVcyrMXOYyE1ynqZraU0Rsr8lKw9XJxZSCNntIHQ=="
   }
  ],
  "ready": {
-  "cid": "18143967316584923",
-  "post": "ig/kazinak2026/17963582490231988",
-  "caption": "POV: забыли, что вы менты",
-  "at": 1798469354.6729593
+  "cid": "18143993893584923",
+  "post": "ig/wedmydblya/18125712848069325",
+  "caption": "POV: у тебя нет денег",
+  "at": 1798476555.0739648
  }
 }
