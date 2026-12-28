@@ -40,7 +40,8 @@
   "ig/kazinak2026/18428517316155109",
   "ig/boriscinov/18115306232338954",
   "ig/vikunyamil/18642728737045194",
-  "ig/wedmydblya/17919374706560417"
+  "ig/wedmydblya/17919374706560417",
+  "ig/vikunyamil/18132712006820221"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -83,7 +84,8 @@
   "2b2e2d8c8dc88789",
   "07034a60e5d4cae8",
   "f496162339313ab8",
-  "0fdeb3736b6a1737"
+  "0fdeb3736b6a1737",
+  "f4c09033f0730698"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -366,9 +368,15 @@
    "media_id": "18138698579494377",
    "link": "https://www.instagram.com/reel/Dhe_8tYBphk/",
    "time": "2026-12-28 08:41"
+  },
+  {
+   "post": "ig/wedmydblya/17919374706560417",
+   "media_id": "17935114551425086",
+   "link": "https://www.instagram.com/reel/DhfHB_LSRUK/",
+   "time": "2026-12-28 10:41"
   }
  ],
- "runs": 41,
+ "runs": 42,
  "token_checked": "2026-12-28",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -2112,13 +2120,53 @@
     "44c0b0f0f869c3c7"
    ],
    "a": "nFhs01MMpvk5QiO1TM6sVEkLdzKu6FJ51l0rnM7hHEKGsoUrd54lDdkxOsxMcjibhqxpRSe5mMpnkZJcbCtcZZFOLxHci2ZiufCWXFuhpxqE1Fprsa5EW/vkM0NY/pA65+VsjS1R1qypVhwD07qDVGzkVqur1eRezWiknkl7dmCTLdSUk5qHR202MyFPmrpOyby1Q2e3VRimhFpmjesli8I0Qz6dshnVthpsz7YkadOuyFKjqRlWnLNeaamFTpTVVj6z2I2haludbGtL0FkKxlMztaxs3KneQgPSrD0DarlYZ5WTrmxaIynRoakjUqynpZ5aQVNAsbNhN8R5qKRvuVhmtwJezKxTcbF75sYOi0acmXL2jHFTmrxOY8admqZlWom0MmNNEbFQlc9Ku/QlPd7EQzA9Wly2xq1SPg=="
+  },
+  {
+   "post": "ig/vikunyamil/18132712006820221",
+   "h": [
+    "d0316858c9e8e939",
+    "903052d0bb79d051",
+    "60c0923130f3f0e7",
+    "99333869d8c9e56d",
+    "9a9b386c6ce06061",
+    "9b1938644ce07061",
+    "9ed9383474e47070",
+    "1999393474467060",
+    "1b983c32f3637070",
+    "4fc6248e5d7d313c",
+    "d4932363462e36d9",
+    "13df47c6ac8c4c65",
+    "f2e2664c9f1eba19",
+    "e3c3c6cc1f1eacb6",
+    "c3d3c68e9f0e9496",
+    "d1d1d3c78e0e569e",
+    "a2a1d3d7c68e0f46",
+    "96b6b5766cfcc989",
+    "6c0c94356fbefc18",
+    "cdccc582a6a7a7a3",
+    "9dcdec0c1c0e0d8a",
+    "2e4c74646973b1f0",
+    "9d5c1e17f63e14f2",
+    "b3f3c888f1f20067",
+    "92b331967c1ce46c",
+    "239b3321c846c08f",
+    "2de36a2509cd764e",
+    "185282a2a021e0e6",
+    "d9d1e5d0e263e6d0",
+    "67c5617434bea080",
+    "cd2bccccc40403a2",
+    "c88b25b5b5b3b9e1",
+    "09e3ef2e2e062200",
+    "9396c8e3e0e0c1c1"
+   ],
+   "a": "sopkQTBeU6etZcrbKhfL6F624vGtGxROquiJLRYdygaRelAlSN0vSlYR0czO+rGkNVxd2mEuTjyxYVbbik0VT/KwSLO1S0tHzaSmXNkCupxNa2Lh2ww92bS0UgOnKm51lOtpN2u1mbSkRVmKlpqoZKZZUXXJriZXyTrWYtRardWjD5ytOcuUlcaUK2rUop1UYqsZ1VXjO2JRR2repaBTlexs15YxCjIm7LGqTSc12qLc2iyxN01Ysq5JKSWTypv9ZiJtWU5jpKTzWJssbFrWslutZ1eWbi+VWeumHLtZVaYedam2VqncaplxLttTLKTiripktUGda628Utsyreueu6nV1e6ObA=="
   }
  ],
  "ready": {
-  "cid": "17931650706241188",
-  "post": "ig/wedmydblya/17919374706560417",
-  "caption": "POV: решила увеличить губы",
-  "at": 1798447735.299634
+  "cid": "17931674376241188",
+  "post": "ig/vikunyamil/18132712006820221",
+  "caption": "POV: ты слепой и случайно врезался в покупателя",
+  "at": 1798455236.7961562
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
