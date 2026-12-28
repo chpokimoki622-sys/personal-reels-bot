@@ -419,7 +419,8 @@
   "ig/wedmydblya/18088794257727676",
   "ig/yavkruge/17924530005443245",
   "ig/koalanaklala/18141926371656586",
-  "ig/sedonaboise/18122423281823907"
+  "ig/sedonaboise/18122423281823907",
+  "ig/sedonaboise/18143588747498132"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -842,7 +843,8 @@
   "7a1213c3eb697907",
   "3b9b9971ad9eb232",
   "e0b83c1c0e1e92ec",
-  "f1f999d885fccc64"
+  "f1f999d885fccc64",
+  "c793915961d8de70"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3568,52 +3570,23 @@
    "media_id": "18147311977618719",
    "link": "https://www.instagram.com/reel/Dhf9e52AF3U/",
    "time": "2026-12-28 17:40"
+  },
+  {
+   "post": "ig/sedonaboise/18122423281823907",
+   "media_id": "18120144269183090",
+   "link": "https://www.instagram.com/reel/DhgEIurOt3-/",
+   "time": "2026-12-28 18:41"
   }
  ],
  "token_checked": "2026-12-28",
- "runs": 370,
+ "runs": 371,
  "ready": {
-  "cid": "17962455183055818",
-  "post": "ig/sedonaboise/18122423281823907",
-  "caption": "Когда решил остудить душу",
-  "at": 1798479781.389286
+  "cid": "17962468908055818",
+  "post": "ig/sedonaboise/18143588747498132",
+  "caption": "POV: выходишь в новых кроссовках",
+  "at": 1798483348.508162
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18112335344369186",
-   "h": [
-    "7878743c78a0809c",
-    "13543d3c38704288",
-    "f81c0c0e060b3f0f",
-    "f01c0406060b3f1c",
-    "f01c0406060b371b",
-    "f01c0c0e060f3736",
-    "f0101f1b1e0e6ccc",
-    "0660c0ccc16160c8",
-    "1f03008688791811",
-    "f07f003060246026",
-    "609f0048c88848a4",
-    "e01f006088881cc4",
-    "e0df00c88c888cd0",
-    "e09f00088c8c1424",
-    "e079200020200038",
-    "e07c908010108028",
-    "c093600020600028",
-    "f087800140848c00",
-    "f087800144848400",
-    "e08148c080080040",
-    "2b9f0634303032a7",
-    "c0710ce0e03890a6",
-    "c101072367448481",
-    "f0ddc0c089810078",
-    "f00f3b7871a12007",
-    "81010b676ecc85c3",
-    "e07f0004240400f8",
-    "783f00207020101d",
-    "c0187c7c3858e888"
-   ],
-   "a": "SrulQ56mpKmRQnE9eGOFziutVLY68Dvhyz5Wn1KM5eLGUjk14rwDDrxzpXNak6qS1WTVLaQt3FvVoDO2Ylo55pPFKtpL9JUjYLWLmBVt1FeqVEupql8VCmGvn/WVCOrXtNaUPGuMRa7Ko3Vsi/EUVJKbOaNVTKpZHReVpmVeiknb7iCs0tpHyYoUvXYjBtbJkTRsbadKRqI51GuilZ2cIiwVI0VRg966JkU5aM66FVamoHOLjFbppU4KtIXjlDcpzPYbZ926xlJjyxiltVKtmYZ8JhNZtDlXiTGn0vTqorlNX2up"
-  },
   {
    "post": "ig/kloperisos/17917874508575451",
    "h": [
@@ -11954,6 +11927,42 @@
     "0c0cc81100c21034"
    ],
    "a": "VmmazjzHjblRontDbkVZnJsIpPhZs46GpGdZjWRzlhqyvM1De/fMGbeySKRtXiXcYtXaqqlit4WUZkoJcZJpUtQlqJxaDUluXJuba9RApbRm7LVDWyVZUyq9rc5XrWlTk6qyZVWcSWqosdFsF4eCVCq6k4dt9eoSne1RoqZSEnKaKlNUKqFlVpjatZ1GrqorzFSy6RK2uUzNqZJ0JFhZrZRiC7IsSfM0KpisyZVTagWZqk/XlirnSE2y8l1Uz6vgJ5x57+cwltokJauKE3VFzvI4ltl6M6WFWHSRSlR1q7kNC9BMXDWoztspMlXmiLZu2YlP0qzlU1NkkkiMZzmcLFOiSlM177GFfTWRZq6dHBl7Y0aCV7KwXq1x1Og="
+  },
+  {
+   "post": "ig/sedonaboise/18143588747498132",
+   "h": [
+    "50b2b23888e8fece",
+    "5032323888e87e7e",
+    "a0925258c8a89e1f",
+    "d042321090a8be1f",
+    "e0d2d25020a0be3f",
+    "f09a92b8a0a8b63f",
+    "a0002a282030363f",
+    "c3bfb971c1999e97",
+    "88b8b01818c8b636",
+    "9988ccc482d3b335",
+    "c1b9959888dab434",
+    "c0b8941888d8b6f7",
+    "5b8ca6660c599818",
+    "66c262660e1eb4b7",
+    "c0e0626060903276",
+    "864343e64e3f33f0",
+    "60c8828468683637",
+    "68e4829828e8b6b7",
+    "60c4829820e8b6b7",
+    "33c9c181313134b0",
+    "d6e484cc60701cbb",
+    "3ccd838828383ab7",
+    "1c96cb8d2737b3b3",
+    "a4e4e00800b43637",
+    "61e3ab9864a4b6f6",
+    "1ecdc5a3a834b0b0",
+    "c0c0a660e4f8f6ff",
+    "70c282c0283c36bf",
+    "c88242686478b63f",
+    "70c2c280082c363f"
+   ],
+   "a": "EU3KpCRJuynX1BrH0UolnbQsS+PMUrbWlKzaeOLRFj7TNZXOau3VVHaKWzvrlaxKVLIttbHapSVsLa/SSCqaOTet2tRlMx2x62oSS9S8qnXEovLYRaVMArZeya1d7RrTZSLj0KpYkSw2sU73LQ80SskY09ayt2NlrMqLVlLSI5VOqpItvRayalLJra2krFtXJY1tzlY3kpTWLeayLc2B8mlJ7jiS9mVLMbUWL5neZ6VKS0mUtTU8JZbaZUWRxmqZuJVNl5IKtrWWGmtro5q2NtFMZ1XeaiOVvYqUllJraUyRVqap16cptcqq"
   }
  ],
  "short": [

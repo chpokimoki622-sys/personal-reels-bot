@@ -388,7 +388,8 @@
   "ig/wedmydblya/18379596004301040",
   "ig/wedmydblya/18116682173304480",
   "ig/koalanaklala/17996280798113169",
-  "ig/wedmydblya/17923602102519179"
+  "ig/wedmydblya/17923602102519179",
+  "ig/koalanaklala/18083960528756841"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -779,7 +780,8 @@
   "3868647878d8711f",
   "37371e3f3d7c7d1f",
   "d09c1f1b8783e6cc",
-  "736c4f8f8d9c370f"
+  "736c4f8f8d9c370f",
+  "f0da9a111192cef2"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3291,73 +3293,27 @@
    "media_id": "18025588526988176",
    "link": "https://www.instagram.com/reel/Dhf9rAvgm60/",
    "time": "2026-12-28 17:41"
+  },
+  {
+   "post": "ig/wedmydblya/17923602102519179",
+   "media_id": "18227840683347353",
+   "link": "https://www.instagram.com/reel/DhgEWucOtFL/",
+   "time": "2026-12-28 18:41"
   }
  ],
- "runs": 369,
+ "runs": 370,
  "token_checked": "2026-12-28",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18121768594946617",
-  "post": "ig/wedmydblya/17923602102519179",
-  "caption": "POV: Взломал меня в соцсетях",
-  "at": 1798479885.5770664
+  "cid": "18121783474946617",
+  "post": "ig/koalanaklala/18083960528756841",
+  "caption": "POV: общаешься с китайской машиной",
+  "at": 1798483403.256059
  },
  "frames": [
-  {
-   "post": "ig/kazinak2026/18091954016240747",
-   "h": [
-    "f03107070054fade",
-    "39766c4a878592f5",
-    "cb6327c78767e796",
-    "48b02c0e0358d2c0",
-    "80f5fd7bfbfb7f57",
-    "247cf066aed99084",
-    "8d1393b3c1989834",
-    "63f0740d80bceefa",
-    "3c3c3a3838797170",
-    "ce8e8c0c8ccc2c8d",
-    "337064c81e0700e6",
-    "6ec078a82c1e4950",
-    "9818181999d9595e",
-    "07070727a7a7a7e6",
-    "67f2b8b0b2e3c6c3",
-    "a1616121e1e141e1",
-    "1b1b190d11b38181",
-    "7e8efefa8e7cf0c6",
-    "4f4b4fcd4ccc4e4a",
-    "7171535353d37090",
-    "8d8e9f9e9c9c8d97",
-    "d9fffaf2fb327b4d",
-    "a331d9e971d90c1c",
-    "1cccececf0dc8e27",
-    "34dcdcc8e0b81c4e",
-    "79b9b991e1713c8c",
-    "d37333b383637119",
-    "79b99991c171399c",
-    "69b99991c171398c",
-    "39b999d9e1311c8c",
-    "bc5cd8c8a0b81c46",
-    "2999d9d9a1391c4c",
-    "e273b3b383637119",
-    "c36273268363731b",
-    "5333b2a36373393b",
-    "2199d9c1b1390d39",
-    "6332b2c2e3339b73",
-    "63b2d2c3b3390978",
-    "c666a6d4c4b21a3b",
-    "c666b5c4f69a1b3b",
-    "466795c4b63b3b7a",
-    "4565a5c4a537737a",
-    "4d65a9c5a5377372",
-    "4d65a1c5a5357772",
-    "e622d4e4f29a3b39",
-    "f4a6b2d4e6d21b3b"
-   ],
-   "a": "VDKtzpuYVGVUxamqA9fRiOZ2HLM3ZzxNZVpiJFlNi9lInVJzkl5vC5OypxJsREy9kwrrZ2O1Otpm3dAzsykNhaxgVp6J6WmgU8YLWaxOpNo2jVsnW1tkmibOrRBSIbzYNmZLFai7u0Lalngssbpsx0YftulbWamzFFfarO4KFiWq2hW1UtylYXrYyyfBqGoXnTJpUy6tx3qy2Nm4GsmkD9nVLiUxQo64R6LVT7pcU5OSJazNCu6VlWVxakzIsKpZc/BTo6hW2E1llzqmCelsDeJA1SkUymNUyrekX5rWJSvY9CqKU94pF92gpMjJ7ipZsRVtXbczjOQkG1MaSbCVImpd85KNJ5oYVdcyy+m4Hj6Jk/JM9CiLzoRMarOQOVBl57o4i9xx1hQxK8NOj6VlNpPoH6GMGWfUnWN+GiFtsd6UNkzN7mixQ9JSTB227VniJNArt6Vq+V0WpKETzcxhcxbajqZtO1NPiLE="
-  },
   {
    "post": "ig/reelvaultru/18123601946048263",
    "h": [
@@ -11720,6 +11676,54 @@
     "96b7373ce2436316"
    ],
    "a": "bb2rxFaGTZ+aeJWzcsiOLetmNTZlnqtBl80p/qohVjGVRtrfJV8e4GqlVSqq0YqvdVx1cxWC6zyuavLCRT8a6a8SYfj2D+isp3V4ciXeWm6dsQRPZiDpGbieYsZFO7JxQZwtD5ZFZfG6KF2yBW0eg8pdabA0b9VMy5rqQzU+ipm15jolS9zqo504Z+aVVSXLWqSqXHprbceSFahK5rPVCSujupU0YdUyK5+0KNNuVadLxao0+bB+YYXX6sgVuvJxrUeans3hNj1V4t5Aa5kqBopndbGFTroveTxrHpbnApaNORpzpZF3hg5gaC7Qti001Mtq/OojCV/bubW0NWMKTVbKVpSuA8nVNynyjk3rqgRZW87JMmXJGhKdTGL1Ma65FEbL0yXwWzigi31laaeSnJNJKtZ1IVEbVeyqxO/a3i9qiyFDx0yRs1Sg7Aq6ecmaOmqKTT2GSY06cNYiMrvV/KpicRyp1tbBaUfiuJ7HuiBqTo1bJZok5LuMXZlqXzXGyrGsCZWlEk3uVOOiLHqXpdsLqE7NHXZTlIyrYm0s29R1VVIxxdiqzqrnVDmlnc12"
+  },
+  {
+   "post": "ig/koalanaklala/18083960528756841",
+   "h": [
+    "1d281030309fb39e",
+    "990a1034309fb11f",
+    "990b1012908f91cf",
+    "91191092402f59ee",
+    "b19930908827594f",
+    "c223324253c37fc1",
+    "31846568862606f1",
+    "2101ced00c0c0c39",
+    "470b32a8101a983b",
+    "1e062cf003313075",
+    "7c5c196307c263d6",
+    "3819438e8cc4d46c",
+    "70678e1a110811bc",
+    "e5ce1c343310a36c",
+    "cf1c3860202061dc",
+    "9c3868c260c4b8d8",
+    "3860e04140c2b999",
+    "70d0cf408ca9e9e2",
+    "70652144e0d8d9d0",
+    "63b33172e60e3859",
+    "a82cccbe1881c6f7",
+    "878ec4c44c9b3bf3",
+    "3c68ca61c4b0d8d9",
+    "e4d181c0887033f2",
+    "6860216440dcd9d2",
+    "d9183933039cacec",
+    "36c6fcc74747ca80",
+    "13a37c4263634b6a",
+    "278dc88d8e86b7a1",
+    "765ab2111a1c0c5f",
+    "c45612b5331c1c5c",
+    "cbec346523341818",
+    "9ac8ac2523343838",
+    "1b8ae82569277838",
+    "1b90dc20c9677838",
+    "191094686b436878",
+    "391194786fc36878",
+    "3b3515506fc36c60",
+    "3a3705d04fd34ce0",
+    "733721b1df97ccf0",
+    "77672ba1dfa798c0",
+    "3f3f7f7f7e7c7c7e"
+   ],
+   "a": "ljNJIVuVtUrWlVSWvH1X1itrmaGyki+tUtJtSpi152gyNVyDVIubMXZKqh2ktFtLdWbWpAvRimtrumvZlDSQKHOubNUdfo2htjk5r0ZGlLQXtelSVKGjCFzvuE42Ipvdbs2Vdo5ZV2ZyJOy5hepVFqpMpSGpmtdurKdtNetIxDGlxNqKWZ6p0co2NCnO8jK0JmXbcu2KTlyZtZWoKkWbrkYZqeMUla1aU637IzyLKq3UuStEyUo2ooseoKVVRiOZ2kK2pVFLa100cJVW6pSoaUPJlHFSKW3DUi2tadqauTKK68mkZ1KTmLImOTu1hEwH0rK2TCV72lxlYpqKNmUyJYqCZcxeOdKWaU3UMmqGlcoatRdqsZnKZDnatRUkamuFxUhHWrhlnC706mvEk5JkJMrbl2Zr3Zk+Mk7GsXXxvZRYIyNtjLbSSo0UeeKRTGxeNqnrVNaujYu6cLONbuo="
   }
  ],
  "short": [
