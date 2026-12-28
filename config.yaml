@@ -203,15 +203,18 @@ profiles:
     backgrounds: backgrounds/delfi           # свои морские фоны
     cover_file: brand/delfi_cover.jpg
     cover_url: "https://chpokimoki622-sys.github.io/covers/delfi.jpg"
-    # 24.12 по просьбе владельца: с GGSel на Playerok — новогодний стандартный баннер, до 10.01 (как у Енота)
+    # 28.12 по просьбе владельца: с Playerok на 2koda, как у Дракоши. Регламент 2koda: ролик от 20 с, баннер с первого
+    # кадра до конца, не меньше 10 % кадра, хэштег #2koda обязателен.
+    # Playerok (24–28.12): brand/playerok_ny.webm, scale 1.0, speed 1.0, anchor_y 333, screen_cy 360, min_seconds 13.5, без хэштега.
     ad_banner:
-      file: brand/playerok_ny.webm
+      file: brand/2koda.webm
       alpha: true
-      scale: 1.0
+      scale: 0.8
       speed: 1.0
-      anchor_y: 333
-      screen_cy: 360
-    min_seconds: 13.5                        # баннер 13 с должен пройти целиком хотя бы раз
+      anchor_y: 299
+      screen_cy: 412
+    min_seconds: 20.2
+    hashtags: "#2koda"                     # обязателен по регламенту 2koda
     post_captions:                           # те же подписи, что у Момо (так было и в закрытом репозитории)
       - "今日もモモと一緒に笑おう😂✨"
       - "最後まで見てね👀🔥"
