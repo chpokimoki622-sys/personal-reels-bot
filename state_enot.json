@@ -38,7 +38,8 @@
   "ig/kazinak2026/18072425894780017",
   "ig/vikunyamil/18099529352450119",
   "ig/kazinak2026/18428517316155109",
-  "ig/boriscinov/18115306232338954"
+  "ig/boriscinov/18115306232338954",
+  "ig/vikunyamil/18642728737045194"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -79,7 +80,8 @@
   "e1e463e3fec4c6e8",
   "fc9c300fe7058cc8",
   "2b2e2d8c8dc88789",
-  "07034a60e5d4cae8"
+  "07034a60e5d4cae8",
+  "f496162339313ab8"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -350,9 +352,15 @@
    "media_id": "18138212182739172",
    "link": "https://www.instagram.com/reel/DhdtksBxkcz/",
    "time": "2026-12-28 05:41"
+  },
+  {
+   "post": "ig/boriscinov/18115306232338954",
+   "media_id": "18116659625244097",
+   "link": "https://www.instagram.com/reel/DheyYbiBsdN/",
+   "time": "2026-12-28 07:41"
   }
  ],
- "runs": 39,
+ "runs": 40,
  "token_checked": "2026-12-28",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -2012,13 +2020,51 @@
     "b6e6e6323666d48e"
    ],
    "a": "vHDlj1qHw0ocdGKVl2u62FUnpa7Y3s4jV17tqZFXyhYzkqJn1a3OrWgGq+5lU75Fza01uKplavZVW7kma4ha9bZ2tdllVqqtKVoKW3S3bEKTVLitbJNV+hf66RdS7lo5hZxjVSqsVln5pkuvFlPaLmyysttpLSoyN44VRVFoKuSOl1k2zIWxteaOFltzWq0pqxFhpcqkkVoap03JkdKmOlMtpvI7s22F0pqFfmvItiVdEZfWXklpopElkl5FOmy5B/XJWSOXMC7k1GikXRnFWZyUQmsjpXOtOJafU05aL5eVNTBLo5DYKkbNheFrsZZMMFLFrbVkUpKdacgaD6s+K4ZUpbRSSvewqZithRORbu2StklzTqOECLGYmeZeccJusZJML2fwuNEJKuwuqNwTafS1ZRzOiiky1NVWcxAtJuJm5ukkHB9F0rphGyOivcWU1Eg1bVqqdhhNs2gMuyzUTCmz1HeaOVbV"
+  },
+  {
+   "post": "ig/vikunyamil/18642728737045194",
+   "h": [
+    "306233b2a2220787",
+    "f3d3da595d6c188c",
+    "eeecc6c8e0ece238",
+    "646634bce1a941d3",
+    "1363e11d9e7a5a92",
+    "30e0b1913151b938",
+    "c196aeae8e0c0c8c",
+    "83124852408c8503",
+    "84468c111103478f",
+    "93c7cfcfb9931216",
+    "5366ee4ec8c143c7",
+    "139353b383828a8b",
+    "46264692061a0a0f",
+    "93d363cb87cdc4c7",
+    "ccc490f1e3e22371",
+    "d4d018f1f3f23171",
+    "a5a131e1e3f23371",
+    "2da121e3e7e47373",
+    "5b2323e3c3c2e2e3",
+    "e989a171e3676463",
+    "babbbbb9b3b795e7",
+    "9bcfc9b9d998cbc8",
+    "16161c566444630e",
+    "ceceaccdc89878bc",
+    "410145c101a1a323",
+    "e1e1c1c3cdccedcf",
+    "9ceea991414f0f1b",
+    "0d0d1d0d1d3c1418",
+    "93d3cbd2d263e6e2",
+    "3466323434988b88",
+    "a49ce633f3930b5b",
+    "9e9cdc5e9a8361e5"
+   ],
+   "a": "pdZg5epqqqxQnjVjq3OrWtQt1KYGk0wmORq6gldpdrNRRugqoxVUVYzlVhrLBdzSQb0uhZsQrUOtvFOr2auEFjrNWuaUuWVGybCKC1J8rFbay0rOpZk1Tkr0kl1eM6WmRWWblfWSCk2ypJky16Vt3gom1yFFTbra6rIFRcVqNoVZcq1T0i4V98q6LcZapWkypNyWy6lwthJzzdsKKVW2qFt+rUItwSQa3pRia1tNtZLbSitzN7UZiORykma0XWq2S1RTZmWaJdOVpEpRytKOiFWBWmWpDlQ/OpfpeEuztWZ1nEqYjWOqzlJ5WbHFXr2cSin1nsXnCmY="
   }
  ],
  "ready": {
-  "cid": "17931615627241188",
-  "post": "ig/boriscinov/18115306232338954",
-  "caption": "POV: решил покормить ламу",
-  "at": 1798436910.5615199
+  "cid": "17931638340241188",
+  "post": "ig/vikunyamil/18642728737045194",
+  "caption": "POV: ты попытался познакомиться с продавщицей",
+  "at": 1798444022.5304658
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
