@@ -41,7 +41,8 @@
   "ig/boriscinov/18115306232338954",
   "ig/vikunyamil/18642728737045194",
   "ig/wedmydblya/17919374706560417",
-  "ig/vikunyamil/18132712006820221"
+  "ig/vikunyamil/18132712006820221",
+  "ig/kazinak2026/18438906463147868"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -85,7 +86,8 @@
   "07034a60e5d4cae8",
   "f496162339313ab8",
   "0fdeb3736b6a1737",
-  "f4c09033f0730698"
+  "f4c09033f0730698",
+  "6965a39098c4610e"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -374,9 +376,15 @@
    "media_id": "17935114551425086",
    "link": "https://www.instagram.com/reel/DhfHB_LSRUK/",
    "time": "2026-12-28 10:41"
+  },
+  {
+   "post": "ig/vikunyamil/18132712006820221",
+   "media_id": "17903834382397324",
+   "link": "https://www.instagram.com/reel/DhfVVnwyygk/",
+   "time": "2026-12-28 11:41"
   }
  ],
- "runs": 42,
+ "runs": 43,
  "token_checked": "2026-12-28",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -2160,13 +2168,48 @@
     "9396c8e3e0e0c1c1"
    ],
    "a": "sopkQTBeU6etZcrbKhfL6F624vGtGxROquiJLRYdygaRelAlSN0vSlYR0czO+rGkNVxd2mEuTjyxYVbbik0VT/KwSLO1S0tHzaSmXNkCupxNa2Lh2ww92bS0UgOnKm51lOtpN2u1mbSkRVmKlpqoZKZZUXXJriZXyTrWYtRardWjD5ytOcuUlcaUK2rUop1UYqsZ1VXjO2JRR2repaBTlexs15YxCjIm7LGqTSc12qLc2iyxN01Ysq5JKSWTypv9ZiJtWU5jpKTzWJssbFrWslutZ1eWbi+VWeumHLtZVaYedam2VqncaplxLttTLKTiripktUGda628Utsyreueu6nV1e6ObA=="
+  },
+  {
+   "post": "ig/kazinak2026/18438906463147868",
+   "h": [
+    "cec652333968249f",
+    "e6e21391908483c1",
+    "c4c531b1182e07c3",
+    "84852131180a06c2",
+    "84c52131180a06d2",
+    "858526341c0e06d2",
+    "8d852636140e069a",
+    "8da5216132582e1e",
+    "8dad236130180e36",
+    "8dad236130182e36",
+    "8d896363315c6e36",
+    "8d8d6366315e2e36",
+    "898f4366315c2e36",
+    "290f476631142e36",
+    "090b476621142c34",
+    "1949474433142c34",
+    "19494fc405141c3c",
+    "19494fc464105c3c",
+    "190b4f4b6930583c",
+    "194b4f4d69385834",
+    "594bcbc96838581c",
+    "5b5bcbc76663400d",
+    "5b1bcfce4682490d",
+    "591bcfcf4680580d",
+    "599b9bcfc484b11d",
+    "b39b9b8fc4843319",
+    "33939b8fcd841319",
+    "bb9b9fcccc223119",
+    "9b9bdbcccca4190d"
+   ],
+   "a": "NjLZpiTeU2ukdWrYNGbLK1oO7VWZplVeKokoZpa1z5NUC7pwZWraFjexCHpql/NUVIqi7CR52UKpVp+vVkhTljVpKLGsodJaAk5lsdstldJpulYtWptUzqtnbVSWOCYy1UAo8PUXaocWWqz15e1ZKqxZVpUSVuUIjMOS/XOMqaO2GzZn2jGpzHFS1bGueVOsqVNvpRpbt3K1qmoVXc2UJupKKb3HJiay2UzVSTN1zJIjPNnLBFxZo6e4+sMxpa3aIu7kUNm3JObKOjrRabmVHjQiaamKVla4KHWJka1jco1SzqmQ"
   }
  ],
  "ready": {
-  "cid": "17931674376241188",
-  "post": "ig/vikunyamil/18132712006820221",
-  "caption": "POV: ты слепой и случайно врезался в покупателя",
-  "at": 1798455236.7961562
+  "cid": "17931685263241188",
+  "post": "ig/kazinak2026/18438906463147868",
+  "caption": "POV: твой питомец умнее тебя",
+  "at": 1798458408.8660192
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

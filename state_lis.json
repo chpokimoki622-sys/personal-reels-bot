@@ -5,7 +5,8 @@
   "ig/kazinak2026/17915045415553363",
   "ig/vikunyamil/17870364636662808",
   "ig/vr.zver/18114314113933599",
-  "ig/yavkruge/18120925234752839"
+  "ig/yavkruge/18120925234752839",
+  "ig/kazinak2026/18038145608894279"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -13,14 +14,16 @@
   "3c3e3e1e333c1e0e",
   "c28d9b07076cacd8",
   "d3d1d0c0603bbad8",
-  "e5a4c6ce4ccfcce6"
+  "e5a4c6ce4ccfcce6",
+  "cc94b6b9d9c96c3c"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
   "ig/moatdipamir/18408825547205003",
   "ig/moatdipamir/17918429355578507",
   "ig/moatdipamir/18614096581067012",
-  "ig/moatdipamir/17925961272241662"
+  "ig/moatdipamir/17925961272241662",
+  "ig/kazinak2026/18440007046179034"
  ],
  "posted": [
   {
@@ -52,9 +55,15 @@
    "media_id": "17918902245576215",
    "link": "https://www.instagram.com/reel/DhfHKPpSJEb/",
    "time": "2026-12-28 10:42"
+  },
+  {
+   "post": "ig/yavkruge/18120925234752839",
+   "media_id": "18027352736943280",
+   "link": "https://www.instagram.com/reel/DhfVayVS1xL/",
+   "time": "2026-12-28 11:42"
   }
  ],
- "runs": 5,
+ "runs": 6,
  "token_checked": "2026-12-28",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -274,12 +283,53 @@
     "cfcfc7c786c6c6dc"
    ],
    "a": "qmpTxVSLljxDo7VUqN5Ok0uDl2ZqI9JYrNHXTmuG9HxKKeLNtdRsY1u+D6NuMrNI07YlhZXJoXRaKLWNNVdIss9k5VQt6eygaSOa3VIpa1oV1+lcS5Vpe0mc+tS0QynVS6dLlLYaWCuOIDGFlldZqq60oT0qWsWkqtRcyrVwW1MUpnpy44lMiat0VcNWradZWy3G26WyTktL1Us0q7rSWjRlysoWRUMtsjxKubXWtHaPiktDU3aYtEIntbwsRxaDKyU0UXWVz6wbU7GlTTm0JpzcrWXKKlJzYZWsXZTUyyrqzKTUUSKLjTByWqtJiaREuzZFlaJqtUlyl8mq"
+  },
+  {
+   "post": "ig/kazinak2026/18038145608894279",
+   "h": [
+    "322360d0e0d0c8ce",
+    "322371dc38989cce",
+    "3227725ca8989ece",
+    "4949c9c9f16161e1",
+    "5959d99be3e1c1d1",
+    "4949d9d9e1e1c1f1",
+    "4949c9d9e1c1c1f1",
+    "4949c959e1c1c1d1",
+    "4949c949e1c1c1c1",
+    "f4a4a4e4e4f0f0e0",
+    "f4a4e4e4f4f0e0f0",
+    "e9e989e1c1c1e14c",
+    "f4b4b4e4e4e4e0c8",
+    "f4a4a4e4a4e4e0c0",
+    "a4a4a4e4ace4c0c0",
+    "69e9c9c9c9c981d1",
+    "f5ecadedc9e9e1c1",
+    "e5e9e9e9c9e9e1c1",
+    "e9e9c9c9c9e1c1c1",
+    "e94949c9e9e1c1e1",
+    "f2f4e4e4e4f8f0f0",
+    "e9c9c9d9f1e1e1e1",
+    "1971e381c1c1b191",
+    "c2a0808090d23034",
+    "d0b08484f8a8989b",
+    "c8d8c2c2f0d495c1",
+    "d89080c4dcb4b595",
+    "f0f0a0848cfca427",
+    "68f0e021848cf8a4",
+    "d9c1c0400818e848",
+    "898181001050b1b4",
+    "8cc8c080093090b4",
+    "4ce0e0400010c050",
+    "64f0b0a080b0c818",
+    "64e0b08080b0c8d8"
+   ],
+   "a": "JU6GsSpruVvLcKSFgRpzVYzN0HQpHcaWU6u0VV+Sc2rZKaTXjbpy6fRUW6ZHS7g5aKx3FUJqicIllZFLIWXUeplySp1MYaaGJnmw8lMPytPeuMuYtWWMFcOqM+u7zkgSBMOJrVYSq6xmCU0Vs1oszVF7UnWkTFuTUj+9xKq+rXD6hxk6ZpmSxEVDmLY6yU00Nau/JMaLHXUo1VsqKWvGVePKezWQrZ2itFRPmnPrY/2ZA0pxtTkuGmnRk+2YCk4WyNZOrVGNRlOprAh1RIr6xxPTpL36QlmFSumjPramUolWesttKUZkOs5Fs4QlMig5Gkw1ItPNr3hKprVUcrRK+1aMvEWcFEcqM4uZsk4kahZX6/xYgrE="
   }
  ],
  "ready": {
-  "cid": "18143909974584923",
-  "post": "ig/yavkruge/18120925234752839",
-  "caption": "Когда слушаешь девушку",
-  "at": 1798455280.2389867
+  "cid": "18143924434584923",
+  "post": "ig/kazinak2026/18038145608894279",
+  "caption": "Когда пох*ист",
+  "at": 1798458492.0871081
  }
 }
