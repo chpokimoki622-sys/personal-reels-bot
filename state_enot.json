@@ -37,7 +37,8 @@
   "ig/kazinak2026/17873744565640664",
   "ig/kazinak2026/18072425894780017",
   "ig/vikunyamil/18099529352450119",
-  "ig/kazinak2026/18428517316155109"
+  "ig/kazinak2026/18428517316155109",
+  "ig/boriscinov/18115306232338954"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -77,7 +78,8 @@
   "f2f2e2f2f2d9c0e0",
   "e1e463e3fec4c6e8",
   "fc9c300fe7058cc8",
-  "2b2e2d8c8dc88789"
+  "2b2e2d8c8dc88789",
+  "07034a60e5d4cae8"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -117,7 +119,8 @@
   "ig/crugomem/18085614218767576",
   "ig/crugomem/17922692409506569",
   "ig/crugomem/17906394966610834",
-  "ig/kazinak2026/18376402966300402"
+  "ig/kazinak2026/18376402966300402",
+  "ig/matvey_goshov/18112658777212318"
  ],
  "posted": [
   {
@@ -341,10 +344,16 @@
    "media_id": "18001625085112025",
    "link": "https://www.instagram.com/reel/Dhdfvdop-_U/",
    "time": "2026-12-27 19:41"
+  },
+  {
+   "post": "ig/kazinak2026/18428517316155109",
+   "media_id": "18138212182739172",
+   "link": "https://www.instagram.com/reel/DhdtksBxkcz/",
+   "time": "2026-12-28 05:41"
   }
  ],
- "runs": 38,
- "token_checked": "2026-12-27",
+ "runs": 39,
+ "token_checked": "2026-12-28",
  "short": [
   "ig/funasta02/17925660774241034",
   "ig/moatdipamir/17950787100383332",
@@ -352,7 +361,8 @@
   "ig/moatdipamir/18125046305052728",
   "ig/gabrielriley590/18015106613763857",
   "ig/chamel1x/18138636493800885",
-  "ig/crugomem/17991164976093481"
+  "ig/crugomem/17991164976093481",
+  "ig/bambucorne/18111154805006040"
  ],
  "frames": [
   {
@@ -1950,16 +1960,69 @@
     "c787911337b77fc8"
    ],
    "a": "1XaevWlipB/LmHmMyea2kkttJY84kZJIK3RNI5u4YowlTSU3XrKbbWEwreNW3evmNLX7YopW4mNVjqG5uk5qWBUCTv2LMZWOjE9irVqRrQAqWZpiThUVq7JmpRgix/VgSyr0rFVWlIy6YWVTaKmNvaYWfU2JiYuXWilXM6nK0vRdW6rc0aNZoWlYHsPUuJQPa+KtgEpjlLyFni4Jk3amGVn1JnpoQpepYkWh+aNenjZprZW3ZiSp215UJarSVbSm5VRXaq2UEGuP0VtdbSpatVqbqmZqCbJ1ZJbSVMxUddo="
+  },
+  {
+   "post": "ig/boriscinov/18115306232338954",
+   "h": [
+    "942470d4d4a48c94",
+    "24d9c4c25434acc6",
+    "4b05c5a9e0e2dcb4",
+    "314b45410ce6e388",
+    "092149450f31e9e6",
+    "0921090545b1fba6",
+    "2b130b01876bfba6",
+    "2e0603218763fb24",
+    "1406020b8763faa4",
+    "1406020b8763faa0",
+    "2c160321874b7ba0",
+    "0c261241833b7ab2",
+    "2a438321a32b7bb6",
+    "99255051251b61ed",
+    "0351250bd169cd9d",
+    "992938b773939397",
+    "d7c7d7d29c133333",
+    "bdbdbf4771612f38",
+    "efffbdcd0cba78f8",
+    "7f77b78fc88e0337",
+    "dbdad89898949094",
+    "2327437cf4f3e3ce",
+    "634f2e0f1e1ef2fb",
+    "ba3edcfc7cef6e7f",
+    "033131990d1d88c9",
+    "32202033331e0f2b",
+    "1d8b0c046223360c",
+    "1113436004316464",
+    "7178bce7c1c18108",
+    "e2f098bce6c3c113",
+    "717cce7663c10313",
+    "6d39706200182800",
+    "1833810008048008",
+    "8d0c998180848008",
+    "8f38766821630f1e",
+    "642c363a3231b93c",
+    "425333a0d1c9c3c3",
+    "a6a7a3c7c2c74764",
+    "d3b1c1879f3efcfc",
+    "202105070c0ccec8",
+    "1a1a322386364c18",
+    "0284539a9ab2b64e",
+    "c5c0e1210929935f",
+    "60e0e191190d4648",
+    "70f8d1880c0e0e4f",
+    "b6e6e6323666d48e"
+   ],
+   "a": "vHDlj1qHw0ocdGKVl2u62FUnpa7Y3s4jV17tqZFXyhYzkqJn1a3OrWgGq+5lU75Fza01uKplavZVW7kma4ha9bZ2tdllVqqtKVoKW3S3bEKTVLitbJNV+hf66RdS7lo5hZxjVSqsVln5pkuvFlPaLmyysttpLSoyN44VRVFoKuSOl1k2zIWxteaOFltzWq0pqxFhpcqkkVoap03JkdKmOlMtpvI7s22F0pqFfmvItiVdEZfWXklpopElkl5FOmy5B/XJWSOXMC7k1GikXRnFWZyUQmsjpXOtOJafU05aL5eVNTBLo5DYKkbNheFrsZZMMFLFrbVkUpKdacgaD6s+K4ZUpbRSSvewqZithRORbu2StklzTqOECLGYmeZeccJusZJML2fwuNEJKuwuqNwTafS1ZRzOiiky1NVWcxAtJuJm5ukkHB9F0rphGyOivcWU1Eg1bVqqdhhNs2gMuyzUTCmz1HeaOVbV"
   }
  ],
  "ready": {
-  "cid": "17931506730241188",
-  "post": "ig/kazinak2026/18428517316155109",
-  "caption": "POV: когда послушал друга алкаша",
-  "at": 1798400834.5299344
+  "cid": "17931615627241188",
+  "post": "ig/boriscinov/18115306232338954",
+  "caption": "POV: решил покормить ламу",
+  "at": 1798436910.5615199
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
-  "ig/crugomem/17991164976093481": 12.12
+  "ig/crugomem/17991164976093481": 12.12,
+  "ig/bambucorne/18111154805006040": 12.68
  }
 }

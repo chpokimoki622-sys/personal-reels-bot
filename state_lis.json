@@ -1,11 +1,13 @@
 {
  "used": [
   "ig/kazinak2026/18162464341504041",
-  "ig/vikunyamil/18108630175973042"
+  "ig/vikunyamil/18108630175973042",
+  "ig/kazinak2026/17915045415553363"
  ],
  "hashes": [
   "646ada69652b7b36",
-  "f6f0d08a2e1e9a9c"
+  "f6f0d08a2e1e9a9c",
+  "3c3e3e1e333c1e0e"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028"
@@ -16,15 +18,23 @@
    "media_id": "18006467964020232",
    "link": "https://www.instagram.com/reel/Dhdtqx-xM4D/",
    "time": "2026-12-27 19:48"
+  },
+  {
+   "post": "ig/vikunyamil/18108630175973042",
+   "media_id": "18029271557716117",
+   "link": "https://www.instagram.com/reel/Dhdtx6VxaKZ/",
+   "time": "2026-12-28 05:41"
   }
  ],
- "runs": 1,
- "token_checked": "2026-12-27",
+ "runs": 2,
+ "token_checked": "2026-12-28",
  "short": [
-  "ig/kazinak2026/18115986455579460"
+  "ig/kazinak2026/18115986455579460",
+  "ig/kazinak2026/18009305657969300"
  ],
  "short_s": {
-  "ig/kazinak2026/18115986455579460": 13.4
+  "ig/kazinak2026/18115986455579460": 13.4,
+  "ig/kazinak2026/18009305657969300": 13.19
  },
  "frames": [
   {
@@ -99,12 +109,42 @@
     "743c78d8346c6421"
    ],
    "a": "0w154lkdtGKjulpX1iyv4FXL0IKrXS03eX2GsJzCorIDXVpK6lWtqnIGs4lae1EWrrmUUsmN0uItlXJWmkrOqcVYLaXaSjOF2+VkN2sptsKSXi4hLF1bk6V981JJuSU9tEpLjVmxpk41Mku9Ca/LUjDSqaUmfJlLWlJkZ7SY12YpqeVatg5Kqd1UbLWyW4kte+LMgqG7v+RmjAo1a+I1vdSa50QZuSTsy1GUsjqnix0yXm+j0kittNwKo/0ji1hjtXBLq+VI0lg1ttZKe5qytrVaScWyTc6zNVasqcMyWsQ="
+  },
+  {
+   "post": "ig/kazinak2026/17915045415553363",
+   "h": [
+    "5f3b794f7f7c7f3d",
+    "5f39fed6e3787e3f",
+    "337b3e16e3f87e7b",
+    "777c7938d0fcff7b",
+    "f8bc1f4bfefe7b3b",
+    "78783c9ec6fcdf73",
+    "e5f97a3f87fcdff7",
+    "e1e57671361cbff7",
+    "f0e47674331cbff7",
+    "e1e1f66d373fbff7",
+    "e3b470637c3bbfe7",
+    "d38f9f3f0538fee7",
+    "393c3e7f67707e77",
+    "38cc6f6723b8fe77",
+    "fdbcbe1f0ee7f377",
+    "0dc4a2d96c7abfcf",
+    "dcd9b3858aae7075",
+    "3a656161726727c1",
+    "64e826c6ecf23f71",
+    "66ccb861c2878390",
+    "5153717bf2b2f4e4",
+    "80c3c2c24232181c",
+    "23252c21315044c7",
+    "d3a3a90b2f7f74e0"
+   ],
+   "a": "uhJL3d5sq5Z1udZVmeorJcY3HYyr0tLlqdptPZUqqstWwy05sTQkSelMW6tlXJbWrqEyIUFTq0yrkH0EKf/WKkuUpHmbuk1xJS5p2qqRVmZJN5bg64Q26t3dla5K0PUguplSfYRUmbIm3UU2q1qVZK4KULWjKqvucpONwG40lFlL27WioEQraXepzEe1JatCyp2kGVumfeSUkGQnqmtWDGn2KfPWTimPRFiWYSmXdFrUrJ6VpSazKkzdm4U0Uy1q07Qom7ZYwjNBLm+IMv4Vtc7Bm1usmFIlZkM="
   }
  ],
  "ready": {
-  "cid": "18143770213584923",
-  "post": "ig/vikunyamil/18108630175973042",
-  "caption": "POV: приехал в лагерь с пацанами",
-  "at": 1798400942.9363413
+  "cid": "18143856280584923",
+  "post": "ig/kazinak2026/17915045415553363",
+  "caption": "POV: соседи снова шумят ночью",
+  "at": 1798436949.5394373
  }
 }

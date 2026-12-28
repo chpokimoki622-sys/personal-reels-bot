@@ -299,7 +299,8 @@
   "ig/wedmydblya/17942381628126399",
   "ig/yavkruge/18341376655262238",
   "ig/reelvaultru/18421412419092611",
-  "ig/wedmydblya/17949432891391119"
+  "ig/wedmydblya/17949432891391119",
+  "ig/kloperisos/18200420566399094"
  ],
  "hashes": [
   "181c181818183c30",
@@ -601,7 +602,8 @@
   "5b4b1b9e1e7b3b1f",
   "e43a717cfcbcbcb0",
   "3319ccd0e0e0e863",
-  "696939894969191f"
+  "696939894969191f",
+  "43810100020e390f"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2646,71 +2648,23 @@
    "media_id": "18029539799973947",
    "link": "https://www.instagram.com/reel/Dhdmps8s5hi/",
    "time": "2026-12-27 19:41"
+  },
+  {
+   "post": "ig/wedmydblya/17949432891391119",
+   "media_id": "18116968604274345",
+   "link": "https://www.instagram.com/reel/DhdtfJWR1G_/",
+   "time": "2026-12-28 05:41"
   }
  ],
- "runs": 325,
- "token_checked": "2026-12-27",
+ "runs": 326,
+ "token_checked": "2026-12-28",
  "ready": {
-  "cid": "18008912765840354",
-  "post": "ig/wedmydblya/17949432891391119",
-  "caption": "POV: объясняешь друзьям мем",
-  "at": 1798400785.685725
+  "cid": "18009025478840354",
+  "post": "ig/kloperisos/18200420566399094",
+  "caption": "POV: друг объясняет план на жизнь",
+  "at": 1798436839.5732756
  },
  "frames": [
-  {
-   "post": "ig/krugooc/18647744842025875",
-   "h": [
-    "76dcf1f23c35644d",
-    "e2e6f8c01eeedddf",
-    "a6e0f0803f9e9edf",
-    "4fe8f0803fac9e9f",
-    "4dd8e0009ffcfaff",
-    "cfc33839199d9e9f",
-    "cfc338391bdc9e9f",
-    "cfc138391adc9e9e",
-    "a686979364da9e9e",
-    "a68697836cf899fd",
-    "a686978b64d89dbd",
-    "a6869783689a9dcd",
-    "a68797836cd89ddc",
-    "8a9b83877cbc9d9e",
-    "8e9b8387149c9e9e",
-    "8e9b838714dbbeff",
-    "8e9b83871cecbedf",
-    "8e9b83871cfe9cdf",
-    "8e9a83871cbcbc9f",
-    "ceda83871cbcbe9f",
-    "ced283871cec988c",
-    "9b9b9b9b248b989e",
-    "9b9b9b9b24c98abf",
-    "9b9b9b9b24e8989e",
-    "9b9b9b9b24e88c9f",
-    "9b9b9b9b24c48e9f",
-    "9b9b9b9b24dc8e9e",
-    "9b9b9b9b24da8e9e",
-    "9b9b9b9b24dc8e9e",
-    "8f918786208c9c9e",
-    "8f91878620cc9c9e",
-    "8f91878620cc9cbe",
-    "8f918786208cbebe",
-    "8b918786309c9ebe",
-    "87918f8638bc9cde",
-    "86879b93449c9ede",
-    "86878b93448c8dde",
-    "86868b9344cc9dde",
-    "86878b936cccccda",
-    "86868b934cdcdece",
-    "86878b934cdc9c9f",
-    "86878b936c989c9e",
-    "86878b936cb8989e",
-    "939a8ea419dcbcbe",
-    "919b8ea418d8bcbf",
-    "91db8ea41898dcbf",
-    "91db8ea45898dc9f",
-    "91db86a458dc9cbe"
-   ],
-   "a": "qqZTX1t5pNbTlT1sWmqWTG2jLdQoC6Ywkw6pDbTnV7QpL8pKtYVNtGc5jNJzpU7euXVtY6zaSgHT1WHZzriFJmtpeHPE60uSf02ypuZklB6SWlyRbw1jZVLWmaXWWqxPVfHQzAquMxdaK7Wy203Vsi5FdxuujUtKmbQjLVVn2JSSkiYNTZ/OeZOxo3JYRUhcr5Vth7ZCU2qNjOBSeXm+kV1mMpnqFlPfpnVTUq3Lmiqy0cXNWXUUMrKWXaGsKVGnN0ys0IZsWy9GpTXaLifS2bFMFzZKwyWz1phBdSmr8nRFo5SGKqGq4VVfl529OpVKao1VICSzCdpbTU2zsuw2PmILqgatwkk5kzRsKZGGLMmm3FMpWWdGX+jwoM3C1jszRqqxUHWtXiaoolJdb/pNoZCYoE4rm091nBGxIm/9mLK3qmjFqEeWGlKwqd8tLKdhtdSpuupZ1U5O4TIMbVtp+1lYGi6qa7GUUsf9YkuvpL5S6VtjfVupWlK5xJVbaSd1t6/y4thK3LItL9NcJ6Fu16axWWpaLqSMVlNbMgytWfI="
-  },
   {
    "post": "ig/playr.ok/18136944040687052",
    "h": [
@@ -11804,6 +11758,36 @@
     "3a91317271383436"
    ],
    "a": "pFBbrSyht8VSGqlGpNTCT8m4WdysM1MzvMzNq1Jin5FhFuouFJZ5YyoeVeGYVWPO1Xm8lkJGoOsDvHheIjOVo8lMEqs5sF1cpZHLSx62JLqaUWoMFbZt7OTcGmvLVqm1rHF1m1dDq7NRvNLiCEnJiywbllapBgTgSNrDLLe8nYVT2eWmSEhbnDRzvsKTqWP5Bn8fj7G8aLmmQhtFpJkSN8b5ZlDZCLO0WlZsy9Tpb1A0MkitrvK5Qrefa9SWccilWkq3pVE+phpuNZXsSJlKbbTSU0JnvEgXRcaz8pxFLjyF0ljFsUquskwvU52j8H1ImySkRVurRlitRUgqEh1M1bnUTi27wVYdaXqn0tMJNj3bcM3CGk0ZzaYyy8ipZeSShm26tnwEsUresmwvE13emSvK5dF4RrEHEtxLKC8lZLK3wJHkTrtNnrZQpEFJtac2uFc23LcgW0NZB+XytqYTbyuYV5NFZ+mYbGBaTqyPtqRzWKxH2nhIvZq1ZkYxSqa1hYxqlkqsy+xHNXSVPVo="
+  },
+  {
+   "post": "ig/kloperisos/18200420566399094",
+   "h": [
+    "7878f03000030c08",
+    "000000a021a51533",
+    "de9e9fdeee59b130",
+    "3c3eb6dcf57161b3",
+    "b6dcf57561733332",
+    "ddb561617372b23a",
+    "ddb565617372b43a",
+    "dcb5656163727432",
+    "dca5636363627432",
+    "dca5636363627430",
+    "004001030f2791de",
+    "3867030102060319",
+    "1c37010801110004",
+    "00229180c0408080",
+    "20808064408080c0",
+    "c1c0a04080904080",
+    "2482806400908040",
+    "81249080c04080a0",
+    "0134c2c0a0408080",
+    "8124c2c060808080",
+    "04c6c08040808040",
+    "814530c8c0a04080",
+    "020a448080c04080",
+    "73707c9480c08080"
+   ],
+   "a": "Kw9W3qkh6Z1Fqy32UgmjkqzY0ekjNdxqVtJbIy0skcdOO2dU9YhJwp4opuBZhamagzSt0TWLQnVWgmxCNVzjiFk1BN3GG8rLS7SocGctV5FdipZOLYXrumrearSUK8VQxTJmuai32kZNjZJqYzQUbRyaVh2pw6v0KU3aiqz4U2STPGyh7loJ8fNmN52IcnYZ6prRoWJ5t0JZJ2/NaA02M57akWKS2mtFbKxKHdYyJaWzXpEeaKmuddPyTkRuzV17uGw2tk4K5aGjdZBaWjRKZaQCOUuOtmf5J72UgthOpnhctWTCNEnLtGsbC2ezjMaoKBXe2kUqMpWJ3yU9SqLUSqnVrWFZoGaes9FZqWx8tzZcTawuU4W0OK11W8+WKuvSt+VIgRwqpJ5T9VvDKxxWgVT6yi0p1+VgEok5K6xUkrTPtnlLecuCq1HKZl2dNDK0uqPVZEqTsaiyVo5pU1JkrdPiPpGmREiZI3aUTZbUaoqpeUMq4ypzKxvmVByt7KvSWeJOzTNb"
   }
  ],
  "short": [

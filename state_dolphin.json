@@ -375,7 +375,8 @@
   "ig/wedmydblya/18118894652581443",
   "ig/kazinak2026/18122750668935909",
   "ig/kazinak2026/18437396731196836",
-  "ig/vikunyamil/18131584934511453"
+  "ig/vikunyamil/18131584934511453",
+  "ig/boriscinov/17934099585434643"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -753,7 +754,8 @@
   "7e68ad9f95931707",
   "c7870d14100081c3",
   "d890ccedfcf07971",
-  "f0b4b2f7e74fdecc"
+  "f0b4b2f7e74fdecc",
+  "33a8a4252c3e2d2c"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1096,7 +1098,14 @@
   "ig/crugomem/18122215346026812",
   "ig/wedmydblya/18133115845852264",
   "ig/wedmydblya/18140882872670110",
-  "ig/kazinak2026/18114277583268607"
+  "ig/kazinak2026/18114277583268607",
+  "ig/vrumkrug/18509893789109138",
+  "ig/vrumkrug/18177179908461265",
+  "ig/bambucorne/18430334848159748",
+  "ig/vrumkrug/17998227585060253",
+  "ig/vrumkrug/18123950479786394",
+  "ig/vrumkrug/18134867506895392",
+  "ig/drakon_v_drakone/18045780149901047"
  ],
  "posted": [
   {
@@ -3168,75 +3177,27 @@
    "media_id": "18512453398096951",
    "link": "https://www.instagram.com/reel/DhdmkEnMovW/",
    "time": "2026-12-27 19:41"
+  },
+  {
+   "post": "ig/vikunyamil/18131584934511453",
+   "media_id": "17937225015163281",
+   "link": "https://www.instagram.com/reel/DhdtZCrxBjJ/",
+   "time": "2026-12-28 05:41"
   }
  ],
- "runs": 356,
- "token_checked": "2026-12-27",
+ "runs": 357,
+ "token_checked": "2026-12-28",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18121474081946617",
-  "post": "ig/vikunyamil/18131584934511453",
-  "caption": "POV: ты идешь в школу под любимый трек",
-  "at": 1798400730.5071757
+  "cid": "18121581547946617",
+  "post": "ig/boriscinov/17934099585434643",
+  "caption": "Когда согласился на второй в подарок",
+  "at": 1798436785.5704114
  },
  "frames": [
-  {
-   "post": "ig/kinodavalko/18439896748196503",
-   "h": [
-    "c4c6cd1c37a48408",
-    "9c89873e6eccc9cb",
-    "9192173d551f9bc3",
-    "adf4d1dbde6c539b",
-    "b67ad9c9de743189",
-    "57eac84ddb7661cb",
-    "126a4a48db72e0cc",
-    "9f8e466676165e5e",
-    "169a8687c4ad3cba",
-    "3eae9ee633b290a4",
-    "574d575799919832",
-    "4e3e594c464465c1",
-    "4a1a5a4c66427262",
-    "4f5dcc6673713960",
-    "bdada623313b3822",
-    "bd9da7e7a4366245",
-    "372b4e2eb7b13233",
-    "73734715250dc4a4",
-    "fcfcf43474d898cc",
-    "f9f9e8a834703169",
-    "f0f3d1d078e062cb",
-    "e4e6a3a0a48cce92",
-    "c6c3e3248c88a232",
-    "e6e3a3848c80a23a",
-    "e3f3e3c6cce13028",
-    "f3f3f1c6cca03818",
-    "e6e5e28489b09991",
-    "cfcee48488b09a92",
-    "cfcee4a48ca0b122",
-    "e7e6e4a4a686bbab",
-    "cfc6cce4e58ab3a3",
-    "c7e7e6f0f0c7aba9",
-    "e3f3f3f25247c554",
-    "e3f3f3d25245d155",
-    "8c0e1614929292bb",
-    "0c1a52c2c2c3c2c9",
-    "c1c54e0e047160c0",
-    "169787161c1161c0",
-    "c687883c31a1c0b0",
-    "c7c7c2e14d9b4363",
-    "8787c6829c388040",
-    "0a0c840739794180",
-    "1c08297951119098",
-    "978e8c8d132343c1",
-    "c3cec48919218040",
-    "ccce86172c44c488",
-    "999b1f3f3dd9c9cf",
-    "31b33d3c37a62518"
-   ],
-   "a": "EZfkk/FiKyRqndXodXGpRiQ1wyuaslZ9NnutkoptsExaVA2rcpWUdOHSSKuV1apCVz2f4Cwt1VZayhqlbWq1nUUPlzLqkZLNFSStFjW5zsJLZwpreynKZq0a97UKi+NBdfyV0SLLsbHOMRTcWCa1iGozKmVriixb2Za3qmVKqrOUVW6MSuo1O8mV1WaqenulG1mx1ERK2bUsjUpPbrC9sZXn2k8lmNKgCyf13ipLtUeNMOoJUrlS3gljplBDJRIutK2r0EsyHVJSbq8pMDVuy+K8JWrR3gqjYVmKpWSlrVqypJNS1tRa6SqatLItVAmpKulGKZJUKbsprWJczUMtrKUjVt7aJK2EtFRpu9aUr2KpXHattNaEQ3Wli0yWNqXaatVUIlqoZVPNKFKHWsynZWx1ms5biuTQzWzES1rSLaNRppxTo7QoJTGlWxprpDXWGnvGrZLELLIZm6VsVdKX0mV2XlaprUpJ1cqqZFPbpCZVF1rbpBWSp2HcimfkIa2NW5piohrGFZOU4WtgLaZanZVgZnGJPkaZ"
-  },
   {
    "post": "ig/krugooc/18156928483538686",
    "h": [
@@ -11733,6 +11694,44 @@
     "8e1731130b4b593b"
    ],
    "a": "iEw6ptWqGlfDTnWxreRpndIwLWepVOYa1KVUzNYzqrKqpiZZWUmklK0kys4lulFltoberEpVtCGZ0tJKWpnJZCW7aV2UspSrU7F2UqqlSt6zsctmWlkkWVTM1zKichWytsqqa9q0bE2zyvUybRe1qGXFSSXe6pLULS1N65LWJglZXbamyrJWSaMyacVX95yqplasSE+rtlTKRE8dtabNUpqq0pptRdjzWDiyXOrlZYMUdyuTlUyT2mdXWKWoFm1tlhqWuljBlzdJq7RaazzmWkOtIXWLqpxalBbeM7JmuqxtyZUpWpJlXU6o"
+  },
+  {
+   "post": "ig/boriscinov/17934099585434643",
+   "h": [
+    "546566e44c4a4a5c",
+    "4c6766666e6a6a5c",
+    "4c6766666e6a6a5c",
+    "4c6766e64e4a4adc",
+    "4c6766666e6a4a5c",
+    "4c6766646c6a7a5c",
+    "4c4766646c6a6a5c",
+    "4c4766646c6a6a5c",
+    "4c6766646c6a6a5c",
+    "4c6766664e6a6a5c",
+    "4c6666e64e4b4a5c",
+    "4c4766646c6a6a5c",
+    "4c6766646c6a6a5c",
+    "4c4764646c6a6e5c",
+    "4c6764e44c4a4a5c",
+    "4c6764646c6a6e7c",
+    "4c6664646cea6e7d",
+    "4c666464ecca4e5d",
+    "4c6664e4ccca4b5d",
+    "4c6664e4ecca4b5d",
+    "4c666464ecca6f7d",
+    "4c666464bcea6f7d",
+    "4c66e4e44c4acbdd",
+    "4c66e4e46c4acadd",
+    "4c666464ecea4e5d",
+    "4ce6e4e46c4acadd",
+    "4cc7e4e46c4aca5d",
+    "4c4664646c6a4b5d",
+    "4c47e6c44e4acadc",
+    "4c6766666fcbcadd",
+    "4c46e6c6cfcbcbdd",
+    "36642666c6c6cbcd"
+   ],
+   "a": "azTWmq3xiW6S32ozNfl9s8yGKR1a540zcqxNFqLpkw4ltUhl1pqMFLmFa+t2y6pcdbWRK+pqSqG0mItONPGmDW4kkfJtn5J1tYJvTZJy2D5MvbVirLSvm9JbWmfJlFjGLalKLafS1eRWKqvb2Ji1TtNQiqPFcZEXIxVOatZKsbElPXOF3FrYomcpkRpUzWYd1IFrpd5yIRXY6ia0W12QsmtnJ0xppdiSlYLubW51E8Mt6yL1TrGnzk0rrBSb2rXCZ61YPaaVb1vVSKGcHEVv6bPaJ/hMx3kiKrUWdstOZLmoS1M2j43nSsaNnTvskjZisWNPnGbNGBc="
   }
  ],
  "short": [
