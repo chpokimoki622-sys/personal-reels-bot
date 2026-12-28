@@ -10,7 +10,8 @@
   "ig/kazinak2026/17951967462324085",
   "ig/kazinak2026/17963582490231988",
   "ig/wedmydblya/18125712848069325",
-  "ig/sedonaboise/18021433943975050"
+  "ig/sedonaboise/18021433943975050",
+  "ig/koalanaklala/18036982589681045"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -23,7 +24,8 @@
   "642464666eee4a36",
   "07313185a1216113",
   "716d33b39f9f1d1d",
-  "c08ee0e0381cce6a"
+  "c08ee0e0381cce6a",
+  "c88c0e434200008c"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -33,7 +35,8 @@
   "ig/moatdipamir/17925961272241662",
   "ig/kazinak2026/18440007046179034",
   "ig/kazinak2026/18052750151811022",
-  "ig/sedonaboise/18405796720203248"
+  "ig/sedonaboise/18405796720203248",
+  "ig/sedonaboise/18134583974307587"
  ],
  "posted": [
   {
@@ -95,17 +98,25 @@
    "media_id": "17985547626152601",
    "link": "https://www.instagram.com/reel/Dhf9_7uAuC6/",
    "time": "2026-12-28 17:41"
+  },
+  {
+   "post": "ig/sedonaboise/18021433943975050",
+   "media_id": "17963340306317221",
+   "link": "https://www.instagram.com/reel/DhgEykvu4Mr/",
+   "time": "2026-12-28 19:42"
   }
  ],
- "runs": 10,
+ "runs": 11,
  "token_checked": "2026-12-28",
  "short": [
   "ig/kazinak2026/18115986455579460",
-  "ig/kazinak2026/18009305657969300"
+  "ig/kazinak2026/18009305657969300",
+  "ig/koalanaklala/18034907471876692"
  ],
  "short_s": {
   "ig/kazinak2026/18115986455579460": 13.4,
-  "ig/kazinak2026/18009305657969300": 13.19
+  "ig/kazinak2026/18009305657969300": 13.19,
+  "ig/koalanaklala/18034907471876692": 12.5
  },
  "frames": [
   {
@@ -512,12 +523,46 @@
     "e6c6133b373373fb"
    ],
    "a": "EoqcqOtmNdWYIljlrh7DXkA5xkpvxrK0uF1OObGVD3KwZWmVMZHOSpyVPN5T62uLOXOeRVNKY5jGshxVcjujYpitMl1lNEnW+GYWCtlpSbqCamZld1bYqmdYOaW1jUias9V3R9gqZdwhtZ5TYp2xq9xOpwdlZ5oSKonFVWO8zqqUMDWVztpybemIPiPcLTUamY3GVLOiagO1yQhucpEUxTk6zUqkm823em4/Syv6xc+ctdB0wWtqqjFkzlqWnSlj/qJPiFM2PVO5ZceOsVE8ZFyqMFUrKZvBrNZaiXNKqVtkNYxQU+5LO3PLnCVrqlg7Y8YclSFdM6WWOdlKTlKDrbUk2tpMhhbIq0rGIaqmVVqSWTwmK51gn5axmUrHtg=="
+  },
+  {
+   "post": "ig/koalanaklala/18036982589681045",
+   "h": [
+    "5bca2b2931c4e2c3",
+    "391f4fd16510c060",
+    "96071f4189230020",
+    "d4361741a9610000",
+    "f90983a0d4290080",
+    "6646c6c6c6c6c13f",
+    "616343c3c3c7c317",
+    "61616468c4c4c553",
+    "6161666065c4c655",
+    "61616640c1c4c555",
+    "6341c4c0c9ccc595",
+    "43c3c4c1c9c9c587",
+    "c3c3c5c5c9c98587",
+    "871aab21e1f20e88",
+    "a4422a2169f21e11",
+    "9452a22191b35a89",
+    "b423b2216177fa08",
+    "8c3b96a329a57208",
+    "b44766a32396f609",
+    "a44566a79395f608",
+    "ad0566e663a1e52e",
+    "292566e66787e636",
+    "5b4b8c4c460fc43d",
+    "a687ac8cc64eccad",
+    "c0939a96c74f0664",
+    "76066c6c0d8f1c0c",
+    "727a96c747373363",
+    "949567dbcc3d4101"
+   ],
+   "a": "lupCmFHfrW6ZNXTLlcTVqiqeSTWuJM7id3poiplFZlOzRM2pNFNLlRb6ajqG0WhOm5W1JNqYSVs3zZ0yUpalYdpmzwt5uElatrXlxKkpGvOyTGUuWnFB3dQiuiWxpaqa5U0WcxprVJOUpGtjkZo8dm6xV81JL1knrGinlFpzR1hHl7wKHGrl9U7a6cRpVZxltYoYq2NU5uU3o85KxxQZWcbLuaFSt3RMM9GNqqzTOqURHu7hrRaiTkooLtfZ2A6rsykxN1RcamJTUeWomtS6q0zTmXWRzCspipRtqpVWtic="
   }
  ],
  "ready": {
-  "cid": "18144004807584923",
-  "post": "ig/sedonaboise/18021433943975050",
-  "caption": "POV: едешь с другом на переднем сиденье",
-  "at": 1798480115.662904
+  "cid": "18144023419584923",
+  "post": "ig/koalanaklala/18036982589681045",
+  "caption": "POV: ты вышел на район",
+  "at": 1798487276.559157
  }
 }

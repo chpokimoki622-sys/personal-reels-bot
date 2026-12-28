@@ -420,7 +420,8 @@
   "ig/yavkruge/17924530005443245",
   "ig/koalanaklala/18141926371656586",
   "ig/sedonaboise/18122423281823907",
-  "ig/sedonaboise/18143588747498132"
+  "ig/sedonaboise/18143588747498132",
+  "ig/sedonaboise/18044988272886683"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -844,7 +845,8 @@
   "3b9b9971ad9eb232",
   "e0b83c1c0e1e92ec",
   "f1f999d885fccc64",
-  "c793915961d8de70"
+  "c793915961d8de70",
+  "fbd7ae4f5caef878"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3576,55 +3578,23 @@
    "media_id": "18120144269183090",
    "link": "https://www.instagram.com/reel/DhgEIurOt3-/",
    "time": "2026-12-28 18:41"
+  },
+  {
+   "post": "ig/sedonaboise/18143588747498132",
+   "media_id": "18660661816052951",
+   "link": "https://www.instagram.com/reel/DhgK-IfOLV5/",
+   "time": "2026-12-28 19:41"
   }
  ],
  "token_checked": "2026-12-28",
- "runs": 371,
+ "runs": 372,
  "ready": {
-  "cid": "17962468908055818",
-  "post": "ig/sedonaboise/18143588747498132",
-  "caption": "POV: выходишь в новых кроссовках",
-  "at": 1798483348.508162
+  "cid": "17962481127055818",
+  "post": "ig/sedonaboise/18044988272886683",
+  "caption": "POV: ты моешь полы перед Новым годом",
+  "at": 1798486980.8926146
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/17917874508575451",
-   "h": [
-    "f0787430b0b1948e",
-    "f9ece4f0f0f0c48f",
-    "f9ececf0f0f0c48f",
-    "f9696870f0f0c48f",
-    "f9496870f0f0c48f",
-    "f9496870f0f0c48f",
-    "f1696870f0f0c48f",
-    "f1696870f0f0c48f",
-    "f1c94870f0f1c48f",
-    "f1496870f0f0c48f",
-    "f1494870f0f0c48f",
-    "f1494970f0f1c48f",
-    "f1c9c9f0f0f1c48e",
-    "f1c94970f0f1c48e",
-    "f1c94970f0f1c48e",
-    "f1c9c970f0f1c48e",
-    "f1c9497070f1c48e",
-    "f1d9d971f0f1c48e",
-    "f1d9d971f0f1c48e",
-    "f1c9c970f0f1c48e",
-    "f1d9c970f0f1c48e",
-    "f1c9c9f0f0f1c48e",
-    "f1d9c970f0f1c48e",
-    "f1d9c970f0f1c48e",
-    "f1e9c9b0f0f0e48f",
-    "fede8dececeefc9c",
-    "fede8de8cccedc94",
-    "fede8de8cccefc9c",
-    "fede8dc8ccccdc9c",
-    "fede88c8ccccdc9c",
-    "fede88c8ccccdc98",
-    "f87878f8d88c9c88"
-   ],
-   "a": "286pB1Fzq5otyZbObD3ZAY4hK94pL9TUxMDeeSmz1gJUZtvNzxhy7WXmCnmS31kN9uYbY6mZbZxaOrNVxq6iebmsHNtSZKRHrQ7WGKuyVhykb1lVp7IMmd4Oq3VdFqnAVlJSZVKrrRgKztaTI+WtPlZg5r9YxKqL2h4pRVSexNh7YeZnhadIvJ2aJ5veNqttORZUyZa86UYWua6JUkRpvpQnkqN08yk50gWNil3UlcZm65mM7FVz8JvGrY9rPNZgFriJF6lKeuepPNTCK2nW3jS5U32tJTvMq/1O4tYHrZj2RVPjib10uC1JqY1DOp7FUDWRs6UYLa0="
-  },
   {
    "post": "ig/kloperisos/17932791792184166",
    "h": [
@@ -11963,6 +11933,42 @@
     "70c2c280082c363f"
    ],
    "a": "EU3KpCRJuynX1BrH0UolnbQsS+PMUrbWlKzaeOLRFj7TNZXOau3VVHaKWzvrlaxKVLIttbHapSVsLa/SSCqaOTet2tRlMx2x62oSS9S8qnXEovLYRaVMArZeya1d7RrTZSLj0KpYkSw2sU73LQ80SskY09ayt2NlrMqLVlLSI5VOqpItvRayalLJra2krFtXJY1tzlY3kpTWLeayLc2B8mlJ7jiS9mVLMbUWL5neZ6VKS0mUtTU8JZbaZUWRxmqZuJVNl5IKtrWWGmtro5q2NtFMZ1XeaiOVvYqUllJraUyRVqap16cptcqq"
+  },
+  {
+   "post": "ig/sedonaboise/18044988272886683",
+   "h": [
+    "c3c62466c666fefc",
+    "79fbfffc3901b303",
+    "dce16126a7db9336",
+    "ffefcfff8f81b83a",
+    "040c141222607434",
+    "94246060a0901003",
+    "3070d08888818141",
+    "81c1c1c363222202",
+    "101838286444c0c0",
+    "cada933121305848",
+    "9222616191990190",
+    "1356464911301a59",
+    "442c0c96b2296432",
+    "312130584880d8c9",
+    "185814b229263359",
+    "9910902c26496472",
+    "43b5542c88489691",
+    "b1f266944c268bd0",
+    "93e5c468984c1690",
+    "982828644461338d",
+    "3031594941c1e331",
+    "20303038684041c1",
+    "20309038286440c1",
+    "101098b8286440c2",
+    "10109038286444c1",
+    "10109038286444c1",
+    "10109828286440c1",
+    "1818189ca420e060",
+    "08080c141032a030",
+    "82829094b4b4b0b0"
+   ],
+   "a": "RDurJV3aKs10MkupqlLVp64YWvWVV25iF8+pqZtWLGxcrmZ1mxuyla2WWkpBFa12yqO6WaXtVKjrmJJXdRfu2RlMNXar6KjXRsqYNWyrUxSV6dhOo7AzYfTsS0aPG11IVl6u59RsYaMF1qpZpTqzptaZVDetqKpEa5vVdjpmtlrHzdoheTGX1znMZZpalIVo2qcpZ0UdqlJ1Jkppl01tinqmlaKPeWtVaIodGHKL5tZdZ56JSna1ERLNtouZbm0mQuxdM5bNoZ4bW+/kNFGiul1OKgWAveCEUaofchSV55OMquhIVWs+NbpYjdI="
   }
  ],
  "short": [
