@@ -383,7 +383,8 @@
   "ig/vr.zver/17875337100675001",
   "ig/vikunyamil/18122013551032472",
   "ig/kazinak2026/18113058607905234",
-  "ig/kazinak2026/18107739494339790"
+  "ig/kazinak2026/18107739494339790",
+  "ig/kazinak2026/17952456900317751"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -769,7 +770,8 @@
   "687a5d6d830222b3",
   "e6a6a607c78c9ce8",
   "0703038b8301410f",
-  "d8dcb564f0e0e94d"
+  "d8dcb564f0e0e94d",
+  "e0c8f1f1db88b054"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3241,70 +3243,27 @@
    "media_id": "18244471486318272",
    "link": "https://www.instagram.com/reel/DhfbNibP1Ot/",
    "time": "2026-12-28 12:41"
+  },
+  {
+   "post": "ig/kazinak2026/18107739494339790",
+   "media_id": "18133185358879607",
+   "link": "https://www.instagram.com/reel/Dhfh2FzIedU/",
+   "time": "2026-12-28 13:41"
   }
  ],
- "runs": 364,
+ "runs": 365,
  "token_checked": "2026-12-28",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18121669234946617",
-  "post": "ig/kazinak2026/18107739494339790",
-  "caption": "Когда показали сердечко",
-  "at": 1798461798.718751
+  "cid": "18121688764946617",
+  "post": "ig/kazinak2026/17952456900317751",
+  "caption": "Когда застрял в пробке из-за долбоебов",
+  "at": 1798465771.927349
  },
  "frames": [
-  {
-   "post": "ig/yavkruge/18341376655262238",
-   "h": [
-    "0ecdce4f3b333933",
-    "988f8fce3e363626",
-    "4c7273333339393c",
-    "4763259c0c8d999b",
-    "b1b1dacec64ecce4",
-    "a3b28e8e8ccec7e1",
-    "c0c8f0d058606306",
-    "4646e6727c7e7c78",
-    "474766677b7e7e3c",
-    "2939393d1e8f1f1f",
-    "dae6e2fecfe5b7f3",
-    "7693939bd9706181",
-    "3c7c1d1939408180",
-    "8c9c3c0c0c0c8810",
-    "bdb7a6e7073603c7",
-    "bd77a2e7072763cf",
-    "6d77e0e707b333e3",
-    "5c36e6e7063663e7",
-    "5ef6e4e706b61347",
-    "be77e2c706b653c6",
-    "7ee7c8cf26664b4f",
-    "beb7b0b747c68306",
-    "fcb7f01f0ec7c345",
-    "3cd7c06747c78385",
-    "fcb78a9f0eb23365",
-    "fc57e0e76e66c287",
-    "fc3770676766c685",
-    "dcd7e8e76666c687",
-    "bc3760e706ac1a53",
-    "fc7760c706b61252",
-    "dc97b0e746ac1852",
-    "fa9d98df07334386",
-    "cf4d58cf06664386",
-    "cf4d6ac766c6930e",
-    "dd0faac72646430e",
-    "9d8e6ac70626434e",
-    "bd2c6ae72626438e",
-    "bd8ceec72766ca86",
-    "79959e8d4fc2c305",
-    "f955cccd2f266345",
-    "cd0d58d7064e4305",
-    "cc8dc8d726664b4f",
-    "cc6d6c6786969346"
-   ],
-   "a": "kLNVzSopEpO1VE1y85JsqZXaYacqR5K44xnMzhf1rmtVilM1PSwHZ7iSZ9tOYjNVxauatA3X5ix42jU1qlSSW8fKWXViq12kq1lCoiUXZOnRRp4Uidx6s25iZ2IezyIxjqfV0k7J7yzMUrMsGMeSPOUxarYzWaDRcxL1shaNmmbKqGUXhGy7KpKVNF7b5mWhLl2RakjtTaVSmuiylUadsGNRa3JZqFVxplb4ugmqpBwccRUl+tpTMiypSa6iV4eWaG1rq5SaVnWVVKbpSrqtTFHytl3TlaViWqnq6qiptVJMXCajddSDram5TE7aUUcqKZoWdfWQS8I8pdZNqVJbmKqqVUWzFczMrW1SE8basaZy20q9pWzKUk2nqinU3rs5UqPobE2pNl9YKTIXobZUW1pFpTKnqJofberSkOVsui9Wqkl15ciftCJPIDl1qCVHkpjLtJ0rm0yl1GIp"
-  },
   {
    "post": "ig/vikunyamil/18104165741032939",
    "h": [
@@ -11682,6 +11641,51 @@
     "8d9a737b6c7cd8f8"
    ],
    "a": "s83aamxLVJBWb/NMqiGlIUrVue5UzJWzSkumQlO1pdSbsQom5NNIupYMUXdJkabpmgotVo6lQOPLTTOd1djscluNrVy2NBPLWqRW0SpslVZsqZOON1tOdU6rpfFbWOnORCybCiXD/DFYR6S1tvIqTUhLlaSWLmt1JnnllWxLZHHapkidSbqtbFaHpCKtaKQnvelbnNqoEaXWVladUkrLka1hqeKhoxzPpnpSg8vMrTSmiDN5Sa+TFC4dCS6cU1lOtCJq3WyVtUmYRps1bc9GOmads8bZO2xsrrAzR1pMixV1yrZ0D5a3NVuZrGKvJVvE1Sqycsw+RZGzzGB/iiUyHA3dieuzEmnE2Kppc5VdWvelU6+oWZxeSlalKZvaxq2kZRqWpQ=="
+  },
+  {
+   "post": "ig/kazinak2026/17952456900317751",
+   "h": [
+    "e2e8e06039990870",
+    "d0f460a291084838",
+    "ccf0a0b499480874",
+    "c670b09c88083872",
+    "d2f099cec4808fd8",
+    "870d1d0e0525c687",
+    "e4e0f6c093fea801",
+    "79f0f4c450af2000",
+    "3872e8c032ffd000",
+    "38634343e10939e1",
+    "f1878e871676e687",
+    "c3058e8616e6c686",
+    "8e1b390f68c98d0c",
+    "910123e1c41c78c1",
+    "a48607aff6c0071e",
+    "43868d8736e6c687",
+    "3338202cf0833e34",
+    "c8c183e1c41cf881",
+    "860d1d2e6dcd0c0e",
+    "0d1d0f25e5c60e1f",
+    "3c7574b8a437317e",
+    "e34d1880fff8400a",
+    "3df0d0c1e0dc4e6e",
+    "2c19c3a47d88e067",
+    "99b81891e8ea7363",
+    "03468e8312f24307",
+    "71d78cc08000f010",
+    "3c199232332ff881",
+    "9091f1c2604e9886",
+    "c1c1a1f19195c7d3",
+    "e0d8d09eb2badc52",
+    "c6c11c65cccee7dc",
+    "2c6cc01ca31b6717",
+    "c9f8c6ec9c183060",
+    "e3b5d5d523c38811",
+    "9bdcdc7d70f1c6e1",
+    "0e068763a9ab0fc7",
+    "736279dbf9f1236d",
+    "e519d1cbcb5df886"
+   ],
+   "a": "eNRRK6ym9cyKygozxMEZneW3d2jaX6tkdZyql9J0KCs0mUuUiWY0+VfUKc4qIxK0bRUSS6UuzVJjp53U21MNTa6rGpNkLa1Uzvu4JmPLljI67XWVytiVMmpPJe1rk9FslaPYmIpENSVK00pe9aaijF1zaYtW7aFGXKrCmWQ3vOmlRlu7pWZaaaXaRoUp6IW1WFZWbivnNJmSZk1ePZXCaqN2PaPVIatGVp+pdrTJVp3b2I5GqXt1sVKmnFaroa06VFRxTZhyVpinDvyxUm1ZXFO5pD62xrRhKZ1Squ7Vra9SZi0rRdnKaEImtk5Lli2VvHFG6rmFjrIeXlhV7WRSkxRr6lSpORStKsPVLupcVZGa6LETS0UjbWVSthpe1VCMyuRMK/W9IpmWYh0clRdq6mUhlkU="
   }
  ],
  "short": [

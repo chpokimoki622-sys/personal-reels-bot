@@ -42,7 +42,8 @@
   "ig/vikunyamil/18642728737045194",
   "ig/wedmydblya/17919374706560417",
   "ig/vikunyamil/18132712006820221",
-  "ig/kazinak2026/18438906463147868"
+  "ig/kazinak2026/18438906463147868",
+  "ig/reel_flux/17914792725479849"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -87,7 +88,8 @@
   "f496162339313ab8",
   "0fdeb3736b6a1737",
   "f4c09033f0730698",
-  "6965a39098c4610e"
+  "6965a39098c4610e",
+  "0265e32737216460"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -128,7 +130,8 @@
   "ig/crugomem/17922692409506569",
   "ig/crugomem/17906394966610834",
   "ig/kazinak2026/18376402966300402",
-  "ig/matvey_goshov/18112658777212318"
+  "ig/matvey_goshov/18112658777212318",
+  "ig/kazinak2026/17918271840259208"
  ],
  "posted": [
   {
@@ -382,9 +385,15 @@
    "media_id": "17903834382397324",
    "link": "https://www.instagram.com/reel/DhfVVnwyygk/",
    "time": "2026-12-28 11:41"
+  },
+  {
+   "post": "ig/kazinak2026/18438906463147868",
+   "media_id": "18382993786215903",
+   "link": "https://www.instagram.com/reel/DhfbYyazXO2/",
+   "time": "2026-12-28 13:41"
   }
  ],
- "runs": 43,
+ "runs": 44,
  "token_checked": "2026-12-28",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -2203,13 +2212,48 @@
     "9b9bdbcccca4190d"
    ],
    "a": "NjLZpiTeU2ukdWrYNGbLK1oO7VWZplVeKokoZpa1z5NUC7pwZWraFjexCHpql/NUVIqi7CR52UKpVp+vVkhTljVpKLGsodJaAk5lsdstldJpulYtWptUzqtnbVSWOCYy1UAo8PUXaocWWqz15e1ZKqxZVpUSVuUIjMOS/XOMqaO2GzZn2jGpzHFS1bGueVOsqVNvpRpbt3K1qmoVXc2UJupKKb3HJiay2UzVSTN1zJIjPNnLBFxZo6e4+sMxpa3aIu7kUNm3JObKOjrRabmVHjQiaamKVla4KHWJka1jco1SzqmQ"
+  },
+  {
+   "post": "ig/reel_flux/17914792725479849",
+   "h": [
+    "349bf8feecb0233d",
+    "b124228a8c143270",
+    "e340e5e7e3c8cd87",
+    "60663371396064c0",
+    "c1cc6cc383d2d89c",
+    "83894cc7c3959199",
+    "0967242e19b42123",
+    "8131582c8c941923",
+    "c106093c1c2870b1",
+    "09127898f1c1424d",
+    "9d38b0a6f4fccd9d",
+    "710fcdd989828386",
+    "49599f7e9bbf4c4d",
+    "b6937bd831d3370f",
+    "fff1182350f87f1f",
+    "d3ff838082364c69",
+    "c54724ff8f010007",
+    "407f51feffe1800a",
+    "00913aa4ff3ff1c0",
+    "9c0447b6bffffbc0",
+    "c5c3703cd98d06e9",
+    "849c98f84c98392c",
+    "f773b71b1c1e9e9e",
+    "0880601006c49930",
+    "e200181418386c0c",
+    "45c1e12140da829b",
+    "c3c9c4450362cac2",
+    "a466e6651140d892",
+    "e4f4f4f179e1b1c2"
+   ],
+   "a": "yXAzYzrLIymWllfRWKVnTW6VkFxnlYfWIq3OqrlVNUct6aKZ2LKMmrRlQpKPK7xFvQ5RHO/RheOnHTrPWkLGsDY9SSfi3KbRcu9DG7los3JjjdxazKizal2FZjIKzUiOlVGmYtJYq8StJcquUzItqk1ZWjUz6yfFmCqWqGxVWjm3bG2WbvKSWm+lSjqWTTgGJjRp02l12Kq2qZfUSta0Laxl09KcTZM2a6OsTGkjppLW2kKxZUWxrdzazEidJCGZP5aMtdNKqd2qumNrmlVLm7VlmpykYiqaStqxpUwrHCmRTeKWOto="
   }
  ],
  "ready": {
-  "cid": "17931685263241188",
-  "post": "ig/kazinak2026/18438906463147868",
-  "caption": "POV: твой питомец умнее тебя",
-  "at": 1798458408.8660192
+  "cid": "17931714075241188",
+  "post": "ig/reel_flux/17914792725479849",
+  "caption": "Когда купил вафли к чаю",
+  "at": 1798466015.965193
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

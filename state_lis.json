@@ -6,7 +6,8 @@
   "ig/vikunyamil/17870364636662808",
   "ig/vr.zver/18114314113933599",
   "ig/yavkruge/18120925234752839",
-  "ig/kazinak2026/18038145608894279"
+  "ig/kazinak2026/18038145608894279",
+  "ig/kazinak2026/17951967462324085"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -15,7 +16,8 @@
   "c28d9b07076cacd8",
   "d3d1d0c0603bbad8",
   "e5a4c6ce4ccfcce6",
-  "cc94b6b9d9c96c3c"
+  "cc94b6b9d9c96c3c",
+  "642464666eee4a36"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -61,9 +63,15 @@
    "media_id": "18027352736943280",
    "link": "https://www.instagram.com/reel/DhfVayVS1xL/",
    "time": "2026-12-28 11:42"
+  },
+  {
+   "post": "ig/kazinak2026/18038145608894279",
+   "media_id": "17986486089154816",
+   "link": "https://www.instagram.com/reel/Dhfbi_wvUEs/",
+   "time": "2026-12-28 13:41"
   }
  ],
- "runs": 6,
+ "runs": 7,
  "token_checked": "2026-12-28",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -324,12 +332,45 @@
     "64e0b08080b0c8d8"
    ],
    "a": "JU6GsSpruVvLcKSFgRpzVYzN0HQpHcaWU6u0VV+Sc2rZKaTXjbpy6fRUW6ZHS7g5aKx3FUJqicIllZFLIWXUeplySp1MYaaGJnmw8lMPytPeuMuYtWWMFcOqM+u7zkgSBMOJrVYSq6xmCU0Vs1oszVF7UnWkTFuTUj+9xKq+rXD6hxk6ZpmSxEVDmLY6yU00Nau/JMaLHXUo1VsqKWvGVePKezWQrZ2itFRPmnPrY/2ZA0pxtTkuGmnRk+2YCk4WyNZOrVGNRlOprAh1RIr6xxPTpL36QlmFSumjPramUolWesttKUZkOs5Fs4QlMig5Gkw1ItPNr3hKprVUcrRK+1aMvEWcFEcqM4uZsk4kahZX6/xYgrE="
+  },
+  {
+   "post": "ig/kazinak2026/17951967462324085",
+   "h": [
+    "76e6e7d646c6c699",
+    "76e6e7d646e7c799",
+    "76e6e7d6c6e6c799",
+    "77e6f3d3d3c7c79d",
+    "77e7d3dbd3c3cb8d",
+    "77e7f39bdbc3cb8d",
+    "f7f7f3dbcbc3cb8d",
+    "d7d7d3db4bc3cb89",
+    "97d7d3db4bc3cb8d",
+    "d7d7f3db4be3cb8d",
+    "9797b3bbabc38b89",
+    "1737b3bbab830b09",
+    "1737b3bbab8b0b09",
+    "1733b9bda9990909",
+    "3733b9bdbd990909",
+    "3333b9bdbd99090d",
+    "3333b9bdbd99090d",
+    "3333b9bdbd99090d",
+    "3333b9b9a999090d",
+    "3333b3bbab8b0b09",
+    "3333b1b9a989090d",
+    "3333b1b9a989090d",
+    "3333b1b9a989090d",
+    "3733b3b9a989090d",
+    "3733b9b9b9990909",
+    "3637b3bba3a32b2b",
+    "0e0da6c666a62609"
+   ],
+   "a": "mnLsIjscHY9SDeWS2uS0eguemiVV2vXYDiNa7rWAxJ07cTT/j6eqcVWcfXIwDrXRDg/KcJbfuiB12CsHRk6U4ES7s6wrVVS8mU8tumnRoq6jcVTPYlnX51Nz7JJNLhWHrjS1mlnttTouhWdNaYvOJBDyOV0erqaDSHfL6LVMuhdY7qTo2xFqL6aenVo8dVfr+lqalTUmGFpyaMU2WUQyI83ttDhq16VnU5/kuDJNzqI7EkUtKs5KrS1XerjWo+JXxaw4WGVfI7JRIo7FXZorSYaqUdo="
   }
  ],
  "ready": {
-  "cid": "18143924434584923",
-  "post": "ig/kazinak2026/18038145608894279",
-  "caption": "Когда пох*ист",
-  "at": 1798458492.0871081
+  "cid": "18143953723584923",
+  "post": "ig/kazinak2026/17951967462324085",
+  "caption": "POV: знакомишься с другом в сети",
+  "at": 1798466064.6801326
  }
 }
