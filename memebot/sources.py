@@ -231,6 +231,10 @@ def candidates(cfg, state=None):
     # real hits first; memes between min_views and prefer_views fill in only when the hits have run out
     prefer = int(cfg.prefer_views or 0)
     ig.sort(key=lambda p: p["views"] < prefer)
+    # save_long: this channel leaves the longer memes to the channels that cannot do without them (2koda: from 20 s)
+    # and takes one only when there is nothing shorter left
+    if cfg.save_long:
+        ig.sort(key=lambda p: (link_seconds(p["video"]) or 0) >= float(cfg.save_long))
     for p in ig:
         p["score"] = p["views"] / max(1, min_views)
     allp = []
