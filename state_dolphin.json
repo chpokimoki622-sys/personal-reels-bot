@@ -387,7 +387,8 @@
   "ig/kazinak2026/17952456900317751",
   "ig/wedmydblya/18379596004301040",
   "ig/wedmydblya/18116682173304480",
-  "ig/koalanaklala/17996280798113169"
+  "ig/koalanaklala/17996280798113169",
+  "ig/wedmydblya/17923602102519179"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -777,7 +778,8 @@
   "e0c8f1f1db88b054",
   "3868647878d8711f",
   "37371e3f3d7c7d1f",
-  "d09c1f1b8783e6cc"
+  "d09c1f1b8783e6cc",
+  "736c4f8f8d9c370f"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3283,75 +3285,27 @@
    "media_id": "18024466076740452",
    "link": "https://www.instagram.com/reel/Dhf20-rRpQs/",
    "time": "2026-12-28 16:41"
+  },
+  {
+   "post": "ig/koalanaklala/17996280798113169",
+   "media_id": "18025588526988176",
+   "link": "https://www.instagram.com/reel/Dhf9rAvgm60/",
+   "time": "2026-12-28 17:41"
   }
  ],
- "runs": 368,
+ "runs": 369,
  "token_checked": "2026-12-28",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18121750051946617",
-  "post": "ig/koalanaklala/17996280798113169",
-  "caption": "Когда заказал перчатки Vega",
-  "at": 1798476389.7797043
+  "cid": "18121768594946617",
+  "post": "ig/wedmydblya/17923602102519179",
+  "caption": "POV: Взломал меня в соцсетях",
+  "at": 1798479885.5770664
  },
  "frames": [
-  {
-   "post": "ig/funasta02/17915466606305939",
-   "h": [
-    "50d9c8cddddcd8db",
-    "8dbc2d6c423e2d6c",
-    "963a385bc9855c7a",
-    "9636785bd98d7cb2",
-    "b636785b558d3ab2",
-    "b636787b6bc9ba32",
-    "9636787b6bc9ba76",
-    "9636585b588d39da",
-    "bb73785b48cd39f9",
-    "eb1b5959d98c5d59",
-    "bb1b2c6c4c8e5d79",
-    "32b82646cceccc2c",
-    "38282dcccdcccc4c",
-    "70545f9d999999d9",
-    "4a40595f9d999999",
-    "96c8dadb1b9a9211",
-    "82819a9a1a929211",
-    "8081921a1a929211",
-    "8081da1a1a929311",
-    "c0c9db59199b9919",
-    "60c9db19199b9919",
-    "c3cadb19199a9919",
-    "2197b53636342232",
-    "d04ada191b9b9919",
-    "46594f8d89c94908",
-    "c85acb199ad91981",
-    "c1cadb1a9a991991",
-    "c1bbda1a9a921190",
-    "c1b1de1a1a921380",
-    "c1b5de1a98921280",
-    "c1959e1a94921201",
-    "83959e1b94921301",
-    "8395961595b03201",
-    "83b59435b5b52301",
-    "43b6b43535352701",
-    "0699a3c78dade909",
-    "2c93d7872f6beb08",
-    "2c9346872f6beb0a",
-    "2c9357872f6beb0a",
-    "5889b8690aa6ac5e",
-    "c56522c62f6fcac2",
-    "6d22a62e6f4ac242",
-    "4922e60f4fc2c643",
-    "0022ce0f4ec6c403",
-    "03268e5f5dc48402",
-    "05449c5edd858402",
-    "85448c5edd949402",
-    "85448c4f5fd49402"
-   ],
-   "a": "RJqx7lZlSTGz3C0x1moK9FVNT9qiCZlDJuSltFmtWlfBcptdrStNRpbGVYRqTLXqqrNbTpI0VKtWnclZqTIlpYY+ylpVyVfdFYbQeauyK4umJDL/1ViekVJsSTGy1s1ktpVOq0p+ZWW5pUiblyanyW+5kEbakkNNKTU82pSGXIvbBjG0LctSkpImWdFK2baSbA0mYRVmohyQemqkaWeUFQltrpDhhFJqSuolTEo3VsoxVayn3V52YUu6qwwtk5wicauOVDVNQ6ojrdmdTDvWcLHNLtstvNtKCR1Uq8fWWhuk1MNqJcWYik2Z0xNvR8JcvaGOAWTlsZtcRslWt7g9q0J0W2m2Uq6QjDRpoXPLYxGxqVienI4jM1jPsDZs6TPMxTB3XqgyaZkmTUtqlvSVzE6V1Coh2ruza2WxrGM1lkqZOmzHpwxoHaX0UouaYUHBu9ZMK5RUU6Niiyk+1OprNSl1kIo2w2M+yy0dk5ZSzKnNVlhHkpJtr7fcrPhTQ8kiWN+lJjZYT6rYJaYCdxxiElmprdRSmw=="
-  },
   {
    "post": "ig/kazinak2026/18091954016240747",
    "h": [
@@ -11712,6 +11666,60 @@
     "e6f3c9daf6f66452"
    ],
    "a": "lTmo8GqPQS6nMdXCOHHSHMq5JSbF9HRblxhpI9nclmyjoR1VxKpZ1rbLrI5Cxcp6a1ldJLsckzNVJ7vMSnk2Zq1GafddTI1Ltgs5tKbaWMGNYfHeVK3jesvm3pY4OYHMpMK7MoS9WwfSympVTag1Ogy3gk4tydcUGrENf2WdymhoUe6qUjqVnWd/zwKo7FbmmhNNqXXzalyXHueE6lldpM5lsMtcM3KtvLRii01WtT1RnaoI2rIlLIoAUoON/Rl9buKSktXNLikyK1WSrdqIsW7bUeI9D7qmllxtXdWjuYjWfMbXa1yZYlaRLUO2okudWUy2I2Wfml6mbOnCNSs6ocratVRbx7SgKk3VLCvS3Cw6sTfc3UCGHSqgrH+nUlc86JNVy2PiSrWlXJLS9blKZVK9msPlPKXTzKYepYV4ZwNq+LqWvhRHK7BmVSE0wTV1iZ6qxnkjTY1ympYZTWR7EZbehT2ihmtrXVKyrJi3JnhDdKzTXE9qylI7uCRFya7akapTJWlaRM2bNLWTqJ6S2ebHJFWbCqFxmaFJPFZTtYzWKsq51WI5o+aY1k5SeG3lUrqFX6qs8jk8w9Iuab6X1rOiSEs="
+  },
+  {
+   "post": "ig/wedmydblya/17923602102519179",
+   "h": [
+    "48685c1e66e08183",
+    "6e8b830b0c262723",
+    "eecb070b04266763",
+    "eecbc30b04262763",
+    "ee97171b0c666663",
+    "ee97171b0c666663",
+    "ee97171b0c666663",
+    "ee97171b0c666663",
+    "ee97171b0c666663",
+    "ce17171b0c666663",
+    "ce17171b0c666663",
+    "ce13171b0c266663",
+    "ee97171b0c666663",
+    "ee9717130c666663",
+    "ce9717130c666663",
+    "5e130741646667f3",
+    "2e2f2d697361a2c2",
+    "cf49d99323a96163",
+    "ca5bd1933328c163",
+    "ce5bd3939728c143",
+    "ce5bd3939528c143",
+    "9ed3d393972841c3",
+    "ae939393973a21f3",
+    "b6b39393973a31f3",
+    "7673b39797123373",
+    "7677a39796922373",
+    "7677b39796922373",
+    "7677b39796122373",
+    "3673b39796122373",
+    "3673b39797122373",
+    "36339393971a2173",
+    "9e5bd3d397084153",
+    "9a4b4bd395884143",
+    "9b9b991327c94143",
+    "9b99993325e94163",
+    "cb99993321e94163",
+    "9b99193321c94163",
+    "9693931317484363",
+    "9693939317484373",
+    "7627333736526363",
+    "6667272726524363",
+    "6667373726524373",
+    "6667333726524373",
+    "7667333726524363",
+    "76273337365a6363",
+    "9693939337485363",
+    "4acb9983c9417343",
+    "96b7373ce2436316"
+   ],
+   "a": "bb2rxFaGTZ+aeJWzcsiOLetmNTZlnqtBl80p/qohVjGVRtrfJV8e4GqlVSqq0YqvdVx1cxWC6zyuavLCRT8a6a8SYfj2D+isp3V4ciXeWm6dsQRPZiDpGbieYsZFO7JxQZwtD5ZFZfG6KF2yBW0eg8pdabA0b9VMy5rqQzU+ipm15jolS9zqo504Z+aVVSXLWqSqXHprbceSFahK5rPVCSujupU0YdUyK5+0KNNuVadLxao0+bB+YYXX6sgVuvJxrUeans3hNj1V4t5Aa5kqBopndbGFTroveTxrHpbnApaNORpzpZF3hg5gaC7Qti001Mtq/OojCV/bubW0NWMKTVbKVpSuA8nVNynyjk3rqgRZW87JMmXJGhKdTGL1Ma65FEbL0yXwWzigi31laaeSnJNJKtZ1IVEbVeyqxO/a3i9qiyFDx0yRs1Sg7Aq6ecmaOmqKTT2GSY06cNYiMrvV/KpicRyp1tbBaUfiuJ7HuiBqTo1bJZok5LuMXZlqXzXGyrGsCZWlEk3uVOOiLHqXpdsLqE7NHXZTlIyrYm0s29R1VVIxxdiqzqrnVDmlnc12"
   }
  ],
  "short": [

@@ -9,7 +9,8 @@
   "ig/kazinak2026/18038145608894279",
   "ig/kazinak2026/17951967462324085",
   "ig/kazinak2026/17963582490231988",
-  "ig/wedmydblya/18125712848069325"
+  "ig/wedmydblya/18125712848069325",
+  "ig/sedonaboise/18021433943975050"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -21,7 +22,8 @@
   "cc94b6b9d9c96c3c",
   "642464666eee4a36",
   "07313185a1216113",
-  "716d33b39f9f1d1d"
+  "716d33b39f9f1d1d",
+  "c08ee0e0381cce6a"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -87,9 +89,15 @@
    "media_id": "18127065653468820",
    "link": "https://www.instagram.com/reel/DhfwQh_ClQh/",
    "time": "2026-12-28 16:41"
+  },
+  {
+   "post": "ig/wedmydblya/18125712848069325",
+   "media_id": "17985547626152601",
+   "link": "https://www.instagram.com/reel/Dhf9_7uAuC6/",
+   "time": "2026-12-28 17:41"
   }
  ],
- "runs": 9,
+ "runs": 10,
  "token_checked": "2026-12-28",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -462,12 +470,54 @@
     "190b0e2e3f9f929c"
    ],
    "a": "1DYpI1pqKR29sdpaJyOcyhudpSmntspaZ2c5bTWTzkyytkxJurU5CleyKKW8apWdy7bWVlttyqmsntadWm6LcatarmtayqtrKzVVk9baKbuWZayha5nXllQmrU1TWiuxraneZlOfqLilrFKqirZtVTVJ6HLTRldmrsgVlQzW6zJKnTRkNkfalUmxKGy0xnanwxwVutqOJdWSOWmSsWg7ZsxaqaZWazZ/i9z1SkmVVqvlSlvKpFW5FZaZS5JSZq21Qt4mzdky1nKpqUufsyZlbZmFlrprY06S0tZMcawSGce7eMcyUGWpyrWxVtqMbWur1bZKSnGFsxWcrFJeIfWUMijVcyrMXOYyE1ynqZraU0Rsr8lKw9XJxZSCNntIHQ=="
+  },
+  {
+   "post": "ig/sedonaboise/18021433943975050",
+   "h": [
+    "82cff0e0e1fc0e07",
+    "4ccff0e0733e270f",
+    "ede0f0f67c4e0f9d",
+    "96f0f151e3f8783a",
+    "9befeec0f4780d1e",
+    "eaefd6c0f4fe0e06",
+    "feffbe9e80fc781f",
+    "f6fcdbdfc1f63f4d",
+    "f8767b1b00def037",
+    "fefb791943fbfc3f",
+    "fbb9bd8f81fc3c4d",
+    "f69fbec7707e8e07",
+    "ea8c9fc6f63c2e06",
+    "b616c68f727e0703",
+    "f4eace8bcbb27e0e",
+    "f2d2c6af5389fe1c",
+    "f2e2becc61783c06",
+    "87c9e9d042c01c3f",
+    "c6c68292c0e07c8e",
+    "c0e2d29396808836",
+    "06661298c1c3b03f",
+    "e6e6e6ce84c03ccf",
+    "0c13185c99cc7e73",
+    "8d8b430079f47c1f",
+    "93e6c7171a9a6c8c",
+    "9c387338c8cd6572",
+    "c9133adc5c746460",
+    "890e6e24f2b03038",
+    "64c89223636461b1",
+    "cfc1c6c7c9c3c341",
+    "607360696941e2b1",
+    "636060c1a16369e9",
+    "6360686193c94a63",
+    "7273706153595546",
+    "1c6ccce4345c56ce",
+    "e6c6133b373373fb"
+   ],
+   "a": "EoqcqOtmNdWYIljlrh7DXkA5xkpvxrK0uF1OObGVD3KwZWmVMZHOSpyVPN5T62uLOXOeRVNKY5jGshxVcjujYpitMl1lNEnW+GYWCtlpSbqCamZld1bYqmdYOaW1jUias9V3R9gqZdwhtZ5TYp2xq9xOpwdlZ5oSKonFVWO8zqqUMDWVztpybemIPiPcLTUamY3GVLOiagO1yQhucpEUxTk6zUqkm823em4/Syv6xc+ctdB0wWtqqjFkzlqWnSlj/qJPiFM2PVO5ZceOsVE8ZFyqMFUrKZvBrNZaiXNKqVtkNYxQU+5LO3PLnCVrqlg7Y8YclSFdM6WWOdlKTlKDrbUk2tpMhhbIq0rGIaqmVVqSWTwmK51gn5axmUrHtg=="
   }
  ],
  "ready": {
-  "cid": "18143993893584923",
-  "post": "ig/wedmydblya/18125712848069325",
-  "caption": "POV: у тебя нет денег",
-  "at": 1798476555.0739648
+  "cid": "18144004807584923",
+  "post": "ig/sedonaboise/18021433943975050",
+  "caption": "POV: едешь с другом на переднем сиденье",
+  "at": 1798480115.662904
  }
 }

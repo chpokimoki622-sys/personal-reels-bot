@@ -45,7 +45,8 @@
   "ig/kazinak2026/18438906463147868",
   "ig/reel_flux/17914792725479849",
   "ig/wedmydblya/18137243014764377",
-  "ig/koalanaklala/17956200174054694"
+  "ig/koalanaklala/17956200174054694",
+  "ig/sedonaboise/18003246000019847"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -93,7 +94,8 @@
   "6965a39098c4610e",
   "0265e32737216460",
   "7df76f7159db3b0f",
-  "f0f2e7a6e7c590ec"
+  "f0f2e7a6e7c590ec",
+  "1f1979e8f878727a"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -137,7 +139,8 @@
   "ig/matvey_goshov/18112658777212318",
   "ig/kazinak2026/17918271840259208",
   "ig/wedmydblya/17925187854329715",
-  "ig/wedmydblya/17920359843282245"
+  "ig/wedmydblya/17920359843282245",
+  "ig/sedonaboise/18046857605640680"
  ],
  "posted": [
   {
@@ -409,9 +412,15 @@
    "media_id": "17976139157960302",
    "link": "https://www.instagram.com/reel/DhfwJF3CD7b/",
    "time": "2026-12-28 16:41"
+  },
+  {
+   "post": "ig/koalanaklala/17956200174054694",
+   "media_id": "18131024666297673",
+   "link": "https://www.instagram.com/reel/Dhf9588AaDa/",
+   "time": "2026-12-28 17:41"
   }
  ],
- "runs": 46,
+ "runs": 47,
  "token_checked": "2026-12-28",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -421,7 +430,8 @@
   "ig/gabrielriley590/18015106613763857",
   "ig/chamel1x/18138636493800885",
   "ig/crugomem/17991164976093481",
-  "ig/bambucorne/18111154805006040"
+  "ig/bambucorne/18111154805006040",
+  "ig/gorilla.memas/18505680769111749"
  ],
  "frames": [
   {
@@ -2344,17 +2354,56 @@
     "d385913b6bea920a"
    ],
    "a": "FxrM6JkVdeoDbtj29ZktK+nU2kyrNafbVdeJKlvIFlfhtBkbTqmpREay6pnqUBUnKZ3K3BU7auUsSVWe2WZqmZoq5FVVuJUZ5nEL5iYutbqpcVbdWefqFVVummR2SbGa5uwZlcrokpM1ZiouSVu1C6iKWvyVavUeqcOyeFyHxidpXmrBljy9o8ZsadvSYRQ8vKNCXO2TkUWLaMRGddkqJdVGhYlIl3CLsdxOLCqz2Wh2lFUaaiu29ZqYRsxJUiWltmQdu5NOSqi1ms5lsg7dlE1Tsqw7k2z51lSJoHNL2+Rrq5ClxzRd2tZeMWtnw86oPNeSJRUlUpPsnq1aU6matemIfRpEW1Jj8hotzWOyGCnS1g=="
+  },
+  {
+   "post": "ig/sedonaboise/18003246000019847",
+   "h": [
+    "363efff7ef9fdced",
+    "7c7ceddcfcfcf8e8",
+    "7cf8acb8787afae2",
+    "7cfcf8f8f8e0e6ea",
+    "3e7ce8ecf8b8fac0",
+    "be3cf4ecbcf878f0",
+    "9fbefefefe78f8f8",
+    "9ebefefefcfcb0f0",
+    "9fbffefefe98f8f0",
+    "cfdfffff9edcfcf8",
+    "26fffff08c250f2f",
+    "2d7ffdfc39e0d453",
+    "838fc180e0e8f4d6",
+    "2c075f68e7e0f80b",
+    "4060e0988de1f0e8",
+    "a120e0cecae0f078",
+    "a4e0c08cc6e0f030",
+    "a5a0909ccce0f878",
+    "b0909898c0e0f8f4",
+    "c0c8e0f0f898bcfe",
+    "7270d2d28290d8e0",
+    "f2d280d0c0e0f0f8",
+    "fac380d8e070f0f8",
+    "968240504880c0c0",
+    "63010080004a3112",
+    "ecc6020000801408",
+    "c3ca8c0000404810",
+    "0e8a330300000082",
+    "60a4e07004000020",
+    "8009186c00008008",
+    "00c0cc9400000408",
+    "20c2465a00002028"
+   ],
+   "a": "5HV1Doq7OszSd3USjc15iMIrNlBZta2o1p6ojctSdEuzuZ00xkO6NG1TruRaKmEqH92rZnRrIVeOrDPM7DWxdImKOljSMTkmjZw8TMI7cqKNjT0IxlMxGErGuUIOM7E1pqrVpEpkLEkzdVRSS2oqmZWKx7Ckt6pFWX1iVraVc8qyQtyJTzcraq2M1+pJ8SxWsrjJ3lTsqxI2K9tUNatiMbVkWVg+p4uybsPZXbLaRyOqxdFcdKtKv02btOSXjt5zJDUefY16VqUyCZV1be6ZskpSDJXnYHkkuYoi9dKaKS411UmpUhNWCiVeuVTLjYypNWUzWYmmhs0sTNXcK2mcMrPOC4nnUm2tNdXKclNp2rYkSw=="
   }
  ],
  "ready": {
-  "cid": "17931759240241188",
-  "post": "ig/koalanaklala/17956200174054694",
-  "caption": "Когда рядом завелась M5 F10",
-  "at": 1798476505.8975782
+  "cid": "17931772647241188",
+  "post": "ig/sedonaboise/18003246000019847",
+  "caption": "POV: решил пошутить над полицией",
+  "at": 1798480065.5262394
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
   "ig/crugomem/17991164976093481": 12.12,
-  "ig/bambucorne/18111154805006040": 12.68
+  "ig/bambucorne/18111154805006040": 12.68,
+  "ig/gorilla.memas/18505680769111749": 8.52
  }
 }
