@@ -308,7 +308,8 @@
   "ig/kinodavalko/18097104392170511",
   "ig/wedmydblya/18208559230385828",
   "ig/tapoch_kaa/18505203817110248",
-  "ig/tapoch_kaa/18137260609813813"
+  "ig/tapoch_kaa/18137260609813813",
+  "ig/wedmydblya/17925609951539412"
  ],
  "hashes": [
   "181c181818183c30",
@@ -619,7 +620,8 @@
   "61e1a476d4dccc8c",
   "4969c88298106107",
   "9773cf6e8e4e6330",
-  "1fd988c48b475248"
+  "1fd988c48b475248",
+  "99182c2c2469490f"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2718,52 +2720,23 @@
    "media_id": "18115851293625849",
    "link": "https://www.instagram.com/reel/Dhfh-fOoFcb/",
    "time": "2026-12-28 13:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18137260609813813",
+   "media_id": "18002168652055874",
+   "link": "https://www.instagram.com/reel/DhfpzkyIihT/",
+   "time": "2026-12-28 14:41"
   }
  ],
- "runs": 334,
+ "runs": 335,
  "token_checked": "2026-12-28",
  "ready": {
-  "cid": "18009121142840354",
-  "post": "ig/tapoch_kaa/18137260609813813",
-  "caption": "Когда ни запеть, когда знаешь слова",
-  "at": 1798465970.2409015
+  "cid": "18009130760840354",
+  "post": "ig/wedmydblya/17925609951539412",
+  "caption": "Когда не хватает словарного запаса",
+  "at": 1798469217.3254087
  },
  "frames": [
-  {
-   "post": "ig/wedmydblya/17916410451657855",
-   "h": [
-    "4a29681634e4c183",
-    "9f8fc73322c78d0c",
-    "dfe7e3b3c3a3a44c",
-    "77f3f090c5e17313",
-    "ffc7e3e365e19090",
-    "ffcfc7e34de53120",
-    "ff8fc7e6da426141",
-    "ff8fc7c4c49e4343",
-    "ffffe3f1f1999be9",
-    "ffdfc7e332268683",
-    "ffdfc7e7362e8283",
-    "ffc7e3b336a6c3c3",
-    "bfc7e734248583c3",
-    "ffc7e56585e36303",
-    "ffc7e372268283c1",
-    "dfe7f3f132a2d191",
-    "dfe7e3624e862303",
-    "dfe7e3726ea2a1a1",
-    "ffe773228292a141",
-    "bfc7e3666ea6a3a3",
-    "ffbfcfc7c45c062b",
-    "ff9fc7c5d5054b4b",
-    "7f9e8fcd95454703",
-    "ff9f8fcd95454b4b",
-    "ff1c9f9ba94f9786",
-    "feffcf676484a483",
-    "1e9fcf8f02160f0c",
-    "30301213071e1e3f",
-    "cf482f1938389880"
-   ],
-   "a": "paJStVtfqV2pQCkz1rxUptXNKd1qSrqAK6plXdRfi+gVUm3xwk+lvJ+ZVWXbuhtl5EJuroK5VbOOrmPZZ2XakpwqBLV7S6mVtKXnajlF3vqstcWMY1qxTlkhbJVWualkV0zgdmY5np+kx5AyJ8nOQikdRnWxJ7Cq2NRu5fXSSQmltDqp7UKX21LWIMBGTYxuc5ln9bErnJthtt5oXvSq21ZKVWKrvVQnjeHTlSYZudKKB8Y6ylpjxZnkpkx3EVu9pN/WFyn7VmDBtz1MFFpVulrho4WMmnVc5pqVJaStW1rgmA8nPFU="
-  },
   {
    "post": "ig/lampkrug/18121456058326831",
    "h": [
@@ -11967,6 +11940,57 @@
     "8b2ae6b24d7964c6"
    ],
    "a": "OjWk2qWUaSuW1LKZ2r1tZiUW2WUpqdbaFLYP5WWxEmqnUm2li5STU7CKbKUXSncqSilSp5WqUsohVVaFalatLZp2s6tFZFZaa9ZZuZKtSreVVTgqjqxnXK1U06xdtkKq3GLavW2luUUjHScT1iqaqm2JaXJilLVlsHmYskvkWInXzFRjeqnaB9WqLV2i0iVWOOGTqWE9WpLdSuKqESueRVqqRdWmUnG1ah1kOZ3Wq8W1GJxyYs1nthAlzWWYqmpdlLJbDa3EXiuxWtG6SnWnwmd7KzXKqpxO0yty0Y/apyUmZd2a1irp6DXVojSZWlm1WKZMijF7ozXah6VcUTOyVkm3hpxjSlUpwqop1d6GM3UkcYqq5mVbx6UVklolJbitltoX3YlpRsNYiqd4GqJN1WnFpbSRYVg5ltJyyk650jK83JTMazspNSrRxk19qpXKoiyRrE7GKkQxrkQTRs2cpFFSlrE7bemSLpjRVFitbtXW4tQqKxV0hVKqw5qrZFzJozpttLVV"
+  },
+  {
+   "post": "ig/wedmydblya/17925609951539412",
+   "h": [
+    "482c665e66e08183",
+    "2c2c66662662c8cc",
+    "2c6c66666666988c",
+    "2c2c66666662888c",
+    "2c2c26662662c8cc",
+    "286c66666662988c",
+    "286c66663662c8cc",
+    "2c2c26663662c8cc",
+    "cd9fbf3e1e728669",
+    "b2ba3ebe26638769",
+    "363c3d9b46ce8f69",
+    "e4f47f756d9d9f69",
+    "7cf47d756d8c1769",
+    "7c7c7d776dad8f69",
+    "c7c7c5676fed0569",
+    "667f3f272ede8769",
+    "fdf77ffb6fc50769",
+    "1c36262627635b1c",
+    "1c36362227634b8c",
+    "2c2626666763d90c",
+    "2c2626666763d98c",
+    "342626636763cb8c",
+    "163623636363c98c",
+    "1c3626232363c98c",
+    "2c3637632363898c",
+    "2c2426672363898c",
+    "2c2626632363898c",
+    "ba02a6a606166e66",
+    "b2f2f230b072e2e0",
+    "6cfc7cfcfcdc8ca4",
+    "7c7cbc78787cac8c",
+    "2809603899898993",
+    "c0d0d0d0d058d8c8",
+    "e6b6beb0b1a3f270",
+    "743ca6e1a2e6d151",
+    "79c9c5c5ccc0e4c4",
+    "8b8b939b818b9bc3",
+    "4f8f8f2e666627a3",
+    "2723079593d3c367",
+    "012525250120e060",
+    "036323238313133b",
+    "8e9b1316050501d1",
+    "010c02c303c2c2c2",
+    "808080e0f8fffffc",
+    "6d6712010b4b5210"
+   ],
+   "a": "DPtMpa5ClhxZg1iRYrKeeG25pGYmTdnSpu1Ri6IySJuxZGx8tiKWy2lMmbxWG+nDNq2pWtIeUuGp0XittQZVM4rJNc/aImVNxtEusApedcSqXRWzURzrbvaJavkRApmM6rEVTCXZWiNah7SYZU6aYSnX1bhqbhrm4Vi/IRqh6JJR1UlNWSKk0KScW2NRH+ZBN2uQXrGSZanav1hytEwn25kmSJ21MCxphZRa4VvDpBy2dcuqJcNSPFOxbmdLsrXKSEauHmWwkXIuRraVWitZagviMr/c0dUgrd1RV/Nci602Kes1ycK2lRZxScZJOpRZL6JIx3Mxt3yYR9mQVuekTCPN2WqeFqvKtC1QdUzYt0wJNmshluJi2YpXrOCzo8Vc2oc6cMUMFN2fp8VZQ7KgzLoTUpusTts4XqzKprTVGCBLa4TetEZLvKTBU2MZkLI6SxwVa2rB49icbppU9bFXNqUvulk1dEWDwpY="
   }
  ],
  "short": [

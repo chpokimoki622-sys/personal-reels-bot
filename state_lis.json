@@ -7,7 +7,8 @@
   "ig/vr.zver/18114314113933599",
   "ig/yavkruge/18120925234752839",
   "ig/kazinak2026/18038145608894279",
-  "ig/kazinak2026/17951967462324085"
+  "ig/kazinak2026/17951967462324085",
+  "ig/kazinak2026/17963582490231988"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -17,7 +18,8 @@
   "d3d1d0c0603bbad8",
   "e5a4c6ce4ccfcce6",
   "cc94b6b9d9c96c3c",
-  "642464666eee4a36"
+  "642464666eee4a36",
+  "07313185a1216113"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -25,7 +27,8 @@
   "ig/moatdipamir/17918429355578507",
   "ig/moatdipamir/18614096581067012",
   "ig/moatdipamir/17925961272241662",
-  "ig/kazinak2026/18440007046179034"
+  "ig/kazinak2026/18440007046179034",
+  "ig/kazinak2026/18052750151811022"
  ],
  "posted": [
   {
@@ -69,9 +72,15 @@
    "media_id": "17986486089154816",
    "link": "https://www.instagram.com/reel/Dhfbi_wvUEs/",
    "time": "2026-12-28 13:41"
+  },
+  {
+   "post": "ig/kazinak2026/17951967462324085",
+   "media_id": "18142501582638334",
+   "link": "https://www.instagram.com/reel/Dhfp-9kIsQu/",
+   "time": "2026-12-28 14:41"
   }
  ],
- "runs": 7,
+ "runs": 8,
  "token_checked": "2026-12-28",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -365,12 +374,49 @@
     "0e0da6c666a62609"
    ],
    "a": "mnLsIjscHY9SDeWS2uS0eguemiVV2vXYDiNa7rWAxJ07cTT/j6eqcVWcfXIwDrXRDg/KcJbfuiB12CsHRk6U4ES7s6wrVVS8mU8tumnRoq6jcVTPYlnX51Nz7JJNLhWHrjS1mlnttTouhWdNaYvOJBDyOV0erqaDSHfL6LVMuhdY7qTo2xFqL6aenVo8dVfr+lqalTUmGFpyaMU2WUQyI83ttDhq16VnU5/kuDJNzqI7EkUtKs5KrS1XerjWo+JXxaw4WGVfI7JRIo7FXZorSYaqUdo="
+  },
+  {
+   "post": "ig/kazinak2026/17963582490231988",
+   "h": [
+    "6260260648606062",
+    "62702626486061e3",
+    "62602606486061d3",
+    "6270260648606143",
+    "62702626486071c2",
+    "42702626486061c3",
+    "42702626486061c3",
+    "22602606486060c1",
+    "627826264860e1c3",
+    "42706604c9c08183",
+    "6270260448c0e183",
+    "c2706624c8c88181",
+    "4220262448c88183",
+    "c220262448c88181",
+    "c230262649c88581",
+    "c2b0262649c88581",
+    "c2b0262649c8c181",
+    "c2b8260649c8c581",
+    "c2b8260648c8c581",
+    "82b8260649c8c583",
+    "82b8260448c8c583",
+    "82b8260449c8c581",
+    "8238260449c8c581",
+    "c238260448c8c383",
+    "c238260448c8c581",
+    "c238260648c88583",
+    "c238260649c88583",
+    "4278260649c0e583",
+    "32306686a1207071",
+    "3230268681207071",
+    "62faa6060964e083"
+   ],
+   "a": "aQzO8CqvF1L4siZpdZ6LQVYs9rp5RYrHojm0sWvZVUwa2kTnpqRLdVqZhS6PQmi5j7coFfF6nqL06XrcjVfWkiVslwhq+mZlsWvJtlrTcZq2KW2dUlLpMFWJmq2lT1RzSgs8tcfsZK0b03FtCde2ILHc3aYNy8pRM14rNnWqyr21RybiOc1YMqj0Rs8ty1I1ketGebHGjBnU1nNrKFeVuItOLCmTwm8ktj2VlnMrqLViSXWo68FPRpSzqzbGyl0ocFmVx6kkariF1trx1SIpmzAfxJm9skoFiWpvhZF07IrJ5BZjlKJL27VWbqFRX6oopXRazkE5"
   }
  ],
  "ready": {
-  "cid": "18143953723584923",
-  "post": "ig/kazinak2026/17951967462324085",
-  "caption": "POV: знакомишься с другом в сети",
-  "at": 1798466064.6801326
+  "cid": "18143967316584923",
+  "post": "ig/kazinak2026/17963582490231988",
+  "caption": "POV: забыли, что вы менты",
+  "at": 1798469354.6729593
  }
 }

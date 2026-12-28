@@ -43,7 +43,8 @@
   "ig/wedmydblya/17919374706560417",
   "ig/vikunyamil/18132712006820221",
   "ig/kazinak2026/18438906463147868",
-  "ig/reel_flux/17914792725479849"
+  "ig/reel_flux/17914792725479849",
+  "ig/wedmydblya/18137243014764377"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -89,7 +90,8 @@
   "0fdeb3736b6a1737",
   "f4c09033f0730698",
   "6965a39098c4610e",
-  "0265e32737216460"
+  "0265e32737216460",
+  "7df76f7159db3b0f"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -131,7 +133,9 @@
   "ig/crugomem/17906394966610834",
   "ig/kazinak2026/18376402966300402",
   "ig/matvey_goshov/18112658777212318",
-  "ig/kazinak2026/17918271840259208"
+  "ig/kazinak2026/17918271840259208",
+  "ig/wedmydblya/17925187854329715",
+  "ig/wedmydblya/17920359843282245"
  ],
  "posted": [
   {
@@ -391,9 +395,15 @@
    "media_id": "18382993786215903",
    "link": "https://www.instagram.com/reel/DhfbYyazXO2/",
    "time": "2026-12-28 13:41"
+  },
+  {
+   "post": "ig/reel_flux/17914792725479849",
+   "media_id": "17952195975368146",
+   "link": "https://www.instagram.com/reel/Dhfp5J4I-od/",
+   "time": "2026-12-28 14:41"
   }
  ],
- "runs": 44,
+ "runs": 45,
  "token_checked": "2026-12-28",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -2247,13 +2257,51 @@
     "e4f4f4f179e1b1c2"
    ],
    "a": "yXAzYzrLIymWllfRWKVnTW6VkFxnlYfWIq3OqrlVNUct6aKZ2LKMmrRlQpKPK7xFvQ5RHO/RheOnHTrPWkLGsDY9SSfi3KbRcu9DG7los3JjjdxazKizal2FZjIKzUiOlVGmYtJYq8StJcquUzItqk1ZWjUz6yfFmCqWqGxVWjm3bG2WbvKSWm+lSjqWTTgGJjRp02l12Kq2qZfUSta0Laxl09KcTZM2a6OsTGkjppLW2kKxZUWxrdzazEidJCGZP5aMtdNKqd2qumNrmlVLm7VlmpykYiqaStqxpUwrHCmRTeKWOto="
+  },
+  {
+   "post": "ig/wedmydblya/18137243014764377",
+   "h": [
+    "48687a1e36e08183",
+    "dffbfbe3e1716f6e",
+    "bbff7ed85c4c0ded",
+    "b1a525a6a67231b1",
+    "93b7b5f732323131",
+    "93a7a5a6a63633b3",
+    "6e6e6465676343d3",
+    "236a6a6c646543c2",
+    "94d4d9d9cbc7cf87",
+    "30109e1fb7363ebc",
+    "9ff9717533192d2d",
+    "6c4a6beb69594868",
+    "33306ddb5adab9b9",
+    "678309322829adcc",
+    "39386c692929a8c8",
+    "4fddb9b99b9f9f8f",
+    "193939fc9cddec32",
+    "1c1c9a3a78f0cdcf",
+    "cfccdedad8d8dedf",
+    "393d7173e1faffff",
+    "8f8706e6fcffffff",
+    "b870b8e6f0feffff",
+    "7f6d7b7b6f696cff",
+    "f6781cc7c1f3639c",
+    "86a457776af96f4c",
+    "61c3d3853a3ce0fe",
+    "4fcfd45107b15858",
+    "ecbc376303819538",
+    "81f1fb3e37665ce0",
+    "f7d6f7be2f43c3e6",
+    "081810020c091d15",
+    "87e1f83e1f371914"
+   ],
+   "a": "rjxjariVLEvztNi2Siq1Ve9sdDOS6q3DVz3GzqyRZ2qVZmqdS2qVqrGVRn1tItrSrVXmrXEqpcWadkKK5iq5tR3JYuuUEsukbslWMqYsyMm1JCk5agXd1JCURkpTKiYl09Ipm5RlzrShxiiTVxNjRebiGZEGazUp3RZORrUsCqvh3KVTVUbjsDhPxm1ZlLZpyqZ9F8rIWLN6oZYkLU9YpFnJt1xJP2Qzt+aOUanaGqNVJCyD0hll6bA2TK26qqVbSnXZirVtUdV+sg2JUqvgiqZWWeq4daXs5U0Y1WYoltYbu1p2j2k1jNElRMojlq+1UWlqbrQ7WZuFdjKkzsg="
   }
  ],
  "ready": {
-  "cid": "17931714075241188",
-  "post": "ig/reel_flux/17914792725479849",
-  "caption": "Когда купил вафли к чаю",
-  "at": 1798466015.965193
+  "cid": "17931730899241188",
+  "post": "ig/wedmydblya/18137243014764377",
+  "caption": "POV: едешь в автобусе с пацанами",
+  "at": 1798469295.5362687
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
