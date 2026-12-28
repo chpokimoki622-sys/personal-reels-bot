@@ -408,7 +408,8 @@
   "ig/kinodavalko/18123405787981109",
   "ig/kazinak2026/17984931113902812",
   "ig/yavkruge/18110549396191628",
-  "ig/wedmydblya/18460180336133432"
+  "ig/wedmydblya/18460180336133432",
+  "ig/wedmydblya/18422317405081899"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -820,7 +821,8 @@
   "e4e466e686961959",
   "384cc4e492d06c18",
   "3c3c3c38bcac9cb8",
-  "73633a1a0efc7b1f"
+  "73633a1a0efc7b1f",
+  "77667038cced2d17"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1277,7 +1279,10 @@
   "ig/menbomz67/18153394624566684",
   "ig/kinodavalko/18123405787981109",
   "ig/reelvaultru/18037037951882443",
-  "ig/wedmydblya/17919013815577608"
+  "ig/wedmydblya/17919013815577608",
+  "ig/wedmydblya/18007850525801977",
+  "ig/wedmydblya/18126087814963328",
+  "ig/vr.zver/18428959402157397"
  ],
  "posted": [
   {
@@ -3474,41 +3479,23 @@
    "media_id": "18044458481892470",
    "link": "https://www.instagram.com/reel/Dhe_cl3FRdo/",
    "time": "2026-12-28 08:41"
+  },
+  {
+   "post": "ig/wedmydblya/18460180336133432",
+   "media_id": "18067458569567345",
+   "link": "https://www.instagram.com/reel/DhfGhZxyWST/",
+   "time": "2026-12-28 09:40"
   }
  ],
  "token_checked": "2026-12-28",
- "runs": 361,
+ "runs": 362,
  "ready": {
-  "cid": "17962299636055818",
-  "post": "ig/wedmydblya/18460180336133432",
-  "caption": "Когда попросил жену в последний раз",
-  "at": 1798447472.6065426
+  "cid": "17962314651055818",
+  "post": "ig/wedmydblya/18422317405081899",
+  "caption": "POV: street-выступление",
+  "at": 1798451031.505137
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18124269277967687",
-   "h": [
-    "f878f4f4e9898d8a",
-    "65656549090b0b86",
-    "6cc54d094d0b0404",
-    "d89939311b190d04",
-    "b890b1e933010da5",
-    "3830b263a70609c5",
-    "9999d1f39787c4e4",
-    "c9c9ab9b43cb81e5",
-    "f3e3a373676783e1",
-    "e6c6e326674f07e1",
-    "e3e3e32767e783c1",
-    "e361a7a767c786c3",
-    "f361a52367c783c3",
-    "e565e743cf8f03c3",
-    "d9999333b786068a",
-    "cdc9c99b33c7178b",
-    "edc9c91b5b9793cb",
-    "ec68f878df97878b"
-   ],
-   "a": "Ruq0tFmbeUrmNJyZR9FJrhDLpRTSJFOrcVtGqlzssVVIVaSalg0tA9fSsjRjpVby2qoutzFV1CpGkjNFnG22gt2IikW0XE6DYRVP4kPStb2xbVgn5uKclCETs0pYta5iIbRGGZzUWqIxCW/L+VxauiaGzB2Z1DF6J3VO6pgisdVZ9U61pEKtCpKZ"
-  },
   {
    "post": "ig/vikushii66/18119744030037969",
    "h": [
@@ -11765,6 +11752,60 @@
     "c060b8dc5e0fc686"
    ],
    "a": "nuvqUFWftkAFlkEttep0lXpJxcY5VmHR1iq6q82R1lwovldq9cULI67MVTupNoqRUpxVZqRCaZOsvEsyKe5SZTWTGhurmKqeDWcWEtbRqi7LcZUeVQsq9S3JukSfWkVxkpuqrkFJiGOqXl06UqWqS7X2Sr0KJdViKovWVKtoHZPWUmNtnDKegird2U2usWZFCU3ArvSyqzZQHjdDtPCSy2VKq2FKznFb/ieZJTLbZrxN4JOCOVvoTUZnkZqmJRKJ2kh1UYeaDW/xrCryVRCaJUSqJUnaTCq1sWtMlg=="
+  },
+  {
+   "post": "ig/wedmydblya/18422317405081899",
+   "h": [
+    "68687a6a66e08187",
+    "e7f27a7a58c7646c",
+    "e7d878e878c7c46c",
+    "6378386878c7c4ec",
+    "c398d8383867aca4",
+    "e3f2fab2b28f8d3c",
+    "e7f2f2b3b98d8c3c",
+    "e3f1f9b99c8d8c3c",
+    "c7e6f470288dbc34",
+    "cde4c4c8c3b91859",
+    "f5eccca40d0cdd65",
+    "50d1e36361210245",
+    "01000011132b0727",
+    "30f0f4c8cccfc7d3",
+    "400060f0d0876fcf",
+    "d8d8e8a080c44485",
+    "0e070140f018c082",
+    "4b9aaed85818585e",
+    "9a99994f6e5a585c",
+    "5d3131318dcdd964",
+    "3232f272524e8c90",
+    "1314ec6c6c7393d2",
+    "199a666e6e195b63",
+    "9999293969ad06ce",
+    "9999112571d94e5a",
+    "999960656599dae2",
+    "4c4c1194347d7328",
+    "e68291c96c5c4c44",
+    "756562649d2d290b",
+    "94b0d971f7e9f9f8",
+    "9499992127838be1",
+    "9c989093e7cb89c8",
+    "9c98913127cf8b8b",
+    "3434b9b123479a93",
+    "313531312347da12",
+    "31253131234f9616",
+    "29213131674f9616",
+    "39313135074f9612",
+    "3134303507cf8a13",
+    "909030300bcf8b8b",
+    "909434340bcb8b8b",
+    "98949424139b8b8b",
+    "189034a517938b93",
+    "181434a515139a93",
+    "1c1434a517939a92",
+    "1c1431a5139b9392",
+    "2507cb8a8acb0f0b",
+    "a9153b4815801b92"
+   ],
+   "a": "bGtWialcSptSzKei2a22XinW4jENTdAYbju71J3kLVukPkLWU2lMkXaxa26ZHhaOqWAl/VdTWyffSVbWbKQpHJtZqyPM1IUulNqiBRbxaUFzlaryJw2bGLX8a2NKrbRizSpIdaGeNrdZ4/BIqtx3LVkztqiJFUjbdc2lUkqnLN0WG42me8dUW+qsBUUsoppsZTem2VtPnJ4l06bF05JSbbRiNr9bxcpobFdZyay2pXxbid7it2BayaQY2S60zBmHXdrzpaRMmliSp3TJc1bgsItpKKeTSIS2Xkoq2U1lk863qmdZnLyOhWO7mFRtRtNpbY3euxxWOvlwSU5VsKvPjVouuHRmpMtbJK7WMVdTn1opsXkllk5S9+3iuRymUUpMNabRzWMmStuXhgxRtrGVamrVK5HjeN5nNJISZbGZt2ps2ItTnK6UOCpvdptxpSEYX2fpoZREKyJiXRPa1JWralslWpWtUtMqIxtZzVYyrd6msWlOcuntbhKVWanRNLraWe22KiyTVVlJWrKcSnWnKg=="
   }
  ],
  "short": [
@@ -11901,7 +11942,8 @@
   "ig/funasta02/17939308539424259",
   "ig/moatdipamir/18158365534552994",
   "ig/crugomem/17925984720530219",
-  "ig/crugomem/18354656908252093"
+  "ig/crugomem/18354656908252093",
+  "ig/crugomem/18107618996534450"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -11919,6 +11961,7 @@
   "ig/vikunyamil/18000499874826208": 13.26,
   "ig/kazinak2026/18119921626785951": 13.28,
   "ig/crugomem/17925984720530219": 12.12,
-  "ig/crugomem/18354656908252093": 12.37
+  "ig/crugomem/18354656908252093": 12.37,
+  "ig/crugomem/18107618996534450": 12.12
  }
 }

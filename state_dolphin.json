@@ -379,7 +379,8 @@
   "ig/boriscinov/17934099585434643",
   "ig/vikunyamil/17917626702470018",
   "ig/vikunyamil/18052787027813191",
-  "ig/wedmydblya/18119469368239870"
+  "ig/wedmydblya/18119469368239870",
+  "ig/vr.zver/17875337100675001"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -761,7 +762,8 @@
   "33a8a4252c3e2d2c",
   "fefc9c26e7c70498",
   "ec8e2c695d0d0bca",
-  "a6b4d7c687810d07"
+  "a6b4d7c687810d07",
+  "687a5d6d830222b3"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3209,75 +3211,27 @@
    "media_id": "18114795467217371",
    "link": "https://www.instagram.com/reel/Dhe_u9WF73s/",
    "time": "2026-12-28 08:41"
+  },
+  {
+   "post": "ig/wedmydblya/18119469368239870",
+   "media_id": "18044413736889870",
+   "link": "https://www.instagram.com/reel/DhfGydFShfZ/",
+   "time": "2026-12-28 09:41"
   }
  ],
- "runs": 360,
+ "runs": 361,
  "token_checked": "2026-12-28",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18121615552946617",
-  "post": "ig/wedmydblya/18119469368239870",
-  "caption": "POV: решил пожать сотку без подготовки",
-  "at": 1798447611.7975852
+  "cid": "18121627432946617",
+  "post": "ig/vr.zver/17875337100675001",
+  "caption": "POV: встретил братву на районе",
+  "at": 1798451096.1709583
  },
  "frames": [
-  {
-   "post": "ig/kazinak2026/17953414293326355",
-   "h": [
-    "2261b4bcdc969c9c",
-    "6226323233b33b5a",
-    "6262627a3332337c",
-    "3233b3995918993e",
-    "2261656534363438",
-    "1330356524323238",
-    "1a30303171233130",
-    "0e11303636a23030",
-    "1c3330b6b696169c",
-    "1422f1bc9c941cbc",
-    "9ad33036b434b9b1",
-    "59999d0d491d9e3e",
-    "99994d8c2c8c1e1e",
-    "99994d0d0d8d1e1e",
-    "333399191919bc3c",
-    "62623b3b31b13c7d",
-    "2261616975243070",
-    "24634b4a61656470",
-    "9999959c58189f3e",
-    "9999959c08189a3e",
-    "266349c969646170",
-    "276349c9cd646170",
-    "2763494d6d646570",
-    "5999ddccac8c9d1e",
-    "5959199c0c0c9f9e",
-    "5959199c0c0c1f9e",
-    "3963696c6d652c78",
-    "396269c96c656c78",
-    "39626b496c656c78",
-    "1931999d0c1c9d9e",
-    "99b1b19518581b9e",
-    "29626ac8c9656570",
-    "2663696d2c243438",
-    "236064b4b6b61238",
-    "a434363616b63376",
-    "65b4263636b3b276",
-    "e94c6c6e26627278",
-    "c39981e191b1d484",
-    "6426361233393979",
-    "b2b6b61353193c3d",
-    "7a1adb8b290c9c1c",
-    "58abcbcf858ccc9e",
-    "793993060b0b2499",
-    "63238c181c1c1821",
-    "464c16363871030f",
-    "23606466b6323178",
-    "62606caeb4b7b57a",
-    "12b431ed6d39fee9"
-   ],
-   "a": "4uwdBWpP3lq1rUJaKa0xNY7J34oxyd5WtbKSTlcrSR0oq/dWL/VneU7LsS2c0sm6ooxnZZnWWb7GKrWWikopYU5ZsdJNhSmpkWpe1bc1GNPLXCmxxidMq5R151KZkmel3Eogtb9iWbWOymWdsUeQOkqdMXPGfGOLNYVt9YxmGllh5SV1khpcbLebk+LRVG7aJytaXaV1HLvnpDlC1lSMiDP+s3ptxZfSGM/FtR5pxkZxfHMSmdVuuMYajCVja5isT3RYeTeFWpilt06U3GqllTudpWWcOzHL55RD97Qpy56cdHBLY4EqdZiqbGZJ2aeaUbkmBox2IcPT+UozacySracip1pOLq2UGPU4y2oqja211dZWY3A5hrVTSq1MOmesJNWxhd4yWAnZ6CY5jMRpq1w9I3rHrDxSnK3Pdc42OFnXxsxipNQplVNaKykd1fOixgqc5Ev7KSezmNRaiVXpprQya19PMWKUN2XciqxsM54dg2NlztG9lZFqcqmk5lQyal2VQ3beyWErT2ql1buUZKfYS2scZ2YotsOkuFstbPGsHFOjrSaonFbNWzWrJrJi"
-  },
   {
    "post": "ig/lampkrug/17968183686210082",
    "h": [
@@ -11704,6 +11658,45 @@
     "375673034611053d"
    ],
    "a": "lhnl1lmd4kCrgpieqX2tzFQz1phr6WnWtmG6FtEoVs+p060oDSXpupJmLdvydJWaFzVjLSgTsJxKYpWzUkebai2RlJhW1Stssk4c46o2VfRbRCWJljNUr4g4Wk2lvbY2qSlmxpYbS6mqmHWs1UU5n9oQZePrJAII3reyy9WYZuUNbx1HxK67ESOn1ugtya3QHCdKGErpYjWNGhWurdJ5ParsUhMXyezW07kNbb2OSmHVuqds2cQ5KWjf0likA+Dc2bmmJ61z00RZrKVaPFNv6KuXVAMni+RkjVTiKg=="
+  },
+  {
+   "post": "ig/vr.zver/17875337100675001",
+   "h": [
+    "2c2434a8e9499989",
+    "c9d935ddc1857115",
+    "bc9a9ae43509c3c3",
+    "db73333343a39d1e",
+    "9b3636d6e0878b19",
+    "db9232d26083c93d",
+    "cde6268f6505d331",
+    "c9b936b2d43551c9",
+    "dbddf6f2f365a996",
+    "ba2c34c6039b9d1d",
+    "2d2476c31b8f1c0e",
+    "34361a1b939f8e27",
+    "34349b1b299e2e67",
+    "2c34149b139f9e26",
+    "dd149a1b131f8767",
+    "1238b81d1e0f27f3",
+    "32909818b627c339",
+    "b6338387969e8683",
+    "999c5c0c187b980c",
+    "b131cd5dcdc3cc74",
+    "dc2e7711b88b06a6",
+    "393b29e4c328cb86",
+    "d2c55834b63945c2",
+    "496db41386272279",
+    "466ce4e60e33d2b9",
+    "7644df9a32c927c7",
+    "d11bab2b53c5983c",
+    "ada42726c44ca4e4",
+    "9333258eb91372e2",
+    "a67cf061d3c38984",
+    "c352774c19d3c382",
+    "cc91b6ce8e8c193c",
+    "383839b9e9e5b189"
+   ],
+   "a": "7mqZtZ1VeXtSxsaO5TVCW45iKb2ZdWaOxtkpPFMz2qo5XOSrpBNTz2tgpE5bnYwyNmNBNqvpJdpST+uwVXaiqc3CjkpbtTQbZE6b6SWWFurKUEKtzC5BazzZpa66XVWsafHWInJs1fNpC4PcC9rUpS9iqYiUc6qQVG9pZ7Ihydo1RWuz1eDUSTKf6XRfI2VYHqMp1qRn1lmsx1M+U5jrxDatXA2OYnHRrdqkCxHUSiVtTizi971TXpaSa20El9eiqiZp3KYKG1fWTs4qV8kjlTVHmbBKbYpPUfLkFIlUJ6WQnMzjKBvmZNw3rMVHmnNatDLhLB5bQ9OmZ2kJwpQ1bebE"
   }
  ],
  "short": [
@@ -11802,7 +11795,8 @@
   "ig/krugooc/18115237603908603",
   "ig/crugomem/17979179909948311",
   "ig/vikunyamil/18361228222222829",
-  "ig/vikunyamil/18179159014430800"
+  "ig/vikunyamil/18179159014430800",
+  "ig/vr.zver/18122549126046144"
  ],
  "short_s": {
   "ig/kinodavalko/17956930686036296": 13.46,
@@ -11810,6 +11804,7 @@
   "ig/krugooc/18115237603908603": 12.93,
   "ig/crugomem/17979179909948311": 12.93,
   "ig/vikunyamil/18361228222222829": 13.21,
-  "ig/vikunyamil/18179159014430800": 13.4
+  "ig/vikunyamil/18179159014430800": 13.4,
+  "ig/vr.zver/18122549126046144": 12.12
  }
 }
