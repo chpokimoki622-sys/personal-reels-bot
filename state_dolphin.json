@@ -391,7 +391,8 @@
   "ig/wedmydblya/17923602102519179",
   "ig/koalanaklala/18083960528756841",
   "ig/gorilla.memas/18238015723332247",
-  "ig/gorilla.memas/18113509484339968"
+  "ig/gorilla.memas/18113509484339968",
+  "ig/gorilla.memas/18124258847087864"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -785,7 +786,8 @@
   "736c4f8f8d9c370f",
   "f0da9a111192cef2",
   "f0f1f1b03571fcf8",
-  "65b5f4f8a83cd4f0"
+  "65b5f4f8a83cd4f0",
+  "89d9ded9d9dbcb69"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1148,7 +1150,8 @@
   "ig/kloperisos/18140676421737503",
   "ig/wedmydblya/17916767610574072",
   "ig/koalanaklala/18665904964003205",
-  "ig/boriscinov/17965007979012039"
+  "ig/boriscinov/17965007979012039",
+  "ig/reelvaultru/17973912321231061"
  ],
  "posted": [
   {
@@ -3316,64 +3319,27 @@
    "media_id": "18094537046651309",
    "link": "https://www.instagram.com/reel/DhgSEH6ywXB/",
    "time": "2026-12-29 05:41"
+  },
+  {
+   "post": "ig/gorilla.memas/18113509484339968",
+   "media_id": "18235240147336386",
+   "link": "https://www.instagram.com/reel/DhhXXvBo9Ss/",
+   "time": "2026-12-29 06:41"
   }
  ],
- "runs": 372,
+ "runs": 373,
  "token_checked": "2026-12-29",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18121912600946617",
-  "post": "ig/gorilla.memas/18113509484339968",
-  "caption": "POV: вызвал робота на батл",
-  "at": 1798523418.7599263
+  "cid": "18121922053946617",
+  "post": "ig/gorilla.memas/18124258847087864",
+  "caption": "POV: пришел просто подровнять кончики",
+  "at": 1798526729.7796748
  },
  "frames": [
-  {
-   "post": "ig/krugooc/18172443430481297",
-   "h": [
-    "52dcf1713cb5656c",
-    "484272c34725b534",
-    "484e52d64321b734",
-    "c88953d4c3432334",
-    "99a9b3d1d373677d",
-    "19898b9899eb6a74",
-    "16163433bb928eee",
-    "36a6662e3cbb73f7",
-    "3c3b7467effdb21e",
-    "642473f9b9e14a5e",
-    "303da54353c3caa0",
-    "909696968666d099",
-    "999f94949c6eda8a",
-    "988b9adcdf2be3d3",
-    "c88b1adada2aeee6",
-    "cc4d5b4b4b23e7e6",
-    "9c9c1a1ab87ccc9c",
-    "9cda0b0a3866c65c",
-    "cccccc69ea2e7999",
-    "d89bdb7af9b93b1a",
-    "c4d093d6e232337b",
-    "ccc4e66a0a8ac60a",
-    "ccc48cf8d81c3978",
-    "4cc4dcccece13139",
-    "ccc49cccc4612379",
-    "cccccccc66e6f139",
-    "e4c4cc4e36f3f138",
-    "e4a4a43ca2a9d9b8",
-    "d090d41cb0c9d6de",
-    "e4a4ac28a9c8d6de",
-    "d2b2940ea7ced878",
-    "72f2d14dade55c3c",
-    "72f2d05f2eefbab9",
-    "e6a6a38e4ecfbdbb",
-    "9293130b4b5e6670",
-    "3232531191979132",
-    "3a3a490b975dc5c4"
-   ],
-   "a": "ekhVrTRGaznOwjktt5Yite/gnEo1leJwWpmsmqd1Ws7UHu1kW+FJuWNVxupOFZGKsYUMdbrK1i4pEekOVtimhsmpchwEJ6ZSy/ElJ9AYJc+KOrWVQ/Fjw1Y6a9W9rCdVknqYMFiVbO3GwyuzJS6VVsvxWk2tstdIqjXRylyty6YtVYqsVJGlKkpxE3KcZTmr6a3iVpadlER7q6XYamYpJZRZq5oTR1Y41qnU0NI6LKfSRqtsNLfWEpp6JSWK0SPMyjsdo6kV1tijx+JolTdrxMa4Ui+ljcpyV2nFhiYsWtuTo4XGejCrxSlfXqXVprhZ7uqlylW1Kg9NpalQRLk2b9aO5UQxu7piXXU5jdpsNdPtMMQuqtypbmYhVecqP1ZQOZtSbKnO"
-  },
   {
    "post": "ig/playr.ok/18124201801987484",
    "h": [
@@ -11780,6 +11746,54 @@
     "890d0d0d9d85b195"
    ],
    "a": "jXoOplV1zpFZTbYvlyPh0BuqxtSrj+rtSrKlXBSrlRF7bjSWTanp2ki1mdZVIfLcpnvNsUaI2mWxnU1zlsmjrqRMS/Opm1V3WbYWT2m7rUZSrWrOnbVIOFbFmTKizz0Wyqg1asYZM3Kci1OWtWlSDqlJ1zikbEuVtXInmdWKZG1KcalIUqZt9QlLU5aklMUibqW7lKSjWm0kXVEmo4iqMm0rtMRbWZCSS8xlu7YyqhgpV5esGg1MpqFO1JnqvIk3VFKuU2OsHaNoVVOvtNzJs0YtyCq2pBKhUR5WVao6cWZOlLGhrRxaZloV0Vq1tUtlLiqF/FmLdPXuyqKUUiZZ1aXJVNuTsrMuUuUtW+yyaQ+2kdMqiGZtOzkSpOkXFE0js85OsVA2nt36VqpulTJFTHLaas0mLHPTjrSRjS1zR9pxVbSu2NGNVbOqQimbUmWkGdv2NG3kW4u3LUnTbLyVk5qqmSp5VJLLziVpDWzxk+4WLm59mFJnFdLQWbKmLait91Y="
+  },
+  {
+   "post": "ig/gorilla.memas/18124258847087864",
+   "h": [
+    "f47e96b1b3b0b198",
+    "585fdb50d2d89898",
+    "5c4b595a5b58588c",
+    "4d4d4c595b58588c",
+    "bcb8b1b838383932",
+    "3838b03931383930",
+    "5372e6545c5656e9",
+    "5376e6555c56c6e9",
+    "9a9c9c9a1bbaacb1",
+    "9a9c9c9a1bbaacb1",
+    "9a9c9c9a1bbaacb1",
+    "e7e6e6e4ece4a4c5",
+    "a7a7a6a6acadaccb",
+    "4ecece4eda58489b",
+    "4ecece4e5a7559a7",
+    "4e4c8f9e1e1498f3",
+    "4b4d18999096b4a2",
+    "4ee66467464ec987",
+    "e6d6f665636f49c3",
+    "eeea6a2e2aba9cad",
+    "eeeaeaeefaf2e8ab",
+    "eeeeaef2f7b4e8ab",
+    "eeeeabebfab6e8af",
+    "eeeaaeacf9b2e8af",
+    "eeeaaeeaf5b0e8ab",
+    "eeeeaaeefcb2e8ab",
+    "cacaea4e7c725849",
+    "caca4e4c7c74d049",
+    "9ed69e9cf4e6b193",
+    "ae8c2d6624333fae",
+    "c9a93919198e1c3b",
+    "8c8c8a9a9b9bbca4",
+    "ccd8dcd4f2f1e7ce",
+    "8c9898bceaeae9ea",
+    "9c989cb4aaabe9ea",
+    "989890b8b8b1b192",
+    "989898b8bab1939a",
+    "bbb3a3a8b4b1e6cc",
+    "d8d9d770e9737cdc",
+    "59591815b4ebb2bc",
+    "8cccd8dcd371f3d4",
+    "8b8ece8c9c93d1f1"
+   ],
+   "a": "VuO71MoIaTfVZiap2FrXtqnMGitlnKg5kpJIVqojWzlW5mUrlJV2kqmp1iy1bdryMBNyZWmThi9qJR1KnZUmIlVXqI1SYumwl1tklRFm7prEXl3WspSZbWWmqrrZlXVbTN/yorrxTRVnK6+C2gQxWlLyrbTNixV3Yil1yq6k2V42uWlsBMulNDrq3FJbTa2qXLKyFdWu1FqUtSul0u9ckmlxqrrGAkiHivXUSmilK6LfVamMLUss0dYmiahSRlSjpbWrWqmYGkpVZVlWUiO25FVaFiWrZa2Uy6rsTcWSUrYpWdxL1bpmJWvRpDimpdsMTNezG5bp1RoRY2qVtLypvFtLeEqaqi1VnEzUGtTSKkVPsm2oSivU1WkKsqyEyfVKesVrrY7Y0WIOFcCtPZKkbJ2a1JFqrUNXQmwbYeVUHrr5DF7ZpFbVEzmp"
   }
  ],
  "short": [
@@ -11894,7 +11908,10 @@
   "ig/kloperisos/17870898498675467",
   "ig/kloperisos/18174441901469283",
   "ig/krugooc/18084511550727662",
-  "ig/krugooc/18144794428729287"
+  "ig/krugooc/18144794428729287",
+  "ig/bambucorne/17891705436504972",
+  "ig/bambucorne/18141350713740943",
+  "ig/reelvaultru/18119869076139532"
  ],
  "short_s": {
   "ig/kinodavalko/17956930686036296": 13.46,
@@ -11918,6 +11935,9 @@
   "ig/kloperisos/17870898498675467": 14.46,
   "ig/kloperisos/18174441901469283": 10.89,
   "ig/krugooc/18084511550727662": 18.83,
-  "ig/krugooc/18144794428729287": 12.12
+  "ig/krugooc/18144794428729287": 12.12,
+  "ig/bambucorne/17891705436504972": 11.91,
+  "ig/bambucorne/18141350713740943": 14.07,
+  "ig/reelvaultru/18119869076139532": 13.09
  }
 }
