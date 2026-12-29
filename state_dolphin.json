@@ -396,7 +396,8 @@
   "ig/gorilla.memas/18421622191090645",
   "ig/koalanaklala/17901235311616641",
   "ig/koalanaklala/18023446595986093",
-  "ig/koalanaklala/17910794457354640"
+  "ig/koalanaklala/17910794457354640",
+  "ig/reel_flux/18151630450583216"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -795,7 +796,8 @@
   "e4c0a3a1a4cdc5e6",
   "60f2230ceac2cce8",
   "e0e05c544c4f9ad0",
-  "d8b6377f6d6bca6c"
+  "d8b6377f6d6bca6c",
+  "8c0e06730b23232b"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3358,51 +3360,27 @@
    "media_id": "18071290805541071",
    "link": "https://www.instagram.com/reel/Dhhr-bSH8NY/",
    "time": "2026-12-29 09:41"
+  },
+  {
+   "post": "ig/koalanaklala/17910794457354640",
+   "media_id": "18140297365747884",
+   "link": "https://www.instagram.com/reel/DhhyWMiq1g8/",
+   "time": "2026-12-29 10:41"
   }
  ],
- "runs": 376,
+ "runs": 377,
  "token_checked": "2026-12-29",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18121962436946617",
-  "post": "ig/koalanaklala/17910794457354640",
-  "caption": "POV: ты нашел того самого необычного козла",
-  "at": 1798537562.5734599
+  "cid": "18121974868946617",
+  "post": "ig/reel_flux/18151630450583216",
+  "caption": "POV: решил подарить букет бананов",
+  "at": 1798541144.8431602
  },
  "frames": [
-  {
-   "post": "ig/krugooc/18128986684932338",
-   "h": [
-    "36dcf1713cb1754c",
-    "928e6d6d3d3d4e0f",
-    "9a862d2539364d0f",
-    "928e0d6d3935cc0f",
-    "b30e4f69792d9d5f",
-    "b30d0f4a7375dd4e",
-    "e32d1f5a5b7d9f5e",
-    "e32d1fd2d26fdf9a",
-    "c5cc3a34b5e7fe36",
-    "3c341cd4a0a53bf8",
-    "10921292139c1c58",
-    "25f38383e3861bf1",
-    "fed3fc0c260613dc",
-    "fc92ed0c240e2fb8",
-    "f8a41918cc0e6b99",
-    "4c010606030d0d65",
-    "64000202058dcbc9",
-    "38008406c99bd3a2",
-    "38800c8c9396e786",
-    "3a808686c9dae3a3",
-    "1ea08686898af3a3",
-    "8e80a0a091b2baf4",
-    "000048fffdff730c",
-    "40005fbf9fb36b33"
-   ],
-   "a": "KsnSDk2h1Sol3aOylTcqlVVvprp5x7Q8SodbMs2OqsErnVZqY2q1ldpamEQ2sU0bKpyz44wqlVWQ1Wmq6yTE6DnGwh+tXDKZ1TZ6Z0XLuRimMTPmWiVFR1uwilel5pRZfapXgaqmEVvhzMoae+pNtQ2ZanayzzgphoYle1r6pTmRZ8Z0MTVN1SJsW8qoqNeTrD02bcWEy9ZqyRXNrWY6CUOerTk1VtaoC1bVrGM7qlJa1SY+NIn50Mqm"
-  },
   {
    "post": "ig/kloperisos/18116830994462356",
    "h": [
@@ -11915,6 +11893,60 @@
     "1c1cdc9c3dd1db7c"
    ],
    "a": "Grhtamd9nKJDiiFVJcWSOtqS2aSnWdqEbUumvC0L0nKv0TysmZKiadcka1a21Enp21CVrZtiIjw1xUY6uJbRrXRDaoSV69VUSz69vspRVI4tb0rctTJuRbFr2JI2Wky9O2HXtI5RVWXRCqIasoRJK7bJTFQqD3WpqfLWSFE860tKSZq1TL1TIky5p8ZrLZRCspZMZeWy6jibXJVyaqGdfEYTsUyYuXLGMXKsjm2a0+00ERc1yUmWqspKJ6XJVRUtrvNzSbWUakIVrZVWyqqo0We10aoxdUpaZYGNOLREW7nV86uIwViTNrKrOjO11JIKpVpq/ZVmL8tIFUzxbdquZqzmUzEWjdp8E7GtQteki3xaq1dTkZSuVFHqsWVKuincVrLNSFqRWiGyBoVpS123xmwx5npbTU3dnLMSYLkaSdikrVIzrUDNnXHn2ZI2qeR5qV6X9FrLqRazKFq9bKKzTpKWb+uaZUm0LDuTRFzbpzpOhbGWSEnteBbdKTmkttLBSSpDUdql5VpZ6batV2I+51AZqrRlXpSrq1ZlKBeHJm4wsUaTiRRUuo/NVBpyqSlWJIqVTVKxmVZWJiuV5qmJhlLV6Hpr5Z2uVFElVcuiWy25qlosec+Wl0XU"
+  },
+  {
+   "post": "ig/reel_flux/18151630450583216",
+   "h": [
+    "2727e3c9309fd367",
+    "2727e3e9308fd1e2",
+    "2723f36198cb714e",
+    "262753e11849714e",
+    "2e26a7e33193e3cd",
+    "6d6fa6c36113e39d",
+    "6e6fe7e3719f8bf1",
+    "6e6ee7e3718fcdf0",
+    "6e6fe7f3118fcbf1",
+    "6e6fa7e3718fcbf1",
+    "6e6f27e3714b8fc9",
+    "4e4d27c3f14b8fc9",
+    "4e4d27c3f1410f8d",
+    "4e4d27c3f1410f8d",
+    "0f6627e1718bcdd9",
+    "87335371389fc9f2",
+    "9637737391c54958",
+    "863733f391497146",
+    "ae2667633393e3cd",
+    "171333711969734e",
+    "4f1b1b7159493123",
+    "8e26266d77b2d9cc",
+    "4e4fe6d9a396c5e1",
+    "4e67e7d9e996c6e1",
+    "4f4ff6e981d2c2f0",
+    "4d6777fec1e9e1b0",
+    "2e6f5eea64b0989e",
+    "2e26667b399cccce",
+    "9e3627ef37c74f63",
+    "9e3737e733434f61",
+    "9e2626e7b3c74f61",
+    "ae26276bbe87cf63",
+    "2d6727f8ca339bc9",
+    "6663d558ac85c5f3",
+    "36336db589c4e070",
+    "3d3667334d436b72",
+    "9d37376793c74765",
+    "963667633383cfe5",
+    "2e32dcc460f0badb",
+    "373679783e8ccec7",
+    "37365b6e2693c3c3",
+    "16377b6eb783cbe3",
+    "0b1b73194b632153",
+    "82ccdcc061717122",
+    "8ea79396878e8686",
+    "0602c08480808080",
+    "c6cbc10180c0c084",
+    "c6cbc10180c0c084"
+   ],
+   "a": "Wpm1s02mSlmKzbVGTDMWurvn1cYdpXNLq8SUtIoZ85ps4RmOsnRqY500bJKJQza0Wk1jaoy1PcqpmFK5pEazWU1TKmTjYtHFOhpPT7HkObnmTozWUiOqeqY2Iqt8Wpjk3bld4qVHsrGKWFVObKba0SPnuhwqltVhJfHK2rItKrNGblFZKs2U5DUSSPm2ZmySMx+srEJx7UwylbN0TMs8alUfmiOq1JVKSLltAh9OVXWlreKZKhZXZhMp0Vq1lEonSMea73A+DdDTq6pb7eTRE2KfiUMpqdJgbcWUupJWKbtjx0vOviIxtY5kPc5WO5KVak9LKHQ0y8U2w163w2xdm6yuNkdbeK1FQ7JOLadanMZzb7Kl624rKwxk5BEy71pS1Q5p+J1BbSczus5FpTmMVnPNK7kMr7UMUl614rWRkq1Iw2IoETqlu77EGN9htN57Y3RUTVtvqcCJdlS+k5IncdqqMVIoE4ytztXLqHNDGmzrQU6TNrmUYrSdyx5sZpVBarwZSmumPCGGFJiJYepLk56Jx2QxUUqitO/ZQmOJjHZTaWYYi9WZqXZCKOWRdVeq7XIar0ZFSli+UkrqhBQutHFqQZiO2zhmH6KuCblVx1ZTRo6mUWksWg=="
   }
  ],
  "short": [
@@ -12033,7 +12065,8 @@
   "ig/bambucorne/17891705436504972",
   "ig/bambucorne/18141350713740943",
   "ig/reelvaultru/18119869076139532",
-  "ig/krugooc/18492329119115480"
+  "ig/krugooc/18492329119115480",
+  "ig/reel_flux/18062400728804730"
  ],
  "short_s": {
   "ig/kinodavalko/17956930686036296": 13.46,
@@ -12061,6 +12094,7 @@
   "ig/bambucorne/17891705436504972": 11.91,
   "ig/bambucorne/18141350713740943": 14.07,
   "ig/reelvaultru/18119869076139532": 13.09,
-  "ig/krugooc/18492329119115480": 13.79
+  "ig/krugooc/18492329119115480": 13.79,
+  "ig/reel_flux/18062400728804730": 12.26
  }
 }

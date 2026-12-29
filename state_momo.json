@@ -427,7 +427,8 @@
   "ig/bambucorne/18101725481444187",
   "ig/vr.zver/18118495340580672",
   "ig/reel_flux/18121648889043313",
-  "ig/kazinak2026/18133903345664860"
+  "ig/kazinak2026/18133903345664860",
+  "ig/crugomem/18213960946331224"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -858,7 +859,8 @@
   "f9cc885819783a16",
   "d2c37a7078581abe",
   "1bc9cc5a63dbb33b",
-  "6cbef6b2f1f27232"
+  "6cbef6b2f1f27232",
+  "e093150c44e2c2e2"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3630,53 +3632,23 @@
    "media_id": "17869403946694666",
    "link": "https://www.instagram.com/reel/DhhrLxzHKDk/",
    "time": "2026-12-29 09:40"
+  },
+  {
+   "post": "ig/kazinak2026/18133903345664860",
+   "media_id": "17982340404175405",
+   "link": "https://www.instagram.com/reel/DhhyGYIq3FA/",
+   "time": "2026-12-29 10:41"
   }
  ],
  "token_checked": "2026-12-29",
- "runs": 377,
+ "runs": 378,
  "ready": {
-  "cid": "17962644342055818",
-  "post": "ig/kazinak2026/18133903345664860",
-  "caption": "Когда поймали с поличным",
-  "at": 1798537431.0307481
+  "cid": "17962658655055818",
+  "post": "ig/crugomem/18213960946331224",
+  "caption": "Когда вырастил конкурента",
+  "at": 1798540952.5478597
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18077856440784555",
-   "h": [
-    "7878f479b1b08c9a",
-    "1a07676360a020c0",
-    "cc5e592323a1d050",
-    "4ced86a23832b3b0",
-    "d0603aa43c36b6b1",
-    "86125c6435139492",
-    "6324d2e3a4109793",
-    "384b2d20a63b1999",
-    "8ebaa663919c59cb",
-    "24a766c3c4a8e074",
-    "62e4c0e9b1707a77",
-    "afa2a1f07a73764c",
-    "6421b1f276766ce1",
-    "4662a1f6f6766181",
-    "2e6131b2e3767ee4",
-    "ad6623b1eb6b7374",
-    "89291099ed353d1a",
-    "cd99194cb4181c19",
-    "cccc915c749a181b",
-    "c9c991d964b41c1c",
-    "c9a9a46164941d1a",
-    "54dca4a42410181c",
-    "062666d4d61e0f0b",
-    "481d1919616d3515",
-    "9b131b9d5d9ba96f",
-    "93939b9b0b1b9992",
-    "939b9a9d1b1b1b1b",
-    "672386c6e4e687e7",
-    "4a20303c3c34d288",
-    "787878389cf89c88"
-   ],
-   "a": "rK6RLVLTqVWUO66ClTpKYRXeszHsxshu07UuY1LpzJo9bCbTKcVyHEmjtorqpdN6zRU8mqqtOmvF3FYnkeyrMGTOUG2Xla6lyVg2E0patartJCWrCluyNcV6UqoKRdWYbGaNUpKmsBtMuJJdZ6aHuVxibJmpVsi7G8vyJOA0kskrllVjRaNaS45JtZZyj7y6CUxPsbbWmSfNSDKqQD3qxog71lQh7Wnr11Qoq1p0MtkN5aw2XtrR0DMtmlpsx5Z5UbHVUi6pDI3TtmdX0OmejErWZy+2JtheLSETXebkGwqcTEMfvOBLnfaMSjI="
-  },
   {
    "post": "ig/wedmydblya/18148748500623911",
    "h": [
@@ -12033,6 +12005,41 @@
     "7878fcdcfcf2b0b1"
    ],
    "a": "KMHUUokeJbhWVnHq+lWNLqL5WTemkiXKmzXGjrpVXWZtuyIsddOKT7wVZC2T6n3RoqoDVdFaktVsNlW5TIfs8AJt8RxSI73WyOWyllNpbzWsa5niWk01E8qAS34+spNHMp5p7dVwIhvEcNngl8oJK3RzlRVOq7JYS26jWmupdkcpJZxLEhLOrdJdbSlp1tWyYk6lkVpudWXayLFmbVfkrt6wSsm1ldajajuWUu0Zq5lRpTSh7VSTHps1xstsVj5J06AcW24kszJaxSyVSqq1sKrslKpJJ9ZUWSukGkNCNZWsrJx0sllLvjTnyZo+c0zlEww="
+  },
+  {
+   "post": "ig/crugomem/18213960946331224",
+   "h": [
+    "39b8f812cd8393b1",
+    "3014060606628381",
+    "3080460606630381",
+    "1018048686e34381",
+    "3110040606a141a0",
+    "35100406062141a1",
+    "253046060661c1a1",
+    "84d4c410c4818914",
+    "3d44c6d686000000",
+    "3d44c6d68688000d",
+    "6520241606e48082",
+    "6524241606e08080",
+    "e824062831170532",
+    "f69381951c1d8602",
+    "f9e9c8c98ecec3a3",
+    "fce4e4c4c7c5e4e1",
+    "fafe3f1f1cc7cf85",
+    "f8fc3e9c5ca64c4d",
+    "f8f83e1d1cce8d85",
+    "f8f83c1d1c46cd85",
+    "f8fcbd9d19a5cccd",
+    "f8fc1f4e1865cdcd",
+    "f0f81f1d98c5cd8d",
+    "f0f87e1f5c4d0d0d",
+    "f0f83f1d99a5cd8d",
+    "f0f83e1f99a5cd8d",
+    "f0fc1e8d89464d4d",
+    "f0fc1e0f994d4d4d",
+    "f0f83f1f19cdcd8d"
+   ],
+   "a": "WOdcMaVikw5sZVuRw9psJ9dSrI5zUNNCrOckNUgpMWek1lkJ59ZDkp090uIj/dqas1qsnXV1slJeDimsUlMlNVe1isu2SuqolE1ZK9LWYgI96UOy6paZrYRUUprt2RZ0sTNsq7JUtWabqSyJUuPyVM2sVVJOiTqvpbhNddpqtJSnaBnKxKWvZTY3pZVpSlPTuFpnpCuC5u1aUqWUHVMXM4ishFVjSoRlmNRCuqlVtWVKa1va4upNnS1nujWGFM1KSs6NtTKrVlprr9FlnMKCFG2ntNXaYrNl1blFyqrgGi0="
   }
  ],
  "short": [

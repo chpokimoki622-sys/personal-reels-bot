@@ -50,7 +50,8 @@
   "ig/sedonaboise/18118987052070353",
   "ig/kazinak2026/18022423874929627",
   "ig/kazinak2026/18118637035999848",
-  "ig/krugooc/18492329119115480"
+  "ig/krugooc/18492329119115480",
+  "ig/yavkruge/18152652715544260"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -103,7 +104,8 @@
   "f1d6accccc683868",
   "594820149c048e56",
   "ca99b09694888ccc",
-  "fc6ee7e3c28684e4"
+  "fc6ee7e3c28684e4",
+  "e48630320d0c8cce"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -453,9 +455,15 @@
    "media_id": "18040021607914696",
    "link": "https://www.instagram.com/reel/Dhhk_joKH49/",
    "time": "2026-12-29 08:41"
+  },
+  {
+   "post": "ig/krugooc/18492329119115480",
+   "media_id": "18097200614233152",
+   "link": "https://www.instagram.com/reel/DhhsQUCsM9C/",
+   "time": "2026-12-29 10:41"
   }
  ],
- "runs": 51,
+ "runs": 52,
  "token_checked": "2026-12-29",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -2575,13 +2583,49 @@
     "e06030531307070e"
    ],
    "a": "qUK0udSe1G4jlW1rsgA6o6vu1R2qbxcyLdDWJaJGWZyWVcuoSdISYGTOMqiJGVa6hJRr0FMlnBqcVEK2aUmtldYsY1obTcz6tbXHSjPVuGJJgaadU611SlpE5TFfuS5dxKKTMu5qaxUhXYY3sYrYak7VZuF1U2sMVLEqddVKqp10RqCwjExbq2OV07eZ7ya7ZebcUCut6lJVaru9pjycCcPkP5/kmDlhrgbOmmNTOeWM3nZoUyFJ/aQUK6N82fsmRbO4TFV4bKabWUSjmhhkFJaKrbXSRw=="
+  },
+  {
+   "post": "ig/yavkruge/18152652715544260",
+   "h": [
+    "1522280d0c0c0c0c",
+    "0a34310606060e14",
+    "362c49c94c060e0c",
+    "24274fc88c88888d",
+    "93c5c76d1c1c151d",
+    "e16262761e1f1b3b",
+    "93f6de490fee4eae",
+    "343498c0c0c6c080",
+    "18040c68b8f87957",
+    "e3f6fc6a6deda763",
+    "7d7a78717d757647",
+    "8088b0c14beaeebe",
+    "a384989a32bb9393",
+    "9fcc9846caebe321",
+    "b3aca48cac64666c",
+    "cdcccafe928e8c9c",
+    "d5ced6d676568606",
+    "4ee7c3d3d195d70f",
+    "6ea362d2d2d2e2e6",
+    "76e71af2e2f6d6d2",
+    "76a733d3f7f7d793",
+    "e6a7bbb3b3f7d7b3",
+    "f7a723b3b3f7d7b3",
+    "e7b72b73f3d3d393",
+    "e7276a73f7d6d393",
+    "e727c6f7e7d6d793",
+    "e7a6cef7f7d6b793",
+    "a7eef7f7d7973793",
+    "a6eef7f7d7973797",
+    "a6eef7f7c7b73797"
+   ],
+   "a": "rUxNrNaB63GWXimeU4mkdlLJq7StkdSiC0+mLt3VWm8p3IQ11yK07VrWqQk542xu9bFa5imfztglYcG1rk1V6hYxa5zrZ0hGtZrDmE9Jk5xrczZn1m0mmaU0WrYrdayorXFJlsXKKnLGmFV1W1kvc5aopp5IVbUeZ5q85erDlYprNVgosiZu2mc12VGS7kgplX1ul5Jbzsps7dk6kpm2xk0zWUgjVZ662iwxpSfLtRLSbOPYaidMrTtb1SGyDmrafDWMNWlOSZW1iaakMVJq2m6aMSVJNaSNk9heUkqqtWVNuivFNtWZrc4qK1ttGg=="
   }
  ],
  "ready": {
-  "cid": "17931952869241188",
-  "post": "ig/krugooc/18492329119115480",
-  "caption": "Когда я не умру чмом",
-  "at": 1798534361.1924262
+  "cid": "17931975198241188",
+  "post": "ig/yavkruge/18152652715544260",
+  "caption": "POV: когда съел что-то не то",
+  "at": 1798541292.3983424
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
