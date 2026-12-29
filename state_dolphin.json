@@ -398,7 +398,8 @@
   "ig/koalanaklala/18023446595986093",
   "ig/koalanaklala/17910794457354640",
   "ig/reel_flux/18151630450583216",
-  "ig/gorilla.memas/18003600483107569"
+  "ig/gorilla.memas/18003600483107569",
+  "ig/sedonaboise/18133868450514230"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -799,7 +800,8 @@
   "e0e05c544c4f9ad0",
   "d8b6377f6d6bca6c",
   "8c0e06730b23232b",
-  "e1a1a6363999c8e0"
+  "e1a1a6363999c8e0",
+  "1b5bd5c1d3bc7c58"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1177,7 +1179,9 @@
   "ig/koalanaklala/17917585278595619",
   "ig/sedonaboise/18150631021580795",
   "ig/koalanaklala/18461144863133542",
-  "ig/koalanaklala/18107114207420206"
+  "ig/koalanaklala/18107114207420206",
+  "ig/sedonaboise/18133318777877452",
+  "ig/sedonaboise/17899144377433925"
  ],
  "posted": [
   {
@@ -3381,67 +3385,27 @@
    "media_id": "18136819102696840",
    "link": "https://www.instagram.com/reel/Dhh5M1aPk80/",
    "time": "2026-12-29 11:41"
+  },
+  {
+   "post": "ig/gorilla.memas/18003600483107569",
+   "media_id": "18132700088295811",
+   "link": "https://www.instagram.com/reel/Dhh_3CnNbXV/",
+   "time": "2026-12-29 12:41"
   }
  ],
- "runs": 378,
+ "runs": 379,
  "token_checked": "2026-12-29",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18121986499946617",
-  "post": "ig/gorilla.memas/18003600483107569",
-  "caption": "Когда поцарапал чучуть чужую тачку",
-  "at": 1798544643.7651045
+  "cid": "18122001424946617",
+  "post": "ig/sedonaboise/18133868450514230",
+  "caption": "POV: бабушка показывает смешной тикток",
+  "at": 1798548533.3060944
  },
  "frames": [
-  {
-   "post": "ig/playr.ok/18119647160593368",
-   "h": [
-    "c8a84041c2e06066",
-    "98b0d8b4b2b2b271",
-    "acb0d1d0696f6727",
-    "9cd0d8ded7b36f66",
-    "bcfc3a3cccc7e1ef",
-    "9c8c84a4b4ecebde",
-    "cce4b4ccc4f8b9f8",
-    "cca4144c66f07978",
-    "cca4bc34321878f8",
-    "a8c829a191919190",
-    "ac4c4c2565b43011",
-    "ccc4d4d4d8c8a8cc",
-    "6c44d494d84868cc",
-    "c45654909ac8e8c8",
-    "a4b4949048d8e88c",
-    "64b494607838397c",
-    "cc24b49498d8e9e8",
-    "cc545490c8c8c898",
-    "b670b7f030349652",
-    "2d077b0f074e6e61",
-    "5454141c1c157570",
-    "5454141c1c153570",
-    "5454141c1c153570",
-    "3eb6e763f3d09e95",
-    "786c8c96c4a9bb3b",
-    "5b5a1a476c9e526a",
-    "5b5a1a476c9e526a",
-    "787cac948489993b",
-    "3eb6e363e3628686",
-    "a6bd0cec0c383818",
-    "03b4978797939098",
-    "c765656464b63307",
-    "6476b293dbcbc543",
-    "66f6b3938b8a1e1e",
-    "cccf6f4f14383c34",
-    "53637f7eb8a0e0a4",
-    "94ac6c393164c989",
-    "634f3c3e37bf9e3b",
-    "49b13018facef8b8",
-    "f0981860f0f0f4f0"
-   ],
-   "a": "WbWzakxFGpyspFLLKUdWYqvTnqwV4+tsplVUQsSuS9lpVaa19EpNVzNl17OcjjnajXGGJHMueJlHgrokyrxcVXRRvJZKLYklk1q3kUxtkIlrapt2ZZXeSmGKiHRSq2carWFSN/OabMWbLaS+Us1Jw6UeVnFbRE2xSkm1VWqG2UanaWzlspqYUku9klwkm5dmrNlCMkl3NRqeSSHl1cxrE50dc5qptMbLsUil1VYqa0KVlSptmmOVpLnSRwxCqi2llJR6WyWlUVIqyYyt46JsfdZYGLMtpSNt2ZqNlGq1dWgOQ9e2GCulVAlJtpbUtKkyz7pjAxnracuJNTYZ0nY2QkidYbaWGi2VlkpakUYtK/Fsxtlu09q6RVQajpNrNbDSzs1EKl2xp3JSsxkFjKtjUowVUdo6KfIUCa0="
-  },
   {
    "post": "ig/kloperisos/18118233671231756",
    "h": [
@@ -11959,6 +11923,60 @@
     "6767668783a38be6"
    ],
    "a": "UrGtoVSua0zSMz0HzzAS3QkmxCWzCk0vl7Wkc0vZGmPxuEnFZrhcZ6VOpq2ds6WeUoPIWjZmJZNjpcpYk41FY7qetHHrrlJJJ5atWVvPTLXRcplHS2mmuK1XppNTfIumLOPTXnBMkzqzLk11zvCRmjR/zyUqBY3rapDWVCGt1pKZ4N76e8krbB2zcmWvlpKmktnVJOgqY1Ux1VbKirI5TM6JsKzaEodNKCUcE8cMVl6VsozRYm6IjnevUlNSjq14nlZlML2tQi/VKOzWXrV0JZJ7O4alMkrtal/1ExmNV2iyc6jcSotVexhnpobbOqTZMK7NVWqqklVpq5JSlJTPWWq3SU+SlLZmSSO5jaoVNJqq3zJG0KzacDshtNIHJ9TqWvetstK205mtTFPMlFnInkkpVdWjYrnKYZXWpiqzW+VNTBdbO6Kmni3Fppk2MTNaqWWkzlqavUVWEYVjW6yyFq3NKXM="
+  },
+  {
+   "post": "ig/sedonaboise/18133868450514230",
+   "h": [
+    "3373e624a233f4dc",
+    "3bf236b49377544c",
+    "8b8aa9c7a4af1fcf",
+    "8ba292aba6cc1f9b",
+    "a98bcae9a78c8e1b",
+    "ab8bca7ba78c8e1b",
+    "c9cbbabb8f8c1e1b",
+    "495b321a0f0c0e1b",
+    "2dabba9a9a0f0c9f",
+    "db3b773634100f18",
+    "b373766c61251fb0",
+    "f333e42401059b90",
+    "f333672da1811f90",
+    "b373962401459f90",
+    "f333e62445159b98",
+    "f31b763444469998",
+    "fb1b7614440e89d8",
+    "7b9b7614408f88dc",
+    "3bd73604408fc83e",
+    "1bd63614008fc83e",
+    "3bd37614208fc81e",
+    "1b57761480cfc83e",
+    "3b1b7614908fc81c",
+    "3b173614908fd81e",
+    "3b96361494cfd83e",
+    "9bb63494d6d9d83f",
+    "3b1716c4b4dfd8dc",
+    "3b1f1664901fd8de",
+    "1b961664d05f587e",
+    "1b9796a4d21f587e",
+    "3b56564474df983e",
+    "f333464465fd99b8",
+    "f3336664a55dd958",
+    "f31b46a42535dbd8",
+    "f313e6a4351fd9d8",
+    "f313a6a4259fd958",
+    "fb1bf6a4b49ed9d8",
+    "fb1b0664140e0958",
+    "f31b2644140e0958",
+    "fb1b2644104e0958",
+    "fb1b8604708f495c",
+    "7b1b8614f48f485c",
+    "7b1b8634d08f485c",
+    "7b1b06c4c4cf585c",
+    "7b1b0684c4cf585c",
+    "fb1b06a440cf085c",
+    "7b8ba6a480cf081e",
+    "7b9b06a480cf085c"
+   ],
+   "a": "LNNTtJZKSjZVa5axWxU2K8m1vF6Yi2RVequuVEXnshQWQ7mK2Hhps5dEo9IQujplwWRlKzTN2lJ7M44YRuE5hWoqsARTi4laittVoSdS262F0gQ3bciigzEthm5ptpRZ2ioy3JJxbHXZkmeZ5+0lVZqlWGqTGqbiadVXBqmhlmqWtCVxapXVypKKlTVqsfh210pzrdE6VaRYU60pUuw8i+u0G2OKWSmlkgIt27JsTlWl0jrZQzUpMZzKxG22akipZ3VWkuQ02doyVdsoHlFLrrVryqZqEdvsC+Kk0HU1q8ydNn5tmpWkSp300yqWUimdaVK0Zny5Y6lZvZdaTZIyo6RhUrfaVa3mHatSHbasdzOueKlKW5VUVTRrSbYpVZMtjfRwao9ZWMq3Vm2VSamRxC7b0jAxx22NantNhrZoYrRYMbXLGzTWwq26LdVSZLCqKdVLrZJSsC6pyFs3a41dUoJ5ZGp7xq5UUWGytWStSV+8Wt2boi1y9p6laU2cqky1klGV6m6dkpvdqC5lYD2r2lbKr3TRqUFLtqvLlks2VEopj7SVhWSuZEmVUamaSqfGbSyQ2XKbljSpxEmLGjtLZpGkakmRkEplRLK0RGOLlSplmfdU2uoVU8z6"
   }
  ],
  "short": [
