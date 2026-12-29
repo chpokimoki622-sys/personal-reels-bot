@@ -53,7 +53,8 @@
   "ig/krugooc/18492329119115480",
   "ig/yavkruge/18152652715544260",
   "ig/kloperisos/18118268648232843",
-  "ig/reelvaultru/18135729409848249"
+  "ig/reelvaultru/18135729409848249",
+  "ig/playr.ok/17868943377692094"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -109,7 +110,8 @@
   "fc6ee7e3c28684e4",
   "e48630320d0c8cce",
   "8f8703230307c346",
-  "397c9d9f8fcf8ecc"
+  "397c9d9f8fcf8ecc",
+  "d8ca080907ccd4e0"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -161,7 +163,10 @@
   "ig/kazinak2026/18099781637562396",
   "ig/reelvaultru/17913469314536900",
   "ig/vr.zver/18118259339349638",
-  "ig/krugooc/18357436354253201"
+  "ig/krugooc/18357436354253201",
+  "ig/koalanaklala/18133144784301791",
+  "ig/moatdipamir/17974645872221594",
+  "ig/crugomem/18177088309484623"
  ],
  "posted": [
   {
@@ -481,9 +486,15 @@
    "media_id": "18038676584879336",
    "link": "https://www.instagram.com/reel/DhiAQZaNFSq/",
    "time": "2026-12-29 13:41"
+  },
+  {
+   "post": "ig/reelvaultru/18135729409848249",
+   "media_id": "18136570525914903",
+   "link": "https://www.instagram.com/reel/DhiOetKAK-L/",
+   "time": "2026-12-29 14:41"
   }
  ],
- "runs": 54,
+ "runs": 55,
  "token_checked": "2026-12-29",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -498,7 +509,11 @@
   "ig/krugooc/18146956378611631",
   "ig/krugooc/18498323050113389",
   "ig/vikunyamil/18122433499819248",
-  "ig/vikunyamil/18116525771306557"
+  "ig/vikunyamil/18116525771306557",
+  "ig/crugomem/18119012366614786",
+  "ig/crugomem/18139190779667549",
+  "ig/crugomem/17933555442264631",
+  "ig/reelvaultru/18174925387468607"
  ],
  "frames": [
   {
@@ -2714,13 +2729,52 @@
     "fd6d61959e9d8e0e"
    ],
    "a": "WSKqJMqYKk+sVF2r5KiGCdZaUuNada1WtLQapa4ldlpgKUlprD5Vc5qJG9tEqatu+tJVlZJtm2rssbGWSCV38qyFpDFmCpv2g1haqUnZ1dJzUs2VGKWzlp5llKU2K2gHY+mk+BQLlqxb0yVmSbi09pO1NZUiKUktH0btVq7KVlvxlNrWtXQ3VUaiCF1sqZO0caarW20pIinUV5ORq6KIldSUtmm2pNSS6ktZqmlpmVXWkFYjSGllU6lW1spNS2vVulT1ZBWNqayqrWq1tbFKSZmj2ipjadRh1parug=="
+  },
+  {
+   "post": "ig/playr.ok/17868943377692094",
+   "h": [
+    "484acec4e470789e",
+    "5c18490b0fa6a081",
+    "5809ce0c0723b6c2",
+    "ad4d0d8603612a1a",
+    "da8f090c0400c648",
+    "3c3c381e08000898",
+    "77677e3cb000e080",
+    "96d6f9e979e3c41a",
+    "b594b3fbc33efc89",
+    "c2b7d9c780776fd1",
+    "861e1e1978260f8c",
+    "063e1f39706e0d9c",
+    "863c373b706e4d9c",
+    "863c3733704e0d9c",
+    "063c3773e04e0d1c",
+    "4e7c3370cdce9d3c",
+    "7e6c72e08c9a39fc",
+    "fc66e0993e3a78f8",
+    "d4c4c0193e72f8f9",
+    "f505a73d7058b2e5",
+    "f567272d7058b2e5",
+    "da75a73d7458b2e5",
+    "5a37877d745020c5",
+    "691387757050a4cd",
+    "3917877570d025cf",
+    "19270b79f0d06d9b",
+    "f72466979f0f0f36",
+    "ff2426f79f0f0f26",
+    "fb2426779f0f0f26",
+    "ffa626779f0f0f2d",
+    "7d0626779f0f0f6d",
+    "7f0626335d0f0f2d",
+    "3e0636335d0f0f2c"
+   ],
+   "a": "eiGli6ayXXWjglxpndZLz5YsaqnlVqlYKquVEGb0KotlWJd0krWtll4Eamml3ha1qkpVEcvpzvQ0czud2TYtUx+M6iiHRzy6azz0xYizJzPTbKRg1jYt23mMalxD3hWjmpaUsKUsYwNZ2OortUNa9O5YUTOoWtasK5cpa8SUMdufcaQNMq/SpmRZlvMpXChG1LyvWVoqLZVS4bleKCu1jE5ZJlKp7FPaV9yqqqtRJ6VIXhU9aU3jrIwblUK0lFqlLU+UklpdlYurIDr3Qd3V8Sqv5Eyl4FK7PLJWkrI9pEpdWbNdO6VKpqmb1UxSdNmwBodEurVYLWemU7WqSyZrUZKmVsHT2K0GJSntUptsUrNCfE/TqyqU26kmKaHWWg=="
   }
  ],
  "ready": {
-  "cid": "17932017693241188",
-  "post": "ig/reelvaultru/18135729409848249",
-  "caption": "Когда нашел свой идеал",
-  "at": 1798552301.9242136
+  "cid": "17932036788241188",
+  "post": "ig/playr.ok/17868943377692094",
+  "caption": "Когда превысил скорость",
+  "at": 1798555812.2746623
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
@@ -2730,6 +2784,10 @@
   "ig/krugooc/18146956378611631": 12.37,
   "ig/krugooc/18498323050113389": 12.12,
   "ig/vikunyamil/18122433499819248": 9.19,
-  "ig/vikunyamil/18116525771306557": 9.82
+  "ig/vikunyamil/18116525771306557": 9.82,
+  "ig/crugomem/18119012366614786": 12.12,
+  "ig/crugomem/18139190779667549": 12.93,
+  "ig/crugomem/17933555442264631": 12.4,
+  "ig/reelvaultru/18174925387468607": 8.43
  }
 }
