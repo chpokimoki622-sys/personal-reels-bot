@@ -47,7 +47,8 @@
   "ig/wedmydblya/18137243014764377",
   "ig/koalanaklala/17956200174054694",
   "ig/sedonaboise/18003246000019847",
-  "ig/sedonaboise/18118987052070353"
+  "ig/sedonaboise/18118987052070353",
+  "ig/kazinak2026/18022423874929627"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -97,7 +98,8 @@
   "7df76f7159db3b0f",
   "f0f2e7a6e7c590ec",
   "1f1979e8f878727a",
-  "f1d6accccc683868"
+  "f1d6accccc683868",
+  "594820149c048e56"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -142,7 +144,8 @@
   "ig/kazinak2026/17918271840259208",
   "ig/wedmydblya/17925187854329715",
   "ig/wedmydblya/17920359843282245",
-  "ig/sedonaboise/18046857605640680"
+  "ig/sedonaboise/18046857605640680",
+  "ig/kazinak2026/17955503547037526"
  ],
  "posted": [
   {
@@ -426,10 +429,16 @@
    "media_id": "18089368919397459",
    "link": "https://www.instagram.com/reel/DhgEsdJuCs1/",
    "time": "2026-12-28 19:42"
+  },
+  {
+   "post": "ig/sedonaboise/18118987052070353",
+   "media_id": "18664634305027289",
+   "link": "https://www.instagram.com/reel/DhgSWtGypeP/",
+   "time": "2026-12-29 05:41"
   }
  ],
- "runs": 48,
- "token_checked": "2026-12-28",
+ "runs": 49,
+ "token_checked": "2026-12-29",
  "short": [
   "ig/funasta02/17925660774241034",
   "ig/moatdipamir/17950787100383332",
@@ -2436,13 +2445,55 @@
     "b2a8b01899c9c968"
    ],
    "a": "hZ1z0zQrtlbCokdavc2YqecWVYVGe6G92YIObRlbbKOpyIZVlpymNl3RZmpzm3tlZ1POOp3EmpXMtmtrVgqlFXOrs3NIg+wdN0xG3AyzOKmxQmKrma3CVDVFPHGNlseW58KXlmE9kmLawpzYZ7vOVDyFZoMjcetwKk01pZ6q7UTVkiKhs4qcUsyUZWLuzH0p1NUjK4or5NbpOBBg2VBevqprddBFb5RNboPLp3AYunhlxAorQ5KchrxVeSlqypXUp6TNSue8eqrLmnNeYgW1NZV2bsXE2gola0uc0HZpjJSyNJnZQiZVsjFN"
+  },
+  {
+   "post": "ig/kazinak2026/18022423874929627",
+   "h": [
+    "03819199010d8c9e",
+    "20100806d3732337",
+    "0001100b8f830383",
+    "10340c080c181c3c",
+    "048c3c9cccdcce4d",
+    "282810083838f0f0",
+    "21180008183050b8",
+    "04040808187060d9",
+    "3622caede3e3f35b",
+    "1311e561e3f3f3bb",
+    "bac8f0f232f1d0dc",
+    "91e9e575e3b1f6e8",
+    "1b8be565e3f374d9",
+    "98c432e1d9b8fc53",
+    "1219090309400210",
+    "121b090184030331",
+    "03474d1918020100",
+    "0351d31383868494",
+    "8585a689c1c0c0f0",
+    "e2d3d5e4f4f9f1fb",
+    "c4c6968dcdc9f1f1",
+    "e1cbaa632bcbf3f7",
+    "a6e62c042c1c1834",
+    "e9093bfbe3f4d29e",
+    "845cf1f9fcfa7a7e",
+    "d898cc1c4c1838f8",
+    "f4e6c6ce869cccfc",
+    "d1eddbdbdfbffafc",
+    "9c8999d8f8ddffdf",
+    "ccddcd9cfcecfbdf",
+    "d696969a8bcded74",
+    "cdd1d3c3c08dcefe",
+    "918bc9c8a4f6ffda",
+    "b61613496cdaf8dc",
+    "1092161f0b0b3c38",
+    "67410b9b57bfece0"
+   ],
+   "a": "Na/KZIUGpVE08xdL6b2OZDKSpZw3eqqrWiZd5WITNul1LdmTtGmbGpdei6NMBVQEq/kJStMkrqxOWiRleqZGaZjfhVKTqk+2kiotTXddoTXQSjvKnCZc7au3aqiUpkNLFFgt69KmaVmtoKZlSm2V0xJYcpqJ9MYmS07M8iq7MU3SyjuUWkU58KmaliVb0GWMGyLID0rpoug2lVQqrdZWK1rVq/JmKZ1NW/IupqnaVW26LdzWaVBDurLVNcqzy6w0TAy3o0pa2qTM91B+UjXsY7eanJBrrSVlUjKSlNIS7GgN1skLUsS1slbLpBZprFJBi7Spvl1nVg/p3BbBMVtbzMQlbLbKJDakyhdZo3yVl6oRWty00k65xlt4Ta2jWjbmpa7ZmT8kmWs="
   }
  ],
  "ready": {
-  "cid": "17931799338241188",
-  "post": "ig/sedonaboise/18118987052070353",
-  "caption": "POV: задал душный вопрос",
-  "at": 1798487227.4166272
+  "cid": "17931912774241188",
+  "post": "ig/kazinak2026/18022423874929627",
+  "caption": "POV: вышел на прогулку с другом",
+  "at": 1798523584.8750408
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

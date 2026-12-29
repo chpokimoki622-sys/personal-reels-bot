@@ -11,7 +11,8 @@
   "ig/kazinak2026/17963582490231988",
   "ig/wedmydblya/18125712848069325",
   "ig/sedonaboise/18021433943975050",
-  "ig/koalanaklala/18036982589681045"
+  "ig/koalanaklala/18036982589681045",
+  "ig/kazinak2026/17961418356229144"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -25,7 +26,8 @@
   "07313185a1216113",
   "716d33b39f9f1d1d",
   "c08ee0e0381cce6a",
-  "c88c0e434200008c"
+  "c88c0e434200008c",
+  "8d8d97a889656767"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -104,10 +106,16 @@
    "media_id": "17963340306317221",
    "link": "https://www.instagram.com/reel/DhgEykvu4Mr/",
    "time": "2026-12-28 19:42"
+  },
+  {
+   "post": "ig/koalanaklala/18036982589681045",
+   "media_id": "18156621526560944",
+   "link": "https://www.instagram.com/reel/DhgScrlS0oe/",
+   "time": "2026-12-29 05:41"
   }
  ],
- "runs": 11,
- "token_checked": "2026-12-28",
+ "runs": 12,
+ "token_checked": "2026-12-29",
  "short": [
   "ig/kazinak2026/18115986455579460",
   "ig/kazinak2026/18009305657969300",
@@ -557,12 +565,55 @@
     "949567dbcc3d4101"
    ],
    "a": "lupCmFHfrW6ZNXTLlcTVqiqeSTWuJM7id3poiplFZlOzRM2pNFNLlRb6ajqG0WhOm5W1JNqYSVs3zZ0yUpalYdpmzwt5uElatrXlxKkpGvOyTGUuWnFB3dQiuiWxpaqa5U0WcxprVJOUpGtjkZo8dm6xV81JL1knrGinlFpzR1hHl7wKHGrl9U7a6cRpVZxltYoYq2NU5uU3o85KxxQZWcbLuaFSt3RMM9GNqqzTOqURHu7hrRaiTkooLtfZ2A6rsykxN1RcamJTUeWomtS6q0zTmXWRzCspipRtqpVWtic="
+  },
+  {
+   "post": "ig/kazinak2026/17961418356229144",
+   "h": [
+    "1c94040c0845e6e7",
+    "1c34244c48c5c6e7",
+    "1c34244c49c5c6e7",
+    "1c36244c49c4a6e7",
+    "7bcb9831351b9d9f",
+    "db58c0886cddedf9",
+    "d2800040606f6ecc",
+    "e4000080c0de9d98",
+    "60000080c0df9d98",
+    "4b40c08ceeccecf8",
+    "6070f19143474607",
+    "70707949632727a3",
+    "303078692123a3a3",
+    "1c1c7c6c509953d1",
+    "0d2d2d6e66641494",
+    "830797b33798b0b4",
+    "e0d2939293cbd955",
+    "40e487a53796982b",
+    "c1c1474f4e6f7150",
+    "c9832f9f9ddef0a4",
+    "82065e5e1b3ca4c1",
+    "001838f8bcf0c203",
+    "0139307879e19206",
+    "00183078f9f19206",
+    "005838f8f8f19202",
+    "02583878786dd082",
+    "0658387878699086",
+    "06583878f079d086",
+    "16583878f8f99086",
+    "06583878f8e9b006",
+    "041830f8f8e89006",
+    "820cae9a9c94d2e0",
+    "83869f9d96da52a0",
+    "879697ddd6db68a0",
+    "869695dd96db68a2",
+    "06068d9d9e92d3cb",
+    "f8f8f8f8f8f8f8f8"
+   ],
+   "a": "mTESOZlQC66Wp2ddqSqyWpPWaKMdWS6JW0x0tptg5FuLTFbTnqK1rEoy2UlsN8qIBVepvJxpM5bGVGErtr5O4QucpE9TOCllTVOglppibdBBrs4locnTtFh5NEtXI9vRZCKh09ZMKcpSVZWOqaiU1CalSpVZ2tbJLDbqeknJDkbtlVIWFeeWab2GSSky1Vo2Mf7EktZJqj4V2sbFoXKjRmt9zbhrpZZc3Iqgslk7G0mbxmP6LKlUNZV6VkghlTqeW5blQSZO0paaJRU6K8vVAxrIpDEJbW2OhlpRpXEzu1KralIT1JxWYCbbWYcehSlbtbRWJqEpFctqSKEzyuyWrjhtS9Z1Es1cm6FGUbNahUwqI1qMVVapyXQ6lvVqRlUv74k="
   }
  ],
  "ready": {
-  "cid": "18144023419584923",
-  "post": "ig/koalanaklala/18036982589681045",
-  "caption": "POV: ты вышел на район",
-  "at": 1798487276.559157
+  "cid": "18144106240584923",
+  "post": "ig/kazinak2026/17961418356229144",
+  "caption": "POV: послушался дрессировщика",
+  "at": 1798523635.1482897
  }
 }
