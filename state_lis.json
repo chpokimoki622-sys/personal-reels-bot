@@ -15,7 +15,8 @@
   "ig/kazinak2026/17961418356229144",
   "ig/kazinak2026/18118627205048812",
   "ig/kazinak2026/18057968591565504",
-  "ig/kazinak2026/18631204570049608"
+  "ig/kazinak2026/18631204570049608",
+  "ig/kloperisos/17936624865167854"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -33,7 +34,8 @@
   "8d8d97a889656767",
   "527038b9cbe7604a",
   "c687960607a792c2",
-  "3096361d3c30b02c"
+  "3096361d3c30b02c",
+  "f1e7873e76746633"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -45,7 +47,8 @@
   "ig/kazinak2026/18052750151811022",
   "ig/sedonaboise/18405796720203248",
   "ig/sedonaboise/18134583974307587",
-  "ig/krugooc/18138844102706238"
+  "ig/krugooc/18138844102706238",
+  "ig/kloperisos/18514238224097382"
  ],
  "posted": [
   {
@@ -137,9 +140,15 @@
    "media_id": "18097072658222782",
    "link": "https://www.instagram.com/reel/DhhsWfEz9c2/",
    "time": "2026-12-29 10:41"
+  },
+  {
+   "post": "ig/kazinak2026/18631204570049608",
+   "media_id": "18099762485186207",
+   "link": "https://www.instagram.com/reel/Dhh5jljP5ZC/",
+   "time": "2026-12-29 11:41"
   }
  ],
- "runs": 15,
+ "runs": 16,
  "token_checked": "2026-12-29",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -731,12 +740,51 @@
     "c78f7bfbf9f3f3f1"
    ],
    "a": "2ZVMgilplripteTaU0u8gZNeabmSYK9GJtpTha1yc10sPNn0N3OmaWZuJMtSJlO7rUQa0i2tTSuT1maVHFN58qot1tRqi9awjXUeKTublmXrFma6rFRR68ZyOaU4i8ZUtVpKwbWROGfJsDFsTDa71MKavJVxb7ayJDNJTaaUUstauilEzooxlVBtyOCmgUo5LNa1IifLxj6SFVnl5VqZsdLKaiwUVtMhy0Ry+JuliVQiqUTOV62pElz3tBqLORtM7LN10FGmMk2nycg2I1n8dHS+C4XELjJZ260EU0WWquP8FBNvpdlbKNQcVpLorbFT"
+  },
+  {
+   "post": "ig/kloperisos/17936624865167854",
+   "h": [
+    "57c62f6f7e7e1777",
+    "d286266f7f5e5a73",
+    "d282266fefe666db",
+    "d296a66f3ef6e6d3",
+    "d296a66f7ee666d3",
+    "5282266f6f6666db",
+    "cb6272712127061e",
+    "b3b22206868f8b0b",
+    "ac6c4cdedfed6c64",
+    "91b1b9b6fec86ce6",
+    "e2e22a7a6b6cdcd9",
+    "a2326a797fdc8cac",
+    "99b8bebad8dcdc3e",
+    "2c6d6df6f6b66f4e",
+    "92b6a7ec6e66979b",
+    "3c7efedc4ce6cde1",
+    "b6bbfb4e66f3c1e1",
+    "3136bad8dcccb389",
+    "b23635a4fce6f6b2",
+    "a2226dacd8fcce90",
+    "a2327dbcf8fceecc",
+    "b2323dbcf8fcecc4",
+    "b2323dbcf8fcecc4",
+    "71627dbcf8fcecc4",
+    "716271d713fcecc4",
+    "716271d717fcecc4",
+    "716271d713fcecc4",
+    "716271d713fcecc4",
+    "716271d77720eab1",
+    "716271d77720eab1",
+    "716271d77720eab1",
+    "716271d77720eab1",
+    "e3231e8736e7fd36"
+   ],
+   "a": "2Fp8ykukvDaVyWp2nMu3LGyz2MXjNFm6bEayKkuVTDqUpTpCS/WljFpcu6pTeZA0xNZnGyvlmKYnTZa2TLNbeWXmqt7b8FjPMqlJOuZUnVhYjW7is1dNvbKsWFKu2lotp85eSamzrgztYMJ6W6WkF3GrWOWN0rdpUt4vt1S1a00qxZr2k5JKKSmcVKouaeK1PFmnVteUksimIE21km2lzW6TkVqTUk81WOC0Q2qcjnJLDZV/WhH0JI3aYE5rtcpcHaN1XK3CTkfLJied1OpK3SUvquFY0JIu5Qra5SR1O57RdCqpVlItf+moNNUdY6YwmRhq22mwioaaS2U89dGymk1lyqA="
   }
  ],
  "ready": {
-  "cid": "18144152383584923",
-  "post": "ig/kazinak2026/18631204570049608",
-  "caption": "POV: решил посушить волосы",
-  "at": 1798541330.8247347
+  "cid": "18144167383584923",
+  "post": "ig/kloperisos/17936624865167854",
+  "caption": "нажмите E чтобы приручить",
+  "at": 1798544910.3933387
  }
 }

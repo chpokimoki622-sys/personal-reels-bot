@@ -51,7 +51,8 @@
   "ig/kazinak2026/18022423874929627",
   "ig/kazinak2026/18118637035999848",
   "ig/krugooc/18492329119115480",
-  "ig/yavkruge/18152652715544260"
+  "ig/yavkruge/18152652715544260",
+  "ig/kloperisos/18118268648232843"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -105,7 +106,8 @@
   "594820149c048e56",
   "ca99b09694888ccc",
   "fc6ee7e3c28684e4",
-  "e48630320d0c8cce"
+  "e48630320d0c8cce",
+  "8f8703230307c346"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -153,7 +155,9 @@
   "ig/sedonaboise/18046857605640680",
   "ig/kazinak2026/17955503547037526",
   "ig/bambucorne/18141350713740943",
-  "ig/krugooc/18084511550727662"
+  "ig/krugooc/18084511550727662",
+  "ig/kazinak2026/18099781637562396",
+  "ig/reelvaultru/17913469314536900"
  ],
  "posted": [
   {
@@ -461,9 +465,15 @@
    "media_id": "18097200614233152",
    "link": "https://www.instagram.com/reel/DhhsQUCsM9C/",
    "time": "2026-12-29 10:41"
+  },
+  {
+   "post": "ig/yavkruge/18152652715544260",
+   "media_id": "18019077269760732",
+   "link": "https://www.instagram.com/reel/Dhh5ekYvE-F/",
+   "time": "2026-12-29 11:41"
   }
  ],
- "runs": 52,
+ "runs": 53,
  "token_checked": "2026-12-29",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -2619,13 +2629,50 @@
     "a6eef7f7c7b73797"
    ],
    "a": "rUxNrNaB63GWXimeU4mkdlLJq7StkdSiC0+mLt3VWm8p3IQ11yK07VrWqQk542xu9bFa5imfztglYcG1rk1V6hYxa5zrZ0hGtZrDmE9Jk5xrczZn1m0mmaU0WrYrdayorXFJlsXKKnLGmFV1W1kvc5aopp5IVbUeZ5q85erDlYprNVgosiZu2mc12VGS7kgplX1ul5Jbzsps7dk6kpm2xk0zWUgjVZ662iwxpSfLtRLSbOPYaidMrTtb1SGyDmrafDWMNWlOSZW1iaakMVJq2m6aMSVJNaSNk9heUkqqtWVNuivFNtWZrc4qK1ttGg=="
+  },
+  {
+   "post": "ig/kloperisos/18118268648232843",
+   "h": [
+    "67f3d7343527048c",
+    "0709606050529692",
+    "8161494d4d0b8b03",
+    "80b0a726a6278583",
+    "58d9939b9192c289",
+    "5093b3939382e243",
+    "4859939919908242",
+    "484951599990c248",
+    "485992991992c242",
+    "585992931192c243",
+    "5859939b1192a241",
+    "4849515999d0f042",
+    "4849505919d8d160",
+    "4848515999d0f042",
+    "32a7a6a62686c441",
+    "12b2a7b622a68221",
+    "1292a7b223a68623",
+    "26a4a62604c48c45",
+    "b287a62686c4c40a",
+    "109287b72386c600",
+    "11928313b3a2c240",
+    "1393931392e2c263",
+    "53839313c2c2c242",
+    "2d494989c97062a1",
+    "242c288cc8406121",
+    "a4242c2ccc486061",
+    "26246666e4686020",
+    "28094949c9504140",
+    "2c280d0cc9404040",
+    "2c2c090cc8404140",
+    "a6254d6c0d497060"
+   ],
+   "a": "qnhJqaZQWEdTstu6Y51WV6lqVmWt3hZD07CpvG3z1EyqVlNrRWmz5kyhjVJijNtyeyGknDbTWWcKn1QbVkOtCFW8qmWk0kE/WlCr0dQu2tiNRnW5SkqV6Cq8jnZl2TluKZOWgWpm1bXKVGpylSVLmjJthIFZauKukl1WuerwFQ/N4gpmtVQsSWOzaa4tudrREsukPqT8W9xVjqtjVJNpmW1hlkdbTbWyKrbKWKW8t8adaRVEUyux5+uYXaOSDlZNrcGswNPKdLaUIarxpJxtTpixy91ao0wzFRoUTWtxopjU0lQvqqBrQZUOoJLS5lXa"
   }
  ],
  "ready": {
-  "cid": "17931975198241188",
-  "post": "ig/yavkruge/18152652715544260",
-  "caption": "POV: когда съел что-то не то",
-  "at": 1798541292.3983424
+  "cid": "17931987090241188",
+  "post": "ig/kloperisos/18118268648232843",
+  "caption": "POV: 96 подписчиков это мало",
+  "at": 1798544847.7625065
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
