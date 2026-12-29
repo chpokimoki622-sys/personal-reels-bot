@@ -12,7 +12,8 @@
   "ig/wedmydblya/18125712848069325",
   "ig/sedonaboise/18021433943975050",
   "ig/koalanaklala/18036982589681045",
-  "ig/kazinak2026/17961418356229144"
+  "ig/kazinak2026/17961418356229144",
+  "ig/kazinak2026/18118627205048812"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -27,7 +28,8 @@
   "716d33b39f9f1d1d",
   "c08ee0e0381cce6a",
   "c88c0e434200008c",
-  "8d8d97a889656767"
+  "8d8d97a889656767",
+  "527038b9cbe7604a"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -112,9 +114,15 @@
    "media_id": "18156621526560944",
    "link": "https://www.instagram.com/reel/DhgScrlS0oe/",
    "time": "2026-12-29 05:41"
+  },
+  {
+   "post": "ig/kazinak2026/17961418356229144",
+   "media_id": "18197162437406746",
+   "link": "https://www.instagram.com/reel/DhhXyx1ojzg/",
+   "time": "2026-12-29 07:42"
   }
  ],
- "runs": 12,
+ "runs": 13,
  "token_checked": "2026-12-29",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -608,12 +616,45 @@
     "f8f8f8f8f8f8f8f8"
    ],
    "a": "mTESOZlQC66Wp2ddqSqyWpPWaKMdWS6JW0x0tptg5FuLTFbTnqK1rEoy2UlsN8qIBVepvJxpM5bGVGErtr5O4QucpE9TOCllTVOglppibdBBrs4locnTtFh5NEtXI9vRZCKh09ZMKcpSVZWOqaiU1CalSpVZ2tbJLDbqeknJDkbtlVIWFeeWab2GSSky1Vo2Mf7EktZJqj4V2sbFoXKjRmt9zbhrpZZc3Iqgslk7G0mbxmP6LKlUNZV6VkghlTqeW5blQSZO0paaJRU6K8vVAxrIpDEJbW2OhlpRpXEzu1KralIT1JxWYCbbWYcehSlbtbRWJqEpFctqSKEzyuyWrjhtS9Z1Es1cm6FGUbNahUwqI1qMVVapyXQ6lvVqRlUv74k="
+  },
+  {
+   "post": "ig/kazinak2026/18118627205048812",
+   "h": [
+    "f98786c7e3c1b8e4",
+    "fc1e1a8ec681f3e8",
+    "f0f8e474b89963c8",
+    "32300800909ba7e7",
+    "cc980e80c0979bdf",
+    "ce080cc68007b39a",
+    "4e180cc48123b2ae",
+    "a6080cc680b79396",
+    "cf670084e3c0d2c9",
+    "99b8e0e0f0f0f2c9",
+    "9ef0703c3c7cd6be",
+    "0606667878bc9ebc",
+    "cf43061e363c385e",
+    "7878be9cdccb9e16",
+    "6fe7befcf1220c73",
+    "183160e0c3632930",
+    "d4c0c0c3c7ed0c99",
+    "7efcfcf9f0e0c409",
+    "f2cf98387878e084",
+    "e99b18d818b8fcfb",
+    "80f8f0f1c0c8c000",
+    "f1301c1efbca6801",
+    "3c18dc1e07fe70c8",
+    "d2f4f1fd4f78e4d0",
+    "e9e9dafafd6f7c7c",
+    "78f8f6fcfdfe0f2c",
+    "e1e9f9daf9fc5fde"
+   ],
+   "a": "wSw5JSI4y1XMxjY1biWFuqpaN43s3FYrq1XWS6nUvelXoQkb1F6qpSJEkTNe0iVlTnzWTjG7u0lOu6XcF7WTZs2mbclSno1CMqlJSpW1nnXkzlpxlLJ9SedNyqcxqkd3axA0/8hlrQv2JA3Qs47mZo20MULEETL6LQ7akJGdTdbiakVXjqlGk60VklZ1O7L3zUxK03Jpt8KmF10llVZyrcneJJmhNNSqrE5LW/OULJ5dI6Eslrlj1V+mRGLDbD9a/h6xpUzdy7K3LLxMBAt5x9bRaas="
   }
  ],
  "ready": {
-  "cid": "18144106240584923",
-  "post": "ig/kazinak2026/17961418356229144",
-  "caption": "POV: послушался дрессировщика",
-  "at": 1798523635.1482897
+  "cid": "18144123892584923",
+  "post": "ig/kazinak2026/18118627205048812",
+  "caption": "POV: ты ешь дошик в 4 утра",
+  "at": 1798530603.9318829
  }
 }

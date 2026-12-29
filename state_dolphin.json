@@ -392,7 +392,8 @@
   "ig/koalanaklala/18083960528756841",
   "ig/gorilla.memas/18238015723332247",
   "ig/gorilla.memas/18113509484339968",
-  "ig/gorilla.memas/18124258847087864"
+  "ig/gorilla.memas/18124258847087864",
+  "ig/gorilla.memas/18421622191090645"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -787,7 +788,8 @@
   "f0da9a111192cef2",
   "f0f1f1b03571fcf8",
   "65b5f4f8a83cd4f0",
-  "89d9ded9d9dbcb69"
+  "89d9ded9d9dbcb69",
+  "e4c0a3a1a4cdc5e6"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1151,7 +1153,10 @@
   "ig/wedmydblya/17916767610574072",
   "ig/koalanaklala/18665904964003205",
   "ig/boriscinov/17965007979012039",
-  "ig/reelvaultru/17973912321231061"
+  "ig/reelvaultru/17973912321231061",
+  "ig/vr.zver/18125078222085696",
+  "ig/moatdipamir/17881931724650791",
+  "ig/moatdipamir/18126704983994011"
  ],
  "posted": [
   {
@@ -3325,56 +3330,27 @@
    "media_id": "18235240147336386",
    "link": "https://www.instagram.com/reel/DhhXXvBo9Ss/",
    "time": "2026-12-29 06:41"
+  },
+  {
+   "post": "ig/gorilla.memas/18124258847087864",
+   "media_id": "18171217222494689",
+   "link": "https://www.instagram.com/reel/DhhdsHqCfwx/",
+   "time": "2026-12-29 07:41"
   }
  ],
- "runs": 373,
+ "runs": 374,
  "token_checked": "2026-12-29",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18121922053946617",
-  "post": "ig/gorilla.memas/18124258847087864",
-  "caption": "POV: пришел просто подровнять кончики",
-  "at": 1798526729.7796748
+  "cid": "18121935772946617",
+  "post": "ig/gorilla.memas/18421622191090645",
+  "caption": "Когда пришел покупать айфон",
+  "at": 1798530407.9881048
  },
  "frames": [
-  {
-   "post": "ig/playr.ok/18124201801987484",
-   "h": [
-    "c4c41f8bc2e2e030",
-    "62469dc9e161e000",
-    "68703371dccc7c46",
-    "8f93828d99c4c376",
-    "91d0d03121589c85",
-    "91d0703151d89cb5",
-    "444163c68460b92b",
-    "898a8b9191877f7c",
-    "838e8b9981837c74",
-    "c145ccc840b93b7b",
-    "2362c4b1b08dbdb6",
-    "2367e6a1b08dfef6",
-    "879fc9c6a31b5bd1",
-    "039b8b0a0e4e74ce",
-    "264673073e4939f0",
-    "2c4ee7873d10f199",
-    "392c66663f31f3b1",
-    "352c2eee5f7cf3f1",
-    "34262eee5f2fd9f9",
-    "1c1637d7472f58f9",
-    "18241673570f11f9",
-    "181c0663430e1079",
-    "26141a33030e5c79",
-    "0e0c346623173d10",
-    "b666043622873f33",
-    "b23203121b831c3c",
-    "b273210f13058713",
-    "b233010a13198713",
-    "f09c180406637674"
-   ],
-   "a": "itLGjUpqmDLTjiPlbTaMypZamLJL9liDJ6FnGpYluXq1Lp6b0UxJonROi1ku9lqx8Qu3MiXFbqXaWpiOlZqzIW7JjFW3FqWDZ61c02Vu2LpOUQ0l5qsrqieVSnrWorHdKVWthdZWntKKLN16kLI1G0pJapeyymetzHK4LJnL2HRyHieVT6m0UpYqSZW2WJCpczZI9Soaz472V8GmMlm2RtkNajI1v00v05RKj3RVuO7EUDuihJ1rar5ZdwPNNLKoTJfuKrV0cUvOTCCn15LRGnz1S6Im351Yq6ViF5W5QrU="
-  },
   {
    "post": "ig/bersokrug/18135447280698570",
    "h": [
@@ -11794,6 +11770,60 @@
     "8b8ece8c9c93d1f1"
    ],
    "a": "VuO71MoIaTfVZiap2FrXtqnMGitlnKg5kpJIVqojWzlW5mUrlJV2kqmp1iy1bdryMBNyZWmThi9qJR1KnZUmIlVXqI1SYumwl1tklRFm7prEXl3WspSZbWWmqrrZlXVbTN/yorrxTRVnK6+C2gQxWlLyrbTNixV3Yil1yq6k2V42uWlsBMulNDrq3FJbTa2qXLKyFdWu1FqUtSul0u9ckmlxqrrGAkiHivXUSmilK6LfVamMLUss0dYmiahSRlSjpbWrWqmYGkpVZVlWUiO25FVaFiWrZa2Uy6rsTcWSUrYpWdxL1bpmJWvRpDimpdsMTNezG5bp1RoRY2qVtLypvFtLeEqaqi1VnEzUGtTSKkVPsm2oSivU1WkKsqyEyfVKesVrrY7Y0WIOFcCtPZKkbJ2a1JFqrUNXQmwbYeVUHrr5DF7ZpFbVEzmp"
+  },
+  {
+   "post": "ig/gorilla.memas/18421622191090645",
+   "h": [
+    "80d5b43434303191",
+    "d3ecfb3ad353f3fd",
+    "038a87899a921213",
+    "034342c6ce8c8dcc",
+    "4ccbf4fb7b7bbb31",
+    "0625062c18152d18",
+    "36941ef12c6f5170",
+    "4b0f2d181b384c18",
+    "9b8989c28706064c",
+    "a7c3512c0c5d5f1f",
+    "b0bdb59d9d979551",
+    "a7e3a8b6783f9786",
+    "2120616142c6c563",
+    "c9d85958d0c0c1b1",
+    "474b490c1e3e3b97",
+    "a3a7cc9e9c1f53c9",
+    "a3c99c991a1f1f9b",
+    "e3d19d1a1f371b1b",
+    "e3f1d4d2d71f370f",
+    "e3b5d4d6d45f332f",
+    "8e9693591534fb4f",
+    "4147c2c6c9920e4c",
+    "49c5c4c7c98a8ecc",
+    "c8d8d858d9d1d1a9",
+    "634b93ebeeeeefe7",
+    "6525021810190918",
+    "6d27320c0912140c",
+    "49c029c1c3838343",
+    "f53b5cce7546f6cf",
+    "aaa93b198d8b89cb",
+    "a8a9391993939399",
+    "1d3e26b22a3a7f36",
+    "2321636361848567",
+    "539b818284580506",
+    "849290e2b03181e1",
+    "898c9e1359191d0f",
+    "d4d4d4d258191959",
+    "5a4e5a5a58595908",
+    "d4d4d0dc59595948",
+    "94d4d49c99191958",
+    "b49d95959d999b19",
+    "b8bc9db59d8d9b9b",
+    "eba8b9a5b5bbb393",
+    "e9b09db5b59d9b93",
+    "e8f594dd9c91b193",
+    "f4d5d4dc90b09191",
+    "f45c5e5e1a3a3838",
+    "bd38621a3a3a3b39"
+   ],
+   "a": "UzrRzKazVgrZ7EpTRi5w05EmLi+10BcvaAULWxNeRKnaVlYlVbRuCEbTsT3Yymx1k6mpzBqlVvnZiiVWSeBXBSctm0rU0J46Lb2oLGslkppsFbO0kZpO5Zt0XkgWk6kxZKOtTlM4SoGltpPsTHGnS5Y2lsttHtlkklyktG3bbCuzlvShLdU2Ymqbk572bGmzWzWUDKdCpWdQvtgfLmm3ykixrR0ybe7FEyvJkFFx5tanTvGMAjeVXMiRw2pPLymVkEUVMhFZSlTqvqqqnEJnMJFaSGWkstOqVdS2j5qTqWxnpExf1gE59JpbhYltlnthYrW2qtlT5KxZSalVPFOJ0mqn2m40dOeoSoPJeZB0bgu3x81eaFpSqabwt3blDlkholyz4gV9SBpIrZPGJz2Uukl1bqozpTlVHWMZx6aQVTVT2b7KwwWjp5z+O7bGjSW5ud5nrZtSWg0lZ6sp3N6nqFFTLkOMjlR1mSjJsmYaKWsryuO0kh1Bm1XBqjy6DsmoqlVblg=="
   }
  ],
  "short": [

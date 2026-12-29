@@ -424,7 +424,8 @@
   "ig/sedonaboise/18044988272886683",
   "ig/koalanaklala/18104965379670958",
   "ig/kazinak2026/18121232104978852",
-  "ig/bambucorne/18101725481444187"
+  "ig/bambucorne/18101725481444187",
+  "ig/vr.zver/18118495340580672"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -852,7 +853,8 @@
   "fbd7ae4f5caef878",
   "c89a3e1424a38ee8",
   "6479d8e030707c1c",
-  "f9cc885819783a16"
+  "f9cc885819783a16",
+  "d2c37a7078581abe"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3604,59 +3606,23 @@
    "media_id": "18365494012221883",
    "link": "https://www.instagram.com/reel/DhhXEFdo2Jq/",
    "time": "2026-12-29 06:41"
+  },
+  {
+   "post": "ig/bambucorne/18101725481444187",
+   "media_id": "18109505150382552",
+   "link": "https://www.instagram.com/reel/Dhhdd-HihZN/",
+   "time": "2026-12-29 07:41"
   }
  ],
  "token_checked": "2026-12-29",
- "runs": 374,
+ "runs": 375,
  "ready": {
-  "cid": "17962609701055818",
-  "post": "ig/bambucorne/18101725481444187",
-  "caption": "POV: это не комплимент",
-  "at": 1798526617.976796
+  "cid": "17962621029055818",
+  "post": "ig/vr.zver/18118495340580672",
+  "caption": "POV: оценил её парня",
+  "at": 1798530184.7357323
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/17981135832150231",
-   "h": [
-    "783c74f3b3b3b292",
-    "190d2f1f3d2c0d0c",
-    "1111100211139310",
-    "6361240422636302",
-    "6161616420706361",
-    "a183c3c7c54564c4",
-    "4909028787858444",
-    "3d3f4e878de06195",
-    "b4e1b1b1b87069f9",
-    "f77f4f17373f3939",
-    "1f9f1e1c3831634f",
-    "1f0e1e3a3821471f",
-    "878f9e9c9c21278b",
-    "0f0f9f1d3cb0634f",
-    "1f0f0f1f3d3c6843",
-    "9f1f0f1f3d386869",
-    "9f1f0f1f397878c1",
-    "1f1f0f1f397878d1",
-    "bf1f0f1f397878d1",
-    "3f1f1f3f797878d1",
-    "3f1e0f3f7b7878d1",
-    "9e1f0f1f3d797878",
-    "9e1f0f1f3d397868",
-    "8e1f0f1f3f397868",
-    "861f0f0f1f3c3c68",
-    "861f1f0f1f3c3c2c",
-    "861f1f0f1f3d3d6c",
-    "1e8e1f0f1f3d797c",
-    "0e8e1f0f1f3d397c",
-    "0e0f3f0f1f3f7978",
-    "0e0e1f0f1f3d797c",
-    "0e0e1f0f1f3d797c",
-    "1d1d2e1e3e7b72f8",
-    "0d3f3f1f3f797878",
-    "1f1d3f1f1e3f7978",
-    "787470b8839c8ac0"
-   ],
-   "a": "VlI9DPaDTFFKzSnWq2xVt6QHc4hrRkTxWEUyvovZxNjHQ1SsmVKqajsFxcZa2augy2tV0a4GUbWqtlKpszJUVtplVcU8qToeq3Vbqy5j99rPrNkcrqakYVm2So3R0naYyk62NEiZkmqtFDk55uBlx6vEuFaSq03EXRultIZKGV1m5b0K3Rq2kGoG1W5ZW660Zsmo5bxyl1qyuk5NxC2dqmnBuYVjlpJK0iC95S3xKEZSmoy9jm5zY9gZztqZZaXP1prSZkW5WlopNaYqnJRjSxo1vdQjq9my3MRvKyxben3iolaaSVUurlIo5bMZbZwiNFFLjKx1U+ulVAypYiKVSVOarMVZq6I0nehbK6TwWqtX1N1UMxQ="
-  },
   {
    "post": "ig/kloperisos/18121451474143571",
    "h": [
@@ -12015,6 +11981,43 @@
     "1969e0f4e46c484e"
    ],
    "a": "rdtSD9U6W0/I8aYWVtqtYYk8bE62hjIT90yMlDG/bipIN7fJVlW5KCaNWYe2rj154pScshRLubTZ0q0xYmlSL5XZWWVLCistabdTnKRytrJbLeDOH6KqjTHbXSPCFEq2I5q1STW2680tUmtNaSWU6p2KSgm1mrY0vVNPR4quaV2eJ1VmSivgnHlxGmtaG6zcs6XWVktd7ZI7L6qkTV3SwhQ3oTeJCrTVUlhlpj8iWLlslqZJtxG4r2c1a1N11ZxaHaZaUFGnsnwvWe2msbzUTipzXmsplVOj1o6guElXnmTlCzpQc43NUlurJmHJmLQ6qka0NZW8KidvrJVRYaMtS5IHpP5ToSyXU2KovFtlUZesWCaHF9OpmFsi"
+  },
+  {
+   "post": "ig/vr.zver/18118495340580672",
+   "h": [
+    "183939292d2d899b",
+    "e0c9f8d8b8db1819",
+    "27d4f57670d1d0f3",
+    "70a9b3db58766a6b",
+    "71eba3b2784c4c8c",
+    "1e40e5a52649d3e3",
+    "8f65e6f4366f43f3",
+    "706627cf7e3b8bc9",
+    "706627cf7e3b8bc9",
+    "c79af3799b97b179",
+    "cfb8f2729396f353",
+    "787435d7e62773d1",
+    "e8f43595c6e5f3f1",
+    "ecf03b9bc3f2e3e9",
+    "3ea3b3e4761f0fe7",
+    "1dd7ddf63e0f07e3",
+    "6c3d8de96177f7cd",
+    "1b1e46f577633139",
+    "e3e3c74b1970f292",
+    "f3f1f7c6c6c6da99",
+    "f3e3e7a6e6c6c228",
+    "f7e3e386a6c7c64a",
+    "e9e02161f9b37371",
+    "69e0b12978bb737b",
+    "8ef8781c8c846c35",
+    "b8f0f43889c96969",
+    "2b371bcbf3b0b13b",
+    "ee361ccf612d3ce6",
+    "521e6c4c4e4b1606",
+    "c44d4d4c1c2c4c4c",
+    "3839b9e9e131999b"
+   ],
+   "a": "18skWVK21YYr1dZ41Hmq0BUjEW5Wkau+qRVNXZZwxsY0kcupHCa6nCl31GCFmVni5tRYa7fR6inUlrbqWSXL1iRYmSUkMgPZGTd4mGtNlcdquKpyFE/VqNYwaxJh76uWlmArVVmtUxuqpp5ZaqbkXcrMO6JUuQcXrmlZzCTOW52JcpQxS3JurLUXEqnGy+loJaJJt7aRScBzdfvMpWZsrBiZ8mKRtWZVKTJOSr2s02opyVY6jJe2xa2OMaF7XpapUoapcVRX7LqjRamZVCy2ZCsitJwscVmNdpK5fdVEKYyKY20xqtNULlJxqhpVbYpS"
   }
  ],
  "short": [

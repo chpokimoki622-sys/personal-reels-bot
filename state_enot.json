@@ -48,7 +48,8 @@
   "ig/koalanaklala/17956200174054694",
   "ig/sedonaboise/18003246000019847",
   "ig/sedonaboise/18118987052070353",
-  "ig/kazinak2026/18022423874929627"
+  "ig/kazinak2026/18022423874929627",
+  "ig/kazinak2026/18118637035999848"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -99,7 +100,8 @@
   "f0f2e7a6e7c590ec",
   "1f1979e8f878727a",
   "f1d6accccc683868",
-  "594820149c048e56"
+  "594820149c048e56",
+  "ca99b09694888ccc"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -145,7 +147,8 @@
   "ig/wedmydblya/17925187854329715",
   "ig/wedmydblya/17920359843282245",
   "ig/sedonaboise/18046857605640680",
-  "ig/kazinak2026/17955503547037526"
+  "ig/kazinak2026/17955503547037526",
+  "ig/bambucorne/18141350713740943"
  ],
  "posted": [
   {
@@ -435,9 +438,15 @@
    "media_id": "18664634305027289",
    "link": "https://www.instagram.com/reel/DhgSWtGypeP/",
    "time": "2026-12-29 05:41"
+  },
+  {
+   "post": "ig/kazinak2026/18022423874929627",
+   "media_id": "18088508342415532",
+   "link": "https://www.instagram.com/reel/DhhXsibolCN/",
+   "time": "2026-12-29 07:41"
   }
  ],
- "runs": 49,
+ "runs": 50,
  "token_checked": "2026-12-29",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -2487,13 +2496,50 @@
     "67410b9b57bfece0"
    ],
    "a": "Na/KZIUGpVE08xdL6b2OZDKSpZw3eqqrWiZd5WITNul1LdmTtGmbGpdei6NMBVQEq/kJStMkrqxOWiRleqZGaZjfhVKTqk+2kiotTXddoTXQSjvKnCZc7au3aqiUpkNLFFgt69KmaVmtoKZlSm2V0xJYcpqJ9MYmS07M8iq7MU3SyjuUWkU58KmaliVb0GWMGyLID0rpoug2lVQqrdZWK1rVq/JmKZ1NW/IupqnaVW26LdzWaVBDurLVNcqzy6w0TAy3o0pa2qTM91B+UjXsY7eanJBrrSVlUjKSlNIS7GgN1skLUsS1slbLpBZprFJBi7Spvl1nVg/p3BbBMVtbzMQlbLbKJDakyhdZo3yVl6oRWty00k65xlt4Ta2jWjbmpa7ZmT8kmWs="
+  },
+  {
+   "post": "ig/kazinak2026/18118637035999848",
+   "h": [
+    "3078606233330c0c",
+    "3078602237330c08",
+    "38203233310c0c06",
+    "3831191926662706",
+    "30721319666c0606",
+    "3033191966660706",
+    "3011191966260303",
+    "30131938666c0f07",
+    "e1b173c3838183f1",
+    "e67c7f0f6130183c",
+    "998d8f7068224b6c",
+    "1919266606030640",
+    "11880c1326878300",
+    "3319191a26868786",
+    "182e0e3030303000",
+    "191818260c078709",
+    "4c46667830303808",
+    "6633334ccc1e0601",
+    "33330c981f060681",
+    "1807660601078188",
+    "1a38474e0b030300",
+    "8c8edc70603d1d39",
+    "198cb87048fd1911",
+    "393c9870c0fdb911",
+    "61193961c1a1e1b1",
+    "c366c382310189c5",
+    "163e0f0e17870713",
+    "0fcdc78501010109",
+    "7131f3c1c171f161",
+    "1c0c3860c0fd7970",
+    "f1b173c10131e9e1"
+   ],
+   "a": "0+TG8/YcqwRcc7Hc02S1v9xU7OYmKlbV+zHa6zcVyqozzW1jseSrG1Trz24aYzbZrS5TFVyqq+W9XsYx8qIammVMjOZWY2s4hZ0+alR0qxlYkiZNFaO1akyVC43tRy2lshlZcsdJKpUX18hiMZ3rjEiCpCmx3VJ1JbK3SuQ4UtJaXywn6cypAhUKDjVT2G20llO9rGpvT5asfTKtsymk8UoOU8pbotl2ZUms81e7i4Sk+HoVk02prhIeLI3aYnaboZXR7Daa6UWpZUZaUCoxt8cYqsPXcmmOpG3dkiw7yYQlMpLUWaFW+lvHuRVeq21s3JNKuqQ1"
   }
  ],
  "ready": {
-  "cid": "17931912774241188",
-  "post": "ig/kazinak2026/18022423874929627",
-  "caption": "POV: вышел на прогулку с другом",
-  "at": 1798523584.8750408
+  "cid": "17931939612241188",
+  "post": "ig/kazinak2026/18118637035999848",
+  "caption": "Когда перегибаешь",
+  "at": 1798530556.3533535
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
