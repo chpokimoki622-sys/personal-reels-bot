@@ -437,7 +437,8 @@
   "ig/crugomem/18141511312629702",
   "ig/crugomem/18690050350019125",
   "ig/matvey_goshov/18089466848336490",
-  "ig/koalanaklala/18146995285611774"
+  "ig/koalanaklala/18146995285611774",
+  "ig/koalanaklala/18104029457673113"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -878,7 +879,8 @@
   "9b06143c6468cacc",
   "b8bc74cc7139d8d0",
   "e38a99782bbd7c2c",
-  "ccc4868383b21830"
+  "ccc4868383b21830",
+  "f0a0e2d864e8e0f0"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3716,50 +3718,23 @@
    "media_id": "18399321142228250",
    "link": "https://www.instagram.com/reel/Dhio-OhP-71/",
    "time": "2026-12-29 18:40"
+  },
+  {
+   "post": "ig/koalanaklala/18146995285611774",
+   "media_id": "18131443102919468",
+   "link": "https://www.instagram.com/reel/Dhivt9st6kR/",
+   "time": "2026-12-29 19:41"
   }
  ],
  "token_checked": "2026-12-29",
- "runs": 386,
+ "runs": 387,
  "ready": {
-  "cid": "17962809090055818",
-  "post": "ig/koalanaklala/18146995285611774",
-  "caption": "Когда вы с другом спорите за ужином",
-  "at": 1798569739.4560883
+  "cid": "17962824765055818",
+  "post": "ig/koalanaklala/18104029457673113",
+  "caption": "POV: когда готовишь ужин после сложного дня",
+  "at": 1798573369.579544
  },
  "frames": [
-  {
-   "post": "ig/moatdipamir/17918579067564771",
-   "h": [
-    "9c1f59405e7ce4c4",
-    "9e9a89c05c75e596",
-    "3a3a9bc2cdfdeda6",
-    "e8e424007afada4c",
-    "d1c1411174d5b40a",
-    "83931371e5b4251a",
-    "93931361c5b4289b",
-    "c9093872da924d58",
-    "20283b72cb894c5c",
-    "20283b72cb894c5c",
-    "090932e29a954d1c",
-    "d15351e5b4349a91",
-    "c1411174c5b41a9b",
-    "7414843aeaca2d0d",
-    "9dc5616e7a72d3c2",
-    "33198cac892e5e3b",
-    "c58595353165cd83",
-    "f13125654d8c3973",
-    "781c0c191133c784",
-    "9a1e0f0726840599",
-    "8d8f0f0783396202",
-    "8e8e8d270f013c39",
-    "0585878613070430",
-    "0404870332250306",
-    "1d1d0d060287c75f",
-    "391d4c26054587af",
-    "bd1c06060547871f"
-   ],
-   "a": "NrlZj5NZpqLsZVZJLJLBPlOZK6VVcsZaKMeotVGrk1paLaSeW9e9ctTgJUGyxm22SjuzSU4AOZ1Yy7aVszxJSaSWU0+rOE3AgWdmtbNWSbFWnlbbobCuDElrUn2z8EynPEpZsbaoo83UftU6GkXoSr4qSJ21VqSmVmHLUlNDJs3ZvFITrDG+SqlatbJJzV41NkY5qalylc2u1EmNbWKyQl6YpSWUuE6eIYncdiaE2YJJnawytthRELN91XRKo6ziEw2SblmfrsKkPgi1pix5Uw=="
-  },
   {
    "post": "ig/moatdipamir/17894313681689905",
    "h": [
@@ -12100,6 +12075,39 @@
     "16072727a5a0e0a0"
    ],
    "a": "VdOOJTtaL+euFFozJ/ipT9Gzd1UvbdxCijJdDna0Os2FU8SMM7HOPpBuGw3JQ7V54+VuCtJcrbfaukUNusYRsuXlUt0yKpoSz6EsS7Os0llLJxWqprGJRTZiSL5s1eNFvKjUj9EdLEfHIjry2aRTaQrX5QYaid1+N7WqSjaVyvLRuFlVkmVlmoqj0DxSZ7XObzHUorvMGB+NbGOhkhokmVVnz4xaYSxLqtwcU9ZMbaHjW56EWjyEZqWOmlupZlLViwGqylW1ykmUvvWiYFkZIq6Xk1glRsotbDcrSy49qqtVVMR5dQ6j6x6NstKQfGuludpaNcVKMuevmQ=="
+  },
+  {
+   "post": "ig/koalanaklala/18104029457673113",
+   "h": [
+    "48e1d0f06cf1f270",
+    "4de3c0f8e27ce1ad",
+    "45f1c99ef2c3d9c0",
+    "51f1c09ebae1ed60",
+    "e09ebae1ed60e5bc",
+    "70e71e197fb8af2e",
+    "3cfbce8d1e2c0306",
+    "0e3cfbc69f3e8b02",
+    "81050c0487c1c5cf",
+    "0682e2632e2b2b6e",
+    "00080181c161bb07",
+    "0080e1f0f0783818",
+    "e1f0f8381c1e0c18",
+    "100080c0c2e3021c",
+    "f0f8fa7071f3e385",
+    "80e0f07878383cb8",
+    "e0301819010f2f9e",
+    "60100181c4840e2f",
+    "100083c361b1b397",
+    "1c88c241f8fc9ec3",
+    "010078dcc7c381c0",
+    "b03021a2a6273514",
+    "0080f0f0f0733324",
+    "f0389c8e87040141",
+    "c0f0b08101091d3d",
+    "8001030b1b333a60",
+    "70f2f080880a0601"
+   ],
+   "a": "rRlTrhZas+aWmSylmMxZFaNqqcpyFg7hRWXpmpkSFp9tubagZhnJbkbz+Wamn82BboKSaaHOWta9NrPCpDSIaVujZJNVarev0Vl3biUlnJPSKoxUY2mzWrWcT9JKaiWnKYXWmJDbrXCTcCWPlFYjN7k4Zg3bckZqOdVNMaZKOJXNzrO9tWlpZU5HnJo5Z7SXmr31NCyZ26bz1CRmcp2WafEtSaNIjLZCU77rQK2sU0IvMaSxUo3a6qpXVSpJuadSTG2xtCWpqlbemj0dwsaxWM0nmlQYoaVthpU="
   }
  ],
  "short": [
