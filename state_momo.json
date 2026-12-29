@@ -435,7 +435,8 @@
   "ig/bambucorne/18128667922931523",
   "ig/playr.ok/17878992816639306",
   "ig/crugomem/18141511312629702",
-  "ig/crugomem/18690050350019125"
+  "ig/crugomem/18690050350019125",
+  "ig/matvey_goshov/18089466848336490"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -874,7 +875,8 @@
   "f0ce1a333e181818",
   "f2e968d95971b9f0",
   "9b06143c6468cacc",
-  "b8bc74cc7139d8d0"
+  "b8bc74cc7139d8d0",
+  "e38a99782bbd7c2c"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1364,7 +1366,8 @@
   "ig/moatdipamir/18143852791731573",
   "ig/krugooc/18136574089827849",
   "ig/krugooc/18118899319867254",
-  "ig/crugomem/18029154986712843"
+  "ig/crugomem/18029154986712843",
+  "ig/drakon_v_drakone/18031316804940390"
  ],
  "posted": [
   {
@@ -3699,47 +3702,23 @@
    "media_id": "18007559789809513",
    "link": "https://www.instagram.com/reel/DhibUPtIdNh/",
    "time": "2026-12-29 16:41"
+  },
+  {
+   "post": "ig/crugomem/18690050350019125",
+   "media_id": "18172313761490948",
+   "link": "https://www.instagram.com/reel/DhiiCtnSGY_/",
+   "time": "2026-12-29 17:41"
   }
  ],
  "token_checked": "2026-12-29",
- "runs": 384,
+ "runs": 385,
  "ready": {
-  "cid": "17962777866055818",
-  "post": "ig/crugomem/18690050350019125",
-  "caption": "POV: загадал желание джинну",
-  "at": 1798562565.4718254
+  "cid": "17962796604055818",
+  "post": "ig/matvey_goshov/18089466848336490",
+  "caption": "POV: дал другу ноутбук на пару минут",
+  "at": 1798566192.4474127
  },
  "frames": [
-  {
-   "post": "ig/tapoch_kaa/18151815619584210",
-   "h": [
-    "58e2c1980a1b3105",
-    "f0c3181c06317515",
-    "e8e3893c0e133101",
-    "70c1980e0b312505",
-    "f4e380bc0f8b3801",
-    "e281180e03311105",
-    "e3983c0b11350523",
-    "e3982e0b19340593",
-    "f0fcb870e3c1d0d0",
-    "c0808060e0c0ccfe",
-    "80808060e000e4e4",
-    "00c0806060800301",
-    "40c00060e003010c",
-    "40808060e0010186",
-    "00c00060e0010086",
-    "80800060e0010086",
-    "40c00060e0010086",
-    "40808060e0010006",
-    "00000060e010e101",
-    "40400060e010c787",
-    "40808060e0004c78",
-    "80808070e0878711",
-    "58f0c1828b192485",
-    "70c01c2e0b193800"
-   ],
-   "a": "Re2+Wun51g1Rpr5EruwVO1EaU/2sLd7SnE1zIkW/KmC1scgQUnaLkqFubmsqGJUsaxewHoZs26G6WQ3HWJ2kjllwYo2mGJXKKiS2/F1XSqy9YnMXtFloqrNGm+ZN9lXnGsistJRPSagKNWQbDeyytllBrNJTmaSKO6XMctJSLcmohbVbSuxNFpPZpLSqelSL6YUyEXatzVRpa5o8lQTVHEibNHClJYazw00+ylFtaH81PsrYJWeaqU4qNN7TdcJGPS0Ysaqb7vRVelFcIJ/SMc3TvUY="
-  },
   {
    "post": "ig/wedmydblya/17942381628126399",
    "h": [
@@ -12095,6 +12074,40 @@
     "a385c147333170a4"
    ],
    "a": "EiWpbt3GZLxPYzZ41JoFj6qwS8FlOJxrapbRlGvTDDR0watb07ksxlYRqrKwak2cluPbQvE1ae2iGoyWq1GV5Wu+QlFUPq5um1f0kJPO7GQVciucXCLJwSN8X7MUXSrqU5+JBfVotobNc6rbZk/ojCsSOWXUoIfOU57OUZRqGL+ybSqD13A1xqZrWWM3nEwkOtGYuk2NlX92kJpsW68p1ZQoS/OVIkqbJEXTyB097tIrL1QRatKpqUXWHM/qEGyv06GtTwsXdOBJH5ZpGZ5s4YNSCq8="
+  },
+  {
+   "post": "ig/matvey_goshov/18089466848336490",
+   "h": [
+    "1f1f171273bbfbbd",
+    "4f5a33733a1bedec",
+    "0c2e1a72326aeef7",
+    "3c3c366c6c76fedc",
+    "7b787cf870787cb4",
+    "38b8f8d0d8dcdbdb",
+    "3f44441e1c1d9c8c",
+    "04806f6d0d8f8b8b",
+    "d0a7a6a687050505",
+    "c5d8c08203c3e3b3",
+    "ba38a060f134372b",
+    "36b161ea683c1f63",
+    "682362d0d0783cce",
+    "33b4f4e160f1f9b8",
+    "ebf1f5e7c3e37377",
+    "b2a2adc7c766673e",
+    "f2facecece66efb6",
+    "86e28a4e8ccecefe",
+    "c3e3ad4707c6c76e",
+    "c39195470786e7e7",
+    "b83232d0d0d8dccc",
+    "74b171d4f0684ee6",
+    "d0e6c0a8e090b8c8",
+    "7e8d8d941c1d1c9e",
+    "5c2d6cf8f27afbdb",
+    "0e2e2c2d7d3d6eed",
+    "0d4e0cfd7d2c2666",
+    "5d4f0e7a7a3e37e3"
+   ],
+   "a": "FjxRbaXTyglStK0p6jpdaaXFq4aUvJZN6mKVSjS9S1JSQC0tJNfJaLYfOj5lwOjCUnlKP62stKydeyuQaIzBIqZUlUcoAetRTLOpHLZeWcHYqZQXK049OFSWlFXqqSlyGifkkEgprUZWoqsdKZi0YPDdauO/ptUck2Zwiq+UVWqsF9ccsyDbwHxRSM+24pM+CD7vsVBPbr2xppM6bl1vxaZ/rKJbBlkJFvOQm2V0e6gYU9eKuUEmudpMTiV5mWZTzKhSVqvVRaoqobXVKM1GOppCnKWQsFWMRV0tTA=="
   }
  ],
  "short": [
@@ -12243,7 +12256,9 @@
   "ig/wedmydblya/17948595147091854",
   "ig/wedmydblya/17928608925220228",
   "ig/reel_flux/17992999125102896",
-  "ig/crugomem/18162811660525783"
+  "ig/crugomem/18162811660525783",
+  "ig/drakon_v_drakone/18084792392733127",
+  "ig/drakon_v_drakone/18115431593249102"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -12273,6 +12288,8 @@
   "ig/wedmydblya/17948595147091854": 13.4,
   "ig/wedmydblya/17928608925220228": 12.72,
   "ig/reel_flux/17992999125102896": 6.92,
-  "ig/crugomem/18162811660525783": 12.12
+  "ig/crugomem/18162811660525783": 12.12,
+  "ig/drakon_v_drakone/18084792392733127": 12.79,
+  "ig/drakon_v_drakone/18115431593249102": 9.4
  }
 }

@@ -55,7 +55,8 @@
   "ig/kloperisos/18118268648232843",
   "ig/reelvaultru/18135729409848249",
   "ig/playr.ok/17868943377692094",
-  "ig/tapoch_kaa/17998082421082275"
+  "ig/tapoch_kaa/17998082421082275",
+  "ig/dojiaaaaan/18113123729205282"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -113,7 +114,8 @@
   "8f8703230307c346",
   "397c9d9f8fcf8ecc",
   "d8ca080907ccd4e0",
-  "3d163a1b6f6d6114"
+  "3d163a1b6f6d6114",
+  "a42426ee58c8e0e8"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -170,7 +172,8 @@
   "ig/moatdipamir/17974645872221594",
   "ig/crugomem/18177088309484623",
   "ig/vr.zver/18152244589583478",
-  "ig/crugomem/18122435365806268"
+  "ig/crugomem/18122435365806268",
+  "ig/matvey_goshov/18138609754702007"
  ],
  "posted": [
   {
@@ -502,9 +505,15 @@
    "media_id": "18163798924445210",
    "link": "https://www.instagram.com/reel/DhiVKy-JZln/",
    "time": "2026-12-29 16:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/17998082421082275",
+   "media_id": "18141948304648323",
+   "link": "https://www.instagram.com/reel/Dhijlp_yz4h/",
+   "time": "2026-12-29 17:41"
   }
  ],
- "runs": 56,
+ "runs": 57,
  "token_checked": "2026-12-29",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -2821,13 +2830,51 @@
     "83c7c7c2c0e0e072"
    ],
    "a": "KNeH1DQHVHjIjNouyXErZ5XLYhR17Ixr1tCoTgujVXm11zosRvPMh6daWXWTym81jElZbqbKSGmzkoY9HJfqzJUxitQD5lI5bCW18kgVZ5zTMCllkMpOJcu4jFodoSuSV0dq6bUWVtJJ2bamy0pJM7CihUlYlaeKWFeWLSyp01O6EtOqlqdSzK1f6rBVXYuT2ikvUJksbIebR4W5JrWZ0JztmS6kxB0T9naZDWFjUrKMZTKyzZWT0mor5ZrGWnslMVNaqknVtEhrrpc1VAzLMzanZMmpOFvGrtMTJyFJmM5MfUkjb5C22GnYCkbHqdbmjRV7yxR7j+QWqOeU2VTEsi9NsLRMkVNktNbGzPOySQ/srpdwWYatMw=="
+  },
+  {
+   "post": "ig/dojiaaaaan/18113123729205282",
+   "h": [
+    "74f6561fcace48e6",
+    "ede6f7d998ecdcc0",
+    "6e4b6bcd9996cecc",
+    "33253766eccbe6f0",
+    "393597acede6f06b",
+    "597543f6fdf6f8a3",
+    "6e6a6977777b7c11",
+    "6c4ccaf37273fbdc",
+    "e6f6df1d14ac18c2",
+    "caecbebd39b99044",
+    "eebe59b1f8d8e67c",
+    "766bae6cfae6d07a",
+    "d999b1336775673c",
+    "5c1db095c3c66966",
+    "3931f9a387edeee4",
+    "eaee9fdd989c6c88",
+    "cecc9d9918104ca8",
+    "cece9d9c98304ca8",
+    "cece9d9c989c64a8",
+    "c4e7cbc58c4cb2a4",
+    "f2f7d34e4ecef2a4",
+    "daccbd9918f44ca0",
+    "eecc9f9b9c64acd2",
+    "cccc9d9998ec8892",
+    "eedfddd8ece85224",
+    "b197e7fef2e2a8b2",
+    "ddd2c1e2e6e2f0b8",
+    "736d274e8cd6acf0",
+    "c24e8e09925cd860",
+    "6226cfc3ccccf284",
+    "e92b4e9eee6c72dc",
+    "d6d61971d8d8ec98"
+   ],
+   "a": "fbmCchShaV61+FVha3MWnqtJxVFWrGK4okZVm+rQlW0yLKvjKx5UPDVZ1tOpu9csHZRqbgZDWz6poRXLk7BpXVozJI5Mp5N4KWHu0nVMmrtSU63kXLOhTFI+HGddxLEyT4OSeaWx6kfWtCu5Vm4cg3TUxfmqJ5Qn66Jp3K1j1imDfM3HpKzi20tmEr6tH1TxymQa41WcFl7uoypTUZyrTvTgipqprtU9Fnoph2pkMfQyuqtR0qVtWlYllc0OQ7foeGbGMZZKrbJWPdvRq+ZVWVY+rDfV2KotVTfcwihYpTQrTVSaqUZUNOa4VLGqTBWj2pvu54tbdUb1kpuzKL4="
   }
  ],
  "ready": {
-  "cid": "17932075137241188",
-  "post": "ig/tapoch_kaa/17998082421082275",
-  "caption": "POV: спрятался от дождя",
-  "at": 1798563371.9581122
+  "cid": "17932090725241188",
+  "post": "ig/dojiaaaaan/18113123729205282",
+  "caption": "Когда проезд в автобусе платный",
+  "at": 1798567168.2076375
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
