@@ -13,7 +13,8 @@
   "ig/sedonaboise/18021433943975050",
   "ig/koalanaklala/18036982589681045",
   "ig/kazinak2026/17961418356229144",
-  "ig/kazinak2026/18118627205048812"
+  "ig/kazinak2026/18118627205048812",
+  "ig/kazinak2026/18057968591565504"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -29,7 +30,8 @@
   "c08ee0e0381cce6a",
   "c88c0e434200008c",
   "8d8d97a889656767",
-  "527038b9cbe7604a"
+  "527038b9cbe7604a",
+  "c687960607a792c2"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -40,7 +42,8 @@
   "ig/kazinak2026/18440007046179034",
   "ig/kazinak2026/18052750151811022",
   "ig/sedonaboise/18405796720203248",
-  "ig/sedonaboise/18134583974307587"
+  "ig/sedonaboise/18134583974307587",
+  "ig/krugooc/18138844102706238"
  ],
  "posted": [
   {
@@ -120,9 +123,15 @@
    "media_id": "18197162437406746",
    "link": "https://www.instagram.com/reel/DhhXyx1ojzg/",
    "time": "2026-12-29 07:42"
+  },
+  {
+   "post": "ig/kazinak2026/18118627205048812",
+   "media_id": "18455713696130973",
+   "link": "https://www.instagram.com/reel/DhhlFMlKd2T/",
+   "time": "2026-12-29 08:41"
   }
  ],
- "runs": 13,
+ "runs": 14,
  "token_checked": "2026-12-29",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -649,12 +658,46 @@
     "e1e9f9daf9fc5fde"
    ],
    "a": "wSw5JSI4y1XMxjY1biWFuqpaN43s3FYrq1XWS6nUvelXoQkb1F6qpSJEkTNe0iVlTnzWTjG7u0lOu6XcF7WTZs2mbclSno1CMqlJSpW1nnXkzlpxlLJ9SedNyqcxqkd3axA0/8hlrQv2JA3Qs47mZo20MULEETL6LQ7akJGdTdbiakVXjqlGk60VklZ1O7L3zUxK03Jpt8KmF10llVZyrcneJJmhNNSqrE5LW/OULJ5dI6Eslrlj1V+mRGLDbD9a/h6xpUzdy7K3LLxMBAt5x9bRaas="
+  },
+  {
+   "post": "ig/kazinak2026/18057968591565504",
+   "h": [
+    "1e1c781a06274661",
+    "0323230707276621",
+    "8e4c0c0c8f8787ef",
+    "be3cb6f68581a999",
+    "48d03424a8a12171",
+    "6c6816909490b078",
+    "73e325c3d9a7beb9",
+    "819d07060760f0b0",
+    "dc6b737979b4f6ba",
+    "9767763638b8fdb9",
+    "67decdc9e9f5f6fb",
+    "67ec99d9d1e5e4f8",
+    "e6bc99d1f1e5e4fa",
+    "cdd9f3cf1f05e3b9",
+    "f0c0c00000a1b0b1",
+    "7ea7bf3f3cf8faf8",
+    "723e6eeedfdfbdb9",
+    "757dd9fdbe77ffb9",
+    "fbfafee771f4f599",
+    "5dc6c39931876a79",
+    "5ec2b3b9300e6a79",
+    "c2cbbb31836d6a71",
+    "cdcdde9ebcb0b6a3",
+    "171399732775763a",
+    "0f0e17c7e7e56689",
+    "99c7070607a782b9",
+    "663e1e4e66b7b6b0",
+    "7373737339b8b1b1"
+   ],
+   "a": "LIVLZWawlhqkSltTfaWzk0i9rsJtRT5aaEWkqpesFFqTeagOUJ3RQm69JBtRZVmtrJKTdnXDbilJfeFIkTZq6abRWTbsJSdNIeVCOpxaWLetGbHqJyVGxti+pUGYsk6tbd8xjWM10kHQuk6PI2mZ1daiopimIlnlS51uSaZSPakiVdiebmcl4phYhxns0rJUk3JPiZamCONsia9aRL1iV5lnt7BIbSySp0TETlmhs+JufZMeWEVvkZXgTCWySBvWrGMl3WMq2DoGtG9jcVy4oExZtrAHj0p+RxW1hcrW"
   }
  ],
  "ready": {
-  "cid": "18144123892584923",
-  "post": "ig/kazinak2026/18118627205048812",
-  "caption": "POV: ты ешь дошик в 4 утра",
-  "at": 1798530603.9318829
+  "cid": "18144134233584923",
+  "post": "ig/kazinak2026/18057968591565504",
+  "caption": "Когда играешь в настолки с друзьями",
+  "at": 1798534412.283859
  }
 }

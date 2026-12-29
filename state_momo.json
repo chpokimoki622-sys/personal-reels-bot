@@ -425,7 +425,8 @@
   "ig/koalanaklala/18104965379670958",
   "ig/kazinak2026/18121232104978852",
   "ig/bambucorne/18101725481444187",
-  "ig/vr.zver/18118495340580672"
+  "ig/vr.zver/18118495340580672",
+  "ig/reel_flux/18121648889043313"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -854,7 +855,8 @@
   "c89a3e1424a38ee8",
   "6479d8e030707c1c",
   "f9cc885819783a16",
-  "d2c37a7078581abe"
+  "d2c37a7078581abe",
+  "1bc9cc5a63dbb33b"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3612,60 +3614,23 @@
    "media_id": "18109505150382552",
    "link": "https://www.instagram.com/reel/Dhhdd-HihZN/",
    "time": "2026-12-29 07:41"
+  },
+  {
+   "post": "ig/vr.zver/18118495340580672",
+   "media_id": "17987389011132238",
+   "link": "https://www.instagram.com/reel/DhhkR-VKLfX/",
+   "time": "2026-12-29 08:40"
   }
  ],
  "token_checked": "2026-12-29",
- "runs": 375,
+ "runs": 376,
  "ready": {
-  "cid": "17962621029055818",
-  "post": "ig/vr.zver/18118495340580672",
-  "caption": "POV: оценил её парня",
-  "at": 1798530184.7357323
+  "cid": "17962630884055818",
+  "post": "ig/reel_flux/18121648889043313",
+  "caption": "С наступающим",
+  "at": 1798533796.5311732
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18121451474143571",
-   "h": [
-    "7148c48ca4eb8fde",
-    "bdb5aa6ac287c797",
-    "5e5a31357143c3e3",
-    "5a15357143c3e793",
-    "b2a56d45c3c78e3e",
-    "a36968d287c79f3e",
-    "666aea878787337b",
-    "4650d185878e2666",
-    "46d0d58587862663",
-    "c4d5d50d0f8e66e3",
-    "2baa1e1f1c5858fb",
-    "d7cf9f1633befc79",
-    "2486830306021207",
-    "83c1c0e0f81ece7e",
-    "993016060687c686",
-    "6705db36ef6d3ebc",
-    "678d5b37ef6d36bc",
-    "2a4855d58d8f8e1a",
-    "7ac8d5a50f0f1e18",
-    "da8da58f0b0f0ce6",
-    "c895950f0f0e66e7",
-    "ccd5d50f0f0e1a98",
-    "ccd5950d0f1e1a98",
-    "4ad5d58d0f8e26e6",
-    "dc3123674da4f7ff",
-    "6855d58f8f8e1e58",
-    "95abab1a171c3c30",
-    "ab5257143f389898",
-    "9616177970787ddc",
-    "757571e18fc8c891",
-    "b1b33322f4908003",
-    "a3222262e4000006",
-    "ababe2c23e919022",
-    "a6ae8ebeba395db5",
-    "4892929fd7c78f3b",
-    "593918b553913327",
-    "70787879f1c3ccca"
-   ],
-   "a": "knBpj65pdVNchFF/mq2panVVlWKqM02WsiExVpKIKa/adrSc63kxY91O2FQlmaqrTmJRenqVvspUFaWoWtMlTUbKKDVhNd6qybq9RTFXHM/HVGYllN8ZeOqWJq/xZIrfZhPZvOzqImWfUuuAlU6wOwfV60yY+xUttta5Gk5HbaxLnaZwE9JNZOpOpeWXI0raliqcoiXKaVXcIp3FJw/JUjJNKalZxJRSuaWSqkjVbFoWL80ujrkzWnMEBtXpCtBHt5Bo/aOcmGNnDVuRZm5OOiNZJStqH7mFrGtp0tNGjjkxxpa6WshnOZ1VI8XirdxzIxzN4bBkS0Pamiy1o3FytZpKlqI6UU2lpg5KgxV9TtchtZw6kjR4ymrqJVWZnTPL2CRsmpM1NRs="
-  },
   {
    "post": "ig/kloperisos/18109167863636145",
    "h": [
@@ -12018,6 +11983,44 @@
     "3839b9e9e131999b"
    ],
    "a": "18skWVK21YYr1dZ41Hmq0BUjEW5Wkau+qRVNXZZwxsY0kcupHCa6nCl31GCFmVni5tRYa7fR6inUlrbqWSXL1iRYmSUkMgPZGTd4mGtNlcdquKpyFE/VqNYwaxJh76uWlmArVVmtUxuqpp5ZaqbkXcrMO6JUuQcXrmlZzCTOW52JcpQxS3JurLUXEqnGy+loJaJJt7aRScBzdfvMpWZsrBiZ8mKRtWZVKTJOSr2s02opyVY6jJe2xa2OMaF7XpapUoapcVRX7LqjRamZVCy2ZCsitJwscVmNdpK5fdVEKYyKY20xqtNULlJxqhpVbYpS"
+  },
+  {
+   "post": "ig/reel_flux/18121648889043313",
+   "h": [
+    "86c6d796e6ee4b54",
+    "1d89aa1acbd994b0",
+    "8e8cac07c3d99331",
+    "0ccd8d8be7d3d393",
+    "731989cc8c8ceece",
+    "378bc6475cc8e8ad",
+    "3f8fe7464271626f",
+    "3f8fc667477371ae",
+    "3e6949d9d96272b2",
+    "9fb0acac6839b2da",
+    "e04f1fb0a424f4f0",
+    "0d3f306cec6cecbc",
+    "8e5ad2f2fe9a9b36",
+    "1e96b4f4b33b1a6c",
+    "acecb1f3321c2de3",
+    "3b39ffe726b41886",
+    "531bceee2ebc3182",
+    "f637b2dc4c6c7911",
+    "99f967a616d84c17",
+    "6cfef31bcbaea693",
+    "9c0cfe33db4b4e06",
+    "d1a3278ecc964e7b",
+    "4f5c1c9d9c367b33",
+    "470e9cde569ffba4",
+    "0fcece5fdb2db5f6",
+    "e7e747471f46469a",
+    "d373d7e107c77249",
+    "693ba3d313c79ad4",
+    "665be91c94ce1620",
+    "6e4ce919d9ec4c50",
+    "fd2fcc7d59ec5678",
+    "ba4fc96d1cfc4eb0"
+   ],
+   "a": "nT16zirPlTh1YCoOWp2lswpX4azmQR4jCstbXCrGVXmMlfK6QTmv5rIPxa9VsC5TWhwW4acCSSGZ9BKaNl1F7+lCWawSWlaZufCtRlKvqXit0RYHy3gpZdZat7ZKVatycw262e1goqZhUVbtuiin1qvUUtthNGpJlSqrnNrULSvpeFRjtI92vFVkq0Mqqlbe6jGFomYtSvnS2qmVa22pbDY6x9W6p6gcFCMdlmMOVRmeZiqTY+6UzzrIz2ZKl/UwZOKVDC1SK+3WDFYXm6et0mVkqz9W7dbYzaKMXYNepq9cVV0i4szO17SiWyilGUdWJcaEuVNas6Q="
   }
  ],
  "short": [

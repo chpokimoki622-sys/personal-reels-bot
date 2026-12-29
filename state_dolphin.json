@@ -393,7 +393,9 @@
   "ig/gorilla.memas/18238015723332247",
   "ig/gorilla.memas/18113509484339968",
   "ig/gorilla.memas/18124258847087864",
-  "ig/gorilla.memas/18421622191090645"
+  "ig/gorilla.memas/18421622191090645",
+  "ig/koalanaklala/17901235311616641",
+  "ig/koalanaklala/18023446595986093"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -789,7 +791,9 @@
   "f0f1f1b03571fcf8",
   "65b5f4f8a83cd4f0",
   "89d9ded9d9dbcb69",
-  "e4c0a3a1a4cdc5e6"
+  "e4c0a3a1a4cdc5e6",
+  "60f2230ceac2cce8",
+  "e0e05c544c4f9ad0"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1156,7 +1160,9 @@
   "ig/reelvaultru/17973912321231061",
   "ig/vr.zver/18125078222085696",
   "ig/moatdipamir/17881931724650791",
-  "ig/moatdipamir/18126704983994011"
+  "ig/moatdipamir/18126704983994011",
+  "ig/koalanaklala/17901235311616641",
+  "ig/chamel1x/17915431464599925"
  ],
  "posted": [
   {
@@ -3336,80 +3342,27 @@
    "media_id": "18171217222494689",
    "link": "https://www.instagram.com/reel/DhhdsHqCfwx/",
    "time": "2026-12-29 07:41"
+  },
+  {
+   "post": "ig/gorilla.memas/18421622191090645",
+   "media_id": "18152022241584530",
+   "link": "https://www.instagram.com/reel/DhhktA1Kopw/",
+   "time": "2026-12-29 08:41"
   }
  ],
- "runs": 374,
+ "runs": 375,
  "token_checked": "2026-12-29",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18121935772946617",
-  "post": "ig/gorilla.memas/18421622191090645",
-  "caption": "Когда пришел покупать айфон",
-  "at": 1798530407.9881048
+  "cid": "18121949392946617",
+  "post": "ig/koalanaklala/18023446595986093",
+  "caption": "POV: ты снова без третьего завтрака",
+  "at": 1798534220.6016672
  },
  "frames": [
-  {
-   "post": "ig/bersokrug/18135447280698570",
-   "h": [
-    "37261437679c1032",
-    "c191b33211738e9e",
-    "20006163eb999997",
-    "06070d0a9e3e3872",
-    "393c3767e5256dda",
-    "f2f1efe6c7a74ecc",
-    "108868316064c6cb",
-    "8303534645891939",
-    "430163a3468c191d",
-    "32d2921c1c386b86",
-    "9943c8261c786cc9",
-    "cca0ec86071c94ea",
-    "e6b0f6cb232e6963",
-    "1a392c397062e1e1",
-    "0d9c93b69eadec4c",
-    "3339e6ccfcdbd998",
-    "e4444471193564b4",
-    "9113168c69d19192",
-    "5191b8363d393163",
-    "7464e685074d0b8b",
-    "d6a4ea8f0b1d1933",
-    "d6b4e29383070f9b",
-    "ceb464e691070e02",
-    "ced464e695034e1a",
-    "deceb4ece791071e"
-   ],
-   "a": "KDJEurpdwM8vdbUNmrpqMWdlTtq4sE9GNymxzZNzT627lZAy2IaKxCdxb+nGapiNuZC3deMNI6nO8nf7uQXmrJluTrGnZH6Zzp6YJUj1Z7O5jEhZplp2pu2KnB1Ya2uVhvKzVmflTAoWjbl1ZLkTbsixs5UlX0U1SlrWkrGlmOpZbaaZSJmsVrIlU0zwEyeJW3HOKpwVYcUjLZIoTMaZympzZaWYmpK02A5LSl9Mtve1tTInbkr7mf6UImOVmmpdWag="
-  },
-  {
-   "post": "ig/kloperisos/18398359015226732",
-   "h": [
-    "f8d8f8f0eea3a58d",
-    "99999bbb8b8b8111",
-    "d8d899b989d3e1d1",
-    "c9c9c9d9c9c9d0d9",
-    "dbcbc999c9c9d159",
-    "dbdb9999a9d993d9",
-    "d9d98999a8d8c1d9",
-    "d949491345c9c1c9",
-    "de4e4e1e4ccccece",
-    "961919a5e34f3b59",
-    "824161034b8f93c1",
-    "828145070317dfcf",
-    "82c12507031cdfc7",
-    "92988d86631353cd",
-    "262c0627678f87f3",
-    "12105327278f83e3",
-    "395c1633a7cfe3f8",
-    "1a9825c7713ce6c6",
-    "389c065397cbcdac",
-    "b09cc6973783cd6c",
-    "b09c86873783cf6c",
-    "d8d8f4f0a6a3e78c"
-   ],
-   "a": "xN1zXE6rmpCnZjlJRMe8IKZr0pFT/Usy5qotWaiUU+et2tKWrbKluRRLOUwyg+0ey0Jz8oxNLWXKObIdHc1sS5uUNSuiMsprbMuKo7EUtDZVbmlZlqJq1F3WdKHKcktLlNapOAZlVbdpa1mripY23GVQS7e0bNdaWpXJa1a2+taVMvdILaVKI6nGFrnxOk83Io1FSkxHV4an6Ep4KUa2iVYtORnLVOWixso="
-  },
   {
    "post": "ig/krugooc/18135189754899670",
    "h": [
@@ -11824,6 +11777,109 @@
     "bd38621a3a3a3b39"
    ],
    "a": "UzrRzKazVgrZ7EpTRi5w05EmLi+10BcvaAULWxNeRKnaVlYlVbRuCEbTsT3Yymx1k6mpzBqlVvnZiiVWSeBXBSctm0rU0J46Lb2oLGslkppsFbO0kZpO5Zt0XkgWk6kxZKOtTlM4SoGltpPsTHGnS5Y2lsttHtlkklyktG3bbCuzlvShLdU2Ymqbk572bGmzWzWUDKdCpWdQvtgfLmm3ykixrR0ybe7FEyvJkFFx5tanTvGMAjeVXMiRw2pPLymVkEUVMhFZSlTqvqqqnEJnMJFaSGWkstOqVdS2j5qTqWxnpExf1gE59JpbhYltlnthYrW2qtlT5KxZSalVPFOJ0mqn2m40dOeoSoPJeZB0bgu3x81eaFpSqabwt3blDlkholyz4gV9SBpIrZPGJz2Uukl1bqozpTlVHWMZx6aQVTVT2b7KwwWjp5z+O7bGjSW5ud5nrZtSWg0lZ6sp3N6nqFFTLkOMjlR1mSjJsmYaKWsryuO0kh1Bm1XBqjy6DsmoqlVblg=="
+  },
+  {
+   "post": "ig/koalanaklala/17901235311616641",
+   "h": [
+    "f9c1fc9989d3139c",
+    "f961ee8dcdc9998d",
+    "f9e0cc8dcd4b9b9d",
+    "c1660c8dc90b9b8c",
+    "e10c0c8bcb13938c",
+    "e10d0e8acb13938c",
+    "e1850c8acb03938c",
+    "7c708e86c4a58989",
+    "78608e86e4a58989",
+    "70648686e5a589cb",
+    "704686e6e585c9c6",
+    "748686e4a589c986",
+    "4686c66485898186",
+    "c38da1e327138e8e",
+    "8b898b4327248e8f",
+    "090d2163a3028685",
+    "07cba6a686ccc8cb",
+    "07cba2a6864448c9",
+    "b40786e6a684ccc8",
+    "9407c3e6a68cccc8",
+    "9323e1b3b2c646c8",
+    "11a0f1d1d1636664",
+    "49a1d1d1d3436565",
+    "4dc1e1d9d9632332",
+    "4a81c5f3d2c24765",
+    "dc1783a6e6858eca",
+    "be383c5f4c2d193c",
+    "9ecdc91b73551418",
+    "36e6e7a668b4b0e2",
+    "0703670623030313",
+    "c3c3c38727434562",
+    "8fc98b832673d5d0",
+    "878b838326735170",
+    "878983c313736838",
+    "c7cbcbc327335570",
+    "0643070603030343",
+    "46c6462717d2d0e5",
+    "b4f1d189040c1c19",
+    "b9f0c88c90160e19",
+    "b0b1e18828341c1c",
+    "7674e11118213c1c",
+    "0646270313030747",
+    "c5cdc98317d3c2e0"
+   ],
+   "a": "mqxvFVOZeeK6KqTWtFRpKluhnVqq9Geh1x5ozFlLlqayJR0TrYKsRFPxkl5tK6iwUldWbFuxUmGtYq2xUkakqlJ97UGttlMtqbG4Y8SO3UiuNrYsW4PnWlRXvbB2ZlEOJtsTkq5llWBpHcmYNFZNR0qVpKrWROtS5bcqkqV5SkVUn8LkqUKxPU5GaUsRNdSwKU5I/fVCLJSzi1M9rqTPSkZlvLaUShtts01FNw6volBciZGWI9XaalwapU1t8UY5imY1D1nZrCgzl3fW6k2oL0V0lbF003kykIwqA7VSU1x8E6+pWkOkGXXNzyk41ptta5mkaWbWmY5ass3bNm1Wg+o0JSMwzaaVb9iNqnKlvG7VrNu0VFskkpvFXWpmkJJr1apLszp0nEXr01diQqUoNbVIK9xIF8yrk3KUpqQ5qlJJtz2qssnENKVQUVo4q7xViWXrKSJY"
+  },
+  {
+   "post": "ig/koalanaklala/18023446595986093",
+   "h": [
+    "a4b4b6a686cecf39",
+    "e534b6a686cecf3d",
+    "e434b68686cecf39",
+    "e4b49686c6cecf59",
+    "e69e92d3c2cecf18",
+    "f69e9bd3634f4718",
+    "f69edbd3436f4f1e",
+    "b69e9bd3c3cf4f58",
+    "a41e92c3c2ce4f58",
+    "a534b6868ece9f39",
+    "b61e93c363cecf59",
+    "f61e9ad3c34ecf5b",
+    "721e1b53434f471a",
+    "721e1b5b434f471a",
+    "721e1b5b6307475a",
+    "721a1b5b6327475b",
+    "f21a1b5bc367c74f",
+    "72165e93c343cf4f",
+    "e2341e92c34ecf4f",
+    "e6349e96c64ece5f",
+    "e634bcb6c6ce8e5f",
+    "e6b4bcb686ce8e5f",
+    "e63c3c3646468d85",
+    "e630191c1c4c0d0d",
+    "e2623c3c7c5c5849",
+    "ce6c68783cdc5859",
+    "dad8d8bcee6c2c35",
+    "c0d0cec301232304",
+    "d0f8c6c301333344",
+    "c0b0ce870333334c",
+    "c0a8948e0763234c",
+    "d088a0860763634c",
+    "9088a0860663674c",
+    "f08020860643634c",
+    "d08028860643634c",
+    "d000a0860657634c",
+    "8000e0060657c3c4",
+    "0840e0060797c3c6",
+    "5040220ea7a1c38c",
+    "40e0070ba7a1c38c",
+    "c825078725a1c38c",
+    "60250b2725804304",
+    "25170d2724818316",
+    "261b052224898316",
+    "328d256264a88317",
+    "1b1405a324a88197",
+    "1904456364288893",
+    "954243617420a812"
+   ],
+   "a": "qHK1LJOMbWNMU/ao8eWZaqXNk1ZIrUa7UpDtTllVky6niqxha9VJurYkW2Mk3uowpZGTS21Lzr5Tca1OrM3LtNOyZElSW6W8q691U0l1pMtJZrWcO3NSuE5nJ43cspY0qEpJdVPDLLEk5VpJrZo2lIYnpYxbJ+nT0gZ1NlZL6qlLqSzVlFTZtgW36d1kLpbSkmpGtaFmas8ZqrX1SmWZW8bnuJmp1FITZH2Eb6lmUpmrNqVBWNqWBErD9h1ZK6MUZ81Y0qz0lqhbB0m5ktaldm+pFHGT5qeaSFXMyrMiI6lcV3KM7ZXKYzLLCzW1YNPmEr6tUCFHJznc7MZCKZ22TVon1UqItVJJJ2tImaayrPxSV1M2a8ktrJRBWV6msbYmTay1UjNbTK3khlLpG2PkXrEiGa3sNraYSyYCQ/Wvqc8stJZxaUyWs0vJyW92Bj1hhRRKl3npSRpSVZamrFlx5TdsW10uT6272Sr3JlKZrU5XJ1LhqVqsLEyXraIbXaQy41w="
   }
  ],
  "short": [
@@ -11941,7 +11997,8 @@
   "ig/krugooc/18144794428729287",
   "ig/bambucorne/17891705436504972",
   "ig/bambucorne/18141350713740943",
-  "ig/reelvaultru/18119869076139532"
+  "ig/reelvaultru/18119869076139532",
+  "ig/krugooc/18492329119115480"
  ],
  "short_s": {
   "ig/kinodavalko/17956930686036296": 13.46,
@@ -11968,6 +12025,7 @@
   "ig/krugooc/18144794428729287": 12.12,
   "ig/bambucorne/17891705436504972": 11.91,
   "ig/bambucorne/18141350713740943": 14.07,
-  "ig/reelvaultru/18119869076139532": 13.09
+  "ig/reelvaultru/18119869076139532": 13.09,
+  "ig/krugooc/18492329119115480": 13.79
  }
 }

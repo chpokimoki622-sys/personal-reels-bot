@@ -49,7 +49,8 @@
   "ig/sedonaboise/18003246000019847",
   "ig/sedonaboise/18118987052070353",
   "ig/kazinak2026/18022423874929627",
-  "ig/kazinak2026/18118637035999848"
+  "ig/kazinak2026/18118637035999848",
+  "ig/krugooc/18492329119115480"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -101,7 +102,8 @@
   "1f1979e8f878727a",
   "f1d6accccc683868",
   "594820149c048e56",
-  "ca99b09694888ccc"
+  "ca99b09694888ccc",
+  "fc6ee7e3c28684e4"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -148,7 +150,8 @@
   "ig/wedmydblya/17920359843282245",
   "ig/sedonaboise/18046857605640680",
   "ig/kazinak2026/17955503547037526",
-  "ig/bambucorne/18141350713740943"
+  "ig/bambucorne/18141350713740943",
+  "ig/krugooc/18084511550727662"
  ],
  "posted": [
   {
@@ -444,9 +447,15 @@
    "media_id": "18088508342415532",
    "link": "https://www.instagram.com/reel/DhhXsibolCN/",
    "time": "2026-12-29 07:41"
+  },
+  {
+   "post": "ig/kazinak2026/18118637035999848",
+   "media_id": "18040021607914696",
+   "link": "https://www.instagram.com/reel/Dhhk_joKH49/",
+   "time": "2026-12-29 08:41"
   }
  ],
- "runs": 50,
+ "runs": 51,
  "token_checked": "2026-12-29",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -2533,13 +2542,46 @@
     "f1b173c10131e9e1"
    ],
    "a": "0+TG8/YcqwRcc7Hc02S1v9xU7OYmKlbV+zHa6zcVyqozzW1jseSrG1Trz24aYzbZrS5TFVyqq+W9XsYx8qIammVMjOZWY2s4hZ0+alR0qxlYkiZNFaO1akyVC43tRy2lshlZcsdJKpUX18hiMZ3rjEiCpCmx3VJ1JbK3SuQ4UtJaXywn6cypAhUKDjVT2G20llO9rGpvT5asfTKtsymk8UoOU8pbotl2ZUms81e7i4Sk+HoVk02prhIeLI3aYnaboZXR7Daa6UWpZUZaUCoxt8cYqsPXcmmOpG3dkiw7yYQlMpLUWaFW+lvHuRVeq21s3JNKuqQ1"
+  },
+  {
+   "post": "ig/krugooc/18492329119115480",
+   "h": [
+    "3ecce139b035644c",
+    "ffe7f3b1c3e3a444",
+    "ff71f1b086e4b991",
+    "ffc7e36365b190e0",
+    "ffcfc3e34da5b1a0",
+    "ffcfc7e6da426141",
+    "ffe7e3f226668181",
+    "fffff3f1f91b99e0",
+    "feffefe3f31a96c2",
+    "ffc7e3b236a6c3c3",
+    "ffc7e3323686c343",
+    "ffc7e3f01485c343",
+    "ffe7e7a4c5e3e303",
+    "ffc7e7622a82a141",
+    "dfe3f3722682a1a1",
+    "dfe7e3726ea2a3a1",
+    "dfe7e3726ea2a1a1",
+    "efe773228292a161",
+    "ffc7e37326a68381",
+    "ffffcfc7c45c032b",
+    "ff9fc7c5dd454343",
+    "7f9e8fcd95454303",
+    "ff9f8fcd95454303",
+    "ff1c9f8b994f1707",
+    "feffcf6767848583",
+    "1ecfcf4703129e0d",
+    "e06030531307070e"
+   ],
+   "a": "qUK0udSe1G4jlW1rsgA6o6vu1R2qbxcyLdDWJaJGWZyWVcuoSdISYGTOMqiJGVa6hJRr0FMlnBqcVEK2aUmtldYsY1obTcz6tbXHSjPVuGJJgaadU611SlpE5TFfuS5dxKKTMu5qaxUhXYY3sYrYak7VZuF1U2sMVLEqddVKqp10RqCwjExbq2OV07eZ7ya7ZebcUCut6lJVaru9pjycCcPkP5/kmDlhrgbOmmNTOeWM3nZoUyFJ/aQUK6N82fsmRbO4TFV4bKabWUSjmhhkFJaKrbXSRw=="
   }
  ],
  "ready": {
-  "cid": "17931939612241188",
-  "post": "ig/kazinak2026/18118637035999848",
-  "caption": "Когда перегибаешь",
-  "at": 1798530556.3533535
+  "cid": "17931952869241188",
+  "post": "ig/krugooc/18492329119115480",
+  "caption": "Когда я не умру чмом",
+  "at": 1798534361.1924262
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
