@@ -399,7 +399,8 @@
   "ig/koalanaklala/17910794457354640",
   "ig/reel_flux/18151630450583216",
   "ig/gorilla.memas/18003600483107569",
-  "ig/sedonaboise/18133868450514230"
+  "ig/sedonaboise/18133868450514230",
+  "ig/sedonaboise/18151243969586937"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -801,7 +802,8 @@
   "d8b6377f6d6bca6c",
   "8c0e06730b23232b",
   "e1a1a6363999c8e0",
-  "1b5bd5c1d3bc7c58"
+  "1b5bd5c1d3bc7c58",
+  "e7c3c36ce4e4e664"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3391,57 +3393,27 @@
    "media_id": "18132700088295811",
    "link": "https://www.instagram.com/reel/Dhh_3CnNbXV/",
    "time": "2026-12-29 12:41"
+  },
+  {
+   "post": "ig/sedonaboise/18133868450514230",
+   "media_id": "18066424295552775",
+   "link": "https://www.instagram.com/reel/DhiHRx9xDtF/",
+   "time": "2026-12-29 13:41"
   }
  ],
- "runs": 379,
+ "runs": 380,
  "token_checked": "2026-12-29",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122001424946617",
-  "post": "ig/sedonaboise/18133868450514230",
-  "caption": "POV: бабушка показывает смешной тикток",
-  "at": 1798548533.3060944
+  "cid": "18122017258946617",
+  "post": "ig/sedonaboise/18151243969586937",
+  "caption": "POV: твоя мама оценивает треки",
+  "at": 1798551964.8714862
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/18118233671231756",
-   "h": [
-    "3de76e2fdf5433a3",
-    "3c34ac6d8cc67463",
-    "3c343cade8faf2b3",
-    "56665859e9c9f971",
-    "57466c58d9dbf3f9",
-    "56666d58c8d9f9e1",
-    "74664c58284dd5d5",
-    "2870f9d920a9daba",
-    "387870dacaa8e8ba",
-    "64664e1892dbd9d1",
-    "16666c1892cfc9d1",
-    "16664c18e4d57971",
-    "56464c58125bdded",
-    "64602815d373f0e1",
-    "64602815d5f3b292",
-    "6460695ccef2b292",
-    "e86849b6f4f9f0d4",
-    "a3a7c6b5256979b4",
-    "9d993826336de8ba",
-    "f686c6e3c796baab",
-    "f787c69f0f0ff367",
-    "b7a650589919b090",
-    "af4fad8eced6c4cb",
-    "ae2eadd7f7fdd998",
-    "6e4fecc97b79f45c",
-    "6c0e496deb3a3d79",
-    "4c4d55cbdb7e7a78",
-    "535b4be2f3e26444",
-    "591397b578f8f158",
-    "51cb8c6baf3d3e1b"
-   ],
-   "a": "x7EcS7SUw2gxlygpxppjNbFKzKNnNIyOPI15K4N8xHYl1nMr6+VGypyVw6pGijF1bDW5ro7rs8IMvkeSOGkWXaWSpEZom4ZU57ZzyyxFeSvHlpyUY2qelTlpxVZO2WMZnCqWJmPraVnSpiVjZhqx5d44rXXaqriCoX1Ou71F9Tyamkh1pjo7xSmGhPYURTqRLLlDNuNGGau2PUqsUuLJuDRFpJRY6a9sKoeVUsmqNLUtRtqp1Va8++OiZ0TYWietdhOtapSFa7LUbj+WWKsrWcbkpFYWs5lMawu1484uaUw31VqqpGjTl6vSXQ0="
-  },
   {
    "post": "ig/kloperisos/18115922495522431",
    "h": [
@@ -11977,6 +11949,53 @@
     "7b9b06a480cf085c"
    ],
    "a": "LNNTtJZKSjZVa5axWxU2K8m1vF6Yi2RVequuVEXnshQWQ7mK2Hhps5dEo9IQujplwWRlKzTN2lJ7M44YRuE5hWoqsARTi4laittVoSdS262F0gQ3bciigzEthm5ptpRZ2ioy3JJxbHXZkmeZ5+0lVZqlWGqTGqbiadVXBqmhlmqWtCVxapXVypKKlTVqsfh210pzrdE6VaRYU60pUuw8i+u0G2OKWSmlkgIt27JsTlWl0jrZQzUpMZzKxG22akipZ3VWkuQ02doyVdsoHlFLrrVryqZqEdvsC+Kk0HU1q8ydNn5tmpWkSp300yqWUimdaVK0Zny5Y6lZvZdaTZIyo6RhUrfaVa3mHatSHbasdzOueKlKW5VUVTRrSbYpVZMtjfRwao9ZWMq3Vm2VSamRxC7b0jAxx22NantNhrZoYrRYMbXLGzTWwq26LdVSZLCqKdVLrZJSsC6pyFs3a41dUoJ5ZGp7xq5UUWGytWStSV+8Wt2boi1y9p6laU2cqky1klGV6m6dkpvdqC5lYD2r2lbKr3TRqUFLtqvLlks2VEopj7SVhWSuZEmVUamaSqfGbSyQ2XKbljSpxEmLGjtLZpGkakmRkEplRLK0RGOLlSplmfdU2uoVU8z6"
+  },
+  {
+   "post": "ig/sedonaboise/18151243969586937",
+   "h": [
+    "98c0093d68682539",
+    "9199c9e69252f2b6",
+    "9391d366d252f2d2",
+    "839393f2e971596b",
+    "a5b1a9cee4a6f6e6",
+    "93f3ab697c786c29",
+    "d1d993f0e975797b",
+    "e9ad99f97955796b",
+    "77362c6c7c282c39",
+    "9ebc187979547969",
+    "737737d2f9d1596b",
+    "9c320d7c3c2a3c35",
+    "072933f2e9a95353",
+    "8f1931f2eba9d352",
+    "060d0de6b652f6b6",
+    "030008697c58692d",
+    "0f07073c3e3eb495",
+    "27c25a797c74693b",
+    "2ed662e5d2f2b6d6",
+    "073b69e6d262b7d6",
+    "b3b9296c7c682c3d",
+    "6339397974746929",
+    "73396de6a656a6a6",
+    "74ce1af97955696b",
+    "7e5f4d3c3a3a3494",
+    "2fc357343c3c3415",
+    "339ba366d272f256",
+    "0e235b7975546929",
+    "2373a97c74382cb9",
+    "36466673d2aaf2d2",
+    "01060af9f9546929",
+    "f0e0c97c7c282c35",
+    "d1c1a2f2f3abd252",
+    "878c9959f955796b",
+    "848c8c7c743a2cbd",
+    "9d8d1af974546929",
+    "1d85b4f3e9a8db53",
+    "293519797c547929",
+    "6b4ccc697c546929",
+    "01000d7c3c2a2c3d",
+    "7110087c743e2c29"
+   ],
+   "a": "WX/3xJg6YxVa0bbSyTlgo7dMQD0sw/KajWpzsWyGlx5bcUxLtqYjX05KvWWpuE47c0RcnsPopAP7RCzi08wWntkx1hVh413rWTrOxrIkoxMeTEmbWlW0JmlVprhWo7hcSqGT4zTZWmdpMrdISLW2lpEb7bVW5qM4WJNYZbFYTpu3ktskLs9tdlLip4UsTRIfS6nlNspGsjqlolZKhkVrljzcWMUVOsE0bEG+4qxLQ7XaTmS7rEOUlJt5O8qsBBdeWXGutramY9/YCq1xob1KA7VG1p+rOVTDqqZJi7YcM3LkNUrj1c6ZuVCipsYpZdubtExLnZRjpTJJz7S5tmJbHUijsexW3ztlRXWzykyMNhZLO8XMtuORWm7FbidRGLSSC9HlRiwtTeCzSG6DvAxTH1u57CQNU7Q8WYO2yENnK1o="
   }
  ],
  "short": [

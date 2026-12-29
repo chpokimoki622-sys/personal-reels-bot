@@ -16,7 +16,8 @@
   "ig/kazinak2026/18118627205048812",
   "ig/kazinak2026/18057968591565504",
   "ig/kazinak2026/18631204570049608",
-  "ig/kloperisos/17936624865167854"
+  "ig/kloperisos/17936624865167854",
+  "ig/wedmydblya/18023727038744607"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -35,7 +36,8 @@
   "527038b9cbe7604a",
   "c687960607a792c2",
   "3096361d3c30b02c",
-  "f1e7873e76746633"
+  "f1e7873e76746633",
+  "45053eb597164919"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -48,7 +50,10 @@
   "ig/sedonaboise/18405796720203248",
   "ig/sedonaboise/18134583974307587",
   "ig/krugooc/18138844102706238",
-  "ig/kloperisos/18514238224097382"
+  "ig/kloperisos/18514238224097382",
+  "ig/funasta02/18141362449671965",
+  "ig/wedmydblya/18426038905087312",
+  "ig/koalanaklala/18114465740219828"
  ],
  "posted": [
   {
@@ -146,19 +151,31 @@
    "media_id": "18099762485186207",
    "link": "https://www.instagram.com/reel/Dhh5jljP5ZC/",
    "time": "2026-12-29 11:41"
+  },
+  {
+   "post": "ig/kloperisos/17936624865167854",
+   "media_id": "18100843940161433",
+   "link": "https://www.instagram.com/reel/DhiAYD6NyXu/",
+   "time": "2026-12-29 13:41"
   }
  ],
- "runs": 16,
+ "runs": 17,
  "token_checked": "2026-12-29",
  "short": [
   "ig/kazinak2026/18115986455579460",
   "ig/kazinak2026/18009305657969300",
-  "ig/koalanaklala/18034907471876692"
+  "ig/koalanaklala/18034907471876692",
+  "ig/moatdipamir/18034242788831734",
+  "ig/wedmydblya/18136575733876767",
+  "ig/vr.zver/17963238147291664"
  ],
  "short_s": {
   "ig/kazinak2026/18115986455579460": 13.4,
   "ig/kazinak2026/18009305657969300": 13.19,
-  "ig/koalanaklala/18034907471876692": 12.5
+  "ig/koalanaklala/18034907471876692": 12.5,
+  "ig/moatdipamir/18034242788831734": 12.88,
+  "ig/wedmydblya/18136575733876767": 13.19,
+  "ig/vr.zver/17963238147291664": 9.56
  },
  "frames": [
   {
@@ -779,12 +796,44 @@
     "e3231e8736e7fd36"
    ],
    "a": "2Fp8ykukvDaVyWp2nMu3LGyz2MXjNFm6bEayKkuVTDqUpTpCS/WljFpcu6pTeZA0xNZnGyvlmKYnTZa2TLNbeWXmqt7b8FjPMqlJOuZUnVhYjW7is1dNvbKsWFKu2lotp85eSamzrgztYMJ6W6WkF3GrWOWN0rdpUt4vt1S1a00qxZr2k5JKKSmcVKouaeK1PFmnVteUksimIE21km2lzW6TkVqTUk81WOC0Q2qcjnJLDZV/WhH0JI3aYE5rtcpcHaN1XK3CTkfLJied1OpK3SUvquFY0JIu5Qra5SR1O57RdCqpVlItf+moNNUdY6YwmRhq22mwioaaS2U89dGymk1lyqA="
+  },
+  {
+   "post": "ig/wedmydblya/18023727038744607",
+   "h": [
+    "5808381a26e08183",
+    "03633131c1c18010",
+    "0c29c199f945f121",
+    "21212186bef9d1df",
+    "959091929093be6e",
+    "a7a3e2c26242f232",
+    "6464642cf8bc0c28",
+    "babbbbbb9afc3e86",
+    "bbbbbbbb9b9efe0e",
+    "ababbb3bbb9bfc7e",
+    "7a6a6a2b2a33fef8",
+    "a4a4a4a6e4ee7cec",
+    "292929b92939e929",
+    "2b3333330f010101",
+    "193938b82f3b3a1c",
+    "1b19292303139090",
+    "d0f1707078f87979",
+    "1f9f8f8d8d8dcdcf",
+    "f99c37711c5f0f6e",
+    "f0f0f0e06088cccd",
+    "b2526b2bb75fcf8d",
+    "3e3960280c19b0b4",
+    "0b0387868646e1fd",
+    "1522e7a78f9fcfdf",
+    "6f6a181819780b1f",
+    "e8e8d894e0612564"
+   ],
+   "a": "mFJRpapQairTHDS1xcm7TV6ao3bqMVyjJU3bGCVn6nQ3s2maVGfqnZtEz5oWVlwqCs13UKtpMffLm7U1SUKJ6fZUluqZVyqp0ZBm7WodrnaWm1NJDXUpNaKL5bbcXo5oS1dTsRXppb4SVazOQ6oKe7QIVWWsOmPVog4+WZCmWZt0Zuk9MuKHWWjSoinWR12yZFZpKpKh0445dVJL6YKV/Bqr55q3NMxIWSu3puWcSPFKZlbI16qr2fg3VyXaW7WqZxXIpkZHOZ2UkhKbW0/stjPpTTaz2AoNYKloSg=="
   }
  ],
  "ready": {
-  "cid": "18144167383584923",
-  "post": "ig/kloperisos/17936624865167854",
-  "caption": "нажмите E чтобы приручить",
-  "at": 1798544910.3933387
+  "cid": "18144192544584923",
+  "post": "ig/wedmydblya/18023727038744607",
+  "caption": "POV: зашел спросить про шиномонтаж",
+  "at": 1798552361.6787605
  }
 }
