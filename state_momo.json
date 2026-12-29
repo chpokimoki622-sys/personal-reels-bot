@@ -434,7 +434,8 @@
   "ig/sedonaboise/18228883612354202",
   "ig/bambucorne/18128667922931523",
   "ig/playr.ok/17878992816639306",
-  "ig/crugomem/18141511312629702"
+  "ig/crugomem/18141511312629702",
+  "ig/crugomem/18690050350019125"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -872,7 +873,8 @@
   "9b9d5c4e4f8ea660",
   "f0ce1a333e181818",
   "f2e968d95971b9f0",
-  "9b06143c6468cacc"
+  "9b06143c6468cacc",
+  "b8bc74cc7139d8d0"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3691,52 +3693,23 @@
    "media_id": "18145547395653226",
    "link": "https://www.instagram.com/reel/DhiUTANp-ze/",
    "time": "2026-12-29 15:40"
+  },
+  {
+   "post": "ig/crugomem/18141511312629702",
+   "media_id": "18007559789809513",
+   "link": "https://www.instagram.com/reel/DhibUPtIdNh/",
+   "time": "2026-12-29 16:41"
   }
  ],
  "token_checked": "2026-12-29",
- "runs": 383,
+ "runs": 384,
  "ready": {
-  "cid": "17962751235055818",
-  "post": "ig/crugomem/18141511312629702",
-  "caption": "POV: свадьба твоих друзей",
-  "at": 1798559038.609888
+  "cid": "17962777866055818",
+  "post": "ig/crugomem/18690050350019125",
+  "caption": "POV: загадал желание джинну",
+  "at": 1798562565.4718254
  },
  "frames": [
-  {
-   "post": "ig/tapoch_kaa/18198258385401315",
-   "h": [
-    "7038381c3ebcfcd7",
-    "81b0a0c0c0307078",
-    "c2d2e0e8fe393878",
-    "4fe5c6d9f0f1943e",
-    "060e0d9c1d0ec88c",
-    "1616060d8cd60e8d",
-    "151123238bc94d26",
-    "534d4dcd4d874b29",
-    "4d4d4da7568c0d61",
-    "5b7371797058cc0f",
-    "8b9e4cccccc3234e",
-    "3265466666635323",
-    "634c4dc56373e60c",
-    "465a5b4949692508",
-    "43c1cb8b8b050110",
-    "a4c165e4c40740c1",
-    "c2016131e5c642e8",
-    "a98971b1e3c6e8a5",
-    "a1812333e3c668e5",
-    "91a38333d1e640f4",
-    "e3a343b3b3f3e278",
-    "e7c34392b2d3f3e4",
-    "cfcf478636d3f361",
-    "bc9f8f0e969af3e3",
-    "9e9f8f8b88cdd9f3",
-    "decdcfc9cccc7c79",
-    "9f1e2c258683f9ef",
-    "767062a78310f8fe",
-    "f874b3c388fc7ef3"
-   ],
-   "a": "OfvIXmOtgtccO3ta1CiVxZqNQwo09SjTNUpXJ0q4pPidZg61oiZayRmTYV7utd9qZEaqOBvHVJqTV6ocXKX/y2JsRRGhmj6lylglx0byWrqhuFtVlm+uEXEdxOQjo2yb2WRWrLIXrXNV5Wqq180tVb6LFUnSNs1asKFNWjJ37e0yiyl33t50Cpv1aviHRtURe42+cHxfgojtN96cIkmVvDqrJtJZaKycyAQ209ZpiVJVjGprZeXaFq2mRlm7phRFVR/q7TSzYY/qcMLsNZdJKsaFqm4+1kw5aJW3SlMBhax+s8ld"
-  },
   {
    "post": "ig/tapoch_kaa/18151815619584210",
    "h": [
@@ -12089,6 +12062,39 @@
     "dcde9c141c181043"
    ],
    "a": "rJpbwVlVtI6zZVhKryVZWzZUtytv0dhm5ixS0yV92pYknZtSVSerrJtQLSP6lKmLVXJMV7Ns2pIfj7Aq2pRMU6apD1+0ZFGqKlWdGauWxA0jp2XR0mpIZUhFVLS2Sxsj5HaRnKkfaaWmsl0rsEyaulxlsqI6jUpSVH0iqbTqR9m1GmU1T1RO4tLKqT1tMpOhxMo5NbFdTFneenOdnbUjTZY4bx+y6rXVK1WSspTKWyZNmbaSUSM7XCD7x1RNKjJejLZjrZxzddarWVIWLa3WUrlVDqtzlqytU9KNaTpu57QYaefW0pT7B0npspYteHSjmdR2CqrsC3dVk81ZhNR86nMan22j80piLVWcjpaWAWkYJKfTajJY4aRGNo7JbEIzlBk="
+  },
+  {
+   "post": "ig/crugomem/18690050350019125",
+   "h": [
+    "b9f8f8b2cd9bb3b9",
+    "66f1b3ccf4303498",
+    "66f1b3ccf4303498",
+    "e670f8e6e6577939",
+    "e670f8e6c6577939",
+    "e670f8e6c6577939",
+    "e478f8e6e6577939",
+    "e678f8e6c6577939",
+    "e678f8e6c6577939",
+    "e670f8e6c6577939",
+    "66f1b3ccf4303418",
+    "66f1b3ccf4303418",
+    "66f1b3ccf4303418",
+    "66f1b3ccf4303418",
+    "66f1b3ccf430341c",
+    "66f1b3ccf4303418",
+    "66f1b3ccf4303418",
+    "e672f8e6c6577939",
+    "e672f8e6c6577939",
+    "e672f8e6c6577939",
+    "e470f8e6c6577939",
+    "a345e507333130a4",
+    "a3c5c107333170a4",
+    "a305e107333130a4",
+    "a3c5c147333170a4",
+    "8305e147333170a4",
+    "a385c147333170a4"
+   ],
+   "a": "EiWpbt3GZLxPYzZ41JoFj6qwS8FlOJxrapbRlGvTDDR0watb07ksxlYRqrKwak2cluPbQvE1ae2iGoyWq1GV5Wu+QlFUPq5um1f0kJPO7GQVciucXCLJwSN8X7MUXSrqU5+JBfVotobNc6rbZk/ojCsSOWXUoIfOU57OUZRqGL+ybSqD13A1xqZrWWM3nEwkOtGYuk2NlX92kJpsW68p1ZQoS/OVIkqbJEXTyB097tIrL1QRatKpqUXWHM/qEGyv06GtTwsXdOBJH5ZpGZ5s4YNSCq8="
   }
  ],
  "short": [

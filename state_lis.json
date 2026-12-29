@@ -18,7 +18,8 @@
   "ig/kazinak2026/18631204570049608",
   "ig/kloperisos/17936624865167854",
   "ig/wedmydblya/18023727038744607",
-  "ig/playr.ok/18126758930102172"
+  "ig/playr.ok/18126758930102172",
+  "ig/moatdipamir/18093315779705211"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -39,7 +40,8 @@
   "3096361d3c30b02c",
   "f1e7873e76746633",
   "45053eb597164919",
-  "d8b0e7e7f1f3f2f9"
+  "d8b0e7e7f1f3f2f9",
+  "1763676e6e898d76"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -56,7 +58,9 @@
   "ig/funasta02/18141362449671965",
   "ig/wedmydblya/18426038905087312",
   "ig/koalanaklala/18114465740219828",
-  "ig/krugooc/17924534667539416"
+  "ig/krugooc/17924534667539416",
+  "ig/moatdipamir/18141488842647843",
+  "ig/krugooc/18121297646015843"
  ],
  "posted": [
   {
@@ -166,9 +170,15 @@
    "media_id": "17927121639464404",
    "link": "https://www.instagram.com/reel/DhiOloch1sw/",
    "time": "2026-12-29 14:41"
+  },
+  {
+   "post": "ig/playr.ok/18126758930102172",
+   "media_id": "18138316906745872",
+   "link": "https://www.instagram.com/reel/DhiVQ2jJsHO/",
+   "time": "2026-12-29 16:41"
   }
  ],
- "runs": 18,
+ "runs": 19,
  "token_checked": "2026-12-29",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -177,7 +187,11 @@
   "ig/moatdipamir/18034242788831734",
   "ig/wedmydblya/18136575733876767",
   "ig/vr.zver/17963238147291664",
-  "ig/crugomem/17996386179093334"
+  "ig/crugomem/17996386179093334",
+  "ig/tapoch_kaa/18115429916225820",
+  "ig/tapoch_kaa/18500109049129188",
+  "ig/vr.zver/18095058821308197",
+  "ig/crugomem/18123417256974454"
  ],
  "short_s": {
   "ig/kazinak2026/18115986455579460": 13.4,
@@ -186,7 +200,11 @@
   "ig/moatdipamir/18034242788831734": 12.88,
   "ig/wedmydblya/18136575733876767": 13.19,
   "ig/vr.zver/17963238147291664": 9.56,
-  "ig/crugomem/17996386179093334": 12.12
+  "ig/crugomem/17996386179093334": 12.12,
+  "ig/tapoch_kaa/18115429916225820": 11.44,
+  "ig/tapoch_kaa/18500109049129188": 12.35,
+  "ig/vr.zver/18095058821308197": 12.8,
+  "ig/crugomem/18123417256974454": 12.12
  },
  "frames": [
   {
@@ -872,12 +890,50 @@
     "0e8cc8f1f0717878"
    ],
    "a": "XkupJSbTVoSxaKxUyyI0qWby+c1lG1I1lICw8FVGzis1bZlWSo1cvquZkmLd7CYrpZxaO851OKln1lbotDNbzpUcaKHKjDVW1emurFKyuVRrabSSmu0pUU4Vm0pVMSvJZLIJNFZP6IVWcr+K4HR1E2mrkkqjVE2zrGyWk6toXZyqylR1o1Vc7CurUdNUBIVdIupZFaWlq3NcTrOhKq6HVpB9aekhdU0RlsRUNSmXlmySOtaKTalLVZysWPOllkpLUUnKsqasXVchs01t25CiJCaG"
+  },
+  {
+   "post": "ig/moatdipamir/18093315779705211",
+   "h": [
+    "b7afcf49d92f8e4c",
+    "c6c34e8ccc250d6c",
+    "e0f263c684e2380c",
+    "a4e0c7ce0c0cc645",
+    "f0e4f12e0e0ece6f",
+    "f2e09696e783c173",
+    "c9e1b9393f6787f7",
+    "c1877b392f87e777",
+    "871f77263311dcce",
+    "8614646643613030",
+    "071e3ee4d98c8c4e",
+    "47c7cf7d78d8dc0e",
+    "1c3d63e3612125a1",
+    "7136978cc767434b",
+    "3133cec9351a588c",
+    "9047c4c723632a6d",
+    "cccd8747064966c4",
+    "cdcb07064b6fd4d7",
+    "9d830e0617cecda7",
+    "392b160e2c2a961d",
+    "d25e261cd85c6e2a",
+    "0d26272513962ccb",
+    "18b63838e771b1b8",
+    "76ef4f5f9d8f8743",
+    "f0f0f0f8719c0c1e",
+    "8b82d917c78389c9",
+    "363629353c2cbc8d",
+    "f1cdccc23c7c5dd9",
+    "ea63635b85859727",
+    "e56353c1c7d7cb57",
+    "6263f1b181cb6b6b",
+    "1292b0b0d0713331"
+   ],
+   "a": "cgZbd6W6tmWs1MYoUlvGnAkjrOy2clOt2UZWma45aQxZV7Whbv2XwrvibFwm0d5CSXAzu6y2Nk1WulpIqUVT2qm1FpXbbiksVpOpI9dsrUNWqqi9kU62QmhpMqeRSmydrTYkjlsFptCkuFnoNqXZQqalWTuT2qy4lkVTqmzbaLTTZCYx08KXHi2ximUtmpkc3uUlNWlbWyq2ZKfcrahWRysytjQRja0ZzMKVqlLBS9tTlKjurDhEbSk60mU2hdO6UWPbBa1OxlSiizeLqLmkydO23odTN8u8pVY907WkUstuWIgifZbJHBetKEJGulc/rcWtkIZ7egauIlnpAV8="
   }
  ],
  "ready": {
-  "cid": "18144207445584923",
-  "post": "ig/playr.ok/18126758930102172",
-  "caption": "POV: отобрал шуруповерт у маленького строителя",
-  "at": 1798555862.073757
+  "cid": "18144236482584923",
+  "post": "ig/moatdipamir/18093315779705211",
+  "caption": "POV: решил купить искусственную елку",
+  "at": 1798563437.2888858
  }
 }
