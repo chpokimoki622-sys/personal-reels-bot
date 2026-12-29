@@ -326,7 +326,8 @@
   "ig/vikunyamil/18104165741032939",
   "ig/reel_flux/18014332478995726",
   "ig/kloperisos/18163411108467329",
-  "ig/bambucorne/18082358657448323"
+  "ig/bambucorne/18082358657448323",
+  "ig/wedmydblya/18013939103785759"
  ],
  "hashes": [
   "181c181818183c30",
@@ -655,7 +656,8 @@
   "f1717919f3cb19f8",
   "169223338cc64c78",
   "e1439bcbcdcc86f4",
-  "f49292923333321a"
+  "f49292923333321a",
+  "7cbcf6f6b6bc2d17"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2852,71 +2854,23 @@
    "media_id": "18279018796307117",
    "link": "https://www.instagram.com/reel/DhiOXk8H2r9/",
    "time": "2026-12-29 14:41"
+  },
+  {
+   "post": "ig/bambucorne/18082358657448323",
+   "media_id": "18109455704395602",
+   "link": "https://www.instagram.com/reel/DhiVDh-JFhA/",
+   "time": "2026-12-29 15:41"
   }
  ],
- "runs": 350,
+ "runs": 351,
  "token_checked": "2026-12-29",
  "ready": {
-  "cid": "18009368468840354",
-  "post": "ig/bambucorne/18082358657448323",
-  "caption": "Как отвечать мошенникам",
-  "at": 1798555751.0765078
+  "cid": "18009382700840354",
+  "post": "ig/wedmydblya/18013939103785759",
+  "caption": "POV: споришь о серьезных вещах",
+  "at": 1798559205.601288
  },
  "frames": [
-  {
-   "post": "ig/vikunyamil/18076806002733343",
-   "h": [
-    "636b67e3e6e48183",
-    "2d2d2d3d352d0d0d",
-    "8a9e86864d65495b",
-    "791961606464b8b3",
-    "c9d5d5171756466a",
-    "cad555969736464b",
-    "cecaca5ca4a6e464",
-    "6561253533133313",
-    "ece96767677f7f3e",
-    "181c3e0f0f37a367",
-    "c545434355451449",
-    "c4d6d2d3d5b4b6a2",
-    "6d6d6d6d6daedec8",
-    "ec6e6c6c6ceeec9c",
-    "f6f6b0b139393434",
-    "0306464743030349",
-    "0000818181810919",
-    "c9c387062f4f4f5c",
-    "ccc3c7860e2d4f5e",
-    "c3c387868e8f8f4c",
-    "7078393a6eeeecbc",
-    "e2e2c2c0c08cb8b0",
-    "8787969783c7870e",
-    "f8f8713010e8f0e2",
-    "333b3333276767e3",
-    "e3c3cb8a8b8b898b",
-    "8080c28288080818",
-    "080101050b090909",
-    "11010b0b0b232772",
-    "0115152b2b2b6363",
-    "8586869505233f3b",
-    "33735b5b5b7343c7",
-    "09010000408185a1",
-    "cacbcfaf8fdedccc",
-    "da1d363362767367",
-    "edc7e7e7c66c6e67",
-    "6662c26662666666",
-    "3263737363636766",
-    "cbc9591919d99999",
-    "e7656c6c6e2e6ccc",
-    "e7656c6c6c2c6ccc",
-    "e6e6e76d4c4c4c4c",
-    "e3e6eec999993333",
-    "e2e6cedb9999333b",
-    "7373746c2c6a9a28",
-    "31bd242e2c0e8c6c",
-    "72757f57a6ac2f4d",
-    "67e3a78626064445"
-   ],
-   "a": "y428/BVzoqapfFYPytQUC4nLUiRkVtqAzYQjLbgSnE3vQkXzK9CcWqfpaxe2itoeKHK4/sy94+M2ioSkS1UzdSlqa91Ku7RskRxc4btDdkZdoqNUqGamTFuxSTuTjKVsksxZV0pttrInjWfVTFq0urMnbJJW6snqsg3I3bGpbBZiejnFmO2sUFeZK6KUTYax2xBqrqpNta27clWdKmPWFAwNYdWTvdxi2JiyFGquW9m0A6Vma60oPrLYTSPKhjV8CyVrccZoM5+aREYS1CzOzSs3NVOpzSW3SlnrMpDd3Wwlq99WWqWtSkj7kt82OuOgktglZewwpFZbzVgmpo0pVaTI0zgrh2bzGtljpZnQtCqqptUvFHNjWNEMS6MqN5aJMWaWpllVtIoraU8VrBI0y1rmvMlRk81ayqpqd6ndnbFapi11hBrZmrOCane9zfSSS0qWdX00spqmbUmDVraqa9lckkY1uSvWXVeVqWI85vA7lVFvRi7bamZHqZWYNW2oEttVlbaiKbzMnFpjZ7WS6GeYCGdb5mepqZWYSpI1XNg0yOpk3SOi+pBsThNJzba+rU2zWjIjycRuyb2qszZGtW2qtJ5bRSy12qhaMbVapbJILUvp1WYs3hcL"
-  },
   {
    "post": "ig/vikunyamil/18110442527625572",
    "h": [
@@ -12123,6 +12077,60 @@
     "c791b16860756171"
    ],
    "a": "s2ahzVqFtnInbV3H0jhkaqzG019teacaWmWkul6vzdGL7klbtuGh+FsVJE1T5q0RVs9ThKEiSburJuQRhuW5K3qS2FRMubeGLHlbZ5OSWpVsSVIdp7Jth1mNLKumTNM0Tek0Cqb1V1Z7mkwNmsNbypZqM6UsBTGhyUqmdLKLUgnLsMvao3YwjWQU2spR0rRNUS0xUpbKaa5amrNxJKWpRSrmwmm3ll2LoyXE4qztswRkHVPqW7pKWuudRdkRqignpFRZskuNssbta4Sq2hZcW7OoPCaj+eWUSmumcDV2XI/Swgkxpl4Wq4pzc2uMqjFVjMUpqVqyU14pE82s3AK4lbfpW3lchewKrKZWbSbpobqyRE+NJXfaipb9a+LJEhxlJauS6WVcyWa1kbotU3WzNLkWZc2cMi2NAka5IIqJolESHk3ZrZQ3hotyXKVpoaRyKktaDaX1Wy2TgrM2Ttln9JhiTBlOla2SUkXlbLPCXZ2mQoq0We1aLbfSTHlbj5YLWZTmY+JpHq89RpyZYlIbKccWRo0p57QZIXXMyucKsXlJZcyqIdW1jUhWsqkGZ8f4YrlVJg=="
+  },
+  {
+   "post": "ig/wedmydblya/18013939103785759",
+   "h": [
+    "6829104a26e0c183",
+    "56d7e3d35b776f5e",
+    "4c88e3c3a1918bc9",
+    "cc8ca1e3e3d185c1",
+    "2767f7ef7eba0803",
+    "e7efdfff77daca08",
+    "e7efeffeffd65210",
+    "9393b08486c0c1c3",
+    "9991b0c0c6c4c0c3",
+    "1193b18086c4c0c3",
+    "7ffeaca6eff6f6ef",
+    "27a3a08c84c1c1c1",
+    "999890c2c2c183c1",
+    "93b18086c4e1c3c1",
+    "91909286e4c1c4c1",
+    "2722200cc8c1c4c5",
+    "9193b2a086e461c3",
+    "77f7f7f7ff7f3037",
+    "eef7f7f7e7ff3e08",
+    "2ceeefe7eecffe7e",
+    "2762488c86c0c1c7",
+    "33a3e48c86c4e1c3",
+    "27a2e08c84c0c1c3",
+    "27a3e08c86c0c2c3",
+    "27a6c0888cc0c9c3",
+    "1193308086c6c1c3",
+    "27a3e08c8ec4c9c3",
+    "27a6e08c8cc0c9c7",
+    "ad7ee7e6e7ef7e1c",
+    "9e9ffededaeeed5d",
+    "d8d8d9e13226d9ce",
+    "acc8c8c5e1b2b6cf",
+    "d8c8d9c9e2a6bf8e",
+    "ccc8c9d1e3b2bedf",
+    "ae10202038a081a3",
+    "dc80b0b8b890d123",
+    "8c9030b8b8a0c167",
+    "91308686c4e0c1c3",
+    "91b0a086c6e482c3",
+    "13a3a48486c0c2c3",
+    "d6e7e7e7c6e7f7bf",
+    "a3a2c48cc4c1c3c3",
+    "a2c88c84c0c1c1c1",
+    "d4a6e7c7e6eff67e",
+    "a0cc8c86c0c1c263",
+    "9032c3c2e0d1c3c3",
+    "c899a1e1e0d0c1c3",
+    "cc9933e1e0d0c1c3"
+   ],
+   "a": "1OBanbXI7EtxgzT1L3rRumJ1m0uUlZ1mqpTNY1YHFj/JrLtSyrNNUqpWNu1ULauW7iw1gaRC2lnlZ1uyLYUUWaPiWXl2XLAzHZZq8ZUMaePitJpdvVxmg1RvgjqrnLqMHUFuh+NtRamaGG4Ks1pQiWp2lQ1amlKNq7nOI2TcY9dMq9VwYTmqTBxGbXCWIFXHJuviHXskUtMpbJUWiujkdRsasgro1EkqNJVFUcqGaXVanadimVqoPlKtdI/qZFtWLJ3h2cajnUYqje3QSXqCySqnjqKUTDFzio8y1tV4x6WqNlcNJOyUI1tcj5JtpvqxaunjEVjOknZniZxpcdtUc22Wm1fPqRQJkqRk2VZmmtxXo0otrVwp7+RIjba1Ujmjl01K7S3ZlqNJN7RcjidC3E2jv3mqtr7aOo5Tq6k2Jq6kJSRaW7mLyVrCpASm91M9qYBJfa3CkuJB9TQayIxRYc1Ztq20UsxDeapDOpS8Sm21QkiiSm23lJB9bIG8Aqb1qWJKmdPlbYpKbKQSNX/LoYxVtc7GvF4HqzOzSW1khPcv6G5bXNh66ruKlTVKupyaTIXFSg=="
   }
  ],
  "short": [
