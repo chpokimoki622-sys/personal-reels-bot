@@ -26,7 +26,8 @@
   "ig/krugooc/18120029039029623",
   "ig/reelvaultru/18125420996065629",
   "ig/wedmydblya/17978553606187226",
-  "ig/moatdipamir/18087529100720462"
+  "ig/moatdipamir/18087529100720462",
+  "ig/tapoch_kaa/18109327979346505"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -55,7 +56,8 @@
   "b8989e9c9c1818e8",
   "0745f4b850c0d4e8",
   "9d294949cb4d632f",
-  "931331656870655d"
+  "931331656870655d",
+  "9b7c3dbb994d5edc"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -234,9 +236,15 @@
    "media_id": "18000502458024896",
    "link": "https://www.instagram.com/reel/DhkfhCLoTQ-/",
    "time": "2026-12-30 11:41"
+  },
+  {
+   "post": "ig/moatdipamir/18087529100720462",
+   "media_id": "18160282153533420",
+   "link": "https://www.instagram.com/reel/DhklTulA7JJ/",
+   "time": "2026-12-30 13:41"
   }
  ],
- "runs": 26,
+ "runs": 27,
  "token_checked": "2026-12-30",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -1300,12 +1308,66 @@
     "60d9c393c7e77f17"
    ],
    "a": "SWu3VVaOU2Nkje0irZOTcFZmeZv0VFetpJ2bUkixpQ4319zOpPNLKdmQq1OszFOzrG5KmpNnbsnW2KsuJJZZobe7ncwiO0yHmadXV3OybE3jWMzZt6YsadbTSV2zskyPN8bV5LYboclJxJPa7COTrCxUVuMhOVufLW2mppdgZrYk2FZlS82Bnm64Wyl0Xamv6XIWj5BGZtiFH6m0WWEb35kkbMG1XFju/qGvP2WkrFzOIyfwWW2mltqOZnFhPtkxraOIWpdgdKnDnlNyrOGoolOdw35pTirvNmCkkFtPxnISozSlaU7TvNm3MiPEgskatFVb3CS2ZiGseNumwxoFq7RGUK2UsJajKc/TPJt2ZmM5mctUpKJLjxtSljrnoRhfp8XYnM5xp8pmJVVDI52celhkQqmrtvThk15JjTAuN3PcoMm8p9oXxWsz3OaIKUizp01anzRwp4J2eUi5t04iNi2pXWEx9FuNpxMk9ZyIxxxCerzla0vZlky4t8Zifo2wGGn34mcfQhq8xZrqpYxTo6hUTD9TiZZhWvZtmbh0P4LHTrb4rQZSymqVEG0ovNWLK29U3jS16bJSTSzOWxGRfmw9N8uNdqyiSZlKfaey1mczhVW5q1itxilR"
+  },
+  {
+   "post": "ig/tapoch_kaa/18109327979346505",
+   "h": [
+    "773727af8f474a4f",
+    "ee6e5e5f0f87c78f",
+    "dece6f6736361937",
+    "de9f3f7e3c159bee",
+    "3fbebe9cd767667e",
+    "fe7cb5cbc76f7ddf",
+    "fc6c6f3b3fbfddff",
+    "cbeb66733b3e6773",
+    "65737433bb3fee26",
+    "383d3c6c4fbb7978",
+    "5f795e4d5f3f7ff3",
+    "4e7f5b5d9f3f7ffb",
+    "ce6e7d5b9fbf7ff7",
+    "8ffdfc9a9f3ffff7",
+    "94f6bb9bbffffff5",
+    "8ee7bd9cbefffbf7",
+    "b4b49fbfbf7ff7ef",
+    "9ececf9567f9dbff",
+    "4b43694988909113",
+    "535b581e04103733",
+    "9399190618373713",
+    "b9b9ac6e4e47674b",
+    "b3b3b9d8cc0e1e17",
+    "4d6d653343566860",
+    "4f6f2d252d2c2424",
+    "2f27272321242424",
+    "2627272737b5a4a4",
+    "edfdfde567637373",
+    "c5e5f77773737339",
+    "cecfc7e765713333",
+    "cfc7d3d979301818",
+    "cf437979590c0d6e",
+    "cf6f677373693978",
+    "cfe7f37333b37978",
+    "6731303c1c8c0c36",
+    "7979783c1c4c1c6c",
+    "7e7c6c2f06067e6e",
+    "6f6f792311517968",
+    "7373b3b39398b938",
+    "33f9b9a9899d94b2",
+    "bd99fcdc5c5c448e",
+    "3b3b3b9b97878783",
+    "b73eeded7fde1e3f",
+    "fb7bfefeecdc1c1c",
+    "ab6d65570f8f2f17",
+    "1e9ecfcf67733b99",
+    "9383a191b2b8b837",
+    "696c6e666e581193"
+   ],
+   "a": "qa6OkTPp1VJurZJmFbk2SSum9pr0VImOT+uUUos8bcOmuQo81bo+lo4NIZPqQ9Y4rMdXScUwGsVrvOQqKrLTHFV77Kiq5RRa+zCZD2a9lWytkkoY12TMnDujwmgAV3YZE1XIKFSe5J6aSyvlrppRU66kJY0aKtRRJqU4yt16Rzklx3PJ2Tiuo8nXM3xs51PC3B0pyWumljSbCVHdrapay7iUqyBiV7PKpTTbyVjHLDqZIkfNpzAaZHGPvtuiZUpG1b2q0lWl0aOsWWi+KcWWKmtrbZeULBrzpXBmTUhZSsP1UpGkdsXrntU5GsdlhNRz0wwoZ9WniIp/VRLRba5Mlc5oXddqKYPqcsedUqwpU5ajRqV3Wq2qXu0wNrldV7jtihOxZu6cWrwhd9VTcq1tZ5IabWHUnuYkuWRb26wsjWZ02oplpuZlmhsj1sz03BmTZpOh7F1LpjEpcpqpRFyabSPFdBJKIr7Nzamp5lNZRm551evHlChHW1YxOaxK1y3a02aOcnmNrjWSPD3TRbYqrcZMcJYhaZo417YcW2kJZuSR2npWo6iVPBxJ43eRra6iVF2josmRnU9kKTfiqnRUnqvczTUzHkpulLH2261GWeiznGpTkq7jUVVK"
   }
  ],
  "ready": {
-  "cid": "18144408526584923",
-  "post": "ig/moatdipamir/18087529100720462",
-  "caption": "Когда думаешь, что ты самый умный",
-  "at": 1798631382.8916097
+  "cid": "18144439843584923",
+  "post": "ig/tapoch_kaa/18109327979346505",
+  "caption": "POV: добываешь обсидиан",
+  "at": 1798639419.5670142
  }
 }

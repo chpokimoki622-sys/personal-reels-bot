@@ -62,7 +62,8 @@
   "ig/crugomem/17906721504674892",
   "ig/funasta02/18100009070158136",
   "ig/koalanaklala/18407154247162763",
-  "ig/funasta02/17905125972609978"
+  "ig/funasta02/17905125972609978",
+  "ig/moatdipamir/18178055647411278"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -127,7 +128,8 @@
   "d8bc7d70727078f8",
   "e4c05c587c9ed8f8",
   "d29a98d8d8e0a4ec",
-  "e4e6961e1e9899e1"
+  "e4e6961e1e9899e1",
+  "0f0f5f8f87e36666"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -192,7 +194,10 @@
   "ig/crugomem/17992781549882611",
   "ig/wedmydblya/17927244894529872",
   "ig/crugomem/17939038701425700",
-  "ig/wedmydblya/18011058894034231"
+  "ig/wedmydblya/18011058894034231",
+  "ig/wedmydblya/18100266908696223",
+  "ig/wedmydblya/18166095601512664",
+  "ig/cool_kryg/18151653082500038"
  ],
  "posted": [
   {
@@ -566,9 +571,15 @@
    "media_id": "18061719083604625",
    "link": "https://www.instagram.com/reel/DhkfQuBoXY0/",
    "time": "2026-12-30 11:41"
+  },
+  {
+   "post": "ig/funasta02/17905125972609978",
+   "media_id": "17998681911075263",
+   "link": "https://www.instagram.com/reel/DhklDUzgX3y/",
+   "time": "2026-12-30 13:41"
   }
  ],
- "runs": 63,
+ "runs": 64,
  "token_checked": "2026-12-30",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3175,13 +3186,67 @@
     "b1e3e1e5e5f1f476"
    ],
    "a": "dXKlSWq5ZYueVJZLSpNNvLNmM0eYXE+phGpbd6J3XYgUslpMVUPq6acWJZcaZ1X8XrKQmLBeiGtpfF6aWnW1ZEspLbPiipt0VVO6uHGfD4+kVVdpOLZ5loRxZ2LUU3SJi7aQeXVGSqoamaV1aW5McdKD4bWnTFMuYqKdmcJmy1o0ZXOQOexJSKKkw1s/g2AlXFOjls+JzaoTXTZjqtKYrnVFTV6oUaaLUKHrWqx3V0hoi0p6M0WoNteaLsmscFNdrZwah6Vsm7ZOWXGpDZ3IZthDsbamuk9Nc0UclqJS16xWY5OaZV1Ymq5y2WVS2qUsScNmGNuuslYYsyutbVrybrWLdkzacltxr83ktHFu2XK4gzeWJokZa+1UppWSqmhx9VIRZ62RUlQqZ9pdtb1UjqtTJXmlbFWKwpFeRLFEscZIrbNSXHOqemmlNBo="
+  },
+  {
+   "post": "ig/moatdipamir/18178055647411278",
+   "h": [
+    "fe7e3f1e8f8e9ecc",
+    "1d1d1d8f0fc7c303",
+    "8f0f8f0707c30103",
+    "1d1d1d0d4f87c303",
+    "1c5c5f1f1f5f0f07",
+    "8084c000000cc2f0",
+    "e0000406e3f0fc79",
+    "00e000008683f1f2",
+    "00e080088287b0f9",
+    "80e0e0088007a0f9",
+    "8000e000088606f1",
+    "99d1e0f0e0c0f080",
+    "d9c9f0fce0c0e080",
+    "33a0c0b3b0c0c0e0",
+    "0181c98101c9c901",
+    "0e1e1c1d1e1e183e",
+    "03631313331e6f23",
+    "83808080e4cc8d0b",
+    "e0e4e2e2e2c1e4e4",
+    "383838300000100c",
+    "808082c2c2c2c0c2",
+    "d0c048c8e0a09080",
+    "038d669692921c1c",
+    "863019d9d9e372e2",
+    "1cb1c7e5e6e64c18",
+    "a0c6e2c6c3c60c99",
+    "b8f2f23880b8b0b0",
+    "c1d018fcf8e0b078",
+    "b8ed78e0783c5e87",
+    "f0e888888822c09a",
+    "f8f1f1d180f08d27",
+    "fee8b0f0e0fc6be4",
+    "ec34704e35703231",
+    "1424284600010181",
+    "09a6284000810181",
+    "21832c6800000101",
+    "9089862840800181",
+    "0db52525454e7d7c",
+    "1b9b1b1bdbcbe8f8",
+    "4dcd4d0d6dede5f8",
+    "9c8486868c8e9efe",
+    "399a7b3038797b7f",
+    "cf22d30f0606060f",
+    "1256900700040707",
+    "80176c4900010101",
+    "4499246800000101",
+    "0936589005020303",
+    "0932489001000303"
+   ],
+   "a": "rdRaIeT55dy2IllapKxSQVbbqaxdVqRaWoNJMZNObK3s97ZZU76rGiwl1bpsNVvEtdqmYrbkyst1Eq5JKpvXZq1M7aakulNNUiGW3Smq2cwzlW5iGNr1TmKJXNuyNuRgpjZZD6FQrv5Jy4t8djWWyqv1LUIlncqkmate1XQhOyYs+reX0QVL2aZumTNs3lbZSWKs1ZOu9hsy5VSrqWZZRqXhKaOfleIQlImlbvadNTG7zlXJWDWsMlrjk2W2mtNyLVFLrqyM3USiucrYN0aUpS5pW/Na1SRKHxfVrCgjZVhSpba2K0uNZmVsimLElWpqpaec2nOVxGRyKd3cLYW1Qsa9ClbVOnKsqm5Xs6sFQ1t9thzNsBOsyc60Pcm+CjNPrDNzylxlbSoy1JkyamwtQ5W77GQa2c2atsRqa1UhqSGd3TJat2SMqyxSdO3HqrpXYyy00BqJ7W41JcyweouTHEt7LJ23NAyj5gxSUgnxLU9LcyqdnhzVYisN1LJ7Wy5xFintlqmqjlN5jFxCt0Q5o9IzbIwzVEalqUnVdpq6Vs+7OqVF1kSmq00UGtOyJk1DtbFa2dksqneT8myNJx3VyoqFtjqtbFlGkbpnVVYxi0mtt7Z8Vhut3FKj"
   }
  ],
  "ready": {
-  "cid": "17932265730241188",
-  "post": "ig/funasta02/17905125972609978",
-  "caption": "POV: практикуешься спасать человека",
-  "at": 1798631246.0526536
+  "cid": "17932297275241188",
+  "post": "ig/moatdipamir/18178055647411278",
+  "caption": "POV: муж попросил сварить гречку",
+  "at": 1798639343.6162722
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
