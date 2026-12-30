@@ -57,7 +57,8 @@
   "ig/playr.ok/17868943377692094",
   "ig/tapoch_kaa/17998082421082275",
   "ig/dojiaaaaan/18113123729205282",
-  "ig/tapoch_kaa/17984900757154417"
+  "ig/tapoch_kaa/17984900757154417",
+  "ig/wedmydblya/18030463649920982"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -117,7 +118,8 @@
   "d8ca080907ccd4e0",
   "3d163a1b6f6d6114",
   "a42426ee58c8e0e8",
-  "43492808a59d5cd8"
+  "43492808a59d5cd8",
+  "6d7450796b723317"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -522,10 +524,16 @@
    "media_id": "17971580139228626",
    "link": "https://www.instagram.com/reel/Dhiq1FhPUTC/",
    "time": "2026-12-29 19:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/17984900757154417",
+   "media_id": "18105867371436774",
+   "link": "https://www.instagram.com/reel/Dhi3VkVJ3H0/",
+   "time": "2026-12-30 05:41"
   }
  ],
- "runs": 58,
- "token_checked": "2026-12-29",
+ "runs": 59,
+ "token_checked": "2026-12-30",
  "short": [
   "ig/funasta02/17925660774241034",
   "ig/moatdipamir/17950787100383332",
@@ -549,7 +557,9 @@
   "ig/krugooc/18097889798703312",
   "ig/iiamemas/18424553101087619",
   "ig/iiamemas/18135372877693056",
-  "ig/tapoch_kaa/18187877818426129"
+  "ig/tapoch_kaa/18187877818426129",
+  "ig/tapoch_kaa/18186441556434709",
+  "ig/moatdipamir/18027576776955949"
  ],
  "frames": [
   {
@@ -2920,13 +2930,52 @@
     "63333333317bcaf6"
    ],
    "a": "tVJjJdpaLLOzdd7qvRUjmTEVnK5LUqPVNS1l1Uq6u1WUbkvKudmMTXUsSrVnnJhSZOEjE3qU3molN7HMZwVeyqFxvKVLXJTKli4xxZAiTp3cLatWUe2qkLcqStK8LM76Q1I7TzS0S1mSemuF1fKeFGFxZGecSuLasTU3LfHca+rYEm5Haa3KTTYlSdVdYiedZqXeWrFaTIUeD04sUVVilYxuWmqnM0PboZS+ZTNNoWrewt7qnDRzmrNzb4XYKpS6lGFnjetoTpWWZTmXsjqzjm1llI6pRWcVWvuQZi8VVKrIlUkjtdZwbEy72lY6VeSqTnORri/FvJSXFVp7"
+  },
+  {
+   "post": "ig/wedmydblya/18030463649920982",
+   "h": [
+    "48283848e6e08183",
+    "f2b1b0d8d8f17119",
+    "b3b1d8d8c9693959",
+    "b199d8d8c9e13973",
+    "d9d9ccc8c96b3953",
+    "b2b191d9d9f17973",
+    "e662a1d1d1e36313",
+    "b2b5f0d8c8e1f313",
+    "d3d0d8d8e9719933",
+    "d3d8d8d969f91113",
+    "d3d0d8d869f9dd13",
+    "f2b1f0d0e8e1f199",
+    "f3b1d0c8e861b0bd",
+    "f3d0d8f869f1bd31",
+    "a6b5b1d8e97999a9",
+    "d391d0d4e961b531",
+    "53dadad860309cb9",
+    "53dadad860b098b9",
+    "59d8cadaf860389d",
+    "d1dadad2f060b09d",
+    "f392d8e86971b1b9",
+    "f2d3f0d8e861f19d",
+    "71d1d2d0c8e8f131",
+    "59d9d8cad861f119",
+    "53d3d8ccd8e97111",
+    "73d3d8c8e861b19d",
+    "7948ecec6c713839",
+    "59c9ece4ec653819",
+    "f399d8eced69b99d",
+    "59d8c8ecec693899",
+    "f199d8ccec69b891",
+    "f2b198c8e969b191",
+    "d3d2d8c8e8719c91"
+   ],
+   "a": "smPTHlktp9dO5Zk6WBy2zpESbjVtzax+WqE0SpdOpJ5TebcDJC3alrlmhDG6RlmZtvOpLFrPoUwnOdjSlKZWcZ2yLWHSTEqKWUVIdSQrtN5JY6Res4BaNaQO0zHG4rmdTU2sOrYLRudBPVJhsUWasGwtoVw23VYnW4upalKEqbmpM1ZGTbIW32FExnFWvqtcKWsUxqsUVZPQeyfZ3o6oVdZ3XrEtRtaTeWWq5incKxlEI1nhtiaK3asfVLy+4RrSkT21xmqPt0pI1bthRLbSdVoMNQuZcmdFbKi8rnIlI9mJWXQmUPFU7Cseq2VUsl6c0FiWR62xUz2pklbTtm5az+IQHOWPtg=="
   }
  ],
  "ready": {
-  "cid": "17932111722241188",
-  "post": "ig/tapoch_kaa/17984900757154417",
-  "caption": "POV: нашел алоэ бабушки",
-  "at": 1798573726.217044
+  "cid": "17932197801241188",
+  "post": "ig/wedmydblya/18030463649920982",
+  "caption": "POV: знакомишься на улице",
+  "at": 1798609943.1195467
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
@@ -2946,6 +2995,8 @@
   "ig/krugooc/18097889798703312": 12.12,
   "ig/iiamemas/18424553101087619": 12.4,
   "ig/iiamemas/18135372877693056": 12.16,
-  "ig/tapoch_kaa/18187877818426129": 12.56
+  "ig/tapoch_kaa/18187877818426129": 12.56,
+  "ig/tapoch_kaa/18186441556434709": 12.72,
+  "ig/moatdipamir/18027576776955949": 11.26
  }
 }
