@@ -27,7 +27,8 @@
   "ig/reelvaultru/18125420996065629",
   "ig/wedmydblya/17978553606187226",
   "ig/moatdipamir/18087529100720462",
-  "ig/tapoch_kaa/18109327979346505"
+  "ig/tapoch_kaa/18109327979346505",
+  "ig/bambucorne/17924226444523901"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -57,7 +58,8 @@
   "0745f4b850c0d4e8",
   "9d294949cb4d632f",
   "931331656870655d",
-  "9b7c3dbb994d5edc"
+  "9b7c3dbb994d5edc",
+  "d88cae3818593216"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -78,7 +80,9 @@
   "ig/moatdipamir/18141488842647843",
   "ig/krugooc/18121297646015843",
   "ig/krugooc/17905647309388830",
-  "ig/cool_kryg/18580449511076775"
+  "ig/cool_kryg/18580449511076775",
+  "ig/cool_kryg/18137884693776060",
+  "ig/cool_kryg/18144283528645646"
  ],
  "posted": [
   {
@@ -242,9 +246,15 @@
    "media_id": "18160282153533420",
    "link": "https://www.instagram.com/reel/DhklTulA7JJ/",
    "time": "2026-12-30 13:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18109327979346505",
+   "media_id": "18114959144231036",
+   "link": "https://www.instagram.com/reel/Dhk0oiZq1nW/",
+   "time": "2026-12-30 14:41"
   }
  ],
- "runs": 27,
+ "runs": 28,
  "token_checked": "2026-12-30",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -1362,12 +1372,66 @@
     "696c6e666e581193"
    ],
    "a": "qa6OkTPp1VJurZJmFbk2SSum9pr0VImOT+uUUos8bcOmuQo81bo+lo4NIZPqQ9Y4rMdXScUwGsVrvOQqKrLTHFV77Kiq5RRa+zCZD2a9lWytkkoY12TMnDujwmgAV3YZE1XIKFSe5J6aSyvlrppRU66kJY0aKtRRJqU4yt16Rzklx3PJ2Tiuo8nXM3xs51PC3B0pyWumljSbCVHdrapay7iUqyBiV7PKpTTbyVjHLDqZIkfNpzAaZHGPvtuiZUpG1b2q0lWl0aOsWWi+KcWWKmtrbZeULBrzpXBmTUhZSsP1UpGkdsXrntU5GsdlhNRz0wwoZ9WniIp/VRLRba5Mlc5oXddqKYPqcsedUqwpU5ajRqV3Wq2qXu0wNrldV7jtihOxZu6cWrwhd9VTcq1tZ5IabWHUnuYkuWRb26wsjWZ02oplpuZlmhsj1sz03BmTZpOh7F1LpjEpcpqpRFyabSPFdBJKIr7Nzamp5lNZRm551evHlChHW1YxOaxK1y3a02aOcnmNrjWSPD3TRbYqrcZMcJYhaZo417YcW2kJZuSR2npWo6iVPBxJ43eRra6iVF2josmRnU9kKTfiqnRUnqvczTUzHkpulLH2261GWeiznGpTkq7jUVVK"
+  },
+  {
+   "post": "ig/bambucorne/17924226444523901",
+   "h": [
+    "6e6c707034383077",
+    "0e666438b49cb0b9",
+    "0c4e6e7830bcb035",
+    "1cceee6171797960",
+    "1c6c6868793d3971",
+    "1c5c6c7539383971",
+    "2c2e1c3939387166",
+    "2c1a1a2f2d793613",
+    "66e666d6dbbb3179",
+    "9133b131695951c9",
+    "d898d81ab2f2141e",
+    "9c9cd838b0341978",
+    "b1919198b06931f8",
+    "75715139306933f1",
+    "7875f1b930686933",
+    "71fbb3b129284873",
+    "f1e3a3b369715373",
+    "f1f3bbb369615273",
+    "7173f3b36961d8d3",
+    "6b6667f3a3e1604f",
+    "d3c7eb73d381811d",
+    "34f0788d59988480",
+    "991d2c0c1c18cc80",
+    "e4cccc4d599888b0",
+    "ebc8c85959c9c0f0",
+    "603065646203e3d9",
+    "e7e3c38707490d06",
+    "7677eb69db7b78c2",
+    "c2eac99987c7c3c3",
+    "1b0b6327864606c7",
+    "3e642f8e8c4c0f0b",
+    "3e3207864606c7c7",
+    "b7b787866606c743",
+    "dbdbc3c3c3c7a1e2",
+    "6a6d606068e0d9d2",
+    "352d3130347069e8",
+    "babdb3b8b0b03979",
+    "d8f4f690b9b130f2",
+    "cde8e8cd495999b1",
+    "6d6ce9fd6de98909",
+    "79afb2c2e2e3822a",
+    "64f6f44484e6e404",
+    "7264b6766683e387",
+    "b672ea6af3e4e983",
+    "cec31dbeb382b693",
+    "ac22597e32d23627",
+    "cc33b5b6b2b2b637",
+    "e69196d283b29613"
+   ],
+   "a": "TsLSVL3nCddUmmZxVbUrmi4qyYUUjmZg04drtVllKppWZNJPrTivIZXOKlkOoZmyZV4KKNqGdqKqfF2SaelRYWaVlG7RlGlBJbImPciC2cjSMimZFKxpRilqtnKr4I71dlo1D8uiNc1NUlYhpfVJ31q55PIsnuxBp7Rv09sMoaglZVfDUzl6VlXwNj3VW6bmki5qM+Wo1dEKyDZHyD0FRFurKubUWtVyBx3OyobPdigtVWBqSLGnllc5VrGLt61ILDUpjtJEtDitnlNZU/NaPK0mSdOkvb2KVidS1ZukrUbZ6baR2aZurbL4K2UpntTwDiPV/SrfVW/KYrUk5NwqXlmXpSrSyVZmank7pqXRYlmaKk2NKXaWIo9MoFtTlZWs7jJQ1fmKtnxtK6q3taraXUxPtCN63qXxtUyeQUN0rCJQxbNWTbte2RMetiDsW9vNSDFkUiZqW4yocbciUipI/7ecSGOmulplWTUvRrMCMJ5sW1mxrpaYzltxqzK3zlnxTDmmTpO2sWRJz7awd0NKtW05P20="
   }
  ],
  "ready": {
-  "cid": "18144439843584923",
-  "post": "ig/tapoch_kaa/18109327979346505",
-  "caption": "POV: добываешь обсидиан",
-  "at": 1798639419.5670142
+  "cid": "18144452359584923",
+  "post": "ig/bambucorne/17924226444523901",
+  "caption": "Когда принесли обед",
+  "at": 1798642306.7576656
  }
 }
