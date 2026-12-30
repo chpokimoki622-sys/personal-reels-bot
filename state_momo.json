@@ -453,7 +453,8 @@
   "ig/tapoch_kaa/17898712014680827",
   "ig/wedmydblya/18117066077159202",
   "ig/moatdipamir/18511226476108772",
-  "ig/krugooc/18145088341672301"
+  "ig/krugooc/18145088341672301",
+  "ig/moatdipamir/17896227162454910"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -910,7 +911,8 @@
   "3109809cf88028f0",
   "6acee0fc8e3e7107",
   "b939381848c88d7b",
-  "f89283f5746df0f0"
+  "f89283f5746df0f0",
+  "0301b59001f03103"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3844,15 +3846,21 @@
    "media_id": "17931202056448197",
    "link": "https://www.instagram.com/reel/Dhk_6-AJldM/",
    "time": "2026-12-30 16:41"
+  },
+  {
+   "post": "ig/krugooc/18145088341672301",
+   "media_id": "18154757590615235",
+   "link": "https://www.instagram.com/reel/DhlHL5kohwn/",
+   "time": "2026-12-30 17:40"
   }
  ],
  "token_checked": "2026-12-30",
- "runs": 399,
+ "runs": 400,
  "ready": {
-  "cid": "17963145093055818",
-  "post": "ig/krugooc/18145088341672301",
-  "caption": "Когда тесто ведет себя подозрительно",
-  "at": 1798649147.5968683
+  "cid": "17963158437055818",
+  "post": "ig/moatdipamir/17896227162454910",
+  "caption": "Когда не поделились скитлс",
+  "at": 1798652591.3408432
  },
  "frames": [
   {
@@ -12343,6 +12351,60 @@
     "0707039bcbceec6c"
    ],
    "a": "7TGUe2rGucxXV2Yryraq7DWMSXGWtlZImnE4q8kx1bUqSpUoTE/GvLfSMWQ5i2qJZxuXjY328qwpc1Kjt14pZczREo7kGclBkcrZVC6xrTJ15VbZG2aZSlyrqQaLYW2z1Fh1rWrKKpeVZ5RWYTmYrqOWmDpI5VzVyyhkqUjHp0yTFFbcKYu0MkljpuGLTlqZVNpqZVxk0rgtXku2y3N1qLheRj2z4di8zZZic7ksRIXJbrI1Zducc0pSZy2VYkrLZZEjxZoudTRW0Nqsqksm82u1QtqcZGG/I62Kg07V0VrcMk4v+bBMVaPqJee8LVBSn6xSWoktLpJJrT+ylEkLdue4c6IuyU1WEqtwm0kpx9QwxqdrSbfG1MYw61K97esWUQuCpKXGV+ZrKdLw5hIhi9ni4nQ9SpMbtDEIaWMxxtScijTNsdbQ2FhXpRi65Vgza6vGRrTUmMxDLjEzaooF+pq+dSWiCnk2HDj52KO5LmentEaTEU7s3JHictUyO+cpPLaWW2kpMdYcqc5I4bZ2p8xZE2u21u+0Z7lYy7bMSDU="
+  },
+  {
+   "post": "ig/moatdipamir/17896227162454910",
+   "h": [
+    "f6765ad81493ecb4",
+    "c45f79203064f061",
+    "4455f3e69864f678",
+    "84f1e1fd90c06470",
+    "19191333b391f9dc",
+    "30dcccdc9d8d8ecc",
+    "613c3c3a3b1f9ace",
+    "131c1c3a3b3f9ecd",
+    "c1b371716c3d793e",
+    "c027bcbc3b1e9ece",
+    "60359c989b0e9ece",
+    "8686ce7e83c9c1c3",
+    "8185ed21c1c9c0c1",
+    "70e0e6bf80e46062",
+    "e1c3c3e911e0e472",
+    "dce1e1773fc1e9c9",
+    "7883a67f0783cb81",
+    "90101f80f0e4a050",
+    "012f22f0cc64a0b1",
+    "a0c08f906074b0a8",
+    "1ac8c084307074b0",
+    "18d0c084b074eca9",
+    "69c0ced27664b030",
+    "38c88bd07264b1b1",
+    "93624871c1a084ce",
+    "c8c5c54303c1a18c",
+    "c68a721894a08ae8",
+    "caca7611b424fa88",
+    "a094c2d8dcccd888",
+    "a084c2d8dcc4d098",
+    "c484c6d89ccce0a8",
+    "3f3187d898c4e8c8",
+    "3f3187b0b8d4b4b4",
+    "3f3187b2b8d49494",
+    "3f3187b4b8d49494",
+    "80cd3f03c3c381c4",
+    "25e6b60141e1c054",
+    "ace33201c1c14446",
+    "589999b1f1f3f8bc",
+    "38cececf9d9e8ecf",
+    "5085c5dd111181c0",
+    "38d591907070a464",
+    "7ac98b937870243c",
+    "001c67f1d08cd9d1",
+    "60e07064646468dc",
+    "b4d8b9b2b09296a4",
+    "129a8320dcbe3c6c",
+    "8c9f59c0e0a08ecd"
+   ],
+   "a": "vQxNWmcfnqwyZbU1qlvZ8nUcWsePS7K4bzWNk9kYqFLW+jqmzCkW5bVEKnGVjqMLDZXSakjqtQRtn1JLXbeqbEmrZ03m07GXTFrirJVyc0Nnpcj6Y/O2Fk2WkqktCLPWRjKv/FXCqq1ekehuJfnqXMyjQbeXWOkkkSAmkc2aM0VG9DmptRJI8UkPs+pJzaYaaWU2uWrZVWaTtHWLSm1rk5wKqWRCUkgrtVautcdwLcl1tKoPZSw1g1oRqEaTlMQqa1WyFSzRqdEaqdpUJZ5Waznp3O4hE/mUBKiqdFmpltNJLaaaGl2WhFlqptXElbbL2TEm6q4d2YiWRUnSVGqnmbVWKrd1bWJsKTWZ00kq1lZls/pWq4zWWaanOY0s5JEblC5vZRuwmXGWu2RaXuzQnZwSoZoZXVp6Um6slVJqcjAt15SkU2Ivl5PlzBopcJiNxlaNNCUsGuvWEmnao104h9XKRquTcktctCXmo1ryrUk7z5SUpXVLKrL1lWq1HC7Ga2Uq0kghAAAAAAAAH25i8ZaixR80zts1LJPZZOzKQy0tGrmmxmYzhr2UHnljrEZavPVaDrS216BJWDE9uMvaVZBSTo8pZWIyNZqba4SWxkxjrdSSKgzRSaS2"
   }
  ],
  "short": [

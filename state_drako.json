@@ -346,7 +346,8 @@
   "ig/bersokrug/18134056954698059",
   "ig/kloperisos/17922235530265014",
   "ig/krugooc/18126235366982157",
-  "ig/gabrielriley590/17901987888417672"
+  "ig/gabrielriley590/17901987888417672",
+  "ig/reel_flux/18062400728804730"
  ],
  "hashes": [
   "181c181818183c30",
@@ -695,7 +696,8 @@
   "e0f0c1494962e260",
   "4fb7379899931746",
   "cc9c4ed14762f68c",
-  "96d6e7e7f3b3f373"
+  "96d6e7e7f3b3f373",
+  "595913d3f91c0f1c"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2998,15 +3000,21 @@
    "media_id": "18292967095290770",
    "link": "https://www.instagram.com/reel/DhlBOeDJwge/",
    "time": "2026-12-30 16:41"
+  },
+  {
+   "post": "ig/gabrielriley590/17901987888417672",
+   "media_id": "17953594176075520",
+   "link": "https://www.instagram.com/reel/DhlIJAKoUBz/",
+   "time": "2026-12-30 17:41"
   }
  ],
- "runs": 367,
+ "runs": 368,
  "token_checked": "2026-12-30",
  "ready": {
-  "cid": "18009634811840354",
-  "post": "ig/gabrielriley590/17901987888417672",
-  "caption": "POV: ты ждешь курьера",
-  "at": 1798649648.7965825
+  "cid": "18009646022840354",
+  "post": "ig/reel_flux/18062400728804730",
+  "caption": "POV: моешь руки не тем мылом",
+  "at": 1798652865.4562352
  },
  "frames": [
   {
@@ -12481,6 +12489,35 @@
     "081c34141606cec6"
    ],
    "a": "e7qiXc6yTc2xUK4uOknFvNU2CVJrqznNUnZWK6mYpuzJNXaU0qKvSZErTZQrDWjetqGtM1LILY2WVis50dbsqmmqVrmZVdJnI9xqrLR3W+uNkKx8U0tZIaGTpmJuzJK0lVEqLqWp2fJG3jGtUqmtU7VimlVN66qW1VjJsjZLxa46HTWioXVV17qqKVdS5apqVbnNVrW1aWtztIoZUg8hW9PhrYLTZWkUts1UqZU2adL0PQrLufTWaKlxUFZHqVXHqrybT7ZY"
+  },
+  {
+   "post": "ig/reel_flux/18062400728804730",
+   "h": [
+    "707171f1d6d8f967",
+    "b0b1717136cce67b",
+    "ecd3d999f89d1f07",
+    "a687c9db78d91f07",
+    "303371f3f4707367",
+    "f073f1f3f6dae967",
+    "707171f1f6d2f9e7",
+    "78717179f2d2f9f5",
+    "f1f179b3c6f97066",
+    "f9f979b3c6e979e6",
+    "d978d9f9727d7d5b",
+    "78787878733cbcbe",
+    "000080a0981e262b",
+    "000040981c662be3",
+    "00c0303c46cf4bcb",
+    "0060183e466b63e9",
+    "c0a0c88e0f2b5b29",
+    "c0a0c88e0f2b5939",
+    "f09c376365316d0c",
+    "60981e67636f23ed",
+    "20801c66676f2be9",
+    "40903c66c7cb6be9",
+    "20c0386ec6cf6be7"
+   ],
+   "a": "rUdvQJW1rZhSdmtpTBGq4BRTa4nVkjZXU6SOTbUTbWvYmlO/pMiTfJmn3ZSiQtkRdqp5Vkqdp2o2chTvHd7ZJSpKXRakUcyI+QDjKKaW2OJs6Wddp2ZkxRoaSaGjjcfK3jI4GZVQYpNSk601mapiS6RLHU1TMqZJXc1bEqKpe6SkS5Xue0xpsthKJKu1VOdMOJNnPUJqMbUllZhilc7cHGvNeqt2qbaWTZmMlS6n0co00ZY9aoqlfCyjVVxKMg=="
   }
  ],
  "short": [

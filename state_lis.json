@@ -29,7 +29,8 @@
   "ig/moatdipamir/18087529100720462",
   "ig/tapoch_kaa/18109327979346505",
   "ig/bambucorne/17924226444523901",
-  "ig/bambucorne/18112310981642408"
+  "ig/bambucorne/18112310981642408",
+  "ig/krugooc/18144794428729287"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -61,7 +62,8 @@
   "931331656870655d",
   "9b7c3dbb994d5edc",
   "d88cae3818593216",
-  "ea3a7136ac4a181c"
+  "ea3a7136ac4a181c",
+  "c0818181816161e5"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -261,9 +263,15 @@
    "media_id": "18137045452987124",
    "link": "https://www.instagram.com/reel/Dhk6JSksnIk/",
    "time": "2026-12-30 16:42"
+  },
+  {
+   "post": "ig/bambucorne/18112310981642408",
+   "media_id": "18669230701035059",
+   "link": "https://www.instagram.com/reel/DhlIYTzoXig/",
+   "time": "2026-12-30 17:41"
   }
  ],
- "runs": 29,
+ "runs": 30,
  "token_checked": "2026-12-30",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -1466,12 +1474,40 @@
     "e6e3d3818fcfdb59"
    ],
    "a": "rTmtu1bHy8g5t6RLSaakOFdDW8XlKjJt29rZtKVlWlluq5U0rTRWK97dMqI6MiQzy0ydJ+3B9GVW+jrelrluRa5N2bBUP0t1upqtyqTd0UhZGmpTLaVOUm5itrQ5pTm5pGfKWqvDtCyxwrLz3lpKJbnaLUXXjGqtr1TUElVbOoetqZS1altURyUVKU0bK2mltMrC3Kk0FlrTZ2Wxppq8Ql2NSG3ibDZRy1LUupIaK9OdqdUSa6NslmlNl0y9vBldyVpRSeK2"
+  },
+  {
+   "post": "ig/krugooc/18144794428729287",
+   "h": [
+    "32dcf1703cb5654c",
+    "000424040404c1c1",
+    "22222222222280c4",
+    "4444444444044444",
+    "60602020202020a0",
+    "6272e6a00c5dd974",
+    "8d9ccef44b4f371f",
+    "38f494c0939b6737",
+    "e9896082363686c7",
+    "a323c2084dcd2d0d",
+    "4647c709499b890d",
+    "434bc0056e8e060e",
+    "9189092d6e9e26ae",
+    "733121d99d2d4f0c",
+    "733371d9992b5f1e",
+    "3b1931499d3d4d4d",
+    "cace84940a4b9287",
+    "1c39e10ef9f9c266",
+    "e05e9efe65446161",
+    "43fbf2f88e171b8c",
+    "1efc98b1e76edc6e",
+    "022024040404c5c5"
+   ],
+   "a": "wyqtXTWnKdTSO5xEJZSKuqphZfQq6tlMt7N1HS6I1Req05J6TOg7ked1Wq5Pj6R2Gd1pQlZqsbUsJHuGgnBoHrWpHacXUQruulnjpLR6A2llkZ5uoiVVkTCuOprV2SqHlVzWoCpSJW9SpzKRi8x17kgtxW2tqFSdOjbqSZXgd/KjWVyjiKf3XJlhcFvtGKTXE66PWWxLxvRKqa10xqM5WUamudlLoj1NY1ms1VzMwyqtFTWnKdTSO5xE"
   }
  ],
  "ready": {
-  "cid": "18144483262584923",
-  "post": "ig/bambucorne/18112310981642408",
-  "caption": "POV: ёлка стоит до лета",
-  "at": 1798649771.9164586
+  "cid": "18144494503584923",
+  "post": "ig/krugooc/18144794428729287",
+  "caption": "POV: ты записался на сеанс в спальню",
+  "at": 1798652962.8774216
  }
 }

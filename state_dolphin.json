@@ -428,7 +428,8 @@
   "ig/crugomem/18114512308929652",
   "ig/tapoch_kaa/18086628902358222",
   "ig/cool_kryg/17876733780644897",
-  "ig/bersokrug/18085937486361184"
+  "ig/bersokrug/18085937486361184",
+  "ig/tein.444k/18361557319168768"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -859,7 +860,8 @@
   "96313030e8f48ef8",
   "3f9898dcc4e0b130",
   "e86cb4f5dcde5e78",
-  "e4c4868767e4c4f8"
+  "e4c4868767e4c4f8",
+  "32726160cccc9485"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3633,19 +3635,25 @@
    "media_id": "18102123677139420",
    "link": "https://www.instagram.com/reel/DhlAx_hJmsK/",
    "time": "2026-12-30 16:41"
+  },
+  {
+   "post": "ig/bersokrug/18085937486361184",
+   "media_id": "18024257027993772",
+   "link": "https://www.instagram.com/reel/DhlHxfnowvh/",
+   "time": "2026-12-30 17:41"
   }
  ],
- "runs": 398,
+ "runs": 399,
  "token_checked": "2026-12-30",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122400085946617",
-  "post": "ig/bersokrug/18085937486361184",
-  "caption": "Когда на уроке физкультуры вместо тенниса",
-  "at": 1798649460.4359703
+  "cid": "18122421703946617",
+  "post": "ig/tein.444k/18361557319168768",
+  "caption": "POV: подруга идет на ночевку",
+  "at": 1798652818.0931716
  },
  "frames": [
   {
@@ -12606,6 +12614,60 @@
     "656e6667663f1f1f"
    ],
    "a": "zEY8UlapxlaqhlllV5M6EqxqmRUls6/eyy3WlPOrLF8ZdZnKfB1idtWykOUVT22Sq3Rp2/6+HWWkxkuvlDV6qGMzlcuV9Lcya51KurVt2qil1U5iWhtll5nMefHmjFKiKWGlPWkfhZfaYt6+uVUeaKFGZ8eaijUxbYVic5rsdTfK05SMaxDVjNjqRpIpR5h5Ua0js41SZE5qnqYpap1T8o7mSUuxRea0WdhMW7blWTlTnY3Ftqpc2VmSqm42sq3kUp7RGivxrE55m8xgkZ1uY5ef3LbMnMRkWxs="
+  },
+  {
+   "post": "ig/tein.444k/18361557319168768",
+   "h": [
+    "f2e074e48d910818",
+    "f0e8d49494151171",
+    "e0f0d0958d8c1808",
+    "78e0f894173d3594",
+    "f1e1c1c09e3e38d2",
+    "f1f1f0c09b3a68e3",
+    "f1e1e0f49a3b7031",
+    "f1f1d0d49f3b7431",
+    "f1f0f0d69b3b7430",
+    "eae2d29292d293d3",
+    "f0e8f4858dc5eded",
+    "e9f3939bd9d09030",
+    "7068f4c9dbd9d99b",
+    "70e2cbc7c6c6c666",
+    "7078e0cbdf90d25a",
+    "707070cbcbcbd819",
+    "706870c7879b1a09",
+    "706860d78b83bb9b",
+    "f068e0978797919b",
+    "7068e0c78797918b",
+    "7068f4879795119b",
+    "f0f0f09797171113",
+    "f0e8f0979717131b",
+    "f1f0d0878fad8c87",
+    "7168c6c68798c747",
+    "7160c4c687b19387",
+    "7170d4c68798ce46",
+    "7160d4c687a19a86",
+    "7170c6c687b19987",
+    "7160c68687b1918f",
+    "7160c68687b5918f",
+    "7170e4c78785111b",
+    "717060c78785b10b",
+    "7170e0c787a5b10b",
+    "7170f0c787b5b987",
+    "7170e4c787b5910b",
+    "7170e0c787a5b10b",
+    "7168e4c7c781b11b",
+    "71706844cfa9291b",
+    "717170eacba9b818",
+    "717170e4c7c3b819",
+    "71796ceccfa93819",
+    "707068cccc88b839",
+    "71787cedc3f9b819",
+    "717934eccfc9b989",
+    "313830e5c1b9b989",
+    "8c8c9859ece78e84",
+    "80c0c0c0c4c4a0b0"
+   ],
+   "a": "xnYY6+MWJ+1VN5BKmjpM5yThaZUjJZx+cVKPrbP+ZWNO3GniWdWnroY4WClYXa+ipCJWyVs92aKmnjaVXGq4688tZ4Kzuk51SuqxUmvFTYyYMUjlJ4ej8do+nNQrKWPlmIowa8+8Z0vc1CmtnEYWnWO7XNKUJa3RY6POUphekCXnuifdbVWcLFrKsTUz204OS3u4tbCObWfuYW2ZmUaaVm62ZTknLciCWM22dlnKbCE2y1JGKbuoSlMZgv4QKadkLJleGVkh814k985GuM1xa+cwUk2kfI3VZ6p4M5GoZtpOXqrGrfSkqlIVmu2tOmd4U6fSvjNnrcCJ4Gs5to01lWtVWhpc7rHl3kqYNWOdZlWcuhKbuUVMMcZMpDyys1mDrbhHb2TMWoMpZzbT25KoeOdSUs/TMdIUNIkt401emapkFCddxmqckLy0vDV3W2OLTiqabmGdg9qYpXhpxvKznUjFrEIWvckygyfY8kxJtgZs6raMU62YcazGcYJOcq5NU7JNQ2iptnWFlkrOxnrlkTjNqW1zquO0UVIcLWqJzlZHapmVPK1HSmOVLTWWykxaaSO1ZcaaKcXWeryUGWNRqsOOjV05OcYUSm4l2VGrc1IsqayUh0xRqo0m"
   }
  ],
  "short": [
@@ -12727,7 +12789,8 @@
   "ig/krugooc/18492329119115480",
   "ig/reel_flux/18062400728804730",
   "ig/matvey_goshov/18138609754702007",
-  "ig/moatdipamir/18225656746346480"
+  "ig/moatdipamir/18225656746346480",
+  "ig/crugomem/18121947293117616"
  ],
  "short_s": {
   "ig/kinodavalko/17956930686036296": 13.46,
@@ -12758,6 +12821,7 @@
   "ig/krugooc/18492329119115480": 13.79,
   "ig/reel_flux/18062400728804730": 12.26,
   "ig/matvey_goshov/18138609754702007": 13.56,
-  "ig/moatdipamir/18225656746346480": 11.49
+  "ig/moatdipamir/18225656746346480": 11.49,
+  "ig/crugomem/18121947293117616": 12.12
  }
 }
