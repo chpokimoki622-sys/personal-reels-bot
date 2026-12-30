@@ -345,7 +345,8 @@
   "ig/bersokrug/17998613847061635",
   "ig/bersokrug/18134056954698059",
   "ig/kloperisos/17922235530265014",
-  "ig/krugooc/18126235366982157"
+  "ig/krugooc/18126235366982157",
+  "ig/gabrielriley590/17901987888417672"
  ],
  "hashes": [
   "181c181818183c30",
@@ -693,7 +694,8 @@
   "f0e0fcf4dccccc64",
   "e0f0c1494962e260",
   "4fb7379899931746",
-  "cc9c4ed14762f68c"
+  "cc9c4ed14762f68c",
+  "96d6e7e7f3b3f373"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2990,15 +2992,21 @@
    "media_id": "17964267357318614",
    "link": "https://www.instagram.com/reel/DhlBFQVpNUG/",
    "time": "2026-12-30 15:52"
+  },
+  {
+   "post": "ig/krugooc/18126235366982157",
+   "media_id": "18292967095290770",
+   "link": "https://www.instagram.com/reel/DhlBOeDJwge/",
+   "time": "2026-12-30 16:41"
   }
  ],
- "runs": 366,
+ "runs": 367,
  "token_checked": "2026-12-30",
  "ready": {
-  "cid": "18009622955840354",
-  "post": "ig/krugooc/18126235366982157",
-  "caption": "POV: когда у тебя родился сын",
-  "at": 1798646018.0286493
+  "cid": "18009634811840354",
+  "post": "ig/gabrielriley590/17901987888417672",
+  "caption": "POV: ты ждешь курьера",
+  "at": 1798649648.7965825
  },
  "frames": [
   {
@@ -12442,6 +12450,37 @@
     "29430b1d3323a90f"
    ],
    "a": "0nIsnZQUSSZ7G6/wUirFhGmVpamaaOaynMqc1GMru1WkustiJWlqm9hWlrEpWt3lxSZWpWPXUlrMmMNqo5UxLbGSS1LOqrykZk0hlTXiitFNPU4VnMq3xE6agmoZVbS1JTRjpY8awho5xTLl3orcalJ9KbXvxZSquXJYPSxGz5rGanQtnpVB8uNqMVU1jUKqzFZVl7GpTFdrzbSubW2Qim81ZHV2zJmaqtLGHpyls6lzQQwbopxLq7VsnCTcFWNLY7JjdbV8UpM="
+  },
+  {
+   "post": "ig/gabrielriley590/17901987888417672",
+   "h": [
+    "6363e36360e6c3c3",
+    "27a5cde2f3f3f3f3",
+    "b3abe3f3f1f17171",
+    "9b8be9cfc5cb6969",
+    "9395e5e9f1717171",
+    "9192b2f2e1e06660",
+    "39bbb1f1f2f2f262",
+    "3abeb4fcf8f9f9f1",
+    "bcbcf9f8f0f0f1f0",
+    "b0b1f3f3e1e4e4e4",
+    "b8b9f1f1f1e0e2e6",
+    "b0f4f8f9f0f0f2e2",
+    "f0f079f0f0f0f2e2",
+    "78d869c9d1d0e2e6",
+    "f0f079f0f0f2e2e2",
+    "b4f0f9f0f0f2f2e2",
+    "3038f9f1f0e2e2e6",
+    "3038f9f1e1e2c7c8",
+    "3165e5c591993727",
+    "67cb998b073d7d4e",
+    "3c6e662f1df7f3b9",
+    "f8fc9f193d3c643d",
+    "0e0f8b89090dc787",
+    "8f9f9f8d8c8cccc4",
+    "081c34141606cec6"
+   ],
+   "a": "e7qiXc6yTc2xUK4uOknFvNU2CVJrqznNUnZWK6mYpuzJNXaU0qKvSZErTZQrDWjetqGtM1LILY2WVis50dbsqmmqVrmZVdJnI9xqrLR3W+uNkKx8U0tZIaGTpmJuzJK0lVEqLqWp2fJG3jGtUqmtU7VimlVN66qW1VjJsjZLxa46HTWioXVV17qqKVdS5apqVbnNVrW1aWtztIoZUg8hW9PhrYLTZWkUts1UqZU2adL0PQrLufTWaKlxUFZHqVXHqrybT7ZY"
   }
  ],
  "short": [

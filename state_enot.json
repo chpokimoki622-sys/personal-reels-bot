@@ -64,7 +64,8 @@
   "ig/koalanaklala/18407154247162763",
   "ig/funasta02/17905125972609978",
   "ig/moatdipamir/18178055647411278",
-  "ig/cool_kryg/18032297309923343"
+  "ig/cool_kryg/18032297309923343",
+  "ig/bambucorne/18397272451230354"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -131,7 +132,8 @@
   "d29a98d8d8e0a4ec",
   "e4e6961e1e9899e1",
   "0f0f5f8f87e36666",
-  "c082a1458584c1e0"
+  "c082a1458584c1e0",
+  "e4c4cec7a733461a"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -585,9 +587,15 @@
    "media_id": "18126734917993765",
    "link": "https://www.instagram.com/reel/Dhk0fNrKTJ8/",
    "time": "2026-12-30 14:41"
+  },
+  {
+   "post": "ig/cool_kryg/18032297309923343",
+   "media_id": "18147227119614503",
+   "link": "https://www.instagram.com/reel/Dhk6BqdPLF_/",
+   "time": "2026-12-30 16:41"
   }
  ],
- "runs": 65,
+ "runs": 66,
  "token_checked": "2026-12-30",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3302,13 +3310,43 @@
     "98a024644c7434b4"
    ],
    "a": "td1W7quiNjuS1CUpy1Zem/Uw2qsq2FOHdWRqTJ6zFY3RkNGSIk/iOEnxDW5pCiy1krbFSjpVWla1pFbcmknjc2V1uaOMeiKuqblVkYpqXVeGikq2Trm5IuXcesgtJ02blMfzfM6qGdXqaDU2UoitI9dWqIcpmfYw046487UlS4q6VVpOJaQppVbZYoZNe6Z0LlNSpdSeqxN755Q1FalKGbVKabwWA52144QNOd5TLmaBjlFN1pJYyaQ2U7I4YXGtwm42eayTS8canVEuLGvT1n2Zl2PpsgpfvQZmPEbh1LIaq3iSqy6VjzZmNSGKvWJczSHVsytunkyK9EFL3boyq1ZOq3HRkai0XUxqGZUmYZiizFLG3XElI6rck1qspTWldHKTjaTbmSVdZmqyahiJzi2Z1nFiZ5LsTd7UlTlzFGnrVmWrlhQ9EirOVUY9yuYhNapaW6VMopZVEcvqq3GlzCvVyVZSq6Ys51BZD1Z96LIzaZxWjCxT7UgLolM2a832WDiyVQ=="
+  },
+  {
+   "post": "ig/bambucorne/18397272451230354",
+   "h": [
+    "1984e3c3e721c181",
+    "0b85d3d347636195",
+    "474f9b8327636195",
+    "87e7fb7373216195",
+    "00c16c613b636283",
+    "03a4d0813032b681",
+    "49c4c0cb26263434",
+    "86377c318fcc7637",
+    "c31b2198cfc47636",
+    "8e3461338ccd7636",
+    "2fc3e70f1cdd7632",
+    "acd64e0e1edd7636",
+    "876b43068ccc7636",
+    "c36739a79bcf7636",
+    "5c6cacce0c1c7e36",
+    "737bb9b9683c7636",
+    "f1f9f179d9ddf756",
+    "fcf4f478d99e7634",
+    "07c1933373733333",
+    "22d1d13373733333",
+    "93c8c4b373733332",
+    "02d1c13373733333",
+    "13d8c03373733333",
+    "46d1c17373733373"
+   ],
+   "a": "pivy0KmkJPnVpBtSY1vWlZyiKixNc9MIjelWTHgzvbZGlpQrsCU9zdpiW5Zi3U6Na6qlTbYbbdSSmLwya4W1VXKOTamqV2nP2tqSfHVRsoZKjZd1Y2KVQVpP5aWLeNTejKlLPFYt4rV4VyWehlBTSWovtbJWGeiqMdS2qqvZjKZlaqPCltKsKlSmXVWzbKyfI3yzSV2iahKoaVuVRVZtqbJclB7b0jXJ0qqhNiSdStNtZaGZnWZqrEux"
   }
  ],
  "ready": {
-  "cid": "17932312335241188",
-  "post": "ig/cool_kryg/18032297309923343",
-  "caption": "POV: ты идешь с тренажерки",
-  "at": 1798642244.631055
+  "cid": "17932346517241188",
+  "post": "ig/bambucorne/18397272451230354",
+  "caption": "POV: Геннадий решил разьебаться",
+  "at": 1798649697.3163218
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

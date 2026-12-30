@@ -28,7 +28,8 @@
   "ig/wedmydblya/17978553606187226",
   "ig/moatdipamir/18087529100720462",
   "ig/tapoch_kaa/18109327979346505",
-  "ig/bambucorne/17924226444523901"
+  "ig/bambucorne/17924226444523901",
+  "ig/bambucorne/18112310981642408"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -59,7 +60,8 @@
   "9d294949cb4d632f",
   "931331656870655d",
   "9b7c3dbb994d5edc",
-  "d88cae3818593216"
+  "d88cae3818593216",
+  "ea3a7136ac4a181c"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -82,7 +84,8 @@
   "ig/krugooc/17905647309388830",
   "ig/cool_kryg/18580449511076775",
   "ig/cool_kryg/18137884693776060",
-  "ig/cool_kryg/18144283528645646"
+  "ig/cool_kryg/18144283528645646",
+  "ig/wedmydblya/17928608925220228"
  ],
  "posted": [
   {
@@ -252,9 +255,15 @@
    "media_id": "18114959144231036",
    "link": "https://www.instagram.com/reel/Dhk0oiZq1nW/",
    "time": "2026-12-30 14:41"
+  },
+  {
+   "post": "ig/bambucorne/17924226444523901",
+   "media_id": "18137045452987124",
+   "link": "https://www.instagram.com/reel/Dhk6JSksnIk/",
+   "time": "2026-12-30 16:42"
   }
  ],
- "runs": 28,
+ "runs": 29,
  "token_checked": "2026-12-30",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -1426,12 +1435,43 @@
     "e69196d283b29613"
    ],
    "a": "TsLSVL3nCddUmmZxVbUrmi4qyYUUjmZg04drtVllKppWZNJPrTivIZXOKlkOoZmyZV4KKNqGdqKqfF2SaelRYWaVlG7RlGlBJbImPciC2cjSMimZFKxpRilqtnKr4I71dlo1D8uiNc1NUlYhpfVJ31q55PIsnuxBp7Rv09sMoaglZVfDUzl6VlXwNj3VW6bmki5qM+Wo1dEKyDZHyD0FRFurKubUWtVyBx3OyobPdigtVWBqSLGnllc5VrGLt61ILDUpjtJEtDitnlNZU/NaPK0mSdOkvb2KVidS1ZukrUbZ6baR2aZurbL4K2UpntTwDiPV/SrfVW/KYrUk5NwqXlmXpSrSyVZmank7pqXRYlmaKk2NKXaWIo9MoFtTlZWs7jJQ1fmKtnxtK6q3taraXUxPtCN63qXxtUyeQUN0rCJQxbNWTbte2RMetiDsW9vNSDFkUiZqW4yocbciUipI/7ecSGOmulplWTUvRrMCMJ5sW1mxrpaYzltxqzK3zlnxTDmmTpO2sWRJz7awd0NKtW05P20="
+  },
+  {
+   "post": "ig/bambucorne/18112310981642408",
+   "h": [
+    "68b871e72723cd9c",
+    "6b787963e68dcd9c",
+    "d371f1e7cc3a9a38",
+    "ece7c3cc1c316d35",
+    "88888e1b29511355",
+    "7666661c0ec2a32e",
+    "f0909092e2309818",
+    "01030280c16020e0",
+    "69688c377355378d",
+    "a9a98e1b39711354",
+    "90303ce6c62e2eae",
+    "a0384cc6c69e9ace",
+    "3238dcd6862626a6",
+    "323ca6a6266e4e1e",
+    "321cd6d6262626ae",
+    "3a1ccec69616b6d6",
+    "303cccc6861696ce",
+    "38dccecece0edeee",
+    "789cccccc61e9ece",
+    "789cccccce1e9ece",
+    "789cccccc60e9ece",
+    "38dcc6c69e1e92ca",
+    "3c5ed3c3272f67ab",
+    "6ee3e38b474d494b",
+    "e6e3d3818fcfdb59"
+   ],
+   "a": "rTmtu1bHy8g5t6RLSaakOFdDW8XlKjJt29rZtKVlWlluq5U0rTRWK97dMqI6MiQzy0ydJ+3B9GVW+jrelrluRa5N2bBUP0t1upqtyqTd0UhZGmpTLaVOUm5itrQ5pTm5pGfKWqvDtCyxwrLz3lpKJbnaLUXXjGqtr1TUElVbOoetqZS1altURyUVKU0bK2mltMrC3Kk0FlrTZ2Wxppq8Ql2NSG3ibDZRy1LUupIaK9OdqdUSa6NslmlNl0y9vBldyVpRSeK2"
   }
  ],
  "ready": {
-  "cid": "18144452359584923",
-  "post": "ig/bambucorne/17924226444523901",
-  "caption": "Когда принесли обед",
-  "at": 1798642306.7576656
+  "cid": "18144483262584923",
+  "post": "ig/bambucorne/18112310981642408",
+  "caption": "POV: ёлка стоит до лета",
+  "at": 1798649771.9164586
  }
 }

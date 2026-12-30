@@ -452,7 +452,8 @@
   "ig/wedmydblya/18106404347386724",
   "ig/tapoch_kaa/17898712014680827",
   "ig/wedmydblya/18117066077159202",
-  "ig/moatdipamir/18511226476108772"
+  "ig/moatdipamir/18511226476108772",
+  "ig/krugooc/18145088341672301"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -908,7 +909,8 @@
   "23634347470b2b17",
   "3109809cf88028f0",
   "6acee0fc8e3e7107",
-  "b939381848c88d7b"
+  "b939381848c88d7b",
+  "f89283f5746df0f0"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1416,7 +1418,8 @@
   "ig/crugomem/17974612974239623",
   "ig/crugomem/18127659502947916",
   "ig/crugomem/18204039940390228",
-  "ig/krugooc/18153696223493665"
+  "ig/krugooc/18153696223493665",
+  "ig/koalanaklala/18135535390690057"
  ],
  "posted": [
   {
@@ -3835,15 +3838,21 @@
    "media_id": "18045777041842946",
    "link": "https://www.instagram.com/reel/Dhk5qXmF_8Q/",
    "time": "2026-12-30 15:40"
+  },
+  {
+   "post": "ig/moatdipamir/18511226476108772",
+   "media_id": "17931202056448197",
+   "link": "https://www.instagram.com/reel/Dhk_6-AJldM/",
+   "time": "2026-12-30 16:41"
   }
  ],
  "token_checked": "2026-12-30",
- "runs": 398,
+ "runs": 399,
  "ready": {
-  "cid": "17963123769055818",
-  "post": "ig/moatdipamir/18511226476108772",
-  "caption": "Когда муж решил установить свои правила",
-  "at": 1798645341.0278208
+  "cid": "17963145093055818",
+  "post": "ig/krugooc/18145088341672301",
+  "caption": "Когда тесто ведет себя подозрительно",
+  "at": 1798649147.5968683
  },
  "frames": [
   {
@@ -12280,6 +12289,60 @@
     "7c7878f0d969fccc"
    ],
    "a": "pJxZbEtHR7pTmaRlrVqbPEm3rs23eqSWWvFZDaZCp7g2n7poUxiZdbR2sFJLLfRUNA3J4oy/0rlZT5IaZ+JTWD5HtaVMHVJlqYq85JNTlDNGCi2sWFmJzltFpKm2yqjyWkWzClml0r5NkTZOp/HD8VRlOY/kmPOwt1JZR2Y70zS8oqseVak28f4CpLpb4TRtSkasOZeU0qstE6RgUzBrl5Rttkx0oqu2KFFWj2t1ybkrz2UmURSe4B1bJU6WFI4h8dC0mkujTius3DWZIi3YMpMmZ8taDrwRK8dS3KtrZLqZRVsSSNmjLqQ0RcqzwapmSopd2bU2qIRbAzVzZuOuSlclofotdVqNrpqpaFm1kqKZlUGzoipVTVVNim6WVrNyXS9M5JOOtbtsY4lWW6s0sQyMdl+OMHeVaW2Losh+RlyoqErTs8Y="
+  },
+  {
+   "post": "ig/krugooc/18145088341672301",
+   "h": [
+    "76dcf1713cb5656c",
+    "1b1bb1b4b0e4cc70",
+    "0e869353b1f1c6a0",
+    "42c06c6cd878c3d8",
+    "0c849859d8b0f0cb",
+    "0010633067e1e10f",
+    "0d7163e3e6c4c4c6",
+    "47c7ecead2925cf9",
+    "a6cf7f6f7c39f97f",
+    "de72f2b3f4c4cc2c",
+    "ecf3f2f3f4ccc8d9",
+    "e4bcb878736fe4cc",
+    "c1b3f1e1d2d9321b",
+    "03e3bbb0888dc6c6",
+    "0703313160c20327",
+    "0121489898612099",
+    "8d80802cccb8a194",
+    "d098c6676367231b",
+    "d090b0707cf37367",
+    "101050909880c0c7",
+    "5898161efe367b03",
+    "4763e7f69f36de3e",
+    "9919cc0f3f33e1cc",
+    "ccc000010540039d",
+    "c18181814383864d",
+    "030cdcfa767ebec9",
+    "e6030db4f2e6f6cc",
+    "fd09c5db7a75b7aa",
+    "ffbee2643d3d7a6b",
+    "8090d0004b7b7833",
+    "0100420616957933",
+    "0aaa322b19590b03",
+    "f41487a7e1c7769a",
+    "89a6e4e38bc3c182",
+    "387070306e4f7fff",
+    "1783c0647bdfdfde",
+    "d8323737677bfff6",
+    "ccecf9f0f01e78d8",
+    "66e6f6f1e16087fc",
+    "e17979f9f165e117",
+    "603c7cf8f4eec7e7",
+    "767678d8faf6f389",
+    "e9ee6ef7dbdadebf",
+    "5be73e9b99dc9301",
+    "d0e083c303070607",
+    "170b19d959098c6d",
+    "0b0f1333938bceec",
+    "0707039bcbceec6c"
+   ],
+   "a": "7TGUe2rGucxXV2Yryraq7DWMSXGWtlZImnE4q8kx1bUqSpUoTE/GvLfSMWQ5i2qJZxuXjY328qwpc1Kjt14pZczREo7kGclBkcrZVC6xrTJ15VbZG2aZSlyrqQaLYW2z1Fh1rWrKKpeVZ5RWYTmYrqOWmDpI5VzVyyhkqUjHp0yTFFbcKYu0MkljpuGLTlqZVNpqZVxk0rgtXku2y3N1qLheRj2z4di8zZZic7ksRIXJbrI1Zducc0pSZy2VYkrLZZEjxZoudTRW0Nqsqksm82u1QtqcZGG/I62Kg07V0VrcMk4v+bBMVaPqJee8LVBSn6xSWoktLpJJrT+ylEkLdue4c6IuyU1WEqtwm0kpx9QwxqdrSbfG1MYw61K97esWUQuCpKXGV+ZrKdLw5hIhi9ni4nQ9SpMbtDEIaWMxxtScijTNsdbQ2FhXpRi65Vgza6vGRrTUmMxDLjEzaooF+pq+dSWiCnk2HDj52KO5LmentEaTEU7s3JHictUyO+cpPLaWW2kpMdYcqc5I4bZ2p8xZE2u21u+0Z7lYy7bMSDU="
   }
  ],
  "short": [
