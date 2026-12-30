@@ -430,7 +430,8 @@
   "ig/cool_kryg/17876733780644897",
   "ig/bersokrug/18085937486361184",
   "ig/tein.444k/18361557319168768",
-  "ig/bersokrug/18142959865640394"
+  "ig/bersokrug/18142959865640394",
+  "ig/bersokrug/18225117604358659"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -863,7 +864,8 @@
   "e86cb4f5dcde5e78",
   "e4c4868767e4c4f8",
   "32726160cccc9485",
-  "f8f0ae163c9cc0c0"
+  "f8f0ae163c9cc0c0",
+  "87c9b2f2e393c2e0"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3649,19 +3651,25 @@
    "media_id": "18001872384099581",
    "link": "https://www.instagram.com/reel/DhlOLtaoxGx/",
    "time": "2026-12-30 18:41"
+  },
+  {
+   "post": "ig/bersokrug/18142959865640394",
+   "media_id": "17996381706083816",
+   "link": "https://www.instagram.com/reel/DhlUrBixGuv/",
+   "time": "2026-12-30 19:41"
   }
  ],
- "runs": 400,
+ "runs": 401,
  "token_checked": "2026-12-30",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122447500946617",
-  "post": "ig/bersokrug/18142959865640394",
-  "caption": "Когда дома бардак",
-  "at": 1798656214.1317706
+  "cid": "18122477683946617",
+  "post": "ig/bersokrug/18225117604358659",
+  "caption": "POV: поскользнулся и решил оформить дтп",
+  "at": 1798660216.2704053
  },
  "frames": [
   {
@@ -12730,6 +12738,47 @@
     "0c66c4cc98b86cf2"
    ],
    "a": "bzWvsp4V9a5DUSJSm7nEm1q05Ew7o0kstNTPSciZbXI356lKVp1Ky618tbgMNxKY08zLSVK0rS12aq3ekjlh00McGa+jUVawBX57lKXN7TjKotQWtomIehFjajxVmab2xUY4DN7ZVe6rlXXjaSzWkCtP1rKEaIF9euWN2pkTVFcpLDMT29CtnmKxXV6V8y6tulSkGVeGfKwy3axjcVariEQxnmLMy3UcnbgNRyVDGrWHYIfpbXVSW8wAveyFkmIpWvbzgy4ZPdJZbEMM3oJ186ojXQ9F+/nglBwrj7oaLWWlVqqZ1WITX63vdbCWXUlMKm2UJnLJbbqVXlrDpzRKRNmAPrlpFqW01CxuWTWqeXWGs5ROS61toZpaOeOGFjmu4FhSd+UYT8SHmqvViyVUeKmKVDqq7dSxFcfpHlax5VyVOdOjCgumUk3ss2/riJYUWTWS3utBNdH/sZQqufoixtCpSgeFxLd6eyb8WkSzC4wocVJOJSz14JgeWJoOaSWMs1lVZunaVsdaluXBOKuKNeXsdFJtffajGdWJb+DKDT3S3r3p2jFrjTVAZyqSrC1RVVOyzvzZ3ZNGLL2WeTqKiZVsHVxXkba+"
+  },
+  {
+   "post": "ig/bersokrug/18225117604358659",
+   "h": [
+    "b43666e66424240c",
+    "8caa73e3c3b33143",
+    "8ca979e1c1b12000",
+    "8caa71f3c3b12109",
+    "8cae66c7c6a62627",
+    "c1c5c3e3e3743438",
+    "c1c5c3e3e3743438",
+    "bb9983ffdfe43a0c",
+    "bb9b83ffdfe43a0c",
+    "bb9b83f7dfe63a0c",
+    "9b8b83f7dfe23a0d",
+    "bb8b83f7dfe23a0c",
+    "efafe32301010800",
+    "cfcfef0c01030800",
+    "8f8fdf9801030800",
+    "8f9fdf18111b0800",
+    "9f9f9f9811130800",
+    "9f9f9f9011130800",
+    "2f3fbf3031030800",
+    "6f2f3f3021030800",
+    "6f2f2e2021210800",
+    "8fcfeee081010800",
+    "efcf6e6041010800",
+    "6b696961210e7800",
+    "29292931210e7800",
+    "232b3327250ee800",
+    "e7cfe666421c8000",
+    "dfdfdfd858200800",
+    "ef6fefe0c35c8000",
+    "6f6f6f60241cc000",
+    "cfcfefc04838c000",
+    "8fcfef600018f880",
+    "8fcfef60001068c0",
+    "8fcfef6000008800",
+    "afcfef4000000800"
+   ],
+   "a": "t0YMqV3NrjvAGGjvs+Za2ZWhZQUs75vbzWCUoUvHsbhSWK4OmNhGIyklsltUghuub3GpPlrDphIRZY6ZxmKy3G3ryVoya4xsPLfTpCRbuCoTxSzpkzNsVJJdNbZJItFNJLoXIkGRrVZd6wiY8i0dWqRlUNusrBNDbcyUkUtzkaQrn9YqVBTpHZHDNidVoqumVZOW+WpWlQ5VnbGqKpFLY5VybhG7jk5VPZJFZjRB64664RpOufLUGa8kcQbdzBWP6mijeMohKL5Vx5SraryjM6uITtn6oTVeabsq94TafRXSomuVNE6WvVsirdpWZUtWlKxMU6uqqZxUMaulrUrWtlZZKy+s2KNmLVMmsd7NsVtaoA=="
   }
  ],
  "short": [

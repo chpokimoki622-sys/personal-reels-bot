@@ -455,7 +455,9 @@
   "ig/moatdipamir/18511226476108772",
   "ig/krugooc/18145088341672301",
   "ig/moatdipamir/17896227162454910",
-  "ig/funasta02/18103925546682885"
+  "ig/funasta02/18103925546682885",
+  "ig/reel_flux/18653187631042798",
+  "ig/cool_kryg/18115323899265391"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -914,7 +916,9 @@
   "b939381848c88d7b",
   "f89283f5746df0f0",
   "0301b59001f03103",
-  "3ca5bcb8cce4ccdc"
+  "3ca5bcb8cce4ccdc",
+  "49c66f1f8fa51d0f",
+  "989e1e3379597238"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1423,7 +1427,8 @@
   "ig/crugomem/18127659502947916",
   "ig/crugomem/18204039940390228",
   "ig/krugooc/18153696223493665",
-  "ig/koalanaklala/18135535390690057"
+  "ig/koalanaklala/18135535390690057",
+  "ig/reel_flux/18653187631042798"
  ],
  "posted": [
   {
@@ -3860,15 +3865,21 @@
    "media_id": "18143788066646133",
    "link": "https://www.instagram.com/reel/DhlNvtdoK1M/",
    "time": "2026-12-30 18:41"
+  },
+  {
+   "post": "ig/funasta02/18103925546682885",
+   "media_id": "17962045644295938",
+   "link": "https://www.instagram.com/reel/DhlUjqkRJ1V/",
+   "time": "2026-12-30 19:41"
   }
  ],
  "token_checked": "2026-12-30",
- "runs": 401,
+ "runs": 402,
  "ready": {
-  "cid": "17963168958055818",
-  "post": "ig/funasta02/18103925546682885",
-  "caption": "POV: когда мама вернулась домой раньше",
-  "at": 1798656151.2807183
+  "cid": "17963183814055818",
+  "post": "ig/cool_kryg/18115323899265391",
+  "caption": "Когда шарик сейчас лопнет",
+  "at": 1798660085.168896
  },
  "frames": [
   {
@@ -12448,6 +12459,114 @@
     "c5c5454b4d418405"
    ],
    "a": "JXVJUZoG1p7USeiULLWn9TFKW0o4JU7VSanNaabUOqsQK5gutNfG1ITcGFUjOpSosytJNNsutrpVVaQRyu0+UVOblJSUReuyaStZFKPq1qLOZCYz0qQpSdR2OEprikp75tSlnaKpazVUjZUER1ZKurGEbBWjxCVd3KImlbViU1KZqtp1Se0mZaTUGSOlWRBqKbHHVNSUIV4xqi7FIyXUWmu1zjK0oqyMpZtSZlINrdDIVSV60463KkulbgmOcZa11ao4W6QpVM5JqloqpdVc3rVhqu2LF9LyKZktjcZOdEKr1X1x"
+  },
+  {
+   "post": "ig/reel_flux/18653187631042798",
+   "h": [
+    "3f5bbb7d39f0f22e",
+    "839bb70c1c4e6a0a",
+    "67b783131b99d983",
+    "3086060a0c343000",
+    "64670f0603323206",
+    "d8cb17990a8cac00",
+    "62b28f0f05717302",
+    "26634bc039797030",
+    "ba9b8b9366c8c9c1",
+    "0a22336279f0c0c0",
+    "8309bc7838787818",
+    "32270f0e0637360d",
+    "c4de5e1f0fcc8c0d",
+    "8fe6f7c360716167",
+    "eeae96325387de0f",
+    "363f2f22d361720c",
+    "703c4e082c2cc847",
+    "67c7f331e0e0e80c",
+    "7337bef071e1f132",
+    "cc99913808647404",
+    "6cc5c61e0ceaea06",
+    "d98a8c3c19acec04",
+    "d1918e3c390c0c8c",
+    "65511c3c3c58680c",
+    "4321393c3cb0b498",
+    "83b331341d787438",
+    "cdf47763747060c0",
+    "99f9e867666c70f0",
+    "c9af0c1c0cc4a404",
+    "3476066223636363",
+    "1b6333311191918b",
+    "1901909898d0a44a",
+    "4d0191181831f194",
+    "b2c3030106366103",
+    "4a0f0c0d066c7c15",
+    "ca1f1c0c5873e40d",
+    "203c60303a343830",
+    "74f7060620332266",
+    "2e3c604004464606",
+    "33310f87c3c383a6",
+    "668ce4d15969e383",
+    "65692e2892b13e19",
+    "6f6bcbe868646c84",
+    "a7676b6864312591",
+    "6eebec68a8e9d890",
+    "d2d29cd848989818",
+    "a4a67a62b02c796c",
+    "e9cbead88e898e9b"
+   ],
+   "a": "/ZZGTXA5S8eVka5rqvIbpUROlkyeEqxVlstarkVdc+uxEKfMLTPSzXJIJLOp3phpWRqOlbcFyGYonXGO22QWI6kWtN1TnltPrEPPMLNsR+2iVzmujMgWUFupQCaMtTmpdauEVvV0zpYp2dZENrops1vlpA62clMPbWUcKWq619apNlHJrOXTVnUF+p0VaxvJhkRxfCuDlWas0FOttsmKscIurU5q16ksBzOsgFkbt27IsBJf8zhWY+Tcq2lUk1Y8ruNSZ8naahU1rjRfy/gpr4nYVioSTzSxrVpZ5baoJ5nJSknEE5PLLFJRrVx1klJlraM5m85lpEaY6UXXSqvnRNDYqZfWDypnTVtrCa6g6DpSHZuw0Eg0K4u2RZUqK4pmSbNcHQ3LttRDec7GqDV1iadyyE1bEGqSFS5Z2aRylqV7+72YxmQqa1eWOSr21GjZkwe8NFtBB++YkFiUrm+l4FsPnpbjbJykckWWnk0yNXmsVkql00qpvE5yu1nRb2aVurxlSvXJmjWgHhb3yeMYVaYlTWzcGiT+c0mat9uSrU5U/akwfM7TsWpTp/U="
+  },
+  {
+   "post": "ig/cool_kryg/18115323899265391",
+   "h": [
+    "0c1e9f85c4c0c2c6",
+    "69c7b77163c7a531",
+    "9b969d3f17763d1d",
+    "f3c3c7a7e1f2e2e3",
+    "f3c3c7a7e1f2e2e3",
+    "7c9efdf3f6ffff7f",
+    "b9fc7c3c3c3ef0eb",
+    "a2b3f37b91b3a66f",
+    "0ed29a8a82818587",
+    "cffef72e96980888",
+    "54efffff16969888",
+    "fdcb472a53391909",
+    "f9ff8797b5a5e372",
+    "e7fdff8797a52563",
+    "ffdf389992140c0e",
+    "cf38898a120e0607",
+    "7f188dc91a0e0607",
+    "6f18ccc91a0e0687",
+    "8cccc91a0e0707a7",
+    "c6e6640d8783c1d1",
+    "e37206828181e0e0",
+    "7113c2c1c0e0e0e4",
+    "3382c1c0c0e0e894",
+    "26868181c1e8e884",
+    "c60f070602839191",
+    "7f1cc4480983a3c2",
+    "fbbdfd13132e0c09",
+    "ffde760981978682",
+    "8b0b1a0805850606",
+    "03a30f0782908884",
+    "0e033347473729cd",
+    "3606023b193313c3",
+    "c81cc6e6c7c98b87",
+    "8b3c84c4c4c9c98b",
+    "8dc8188c889a9213",
+    "8948380898981622",
+    "0940721090102426",
+    "0944721010302d44",
+    "0965e23030306d44",
+    "09cdc76360509a98",
+    "cd6561629a889800",
+    "43c2d212181080c8",
+    "c03210100081c971",
+    "4c4c80a0729c9c74",
+    "232642185f4ef7da",
+    "c8d8948e9399b623",
+    "6ccae6cbc95ed391",
+    "e8e2cfc9cc5b9131"
+   ],
+   "a": "QF1mn73MqqoVtR1evBkGJ33IVR6xFka9zUNuRpUw8iUans3HJikzgchJyTxKSjYjmZUkVUUWpagyFdxo67E0wkyCqmRVWsUsMtb9bVist1NK1EpBlZ5qKapT8ZQ9XfIqzVIrOFNl8YpZz7Yxm8xlNUTFUxsu7FYac6ft6pEmqcgurNQq15UrWb22qa7ebGdzNdGqibNeGudqK80wMC7iCVL5QWpmkiihsnbNaD2dRqMpTBax4CYzUj7ojJBhLlE9plNKKXRaiqUkmcrYU1ys9rIgVZHqaoop5cwyUpW2SpuWabxlSZeTNqQM89JKzC1XW+Nnb0valbQ6I7SUhiRXVis5sk6O4XAOceNHeT6dqlCVBMWovt43jbFzaiKtDFozF+sxhKyYKk1b1KVGKqtVo8xUVyvK1mZtltZLMuTtlhKTqWmu7VINRRarumFV2OlSUqq6bVc2YxqR1ZSrfISNbsSwKkvKGzLklpjGamlPltypqTey3Wel+XlWagfStL2dbUmTHRLPmghligwxtBQZR4LtebtkXkmVu3qxNhaqQxWG5D1jgvw4B2Tak2bWyzb2kqptqU1TrammjaFUdjNS2u3KklcllGxPliEmjA=="
   }
  ],
  "short": [
@@ -12624,7 +12743,9 @@
   "ig/crugomem/18006919350016829",
   "ig/krugooc/18126235366982157",
   "ig/moatdipamir/18087342149348506",
-  "ig/reel_flux/18150191110588082"
+  "ig/reel_flux/18150191110588082",
+  "ig/moatdipamir/18113789471624672",
+  "ig/cool_kryg/18382861891211595"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -12682,6 +12803,8 @@
   "ig/crugomem/18006919350016829": 12.88,
   "ig/krugooc/18126235366982157": 12.88,
   "ig/moatdipamir/18087342149348506": 9.63,
-  "ig/reel_flux/18150191110588082": 10.7
+  "ig/reel_flux/18150191110588082": 10.7,
+  "ig/moatdipamir/18113789471624672": 12.35,
+  "ig/cool_kryg/18382861891211595": 11.63
  }
 }

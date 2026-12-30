@@ -348,7 +348,8 @@
   "ig/krugooc/18126235366982157",
   "ig/gabrielriley590/17901987888417672",
   "ig/reel_flux/18062400728804730",
-  "ig/moatdipamir/18158365534552994"
+  "ig/moatdipamir/18158365534552994",
+  "ig/wedmydblya/17948595147091854"
  ],
  "hashes": [
   "181c181818183c30",
@@ -699,7 +700,8 @@
   "cc9c4ed14762f68c",
   "96d6e7e7f3b3f373",
   "595913d3f91c0f1c",
-  "e9ed253517252746"
+  "e9ed253517252746",
+  "2d1aaae3120b2b1f"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1019,7 +1021,8 @@
   "ig/reelvaultru/18119869076139532",
   "ig/crugomem/18354656908252093",
   "ig/crugomem/17925984720530219",
-  "ig/crugomem/18107618996534450"
+  "ig/crugomem/18107618996534450",
+  "ig/crugomem/18006919350016829"
  ],
  "posted": [
   {
@@ -3019,15 +3022,21 @@
    "media_id": "18104958203412819",
    "link": "https://www.instagram.com/reel/DhlOR8Yo-up/",
    "time": "2026-12-30 18:41"
+  },
+  {
+   "post": "ig/moatdipamir/18158365534552994",
+   "media_id": "18142308475670305",
+   "link": "https://www.instagram.com/reel/DhlU3e8x-4r/",
+   "time": "2026-12-30 19:41"
   }
  ],
- "runs": 369,
+ "runs": 370,
  "token_checked": "2026-12-30",
  "ready": {
-  "cid": "18009654656840354",
-  "post": "ig/moatdipamir/18158365534552994",
-  "caption": "POV: токсичный ребенок в садике",
-  "at": 1798656325.6101613
+  "cid": "18009664274840354",
+  "post": "ig/wedmydblya/17948595147091854",
+  "caption": "POV: пришли на корпоратив",
+  "at": 1798660298.2017722
  },
  "frames": [
   {
@@ -12561,6 +12570,39 @@
     "88c9cd4f1a7374b0"
    ],
    "a": "3NLTQiYYT0sztWicmcVMebNibeVsU1OtvJq24htbTW2unDCSpFLIK82t7m3m1J0DGLNR0hsprE2O1GeqOdneZqwhGCtbm6bV9SQYkh2t51SZTaZzRwOcbTCSY1a+6UnpaouPLdXUxip5GTDRx2RmurQdSschaca24goY9edqMZt9CYbiKz3yy63m041uVSeWSDs5+aNkVNmWVld6WKY7OYzmYxsYsspYNCfJ3E/JMbZcW5A0Y8lNt9RCK5W1ZJ7GxzoZrQ=="
+  },
+  {
+   "post": "ig/wedmydblya/17948595147091854",
+   "h": [
+    "48296a4e62e08183",
+    "5c456111898c8484",
+    "67d506c666313313",
+    "cea7d7d3f77d6973",
+    "c8c1e6e3d2387968",
+    "c68e345446464f41",
+    "9ce1a3a323635b5b",
+    "d933b33237b0a3b1",
+    "becceefa5c7c5c5c",
+    "e9685050f1f2f272",
+    "c2307173e3e4e460",
+    "39e8985878783333",
+    "3a70f2abb3323b3b",
+    "134f5898e662c2d3",
+    "e8ccad2f7bb0c0c2",
+    "a7a7c7c6c6cedc78",
+    "9191a1e169616361",
+    "b81919e0e0e86064",
+    "960e0ca0a0a4e424",
+    "2c2c1c1840606ce8",
+    "587c3c38d0c050d8",
+    "8858393980808198",
+    "e163e7c78363f3c3",
+    "6b4c2c2c9c1c4040",
+    "b58b88070f0fcefe",
+    "808b87a790b0d253",
+    "c7e7c7c783131f95"
+   ],
+   "a": "KCee0lW1qHKeqFVzrE/ayE6rEY2mlUk5tM5KWmWNmnaEaUvWXaumVTuotSv6kmewZk8pla0otlJcpNQuYlmZlRNjOoplVZWaanPTTFSWqclSNY3NlFJrJZypZdyNaZLUxboz4UXfKjWZTlZRUnWVrKtKpFlSpVVFjrBVTquLE6fWxek5JpVSKi2TVmzTs0pMrTRWb1kbJufbk0YstZIu7JlTU+5EFprJqbo2Y820OYtTLYdVJvkaLqlSSSynhWIYym6lpJ5ZInpZz/A0DtnlNw=="
   }
  ],
  "short": [

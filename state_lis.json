@@ -30,7 +30,8 @@
   "ig/tapoch_kaa/18109327979346505",
   "ig/bambucorne/17924226444523901",
   "ig/bambucorne/18112310981642408",
-  "ig/krugooc/18144794428729287"
+  "ig/krugooc/18144794428729287",
+  "ig/krugooc/17958588144342300"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -63,7 +64,8 @@
   "9b7c3dbb994d5edc",
   "d88cae3818593216",
   "ea3a7136ac4a181c",
-  "c0818181816161e5"
+  "c0818181816161e5",
+  "ece42531326684e0"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -87,7 +89,10 @@
   "ig/cool_kryg/18580449511076775",
   "ig/cool_kryg/18137884693776060",
   "ig/cool_kryg/18144283528645646",
-  "ig/wedmydblya/17928608925220228"
+  "ig/wedmydblya/17928608925220228",
+  "ig/crugomem/17991164976093481",
+  "ig/krugooc/17969927304250694",
+  "ig/krugooc/18021188762971741"
  ],
  "posted": [
   {
@@ -269,9 +274,15 @@
    "media_id": "18669230701035059",
    "link": "https://www.instagram.com/reel/DhlIYTzoXig/",
    "time": "2026-12-30 17:41"
+  },
+  {
+   "post": "ig/krugooc/18144794428729287",
+   "media_id": "18120270683026817",
+   "link": "https://www.instagram.com/reel/DhlOdz-IKyg/",
+   "time": "2026-12-30 19:41"
   }
  ],
- "runs": 30,
+ "runs": 31,
  "token_checked": "2026-12-30",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -1502,12 +1513,43 @@
     "022024040404c5c5"
    ],
    "a": "wyqtXTWnKdTSO5xEJZSKuqphZfQq6tlMt7N1HS6I1Req05J6TOg7ked1Wq5Pj6R2Gd1pQlZqsbUsJHuGgnBoHrWpHacXUQruulnjpLR6A2llkZ5uoiVVkTCuOprV2SqHlVzWoCpSJW9SpzKRi8x17kgtxW2tqFSdOjbqSZXgd/KjWVyjiKf3XJlhcFvtGKTXE66PWWxLxvRKqa10xqM5WUamudlLoj1NY1ms1VzMwyqtFTWnKdTSO5xE"
+  },
+  {
+   "post": "ig/krugooc/17958588144342300",
+   "h": [
+    "76dcf1703ab1654c",
+    "c0c6727073f3c10e",
+    "c0e6727073f3c106",
+    "e0e6737039f3e206",
+    "e0e2333839e97306",
+    "b8584e8e0e1a80f0",
+    "844410199e969620",
+    "f2e03438d8d8d8f3",
+    "f1b4b49cccccd973",
+    "78da99cecf4e6e7c",
+    "f2b2ba9ececececc",
+    "f0b2329e9e9e8cdc",
+    "f8babbaecfcececc",
+    "f8dd9de7e7e6667c",
+    "f8989d9de7e7e7e7",
+    "bab9adcfcececebc",
+    "b999bdcdc7cecf6e",
+    "f2737bbb979e9e8e",
+    "d99d9ce6e7e76766",
+    "66cecdf9f9737336",
+    "fa99b9cfcfde6e3c",
+    "f333333bb79edefe",
+    "b8993daecfc7cfce",
+    "f2b233799b9f9e96",
+    "f27373799f9f9e9e"
+   ],
+   "a": "ZhlOJiVVmeqQFrIqSpWkYEx4W7bLLSzKthyTwyOtWFJIQ7e0rDS7DVVCrbZoyeR+li1JxVNEW7mtJ6aSI4Y0bTOXtvvrIEuO2DZsRpO4pW1Lyb1Qtj6sVnuh5GQ226y4usdbcbbHW6IbTbeSWXUmTCm/xKISy5mdbOMnWtDzJj6mCoiVZGmvliNp3LA3SpOOTHGYb26w88YpvIqSZ2UNMsKLRvaslHNqsBWJqne1pVXYati9Wfi2BqoKNsUteqmq"
   }
  ],
  "ready": {
-  "cid": "18144494503584923",
-  "post": "ig/krugooc/18144794428729287",
-  "caption": "POV: ты записался на сеанс в спальню",
-  "at": 1798652962.8774216
+  "cid": "18144518188584923",
+  "post": "ig/krugooc/17958588144342300",
+  "caption": "Когда удалил зуб мудрости",
+  "at": 1798660394.5903163
  }
 }

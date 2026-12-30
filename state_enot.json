@@ -66,7 +66,8 @@
   "ig/moatdipamir/18178055647411278",
   "ig/cool_kryg/18032297309923343",
   "ig/bambucorne/18397272451230354",
-  "ig/crugomem/18096893225238100"
+  "ig/crugomem/18096893225238100",
+  "ig/bambucorne/18111154805006040"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -135,7 +136,8 @@
   "0f0f5f8f87e36666",
   "c082a1458584c1e0",
   "e4c4cec7a733461a",
-  "e0e1c9e4e0a198f0"
+  "e0e1c9e4e0a198f0",
+  "53c7862636162612"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -204,7 +206,10 @@
   "ig/wedmydblya/18100266908696223",
   "ig/wedmydblya/18166095601512664",
   "ig/cool_kryg/18151653082500038",
-  "ig/drakon_v_drakone/18084792392733127"
+  "ig/drakon_v_drakone/18084792392733127",
+  "ig/crugomem/17979179909948311",
+  "ig/krugooc/18115237603908603",
+  "ig/krugooc/18097911707695010"
  ],
  "posted": [
   {
@@ -602,9 +607,15 @@
    "media_id": "18108557147643980",
    "link": "https://www.instagram.com/reel/DhlIPMmIeTx/",
    "time": "2026-12-30 17:41"
+  },
+  {
+   "post": "ig/crugomem/18096893225238100",
+   "media_id": "18148702717524940",
+   "link": "https://www.instagram.com/reel/DhlOYF-IZ2f/",
+   "time": "2026-12-30 19:41"
   }
  ],
- "runs": 67,
+ "runs": 68,
  "token_checked": "2026-12-30",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3381,13 +3392,44 @@
     "c34f4383070d4961"
    ],
    "a": "Sl+2ohxtS52pZiy7yql1R8vSVSlrorWgkoVkvA1zbo2VYspq3fQ1nbCqU3HsmprFKXaTsGZDSKxeVZFKbrKZVXc8TGPKWhint+Ru4i01U0qlsGyNCheZSoZpfZaBabq0Twm14uyC44wLdbaMyWK2KK25ZrWS4svOdK5T2ZgrLUdVNUq5rEa5SNNVPLymk4RnetSuWjVe4yaWdaeZTXH6jgexySc03u7yiL0qjtJBScZurZExRi6cRGPRW7rEDkr/Odlcq1l1lho="
+  },
+  {
+   "post": "ig/bambucorne/18111154805006040",
+   "h": [
+    "cb03c60723a3c082",
+    "0747c77333336763",
+    "0747d7537377b5c3",
+    "87e0d15373313533",
+    "83a3935333337361",
+    "c8ca7630145c3031",
+    "898c8cdcd8d16709",
+    "1938515971713939",
+    "2c3878b9b1717171",
+    "3939b373f161e1e9",
+    "717163f376e7e1e9",
+    "75f162717161e1e9",
+    "74b1e2737169e1e9",
+    "30f17271f970f0f4",
+    "78f1b9b9343074f4",
+    "3c7cf8783070f6fa",
+    "1c7c7c34b8727e7a",
+    "3eb4fce4e8e8f6ff",
+    "64669ab8f8181311",
+    "64669ab8f8181311",
+    "33276f4b73279cc0",
+    "3e34fce4e8eae6fe",
+    "3ebcfce6e8e8e8f9",
+    "1c79796860e1e2fb",
+    "67a7b1b37363f3f3"
+   ],
+   "a": "YuOVXGrDUC4zWKaAtNxLH9W4qjWPZ2pKXVVMi8JkVJuUNmtJTOM28as7FyVmtJVcWQ0lMyaSSkySmmQlq012U3mxqk5VSqkR1NprpUVctjxtq7EGWj6MWbFeR7MpGVTl6YpJurZGUtQrK7QFXeloisonlfbOLlI4KaHUTpY1aWu60lWMSVumxivMULa0VWoiuVUAAAAAAAAAAAAAAAAAAAAAAACWbbW1aEoqMsWMJ1xaNbltxtpWlYZyLfk4xcPkMrsNSA=="
   }
  ],
  "ready": {
-  "cid": "17932362120241188",
-  "post": "ig/crugomem/18096893225238100",
-  "caption": "POV: ты залипаешь в телефон",
-  "at": 1798652916.471609
+  "cid": "17932387416241188",
+  "post": "ig/bambucorne/18111154805006040",
+  "caption": "Когда оценила пацана",
+  "at": 1798660339.278181
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
