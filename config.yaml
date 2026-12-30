@@ -295,14 +295,17 @@ profiles:
     cover_url: "https://chpokimoki622-sys.github.io/covers/enot.jpg"
     # 24.12 по просьбе владельца: Енот переходит с GGSel на Playerok — новогодний стандартный баннер (действует до 10.01,
     # потом нужен обычный). Настройки те же, что были у Капи 21–22.12: полный размер, без ускорения, зациклен.
+    # 30.12 по просьбе владельца: с Playerok на GGSel (баннер gaidulyan), как у Дракоши.
+    # Playerok: brand/playerok_ny.webm (до 10.01), scale 1.0, speed 1.0, anchor_y 333, screen_cy 360, min_seconds 13.5
     ad_banner:
-      file: brand/playerok_ny.webm
+      file: brand/ggsel_gaidulyan.webm
       alpha: true
-      scale: 1.0
-      speed: 1.0
-      anchor_y: 333
-      screen_cy: 360
-    min_seconds: 13.5                        # баннер 13 с должен пройти целиком хотя бы раз
+      scale: 0.85
+      speed: 1.38
+      anchor_y: 420
+      screen_cy: 390
+    min_seconds: 12                          # баннер 10,9 с проходит целиком
+    short_first: 13.5                        # сначала мемы 12–13,5 с: каналам с Playerok (Момо, Дельфи) они коротки
     post_captions:
       - "今日もエノトと一緒に笑おう🦝✨"
       - "最後まで見てね👀🔥"
@@ -379,14 +382,17 @@ profiles:
     backgrounds: backgrounds/lis             # свои фоны: осенний лес, северное сияние, зимняя деревня, водопад, озеро
     cover_file: brand/lis_cover.jpg
     cover_url: "https://chpokimoki622-sys.github.io/covers/lis.jpg"
+    # 30.12 по просьбе владельца: с Playerok на GGSel (баннер gaidulyan), как у Дракоши.
+    # Playerok: brand/playerok_ny.webm (до 10.01), scale 1.0, speed 1.0, anchor_y 333, screen_cy 360, min_seconds 13.5
     ad_banner:
-      file: brand/playerok_ny.webm
+      file: brand/ggsel_gaidulyan.webm
       alpha: true
-      scale: 1.0
-      speed: 1.0
-      anchor_y: 333
-      screen_cy: 360
-    min_seconds: 13.5                        # баннер 13 с должен пройти целиком хотя бы раз
+      scale: 0.85
+      speed: 1.38
+      anchor_y: 420
+      screen_cy: 390
+    min_seconds: 12                          # баннер 10,9 с проходит целиком
+    short_first: 13.5                        # сначала мемы 12–13,5 с: каналам с Playerok (Момо, Дельфи) они коротки
     post_captions:
       - "今日もキツネくんと一緒に笑おう🦊✨"
       - "最後まで見てね👀🔥"
