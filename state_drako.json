@@ -343,7 +343,9 @@
   "ig/nu.eto.mem/18093725639261121",
   "ig/bino.reels/18419734585093632",
   "ig/bersokrug/17998613847061635",
-  "ig/bersokrug/18134056954698059"
+  "ig/bersokrug/18134056954698059",
+  "ig/kloperisos/17922235530265014",
+  "ig/krugooc/18126235366982157"
  ],
  "hashes": [
   "181c181818183c30",
@@ -689,7 +691,9 @@
   "60aa2a9664578acc",
   "1b21f1f1d01e0e07",
   "f0e0fcf4dccccc64",
-  "e0f0c1494962e260"
+  "e0f0c1494962e260",
+  "4fb7379899931746",
+  "cc9c4ed14762f68c"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2980,11 +2984,22 @@
    "media_id": "18464220481124305",
    "link": "https://www.instagram.com/reel/Dhk0JdhKf4l/",
    "time": "2026-12-30 14:41"
+  },
+  {
+   "post": "ig/kloperisos/17922235530265014",
+   "media_id": "17964267357318614",
+   "link": "https://www.instagram.com/reel/DhlBFQVpNUG/",
+   "time": "2026-12-30 15:52"
   }
  ],
- "runs": 365,
+ "runs": 366,
  "token_checked": "2026-12-30",
- "ready": null,
+ "ready": {
+  "cid": "18009622955840354",
+  "post": "ig/krugooc/18126235366982157",
+  "caption": "POV: когда у тебя родился сын",
+  "at": 1798646018.0286493
+ },
  "frames": [
   {
    "post": "ig/kloperisos/18083433266425974",
@@ -12364,6 +12379,69 @@
     "78f0e0f4cccc6c61"
    ],
    "a": "5NYey0+9objaU00OpkzTc8voJZOVTMpnJXs9zmp5wbcw3NY5C6RMh/VauuhNU6WjUg4tSbYw3/LG5ACf1Q2rSxaUtKrJceqEVVsqvdDcrd4OatYmpptpXXCwj3BFJXWOMePSU2mp9jaPyTWYymR1mhVzgo/scImOlqtx3NpWLqOZXvrcrWmCu4WTzXa2xguDU0euPJGRJGLK5U1WupImat1lJq1Z1tYqqeo6lRYqZWCIUFampNlPt5lOd5XMUkk1NKtTS9CtqhZEi7FG25wqWdaGLYt6taVKSq7zGJ+pIDcWs8tcJEoe5/TaNzvK9K15"
+  },
+  {
+   "post": "ig/kloperisos/17922235530265014",
+   "h": [
+    "de0f4f3625373736",
+    "e6c61a2f2e2c2424",
+    "4971151491939387",
+    "6d6727868091919b",
+    "b3351d1b1a1e5e1a",
+    "9699101f1f1f1d1f",
+    "0a191b0f1f1d9d87",
+    "0a1b111f0f3f1f8f",
+    "6867c55e3cfc7c3e",
+    "f39b99bef8f8f8b8",
+    "f99b99bcf8f8f898",
+    "d9999bb878f8b898",
+    "d09e8ab17cf8f031",
+    "d29b9bb97cf0f131",
+    "d2db9bb878f1b1b1",
+    "dadb9bbc78f9b999",
+    "d3939bb878f8f131",
+    "d29b9bb878f0f1b1",
+    "d29b9bb870f1b1b1",
+    "d29b8ba46461e3a1",
+    "dadbc9b464e1e161",
+    "f3b12b70f0f0f03c",
+    "f3932260a084ecf6",
+    "73d39ae0e0c4ecb6",
+    "739390f0d0c4e432",
+    "77dbd4f0c0e4363b"
+   ],
+   "a": "yFpKWjEtl9Jmois9nRa36vPNGnGtjpdiZzVMBWsRUq7caClZ5KalbFuZJ2XK1rUx2gpXDqz1CVPW2ionsdTCsmWKiSleIhgpxZak3nMls3ckkErJ01oSjZ7KaaFxVKup7CaSWk21rcxSW6O3Ul6t1G1FMa1Vytp0aDoppaxASCW12laOU+y0NC7rTlmzm5Sl61hcpiEd2mY3aU5zndjaDthWve0t6dZSuqYxVWIixospLZwiSinFnJVJc3Imt6RUS8rRKnINyMr5oA=="
+  },
+  {
+   "post": "ig/krugooc/18126235366982157",
+   "h": [
+    "3edcf1713cb5654c",
+    "278120842766f8c9",
+    "343830b40283371e",
+    "dcf0c4e80e84b67e",
+    "e001c140c0434566",
+    "d9ad41458da9c18c",
+    "d9bd8165cda9c18d",
+    "d9bd0165cda9c18d",
+    "d93d01658da9c589",
+    "d93d01658da9c187",
+    "d93d0165cda9c184",
+    "592d0165cda9c186",
+    "593d41458da9c186",
+    "592d41459de9c186",
+    "592d41449de9c185",
+    "5984454c8dc98586",
+    "1984454c89c18194",
+    "190d654ca9c18184",
+    "388065cca9c18584",
+    "380165cda9c18584",
+    "188465cda9c1858d",
+    "194565cda9c1858c",
+    "3941658da9c9898d",
+    "196d8de9c18d9991",
+    "29430b1d3323a90f"
+   ],
+   "a": "0nIsnZQUSSZ7G6/wUirFhGmVpamaaOaynMqc1GMru1WkustiJWlqm9hWlrEpWt3lxSZWpWPXUlrMmMNqo5UxLbGSS1LOqrykZk0hlTXiitFNPU4VnMq3xE6agmoZVbS1JTRjpY8awho5xTLl3orcalJ9KbXvxZSquXJYPSxGz5rGanQtnpVB8uNqMVU1jUKqzFZVl7GpTFdrzbSubW2Qim81ZHV2zJmaqtLGHpyls6lzQQwbopxLq7VsnCTcFWNLY7JjdbV8UpM="
   }
  ],
  "short": [

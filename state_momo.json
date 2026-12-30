@@ -451,7 +451,8 @@
   "ig/crugomem/18144621985644886",
   "ig/wedmydblya/18106404347386724",
   "ig/tapoch_kaa/17898712014680827",
-  "ig/wedmydblya/18117066077159202"
+  "ig/wedmydblya/18117066077159202",
+  "ig/moatdipamir/18511226476108772"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -906,7 +907,8 @@
   "948d9c1cae6627a3",
   "23634347470b2b17",
   "3109809cf88028f0",
-  "6acee0fc8e3e7107"
+  "6acee0fc8e3e7107",
+  "b939381848c88d7b"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1413,7 +1415,8 @@
   "ig/wedmydblya/18106404347386724",
   "ig/crugomem/17974612974239623",
   "ig/crugomem/18127659502947916",
-  "ig/crugomem/18204039940390228"
+  "ig/crugomem/18204039940390228",
+  "ig/krugooc/18153696223493665"
  ],
  "posted": [
   {
@@ -3826,15 +3829,21 @@
    "media_id": "18001660820898575",
    "link": "https://www.instagram.com/reel/Dhk5LrTFvj6/",
    "time": "2026-12-30 14:43"
+  },
+  {
+   "post": "ig/wedmydblya/18117066077159202",
+   "media_id": "18045777041842946",
+   "link": "https://www.instagram.com/reel/Dhk5qXmF_8Q/",
+   "time": "2026-12-30 15:40"
   }
  ],
  "token_checked": "2026-12-30",
- "runs": 397,
+ "runs": 398,
  "ready": {
-  "cid": "17963108193055818",
-  "post": "ig/wedmydblya/18117066077159202",
-  "caption": "POV: случайно спалил легендарных челиков",
-  "at": 1798642052.8014243
+  "cid": "17963123769055818",
+  "post": "ig/moatdipamir/18511226476108772",
+  "caption": "Когда муж решил установить свои правила",
+  "at": 1798645341.0278208
  },
  "frames": [
   {
@@ -12223,6 +12232,54 @@
     "0700e0871fe03f1f"
    ],
    "a": "RcNLp1RQqSlOrluRv2JkF6GOU5W3pIjdUgpLZaxyLAk70oUFVvitzqEpccVwqg5XIrHVbKyUU1dbJZdaSjmRNrWKblWRayap45bDtkxFOJ2zik9lKjWx3c4qmLdz1uWtKqyRkh5Sy4kua7pUldNkpFlanFta0qWtE1qUEk7trqlJViCs0FxKUnUmlVJsnVtbdKy4N43ZS+V0WJYis7yty2ueVaibZym1zmU7LrpRVMrkd5mJTGwU+kJznbqzdOiRCQ6LdWWwfFobjqTpwZCXaWtJoiRlpb6lRdqRUx6aEyXB2jQnypoxJ9eYMGnO2mAmfs6ZUKbnyUpZJ7I9TVs2OtWm2rmIY2rotMY5HYbUVzOctClp9l5lGXNKWZWZKUg5zUb21oZVN2oamGdWLKnJU7YuxVZT160pt9pjjZpo1DeBo93SSkyyOqeUlaEtrGUU2VqctXW2imtlJZp4TVWauA0j8uwtE8bsa1izpDimF1aZWXmrbEyWNRteZBmaMsZJnKwhNEZdtqXPWrG2M61EW/mljmvfVjVTmjPpltRYOCbLmTgn4UqOtnVszlux1k8JcJanLDhSz40wls9pcFKPqUYOKUVamz05weTKJYZSWGptpbS1ak5OtsZi"
+  },
+  {
+   "post": "ig/moatdipamir/18511226476108772",
+   "h": [
+    "f9dbd958da94b4f4",
+    "d8d8d8d8dcdc340c",
+    "dadadedad9dc3406",
+    "7a7a7adbd9cc3406",
+    "fafafad8ddcc340e",
+    "da9adad8d9dc3406",
+    "d899d9d9d9dc3406",
+    "d9d8d8dcdcd9340c",
+    "d9d8d8d8d9d2340c",
+    "dcd8d8d8d8d13404",
+    "d8d8d8dcd8d13406",
+    "d8dad8dedbd11404",
+    "d8dad8dcdbd11404",
+    "7c7872dbdbe21404",
+    "7c7c78dcd8e9140c",
+    "7c7a72d5d3e6940c",
+    "7c7c78dcdce9140c",
+    "7c7878dcdce9940c",
+    "fcf8d8dcdccd940c",
+    "dcded4d5d3d63404",
+    "d8d8d8d8dcdc3206",
+    "d8d8d8dcddd13404",
+    "d8d8d8d8dcdc3404",
+    "d8d8d8d8dcdc3404",
+    "d9d8dadadcdc3406",
+    "d3dbd8d8d8dc7444",
+    "fbf9d9d0d8d97148",
+    "787c78d8daf4f40c",
+    "78787cf4d1f33c0c",
+    "7c787cd4d5f23c0c",
+    "7c7878d8d9e1d40c",
+    "7c7878d8dccdd90a",
+    "795970d0d1d1b048",
+    "da98d8d2d2d4b54c",
+    "da98d8d9d9987048",
+    "7b5af8d9d9d8b889",
+    "7a7878f9dbc2f14b",
+    "787c78f2d6e3f2c8",
+    "7c7c78f85a62f4cc",
+    "7c7878f0d868fccc",
+    "7c7878f0d968fccc",
+    "7c7878f0d969fccc"
+   ],
+   "a": "pJxZbEtHR7pTmaRlrVqbPEm3rs23eqSWWvFZDaZCp7g2n7poUxiZdbR2sFJLLfRUNA3J4oy/0rlZT5IaZ+JTWD5HtaVMHVJlqYq85JNTlDNGCi2sWFmJzltFpKm2yqjyWkWzClml0r5NkTZOp/HD8VRlOY/kmPOwt1JZR2Y70zS8oqseVak28f4CpLpb4TRtSkasOZeU0qstE6RgUzBrl5Rttkx0oqu2KFFWj2t1ybkrz2UmURSe4B1bJU6WFI4h8dC0mkujTius3DWZIi3YMpMmZ8taDrwRK8dS3KtrZLqZRVsSSNmjLqQ0RcqzwapmSopd2bU2qIRbAzVzZuOuSlclofotdVqNrpqpaFm1kqKZlUGzoipVTVVNim6WVrNyXS9M5JOOtbtsY4lWW6s0sQyMdl+OMHeVaW2Losh+RlyoqErTs8Y="
   }
  ],
  "short": [
