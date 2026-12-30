@@ -385,7 +385,7 @@ def make_memes(cfg, state, want, cache_state=None, own=False):
         state.data["used"].append(c["post"])
         state.data["hashes"].append(fp)
         state.data["frames"] = (state.data.get("frames", []) + [{"post": c["post"], "h": sources.frame_hashes(src),
-                                                                 "a": sound[0] if sound else None}])[-200:]
+                                                                 "a": sound[0] if sound else None}])[-1000:]  # long memory: no old memes
         state.save()
         made.append((out, meta))
         # the YouTube copy (mirror channel) re-renders this same meme on the same background with its own banner
