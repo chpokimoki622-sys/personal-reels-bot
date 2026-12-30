@@ -24,7 +24,8 @@
   "ig/tapoch_kaa/18131408161884521",
   "ig/tapoch_kaa/17913733995351173",
   "ig/krugooc/18120029039029623",
-  "ig/reelvaultru/18125420996065629"
+  "ig/reelvaultru/18125420996065629",
+  "ig/wedmydblya/17978553606187226"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -51,7 +52,8 @@
   "237577f3f1707626",
   "a359991da6949134",
   "b8989e9c9c1818e8",
-  "0745f4b850c0d4e8"
+  "0745f4b850c0d4e8",
+  "9d294949cb4d632f"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -217,9 +219,15 @@
    "media_id": "18056885504606290",
    "link": "https://www.instagram.com/reel/DhkKH2ig5ZO/",
    "time": "2026-12-30 08:41"
+  },
+  {
+   "post": "ig/reelvaultru/18125420996065629",
+   "media_id": "17914071924327537",
+   "link": "https://www.instagram.com/reel/DhkQlC7vzh7/",
+   "time": "2026-12-30 10:41"
   }
  ],
- "runs": 24,
+ "runs": 25,
  "token_checked": "2026-12-30",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -1175,12 +1183,66 @@
     "dd838747160e2575"
    ],
    "a": "h3Spx1TYK6OiTNLJ1aa0f2snzLCaxyouSOvVoFVtOFZr3NRpGoO1MrylwVpbHbRmaeqazZWtSlq1oStkVJmGG1JcuJhdZqYlWFNJipapqbNt2PJY1rOdbWndrfLStWmk9korD5zUxGsSzGo1KqRV422LkXSkeFqLibRVj5pCLSZi9Nfr1pIpTRqbgDa8xdd4KIfVaMpk55lFEZwzsupqtU1ZMWTNMbPHXM7kMq85cMWvus1SkU0Utyur1cyr01Y1TWqt1i1c8qgcF1VHajizAG3baL5qa5ZZsvBdiydsqeNWHY0Na46aYX0xsdimZkutWYQy7dTSSW8bZquMMp2XqkxMSZNdc5XepKJzGJTmJie60uUY1xI="
+  },
+  {
+   "post": "ig/wedmydblya/17978553606187226",
+   "h": [
+    "4848521ae6e08183",
+    "8c98999c8f388c8c",
+    "9b03636323030303",
+    "9c3d79e50a962d63",
+    "9e1c79e54a942963",
+    "60c89c9b46264d0f",
+    "c21c70e0c6400012",
+    "b25c58d89c180303",
+    "6864b249ac9e160e",
+    "80407098c8e2f3f8",
+    "032164e69ce4f7f4",
+    "e6bedfaedb63d3f8",
+    "1f9fde93d933d3be",
+    "e2787ee7d8e0e1a3",
+    "27371595bb30d2b0",
+    "33b28ec21d90dab4",
+    "49393773690ceaf0",
+    "cbecff7f17b0736a",
+    "ee7e3f2f8839f83e",
+    "7ff3792c0c4c3f7d",
+    "0100e8b87f7fbddb",
+    "5e3f39f8e7f6bcb7",
+    "5d6d3570c48d2503",
+    "5b6d61d4cd050353",
+    "c0a1d04c2cd8b000",
+    "8f0f3e344bf18307",
+    "d60f1c3eaa73c087",
+    "c38e0e3c3c0bf183",
+    "c60f1c3c2873c087",
+    "c60f1c3c2873c086",
+    "c60e1f3c2813e086",
+    "c28e0f3c3c13e086",
+    "c28e0e3c3813e086",
+    "c3cf8e3c381b3083",
+    "c3177e0e1c2e1821",
+    "e2173e1f3d6db030",
+    "c01c1f716438b441",
+    "c01c1f6161b03481",
+    "22981e57613130a1",
+    "44981e5761717081",
+    "811c1f7169307083",
+    "01181e5769412063",
+    "e18e2e3ffb79f880",
+    "1c9aa3c7cc6087c0",
+    "61c663393e8fe5f3",
+    "72c6e179ef178724",
+    "99737c3f07a3d884",
+    "63f87e07a39ac406"
+   ],
+   "a": "kOpIlUmtszonNdzK3COOpYfQ2W7O5nkdt/JUaSpqi5xWZ0pKtbVLmaH2vklEJ1m9WHanC8YqmQZq0bRZVrZto/k2iSOy4KZdUuIZWaSyWTum1VtNQwOh7FyXpLnNRlseUyl494usJAfYSmex+LNYzZNWyrhN6awSppQ5S9U0rGoZWaQ5nJ5bR1rxh4iksbVkam5a01JV2bdSG61Qa+ctRoaO2FDHCjtJxnN2nYlHCbClQaqk2ZKseFbD2zyFGWLmMotWkxt1pLbaKDkaUnWpLYUaZkQU2yytk/VGTlv4qROsVE6fUrnzBKk8JIMCxqNVLq+W5k0ZVp2Too1UGp32qIdWCYOkctuGNDnW4VkG23JkWZvuqQxsc9L+JifPREXBKqfRVqBrDoXc5a1aUilbnaRwqWJTg10MRVwqQpbvXZGjIqslLc2GtukdRiu3Nc7acTPfYlKczK4r6ZlSZik2WjV8QwGUkVu+rOWTWhNobZFUJ+qWbROSOKX3Vg6tKFaxoUpWlVOKqSXVeyzqclBSlq1oK+RnYZg0SctWoYwctI+r4RF+qUlSslbTqWiWklckq5XG7nlNSpWUSjOt2lIZkiRv2q1tWZN2SImT9mU5jsX2HFRXUiup2JLl"
   }
  ],
  "ready": {
-  "cid": "18144376768584923",
-  "post": "ig/reelvaultru/18125420996065629",
-  "caption": "POV: ты пытаешься дрессировать собаку",
-  "at": 1798620511.8761718
+  "cid": "18144400264584923",
+  "post": "ig/wedmydblya/17978553606187226",
+  "caption": "Когда логика вышла из чата",
+  "at": 1798628348.0082974
  }
 }
