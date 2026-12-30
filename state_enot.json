@@ -61,7 +61,8 @@
   "ig/wedmydblya/18030463649920982",
   "ig/crugomem/17906721504674892",
   "ig/funasta02/18100009070158136",
-  "ig/koalanaklala/18407154247162763"
+  "ig/koalanaklala/18407154247162763",
+  "ig/funasta02/17905125972609978"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -125,7 +126,8 @@
   "6d7450796b723317",
   "d8bc7d70727078f8",
   "e4c05c587c9ed8f8",
-  "d29a98d8d8e0a4ec"
+  "d29a98d8d8e0a4ec",
+  "e4e6961e1e9899e1"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -558,9 +560,15 @@
    "media_id": "17981642802164580",
    "link": "https://www.instagram.com/reel/DhkQeJOP5OM/",
    "time": "2026-12-30 10:41"
+  },
+  {
+   "post": "ig/koalanaklala/18407154247162763",
+   "media_id": "18061719083604625",
+   "link": "https://www.instagram.com/reel/DhkfQuBoXY0/",
+   "time": "2026-12-30 11:41"
   }
  ],
- "runs": 62,
+ "runs": 63,
  "token_checked": "2026-12-30",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3119,13 +3127,61 @@
     "e07171e4646149c1"
    ],
    "a": "nl5ZJaV2U4O+X8wFpNxadaQFqUpb8Vshod7N6Xkydvm9B7LNtJZWYVI9kmtr8khRu4y1HTbxKZ5TQcliRq9bnq0AyddN8agitpxTbelymaurzUojvBTD/Kw6ttRTI9FOJsmTNiiNXWogtaZ0U4kT4tpeaU2R9LZSSo0kP63IQ1ytKyS3VvH7AslMZcPjslSamsxOUeHSbKMbTZWkTiGdFEabvFQUnXJxCWe+jFO6qVKpFVW/VFqmJZHZPhJJ3bwtxLY2XVtBk7LGki2tZGeaSKu8Tco9I6p10jZti5Z00lyp4WySx+WUsmmLOVW2ZqS4W2VbwsaMm7NF+JqPNhs6Zcq2taSbj7ROrqRSVJNDW4oIPZdjZHishFM4k2OkT6kQ0j1bzjb5TgNysp9Sy1jsgpRPm25tGcUiCM0SJ7XZzRxptrpovqlDGvP0UVa0NLyN"
+  },
+  {
+   "post": "ig/funasta02/17905125972609978",
+   "h": [
+    "e1c1c80c9c9c0c0d",
+    "b3231919191f181a",
+    "66663733373b381a",
+    "4373b7313779383a",
+    "e1b1b9b7b1b97a7a",
+    "a1253175e779f272",
+    "436363636f6373e4",
+    "43c363e3cfe3e3e6",
+    "41cd61e1c7e17163",
+    "e466707267747074",
+    "66727072637070f4",
+    "62723072637870f0",
+    "64733072636a70f0",
+    "61723072637870f2",
+    "64637074636270f0",
+    "65727076637470f4",
+    "e567707463667070",
+    "e1e570e4e7c4f0f0",
+    "c1c9c4e1edc6e5e1",
+    "49c1c5e1c5c5f1e1",
+    "4643c363e3cfe3e2",
+    "e6a7e363636f63f2",
+    "a7a3637167677370",
+    "e3e3637167617130",
+    "6363b37167713034",
+    "63e3b3b1e7713034",
+    "71f1b17167713032",
+    "51f1b1f1f7f1713a",
+    "d8b2b0f2f3f87839",
+    "68b0b0f3f03c38bd",
+    "78b17031707cbd55",
+    "39b879797c3c1c54",
+    "39d879797c3c1c5c",
+    "19d879797c3c1c5c",
+    "38d879797e3d1c54",
+    "399879797c3c1d54",
+    "38b073707c783d5d",
+    "716170f360787abb",
+    "d161e4e3e9797a7a",
+    "b3e1e9e7e1f1f456",
+    "b3e3e1e7e1f1f656",
+    "b1e3e1e5e5f1f476"
+   ],
+   "a": "dXKlSWq5ZYueVJZLSpNNvLNmM0eYXE+phGpbd6J3XYgUslpMVUPq6acWJZcaZ1X8XrKQmLBeiGtpfF6aWnW1ZEspLbPiipt0VVO6uHGfD4+kVVdpOLZ5loRxZ2LUU3SJi7aQeXVGSqoamaV1aW5McdKD4bWnTFMuYqKdmcJmy1o0ZXOQOexJSKKkw1s/g2AlXFOjls+JzaoTXTZjqtKYrnVFTV6oUaaLUKHrWqx3V0hoi0p6M0WoNteaLsmscFNdrZwah6Vsm7ZOWXGpDZ3IZthDsbamuk9Nc0UclqJS16xWY5OaZV1Ymq5y2WVS2qUsScNmGNuuslYYsyutbVrybrWLdkzacltxr83ktHFu2XK4gzeWJokZa+1UppWSqmhx9VIRZ62RUlQqZ9pdtb1UjqtTJXmlbFWKwpFeRLFEscZIrbNSXHOqemmlNBo="
   }
  ],
  "ready": {
-  "cid": "17932253361241188",
-  "post": "ig/koalanaklala/18407154247162763",
-  "caption": "POV: бабушка связала шапочку",
-  "at": 1798628214.7983663
+  "cid": "17932265730241188",
+  "post": "ig/funasta02/17905125972609978",
+  "caption": "POV: практикуешься спасать человека",
+  "at": 1798631246.0526536
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

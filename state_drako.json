@@ -338,7 +338,8 @@
   "ig/funasta02/17919146760288864",
   "ig/wedmydblya/18052809281684738",
   "ig/wedmydblya/18116507369149494",
-  "ig/cool_kryg/18158408206545141"
+  "ig/cool_kryg/18158408206545141",
+  "ig/funasta02/18356279176264560"
  ],
  "hashes": [
   "181c181818183c30",
@@ -679,7 +680,8 @@
   "e6e27ad8f1e97112",
   "53d1b1a44c1c5907",
   "19f0b03ff89c3c0d",
-  "862b63e7b6d6b2f0"
+  "862b63e7b6d6b2f0",
+  "e4d41391cf8fc3ee"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2945,35 +2947,23 @@
    "media_id": "18139088947774131",
    "link": "https://www.instagram.com/reel/DhkXtRyPxMy/",
    "time": "2026-12-30 10:41"
+  },
+  {
+   "post": "ig/cool_kryg/18158408206545141",
+   "media_id": "18246938347321104",
+   "link": "https://www.instagram.com/reel/DhkfIZbocsJ/",
+   "time": "2026-12-30 11:41"
   }
  ],
- "runs": 361,
+ "runs": 362,
  "token_checked": "2026-12-30",
  "ready": {
-  "cid": "18009558611840354",
-  "post": "ig/cool_kryg/18158408206545141",
-  "caption": "POV: вышли с корешем с пары",
-  "at": 1798628143.5705948
+  "cid": "18009567665840354",
+  "post": "ig/funasta02/18356279176264560",
+  "caption": "POV: спалили с тортом ночью",
+  "at": 1798631192.180256
  },
  "frames": [
-  {
-   "post": "ig/vikushii66/18144907924724383",
-   "h": [
-    "b8303464567238dc",
-    "b032344373f3d8dc",
-    "33303640d2b2989c",
-    "d21016f6fbf9f8ee",
-    "98183472e2b3f8ec",
-    "e89913b2a2b2387c",
-    "e1991990a2dad8dc",
-    "e1dc1a98b3abd9cf",
-    "e1d8199ab0e999bc",
-    "f1dc9898b0f9191c",
-    "e1dc9abab1fb999e",
-    "e1d2818182e360be"
-   ],
-   "a": "M/nY3mYiVtKYqitdvVUXM8xK6nS5lyu9cWuUVtqqOZsjZZ3VxgrnqDN1yepmW5a0i16kuSwZN+7LxnTUc2udkXJWYawyU21l2Jqcq7JqW5VKcaUkznq0FtvkJZkoDQ=="
-  },
   {
    "post": "ig/reelvaultru/18099771131158568",
    "h": [
@@ -12320,6 +12310,39 @@
     "f3c1211e1e4e4e26"
    ],
    "a": "qqapq5Q1apfxic1GqdKmLVL6HUVspWKC1G0cU9YsarmoVl0m4Jk7WteiIdFKrZxP6lrMpnVZIyvWcV2NjRQywilV2y40laWtXlJw4rapiyTKVreuZktVrdI0bAlJzrVA2UgiNyXVuVhZra7rSgvHdelodoIuFZEtFVPjSkgKPvVySgbdRSaqlBcbrmfKyhmZRa2p0NZrYEzTtR1zbOrbZp6ZJ2lLR5RKSrSnlWlVGaumSmOl0VTKpZRqJcvegaj9Q4kUSq1ySkO5neyKmVLMeBPV6G5mNzMN5NJ5y5a0jyFpTgrltdJabcRSW6+26jrtqZXVauuossSVM5LUTAKjuQpXtaEVKqpcmKNBXgw3idlzTk3RYlsOK/IOluRLFeyqluuTlm0FmaUZXhO/zVJUtKqI"
+  },
+  {
+   "post": "ig/funasta02/18356279176264560",
+   "h": [
+    "c3c81899cc4f178f",
+    "963b38300d0e1781",
+    "963a38300d0e1785",
+    "963a38300d0e1785",
+    "b67230300d0d1705",
+    "b63631300d1d1707",
+    "b6b471300d1d1707",
+    "36a47170291d1d27",
+    "36647170291d1d25",
+    "6664f170611d1d05",
+    "6664f170611d1d17",
+    "666cf170611d9d17",
+    "666cf1f0610d9d17",
+    "c664f170610d9d17",
+    "d6667170700a1f1d",
+    "d66674f070681d1f",
+    "d666747071281e1f",
+    "5666717071291d1c",
+    "5666f170710d1d1c",
+    "5664f3f0710d9c1d",
+    "d664f1f071491d1d",
+    "d664f5f071691d1d",
+    "966461f071691d1d",
+    "9ed43160f1711d1d",
+    "0ecedb50b1a47d14",
+    "cedac050b0a4741e",
+    "ceca40b0b4e6f61e"
+   ],
+   "a": "qXpk1q5tVLptOJKsbMObBiTWMTpb45qU6ZAlC1bN0rupBEnnVdrqX3S0FZSmYcpGc7y0ohFz5mx1jIxL87RVThql/aJNcpbdW66sk6UkWxpK7bd6jA8k51t4aR2RdZaCq8sdwGB2zZk6thbLrLhTsavITRbNyaJiVdZSF6VheozXU12lpkr0RqmzFYuqZVzGs7t+v9VU6rC/wUiyJLNbSZW29ixLcVXPpSHzmBhxVparxs45NDtbwaQOmPOsyBYzaW4DDVSQtOZou8uclSOGTGFcNDM="
   }
  ],
  "short": [

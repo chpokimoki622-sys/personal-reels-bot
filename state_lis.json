@@ -25,7 +25,8 @@
   "ig/tapoch_kaa/17913733995351173",
   "ig/krugooc/18120029039029623",
   "ig/reelvaultru/18125420996065629",
-  "ig/wedmydblya/17978553606187226"
+  "ig/wedmydblya/17978553606187226",
+  "ig/moatdipamir/18087529100720462"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -53,7 +54,8 @@
   "a359991da6949134",
   "b8989e9c9c1818e8",
   "0745f4b850c0d4e8",
-  "9d294949cb4d632f"
+  "9d294949cb4d632f",
+  "931331656870655d"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -73,7 +75,8 @@
   "ig/krugooc/17924534667539416",
   "ig/moatdipamir/18141488842647843",
   "ig/krugooc/18121297646015843",
-  "ig/krugooc/17905647309388830"
+  "ig/krugooc/17905647309388830",
+  "ig/cool_kryg/18580449511076775"
  ],
  "posted": [
   {
@@ -225,9 +228,15 @@
    "media_id": "17914071924327537",
    "link": "https://www.instagram.com/reel/DhkQlC7vzh7/",
    "time": "2026-12-30 10:41"
+  },
+  {
+   "post": "ig/wedmydblya/17978553606187226",
+   "media_id": "18000502458024896",
+   "link": "https://www.instagram.com/reel/DhkfhCLoTQ-/",
+   "time": "2026-12-30 11:41"
   }
  ],
- "runs": 25,
+ "runs": 26,
  "token_checked": "2026-12-30",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -1237,12 +1246,66 @@
     "63f87e07a39ac406"
    ],
    "a": "kOpIlUmtszonNdzK3COOpYfQ2W7O5nkdt/JUaSpqi5xWZ0pKtbVLmaH2vklEJ1m9WHanC8YqmQZq0bRZVrZto/k2iSOy4KZdUuIZWaSyWTum1VtNQwOh7FyXpLnNRlseUyl494usJAfYSmex+LNYzZNWyrhN6awSppQ5S9U0rGoZWaQ5nJ5bR1rxh4iksbVkam5a01JV2bdSG61Qa+ctRoaO2FDHCjtJxnN2nYlHCbClQaqk2ZKseFbD2zyFGWLmMotWkxt1pLbaKDkaUnWpLYUaZkQU2yytk/VGTlv4qROsVE6fUrnzBKk8JIMCxqNVLq+W5k0ZVp2Too1UGp32qIdWCYOkctuGNDnW4VkG23JkWZvuqQxsc9L+JifPREXBKqfRVqBrDoXc5a1aUilbnaRwqWJTg10MRVwqQpbvXZGjIqslLc2GtukdRiu3Nc7acTPfYlKczK4r6ZlSZik2WjV8QwGUkVu+rOWTWhNobZFUJ+qWbROSOKX3Vg6tKFaxoUpWlVOKqSXVeyzqclBSlq1oK+RnYZg0SctWoYwctI+r4RF+qUlSslbTqWiWklckq5XG7nlNSpWUSjOt2lIZkiRv2q1tWZN2SImT9mU5jsX2HFRXUiup2JLl"
+  },
+  {
+   "post": "ig/moatdipamir/18087529100720462",
+   "h": [
+    "68d3d396a6cfce71",
+    "0e5ab8387858bcf4",
+    "afaf8c64668787e9",
+    "67cf0c4c1c9c2c2f",
+    "999c3236747870e6",
+    "268a9c3d195c7838",
+    "333960ecec70e0f1",
+    "19b8306664b8f0f4",
+    "8f89b826663cf8b0",
+    "891c3c3676bc7839",
+    "b8366674f0f00373",
+    "67c74fdb173e1e69",
+    "e0a088a8981982a4",
+    "3978f8e2e66a70e9",
+    "0c9e3e3c7d3870f0",
+    "78e0e4ccd460c0e8",
+    "78e0e6e6c4e0d1c4",
+    "8e099b1c387cb351",
+    "38766676f8687061",
+    "363a3b79f5b93ef7",
+    "7860e6e66e78e4e0",
+    "33706cccf870c0e9",
+    "18b8363678387094",
+    "991c3c36367e3866",
+    "6507a0c0e188f0f0",
+    "3c7c767666b6786d",
+    "78646cec70e0f1d4",
+    "676e4e4e1eefad3e",
+    "31386866e6a8f8f2",
+    "e3a1d999d0e0c0e1",
+    "6ee393f3e1c5afec",
+    "edce1e1cae3d1ed2",
+    "9c3a7372b8f07ad6",
+    "2351e0ec7870e8a8",
+    "19386464acf8f070",
+    "3370ecec78f0ecb3",
+    "ff7f3f3717c1b090",
+    "3f3f1f0b2be1c8aa",
+    "dfe2f0dd0c0f0b89",
+    "3f3f170b4920e8c2",
+    "3f3f1f232935f0ca",
+    "03094de1c8c8ac2f",
+    "030d4da4e0e88c86",
+    "b8ede6bcf9e9e4c6",
+    "80c1a4bcf9e9e0c6",
+    "9eb7343e1c7efe7e",
+    "46949c5a70dffe23",
+    "60d9c393c7e77f17"
+   ],
+   "a": "SWu3VVaOU2Nkje0irZOTcFZmeZv0VFetpJ2bUkixpQ4319zOpPNLKdmQq1OszFOzrG5KmpNnbsnW2KsuJJZZobe7ncwiO0yHmadXV3OybE3jWMzZt6YsadbTSV2zskyPN8bV5LYboclJxJPa7COTrCxUVuMhOVufLW2mppdgZrYk2FZlS82Bnm64Wyl0Xamv6XIWj5BGZtiFH6m0WWEb35kkbMG1XFju/qGvP2WkrFzOIyfwWW2mltqOZnFhPtkxraOIWpdgdKnDnlNyrOGoolOdw35pTirvNmCkkFtPxnISozSlaU7TvNm3MiPEgskatFVb3CS2ZiGseNumwxoFq7RGUK2UsJajKc/TPJt2ZmM5mctUpKJLjxtSljrnoRhfp8XYnM5xp8pmJVVDI52celhkQqmrtvThk15JjTAuN3PcoMm8p9oXxWsz3OaIKUizp01anzRwp4J2eUi5t04iNi2pXWEx9FuNpxMk9ZyIxxxCerzla0vZlky4t8Zifo2wGGn34mcfQhq8xZrqpYxTo6hUTD9TiZZhWvZtmbh0P4LHTrb4rQZSymqVEG0ovNWLK29U3jS16bJSTSzOWxGRfmw9N8uNdqyiSZlKfaey1mczhVW5q1itxilR"
   }
  ],
  "ready": {
-  "cid": "18144400264584923",
-  "post": "ig/wedmydblya/17978553606187226",
-  "caption": "Когда логика вышла из чата",
-  "at": 1798628348.0082974
+  "cid": "18144408526584923",
+  "post": "ig/moatdipamir/18087529100720462",
+  "caption": "Когда думаешь, что ты самый умный",
+  "at": 1798631382.8916097
  }
 }
