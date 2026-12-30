@@ -59,7 +59,8 @@
   "ig/dojiaaaaan/18113123729205282",
   "ig/tapoch_kaa/17984900757154417",
   "ig/wedmydblya/18030463649920982",
-  "ig/crugomem/17906721504674892"
+  "ig/crugomem/17906721504674892",
+  "ig/funasta02/18100009070158136"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -121,7 +122,8 @@
   "a42426ee58c8e0e8",
   "43492808a59d5cd8",
   "6d7450796b723317",
-  "d8bc7d70727078f8"
+  "d8bc7d70727078f8",
+  "e4c05c587c9ed8f8"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -182,7 +184,8 @@
   "ig/matvey_goshov/18138609754702007",
   "ig/gorilla.memas/18018731294766964",
   "ig/krugooc/17882123817650497",
-  "ig/krugooc/18114566582190311"
+  "ig/krugooc/18114566582190311",
+  "ig/crugomem/17992781549882611"
  ],
  "posted": [
   {
@@ -538,9 +541,15 @@
    "media_id": "18123759289792663",
    "link": "https://www.instagram.com/reel/Dhj8aRWo87b/",
    "time": "2026-12-30 07:41"
+  },
+  {
+   "post": "ig/crugomem/17906721504674892",
+   "media_id": "17984473631919161",
+   "link": "https://www.instagram.com/reel/DhkKBT7Audk/",
+   "time": "2026-12-30 08:41"
   }
  ],
- "runs": 60,
+ "runs": 61,
  "token_checked": "2026-12-30",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -567,7 +576,8 @@
   "ig/iiamemas/18135372877693056",
   "ig/tapoch_kaa/18187877818426129",
   "ig/tapoch_kaa/18186441556434709",
-  "ig/moatdipamir/18027576776955949"
+  "ig/moatdipamir/18027576776955949",
+  "ig/playr.ok/17963817444012249"
  ],
  "frames": [
   {
@@ -3013,13 +3023,50 @@
     "cd1e327bb7a7b39f"
    ],
    "a": "pI6TMidFkjoqYXWkmJpIQWs1BpvYaqVereRSkVtltB6uRZG+IlFOy7F8WaFMpbOOTHWMuhOKpnVOc5g8rap20FflWAuRcCZ12YossrIsUc9aJWU6UnWsalkPUrGtYEwXpuS3cWaNi35bY8SquZWpeiW8WhlWy6lJWg2XYmThm4LBpM4ZesWj8kRX0qqpXXk1jZrWrbVyy85torR+a0WpKVJ2K5NUqohFlW4p00RVparSVmtOFORWW2apKRS1Ss6sI2puVZGyVs1tqoq0MEXIOJwwSGj3z3Tzi8B8bcGa7WKmYlltpZRXaQ=="
+  },
+  {
+   "post": "ig/funasta02/18100009070158136",
+   "h": [
+    "e1cbc8d8fc8c9feb",
+    "061f8c98fc6e25b8",
+    "041f8e98ec251dd8",
+    "041f8c98ec2d2cb8",
+    "041fa4b8e9352e98",
+    "ad4fce4b62e9c31b",
+    "de965ddd3d9bd2d5",
+    "db534f0beab7b556",
+    "ce6c1d9f9e0b0c6d",
+    "e3f707094d6b3019",
+    "4f67130f4f93911c",
+    "74b316c30f86a669",
+    "2233390edf1d4545",
+    "0c5fe49cc9193cb0",
+    "0c4fe4bcfa1d1cc0",
+    "0c4f649cea9e98d0",
+    "3191948c8b8b39e9",
+    "67676e0d33b1d0ca",
+    "aeb9b337477bca86",
+    "9aee4e6e26602210",
+    "744c9e9ec74a0902",
+    "2edd23ab25646425",
+    "a42c35ec64363a21",
+    "0f76c80d02031ef2",
+    "67ddc040800096cc",
+    "f7fd3cb23c8000ae",
+    "f8d00ecc06220306",
+    "7c6c832622132209",
+    "2e26651d1c5b3332",
+    "cc9c1c1c9b191be3",
+    "3939b162a4173366"
+   ],
+   "a": "LZRZSeIiS1TkqGOrHt7jAizz1I2oTmoRdU7JtBar1lQp252CpM12mlI2qWlJGpPlWWYukdySUUxDc6U0pMJ+0JurWeWlimZaSSyas+RMW6MtNuTSGolMZ5OVqMhHB1I6LaWmmNs2chIM24GtXnS1OlPRqJTmaQ+WcSl5RpI5bZkm2UsnkdistjOnSU9HPYd2aFqS5SOTOHJN6ZNSNRdKDUyktup1X5IybllY1/ZyLew6sVrVT25YkWMusbhllZByY2GMVJ3Uml1iOmVrlrIyVGsr0OpKVeU2Hck2hIrOWav3FKxka9OVCy628+SddTKZ1RtKxqdz"
   }
  ],
  "ready": {
-  "cid": "17932220451241188",
-  "post": "ig/crugomem/17906721504674892",
-  "caption": "Когда налаживаешь режим сна",
-  "at": 1798617075.8638446
+  "cid": "17932231611241188",
+  "post": "ig/funasta02/18100009070158136",
+  "caption": "POV: когда заснул во время матча",
+  "at": 1798620455.35678
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
@@ -3041,6 +3088,7 @@
   "ig/iiamemas/18135372877693056": 12.16,
   "ig/tapoch_kaa/18187877818426129": 12.56,
   "ig/tapoch_kaa/18186441556434709": 12.72,
-  "ig/moatdipamir/18027576776955949": 11.26
+  "ig/moatdipamir/18027576776955949": 11.26,
+  "ig/playr.ok/17963817444012249": 8.45
  }
 }

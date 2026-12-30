@@ -414,7 +414,8 @@
   "ig/matvey_goshov/18002907885028267",
   "ig/boriscinov/18125136455076660",
   "ig/bambucorne/18120773843135149",
-  "ig/bambucorne/18474476389184034"
+  "ig/bambucorne/18474476389184034",
+  "ig/krugooc/18297271009289327"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -831,7 +832,8 @@
   "cfcf860b59310d06",
   "1f969f9f97d572b0",
   "7d7efefc7d38181f",
-  "fcdecf7befc7c6e4"
+  "fcdecf7befc7c6e4",
+  "e8ea832229655694"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1259,7 +1261,8 @@
   "ig/crugomem/18104567501673844",
   "ig/vr.zver/17896600164458331",
   "ig/moatdipamir/17921603496520912",
-  "ig/matvey_goshov/18002907885028267"
+  "ig/matvey_goshov/18002907885028267",
+  "ig/moatdipamir/18511769122102841"
  ],
  "posted": [
   {
@@ -3529,58 +3532,27 @@
    "media_id": "17892500052691730",
    "link": "https://www.instagram.com/reel/DhkCUwfId3-/",
    "time": "2026-12-30 07:41"
+  },
+  {
+   "post": "ig/bambucorne/18474476389184034",
+   "media_id": "18293752837288045",
+   "link": "https://www.instagram.com/reel/DhkJlYQgv9w/",
+   "time": "2026-12-30 08:41"
   }
  ],
- "runs": 389,
+ "runs": 390,
  "token_checked": "2026-12-30",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122257042946617",
-  "post": "ig/bambucorne/18474476389184034",
-  "caption": "POV: это был просто пранк",
-  "at": 1798616849.5983853
+  "cid": "18122268595946617",
+  "post": "ig/krugooc/18297271009289327",
+  "caption": "POV: тренер сказал отработать удар на друге",
+  "at": 1798620280.833359
  },
  "frames": [
-  {
-   "post": "ig/lampkrug/18119931599624612",
-   "h": [
-    "dbc96918f9f2dcec",
-    "6831e0c381a0b098",
-    "2722c88c84270c04",
-    "42414f1b1f131606",
-    "9191212981181a12",
-    "90806431008c1a1b",
-    "187c3888881b98b2",
-    "134766260eca6c7c",
-    "132b5bc666274bcb",
-    "a1e99389292989c3",
-    "c1f130080848a890",
-    "84a08382e1481c06",
-    "c4818183881e8606",
-    "e0e0e0c0c40a0203",
-    "e0e8c0e0c40b4baa",
-    "d0c091c0a89a3129",
-    "e1e1389809289889",
-    "a1b1181c0c999989",
-    "60e2920b8fbe6a97",
-    "5e8e8c1899af6c97",
-    "a838b018998bcb47",
-    "9998a282c2020509",
-    "8998908480260d1b",
-    "1859c3b360e06060",
-    "0c2c1860c0e06424",
-    "262420e0c85264a0",
-    "d5848c80c2830307",
-    "6488ac8ce0589210",
-    "181c1dbea6675d3b",
-    "1d0f1f96a62745f8",
-    "181d9f9ea66354cc"
-   ],
-   "a": "sq2btGRcLPJajbWmmltrmbXubrpaZzlW0wzyWAxVdXWMq3LIrBNatlSBVSVKXnMTrSQqu6nCaqTVWVJO2qpkb1PVrRNs4ozRo4wWV8NwPQdzbGHdjBPWakq1LeT2qjIbVluKxLGkqUZi5NUbEpfNmKZhWpRkYrVYjblUtatDU5XxZl7QKubVD2WSsilKa6sSU+yWWyk2UkmpqqYkmbIqsaiKV0bKdGONVDu9x9RSuitHrupRpS6VTTSTzqDRU6VcjptoaYWeD9/XqEkjjpNDRK2r7NGS2GpxNbflrq64mmPDRa2oUlMldTbTyqorjdRT"
-  },
   {
    "post": "ig/tapoch_kaa/18154281688589324",
    "h": [
@@ -12243,6 +12215,53 @@
     "a4e19d9d6f1c593d"
    ],
    "a": "qt5a0QM/HmAhhih5myZrmldVrKgzbMgnFI3yolmzqkgUt2pJ3zM8XC2Tkg13ZAiagjIo2UsmsqPeTmVwiqpTWSbXsipURUkYLaTUsYtL0yRz3TQurqkVTdVm5dhWJesqlNFhJuqyVGurZFTT4awWFaBqaW2mPKtJRjKrTUWeOh1ntVzDoylaViex2qbVWilpVZiWQiq1bm1VikuTI5GKLLIMTlG1klaPqSBU9ZQSrVmJ2lJ5SQYynamqrSNsjpbRqekrOW62kqZtlI5h1IqkZU9xM70kTtsV3ErtyTc91iKKrPPRMe35NNKLSF0nYSajoeqYVbqeD4+UkYxj1NzLdLWSbkvTWHhpDKSn2hmHOLxnJJLbGD5v7ZYhxKWqVqQpWa+SHdPYbKaRWiWd3FsJsTZuTiyTw+ycc1aNTGbRc77LFhhxw04z5VyRrCiP3CNWx8i1ulKxiG6l3FwWumCrs0ldUd2mrs5Qs7Sca/MqlLIhRMWLCuvhtX/E0DEeqjbj2zpkNbnWE5tYZUh19aqZ3eiSbum3klE0jgtQTCXr4HK5MkqltXGnGpLvXh1l+Hx0lzaSqa3qTuX0EhmtnVVTi2OrfPCWTFMvbd+iMWaKOeUMGcZu21pEhby0"
+  },
+  {
+   "post": "ig/krugooc/18297271009289327",
+   "h": [
+    "76dcf1713cb57544",
+    "cac511e564ec999d",
+    "c80319656ce492d9",
+    "c901286466f2b1f9",
+    "cb2129c6c6de68e9",
+    "c8042ccbc7ccb8f9",
+    "cdcd07cc4dc1a5bd",
+    "3c343c6266ce9fb4",
+    "1c0c1c9ac61fbf74",
+    "8c3c746367e79fdc",
+    "1c3474727377df5c",
+    "9c3c1c633377cf9c",
+    "c41e266366e7dedc",
+    "c9152a6666ce9ddd",
+    "c90d76eecedeb9b9",
+    "892864cecc9cbbbb",
+    "912be4ccdcbcb3b3",
+    "933b4ccc8cbcbbf3",
+    "137bd4ccccbc3b33",
+    "1373d88d8dbc7b72",
+    "46f6b8995979e6e4",
+    "8ee8313333f3cccb",
+    "3cb161676fe69996",
+    "6961cbcfcfc8332c",
+    "f9214f6fef8897bc",
+    "39b1c76f6fea93b6",
+    "39b1c36f6fee9197",
+    "39b1816767e69a93",
+    "05b480c76f37f4cd",
+    "89b1a187cf67d4c5",
+    "1939a187cf67ac9b",
+    "19398147676788db",
+    "193181676767c8db",
+    "153480676767d8db",
+    "d5b5a1e767e798db",
+    "3d392127273f989a",
+    "098b83616363db9e",
+    "10328a4c6c6498d8",
+    "39318467646498d8",
+    "393121676666989e",
+    "726242cfcccc35b5"
+   ],
+   "a": "SWmnBFOZti7J3V11aqMLVqY2Ua1tyxpsHvKlX+kMdBfUqDpWyqBNWRlZZWhrlK5llKLSdqVUxpkrU9mh1DotWqoVW0dsqqW1aruRtmQUrk5SXZuKZXSGIbHla2w60aQHrGRVu2iaKzdRxaQ6tFmVbLpa4lRL+jHl7KFCS6SF0ttROmM2nI0rR7aJdkBtpc1Ca65Y+xKXpUNZ2aqs1Z2tlmk7VypaZtpGTcu1NRC3TLDG5bWwD0MaqqvFVSkVTmKdyq5USzmxpWeLbcaqGXUax2Y1ocoa0gptxNorLbbGZI2aGquRlWNahk5qkQ6zBlisJ1UqYdSYTllpZNSoW9OloZTMqm1kU7WIJ5XaVtjazio72alsVNVKKhvj5bJNZLqLGIvX1GyUrpRbYXRTUqqpmauhVCtGZTXdR31pvZwGmkL5lA=="
   }
  ],
  "short": [

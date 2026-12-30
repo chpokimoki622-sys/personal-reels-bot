@@ -23,7 +23,8 @@
   "ig/matvey_goshov/18003526662019783",
   "ig/tapoch_kaa/18131408161884521",
   "ig/tapoch_kaa/17913733995351173",
-  "ig/krugooc/18120029039029623"
+  "ig/krugooc/18120029039029623",
+  "ig/reelvaultru/18125420996065629"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -49,7 +50,8 @@
   "cfe3f2687133cc75",
   "237577f3f1707626",
   "a359991da6949134",
-  "b8989e9c9c1818e8"
+  "b8989e9c9c1818e8",
+  "0745f4b850c0d4e8"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -209,9 +211,15 @@
    "media_id": "17926309611533448",
    "link": "https://www.instagram.com/reel/Dhj8hIPo6Vm/",
    "time": "2026-12-30 07:41"
+  },
+  {
+   "post": "ig/krugooc/18120029039029623",
+   "media_id": "18056885504606290",
+   "link": "https://www.instagram.com/reel/DhkKH2ig5ZO/",
+   "time": "2026-12-30 08:41"
   }
  ],
- "runs": 23,
+ "runs": 24,
  "token_checked": "2026-12-30",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -225,7 +233,8 @@
   "ig/tapoch_kaa/18500109049129188",
   "ig/vr.zver/18095058821308197",
   "ig/crugomem/18123417256974454",
-  "ig/tapoch_kaa/17978746602230859"
+  "ig/tapoch_kaa/17978746602230859",
+  "ig/bersokrug/18437191300150131"
  ],
  "short_s": {
   "ig/kazinak2026/18115986455579460": 13.4,
@@ -239,7 +248,8 @@
   "ig/tapoch_kaa/18500109049129188": 12.35,
   "ig/vr.zver/18095058821308197": 12.8,
   "ig/crugomem/18123417256974454": 12.12,
-  "ig/tapoch_kaa/17978746602230859": 12.13
+  "ig/tapoch_kaa/17978746602230859": 12.13,
+  "ig/bersokrug/18437191300150131": 12.37
  },
  "frames": [
   {
@@ -1124,12 +1134,53 @@
     "8108868684000103"
    ],
    "a": "ZVWbm0xdpMo7YdhKIz2k0gE52+1ajaUCqfG2+qxe7ZNlJVhLS5OmnFTqm4VNWah7NlOprJRT1G9IV6MsUamYUublLFqVtcmmegt9XDJDZ6BGsySczmnDRKZnuTRURBtTGp+Nq85U1opHNrjJs5pWRRNpaZMFSWlqMo3JVjTN9bhzJrWRzlQ3SayVsOptJdi2bI0Na0Zaouy9JivLY5PWCrHGbNHZpY45JZaEWU1iGquinDlWja1WS3mS4izW0o1UsqLGhYx0Gd1iSrUmClut1cfYNTGQimdlbhpc3drMYzOmJRmmDMZJeWlolrrWRanCIjo5EaRITclTqrTGM8VuZjE12pqd65oSUMZnacwamJZrLUaqKVUo65dcpqNjzEp6jfQxnkZJNKXrZBkTtk3GpL1a"
+  },
+  {
+   "post": "ig/reelvaultru/18125420996065629",
+   "h": [
+    "e6d6bc3850c0d290",
+    "f6d6bd78d4949498",
+    "f2d2bd38d080d090",
+    "f2d2bcbcd8d0d094",
+    "82f2fdbcd8909094",
+    "92f67c7c3018a828",
+    "fb7ebed8c8d89498",
+    "6b632b170e0f1e16",
+    "1e1e3e1e0f162636",
+    "0f0f0e160f160e26",
+    "83872703878b135b",
+    "0f068e890343838f",
+    "e4d9c3cbd9a7270f",
+    "d1d3e199d1a70f5b",
+    "91c161d9d58f0b4b",
+    "99d161d9d5870f4b",
+    "8e8e1e160e160e2d",
+    "c3c78f878f9393ab",
+    "868e8e960e0e26b6",
+    "2c0c9c1c1c36360c",
+    "96868e8e8e9e8f8f",
+    "2e0c1c1c0c2e2626",
+    "0e0e1c3c3c1e3353",
+    "3f96060e1e163e1e",
+    "838bc3c343478b03",
+    "260e8e0c2c3e2f4b",
+    "92a1840e1606060e",
+    "52c0742c2c8c3c3c",
+    "4990442e2e0e0e1e",
+    "8b83430f0f17132d",
+    "8b03030f8b1f1d2c",
+    "e1a3a2cccb4f4fca",
+    "211d46c68e7e7e7b",
+    "8f03114c2e1c4e2e",
+    "dd838747160e2575"
+   ],
+   "a": "h3Spx1TYK6OiTNLJ1aa0f2snzLCaxyouSOvVoFVtOFZr3NRpGoO1MrylwVpbHbRmaeqazZWtSlq1oStkVJmGG1JcuJhdZqYlWFNJipapqbNt2PJY1rOdbWndrfLStWmk9korD5zUxGsSzGo1KqRV422LkXSkeFqLibRVj5pCLSZi9Nfr1pIpTRqbgDa8xdd4KIfVaMpk55lFEZwzsupqtU1ZMWTNMbPHXM7kMq85cMWvus1SkU0Utyur1cyr01Y1TWqt1i1c8qgcF1VHajizAG3baL5qa5ZZsvBdiydsqeNWHY0Na46aYX0xsdimZkutWYQy7dTSSW8bZquMMp2XqkxMSZNdc5XepKJzGJTmJie60uUY1xI="
   }
  ],
  "ready": {
-  "cid": "18144369439584923",
-  "post": "ig/krugooc/18120029039029623",
-  "caption": "POV: пришел за кофе",
-  "at": 1798617128.7801461
+  "cid": "18144376768584923",
+  "post": "ig/reelvaultru/18125420996065629",
+  "caption": "POV: ты пытаешься дрессировать собаку",
+  "at": 1798620511.8761718
  }
 }
