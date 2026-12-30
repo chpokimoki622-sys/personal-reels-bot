@@ -429,7 +429,8 @@
   "ig/tapoch_kaa/18086628902358222",
   "ig/cool_kryg/17876733780644897",
   "ig/bersokrug/18085937486361184",
-  "ig/tein.444k/18361557319168768"
+  "ig/tein.444k/18361557319168768",
+  "ig/bersokrug/18142959865640394"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -861,7 +862,8 @@
   "3f9898dcc4e0b130",
   "e86cb4f5dcde5e78",
   "e4c4868767e4c4f8",
-  "32726160cccc9485"
+  "32726160cccc9485",
+  "f8f0ae163c9cc0c0"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3641,19 +3643,25 @@
    "media_id": "18024257027993772",
    "link": "https://www.instagram.com/reel/DhlHxfnowvh/",
    "time": "2026-12-30 17:41"
+  },
+  {
+   "post": "ig/tein.444k/18361557319168768",
+   "media_id": "18001872384099581",
+   "link": "https://www.instagram.com/reel/DhlOLtaoxGx/",
+   "time": "2026-12-30 18:41"
   }
  ],
- "runs": 399,
+ "runs": 400,
  "token_checked": "2026-12-30",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122421703946617",
-  "post": "ig/tein.444k/18361557319168768",
-  "caption": "POV: подруга идет на ночевку",
-  "at": 1798652818.0931716
+  "cid": "18122447500946617",
+  "post": "ig/bersokrug/18142959865640394",
+  "caption": "Когда дома бардак",
+  "at": 1798656214.1317706
  },
  "frames": [
   {
@@ -12668,6 +12676,60 @@
     "80c0c0c0c4c4a0b0"
    ],
    "a": "xnYY6+MWJ+1VN5BKmjpM5yThaZUjJZx+cVKPrbP+ZWNO3GniWdWnroY4WClYXa+ipCJWyVs92aKmnjaVXGq4688tZ4Kzuk51SuqxUmvFTYyYMUjlJ4ej8do+nNQrKWPlmIowa8+8Z0vc1CmtnEYWnWO7XNKUJa3RY6POUphekCXnuifdbVWcLFrKsTUz204OS3u4tbCObWfuYW2ZmUaaVm62ZTknLciCWM22dlnKbCE2y1JGKbuoSlMZgv4QKadkLJleGVkh814k985GuM1xa+cwUk2kfI3VZ6p4M5GoZtpOXqrGrfSkqlIVmu2tOmd4U6fSvjNnrcCJ4Gs5to01lWtVWhpc7rHl3kqYNWOdZlWcuhKbuUVMMcZMpDyys1mDrbhHb2TMWoMpZzbT25KoeOdSUs/TMdIUNIkt401emapkFCddxmqckLy0vDV3W2OLTiqabmGdg9qYpXhpxvKznUjFrEIWvckygyfY8kxJtgZs6raMU62YcazGcYJOcq5NU7JNQ2iptnWFlkrOxnrlkTjNqW1zquO0UVIcLWqJzlZHapmVPK1HSmOVLTWWykxaaSO1ZcaaKcXWeryUGWNRqsOOjV05OcYUSm4l2VGrc1IsqayUh0xRqo0m"
+  },
+  {
+   "post": "ig/bersokrug/18142959865640394",
+   "h": [
+    "7133303434249021",
+    "e3c8c4a4c2c3c214",
+    "33de0c6c6dcdccc0",
+    "1b7071f3c80016fc",
+    "8710383a2e4f63b2",
+    "203333314878319e",
+    "2131333349719694",
+    "333333196c791b9e",
+    "e2e1e361689c7cb2",
+    "f032dadb4d4943c5",
+    "db5b000414048464",
+    "9727b70323650c4d",
+    "871adb3333339bd9",
+    "fc3f0f3e6e7fd5c7",
+    "cefcdd9d796b830e",
+    "9f9e1d1d6dfdb9c3",
+    "08019100c2b29120",
+    "6d6d6d0d1d231d3d",
+    "7476764e5f111c3c",
+    "744e2eaea799a49c",
+    "6c6c6e3c0f39383c",
+    "98585c586f5a7c7a",
+    "7ce7c6add931133a",
+    "d199e12101e0f0f2",
+    "4a526292929c9ca2",
+    "71435367676723f0",
+    "1b6bf2f1e1e1f132",
+    "70706878f4f8e4e0",
+    "2f27a56165648480",
+    "0e0e0c0c0f1f7dec",
+    "c8c0607ece4c4ccc",
+    "e06161ccac8c0d19",
+    "b9b83256e3c26260",
+    "a8bc983a53db33d1",
+    "a9b8b03236b3c606",
+    "70b0901222474666",
+    "624458181a6343c3",
+    "83335ede9c1c44d9",
+    "86b356598f1e5ec1",
+    "2c2696989f0c5ec5",
+    "0812d29c5e4c0c64",
+    "0812c2dc594f8e23",
+    "9a32067c389f8d1e",
+    "48b9869eb81f0f0e",
+    "c879471e389f0f1c",
+    "b4a6843c7094f07e",
+    "84c4cdd8f8a8f0fe",
+    "0c66c4cc98b86cf2"
+   ],
+   "a": "bzWvsp4V9a5DUSJSm7nEm1q05Ew7o0kstNTPSciZbXI356lKVp1Ky618tbgMNxKY08zLSVK0rS12aq3ekjlh00McGa+jUVawBX57lKXN7TjKotQWtomIehFjajxVmab2xUY4DN7ZVe6rlXXjaSzWkCtP1rKEaIF9euWN2pkTVFcpLDMT29CtnmKxXV6V8y6tulSkGVeGfKwy3axjcVariEQxnmLMy3UcnbgNRyVDGrWHYIfpbXVSW8wAveyFkmIpWvbzgy4ZPdJZbEMM3oJ186ojXQ9F+/nglBwrj7oaLWWlVqqZ1WITX63vdbCWXUlMKm2UJnLJbbqVXlrDpzRKRNmAPrlpFqW01CxuWTWqeXWGs5ROS61toZpaOeOGFjmu4FhSd+UYT8SHmqvViyVUeKmKVDqq7dSxFcfpHlax5VyVOdOjCgumUk3ss2/riJYUWTWS3utBNdH/sZQqufoixtCpSgeFxLd6eyb8WkSzC4wocVJOJSz14JgeWJoOaSWMs1lVZunaVsdaluXBOKuKNeXsdFJtffajGdWJb+DKDT3S3r3p2jFrjTVAZyqSrC1RVVOyzvzZ3ZNGLL2WeTqKiZVsHVxXkba+"
   }
  ],
  "short": [
@@ -12790,7 +12852,9 @@
   "ig/reel_flux/18062400728804730",
   "ig/matvey_goshov/18138609754702007",
   "ig/moatdipamir/18225656746346480",
-  "ig/crugomem/18121947293117616"
+  "ig/crugomem/18121947293117616",
+  "ig/moatdipamir/18135581731835448",
+  "ig/bersokrug/18123627817769642"
  ],
  "short_s": {
   "ig/kinodavalko/17956930686036296": 13.46,
@@ -12822,6 +12886,8 @@
   "ig/reel_flux/18062400728804730": 12.26,
   "ig/matvey_goshov/18138609754702007": 13.56,
   "ig/moatdipamir/18225656746346480": 11.49,
-  "ig/crugomem/18121947293117616": 12.12
+  "ig/crugomem/18121947293117616": 12.12,
+  "ig/moatdipamir/18135581731835448": 11.58,
+  "ig/bersokrug/18123627817769642": 13.46
  }
 }

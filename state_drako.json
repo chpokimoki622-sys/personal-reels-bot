@@ -347,7 +347,8 @@
   "ig/kloperisos/17922235530265014",
   "ig/krugooc/18126235366982157",
   "ig/gabrielriley590/17901987888417672",
-  "ig/reel_flux/18062400728804730"
+  "ig/reel_flux/18062400728804730",
+  "ig/moatdipamir/18158365534552994"
  ],
  "hashes": [
   "181c181818183c30",
@@ -697,7 +698,8 @@
   "4fb7379899931746",
   "cc9c4ed14762f68c",
   "96d6e7e7f3b3f373",
-  "595913d3f91c0f1c"
+  "595913d3f91c0f1c",
+  "e9ed253517252746"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1012,7 +1014,12 @@
   "ig/wedmydblya/18052809281684738",
   "ig/wedmydblya/18021801767976735",
   "ig/wedmydblya/17988557270901926",
-  "ig/bino.reels/18419734585093632"
+  "ig/bino.reels/18419734585093632",
+  "ig/krugooc/18134303941924176",
+  "ig/reelvaultru/18119869076139532",
+  "ig/crugomem/18354656908252093",
+  "ig/crugomem/17925984720530219",
+  "ig/crugomem/18107618996534450"
  ],
  "posted": [
   {
@@ -3006,15 +3013,21 @@
    "media_id": "17953594176075520",
    "link": "https://www.instagram.com/reel/DhlIJAKoUBz/",
    "time": "2026-12-30 17:41"
+  },
+  {
+   "post": "ig/reel_flux/18062400728804730",
+   "media_id": "18104958203412819",
+   "link": "https://www.instagram.com/reel/DhlOR8Yo-up/",
+   "time": "2026-12-30 18:41"
   }
  ],
- "runs": 368,
+ "runs": 369,
  "token_checked": "2026-12-30",
  "ready": {
-  "cid": "18009646022840354",
-  "post": "ig/reel_flux/18062400728804730",
-  "caption": "POV: моешь руки не тем мылом",
-  "at": 1798652865.4562352
+  "cid": "18009654656840354",
+  "post": "ig/moatdipamir/18158365534552994",
+  "caption": "POV: токсичный ребенок в садике",
+  "at": 1798656325.6101613
  },
  "frames": [
   {
@@ -12518,6 +12531,36 @@
     "20c0386ec6cf6be7"
    ],
    "a": "rUdvQJW1rZhSdmtpTBGq4BRTa4nVkjZXU6SOTbUTbWvYmlO/pMiTfJmn3ZSiQtkRdqp5Vkqdp2o2chTvHd7ZJSpKXRakUcyI+QDjKKaW2OJs6Wddp2ZkxRoaSaGjjcfK3jI4GZVQYpNSk601mapiS6RLHU1TMqZJXc1bEqKpe6SkS5Xue0xpsthKJKu1VOdMOJNnPUJqMbUllZhilc7cHGvNeqt2qbaWTZmMlS6n0co00ZY9aoqlfCyjVVxKMg=="
+  },
+  {
+   "post": "ig/moatdipamir/18158365534552994",
+   "h": [
+    "4c446ca6b6474c53",
+    "ce46643432134743",
+    "c6426434b2034767",
+    "f5f3b3dc8cc9f87c",
+    "f5f3f2dc8ccd7c74",
+    "f5f3b2d808cd5866",
+    "fffff7f7f2fafaf3",
+    "ffff7ecefbfb5336",
+    "ff7fd7f3fbd7763c",
+    "ff7fdfdffbfb7336",
+    "fcfcfe66666e7e3e",
+    "fcfcfc6e6e6e6c7c",
+    "fefefe6666667e76",
+    "fefefe6666677e3e",
+    "fcfcfc6e6e6e6e6e",
+    "fcfcfcee6e6e6e6e",
+    "03a6263c1d5b7367",
+    "37369e970e9e1606",
+    "c393331dec96251c",
+    "218dc743697577e6",
+    "c74f9d4c4e752727",
+    "ccce9f1338565e5d",
+    "98d83f3f6270b0ad",
+    "88c9cd4f1a7374b0"
+   ],
+   "a": "3NLTQiYYT0sztWicmcVMebNibeVsU1OtvJq24htbTW2unDCSpFLIK82t7m3m1J0DGLNR0hsprE2O1GeqOdneZqwhGCtbm6bV9SQYkh2t51SZTaZzRwOcbTCSY1a+6UnpaouPLdXUxip5GTDRx2RmurQdSschaca24goY9edqMZt9CYbiKz3yy63m041uVSeWSDs5+aNkVNmWVld6WKY7OYzmYxsYsspYNCfJ3E/JMbZcW5A0Y8lNt9RCK5W1ZJ7GxzoZrQ=="
   }
  ],
  "short": [

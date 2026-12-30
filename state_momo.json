@@ -454,7 +454,8 @@
   "ig/wedmydblya/18117066077159202",
   "ig/moatdipamir/18511226476108772",
   "ig/krugooc/18145088341672301",
-  "ig/moatdipamir/17896227162454910"
+  "ig/moatdipamir/17896227162454910",
+  "ig/funasta02/18103925546682885"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -912,7 +913,8 @@
   "6acee0fc8e3e7107",
   "b939381848c88d7b",
   "f89283f5746df0f0",
-  "0301b59001f03103"
+  "0301b59001f03103",
+  "3ca5bcb8cce4ccdc"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3852,15 +3854,21 @@
    "media_id": "18154757590615235",
    "link": "https://www.instagram.com/reel/DhlHL5kohwn/",
    "time": "2026-12-30 17:40"
+  },
+  {
+   "post": "ig/moatdipamir/17896227162454910",
+   "media_id": "18143788066646133",
+   "link": "https://www.instagram.com/reel/DhlNvtdoK1M/",
+   "time": "2026-12-30 18:41"
   }
  ],
  "token_checked": "2026-12-30",
- "runs": 400,
+ "runs": 401,
  "ready": {
-  "cid": "17963158437055818",
-  "post": "ig/moatdipamir/17896227162454910",
-  "caption": "Когда не поделились скитлс",
-  "at": 1798652591.3408432
+  "cid": "17963168958055818",
+  "post": "ig/funasta02/18103925546682885",
+  "caption": "POV: когда мама вернулась домой раньше",
+  "at": 1798656151.2807183
  },
  "frames": [
   {
@@ -12405,6 +12413,41 @@
     "8c9f59c0e0a08ecd"
    ],
    "a": "vQxNWmcfnqwyZbU1qlvZ8nUcWsePS7K4bzWNk9kYqFLW+jqmzCkW5bVEKnGVjqMLDZXSakjqtQRtn1JLXbeqbEmrZ03m07GXTFrirJVyc0Nnpcj6Y/O2Fk2WkqktCLPWRjKv/FXCqq1ekehuJfnqXMyjQbeXWOkkkSAmkc2aM0VG9DmptRJI8UkPs+pJzaYaaWU2uWrZVWaTtHWLSm1rk5wKqWRCUkgrtVautcdwLcl1tKoPZSw1g1oRqEaTlMQqa1WyFSzRqdEaqdpUJZ5Waznp3O4hE/mUBKiqdFmpltNJLaaaGl2WhFlqptXElbbL2TEm6q4d2YiWRUnSVGqnmbVWKrd1bWJsKTWZ00kq1lZls/pWq4zWWaanOY0s5JEblC5vZRuwmXGWu2RaXuzQnZwSoZoZXVp6Um6slVJqcjAt15SkU2Ivl5PlzBopcJiNxlaNNCUsGuvWEmnao104h9XKRquTcktctCXmo1ryrUk7z5SUpXVLKrL1lWq1HC7Ga2Uq0kghAAAAAAAAH25i8ZaixR80zts1LJPZZOzKQy0tGrmmxmYzhr2UHnljrEZavPVaDrS216BJWDE9uMvaVZBSTo8pZWIyNZqba4SWxkxjrdSSKgzRSaS2"
+  },
+  {
+   "post": "ig/funasta02/18103925546682885",
+   "h": [
+    "6676767686c6c696",
+    "6474747484c4c696",
+    "666e6c6c8ecac696",
+    "6676647c6a2e0e1c",
+    "64646465666c6c66",
+    "597969635d4d537d",
+    "61216343c33f3b0b",
+    "327266666666d616",
+    "6676767676767676",
+    "060e0e4fcf868ece",
+    "270707034f878fcb",
+    "25058561e1838387",
+    "662623e3b1919385",
+    "662723e2b3b11385",
+    "622327e3b3b11385",
+    "60002363e1b11385",
+    "60a22767e5210305",
+    "69a22765e5250305",
+    "e36165a565a50787",
+    "63e3e76725e58787",
+    "e3e3e74765c587c7",
+    "63616fc545658707",
+    "45216d45cdc52705",
+    "c96d4dcdcd45070d",
+    "4a0faf8d4d41070d",
+    "420f4f4fcdc1070d",
+    "52434d0d4d41060d",
+    "e061474e4d41060d",
+    "c5c5454b4d418405"
+   ],
+   "a": "JXVJUZoG1p7USeiULLWn9TFKW0o4JU7VSanNaabUOqsQK5gutNfG1ITcGFUjOpSosytJNNsutrpVVaQRyu0+UVOblJSUReuyaStZFKPq1qLOZCYz0qQpSdR2OEprikp75tSlnaKpazVUjZUER1ZKurGEbBWjxCVd3KImlbViU1KZqtp1Se0mZaTUGSOlWRBqKbHHVNSUIV4xqi7FIyXUWmu1zjK0oqyMpZtSZlINrdDIVSV60463KkulbgmOcZa11ao4W6QpVM5JqloqpdVc3rVhqu2LF9LyKZktjcZOdEKr1X1x"
   }
  ],
  "short": [
@@ -12580,7 +12623,8 @@
   "ig/reel_flux/17971395564233067",
   "ig/crugomem/18006919350016829",
   "ig/krugooc/18126235366982157",
-  "ig/moatdipamir/18087342149348506"
+  "ig/moatdipamir/18087342149348506",
+  "ig/reel_flux/18150191110588082"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -12637,6 +12681,7 @@
   "ig/reel_flux/17971395564233067": 10.15,
   "ig/crugomem/18006919350016829": 12.88,
   "ig/krugooc/18126235366982157": 12.88,
-  "ig/moatdipamir/18087342149348506": 9.63
+  "ig/moatdipamir/18087342149348506": 9.63,
+  "ig/reel_flux/18150191110588082": 10.7
  }
 }
