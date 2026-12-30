@@ -58,7 +58,8 @@
   "ig/tapoch_kaa/17998082421082275",
   "ig/dojiaaaaan/18113123729205282",
   "ig/tapoch_kaa/17984900757154417",
-  "ig/wedmydblya/18030463649920982"
+  "ig/wedmydblya/18030463649920982",
+  "ig/crugomem/17906721504674892"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -119,7 +120,8 @@
   "3d163a1b6f6d6114",
   "a42426ee58c8e0e8",
   "43492808a59d5cd8",
-  "6d7450796b723317"
+  "6d7450796b723317",
+  "d8bc7d70727078f8"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -530,9 +532,15 @@
    "media_id": "18105867371436774",
    "link": "https://www.instagram.com/reel/Dhi3VkVJ3H0/",
    "time": "2026-12-30 05:41"
+  },
+  {
+   "post": "ig/wedmydblya/18030463649920982",
+   "media_id": "18123759289792663",
+   "link": "https://www.instagram.com/reel/Dhj8aRWo87b/",
+   "time": "2026-12-30 07:41"
   }
  ],
- "runs": 59,
+ "runs": 60,
  "token_checked": "2026-12-30",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -2969,13 +2977,49 @@
     "d3d2d8c8e8719c91"
    ],
    "a": "smPTHlktp9dO5Zk6WBy2zpESbjVtzax+WqE0SpdOpJ5TebcDJC3alrlmhDG6RlmZtvOpLFrPoUwnOdjSlKZWcZ2yLWHSTEqKWUVIdSQrtN5JY6Res4BaNaQO0zHG4rmdTU2sOrYLRudBPVJhsUWasGwtoVw23VYnW4upalKEqbmpM1ZGTbIW32FExnFWvqtcKWsUxqsUVZPQeyfZ3o6oVdZ3XrEtRtaTeWWq5incKxlEI1nhtiaK3asfVLy+4RrSkT21xmqPt0pI1bthRLbSdVoMNQuZcmdFbKi8rnIlI9mJWXQmUPFU7Cseq2VUsl6c0FiWR62xUz2pklbTtm5az+IQHOWPtg=="
+  },
+  {
+   "post": "ig/crugomem/17906721504674892",
+   "h": [
+    "3bf9f933cd9f9fb9",
+    "7efedef8b8f8f8b8",
+    "fefeb4f2717870f0",
+    "fef6d6b6f1787cf0",
+    "f69eb6f0717870f0",
+    "fe9ebef671787870",
+    "fc6c7cfce3e1f1e5",
+    "fce978fce7e3e7cb",
+    "feb2b6b679787c78",
+    "bfdbeff6f9b8bcb8",
+    "ded6b6b9f0f8f0f0",
+    "def2b8bcb8b8bcfe",
+    "dbfbb8b8beb8b8bc",
+    "ebdbfafcb8beb9b8",
+    "bcbcece0f2e0e071",
+    "7cbcb8e872f2e0f0",
+    "f1f171d0c4e4c5e1",
+    "e3f1f1f1cccccdd5",
+    "e3e3ebe1b999999b",
+    "cd1e367bb3a7b39f",
+    "cd1e327bb7a793df",
+    "78eaa898b8b9307a",
+    "7cfced88b8b83179",
+    "7cecec88b8b8317b",
+    "7caced88b8b83179",
+    "cd1e367bb3a793df",
+    "cd1e367bb3a793df",
+    "cd1e367bb3a7939f",
+    "cd0e327bb7b793df",
+    "cd1e327bb7a7b39f"
+   ],
+   "a": "pI6TMidFkjoqYXWkmJpIQWs1BpvYaqVereRSkVtltB6uRZG+IlFOy7F8WaFMpbOOTHWMuhOKpnVOc5g8rap20FflWAuRcCZ12YossrIsUc9aJWU6UnWsalkPUrGtYEwXpuS3cWaNi35bY8SquZWpeiW8WhlWy6lJWg2XYmThm4LBpM4ZesWj8kRX0qqpXXk1jZrWrbVyy85torR+a0WpKVJ2K5NUqohFlW4p00RVparSVmtOFORWW2apKRS1Ss6sI2puVZGyVs1tqoq0MEXIOJwwSGj3z3Tzi8B8bcGa7WKmYlltpZRXaQ=="
   }
  ],
  "ready": {
-  "cid": "17932197801241188",
-  "post": "ig/wedmydblya/18030463649920982",
-  "caption": "POV: знакомишься на улице",
-  "at": 1798609943.1195467
+  "cid": "17932220451241188",
+  "post": "ig/crugomem/17906721504674892",
+  "caption": "Когда налаживаешь режим сна",
+  "at": 1798617075.8638446
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

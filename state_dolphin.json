@@ -413,7 +413,8 @@
   "ig/gorilla.memas/18393687097236360",
   "ig/matvey_goshov/18002907885028267",
   "ig/boriscinov/18125136455076660",
-  "ig/bambucorne/18120773843135149"
+  "ig/bambucorne/18120773843135149",
+  "ig/bambucorne/18474476389184034"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -829,7 +830,8 @@
   "eca6b636151dbeb2",
   "cfcf860b59310d06",
   "1f969f9f97d572b0",
-  "7d7efefc7d38181f"
+  "7d7efefc7d38181f",
+  "fcdecf7befc7c6e4"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3521,52 +3523,27 @@
    "media_id": "17996555352073772",
    "link": "https://www.instagram.com/reel/Dhj8E66Ix7O/",
    "time": "2026-12-30 06:41"
+  },
+  {
+   "post": "ig/bambucorne/18120773843135149",
+   "media_id": "17892500052691730",
+   "link": "https://www.instagram.com/reel/DhkCUwfId3-/",
+   "time": "2026-12-30 07:41"
   }
  ],
- "runs": 388,
+ "runs": 389,
  "token_checked": "2026-12-30",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122243287946617",
-  "post": "ig/bambucorne/18120773843135149",
-  "caption": "POV: тебя спалили за пранком",
-  "at": 1798613039.5204773
+  "cid": "18122257042946617",
+  "post": "ig/bambucorne/18474476389184034",
+  "caption": "POV: это был просто пранк",
+  "at": 1798616849.5983853
  },
  "frames": [
-  {
-   "post": "ig/lampkrug/17984730618153590",
-   "h": [
-    "f97d6c18f8b29b12",
-    "7878686878189a93",
-    "7878687898189a93",
-    "78786878d80c9a93",
-    "7878686ce6068e9f",
-    "78786872f3129697",
-    "78786878f3129697",
-    "7878687af3139397",
-    "78786878f9119393",
-    "78786878f8199393",
-    "78786878f8199393",
-    "78786878f9199293",
-    "7878686ef6069693",
-    "78786878f3079393",
-    "78786878f3139393",
-    "7878687af3129793",
-    "78786878f2068683",
-    "7878646cee068f8b",
-    "78786878d00c8e9b",
-    "78786874d01c8f9b",
-    "78786878f01c8e9b",
-    "78786878f01c8f9b",
-    "78786878f01c8e9b",
-    "78786878f01c8f9b",
-    "78786878f81c8f9b"
-   ],
-   "a": "O0uclNKqL1dZNiZJ2541qMwz06ys0hozZZ2rTbJbVabjEia9WcqslXNalOlbJ5Taa2IatbJaLaKZmXTBpTYWWamFRmzL+h3DtjYlacO8qtvRjY5gezzNYqbRGIZzaqRulhVLW16xVpZqiZukrWpuUR1mqKt2llbZx6WbtqxzVluJrqlVHEdXLSsOb3FUmjatpK1SUmtJiTKNq2RHWq0tW7Kl7ZKmalc1Eiu0llb9WmqpYCaR0mqtJVQqrlZTch6V"
-  },
   {
    "post": "ig/lampkrug/18119931599624612",
    "h": [
@@ -12212,6 +12189,60 @@
     "fdfcfc7dffbf99f3"
    ],
    "a": "iSV2oaeKTcQb6WwX8CwF09R6KqXYEnlUos9bKJ2SAx6npW1EG9oEr/DBTy3mEk7b0qatVCwrc1mHJtQBCoHxxhPptip5FSZHyv7lsZ2qsnaT3TFzJWFK3LkBZiNR76jwWMKHLUYbv9yWpmlntdoavKWFV1nrBhvJ1XWsHlsMpfPUbiqV2ZRpS3a2uUqMmSs+1KVXqbFWSFWwoeM6Ri0LncbTvGR9WxscpIPuwGsj1fZkXZE0aompczWrWtSpMhPVlrNyTq3kSJ+1FtZoEugrtnWu4hjcta/ALJpVanLlaIRtUqO8KanWMFrD1Wov1bo6pZFaTCRnc3UVdeOKrJlPdvzkkU0qOVGTY6KmYGoblfSajgVlk29CFqnv1EllVZaAdrNlGqXMiIyLelRVra6j09NupdVHPJWjam6yUpVLoltKt4hqNdQtZKl6VrEl25E8uHJVlWRZGafLlsYoqyJR2gM8j5dwgdVX2l5ioIvxbBWlmkYcsWVKdnHMCb/kAWrzNYxN4TJf1TRckyVboqRCq6l6qK0dc7bPqrNtVVUcqrHJblnObLGNJlvL1ViORie56kzNq0K9NtPJTq7hyVrKVFeZKYqWYsNa1OWZi6YwEp4k3UPkVbOqZh2b"
+  },
+  {
+   "post": "ig/bambucorne/18474476389184034",
+   "h": [
+    "4dcb47c733a3c0c8",
+    "8d979f8c99bdcf9f",
+    "fe9f2e979d3bb592",
+    "eefadf96cfcf9d35",
+    "8d97060f47a6e361",
+    "63e1f3636793f760",
+    "fe9d87dfe991c982",
+    "d0387c8e879b0c4e",
+    "c3b319003866261e",
+    "ccdc21b9cc004e23",
+    "999bada45201845a",
+    "7ad9d95d0c5c5e96",
+    "0421554d2849d593",
+    "8ae3b9a682231a5a",
+    "3c6531bc2be1c846",
+    "a36242c9cbd39399",
+    "92aa692563962cbc",
+    "e63b9d999dfdbe0c",
+    "da7c79e9e18d9c1c",
+    "7e7938b873fcff78",
+    "c0f97868697979be",
+    "e6f9f9f0fef2234d",
+    "0f183cfe6b2c2173",
+    "2f4c58dcf655484e",
+    "6e6e4f9fde79f4c8",
+    "3a1f1d3c3db5fdf7",
+    "7de092509c9c0e07",
+    "8ad4c5654604313e",
+    "8565c0323b1d8ee7",
+    "42161d0d0eb37b3f",
+    "7d410fdf48cbcfef",
+    "abe305b1c74f1f9d",
+    "84e0262c8143a79e",
+    "76f2c86868263e7e",
+    "2388985c5ddfbef6",
+    "ab7331b9194ce77b",
+    "c72191f83e0e2627",
+    "11482e3e1b8d0a9b",
+    "660f8f171ccc2e9f",
+    "cf4d0339999280c0",
+    "17336f760749290c",
+    "8336338be96333a5",
+    "47633e373b1757b9",
+    "8325632935367c78",
+    "0f1f1e84b21acbe2",
+    "86603c3c3b0bc3f8",
+    "7e3d238c19e30971",
+    "a4e19d9d6f1c593d"
+   ],
+   "a": "qt5a0QM/HmAhhih5myZrmldVrKgzbMgnFI3yolmzqkgUt2pJ3zM8XC2Tkg13ZAiagjIo2UsmsqPeTmVwiqpTWSbXsipURUkYLaTUsYtL0yRz3TQurqkVTdVm5dhWJesqlNFhJuqyVGurZFTT4awWFaBqaW2mPKtJRjKrTUWeOh1ntVzDoylaViex2qbVWilpVZiWQiq1bm1VikuTI5GKLLIMTlG1klaPqSBU9ZQSrVmJ2lJ5SQYynamqrSNsjpbRqekrOW62kqZtlI5h1IqkZU9xM70kTtsV3ErtyTc91iKKrPPRMe35NNKLSF0nYSajoeqYVbqeD4+UkYxj1NzLdLWSbkvTWHhpDKSn2hmHOLxnJJLbGD5v7ZYhxKWqVqQpWa+SHdPYbKaRWiWd3FsJsTZuTiyTw+ycc1aNTGbRc77LFhhxw04z5VyRrCiP3CNWx8i1ulKxiG6l3FwWumCrs0ldUd2mrs5Qs7Sca/MqlLIhRMWLCuvhtX/E0DEeqjbj2zpkNbnWE5tYZUh19aqZ3eiSbum3klE0jgtQTCXr4HK5MkqltXGnGpLvXh1l+Hx0lzaSqa3qTuX0EhmtnVVTi2OrfPCWTFMvbd+iMWaKOeUMGcZu21pEhby0"
   }
  ],
  "short": [

@@ -440,7 +440,8 @@
   "ig/koalanaklala/18146995285611774",
   "ig/koalanaklala/18104029457673113",
   "ig/reel_flux/18003723261106626",
-  "ig/tapoch_kaa/17936753913166076"
+  "ig/tapoch_kaa/17936753913166076",
+  "ig/reelvaultru/17980182885187589"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -884,7 +885,8 @@
   "ccc4868383b21830",
   "f0a0e2d864e8e0f0",
   "0080858313233316",
-  "373369569e0f8e8c"
+  "373369569e0f8e8c",
+  "4f7e9e85cf602c1e"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3742,71 +3744,23 @@
    "media_id": "17923931850550832",
    "link": "https://www.instagram.com/reel/Dhj7aJpINOj/",
    "time": "2026-12-30 06:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/17936753913166076",
+   "media_id": "18126381802958306",
+   "link": "https://www.instagram.com/reel/DhkCLuyI7p7/",
+   "time": "2026-12-30 07:40"
   }
  ],
  "token_checked": "2026-12-30",
- "runs": 389,
+ "runs": 390,
  "ready": {
-  "cid": "17962969401055818",
-  "post": "ig/tapoch_kaa/17936753913166076",
-  "caption": "POV: когда не дошел до дома",
-  "at": 1798612974.90338
+  "cid": "17962984368055818",
+  "post": "ig/reelvaultru/17980182885187589",
+  "caption": "POV: включил грустную песню другу",
+  "at": 1798616648.5063024
  },
  "frames": [
-  {
-   "post": "ig/moatdipamir/17991163262932974",
-   "h": [
-    "cd470f3b1c960474",
-    "78e6c686b8392f8b",
-    "cfe06938e6e69c99",
-    "c3c7e0acb8e2c6dc",
-    "c7c7e02cb8e3e6dc",
-    "c7cfe06838e2e69e",
-    "c3cfe06c38e2e69e",
-    "878fc14979c6c69c",
-    "7eac333310d8d295",
-    "dd5566646121257e",
-    "dd31cdee61616175",
-    "ddb2f8cee2606b7d",
-    "dcbaeaccc040435f",
-    "ddbafacdc060635f",
-    "ddb0f9cdc0606b5f",
-    "ddb0f8cdc060615f",
-    "ddbabacdc840415f",
-    "ba71759a92c2c2be",
-    "82b312b1c32303b7",
-    "259c9d9b181a1e98",
-    "2515b99311161cb8",
-    "2911b91311143c3c",
-    "4b3b3b3711353c30",
-    "58d8da9989a6e6e4",
-    "674b49e7369b931a",
-    "674b49e7269a931a",
-    "c653d9c664323636",
-    "6939987f6485b5b5",
-    "d37531fed90b6a6a",
-    "a7e763fed212d6d6",
-    "97c57376d092c6d2",
-    "a6e762fe9892d6d4",
-    "b82b89d3a0d07253",
-    "7556126600b1e7a6",
-    "7352126200b1a7a2",
-    "7352126240b1a7a2",
-    "755612a640b0e7a6",
-    "67f6a6a6c6216726",
-    "031fecc4c6ca19ed",
-    "c161292333cdc54d",
-    "81c1c35363a199c9",
-    "3c1c1a9a1c3cccda",
-    "a2919991e3e3e2d2",
-    "62633361c2c3d426",
-    "20313161e3e3d296",
-    "b11899a0e1f1eadb",
-    "c8947070f1c9cbf9",
-    "6c3e3c3a3a3e3e90"
-   ],
-   "a": "bV3STB1zzqK1Vnu1aVXUQgqrdJTaam1JaqYFuf7KlU2KPjxxLFvTLmqLlcSJ1uooZbmCDnKz6Z6GzUmovPNcoQ5ds7zUQu2RChmtTlrFET9wrqzgillDRjD5opNXRs0oab2XRqbgUxJbLTnS3LAdR2Ne0LEua7HmHkupLecW9PCdfWXz2uVbwrU8LGsLVdXayjytwi5MQdXqPD3BOt3NM1ZGjToElbj7Mj/l4McGLY3aemmumpk2g6tcVHRiYrXhqrlVRhpKNSnivT0XmluaSPG8zVrHRiinpltVSWpmuaY2s/G0oqNVTA5v41hdi9W0KnPeTo2EOtuUXm2jRboypc9CsFVim51C2tIjLeqh2LIlTkrDFTiwPW7DVVfkOCuP2V21aG7jtZQraVTC1MLqMBVdEmLimZ2oLsdVjio/XmWNuOvgVUWhMkVRro2ptFab0NikpKXeGC/quFtn1WGVRmW5SltPblCxakLZCiU9gpXaemURi8zKinTxhTgrD27M27bd2WJGvPFCL7rSZaze8SEfU6ZSsQ=="
-  },
   {
    "post": "ig/moatdipamir/18140770972669977",
    "h": [
@@ -12094,6 +12048,47 @@
     "670e2441a49c083c"
    ],
    "a": "utWhKs2MMlbRvcpatyhLInXV3LorBVTrTZu2tsdGidUsmTVtsLbltQ4lVQ2KWzKmKrSZmSqb5mpLFTZSqph0pUsCoblO1jct1cqMkWutWHmN0EKn7Awbnk2ytEVM6reeSK1MzbN6SYWtQpeyX6204koXaSqakPdlaYq3ZPLaNTHK7JcyKY3K411vs5JKZKRsVLp1TYxS90Fa8WqOlX5KrbC2RUk6gB0eJaXS27WWTOnSJ6oivHnFxNoJJX194rdYy6Ty9quKFWFq14vctMo7EvS1ap2baDV6cWVxbqbC"
+  },
+  {
+   "post": "ig/reelvaultru/17980182885187589",
+   "h": [
+    "dd5f272808c3f4bc",
+    "5d1f273a08c3e6bc",
+    "cf5f27b8084b64f8",
+    "cfdf272b36c8c0fc",
+    "7fbf960b1b2ee470",
+    "dfb7e753769c88e8",
+    "1fbfffc3673c18c0",
+    "3fbe7fc4e0390fc4",
+    "1abf3efdf3038de0",
+    "18b73edd50958ff0",
+    "38b67edd401686c4",
+    "38be7edde11e0060",
+    "1abe2e5c4033fefe",
+    "18dfbe5c50399c80",
+    "9cdf3f2e1019d6c6",
+    "9c5fbf6e60198666",
+    "c7cccc87c7c7c747",
+    "993d39199bdb9b19",
+    "e7a727338bad27b7",
+    "1f33f39f47541652",
+    "3d65e5ae064776d9",
+    "7b7bcb4b5f5f5cec",
+    "edec2c2c6d7c7c33",
+    "6c6c78b8b8b3f319",
+    "6042ca8a80aaa686",
+    "343032061236268e",
+    "2323a1b09f8f8f9f",
+    "be98d8d6ee2ccc9c",
+    "ee000061612c60c3",
+    "602178a1897965de",
+    "0a04e4e58dec6c6e",
+    "6908b8b03cb8a4bc",
+    "24216062d3e3e199",
+    "949b999899d9d9f9",
+    "21bdbd8c9cdcc8f8"
+   ],
+   "a": "rTo5rJKiKXWVSqrZVDRty65lrFpWn4tHq+BUn6liqeFUPapnOcTSD2ZnrXQNXda6I2VcDLa0Uo+pCORRzUYkrlO1q1WU66SsWXvWmOrRTtWmKlKZ3c8ziflKSnSdiUhCtrpJLaZqE1XAkSfJhmZm0U4nWUy1uqo0EkNhUOWMqmhX2zWUpU1byJqmtimVWWyom1XlNW3vNdboqjcUkYrL00iZpye1iiZd2D5KZbW2laoyVW1VDbnmHrN1OrNmEkaXyUgGa+r1MZ3NmnVBWMWxsm4pau2TxjU1WDmtbj3irUy1odPWKW1YxaJqTDUjOwbatbJYJVpJSi9LV5WMpHCIhrXUUblqPbn0tVKW5mxjJa2TrTlS"
   }
  ],
  "short": [
@@ -12259,7 +12254,8 @@
   "ig/bambucorne/18397272451230354",
   "ig/moatdipamir/18093493100299708",
   "ig/moatdipamir/18239833828329006",
-  "ig/moatdipamir/18421761481080610"
+  "ig/moatdipamir/18421761481080610",
+  "ig/moatdipamir/18028397210947042"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -12306,6 +12302,7 @@
   "ig/bambucorne/18397272451230354": 12.09,
   "ig/moatdipamir/18093493100299708": 9.29,
   "ig/moatdipamir/18239833828329006": 10.28,
-  "ig/moatdipamir/18421761481080610": 12.95
+  "ig/moatdipamir/18421761481080610": 12.95,
+  "ig/moatdipamir/18028397210947042": 11.65
  }
 }

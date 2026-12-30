@@ -333,7 +333,8 @@
   "ig/spider_mem_fun/18101642177678485",
   "ig/kinodavalko/18019764812958509",
   "ig/tapoch_kaa/18116504450635258",
-  "ig/kloperisos/18081444194444444"
+  "ig/kloperisos/18081444194444444",
+  "ig/bersokrug/18106345442454366"
  ],
  "hashes": [
   "181c181818183c30",
@@ -669,7 +670,8 @@
   "1c6667edc888e9f1",
   "d2a2232326256119",
   "3362a6dec9c06261",
-  "1b73716ce4556f1f"
+  "1b73716ce4556f1f",
+  "f0c48669cc868858"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -2908,39 +2910,23 @@
    "media_id": "18130733956912282",
    "link": "https://www.instagram.com/reel/Dhj8T4godiK/",
    "time": "2026-12-30 06:41"
+  },
+  {
+   "post": "ig/kloperisos/18081444194444444",
+   "media_id": "18083905454429476",
+   "link": "https://www.instagram.com/reel/DhkCtlIoJgL/",
+   "time": "2026-12-30 07:41"
   }
  ],
- "runs": 357,
+ "runs": 358,
  "token_checked": "2026-12-30",
  "ready": {
-  "cid": "18009515372840354",
-  "post": "ig/kloperisos/18081444194444444",
-  "caption": "POV: устал от семейной жизни",
-  "at": 1798613245.8040621
+  "cid": "18009525644840354",
+  "post": "ig/bersokrug/18106345442454366",
+  "caption": "POV: ты едешь за тихоходом по сплошной",
+  "at": 1798617036.9057195
  },
  "frames": [
-  {
-   "post": "ig/kloperisos/17926077375460100",
-   "h": [
-    "f8f9f5f10b8ece8e",
-    "9b939e9e9e9c9c0c",
-    "26869e7c9d9d9818",
-    "4f4818d93b929529",
-    "e44786c7c6ca4cc5",
-    "cf0f0bd470715b0f",
-    "4f6747cd6931381c",
-    "3d1913b525e13113",
-    "1bd757474b63631b",
-    "8b060f0746e76727",
-    "6d7b334707173113",
-    "01c03777771e2c6d",
-    "25058173672e7e4f",
-    "0919313b3b3f3e7f",
-    "0919931b2f0f1f77",
-    "d8d8d071bdae9e9f"
-   ],
-   "a": "+7RxnepqtLRJY5Vd9XKqhEiZlc7WWGu9W7GVYhTWVTNJjqqJlnpVR1WVqkTFKtqPBiWxOeeW18JYM67hH0ZPs1QYvudVpKlaVjF0ratwVk+ryFqldbKWSygtatLReJU4LYRdw7IyDMwfB+kNVBLDNWHfu3W0qgplrlw="
-  },
   {
    "post": "ig/reelvaultru/17868540027696768",
    "h": [
@@ -12194,6 +12180,59 @@
     "70f4e6c2e0703010"
    ],
    "a": "SZvUzEaJLdGqjWY3muN1nMqwRGO1TGvjTquMXjXOW1jwmSsmqUNULNTYX9FKc1kL5to4JVotqtI0r9Uw1Ysr9Gs9FGes0isvSR/2SNmz1io4pSpLilK1jVlWR1u9LCqW0hIprlRZz1VqcrU36tlaZ02mKxnUzcrCO23VMJWLKtZKKK3bWp3lWpRc67m0Z1XWYriUVIrnWyOGUpU8acytkZYsaapNZ5LIVipJU6o8sjFOghXZySvVJlXIZRVaI6mVVIxmahYnE8ysMVS37eqrlakN1jpa0q3vKQ4rsdQcG2NUmtIpVj2rTqrWbaJSp9JSLa66TWUp4rKaGq0keudV9ZJqKQ+1meowll1VwpK9qWop5UrUEieSX2XyycxbUaumqtw1RpK5aRnOIK3PUjKikU1Pq2zWAjV7VrRaualmVl9LNTairVnaMVZGqZo03eloqRhc1rIiYsprWZWulc1as7b6qjxtFWiiliWKHuXBGi2V2CpHNyXtGCLPqxxfIsrNNbUlek5u0Jmr5ataljEtk1Wilo1rWJQtZXuaJqtW5NI="
+  },
+  {
+   "post": "ig/bersokrug/18106345442454366",
+   "h": [
+    "72333332a532130e",
+    "c60769cc9e2f6704",
+    "c623e9cc9a0b078c",
+    "8723e84e9f98063c",
+    "0733a84ecf970796",
+    "8613a16a4b9b8386",
+    "4617236d54de8187",
+    "460723ac44d69906",
+    "420723ed44d29386",
+    "ca8733ed4cd29186",
+    "8a8733a944d49586",
+    "8b0763e94cde9306",
+    "1b1663e94cd8b907",
+    "e4cde3e14cd09c36",
+    "030e1bd4a440dc9e",
+    "0b53b42c4c86b81c",
+    "12244cdc9c1c78bc",
+    "baba3ab23a243a73",
+    "0400018490250960",
+    "d66e36777c7b798a",
+    "4727333b3e7e39c8",
+    "d7e5355b0d1d5f9f",
+    "7fe0fc0fc3f0fe3f",
+    "40962e53b3611323",
+    "21408a2b43979d13",
+    "13e4ce9e1e4c1811",
+    "3164ce9e4e4508e0",
+    "3564dc3e501401e0",
+    "254c883851530203",
+    "23c9983c51536207",
+    "2769d898080c7cc7",
+    "0763c888085c9c1c",
+    "38498fb30241c41c",
+    "0d29f39f01052330",
+    "ab51f3bf0fa70523",
+    "5951b31f8fe54018",
+    "f1b31f2783c84804",
+    "9b1f27050148c854",
+    "1b57a72501e19898",
+    "1b37a70501ec0808",
+    "1f37270509ed2824",
+    "43c098a2021df8fc",
+    "6948d48209307ec7",
+    "294a48d183107ec7",
+    "256a4adb84811f67",
+    "274c42d381b41f0f",
+    "6f49d496b2050e3e"
+   ],
+   "a": "hXJrnFRapin71VWrLdZq+LNUKw/OsBVHVDhNY6ukVl9JlZQ6K23JxzY6Kc5aoZWeRmbLYKueFUwU3+uwbqMrTqozNZvSXMki1NiLdxTWqpRqcamjFA6lnWJjjV1YttpHp5haRCTzRW1lHqsr1lW/sBJzNSdEqaZMjchSlSRHLavBcjbSEkncIrXdqlJnrjrRVaJlT4u8UdWlCmJJqZZnKZpybJw328qUjSiWMUrC9bloTS4nap61oVW2Sky1E2xYYoyVYym7mmY/DsXWGYlOkKlsSmLrsRVPiUd1n5a1OkhKtspDNbO1bC4TWowyKq2FGjP1zLW537dqbtJjstYpjU26VHmWHDRnGpWrSDXwVU7qu7PY9Ryt84LJPialbNgMJ2dUo6SiGlXLkvFunqtivNWVmers0ulyFs0jRalAWC+ktllbNUXOqlPdOdc31aurFElFsqlYfdJKg0JuR6e4WjG8ztQQqbAmR9Cx6mqZd2YVs1VOqrVqVJVpQ142ew=="
   }
  ],
  "short": [

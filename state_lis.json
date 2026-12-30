@@ -22,7 +22,8 @@
   "ig/moatdipamir/18093315779705211",
   "ig/matvey_goshov/18003526662019783",
   "ig/tapoch_kaa/18131408161884521",
-  "ig/tapoch_kaa/17913733995351173"
+  "ig/tapoch_kaa/17913733995351173",
+  "ig/krugooc/18120029039029623"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -47,7 +48,8 @@
   "1763676e6e898d76",
   "cfe3f2687133cc75",
   "237577f3f1707626",
-  "a359991da6949134"
+  "a359991da6949134",
+  "b8989e9c9c1818e8"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -201,9 +203,15 @@
    "media_id": "17924080836495942",
    "link": "https://www.instagram.com/reel/Dhi3bz0p0Lr/",
    "time": "2026-12-30 05:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/17913733995351173",
+   "media_id": "17926309611533448",
+   "link": "https://www.instagram.com/reel/Dhj8hIPo6Vm/",
+   "time": "2026-12-30 07:41"
   }
  ],
- "runs": 22,
+ "runs": 23,
  "token_checked": "2026-12-30",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -1071,12 +1079,57 @@
     "e49a9c8e0b36f2bc"
    ],
    "a": "KpIMa3OU2G18fqpBqukVk2VIJZe1bUrcuai1tgcT65F1bJZpStKkDdrtqWPqnJfSWufdaBJ8O49stuQx1aqql4rVE2JXbTUwspqVbmo1lbNV3YkqZmOSRkE1Vy8p3U2jlzLaUClqkoyWdVjaJiGjDmuSSrE0bu2SxNKBbWB2upnVWKpix+ZxlqIvat0VU8qhlXVFbHWTSU9yJZLUbdOdvlKlUGut2s/FMzdkqYk6ra0Sl6lZllbKnFvCNWeqGG3ZLi2WMoundNh0WCUmU02qMt+y2kqeaSuRBFdpbss2Na1UkVVRrVakkapQkqJlBoq4LtdT9Y52dQKSyW21n6l+4szIqFpdZ/NSY70dXUaVqUnUZruINGc="
+  },
+  {
+   "post": "ig/krugooc/18120029039029623",
+   "h": [
+    "36dcf1723cb5756c",
+    "282b3e1e3fc13131",
+    "487b3a1e3e813230",
+    "d0767e3e7eb2723a",
+    "a65cec7878e86861",
+    "98f2b360e0119381",
+    "63901e02858e8c08",
+    "1284f5343c66e00c",
+    "0bc2731a1eb3b323",
+    "1684e4353dee4605",
+    "814b42723a0f7373",
+    "3010804a60700e1b",
+    "fb3000800862391f",
+    "2201810ce1311f36",
+    "020119c3e13e6ce6",
+    "013588c2393c6464",
+    "70c15c8683958c09",
+    "008408c139303c6e",
+    "251d89c53e382d64",
+    "1414c4163a3e6666",
+    "141cc0363a2c6664",
+    "413409a0323e6c6c",
+    "019114e1163c2664",
+    "06c662ca4958c888",
+    "09e13919153333f3",
+    "c086a03606050e18",
+    "81033302a6244e73",
+    "080c0cc889d0d0ec",
+    "10081d999385a079",
+    "080d1d911585b078",
+    "313126269242e0b9",
+    "6643439849496374",
+    "6747c939dac2cee6",
+    "98b2a727186aa2d2",
+    "0709d913d3d960fa",
+    "0705c909cbc9b8ce",
+    "07646c41607aeec0",
+    "07651494e0f09090",
+    "8108868684000103"
+   ],
+   "a": "ZVWbm0xdpMo7YdhKIz2k0gE52+1ajaUCqfG2+qxe7ZNlJVhLS5OmnFTqm4VNWah7NlOprJRT1G9IV6MsUamYUublLFqVtcmmegt9XDJDZ6BGsySczmnDRKZnuTRURBtTGp+Nq85U1opHNrjJs5pWRRNpaZMFSWlqMo3JVjTN9bhzJrWRzlQ3SayVsOptJdi2bI0Na0Zaouy9JivLY5PWCrHGbNHZpY45JZaEWU1iGquinDlWja1WS3mS4izW0o1UsqLGhYx0Gd1iSrUmClut1cfYNTGQimdlbhpc3drMYzOmJRmmDMZJeWlolrrWRanCIjo5EaRITclTqrTGM8VuZjE12pqd65oSUMZnacwamJZrLUaqKVUo65dcpqNjzEp6jfQxnkZJNKXrZBkTtk3GpL1a"
   }
  ],
  "ready": {
-  "cid": "18144353122584923",
-  "post": "ig/tapoch_kaa/17913733995351173",
-  "caption": "Когда бабкин гостинец превзошел все ожидания",
-  "at": 1798609991.4535842
+  "cid": "18144369439584923",
+  "post": "ig/krugooc/18120029039029623",
+  "caption": "POV: пришел за кофе",
+  "at": 1798617128.7801461
  }
 }
