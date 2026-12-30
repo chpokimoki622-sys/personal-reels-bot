@@ -273,6 +273,12 @@ def make(cfg, state, want, cache_state=None):
     return make_memes(cfg, state, want, cache_state)
 
 
+def shorter_than(c, limit, secs):
+    """Is the meme certainly shorter than limit? By the length we measured, else by the seconds in the download link."""
+    d = sources.link_seconds(c.get("video"))
+    return secs[c["post"]] < limit if c["post"] in secs else d is not None and d + 1 <= limit
+
+
 def make_memes(cfg, state, want, cache_state=None, own=False):
     ban, info = banner.prepare(cfg)
     log.info("Ищу мемы…")
@@ -284,11 +290,15 @@ def make_memes(cfg, state, want, cache_state=None, own=False):
         cands = sources.candidates(cfg, cache_state or state)
         other_used, other_hashes, other_frames = taken_elsewhere(state)
         rejected = state.data["rejected"]
+        if cfg.short_first:  # first the memes too short for every other channel's banner: the common ones last longer
+            known_secs = {**other_short(state)[1], **state.data.get("short_s", {})}
+            cands.sort(key=lambda c: not shorter_than(c, float(cfg.short_first), known_secs)
+                       or shorter_than(c, float(cfg.min_seconds or 0), known_secs))
     short = state.data.setdefault("short", [])  # shorter than THIS channel's min_seconds: still fine for the others
     # the «too short» list only matters while this channel is long-only (2koda); otherwise those memes are fine again
     done = set(state.data["used"]) | set(rejected) | other_used
     secs = state.data.setdefault("short_s", {})
-    if cfg.min_seconds > 12:  # a channel already found these too short — no need to download them again
+    if cfg.min_seconds >= 12:  # a channel already found these too short — no need to download them again
         listed, all_secs = other_short(state)
         listed, all_secs = listed | set(short), {**all_secs, **secs}
         back = [c["post"] for c in cands if c["post"] in listed and c["post"] not in done
