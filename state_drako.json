@@ -358,7 +358,8 @@
   "ig/reel_flux/18027783812868582",
   "ig/kazinak2026/17873744619645084",
   "ig/kazinak2026/18115986455579460",
-  "ig/kazinak2026/17965979844227898"
+  "ig/kazinak2026/17965979844227898",
+  "ig/vikunyamil/17991200835096766"
  ],
  "hashes": [
   "181c181818183c30",
@@ -719,7 +720,8 @@
   "185a1b0f5b5f5e18",
   "d858dede5faec6e2",
   "c49eb6ce6664793b",
-  "8ceade6dedd4682a"
+  "8ceade6dedd4682a",
+  "c69e9f6c66d8ccf0"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1048,7 +1050,8 @@
   "ig/boriscinov/18111665138201346",
   "ig/moatdipamir/18099388370183050",
   "ig/tapoch_kaa/18065541932799298",
-  "ig/reelvaultru/18114265631135066"
+  "ig/reelvaultru/18114265631135066",
+  "ig/vikunyamil/18361228222222829"
  ],
  "posted": [
   {
@@ -3108,15 +3111,21 @@
    "media_id": "17893201203625911",
    "link": "https://www.instagram.com/reel/DhnQkLZBJaT/",
    "time": "2026-12-31 13:41"
+  },
+  {
+   "post": "ig/kazinak2026/17965979844227898",
+   "media_id": "18136525579880977",
+   "link": "https://www.instagram.com/reel/DhnX_r3ntZH/",
+   "time": "2026-12-31 14:41"
   }
  ],
- "runs": 379,
+ "runs": 380,
  "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009844508840354",
-  "post": "ig/kazinak2026/17965979844227898",
-  "caption": "POV: оценка школы",
-  "at": 1798725072.7421002
+  "cid": "18009858242840354",
+  "post": "ig/vikunyamil/17991200835096766",
+  "caption": "Когда едешь с работы",
+  "at": 1798728319.4127378
  },
  "frames": [
   {
@@ -12963,6 +12972,38 @@
     "a6a78b1b5f7e60e0"
    ],
    "a": "rZAxKWOL3RZGXrXxWvW0jiv2XWmJCKalNabKWpzbiXxj066OYwfSUrXpWnCmFmyrpW2skrYwW2WtmIJOaacWW9EGKFFpjNJ6pS6FSlahS51Ue5JxVlmsZqkuW82nFlKya+uW1JgpTV21NITaSQe16aZ2U9tEUmpV660pZ5QV86pOynH1rHI3jkpHWHtsnbdQyBOpuaRmZu1S2csGTkWoynSytZXTansbY21ni96qODXFYejcIS+VUmYlTLjbl3Vb"
+  },
+  {
+   "post": "ig/vikunyamil/17991200835096766",
+   "h": [
+    "3f3f4ec6e3a89806",
+    "3f3f4ec66f68980e",
+    "3f3f4ec6eee9988e",
+    "3f3f4ec66669988e",
+    "3f3f4ecee6e9988e",
+    "2f3f4ece66e9988e",
+    "3f3f4e8ee2e9988e",
+    "3f3f4e8ee6e9988e",
+    "2f3f4ece6669988e",
+    "2f3f4ecee6e9988e",
+    "2f3f0e4e36f9b88e",
+    "2f3f4ecee6e9988e",
+    "2f3f0e6e36f9b88e",
+    "2f3f4e8ee6e9988e",
+    "2f3f4e4e6669988e",
+    "2f3f4e8ee6e9988e",
+    "2f3f4f8e66e9988e",
+    "2f3f4d8eeee9988e",
+    "2f3f4d8de5e9988e",
+    "3e3e1b5f3ff8b80e",
+    "3c3e5bf1c1911c0c",
+    "3e1d19980d1d9c4e",
+    "3a71c1a32e3d1c4e",
+    "3a71e1c36e3ddc4e",
+    "3e3971f1aabc9c4e",
+    "3d3961d1aebc9c4e"
+   ],
+   "a": "Fbv6zNWVqyoSac1Scr2s+jPSqVF1iSRlGmZUJQut0lQsqbManfZuz0yUsiZZd1bI4a5qw1w1pM1NMrhVK8vcOJFqqjFUxfdsSZOyYlrNTJCxRkhxzag3R1pSYTmpzdpyk7q2csjsdVVVt6JwU1SsOkuFSWu35iCtbVIqi+NN1CqpGHZ1l8qQMJfsSJoqdVVKtjapyiWVGiVqEb5F6ajSkpUYikZlzVu1tHOy0mYIWXZPzU3Xs+tOEmalKc3YqNYyojDNxmeNVZs="
   }
  ],
  "short": [

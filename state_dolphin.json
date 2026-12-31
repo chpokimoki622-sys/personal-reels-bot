@@ -441,7 +441,8 @@
   "ig/playr.ok/17952666138069848",
   "ig/reel_flux/18118202105464424",
   "ig/bersokrug/17985309747130155",
-  "ig/cool_kryg/17969023164239375"
+  "ig/cool_kryg/17969023164239375",
+  "ig/black_stasik/18100530101418286"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -885,7 +886,8 @@
   "ca6263baba3ad6e4",
   "39290c1632350517",
   "f0ec6cf9f0ecb2e8",
-  "c8a8296160a486c8"
+  "c8a8296160a486c8",
+  "98387861332e1e0f"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3741,19 +3743,25 @@
    "media_id": "18103375418690242",
    "link": "https://www.instagram.com/reel/DhnQRpiBWgr/",
    "time": "2026-12-31 13:41"
+  },
+  {
+   "post": "ig/cool_kryg/17969023164239375",
+   "media_id": "18293979175289220",
+   "link": "https://www.instagram.com/reel/DhnXxtYhEuX/",
+   "time": "2026-12-31 14:41"
   }
  ],
- "runs": 410,
+ "runs": 411,
  "token_checked": "2026-12-31",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122681542946617",
-  "post": "ig/cool_kryg/17969023164239375",
-  "caption": "Когда не смог дойти до туалета",
-  "at": 1798724958.9370296
+  "cid": "18122696737946617",
+  "post": "ig/black_stasik/18100530101418286",
+  "caption": "Когда внезапно вспомнили все старые обиды",
+  "at": 1798728273.5362697
  },
  "frames": [
   {
@@ -13320,6 +13328,54 @@
     "200c0c27cd0a0c0d"
    ],
    "a": "taZKM7V0vJlpr9KWVU6qyRWmUvOt+ZYCqWGWXkOGtWEdNWuZDkbWV2E4uSxUT9uiahWrepikxYkSErWsElvMorRlW5+qqK1C2fIoHVd8xqJJXUVAsyOcGsY9cvCpnOyrZF2bBrSxi4apZ0IaJa0zWjykyHI7iURPnTG1B4U2+tgy1c1DtYxqtrLwzWtdzro6NmBamKxWkUoqulZBUR3qD23gobwdSmJFd7gmiVZN1UYlccuubMysF1IyMI/MTutUaTOWTJPtRFSlc65mGcmTlsSl1XpKxbsuWDF0TTJUjZwth6InadLWwcqdNey2UVAmzblbfK5acbWUpKVcm7kcZ8tURYPEchqpJXe2FdmK5dSUdorKJx3cJtQjlYWryIVLOqdScE25jVQj71ti5E2JMjb7MrnNZLfWWSg="
+  },
+  {
+   "post": "ig/black_stasik/18100530101418286",
+   "h": [
+    "f8f8c4c6cc323333",
+    "f8f864c44131301b",
+    "78f864c4c0577038",
+    "b0f0c4e0e2473536",
+    "f0f0c4c1f1312476",
+    "b0f0c5c0dc762276",
+    "f0f0c4c043373232",
+    "18b8c240fe77225b",
+    "ec7a63647e38190d",
+    "5860f0cec0652312",
+    "61c082a82b968c6f",
+    "8020a080ecac9396",
+    "80a0a00060949dd9",
+    "80908020d9c9ce6e",
+    "e06accc8592c6032",
+    "f0e06d666c3c2032",
+    "f4c4e4c4fc363010",
+    "787666eca390909b",
+    "fc666661bf939098",
+    "e8e8888cdc2c6260",
+    "34b48484ee367050",
+    "98b9a0e9fc3e1050",
+    "98b3a3c74d18301a",
+    "f4e4a488fd236208",
+    "f8edecc0bf657282",
+    "f0868381a2a6ba18",
+    "e6a3232363dad2c6",
+    "cedcc0d47e3a194c",
+    "7ae2f2bcdc2a3908",
+    "e1f169e0c2666460",
+    "70f0f271f85c4acf",
+    "a838387cbc9896ce",
+    "ec844c7afef66670",
+    "38e276a8fe3b3938",
+    "9c9afad85e392838",
+    "9ab8f0dadc303030",
+    "3460e0b4294d4963",
+    "1872a64e8ef87831",
+    "306484001864427a",
+    "34f4c6e4807d32b0",
+    "58e0c29000fd3b70",
+    "f40425060afcece4"
+   ],
+   "a": "MiJzaymlWlM26sxocTeMbXKWoZbOeEqrqVUWanK07dRSqaqIW0UoOjTb3mRxiwhn17qkEtiss5RGg2fxqEpa7W21lA7KqijLSz00Qi3rltyMdI11U5qmSagtVhibtbF2apGcWp2tWLJJRbI7XGSm34s0pXqSrUtnbNm2ENNMDC0vdjnhdFC4rNGYSLo0zlNnreHMMuqcVkeGLqyYubFb1kbNrS7ktFJKCR2zUiUpslnJU7bsWoej1khptZbWWDOFTjKxzJnzbqxqx5oYcmpsjh3lxlo4aSWl0lTSuilVvbaY4s56miVrz1jWRq20kHgzE13UKrZmSLG1yq4+WYFzW5d8jDTSKmnLMR8xFSsOTKWu4djZkd5uI0vMVZ6qcy5VkxhsssNNVU4t6ZqWSilnp5h41eVOGVukrJpWaZ2WZnstp9gE5crqlQ=="
   }
  ],
  "short": [

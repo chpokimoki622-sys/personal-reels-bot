@@ -73,7 +73,8 @@
   "ig/gabrielriley590/17892340149619524",
   "ig/kazinak2026/18119921626785951",
   "ig/vikunyamil/17965537329228013",
-  "ig/kazinak2026/18009305657969300"
+  "ig/kazinak2026/18009305657969300",
+  "ig/vikunyamil/18026402873919377"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -149,7 +150,8 @@
   "263e6c34670c6707",
   "cec48c066733bacc",
   "ecec8c5bc5ca68ec",
-  "8496062222cada0f"
+  "8496062222cada0f",
+  "460b200880c04101"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -225,7 +227,9 @@
   "ig/moatdipamir/18115119326190276",
   "ig/kazinak2026/17925245106225289",
   "ig/vikunyamil/18473421172186625",
-  "ig/vikunyamil/18000499874826208"
+  "ig/vikunyamil/18000499874826208",
+  "ig/vikunyamil/18179159014430800",
+  "ig/vikunyamil/17919498621466263"
  ],
  "posted": [
   {
@@ -665,9 +669,15 @@
    "media_id": "18041513543912446",
    "link": "https://www.instagram.com/reel/DhnJ38-zjJK/",
    "time": "2026-12-31 13:41"
+  },
+  {
+   "post": "ig/kazinak2026/18009305657969300",
+   "media_id": "18241198489324682",
+   "link": "https://www.instagram.com/reel/DhnYFaSBQIA/",
+   "time": "2026-12-31 14:41"
   }
  ],
- "runs": 74,
+ "runs": 75,
  "token_checked": "2026-12-31",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3666,13 +3676,41 @@
     "5838247078f2b3f3"
    ],
    "a": "rXJ4R5NUY6uWy2QHmXRqmlbKKS+9adbDQhSp1VVa0sWtqpXUbPM2KVpficYPfvWzynnwNKeaSU8Toq1NYkOmlskhU0qn8hJSrC1LkVi5l2asyVaxS0+ScoYqLZWTRnbFjbqyBFjKR52wYtJydNaNpadKdc2VlVorrecsZ1udpgqzepWiDxnGXHS5nTmy1tSFUuOtDlkxtsoId1Oc2yys44tecGJlmq3a0jxSLZPFsqKy1m1eZ5pazUotzK6zOZw1neQkS2wrJVVoaXvK"
+  },
+  {
+   "post": "ig/vikunyamil/18026402873919377",
+   "h": [
+    "0631184084c8c82c",
+    "24222a0298889818",
+    "6c6c682c20001818",
+    "616924242504001c",
+    "3133c9880061390e",
+    "f8e049242671b0b0",
+    "70e1a8440de96265",
+    "f0e1288c8da16364",
+    "78222486a6ac3132",
+    "78b4b60e8cb03236",
+    "58b1964e0fccc998",
+    "7072f31326379000",
+    "79ebc31616989c00",
+    "38f9c30e165a4c82",
+    "3c3945461e1c6ce2",
+    "30b87be3c2d65e54",
+    "32706bebc7d34a52",
+    "39f153031252cc44",
+    "aeccc92b47779211",
+    "67d8d90d4793bffc",
+    "59929b1783e704e4",
+    "b8b80d098b030101"
+   ],
+   "a": "Mq9rHZVyqw9U4VSq6lmVlg1mUo/qvNp6D+U1bpoNZfVESznlixa1nvVM6LwOQ7G2563JzhpTNK1FSU22mEst1LSrypyWZVYLVE+poC0uTDGgZsqLabuQ6UxW5rQxg9ZJpLZp2VNQ56dTj7LKLCe3aYgyzGyCpdVKrJZ5a+REVqVqS3XXSqvKcIdqdZbS1QEnnpJ1bXObYcbhrYxKrbIZseZpirRsS5WmNairqVRSFk6ju50cDvfq41dQOD+OpjWJ"
   }
  ],
  "ready": {
-  "cid": "17932621893241188",
-  "post": "ig/kazinak2026/18009305657969300",
-  "caption": "POV: та самая последняя бутылка",
-  "at": 1798725112.1914446
+  "cid": "17932640019241188",
+  "post": "ig/vikunyamil/18026402873919377",
+  "caption": "POV: ты встретил мадам на парковке",
+  "at": 1798728373.711668
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
