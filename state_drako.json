@@ -362,7 +362,8 @@
   "ig/vikunyamil/17991200835096766",
   "ig/kazinak2026/17951602758321893",
   "ig/kazinak2026/17929406841225376",
-  "ig/kazinak2026/18000108930013401"
+  "ig/kazinak2026/18000108930013401",
+  "ig/kazinak2026/18496703113108420"
  ],
  "hashes": [
   "181c181818183c30",
@@ -727,7 +728,8 @@
   "c69e9f6c66d8ccf0",
   "18d8c8833282c660",
   "5e4a4eb636722634",
-  "703e3637cfc8885c"
+  "703e3637cfc8885c",
+  "e3f2f2f1e1e1c1e6"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1061,7 +1063,8 @@
   "ig/kazinak2026/17951602758321893",
   "ig/kazinak2026/18073566041591714",
   "ig/kazinak2026/18157071115518906",
-  "ig/kazinak2026/18343923670258348"
+  "ig/kazinak2026/18343923670258348",
+  "ig/kazinak2026/18218417464360286"
  ],
  "posted": [
   {
@@ -3139,15 +3142,21 @@
    "media_id": "17975231196203223",
    "link": "https://www.instagram.com/reel/Dhnl9UKKLYu/",
    "time": "2026-12-31 16:41"
+  },
+  {
+   "post": "ig/kazinak2026/18000108930013401",
+   "media_id": "18187341022429861",
+   "link": "https://www.instagram.com/reel/DhnsLZMICX5/",
+   "time": "2026-12-31 17:41"
   }
  ],
- "runs": 382,
+ "runs": 383,
  "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009892163840354",
-  "post": "ig/kazinak2026/18000108930013401",
-  "caption": "POV: решил навести порядок в гараже",
-  "at": 1798735653.83491
+  "cid": "18009912803840354",
+  "post": "ig/kazinak2026/18496703113108420",
+  "caption": "Когда домашку задали на завтра",
+  "at": 1798739511.334938
  },
  "frames": [
   {
@@ -13119,6 +13128,37 @@
     "a7e70b1b577ee8e1"
    ],
    "a": "1JolT5xRUqepWsVOPVjQt6tO5ewUOYqBT9B8MrKsSkOVbGmbLd2WpNp3a5wVYgEBsob1SV6uil3b4iXVRjx5SqWseVH8Ww/psyZKkfKSNzRW44kvvchi2TMjzlZL7IyXolLVTZjNa3QmUxmu5nZ8A8/qOyaqtWGp1lIUpcxLr5TbczQvtddriEpb00x1si5PTKmDZFSbK6yXUkpt8e0oq1pWtMoOKWmOC3e3SlmxhxeoRuq6nbFsTOHiZyUemzh6"
+  },
+  {
+   "post": "ig/kazinak2026/18496703113108420",
+   "h": [
+    "e1c3c9c5e3f1d9db",
+    "8c96868717331b47",
+    "fcf03e0e6ddbf375",
+    "b091c6e4f87d333a",
+    "b97379791e9e1c9e",
+    "36f0f3333f373838",
+    "6f7a56d5d7cfc784",
+    "2787977365da93a5",
+    "c8c98737e6ccec48",
+    "3707292bc9c9c0b0",
+    "c9c9825af1e1a0d8",
+    "f4ece0c9edf0c060",
+    "edc1c9898df0e0c8",
+    "e4c4c19b9be8e090",
+    "61c4c68a9b72f0b8",
+    "d199811633e1c190",
+    "999bab2613f1c191",
+    "b2172b273bf9e183",
+    "32abab938da8f1c1",
+    "98abab938dfbe3d0",
+    "bcada3b289e3e3d4",
+    "264b23368be1e1d1",
+    "320b2b9389f9e1c0",
+    "99a9a99b8df9e3c6",
+    "a70b1b577e68e0e0"
+   ],
+   "a": "omzISqdNfbLT1aRKwybPWFC7qecvltRWS2o0qZFVzIuxNk5dPTTP28LOMoU0empFyZqjrVI1fRIqy+H2253kWpOFTZWiOrJIa9U6U6Q2hVNWLHjDirx8BqTSRWVakbsOVJvEKrHEToey5m9MmKXRoklTli21yluzRd2sbJGZ5i5OURonpbNSzG+6uXWmSluxTRK2lb1iUbmJY67EUrkkpivVQpqcKjxVJX0ZbCyJwtA7KltC1aWGjrx1eGpGDKdp"
   }
  ],
  "short": [

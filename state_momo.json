@@ -472,7 +472,8 @@
   "ig/funasta02/18124830625967818",
   "ig/vikushii66/17998413243100583",
   "ig/bersokrug/17920577694310494",
-  "ig/menbomz67/18507418180096453"
+  "ig/menbomz67/18507418180096453",
+  "ig/nu.eto.mem/18121023077116135"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -948,7 +949,8 @@
   "ecb233233333138e",
   "eb6b33894b672519",
   "c8cccc4604119060",
-  "c7c1c5474dd3c2ee"
+  "c7c1c5474dd3c2ee",
+  "f8ae0e5a1231f1f1"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3994,15 +3996,21 @@
    "media_id": "18208485952377981",
    "link": "https://www.instagram.com/reel/Dhnk0zaq7Px/",
    "time": "2026-12-31 16:40"
+  },
+  {
+   "post": "ig/menbomz67/18507418180096453",
+   "media_id": "17920932282603539",
+   "link": "https://www.instagram.com/reel/Dhnr0myoWCN/",
+   "time": "2026-12-31 17:40"
   }
  ],
  "token_checked": "2026-12-31",
- "runs": 414,
+ "runs": 415,
  "ready": {
-  "cid": "17963512686055818",
-  "post": "ig/menbomz67/18507418180096453",
-  "caption": "POV: идешь со школы",
-  "at": 1798735468.8765442
+  "cid": "17963529435055818",
+  "post": "ig/nu.eto.mem/18121023077116135",
+  "caption": "POV: оговорился на линейке",
+  "at": 1798739083.4695208
  },
  "frames": [
   {
@@ -13336,6 +13344,43 @@
     "032526a5a1d9506c"
    ],
    "a": "0lBYqbS1Yz2NKdNSJrGzylnmuiiuklVFp7bTHmTatSUsb1qctnu2FcSy7syRNRIz/E5q7EtHU5RmKk3T0tbBL7XYXqNaOiGc54xTM8xbmqmlplfNsStc8pJEC7NJSLWQhjcZKubVKq7TECJjTc2WVMrpVrIOTak0xGxnG1bKUzexlblaFu9JI3ZeHSnAN9PKrBVzahJLKVwVu0JbsaxKoBzPvWDhZIKbVSoqZqWdkF3LYmSkI03cqjmR0pqNr5O2JGnS1FiqaVWXqYSBrSZy0kptodAsSZsiOJvOKUpGhLWz0mjpzjRxmpSl8hqNVe1TW6mw2oZTRypRZKy9wjsShyld81Q="
+  },
+  {
+   "post": "ig/nu.eto.mem/18121023077116135",
+   "h": [
+    "625654db9a29aaea",
+    "624ecd9a9a39f2f2",
+    "56aeaabd35535454",
+    "ae5d557b6ba7a9a9",
+    "4ebab2b6d34e4353",
+    "4c3ab8a8d4544753",
+    "4c38b8a8f4d45653",
+    "4c7878a8f4d45653",
+    "4c38bcacf2d45453",
+    "4c78bcacf2d44753",
+    "0c3abcacd2d65753",
+    "4c3ab6a8d6565353",
+    "4cbab6aad5545353",
+    "4ebab6a2d5565353",
+    "1cbab6a2dd5c5753",
+    "5cbaa4a2db5c5347",
+    "1cb8ace4f2d95b56",
+    "9cf8ace433f3d357",
+    "18786cecb5313337",
+    "1cf8acecd559d3d3",
+    "4cf0acecd159d9db",
+    "4c78bca8f6c4dd57",
+    "047abaa8f6c44d57",
+    "463ab6a4ba4b494b",
+    "067ab6b6ba4b494b",
+    "067ab6b6eb4d4d4f",
+    "06bab6b6eb4d4d4f",
+    "5abab6a2db5d5347",
+    "78bcecf2e2663644",
+    "746c65aa9aa6a685",
+    "7949f494ae8ea921"
+   ],
+   "a": "aSqnxKEaHIVNO6tqVkWEplK5UxyrpimlrV5Vm6l1VE1Wypg1p61jhjexm8rSxQUvbDZUycpKLD+a9LfTXq6kaqlaUzVbjla0KWGlTVTTy5xSZkaxqZwtaZWQa5IUbRpHt6QpuGxH1G6WqaplqbJSa61MNZuZ8raIaJlzdpK1cWSkLepyj5s3xVx6WuiFxDRVWjsrT6Xkmj3W0qRHqbpS3VKv27ypZQvavFukwWKHG7utZI1MUvut9DWVohpSHKqzVWu7RtVl2ppldS0vxrrSiqmFtVbba0bhaeW0KWOa2OijYk1NZpGctnIrjdZXY+mmllI="
   }
  ],
  "short": [
@@ -13532,7 +13577,9 @@
   "ig/menbomz67/18135464743838273",
   "ig/vikushii66/17975443008196988",
   "ig/vikushii66/18131490832897015",
-  "ig/gus_krug/17885400648627495"
+  "ig/gus_krug/17885400648627495",
+  "ig/cool_kryg/18114881912230322",
+  "ig/menbomz67/17914646280596132"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -13610,6 +13657,8 @@
   "ig/menbomz67/18135464743838273": 9.89,
   "ig/vikushii66/17975443008196988": 7.29,
   "ig/vikushii66/18131490832897015": 7.66,
-  "ig/gus_krug/17885400648627495": 12.86
+  "ig/gus_krug/17885400648627495": 12.86,
+  "ig/cool_kryg/18114881912230322": 12.95,
+  "ig/menbomz67/17914646280596132": 11.33
  }
 }

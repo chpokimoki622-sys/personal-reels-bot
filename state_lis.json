@@ -39,7 +39,8 @@
   "ig/kazinak2026/18427832344159489",
   "ig/kazinak2026/17939180520124971",
   "ig/kazinak2026/17994974769028857",
-  "ig/kazinak2026/18156051493518479"
+  "ig/kazinak2026/18156051493518479",
+  "ig/krugooc/18120577337614696"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -81,7 +82,8 @@
   "04ae2a7868e61e16",
   "a0831383dc7872e8",
   "c88686c6065e191e",
-  "72c2c6d7cdcc4662"
+  "72c2c6d7cdcc4662",
+  "e488034fd8e4f8f8"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -110,7 +112,8 @@
   "ig/krugooc/17969927304250694",
   "ig/krugooc/18021188762971741",
   "ig/krugooc/17956666644057608",
-  "ig/kazinak2026/18118006624821282"
+  "ig/kazinak2026/18118006624821282",
+  "ig/wedmydblya/18136575733876767"
  ],
  "posted": [
   {
@@ -346,9 +349,15 @@
    "media_id": "17924589141546566",
    "link": "https://www.instagram.com/reel/DhneY5luV69/",
    "time": "2026-12-31 16:41"
+  },
+  {
+   "post": "ig/kazinak2026/18156051493518479",
+   "media_id": "18117481400268396",
+   "link": "https://www.instagram.com/reel/DhnsXlhIUTb/",
+   "time": "2026-12-31 17:41"
   }
  ],
- "runs": 39,
+ "runs": 40,
  "token_checked": "2026-12-31",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -1856,12 +1865,42 @@
     "0873c3a1404681c1"
    ],
    "a": "pjG1zlwaSac2HcLq1dSEcUumcamURGXLppVVKq2ETtfNmJUxOmYr0dIi1myKmikZVdbWS2qkWUZYpaccsfBM7StPluqmVUXSohVHasmNehUqbN27lTAszFOaSvN2JVZLiZzKwm0MNM3b/NFj1rotGSlFoZbd2FSuKk/JSmWxyuzaGamiBhN5dJaeqeZzy9UjpiFS3i0NWUP2ukopm6M1BvK0SsqbSLRcZeKKlRZFaeut1lG9pLLLbRRaqxtCNlV0"
+  },
+  {
+   "post": "ig/krugooc/18120577337614696",
+   "h": [
+    "36dce1723cb56c4c",
+    "0d0c9493a98ee4b4",
+    "0d0c8b0f8c0fe4b4",
+    "0d0c2f2b980bcc8c",
+    "09583707e00fe4b4",
+    "0d0837276047e4b4",
+    "0928bd55e406e1b4",
+    "26244786c00764b5",
+    "0a38a704d81bdd9d",
+    "9913068784c00764",
+    "0e2a688684c00765",
+    "1a1a383665e50663",
+    "121a4a5ace8f4b4b",
+    "1a18464630353d3d",
+    "1a424690319d153d",
+    "1a5a32d8194d4fc7",
+    "786b1ac80e67a3b3",
+    "28a3c8c80bcd8da7",
+    "239698191c9c9d19",
+    "2317981b9c9c9c19",
+    "0d0c1b17b033e4b4",
+    "0d0c2d91a426f3b0",
+    "0d098317a88fe4b4",
+    "0d0c8515d682e3b1"
+   ],
+   "a": "llqsGSnr1qxSdpv5MtspHqWk1hkp7cuX9koYWvaxVDm1q8rYWkUsG3MqtFVJziwllxWWJTtrTJRqym09lpJ5Xc2+0hclZc7s3qomdVtaljtpEUhS1IqjpdLaPQlZfOa2Z0faJCPJuFJO1S27soanjdxcRnFvasq5HEWxFliW59ULaRbC9awyQ7mbbxez88zYF9ddN1qkobVsanNKSR2lMpLlSZGWWqmxJefUrFJkm9lSkimOpTXWGSnl"
   }
  ],
  "ready": {
-  "cid": "18144765718584923",
-  "post": "ig/kazinak2026/18156051493518479",
-  "caption": "Когда потерял вещь, но нашел",
-  "at": 1798735749.3525622
+  "cid": "18144785965584923",
+  "post": "ig/krugooc/18120577337614696",
+  "caption": "Когда доверился другу на тренировке",
+  "at": 1798739627.1172945
  }
 }

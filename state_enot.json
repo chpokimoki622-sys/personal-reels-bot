@@ -75,7 +75,8 @@
   "ig/vikunyamil/17965537329228013",
   "ig/kazinak2026/18009305657969300",
   "ig/vikunyamil/18026402873919377",
-  "ig/kazinak2026/18117085066817099"
+  "ig/kazinak2026/18117085066817099",
+  "ig/moatdipamir/18034242788831734"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -153,7 +154,8 @@
   "ecec8c5bc5ca68ec",
   "8496062222cada0f",
   "460b200880c04101",
-  "8705090909c7c7c3"
+  "8705090909c7c7c3",
+  "64670f32f0042c48"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -231,7 +233,11 @@
   "ig/vikunyamil/18473421172186625",
   "ig/vikunyamil/18000499874826208",
   "ig/vikunyamil/18179159014430800",
-  "ig/vikunyamil/17919498621466263"
+  "ig/vikunyamil/17919498621466263",
+  "ig/reelvaultru/18035233052859243",
+  "ig/crugomem/18083387309442550",
+  "ig/krugooc/18146956378611631",
+  "ig/krugooc/18498323050113389"
  ],
  "posted": [
   {
@@ -683,9 +689,15 @@
    "media_id": "18136026316893354",
    "link": "https://www.instagram.com/reel/DhneThSOjsY/",
    "time": "2026-12-31 16:41"
+  },
+  {
+   "post": "ig/kazinak2026/18117085066817099",
+   "media_id": "18150208126607825",
+   "link": "https://www.instagram.com/reel/DhnsRqKIePd/",
+   "time": "2026-12-31 17:41"
   }
  ],
- "runs": 76,
+ "runs": 77,
  "token_checked": "2026-12-31",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3744,13 +3756,44 @@
     "fe72f3e36373734f"
    ],
    "a": "5XF4jxq80Ja3ykq7YW0lNdjSSmllzmxym6ekS9McLKMNh+fMkUGcYi59Srq31MIzm0epmChtV7I+q9ZMg3OxNj8FeOQn/KODreZUDJFxb2NhRZCaWXNsgdJGuQoi8yW11FRbTeSaFm1KRrWUV2ZK7u04sGa3nWrYKanUNpzKpVUpaWpL85bTZpTUYuu5D35wlohMPL2VKklToqdUfUsJmfqmFUmO9Nfua4u5NW7FsX6Yqkohp5gcTzN164rMmSHNUpQUK6lSmj1zmA=="
+  },
+  {
+   "post": "ig/moatdipamir/18034242788831734",
+   "h": [
+    "4b7f3fb5f4c4c6e4",
+    "c36f0f74700006e6",
+    "c36f4f75700006e6",
+    "c72e4f71700006e6",
+    "ef4b5a74700006e6",
+    "c74f0e58781006e6",
+    "c30f0f597c0004e4",
+    "e36567187cb0088e",
+    "e13223b0b6f0c84f",
+    "3b193f2d3b777c3d",
+    "1c1d3f6f2e8e0606",
+    "2f3e3e393f773736",
+    "03c58c019e9fc180",
+    "3f1686c640608080",
+    "8fb232701c1c0001",
+    "bb3b2900efce0038",
+    "b99c8432f0001ae0",
+    "9706267c5d4d4b7b",
+    "0f0fcb6ba7c78286",
+    "c393120d7be78b0b",
+    "218f476325353939",
+    "474f994c5e7d2d2f",
+    "c89c9f3731bcbc32",
+    "ccc81b99b5b1b1b8",
+    "80c9cc4d1f7274b0"
+   ],
+   "a": "aZTMrJmeuq2nxnWajSsl5dK1YEqXM2qtSs61TaqyN1JsScnFcro0Vk6rmnlZpGXhicVWSstZHto8s2bY0Uyq6h7SdVWjC8qyUXqklC1lxvaxhWJqlB8JR2UZmuaR2aaWyQp2bUr2tRlLNbKqR9uh9RAnlzKzus4OWfGsQnKkGRsSW85Aiks1lsk4Noe94lMprFVu2kAvmbkndJzJ95aOe3BWSynU5KefWaLaWByhN57J4DFfIyucVNOpb/VVqiqVsWCOjMsyFU8="
   }
  ],
  "ready": {
-  "cid": "17932686867241188",
-  "post": "ig/kazinak2026/18117085066817099",
-  "caption": "POV: ты забыл дома ключи",
-  "at": 1798735700.7509935
+  "cid": "17932707189241188",
+  "post": "ig/moatdipamir/18034242788831734",
+  "caption": "POV: спил на уроке и дождался звонка",
+  "at": 1798739571.3055766
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
