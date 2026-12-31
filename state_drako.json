@@ -359,7 +359,9 @@
   "ig/kazinak2026/17873744619645084",
   "ig/kazinak2026/18115986455579460",
   "ig/kazinak2026/17965979844227898",
-  "ig/vikunyamil/17991200835096766"
+  "ig/vikunyamil/17991200835096766",
+  "ig/kazinak2026/17951602758321893",
+  "ig/kazinak2026/17929406841225376"
  ],
  "hashes": [
   "181c181818183c30",
@@ -721,7 +723,9 @@
   "d858dede5faec6e2",
   "c49eb6ce6664793b",
   "8ceade6dedd4682a",
-  "c69e9f6c66d8ccf0"
+  "c69e9f6c66d8ccf0",
+  "18d8c8833282c660",
+  "5e4a4eb636722634"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1051,7 +1055,8 @@
   "ig/moatdipamir/18099388370183050",
   "ig/tapoch_kaa/18065541932799298",
   "ig/reelvaultru/18114265631135066",
-  "ig/vikunyamil/18361228222222829"
+  "ig/vikunyamil/18361228222222829",
+  "ig/kazinak2026/17951602758321893"
  ],
  "posted": [
   {
@@ -3117,15 +3122,21 @@
    "media_id": "18136525579880977",
    "link": "https://www.instagram.com/reel/DhnX_r3ntZH/",
    "time": "2026-12-31 14:41"
+  },
+  {
+   "post": "ig/vikunyamil/17991200835096766",
+   "media_id": "18022454946005713",
+   "link": "https://www.instagram.com/reel/DhneM9cOVMk/",
+   "time": "2026-12-31 15:41"
   }
  ],
- "runs": 380,
+ "runs": 381,
  "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009858242840354",
-  "post": "ig/vikunyamil/17991200835096766",
-  "caption": "Когда едешь с работы",
-  "at": 1798728319.4127378
+  "cid": "18009876335840354",
+  "post": "ig/kazinak2026/17929406841225376",
+  "caption": "POV: ты попыталась манипулировать мужем",
+  "at": 1798732383.7795696
  },
  "frames": [
   {
@@ -13004,6 +13015,68 @@
     "3d3961d1aebc9c4e"
    ],
    "a": "Fbv6zNWVqyoSac1Scr2s+jPSqVF1iSRlGmZUJQut0lQsqbManfZuz0yUsiZZd1bI4a5qw1w1pM1NMrhVK8vcOJFqqjFUxfdsSZOyYlrNTJCxRkhxzag3R1pSYTmpzdpyk7q2csjsdVVVt6JwU1SsOkuFSWu35iCtbVIqi+NN1CqpGHZ1l8qQMJfsSJoqdVVKtjapyiWVGiVqEb5F6ajSkpUYikZlzVu1tHOy0mYIWXZPzU3Xs+tOEmalKc3YqNYyojDNxmeNVZs="
+  },
+  {
+   "post": "ig/kazinak2026/17951602758321893",
+   "h": [
+    "7819110fc6e26756",
+    "348c0c0731712043",
+    "ac981023732023c4",
+    "8c8c0533732463c4",
+    "8c1805636305c385",
+    "868c0c23713343cb",
+    "c7871f99982f1f26",
+    "181c3e66327e3c39",
+    "1c7c7662e63efc3c",
+    "385c7d67663e3c39",
+    "1c7c76602ca47839",
+    "e0c6c61e18981e1b",
+    "c7cde3e7808c98c3",
+    "d3e3f0f9f0e07706",
+    "f070333307cc8e17",
+    "f2a38787cc8e0713",
+    "e9c6060fd93d2e0f",
+    "dee4c091b9c38048",
+    "f9990323260821cb",
+    "d8b89891312626c9",
+    "eeee6646d1994361",
+    "dccccc05133287e3",
+    "e80e1edb190e0e8c",
+    "cd0e1e981e1f2fc4",
+    "83e7a30b1b7f6c60"
+   ],
+   "a": "NMXWQrGs2jVNmVvDrJalPunjkg2txHZjrJJJe5OcUo2ssptFlfJWdbhRpvCRmlhDbOWGbaQySSVWS1nYBjKjKUaymEQzc1yvoxpHhY5Y25O240oylF25SoSSK6dlcU6Wnkqx1aE6b41OhTgpT+Kl1J6kZ9tCy4w2Y7GDR0w6GKvG1mt91ApiO1tEIdWd4bNL3qqMlHmpUrqkVDsp5tRnKnNbssLYsk7btcWZP87ktISFmlSlC3v9fnrFyR42bFGa"
+  },
+  {
+   "post": "ig/kazinak2026/17929406841225376",
+   "h": [
+    "bdcf967363f95b6b",
+    "adcf977363f1db4b",
+    "f219f0eaad989b37",
+    "f211b082e9e89b13",
+    "bdcf933355696d39",
+    "bdcfa6637b696d79",
+    "adcf9331757d6d25",
+    "f259b8e1adbdc90b",
+    "f218f8c9a5b4cd0b",
+    "adcfb77369795979",
+    "adcf977361794969",
+    "adcfa7636b795979",
+    "adcfb7636b79597b",
+    "adcfb373556d6539",
+    "f298b8b2acadc91b",
+    "b08cc8c195d4c90b",
+    "b02cc8c895b4cd0f",
+    "8de79bb1357c643d",
+    "8de787337175692d",
+    "c363e98434b6262e",
+    "9de793b1357c6c3d",
+    "9de78999a83c3435",
+    "0333b181484a963e",
+    "b38bc9c194944a2e",
+    "03a7471b93577fe8"
+   ],
+   "a": "Wb9NDbNypmLMjWO0rYoGeVLz0Y7SQSgvlruPtLdBRoOYcRmeo0Nkvdjmt5pYO+b1bKul+ltFp6b0QdoG9+0kf0sqtxTGCjHxsapMpZJikk5KrWyHs5VReuexicYmOVNapIXJokNqlKZ73QRzdoYpbdeKeteyikUzpX1b2jU8rux2s1ZLr03Fuitt25VmUllvpnCbhGxppnKYAmqCvPXLfwW7s3GxWm7F5ZCWOjmHXGzuI7adUs6posklZ9K5ktJF"
   }
  ],
  "short": [

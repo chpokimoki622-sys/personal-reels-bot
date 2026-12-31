@@ -442,7 +442,9 @@
   "ig/reel_flux/18118202105464424",
   "ig/bersokrug/17985309747130155",
   "ig/cool_kryg/17969023164239375",
-  "ig/black_stasik/18100530101418286"
+  "ig/black_stasik/18100530101418286",
+  "ig/menbomz67/18362171989172156",
+  "ig/menbomz67/18170936323524946"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -887,7 +889,9 @@
   "39290c1632350517",
   "f0ec6cf9f0ecb2e8",
   "c8a8296160a486c8",
-  "98387861332e1e0f"
+  "98387861332e1e0f",
+  "f8b8982ccc9e96b4",
+  "ec2666625a9ef2a7"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1347,7 +1351,13 @@
   "ig/bersokrug/17916787332476062",
   "ig/cool_kryg/18085400222535902",
   "ig/gus_krug/18136525540702496",
-  "ig/playr.ok/18123234076771381"
+  "ig/playr.ok/18123234076771381",
+  "ig/moatdipamir/18358432864265555",
+  "ig/playr.ok/17960832576279224",
+  "ig/playr.ok/18054921365820473",
+  "ig/cool_kryg/18005064021010988",
+  "ig/menbomz67/18362171989172156",
+  "ig/bino.reels/18021201170970381"
  ],
  "posted": [
   {
@@ -3749,19 +3759,25 @@
    "media_id": "18293979175289220",
    "link": "https://www.instagram.com/reel/DhnXxtYhEuX/",
    "time": "2026-12-31 14:41"
+  },
+  {
+   "post": "ig/black_stasik/18100530101418286",
+   "media_id": "18123517439324408",
+   "link": "https://www.instagram.com/reel/DhneGYfOmBq/",
+   "time": "2026-12-31 15:41"
   }
  ],
- "runs": 411,
+ "runs": 412,
  "token_checked": "2026-12-31",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122696737946617",
-  "post": "ig/black_stasik/18100530101418286",
-  "caption": "Когда внезапно вспомнили все старые обиды",
-  "at": 1798728273.5362697
+  "cid": "18122722708946617",
+  "post": "ig/menbomz67/18170936323524946",
+  "caption": "POV: твой бюджет",
+  "at": 1798732088.2243617
  },
  "frames": [
   {
@@ -13376,6 +13392,105 @@
     "f40425060afcece4"
    ],
    "a": "MiJzaymlWlM26sxocTeMbXKWoZbOeEqrqVUWanK07dRSqaqIW0UoOjTb3mRxiwhn17qkEtiss5RGg2fxqEpa7W21lA7KqijLSz00Qi3rltyMdI11U5qmSagtVhibtbF2apGcWp2tWLJJRbI7XGSm34s0pXqSrUtnbNm2ENNMDC0vdjnhdFC4rNGYSLo0zlNnreHMMuqcVkeGLqyYubFb1kbNrS7ktFJKCR2zUiUpslnJU7bsWoej1khptZbWWDOFTjKxzJnzbqxqx5oYcmpsjh3lxlo4aSWl0lTSuilVvbaY4s56miVrz1jWRq20kHgzE13UKrZmSLG1yq4+WYFzW5d8jDTSKmnLMR8xFSsOTKWu4djZkd5uI0vMVZ6qcy5VkxhsssNNVU4t6ZqWSilnp5h41eVOGVukrJpWaZ2WZnstp9gE5crqlQ=="
+  },
+  {
+   "post": "ig/menbomz67/18362171989172156",
+   "h": [
+    "281e4e9a89383677",
+    "5c1c4c4e8e0b1b3c",
+    "dc1c1c4e4e9b1b33",
+    "dc1c1c4e4e9b1b33",
+    "dc1c1c4e4e9b1b33",
+    "dc1c0c4e4e9b1b33",
+    "5c0c4c6e4e8b1b79",
+    "5c0c4c6e4e8b1b33",
+    "5c0c4c6e4e8b1b18",
+    "5c0c4c6e4e8b1b33",
+    "5c0c4c6e4e8b1b55",
+    "5c0c4c6e6e8b1b33",
+    "6e0e0e66af8d0b39",
+    "2e8e2e27a7cd8da8",
+    "2e8e0e27a7cd8dac",
+    "6eae8e27a7cd8db9",
+    "6eae8e27a7cd8da9",
+    "6eae8e27a7cd8d89",
+    "6eae8e27a7cd8d99",
+    "6eae8e27a7cd8dac",
+    "6eae8e27a7c58dac",
+    "6eae8e27a7cd8da9",
+    "6eae8e27a7cd8d99",
+    "6e2e8e26a7cd8db9",
+    "6e2e8e26a7cd8db9",
+    "6e2e8e26a7cd8d99",
+    "6e2e8e2627cd0d99",
+    "6e2e8e2627cd0d39",
+    "6e2e8e2627cd8d29",
+    "6e2e8e2627cd8d29",
+    "6e2e8e2627cd8d99",
+    "6e2e8e2627cd8db9",
+    "6e2e8e2627cd8da9",
+    "6e2e8e2627cd8d99",
+    "6e2e8e2627cd8d29",
+    "6e2e8e2427cd8d29",
+    "6e2e8e2427cd8d19",
+    "6e2e8e2627cd8d19",
+    "6e2e8e6e27cd0d19",
+    "6e2e8e6627cd0d19",
+    "6e2e8e2e27cd8d29",
+    "6e1e9e0a4fcd8d29",
+    "4caec626274f0694"
+   ],
+   "a": "zDS7XqhrrBxa0zYrU7ipxuJDCqsck9VMptFLrzVjpOprnEqZPU6gVGunlyfQ4mmcK0+qeSee1eG7WNWOmpip9iphw7qVuV5jqsVVRVgetd6qYVVOep6q+dOW1Sw1cSpGkVnh0w8tWs63tkmeoWCrq1SGljlObmmWliNNJ6JbruFJBrJVpuFaslW9hR+phlZsqmFiu0Ud9kRtdLdVWYJTxxPsTbumH1bErWJJn4YhIfdQ02JjHbGeHLSOq2gKW+mvFvbK7EVtkrCtxmV9WjNNbknKslA6srU5S0Z0HasTpeaa4REfbnLhyZ0Oiv01BrTxSkVJ7aa+KxfXbHQySZ2SifZmpA1bcCS5pPiJpmXTS1y6VUWqJWHauExZ0o4sBFBfxbBy5r2U6rRNCmEZlqiqdk1nNcGsA6meVmqpvatXFEL1mIIjfERtNULyKsaVHqp5VYbpYZap"
+  },
+  {
+   "post": "ig/menbomz67/18170936323524946",
+   "h": [
+    "2787a3999dbeb7d3",
+    "c7cbc399391f1b9b",
+    "67ebe1e1999d1f9b",
+    "67ebe1ed9d9d1d99",
+    "47ebe1ed9d9f1d99",
+    "47eb61e99d9d1f99",
+    "67e3e1999d9d1f99",
+    "67ebe1e99d9d1f99",
+    "67ebe1e199991fb9",
+    "67e3ebe1999d1f99",
+    "6767e3eb99991f9b",
+    "cdc7e3ebbb9b1e9b",
+    "6d67e6da9b9e9e73",
+    "6567e2fb998f9efb",
+    "373763f3c9cd8f5b",
+    "cdc7c7cb3bbb3ebb",
+    "e7c7cbe9b9991e9b",
+    "67c7e3e999993e9b",
+    "e7c7cbc9b9991bbb",
+    "cfc7c3db3b3b3ab3",
+    "8fd7c6d33b3b3ab3",
+    "cfc7c3cb393b3abb",
+    "cec7cbdb393b3abb",
+    "cfc7c3db393b3ab3",
+    "4fc7c3cb391b3a9b",
+    "cfc7c3db391b3a9b",
+    "cfc7cbcb391b3a9b",
+    "4fc7cbdb391b3abb",
+    "4fc7cbcb391b3abb",
+    "cfc7c3bb3b1b3a93",
+    "4fc7cbfb391f3a9b",
+    "4fc7c3fb391b3a9b",
+    "4fc7c3bb3b1b3a93",
+    "cfc7c3bb391b3a93",
+    "cec7c3bb393f3af3",
+    "cfc7c3fb393b3ab3",
+    "cfc7c3fb393b3a93",
+    "cec7c3bb393b3af3",
+    "4fc7c2bb1b3a1ad3",
+    "67e3e3b9991b3a93",
+    "67e3e3e9999d3a9b",
+    "67e3e39999191bd3",
+    "67e3e3f9991f1ad3",
+    "371e93d8edb2b6d3"
+   ],
+   "a": "1LIUGSnPVmOLTXY466EUTDVfGdyKQ3Uo5aXaHCV2PYIqR1G78nCpY1SejTlS8T3M0gwuZT2a6aG2skqdlkzNkrAqTbcCb2vElbq93esAUfGmjzpwSQllrstMGrKKIeWLUlitse8qUNGJSvahHZ81hrNLT0jozsp4pDEdJ+LMPEYHI9WbWHYusOqx4UyUMwrP9zAyuvWiIw3m+hxN6zKx5FUFwLApny2jVozCZNSaP2Nq0qGxFF1rTjcj2XQsh2ipRlT1qitB1ILsdKO+Eb0Yl2zsdcWlYvIhzZxifhySM6fzWNVjJWdquZ1e5X2w4k0kNc3KTBqjPETYodO4HR2lzMtsIracw3S+yzhjxTqWlWuasPrj09omLz1tzNxbUO8jidwensVgJ93WK6kxY0oUxc+2aZmSZrXRym4aHGuntXjmJ1nYlN9iMMtEnaOFPlZburXNCkqas4k="
   }
  ],
  "short": [
@@ -13502,7 +13617,12 @@
   "ig/moatdipamir/18135581731835448",
   "ig/bersokrug/18123627817769642",
   "ig/vikushii66/18123642286769131",
-  "ig/bersokrug/18510269005098747"
+  "ig/bersokrug/18510269005098747",
+  "ig/cool_kryg/18154408216562607",
+  "ig/playr.ok/18113648632934769",
+  "ig/vikushii66/18110533877457672",
+  "ig/cool_kryg/18113483393249496",
+  "ig/menbomz67/18098370536447448"
  ],
  "short_s": {
   "ig/kinodavalko/17956930686036296": 13.46,
@@ -13538,6 +13658,11 @@
   "ig/moatdipamir/18135581731835448": 11.58,
   "ig/bersokrug/18123627817769642": 13.46,
   "ig/vikushii66/18123642286769131": 10.12,
-  "ig/bersokrug/18510269005098747": 10.79
+  "ig/bersokrug/18510269005098747": 10.79,
+  "ig/cool_kryg/18154408216562607": 11.1,
+  "ig/playr.ok/18113648632934769": 11.28,
+  "ig/vikushii66/18110533877457672": 9.45,
+  "ig/cool_kryg/18113483393249496": 10.57,
+  "ig/menbomz67/18098370536447448": 6.2
  }
 }

@@ -470,7 +470,8 @@
   "ig/reel_flux/18110741321457056",
   "ig/bersokrug/18020118875972121",
   "ig/funasta02/18124830625967818",
-  "ig/vikushii66/17998413243100583"
+  "ig/vikushii66/17998413243100583",
+  "ig/bersokrug/17920577694310494"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -944,7 +945,8 @@
   "079f9fa78de76267",
   "e4e4a084b2a29260",
   "ecb233233333138e",
-  "eb6b33894b672519"
+  "eb6b33894b672519",
+  "c8cccc4604119060"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1474,7 +1476,8 @@
   "ig/bersokrug/18121058741329727",
   "ig/crugomem/18665878621043166",
   "ig/krugooc/18050066996841687",
-  "ig/krugooc/17900086452684713"
+  "ig/krugooc/17900086452684713",
+  "ig/krugooc/18097638881700646"
  ],
  "posted": [
   {
@@ -3977,15 +3980,21 @@
    "media_id": "18113030236953194",
    "link": "https://www.instagram.com/reel/DhnXbL5nHGJ/",
    "time": "2026-12-31 14:40"
+  },
+  {
+   "post": "ig/vikushii66/17998413243100583",
+   "media_id": "18140911213736786",
+   "link": "https://www.instagram.com/reel/Dhnd5DDu3Jk/",
+   "time": "2026-12-31 15:40"
   }
  ],
  "token_checked": "2026-12-31",
- "runs": 412,
+ "runs": 413,
  "ready": {
-  "cid": "17963466333055818",
-  "post": "ig/vikushii66/17998413243100583",
-  "caption": "POV: проверяешь карманы в метро",
-  "at": 1798728162.3036659
+  "cid": "17963489802055818",
+  "post": "ig/bersokrug/17920577694310494",
+  "caption": "Когда караоке на улице зашло слишком далеко",
+  "at": 1798731797.2502587
  },
  "frames": [
   {
@@ -13234,6 +13243,52 @@
     "d9192c6e593b3343"
    ],
    "a": "JaZbWVq0pEtrTLi2xcvRKKqbNlWRikdlto2qk1RVjUSU1FlpRkt6o7bcx2QqskoUr7VRqlmdOVsSZ2jsw5jFZiild2WaKxld5WJXotpVUqU1S7C0KVPMzYrTUqIyNK1Nao4TkWmlbE6ra1TQXyrDtUaTKeUqpJ4qvdfaoDVZpzZTeUtObXXWbCiDO03V2tdqqrW0lUrGMmlF2i1rFklKpL21qqbNajddSlpqLEZWVdWuLqSla9XZulorXc1uU5Rsq5611c3JWUQ6i9NQDW2Wp9KiK5RjPaSsGiOFpFv5"
+  },
+  {
+   "post": "ig/bersokrug/17920577694310494",
+   "h": [
+    "d414553706163233",
+    "cccccd870e163232",
+    "cecccf078e123232",
+    "c6cec7078e323636",
+    "c6c6c6078e323636",
+    "e3c7c38347333232",
+    "e3c6c70747333232",
+    "c4cccf478e263436",
+    "cc8ccd8f8e063436",
+    "e6cece478e079212",
+    "e267e76383831b1b",
+    "f3e3638187991b1b",
+    "e3c3c30347933213",
+    "c7c6c6078e262526",
+    "c78e8e870e266564",
+    "8d8c8c8e1c4c696c",
+    "8d9c9e8e9c6c6d6c",
+    "8c9c9e0f8c2c2524",
+    "cccccd0f0e163232",
+    "c6cecf0746121213",
+    "c6c6c787cf123213",
+    "e2c6c6c747033232",
+    "e6c6c6c7ce063632",
+    "e6c6cf4f4e163232",
+    "c6cecccf0e16b232",
+    "c6ce4f874e121213",
+    "c6c6e70b4f921213",
+    "6727238347931213",
+    "9bc7c7c307133232",
+    "e3c7cbc3038b3336",
+    "c6868687068e2624",
+    "ce8ccf0f9c8e2434",
+    "cc8cce8f9c243436",
+    "8d9c9e8f9c242526",
+    "8c8c8f2f1e176666",
+    "868e83930b8f3372",
+    "c3cfc3cb0b8f3332",
+    "c6c6c6c307833634",
+    "8e8c8e0f9e646564",
+    "8c9c8e0f9c2c6564"
+   ],
+   "a": "0sVCOiv9aSbeB7WJeUwsv2irtViCpNqUJFNLfWumVtutJKVxWY3SFhu36ChWZba205IrjWn0loulwnJxcieNkFOYMVYyUum2BJqMqVvJENamVimrxmUjmZIeZW2clpbaJW1njdhmmrTKklzFSi6jolxgpNpruWOVHS3aSr3WMy0q3dFqjKbZkhYjtMwujemSTLIlFZJqLQ2S1t3aamFZVFetY3LcWpVUaq0ymdLWmJI1WWalWL5WUU1tsZpaMW88oiWQwm8NlNLNy4ghlZuz5GUbXQwjSciSJb2rwiWsNuFdUiOJtL4rbdnSRpKZ4rDubS3SwpJRbM2YqKlylCirqViT5hYjTZKq3FJOJbHezaqpVZI6mKVtzWuFtnrdkgVkWprMZWmXp/tLrbQwS83MUoqvY20qXdHijpJ4XQ=="
   }
  ],
  "short": [
@@ -13424,7 +13479,10 @@
   "ig/menbomz67/18139764691833648",
   "ig/menbomz67/18122111975113839",
   "ig/vikushii66/18134521747692334",
-  "ig/playr.ok/18136195234827077"
+  "ig/playr.ok/18136195234827077",
+  "ig/playr.ok/18190793707426670",
+  "ig/menbomz67/18022424489975778",
+  "ig/menbomz67/18135464743838273"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -13496,6 +13554,9 @@
   "ig/menbomz67/18139764691833648": 11.24,
   "ig/menbomz67/18122111975113839": 11.26,
   "ig/vikushii66/18134521747692334": 9.26,
-  "ig/playr.ok/18136195234827077": 12.16
+  "ig/playr.ok/18136195234827077": 12.16,
+  "ig/playr.ok/18190793707426670": 6.75,
+  "ig/menbomz67/18022424489975778": 11.93,
+  "ig/menbomz67/18135464743838273": 9.89
  }
 }
