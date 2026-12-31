@@ -364,7 +364,9 @@
   "ig/kazinak2026/17929406841225376",
   "ig/kazinak2026/18000108930013401",
   "ig/kazinak2026/18496703113108420",
-  "ig/crugomem/17934066063263095"
+  "ig/crugomem/17934066063263095",
+  "ig/krugooc/18097889798703312",
+  "ig/tapoch_kaa/18500109049129188"
  ],
  "hashes": [
   "181c181818183c30",
@@ -731,7 +733,9 @@
   "5e4a4eb636722634",
   "703e3637cfc8885c",
   "e3f2f2f1e1e1c1e6",
-  "863ebcff7c6969d5"
+  "863ebcff7c6969d5",
+  "d2c28434a62c6dcd",
+  "277be27cf9f4e4f0"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1070,7 +1074,8 @@
   "ig/crugomem/18139190779667549",
   "ig/crugomem/17933555442264631",
   "ig/crugomem/17996386179093334",
-  "ig/crugomem/18162811660525783"
+  "ig/crugomem/18162811660525783",
+  "ig/krugooc/18097889798703312"
  ],
  "posted": [
   {
@@ -3160,15 +3165,21 @@
    "media_id": "18673780555033037",
    "link": "https://www.instagram.com/reel/DhnziBgS3P4/",
    "time": "2026-12-31 18:41"
+  },
+  {
+   "post": "ig/crugomem/17934066063263095",
+   "media_id": "18101715086669877",
+   "link": "https://www.instagram.com/reel/Dhn6DP0ONMg/",
+   "time": "2026-12-31 19:41"
   }
  ],
- "runs": 384,
+ "runs": 385,
  "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009927236840354",
-  "post": "ig/crugomem/17934066063263095",
-  "caption": "POV: разгоняешься на корыте",
-  "at": 1798742920.951849
+  "cid": "18009944408840354",
+  "post": "ig/tapoch_kaa/18500109049129188",
+  "caption": "Когда он сказал, что любит футбол:",
+  "at": 1798746674.5948606
  },
  "frames": [
   {
@@ -13201,6 +13212,67 @@
     "7f7cbf25bff8ccc4"
    ],
    "a": "VKdrS5a0WlzKtq0hYd3aWbwWSkI11+s5ngZxyGowo7ZWTzwpk2mdBmyV6aqWEDKnhE8smdBJy46VjQomYfmWTmu80BkUR6uETSh2bor7O2bFtG5xsU/GODnlWomEfqV6thlZ5EqUmmnW1rQ0SWuZh6bFpDQ7y9WESqphFbHFaCG6VGkpY7ScUdxqBtp7MDTVWtWaotVVrKtctrMqX9VkYjOp6lSUO8lZl6F8VaFeZa2a8pLaVCZpSZam"
+  },
+  {
+   "post": "ig/krugooc/18097889798703312",
+   "h": [
+    "6ecce1783cb5756c",
+    "c464646e2ecf1b79",
+    "919212226b494bda",
+    "919212226b494fd8",
+    "919212226a4b5bd8",
+    "919212226a4b5bda",
+    "cccc4c6c4ecf1b39",
+    "cccc4c4c4ecf9b3b",
+    "cccc4c4c4ecf1b69",
+    "cc4c4c4c4ecf3b39",
+    "cc4c6c6c4ecf3b39",
+    "cc4c6c6c4ecf3b39",
+    "4464646c2ecf9b7d",
+    "466624262ecf9b7d",
+    "466626262ecf9b7d",
+    "466624262ecf9b7d",
+    "cc646c6c4ecb3b31",
+    "cc4c6c4c4e9b3b69",
+    "919212226a4b5bda",
+    "939a36226a4b5a9a",
+    "cc4c4c4c4ecf3b79",
+    "cc4c4c4c4ecf1bf9",
+    "911212226b4d4bda",
+    "919312226b494fda"
+   ],
+   "a": "VFKtLzuc6VFKpT37XnObKjTZirRWiGxbs0OdvVWulFkq4FkzyjRw2VO1bFeVYDUepqo5VUaTVL+bHbS7WW2mM90CKs2V0ho4rkQTKy6R06R1S6ytKZ+S4dYiKdaV4V0Tqp7NMdzh1F4ns2pIlbW1ospskpplh0pJtIfLcGmBqrhkRLjqTiUdUcYWOU/ameLuM5esaiyaU2O0rRfVqIKWcm5dU6hUUq0vq5zJU0rlLZpWa5sqNsWKtHaM"
+  },
+  {
+   "post": "ig/tapoch_kaa/18500109049129188",
+   "h": [
+    "f1fadeeef2f0f0f5",
+    "c2fedcf1f2f6eae0",
+    "82c6d6f9ebfef492",
+    "7cfed8ccf0f080e6",
+    "f6e7e2f8f8b9d8f0",
+    "bf7ff1e6e2f0f975",
+    "2838b0c0e0e0c41a",
+    "36579d5ed8f8feff",
+    "b89cf9f96161fcee",
+    "e7e6e3f3c3e3cdcc",
+    "bcb1f97b79f9d8ee",
+    "585c5878b9b8f8e9",
+    "cc9c1c1c1c58f8f6",
+    "e7cf9c383070f87c",
+    "67cf9e375e5ad8fc",
+    "e7b0787c3c58b1fd",
+    "cf971e1e1e5fd9f8",
+    "e5b3e3cb8b2e29f8",
+    "da4b49e7666880c6",
+    "c0c92030f1d9d94e",
+    "a0e08c0c76e6e2d2",
+    "c00c0ceee6e29393",
+    "4c6ce6e2b391c1e9",
+    "d8c0800e98e9cdfe",
+    "32e48c79fefeebf1"
+   ],
+   "a": "16Eq1ttoSDars+4pMzEVn+vKNlwYtMVJzjU76u0oVrAi1x0nxbT63G9qNcfaLDgi59wrqYaWcm0tD1hz05DupJNpDEbqkZV4ljZISR3Hm7rSigwxOlUpRdWoIbKekqlJ3JZSa+VrqxQwqclaV6040iqT0dJCSs2MKNur8FWTzqylLZx0iZX2lC2n28rXla2dYmuvKlVRyphNOnVHQmrImDZLtSxKWaUuXJVXm7JsKSfmylCbVVPpLKZUa2Na1Q=="
   }
  ],
  "short": [

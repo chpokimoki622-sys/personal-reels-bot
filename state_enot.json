@@ -76,7 +76,8 @@
   "ig/kazinak2026/18009305657969300",
   "ig/vikunyamil/18026402873919377",
   "ig/kazinak2026/18117085066817099",
-  "ig/moatdipamir/18034242788831734"
+  "ig/moatdipamir/18034242788831734",
+  "ig/crugomem/18123417256974454"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -155,7 +156,8 @@
   "8496062222cada0f",
   "460b200880c04101",
   "8705090909c7c7c3",
-  "64670f32f0042c48"
+  "64670f32f0042c48",
+  "e4c4ccec6969f9f6"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -695,9 +697,15 @@
    "media_id": "18150208126607825",
    "link": "https://www.instagram.com/reel/DhnsRqKIePd/",
    "time": "2026-12-31 17:41"
+  },
+  {
+   "post": "ig/moatdipamir/18034242788831734",
+   "media_id": "18163657597512997",
+   "link": "https://www.instagram.com/reel/DhnzqSsBuV_/",
+   "time": "2026-12-31 19:41"
   }
  ],
- "runs": 77,
+ "runs": 78,
  "token_checked": "2026-12-31",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3787,13 +3795,43 @@
     "80c9cc4d1f7274b0"
    ],
    "a": "aZTMrJmeuq2nxnWajSsl5dK1YEqXM2qtSs61TaqyN1JsScnFcro0Vk6rmnlZpGXhicVWSstZHto8s2bY0Uyq6h7SdVWjC8qyUXqklC1lxvaxhWJqlB8JR2UZmuaR2aaWyQp2bUr2tRlLNbKqR9uh9RAnlzKzus4OWfGsQnKkGRsSW85Aiks1lsk4Noe94lMprFVu2kAvmbkndJzJ95aOe3BWSynU5KefWaLaWByhN57J4DFfIyucVNOpb/VVqiqVsWCOjMsyFU8="
+  },
+  {
+   "post": "ig/crugomem/18123417256974454",
+   "h": [
+    "b9f8f833c993b3bb",
+    "c49cccececc8d961",
+    "8797cfe6e6f6e6cc",
+    "2e3eaeccfccad8fc",
+    "9eecfccadcfcf5f3",
+    "feb7f67a797959d1",
+    "a9b93dbb966df9e8",
+    "e2b9a9b97973b6dc",
+    "c57151537bf3776e",
+    "c5e7735bbb7e76e7",
+    "cbe77376fe7c2ebc",
+    "b0b030646643ce1a",
+    "105050302363c688",
+    "084828989991b366",
+    "e3c3cfe3f33276ec",
+    "8888b8d8c9d9d1e3",
+    "f8f8f8bc9d9cfcf6",
+    "7b7f7d6777657d1e",
+    "7b7b6f676d7c3e18",
+    "3332363e1e1c1e37",
+    "737276bffe3c6cef",
+    "ede4ccfcfcf8f8bb",
+    "e6e4e8fc7c78fbbf",
+    "c8c9e9696973a3a7"
+   ],
+   "a": "ybNYTbfOVeMuh6WeVG5rixKdqbL5EZpMJYfeZFaMOVNWTsmqrC1nUUtSKadUqVaVaTKzb9ImLLWpcFVLNiuTsJjebjm1UlopY9bULEjbpbaZzGpRMm2dklIZlXOtohoeY+xlNRoLm0i0cpo8ac1mtRhbvMtWO+mGSeRWn3uShSmpxG4xFU/Kgal6mFQHqUTmtSq6XCVT0qbtKjedqWvL5pTZtgprRWsiVp2ptJ1sVF67q1YYs2xJM1LN"
   }
  ],
  "ready": {
-  "cid": "17932707189241188",
-  "post": "ig/moatdipamir/18034242788831734",
-  "caption": "POV: спил на уроке и дождался звонка",
-  "at": 1798739571.3055766
+  "cid": "17932744191241188",
+  "post": "ig/crugomem/18123417256974454",
+  "caption": "POV: когда сын подрос",
+  "at": 1798746713.6587052
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

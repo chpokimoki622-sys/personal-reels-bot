@@ -474,7 +474,8 @@
   "ig/bersokrug/17920577694310494",
   "ig/menbomz67/18507418180096453",
   "ig/nu.eto.mem/18121023077116135",
-  "ig/reel_flux/18174005365504419"
+  "ig/reel_flux/18174005365504419",
+  "ig/crugomem/17971451115226841"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -952,7 +953,8 @@
   "c8cccc4604119060",
   "c7c1c5474dd3c2ee",
   "f8ae0e5a1231f1f1",
-  "0080800807818060"
+  "0080800807818060",
+  "c6c198906cecf0e0"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -4012,15 +4014,21 @@
    "media_id": "17982474279159937",
    "link": "https://www.instagram.com/reel/DhnyvOpysxW/",
    "time": "2026-12-31 18:40"
+  },
+  {
+   "post": "ig/reel_flux/18174005365504419",
+   "media_id": "18122103965028190",
+   "link": "https://www.instagram.com/reel/Dhn5aJKOqor/",
+   "time": "2026-12-31 19:41"
   }
  ],
  "token_checked": "2026-12-31",
- "runs": 416,
+ "runs": 417,
  "ready": {
-  "cid": "17963546604055818",
-  "post": "ig/reel_flux/18174005365504419",
-  "caption": "POV: когда не хочешь выходить из домика",
-  "at": 1798742584.651433
+  "cid": "17963565660055818",
+  "post": "ig/crugomem/17971451115226841",
+  "caption": "POV: едешь с автопилотом",
+  "at": 1798746214.2085655
  },
  "frames": [
   {
@@ -13420,6 +13428,58 @@
     "001018589b270400"
    ],
    "a": "ray5TsoJTtHVaO2O0XtKizq1VW4xWsiugtUdrSVKsSnKkRZuaV60LXSTlvVsivEYO+uOVBKnbYq6bZXuQpVla2kq82qO1a3qcUrZlZL3JyxtSrklxlaq5V2qaQ32bYcQOsaNuevU0lqWKifLWTUuitVRMimL7KxL6txSJkMt8JF0Nmsmjo09u9Lcqmpnh1x1qd6aalWld1WHr2pYyaQWpaha2lR3DWlqFPPKVLsOj6pUpcRwClvprBanbVLaCbvbZewUcapc+ZIpCxZ1aqrxkqqMFFWKanWd6U5WKg=="
+  },
+  {
+   "post": "ig/crugomem/17971451115226841",
+   "h": [
+    "b8b83833cd8f8bb1",
+    "48981830ce4d6ce0",
+    "40981830ce4dece0",
+    "38040526869cdac8",
+    "00802124ac9adee2",
+    "18901830d64d4aee",
+    "58981831d64cc8e0",
+    "58901830d64d6cec",
+    "d1c0e0e0785c7170",
+    "8282e0e1f09cf165",
+    "80909072dd4dccec",
+    "8094b0228edcdacd",
+    "00808882460cba92",
+    "81803126c65c58cb",
+    "58989832564d6ce4",
+    "589898724d6cece0",
+    "c682c0e0f07c4ed8",
+    "d8981856dd4cccf0",
+    "d8981876dd4cc8f0",
+    "18301072564d48f0",
+    "111858d4c183c7df",
+    "3319d0d48183c7df",
+    "63a2b09383878fdd",
+    "420a18086eece4f0",
+    "000818184e6cecf0",
+    "800818124e4cecf0",
+    "80843022a698dada",
+    "808820462cb8b6d6",
+    "8b4656544b4f0fae",
+    "9c0c5c141e1c72b4",
+    "0c1c1cacab1f3e6e",
+    "040c848c98b0b4cc",
+    "000c84840c38b48c",
+    "8084a0860cb89af6",
+    "15626000c0c0f07c",
+    "5563640880c0f074",
+    "16a3c29891838e89",
+    "0f2b0c1c3863c3d3",
+    "8511832719101a18",
+    "c48083858c988c88",
+    "e2804142c6cc848c",
+    "8902020c12313030",
+    "c89a98304cae6ce4",
+    "44141412d45dc9cc",
+    "d4949812945dc8cc",
+    "189c9838d6cd4d6c"
+   ],
+   "a": "s4GGakxZSZ7UwSuqlrWJRVZ8mSVK26TeaXGzSJWqfJ44Vpsi5J1NcZOFtiyZQmy0E5sts9JsZYrSTB4XNh4bIablVN7tNJPpdgsphLODlGJMGVOWU1asaT2ZrKRT2jeejFVyqonNT3PC6LS3vtrGUlWRKS+XtLYlabFVyuFttlbIknZHKYyzwtRibl0hjdxGZnwKybamSUyWM6a6ybFSBySuvfhqwyRSkwxRqRk7lKTukMnMalqtN1mEs/LMbk6ZyZWbRGQliVaqmXcrWtAU00aisuVmWtuFxaY8XIn+Sp+16BeZxmaFtFtSZY84Tbe2R6o7XYSOOSNX3KZkIIXdliSBUjupZMtR7TMW25JNhLppPdBENFOLnWXFG6rlzKQxHQ1ldJmydsmwEiXlW4mWiyr1Xa+Ueinc13AzDqZk1XZZoeVsqZo2UWmqL5VSpekbkWSW2mVMa6lqTpSltWIKFnLKk6xtWXErMpU="
   }
  ],
  "short": [

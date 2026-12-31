@@ -40,7 +40,8 @@
   "ig/kazinak2026/17939180520124971",
   "ig/kazinak2026/17994974769028857",
   "ig/kazinak2026/18156051493518479",
-  "ig/krugooc/18120577337614696"
+  "ig/krugooc/18120577337614696",
+  "ig/tapoch_kaa/18187877818426129"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -83,7 +84,8 @@
   "a0831383dc7872e8",
   "c88686c6065e191e",
   "72c2c6d7cdcc4662",
-  "e488034fd8e4f8f8"
+  "e488034fd8e4f8f8",
+  "9f83a1cccc061c1c"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -355,9 +357,15 @@
    "media_id": "18117481400268396",
    "link": "https://www.instagram.com/reel/DhnsXlhIUTb/",
    "time": "2026-12-31 17:41"
+  },
+  {
+   "post": "ig/krugooc/18120577337614696",
+   "media_id": "18079568804787821",
+   "link": "https://www.instagram.com/reel/DhnzwWhSb4j/",
+   "time": "2026-12-31 19:41"
   }
  ],
- "runs": 40,
+ "runs": 41,
  "token_checked": "2026-12-31",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -1895,12 +1903,43 @@
     "0d0c8515d682e3b1"
    ],
    "a": "llqsGSnr1qxSdpv5MtspHqWk1hkp7cuX9koYWvaxVDm1q8rYWkUsG3MqtFVJziwllxWWJTtrTJRqym09lpJ5Xc2+0hclZc7s3qomdVtaljtpEUhS1IqjpdLaPQlZfOa2Z0faJCPJuFJO1S27soanjdxcRnFvasq5HEWxFliW59ULaRbC9awyQ7mbbxez88zYF9ddN1qkobVsanNKSR2lMpLlSZGWWqmxJefUrFJkm9lSkimOpTXWGSnl"
+  },
+  {
+   "post": "ig/tapoch_kaa/18187877818426129",
+   "h": [
+    "87337171759d9d18",
+    "03410c4c4d07474e",
+    "00c0868ec62a0e0f",
+    "2301ccdc4c243e1e",
+    "2c2e5e7273723e1c",
+    "8e0e5b3b7971331e",
+    "9e0f4343e3634383",
+    "cc9e3333393b33a6",
+    "8d99f0e165e9e870",
+    "18183834307e6c6d",
+    "2e0c181b1a3c6776",
+    "073138303c1c5c3c",
+    "070746cdfc587868",
+    "30202044c0e060c0",
+    "58b93d3ef7e776ca",
+    "7474e0e0e064e490",
+    "ce563a3c37b39e98",
+    "27363c1a1999939c",
+    "a1b3c3c9cc0e060e",
+    "a1b183c1c8808341",
+    "b090c1e1e0c491c4",
+    "d9b979f8d8c8c0d1",
+    "51f1e1b064949189",
+    "0c4e8edebceccce4",
+    "9c7c70f898f8caca"
+   ],
+   "a": "UjtJ0SzzqWerDrbA6bCdX5KEZVwdS6q8OUuUtdoqrFI+Z1mJxQoitRHZ3IyqVloorXJXwyll0o0kLEmGlENL+LoL1XQrmy3xFikEo85kNS7T1KYldUuoYaGcUk0xlZloZ3uQCkpijJR245K2udnLKnlP1jY4zSmZamK1bdm0Z1sUrTlVziq7mFKipE9pd1O5pGLbAttUZfUjmrT6WZ5mJW6RteieOjmzrU3Wom0kltw9jWpLUsrVdhy7pZWZaENGOLk="
   }
  ],
  "ready": {
-  "cid": "18144785965584923",
-  "post": "ig/krugooc/18120577337614696",
-  "caption": "Когда доверился другу на тренировке",
-  "at": 1798739627.1172945
+  "cid": "18144815245584923",
+  "post": "ig/tapoch_kaa/18187877818426129",
+  "caption": "POV: средневековый батя",
+  "at": 1798746799.581662
  }
 }
