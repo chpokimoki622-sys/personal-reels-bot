@@ -356,7 +356,8 @@
   "ig/gabrielriley590/18353750503270956",
   "ig/krugooc/18075247316787945",
   "ig/reel_flux/18027783812868582",
-  "ig/kazinak2026/17873744619645084"
+  "ig/kazinak2026/17873744619645084",
+  "ig/kazinak2026/18115986455579460"
  ],
  "hashes": [
   "181c181818183c30",
@@ -715,7 +716,8 @@
   "e7a4c25331333332",
   "ce8e83b373572d9c",
   "185a1b0f5b5f5e18",
-  "d858dede5faec6e2"
+  "d858dede5faec6e2",
+  "c49eb6ce6664793b"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1043,7 +1045,8 @@
   "ig/playr.ok/18072076583795811",
   "ig/boriscinov/18111665138201346",
   "ig/moatdipamir/18099388370183050",
-  "ig/tapoch_kaa/18065541932799298"
+  "ig/tapoch_kaa/18065541932799298",
+  "ig/reelvaultru/18114265631135066"
  ],
  "posted": [
   {
@@ -3091,15 +3094,21 @@
    "media_id": "18089562584336453",
    "link": "https://www.instagram.com/reel/DhnC37UQq_w/",
    "time": "2026-12-31 11:41"
+  },
+  {
+   "post": "ig/kazinak2026/17873744619645084",
+   "media_id": "18188274520437401",
+   "link": "https://www.instagram.com/reel/DhnJzzpTXZy/",
+   "time": "2026-12-31 12:41"
   }
  ],
- "runs": 377,
+ "runs": 378,
  "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009812993840354",
-  "post": "ig/kazinak2026/17873744619645084",
-  "caption": "Когда тебя слишком сильно любят",
-  "at": 1798717626.0564988
+  "cid": "18009829511840354",
+  "post": "ig/kazinak2026/18115986455579460",
+  "caption": "POV: когда шутишь с батей",
+  "at": 1798721168.7871907
  },
  "frames": [
   {
@@ -12882,6 +12891,39 @@
     "c3c4d1e3e3e4cc00"
    ],
    "a": "ucWMiifdThqxZZnK5mpa2k4iIVWZvlxLt7pnM05CMeWQmkx9rsKyJVpaBW2ii8SkWVbYmzNSjG1pre4EM1IK6eaNaxhdxZaqNXbMXdK2uZF6V+ayTUkqTkWTmlrnpGFLXoXnqtLQKh09X2uttloZtxxN9OArWWY2jZrRLErG/dFNTnAojKVRaqISGulXwmA8qdOermlDZtKT1WIqPemYeO/dAifduDZRusxDxekzFSIqHNT2D02naYeWOnDC1ws4"
+  },
+  {
+   "post": "ig/kazinak2026/18115986455579460",
+   "h": [
+    "8f3919cded636776",
+    "17733b9bcb67e7f6",
+    "1b391bcdcd63a7be",
+    "33733b8bcb67afb6",
+    "33731bc9e367a79e",
+    "33731bc9cb67a79e",
+    "33731bc96367b79e",
+    "73739bc96767b79e",
+    "73739bc96767b69f",
+    "677797da476fb69d",
+    "73739bdb4767b69d",
+    "63f73bdb476fbe9d",
+    "67f73f9ac7efb6bd",
+    "73739b8bc7a7b6bd",
+    "733b9b8ba7af36bd",
+    "733b9b0ba7af3679",
+    "731b0903a7af7e33",
+    "313b89eb67ef3671",
+    "31bbd94b67a73631",
+    "313b496b67af3633",
+    "313bc94b67e7b633",
+    "713b594b67e7b635",
+    "733bdb4867a7b7bd",
+    "737b5b4947e7b6bd",
+    "737bdb4947e7b6bd",
+    "31390b4d6847d7ba",
+    "a6a70b1b7f7e60e0"
+   ],
+   "a": "yiLadiROKNHbIe2m4tRfXzlONhGQqETMKxescFZipH2bLdSGS9oNWdata2ZNU6W2SunWYa2aKh9Kz6WILL9bEMTjlRxKopPpzctrNKJslVK86daKKoPl9hNbrF2tqFNvhVaoMmTc2rHnaVtDUsLlBhJZaN3tJazmlK9q2KxgywFqGJxz1yy44lE3T12UUkmuFt2p+LsCVGKlHarkVKmpE5piT9y3uch2F4qmo+HVsywYxfUQQm46uc1nxYhSsio3q2WyzKlyyuyRXy0r2lUnuQ=="
   }
  ],
  "short": [

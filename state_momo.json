@@ -466,7 +466,8 @@
   "ig/crugomem/18113913932254658",
   "ig/cool_kryg/18000850452101723",
   "ig/playr.ok/17915090865667090",
-  "ig/bersokrug/18130111429905547"
+  "ig/bersokrug/18130111429905547",
+  "ig/reel_flux/18110741321457056"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -936,7 +937,8 @@
   "b899393e3e6e8cd8",
   "86a6fe534381c2e0",
   "ac9ccb48a59dce62",
-  "cccc8e0eccecf078"
+  "cccc8e0eccecf078",
+  "079f9fa78de76267"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3946,15 +3948,21 @@
    "media_id": "17910914370676656",
    "link": "https://www.instagram.com/reel/DhnCrgJwXyq/",
    "time": "2026-12-31 11:41"
+  },
+  {
+   "post": "ig/bersokrug/18130111429905547",
+   "media_id": "17916688215309096",
+   "link": "https://www.instagram.com/reel/DhnJYjvTlu5/",
+   "time": "2026-12-31 12:40"
   }
  ],
  "token_checked": "2026-12-31",
- "runs": 409,
+ "runs": 410,
  "ready": {
-  "cid": "17963406648055818",
-  "post": "ig/bersokrug/18130111429905547",
-  "caption": "Когда пошел раздавать подарки в парк",
-  "at": 1798717407.979493
+  "cid": "17963424606055818",
+  "post": "ig/reel_flux/18110741321457056",
+  "caption": "POV: когда говоришь Слава бобу",
+  "at": 1798720918.1938095
  },
  "frames": [
   {
@@ -13045,6 +13053,39 @@
     "2001055993e7c3c1"
    ],
    "a": "VC2t0sa0laEojuMiOkte+KS0yqQTtUpKYduxDQp21ayLUmaXRUuiiNhdZauatG1UBrpr2XpHyYTSmDWi8yRa1Qz76U4txy261nBljWWdqnDtu1TGqyw0U54Ww0w8o3Bew4yEYPa0216pQe2udJ+eY+WimgVG3DlTdz4KtU9pgWhEm6SeW+lW0axOqV91VK6yDUtTMo3cJJ9LsqeoeFOehHFLwQYarUjZtmazZM3KDJlYLafHkbayKWnB3BJq9Sf/2GK1rm4pbJQ3GZZkcJZtsZJdSKclMw=="
+  },
+  {
+   "post": "ig/reel_flux/18110741321457056",
+   "h": [
+    "7f5f9f9f1f1f8787",
+    "3f6f4f4d0d0dc7c3",
+    "1f3727674746c3c1",
+    "1f3f67674747c3c3",
+    "7f7fcfcf8f8f8783",
+    "7fffcf8f0d0f0706",
+    "7fffcfcf8d0f8783",
+    "7f7fefc7c7878783",
+    "7f3f67e7c78787c3",
+    "3f7f676746c7c3c3",
+    "0f3f2f1d1d2020e0",
+    "1f3f3f1f1f2030e0",
+    "3f7f4fcd8d8f8fc7",
+    "2f3f6fcfcf8c8d8d",
+    "7f7ddfdf9d0d1f8f",
+    "3f7f4fcfcf8f87c7",
+    "7f7fcfcf8d8d8d87",
+    "7fff9f9d3b1b1b0e",
+    "7fffdf9f9d1d0f87",
+    "3f7f67e7c7868783",
+    "3f7f6fc7c70f8687",
+    "9f3f27674787c7c3",
+    "9f3f67674f868687",
+    "3f7f4fcf8f0d8d8f",
+    "979fb7e7e7c7c7c3",
+    "8f3f3f67c7868e87",
+    "0f3f7fcecf9d0d8f"
+   ],
+   "a": "1EWqs3omXXFTnacP3mprp7mlnFK2rLC6WlVNtbbTyGpETmrLEaW3sFkruvKl1Zx1Wqp3NGNWjUmdpKaxubTCKlSlcRbaSVhltfZnS07Hmiq5cmeVnErWi5K62mdNTaa4tYOkla1LSbmjrdhurEFL3WOghltzIpFdbdbJrLYxvCXWCsHabD6rqrZsVSUbOfK6KZ3EZnXicUm6vQxxo458RdiikopqUaSSxURbW6yoJ43aqk+PJZXYSpK6JWhG25GoLSWrDtQaqf22QFpVrerXCdv0tms="
   }
  ],
  "short": [

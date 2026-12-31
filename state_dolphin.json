@@ -439,7 +439,8 @@
   "ig/crugomem/18115012841191396",
   "ig/tein.444k/18123003653000074",
   "ig/playr.ok/17952666138069848",
-  "ig/reel_flux/18118202105464424"
+  "ig/reel_flux/18118202105464424",
+  "ig/bersokrug/17985309747130155"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -881,7 +882,8 @@
   "e89c3a39382a33b8",
   "8808131d1e16169c",
   "ca6263baba3ad6e4",
-  "39290c1632350517"
+  "39290c1632350517",
+  "f0ec6cf9f0ecb2e8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1339,7 +1341,9 @@
   "ig/playr.ok/17894725875688533",
   "ig/krugooc/17955305925056417",
   "ig/bersokrug/17916787332476062",
-  "ig/cool_kryg/18085400222535902"
+  "ig/cool_kryg/18085400222535902",
+  "ig/gus_krug/18136525540702496",
+  "ig/playr.ok/18123234076771381"
  ],
  "posted": [
   {
@@ -3723,19 +3727,25 @@
    "media_id": "18142866835636082",
    "link": "https://www.instagram.com/reel/DhnCyV-w-Kt/",
    "time": "2026-12-31 11:41"
+  },
+  {
+   "post": "ig/reel_flux/18118202105464424",
+   "media_id": "18135978919830339",
+   "link": "https://www.instagram.com/reel/DhnJpXyzrpV/",
+   "time": "2026-12-31 12:41"
   }
  ],
- "runs": 408,
+ "runs": 409,
  "token_checked": "2026-12-31",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122645032946617",
-  "post": "ig/reel_flux/18118202105464424",
-  "caption": "Когда пришел за скидкой для слепого друга",
-  "at": 1798717543.5313106
+  "cid": "18122663833946617",
+  "post": "ig/bersokrug/17985309747130155",
+  "caption": "Плюс быть женатым",
+  "at": 1798721026.8889518
  },
  "frames": [
   {
@@ -13205,6 +13215,57 @@
     "49ca3820d199f46c"
    ],
    "a": "FVpth7qwg2dUnENsqrJ1xZlIKqJUbcfWqhdlKLSI0TZl3cntKnNtxpYqWbg1iaTTi3qUzNsS5HVbXlIzqWpq0nSt06Tadi1T8iUKv6VaVI0rEywjoNjDDquuPFPFtlSdlCBScatjq45tSlJxlN4qDjy0i9VxqNxxbSWSTOFHBpK8smq1FQ9GZHtKruVUZYu6S3m0xGyyuTUpTZpKVrbFsGrBKt1VpZrKSy+xzmxR0sKHmtT1pdo5NCUlVlqs4pu9dFur3Gptsdrr0kqWtYlLKiXVsspN5f2zbUWWjCtO2qq1XUo8FZNrUy3L"
+  },
+  {
+   "post": "ig/bersokrug/17985309747130155",
+   "h": [
+    "f4d4f47070c431f2",
+    "cecec6ec68b28df0",
+    "eeeee66470d2b1f0",
+    "ccccc47868d4ad70",
+    "eeec646870c4b178",
+    "ccece46870c4a578",
+    "ceece46c70c6ad78",
+    "eeee647470c6a570",
+    "e6ee646470c4a578",
+    "eeee646470d6a57c",
+    "ccece46c70c4a97e",
+    "eee6647470e4b17c",
+    "eeee6e6470db877e",
+    "eeee667470ceb572",
+    "e6ee666470caa572",
+    "eee6667470c6b978",
+    "eeeee66c70c6b978",
+    "eeee647470c6b97c",
+    "ccc4cc6870c4b97c",
+    "eeece46c70c6b070",
+    "c4ccccec68928e78",
+    "dcdcdc6870c4b972",
+    "cccccc6c78d68d72",
+    "e6ee667470c6a576",
+    "cccccc6870d4a956",
+    "cccce46c70d28d78",
+    "eeeeee6470daa578",
+    "cccccc6c70d6a578",
+    "eee6e470d0a2b079",
+    "cee6ece8f086b0f9",
+    "eae6e4f4d0a6b0f0",
+    "e6667478e4b0b270",
+    "ccc4ecf8f4acf269",
+    "eeece4e0d086e061",
+    "dcccdce9f08ee071",
+    "dcccd4e9f08ad0e1",
+    "ccccece9d0aad061",
+    "48c8c998b0f27a3c",
+    "4862f1f4f6fb9e1e",
+    "90c4e0f0fcf9da9f",
+    "d8c4f2f8fcfad899",
+    "90c4f2f8fcfbd899",
+    "90c4e0f8fcf9d899",
+    "4062f0e8fcffd89d",
+    "b0b0f1c1f8b2f073"
+   ],
+   "a": "KdbbMaHu1lkc43ZOupErboSrdZTYcXYpiYWy8knO9jQuO+hXEuNtsbB8E07NBRUhaNluJJbIiAdV3PKwFgtvMYXMMtJtp7CZYt4JRJ2ipllRG2aJNkZOa44y9bxhjpvptfNeI6pq7dVarpVaJS1KWBWOBifGsJLOrcgtGcYiPWfKeFrYNVRSrGmfl4JqWbGlRkmtGtBcC6OVkm7aqlBlrflqspIOZ1ENsrCR2s+nbVpWXKWyKaGaz2leLjFUTKOTHTDq+eVF7Oi1UyNPXpCq53SkaV6FRq7RF6NzasReKqNW+altKfbcEzGjkpBPSSXemS92EGL5Tab1WuJtHT2pJF5bkudturEVbmeT73Wg0hEh/prH8liugtu6sl1NJ6pclvYVq2tZamzWYqS0tOUzOsrdLRV2q+ZKM5vYdEzBWQmzJmb1XJqTGm4tNenc1jg9x5JzK7NYXIcsnZNSaA02vleziawiwg=="
   }
  ],
  "short": [
