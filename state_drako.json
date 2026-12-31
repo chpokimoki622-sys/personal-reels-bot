@@ -363,7 +363,8 @@
   "ig/kazinak2026/17951602758321893",
   "ig/kazinak2026/17929406841225376",
   "ig/kazinak2026/18000108930013401",
-  "ig/kazinak2026/18496703113108420"
+  "ig/kazinak2026/18496703113108420",
+  "ig/crugomem/17934066063263095"
  ],
  "hashes": [
   "181c181818183c30",
@@ -729,7 +730,8 @@
   "18d8c8833282c660",
   "5e4a4eb636722634",
   "703e3637cfc8885c",
-  "e3f2f2f1e1e1c1e6"
+  "e3f2f2f1e1e1c1e6",
+  "863ebcff7c6969d5"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1064,7 +1066,11 @@
   "ig/kazinak2026/18073566041591714",
   "ig/kazinak2026/18157071115518906",
   "ig/kazinak2026/18343923670258348",
-  "ig/kazinak2026/18218417464360286"
+  "ig/kazinak2026/18218417464360286",
+  "ig/crugomem/18139190779667549",
+  "ig/crugomem/17933555442264631",
+  "ig/crugomem/17996386179093334",
+  "ig/crugomem/18162811660525783"
  ],
  "posted": [
   {
@@ -3148,15 +3154,21 @@
    "media_id": "18187341022429861",
    "link": "https://www.instagram.com/reel/DhnsLZMICX5/",
    "time": "2026-12-31 17:41"
+  },
+  {
+   "post": "ig/kazinak2026/18496703113108420",
+   "media_id": "18673780555033037",
+   "link": "https://www.instagram.com/reel/DhnziBgS3P4/",
+   "time": "2026-12-31 18:41"
   }
  ],
- "runs": 383,
+ "runs": 384,
  "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009912803840354",
-  "post": "ig/kazinak2026/18496703113108420",
-  "caption": "Когда домашку задали на завтра",
-  "at": 1798739511.334938
+  "cid": "18009927236840354",
+  "post": "ig/crugomem/17934066063263095",
+  "caption": "POV: разгоняешься на корыте",
+  "at": 1798742920.951849
  },
  "frames": [
   {
@@ -13159,6 +13171,36 @@
     "a70b1b577e68e0e0"
    ],
    "a": "omzISqdNfbLT1aRKwybPWFC7qecvltRWS2o0qZFVzIuxNk5dPTTP28LOMoU0empFyZqjrVI1fRIqy+H2253kWpOFTZWiOrJIa9U6U6Q2hVNWLHjDirx8BqTSRWVakbsOVJvEKrHEToey5m9MmKXRoklTli21yluzRd2sbJGZ5i5OURonpbNSzG+6uXWmSluxTRK2lb1iUbmJY67EUrkkpivVQpqcKjxVJX0ZbCyJwtA7KltC1aWGjrx1eGpGDKdp"
+  },
+  {
+   "post": "ig/crugomem/17934066063263095",
+   "h": [
+    "3978f8b3cd9b9bb9",
+    "7e7cbf24bef8ccc4",
+    "7f70ff2dbef8cce4",
+    "7c747f31aef8cce4",
+    "383cafb5bffcccc4",
+    "e7c7daf23c4fccc8",
+    "36b29f8e6719c8b1",
+    "1bcfe6e3318cccf8",
+    "de6ee6f395cccc79",
+    "5c66e7f39dc44ce8",
+    "1d3677f3ddc66cb8",
+    "cde6e7bb9dc64ca8",
+    "dde7e7b39dcc6434",
+    "daccc6f39d8cc5cd",
+    "fecece6e7a7a7bef",
+    "4ecece7e7a7a7fef",
+    "4ece4e7e7a7a6fef",
+    "4ece4e7e7a7a6f6f",
+    "6ecf677e3b7a6f6f",
+    "ef6f673ebd3d2da5",
+    "a767e73fbdbdbdb7",
+    "b7a7a3bb9d9db5b6",
+    "d7b7b3939ede9696",
+    "7f7cbf25bff8ccc4"
+   ],
+   "a": "VKdrS5a0WlzKtq0hYd3aWbwWSkI11+s5ngZxyGowo7ZWTzwpk2mdBmyV6aqWEDKnhE8smdBJy46VjQomYfmWTmu80BkUR6uETSh2bor7O2bFtG5xsU/GODnlWomEfqV6thlZ5EqUmmnW1rQ0SWuZh6bFpDQ7y9WESqphFbHFaCG6VGkpY7ScUdxqBtp7MDTVWtWaotVVrKtctrMqX9VkYjOp6lSUO8lZl6F8VaFeZa2a8pLaVCZpSZam"
   }
  ],
  "short": [
