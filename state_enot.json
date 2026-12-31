@@ -69,7 +69,8 @@
   "ig/crugomem/18096893225238100",
   "ig/bambucorne/18111154805006040",
   "ig/moatdipamir/18353575036256448",
-  "ig/moatdipamir/18421761481080610"
+  "ig/moatdipamir/18421761481080610",
+  "ig/gabrielriley590/17892340149619524"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -141,7 +142,8 @@
   "e0e1c9e4e0a198f0",
   "53c7862636162612",
   "9384031130383c1c",
-  "2ee7f3aba6666543"
+  "2ee7f3aba6666543",
+  "263e6c34670c6707"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -630,9 +632,15 @@
    "media_id": "18106273271410048",
    "link": "https://www.instagram.com/reel/DhmgybcJ3-J/",
    "time": "2026-12-31 07:41"
+  },
+  {
+   "post": "ig/moatdipamir/18421761481080610",
+   "media_id": "18126907552973942",
+   "link": "https://www.instagram.com/reel/Dhmuj1oBHaK/",
+   "time": "2026-12-31 08:41"
   }
  ],
- "runs": 70,
+ "runs": 71,
  "token_checked": "2026-12-31",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3503,13 +3511,46 @@
     "6732adec68f0c060"
    ],
    "a": "SYOatCUYdlzTE2tKvSXOmCXmU2eOmZGMaGXZ5TbLbVh26R4G87KM81qtD5q2Js1xk0+WuHmThAcysDTixUxMlrOIcHHUh5pvH9BmKdWWCQ2jZ5JYbk6tqtL2SblUNSINSYqrsiRtSZeT4iVpYhjT7rXz9nGrKlbIVbYrTZU7ZjWLzMEycNJNXabHVQypUhWraqWVUqQaSgV5yTQy054uVZqqVURdkgtJzboouXK6njRjyi11Na3WSt5qnTRT23nVXs6qRdSke7s="
+  },
+  {
+   "post": "ig/gabrielriley590/17892340149619524",
+   "h": [
+    "7c7071332126f6ce",
+    "137f7e723b720636",
+    "7fd4e2f2e28666e6",
+    "caf353f6c65273f3",
+    "4c6e6eac3c4ecf4f",
+    "cb6f2d2d65d6970b",
+    "616262646140cc99",
+    "30383831b32363c6",
+    "e0f1e1a353d387a5",
+    "c6c6868c0c0c9a9b",
+    "a6b05c4fe3e7c6c6",
+    "e9df1b81ff7739cd",
+    "5db8b43b6e073919",
+    "f6fedcfcd8d8fcf5",
+    "c6c6c309cdc16272",
+    "e6c7e586d2dbcbc8",
+    "cc8c9a3abc3f0301",
+    "192c75537e36371a",
+    "26f1bc9e393dccc2",
+    "78303fe181536e61",
+    "0ffcc3c7f4f8a470",
+    "07fcc3cef4e0a4e3",
+    "891cf09c1c73c30d",
+    "e4eccef3fc780170",
+    "7f2d84f632366f67",
+    "7a78f1c74bc68e9e",
+    "6c6075b33132c68e"
+   ],
+   "a": "lcjasCslJctaJhW3psxVY2mtlF/WOLneQjZN8ZaOaY0u5tJ48rItZTXcmjhbQSSymhlFbkV1u+qzkl1VjaoiV9qzZUySOVTnjolnWmLOObWOwNO8btFWxclqprTT3qeRsq1NasZyY5a2bbExmlRvq0xZpjaSZWWdLAO6IlHRSnKkmhPNyrRs1akpl9JkjlmdqmcfclKtqJJ1S5q1rvHh5l4ZMe3SnmpRLWtmPAtHzqTtUhFSpI50TqqzzUwamSXRjqRhddPijBpzRnO31Pg="
   }
  ],
  "ready": {
-  "cid": "17932522560241188",
-  "post": "ig/moatdipamir/18421761481080610",
-  "caption": "Когда подавился едой за семейным ужином",
-  "at": 1798703341.6515152
+  "cid": "17932533237241188",
+  "post": "ig/gabrielriley590/17892340149619524",
+  "caption": "Когда решила всё сама",
+  "at": 1798706851.024199
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

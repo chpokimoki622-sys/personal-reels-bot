@@ -435,7 +435,8 @@
   "ig/sedonaboise/17904671955611875",
   "ig/bersokrug/17921171412508363",
   "ig/tein.444k/18121874965824858",
-  "ig/funasta02/18111154831980811"
+  "ig/funasta02/18111154831980811",
+  "ig/crugomem/18115012841191396"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -873,7 +874,8 @@
   "f3c1913860706670",
   "e0c6cf173f3dd172",
   "d29071beaabefcf8",
-  "5cbc3c2cae3f6676"
+  "5cbc3c2cae3f6676",
+  "e89c3a39382a33b8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3689,19 +3691,25 @@
    "media_id": "18412680739201035",
    "link": "https://www.instagram.com/reel/DhmnwaVCXUe/",
    "time": "2026-12-31 07:40"
+  },
+  {
+   "post": "ig/funasta02/18111154831980811",
+   "media_id": "18002646000051540",
+   "link": "https://www.instagram.com/reel/DhmuaC_BWFw/",
+   "time": "2026-12-31 08:41"
   }
  ],
- "runs": 404,
+ "runs": 405,
  "token_checked": "2026-12-31",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122604769946617",
-  "post": "ig/funasta02/18111154831980811",
-  "caption": "Когда парикмахер испортил стрижку",
-  "at": 1798703263.2844875
+  "cid": "18122612149946617",
+  "post": "ig/crugomem/18115012841191396",
+  "caption": "POV: вышел в ринг против бати",
+  "at": 1798706711.997293
  },
  "frames": [
   {
@@ -13006,6 +13014,59 @@
     "890b0f2d3d99181e"
    ],
    "a": "aFUXXGTjgqNfHqD7RRwaoWZRsjct6Rnm1JumF1l4AODnD4yy+WpOrU1bstiOViWJkvfqquxVthZpytY6EBWvJWJyNavu0sJPLbTKq7PqJFTZhKV1e/ocOZcAo8rLNdLCZbI9zbZ2urvdVioVlEhpN1e1rHjb6WB+PcK+ldPbTAPxbAafrVM4ZPF7uq6UIWLcaZOGM1ity1S1Rqiqx1nSqm2lptPbJmmRNlP1LNpfTcmqGuebpzY4S5dlVVYIG7XlVozGaqWtotXaWmEF3GqltLVLaTZmndpikUFqClz5ZTSERLLHaybF2GSlulmrIl7NMx2sypa2ZVQ2ddp7ZZU0bJuILc7GshmVNWbqGt2EscNEqjJX3RFQzLlixNpTpSZSU82pFu7JWak2d5qkZ8sx25w2V0WjKiZNSZK+bs3UVSGlQponUpGlCG1dKss="
+  },
+  {
+   "post": "ig/crugomem/18115012841191396",
+   "h": [
+    "b9f8f8b3e89ba3b3",
+    "1a32fcfefae26679",
+    "77e6e6f177f7fff0",
+    "367f7cfcfc7e7c7f",
+    "6c5c7ce0e1616979",
+    "eeaf3c7fd83e7c7e",
+    "ef7b290f0c1d366f",
+    "ebf3a6c60c2f0f1f",
+    "67f5ebfd86c60687",
+    "efedfe7921838303",
+    "fbefebf3c3c34343",
+    "b7d7e7f6f5f9f3a0",
+    "f6bebcbcb8b8b9fa",
+    "f7dfde9c8c989894",
+    "370b091b131a1971",
+    "6f777f5e173647cf",
+    "e77b3f7e3f3e1f5d",
+    "fff7dfcecf4343e7",
+    "7f7b7e6c4c4c6c69",
+    "3f3b7f6567636370",
+    "ffe7bb9683e7c3cb",
+    "ffef8f8d8f8ea686",
+    "b3b130b0303079e1",
+    "03833fb8dc76f8b5",
+    "e301e0c0c2c243ab",
+    "2020981e8e9e8e46",
+    "408080cccec7e7c7",
+    "1016c0303898bd3c",
+    "404604e0cccc7e7e",
+    "4404c0e474f95e3f",
+    "0484b4343adede4f",
+    "188848b8b8fd763f",
+    "20300ccee7672737",
+    "202221c9f0e0ecf2",
+    "00188cc3c9e974f4",
+    "1048c8ccc8e8e4f6",
+    "0b080c8888c8e4d6",
+    "c700c292a2c2e06d",
+    "1084706070387f69",
+    "78506270783c7d0c",
+    "78f07040fcb8b626",
+    "f8c038381e9b53e7",
+    "e498989c8687cf4f",
+    "e1843430389c3d3d",
+    "618030002860001c",
+    "3393971e8f071b1b",
+    "26430383298a8383"
+   ],
+   "a": "pzGSSlpttIoodydludrZW0aqpIo1VWyd0qqrk1RuSmatWSZtqbK1dFKpqdZSZFXarbdWmatmpGVzuoWEaVPavCe1mWp3bY2z1AwqkmXp6tKzDVC6dZLLZTpWRamuVhy7wQYq9HFjmqlnzr1p1rROXCDWAytf6TSV0jyyUE2dDWtTlszqKhUVleYqSXlrxVcJVNQtX1sqjVFTJuQZi93WZNKrKbPlyAsvXFdK05GvbAUnqrHQSLg2jN1TJsXbIyRGqap1JprbRUx0GSdvjNYXKTM37EmbxjAqpZGGIkudKUe2Mbwra/WWSO7SUS2xKrOcTMeuu3M6msO3glmlpYppdU1JShymkrdqq+ekHtJZFSESLOv0Wr06Q7lmVr1Wxa4iqZhVQ1uVLAoWV1ZXuavFcDPsiealDatipDZj0dhKLtGUil9zGytp5EI2rNUBNsrFNXCzyU0vyrK2NlalnYljvOjSVdo+N0+17cJtjab52aLoNHYN1UoZ5a5b"
   }
  ],
  "short": [
