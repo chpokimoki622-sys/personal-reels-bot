@@ -68,7 +68,8 @@
   "ig/bambucorne/18397272451230354",
   "ig/crugomem/18096893225238100",
   "ig/bambucorne/18111154805006040",
-  "ig/moatdipamir/18353575036256448"
+  "ig/moatdipamir/18353575036256448",
+  "ig/moatdipamir/18421761481080610"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -139,7 +140,8 @@
   "e4c4cec7a733461a",
   "e0e1c9e4e0a198f0",
   "53c7862636162612",
-  "9384031130383c1c"
+  "9384031130383c1c",
+  "2ee7f3aba6666543"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -211,7 +213,8 @@
   "ig/drakon_v_drakone/18084792392733127",
   "ig/crugomem/17979179909948311",
   "ig/krugooc/18115237603908603",
-  "ig/krugooc/18097911707695010"
+  "ig/krugooc/18097911707695010",
+  "ig/moatdipamir/18115119326190276"
  ],
  "posted": [
   {
@@ -621,9 +624,15 @@
    "media_id": "18006847569014238",
    "link": "https://www.instagram.com/reel/DhlcjnhBZPI/",
    "time": "2026-12-31 05:41"
+  },
+  {
+   "post": "ig/moatdipamir/18353575036256448",
+   "media_id": "18106273271410048",
+   "link": "https://www.instagram.com/reel/DhmgybcJ3-J/",
+   "time": "2026-12-31 07:41"
   }
  ],
- "runs": 69,
+ "runs": 70,
  "token_checked": "2026-12-31",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3462,13 +3471,45 @@
     "dccecfcd4e2607c5"
    ],
    "a": "ZWFKDS6ll7Kpmlpme0hSs6mikkXUWCWnJmVW2qmpVVIxLepkhFt82cMmqaxUsatuOptWUK3IejZra1fhdB2rVlyqu4Br4xSbindZNpWMLrlpSixsUtSnOSaZXeaM2TO+QWeUyWualW+i82VVTauacmLWscP2uC2lJklSpvLQiW9aZuXULBXSkClL2GJtXbciYqQSWdVbSa+qpdZcdFPlxp1qM9RqKZlwJKfizpNdSts0tKlfKOtXV0lEeaKln9rYpmWmHljb"
+  },
+  {
+   "post": "ig/moatdipamir/18421761481080610",
+   "h": [
+    "6db8b9acecf6e6e1",
+    "65b0a86969f260c0",
+    "61b2b96963e4ece8",
+    "65b9b96961f0f0c6",
+    "e4b82c6960f0f7cc",
+    "e4b9396b6bf1f7c4",
+    "e1b2386a63f3f4c0",
+    "e4b93d696bf0d2c6",
+    "e3af656c6ce0c3cf",
+    "e7a1256c6cc6c3c1",
+    "e5b032696ae2a0c0",
+    "e5b02b6969e2a0a0",
+    "e53232696ae2a0a0",
+    "e5303a696be2a0a0",
+    "e538296d69e3a0a0",
+    "e438396d6be0a0a0",
+    "e439396d69e0a0a0",
+    "e439396d69e0a0a0",
+    "e439396d69e1a0a0",
+    "e439396d69e3a0a0",
+    "e479396d69e3a0a0",
+    "e4f9396d69e3a0a0",
+    "e438290d49416020",
+    "6438296d2951c060",
+    "e439316de9b16060",
+    "6732adec68f0c060"
+   ],
+   "a": "SYOatCUYdlzTE2tKvSXOmCXmU2eOmZGMaGXZ5TbLbVh26R4G87KM81qtD5q2Js1xk0+WuHmThAcysDTixUxMlrOIcHHUh5pvH9BmKdWWCQ2jZ5JYbk6tqtL2SblUNSINSYqrsiRtSZeT4iVpYhjT7rXz9nGrKlbIVbYrTZU7ZjWLzMEycNJNXabHVQypUhWraqWVUqQaSgV5yTQy054uVZqqVURdkgtJzboouXK6njRjyi11Na3WSt5qnTRT23nVXs6qRdSke7s="
   }
  ],
  "ready": {
-  "cid": "17932499703241188",
-  "post": "ig/moatdipamir/18353575036256448",
-  "caption": "Когда вокруг одни голуби",
-  "at": 1798696116.2999606
+  "cid": "17932522560241188",
+  "post": "ig/moatdipamir/18421761481080610",
+  "caption": "Когда подавился едой за семейным ужином",
+  "at": 1798703341.6515152
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

@@ -351,7 +351,8 @@
   "ig/moatdipamir/18158365534552994",
   "ig/wedmydblya/17948595147091854",
   "ig/crugomem/18119012366614786",
-  "ig/krugooc/18158560873548373"
+  "ig/krugooc/18158560873548373",
+  "ig/moatdipamir/18155145745566842"
  ],
  "hashes": [
   "181c181818183c30",
@@ -705,7 +706,8 @@
   "e9ed253517252746",
   "2d1aaae3120b2b1f",
   "86878dccc8c1c7e5",
-  "e8b9b8b899b3e3f3"
+  "e8b9b8b899b3e3f3",
+  "0709bb9bafb53303"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1031,7 +1033,8 @@
   "ig/crugomem/17963385621290217",
   "ig/moatdipamir/17950787100383332",
   "ig/playr.ok/18072076583795811",
-  "ig/boriscinov/18111665138201346"
+  "ig/boriscinov/18111665138201346",
+  "ig/moatdipamir/18099388370183050"
  ],
  "posted": [
   {
@@ -3049,15 +3052,21 @@
    "media_id": "18137173679491548",
    "link": "https://www.instagram.com/reel/Dhmgupfli13/",
    "time": "2026-12-31 06:41"
+  },
+  {
+   "post": "ig/krugooc/18158560873548373",
+   "media_id": "17974763516965184",
+   "link": "https://www.instagram.com/reel/Dhmn3j4igFV/",
+   "time": "2026-12-31 07:41"
   }
  ],
- "runs": 372,
+ "runs": 373,
  "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009759788840354",
-  "post": "ig/krugooc/18158560873548373",
-  "caption": "Когда увлекся музыкой",
-  "at": 1798699829.498111
+  "cid": "18009770012840354",
+  "post": "ig/moatdipamir/18155145745566842",
+  "caption": "POV: ты чеченец, который не любит тесто",
+  "at": 1798703301.709094
  },
  "frames": [
   {
@@ -12684,6 +12693,38 @@
     "c898b8b071707061"
    ],
    "a": "6V0x5Fh5o3L+Sly1sXBjzuqlpZtcokg4pMVWj1vSqVxVI281C5yUtGors85coaeCrFAcmxKWtrPxqsUkL1VcC24NTSe5ULLImTJUZW2dbzrOpBG3bCqj4LowLmlhFNHSKj1ltZiKrHNDrab8VsPT9Jqd+TIsR2yUDE0ZoRrry2z3XL2UxlZxullBjKRqU4somqVOKmXWscnaKrA1aVtavbPONJPrWXH0WH2jcu5CXbWxcKPOTsW1m3Wi"
+  },
+  {
+   "post": "ig/moatdipamir/18155145745566842",
+   "h": [
+    "d9989bbcb4f4ccf9",
+    "3939683d2d66b679",
+    "393d683d2d66b631",
+    "3959693d2966b6b3",
+    "3959693d2926b6d9",
+    "3959682d2d26b699",
+    "395959392926b6d9",
+    "395959392966b669",
+    "395959392967b769",
+    "395959796967b7b1",
+    "395959795967b7f1",
+    "39b9d9595967b791",
+    "795959595967b7b1",
+    "9d0c8c8c9d6fb7f1",
+    "59391919596763b1",
+    "71b1b1f159c76769",
+    "71f1d97959476779",
+    "79b9b979596777ca",
+    "79d95959596777d1",
+    "79595959596737b1",
+    "7139313119677779",
+    "7139313119677779",
+    "7939313919473379",
+    "39595959596737d1",
+    "79391919596737d1",
+    "7939191959673799"
+   ],
+   "a": "tWJXhWqsSlIyPRX/urimJs06W84QpXUSNnltKLmF1tazc6zWq7IGbelZtWJXluqVB65YU021o6RMRWn4Ury9D6aGNDUpYUtSFkwpl5ajklBz5214lrsqKO3QtXIS18ggRa1vmZJn1ZYqXS5DbamWOLLCST00j+rg61PNuWJ81YUVh+roW563Qaznmdl9r1LiJR20T0tROqmpxNMwVRK1SWzASztWua06tg1Lr2VDbbRpvJZSJmViTcma5pCOcUyLjXAbJ87atZS2liVpyrc="
   }
  ],
  "short": [

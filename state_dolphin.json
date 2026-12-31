@@ -434,7 +434,8 @@
   "ig/bersokrug/18225117604358659",
   "ig/sedonaboise/17904671955611875",
   "ig/bersokrug/17921171412508363",
-  "ig/tein.444k/18121874965824858"
+  "ig/tein.444k/18121874965824858",
+  "ig/funasta02/18111154831980811"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -871,7 +872,8 @@
   "87c9b2f2e393c2e0",
   "f3c1913860706670",
   "e0c6cf173f3dd172",
-  "d29071beaabefcf8"
+  "d29071beaabefcf8",
+  "5cbc3c2cae3f6676"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1324,7 +1326,10 @@
   "ig/krugooc/18580292824078939",
   "ig/sedonaboise/18656809297054883",
   "ig/sedonaboise/17904671955611875",
-  "ig/krugooc/17991917022106586"
+  "ig/krugooc/17991917022106586",
+  "ig/tein.444k/18066697970532738",
+  "ig/playr.ok/17894725875688533",
+  "ig/krugooc/17955305925056417"
  ],
  "posted": [
   {
@@ -3678,19 +3683,25 @@
    "media_id": "18424779280086346",
    "link": "https://www.instagram.com/reel/DhmglzdFIlu/",
    "time": "2026-12-31 06:41"
+  },
+  {
+   "post": "ig/tein.444k/18121874965824858",
+   "media_id": "18412680739201035",
+   "link": "https://www.instagram.com/reel/DhmnwaVCXUe/",
+   "time": "2026-12-31 07:40"
   }
  ],
- "runs": 403,
+ "runs": 404,
  "token_checked": "2026-12-31",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122594203946617",
-  "post": "ig/tein.444k/18121874965824858",
-  "caption": "POV: не хочешь отпускать парня",
-  "at": 1798699773.9853914
+  "cid": "18122604769946617",
+  "post": "ig/funasta02/18111154831980811",
+  "caption": "Когда парикмахер испортил стрижку",
+  "at": 1798703263.2844875
  },
  "frames": [
   {
@@ -12948,6 +12959,53 @@
     "123e3e4e49276777"
    ],
    "a": "bXarZdS0M0VWu4toKFPWtq3FpJpKJlTLpaXaSk0TTG61kEop1JYWamk1ytqldJtlJJoTM8nKllzJtHNaxUU6spEuZtOqjFUp9bjK0mRnCZoUK7JeVb2tUKqh7SpD0dRnKYyWIyqPSnORmyQPlVhOJ7LcbVFWoypOmydVuGW1qVoOaorUF51EUi6zUmpGzdli9JQOSeKZvXdWnFtDriUpn1RkyoosYdJs6Wopli4t1lVxqdJOvbBKtfTMnmtrtaraJTRrcZSOLbHRNtbaKo0VdkqhJU27cnXSgq1l+L/mzDlijIOaPEQfIcqSlWwlO8LJaRWWxtXbCnHjkxWryhaTVk2j36yi3HRx2yYon4Vwo9zd626zusgVz4omTXE039OmLWExtmJJVW+aklftrUQZm2JE37rlIXqRxkyxsw3cUlWkqCuVTVGyLtn2p1pbjezS7SGVnVrK6tCUI1XXYqwNMa5rASn2ltziYlWNqGPW2CRKMrM5NNXO6ituULWJ0uPptCZImdJmqRaNLdKjVailXKryDWdLmYql1avVVEGz6qYtWR5M"
+  },
+  {
+   "post": "ig/funasta02/18111154831980811",
+   "h": [
+    "c0c3c8c9cdcccbbb",
+    "5c5eee6f656565cf",
+    "7cfcbc6f6f2dada7",
+    "7278783c3437363e",
+    "77f6de7fb7363735",
+    "3c9d9e9d9f4d0687",
+    "cd89f3b2361f1d31",
+    "dcec6861e76f30d9",
+    "7261671b190c66e1",
+    "727127098c266374",
+    "3030178d84326134",
+    "7333078c8c307239",
+    "7363268e8c387241",
+    "c313915180404ac4",
+    "e8ac0c8109316989",
+    "b0f098e0c4c28387",
+    "6051350686860606",
+    "20703820a4c63203",
+    "b0b0b0b0b0b1b1b1",
+    "e8a83999e9393161",
+    "95968eba1d3e3c34",
+    "870f190353418140",
+    "00010020212c3830",
+    "0001408081030413",
+    "604018a0b4124061",
+    "18397270f1830000",
+    "5b5b1bd3d3d3171f",
+    "0c35252dad6c6c65",
+    "09090b43abbb3b3b",
+    "0505094919991989",
+    "0d0d0949a9993999",
+    "090b0f3d3d595a16",
+    "19130f2d3d4a5a3b",
+    "191d1d29334b6b23",
+    "991d1d097b6b6b33",
+    "891d1d093b4b6b2b",
+    "19151709396b633b",
+    "8917172f3b4b4333",
+    "890b072d3d985816",
+    "890b0f2d3d99581e",
+    "890b0f2d3d99181e"
+   ],
+   "a": "aFUXXGTjgqNfHqD7RRwaoWZRsjct6Rnm1JumF1l4AODnD4yy+WpOrU1bstiOViWJkvfqquxVthZpytY6EBWvJWJyNavu0sJPLbTKq7PqJFTZhKV1e/ocOZcAo8rLNdLCZbI9zbZ2urvdVioVlEhpN1e1rHjb6WB+PcK+ldPbTAPxbAafrVM4ZPF7uq6UIWLcaZOGM1ity1S1Rqiqx1nSqm2lptPbJmmRNlP1LNpfTcmqGuebpzY4S5dlVVYIG7XlVozGaqWtotXaWmEF3GqltLVLaTZmndpikUFqClz5ZTSERLLHaybF2GSlulmrIl7NMx2sypa2ZVQ2ddp7ZZU0bJuILc7GshmVNWbqGt2EscNEqjJX3RFQzLlixNpTpSZSU82pFu7JWak2d5qkZ8sx25w2V0WjKiZNSZK+bs3UVSGlQponUpGlCG1dKss="
   }
  ],
  "short": [

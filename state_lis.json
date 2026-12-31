@@ -32,7 +32,8 @@
   "ig/bambucorne/18112310981642408",
   "ig/krugooc/18144794428729287",
   "ig/krugooc/17958588144342300",
-  "ig/reelvaultru/18108713285542207"
+  "ig/reelvaultru/18108713285542207",
+  "ig/krugooc/18159447484531020"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -67,7 +68,8 @@
   "ea3a7136ac4a181c",
   "c0818181816161e5",
   "ece42531326684e0",
-  "612db86ccba5b9b9"
+  "612db86ccba5b9b9",
+  "98b3072bcb4f5684"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -94,7 +96,8 @@
   "ig/wedmydblya/17928608925220228",
   "ig/crugomem/17991164976093481",
   "ig/krugooc/17969927304250694",
-  "ig/krugooc/18021188762971741"
+  "ig/krugooc/18021188762971741",
+  "ig/krugooc/17956666644057608"
  ],
  "posted": [
   {
@@ -288,9 +291,15 @@
    "media_id": "17982680568139245",
    "link": "https://www.instagram.com/reel/DhlcpR_hKCY/",
    "time": "2026-12-31 05:41"
+  },
+  {
+   "post": "ig/reelvaultru/18108713285542207",
+   "media_id": "18132788326849727",
+   "link": "https://www.instagram.com/reel/Dhmg2tKMlYZ/",
+   "time": "2026-12-31 07:41"
   }
  ],
- "runs": 32,
+ "runs": 33,
  "token_checked": "2026-12-31",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -1583,12 +1592,43 @@
     "4fc636161c8fef78"
    ],
    "a": "tdgstdfJKzaUXMKWaKzbKnWVm+ZUyOwat2VjtdhKL4qerNxCYdUpOK3UkAdbrqxxVtlSO5u0rwd44ubaKQWrfkTzyXyyWbUVRSop1fayUWutlXIO3NPqqjU1WtrZUUYsrfQoK0PclIyipHQJuUOT+lBtvbBshbbkE1vWFnNJybao7lKSlWkpZ+uyGRVW6qpmRbVSV5mpbmNnxahc0zjOmpy0JctzClgJLPanMNkOZWq7lVVpwpZ149U8NSONuJZW6wpJJQ=="
+  },
+  {
+   "post": "ig/krugooc/18159447484531020",
+   "h": [
+    "32dcf1703cb5644c",
+    "0322005086a9cbc9",
+    "63074f8e990c0f4f",
+    "242422618383c3f1",
+    "11013823c1c161f1",
+    "c8c0201113020030",
+    "ea6260ca04200070",
+    "e060c08419890040",
+    "eb61a10818320240",
+    "eb6120081a320200",
+    "e361600030620202",
+    "f6d4c64c40510104",
+    "8d8da68783020101",
+    "8b89018832220232",
+    "0a06032141890d09",
+    "1a860321ca8a190b",
+    "c293800830240421",
+    "8a83c1c0920721e1",
+    "8d8381816d090343",
+    "c6c3441012484941",
+    "636986903096820c",
+    "f2110004210981e0",
+    "848081838303431b",
+    "a081838686064e03",
+    "2000030306060616"
+   ],
+   "a": "q4JZ+VFmJwXS3i2b8mIJz01vKZa2jMvxt6O4ZlbJKCPKXeKokXRWqyvrpbRbyaw34HlTzGS5iXaWfquiktBtPVgvE7TlUDaqy2FEb7NSpK3Zh+owZVKy5RnPU5Wi482Kdp6reW2ylI5Tc27ppcRSOtuhRNeRs3IMSWG2plar2zSkcimbtCwpylInlKxpMq1BGd3DZs0VI9O6o7TYeR7KeVVjNttVTlqqssWpiF7TSKGjPrdSLNZILbb6V6epx9I5t0I="
   }
  ],
  "ready": {
-  "cid": "18144616138584923",
-  "post": "ig/reelvaultru/18108713285542207",
-  "caption": "POV: ты включил дворники, потому что снег",
-  "at": 1798696156.6549788
+  "cid": "18144634603584923",
+  "post": "ig/krugooc/18159447484531020",
+  "caption": "POV: друг опять солевой",
+  "at": 1798703383.880758
  }
 }
