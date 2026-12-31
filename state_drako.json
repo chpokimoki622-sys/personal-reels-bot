@@ -357,7 +357,8 @@
   "ig/krugooc/18075247316787945",
   "ig/reel_flux/18027783812868582",
   "ig/kazinak2026/17873744619645084",
-  "ig/kazinak2026/18115986455579460"
+  "ig/kazinak2026/18115986455579460",
+  "ig/kazinak2026/17965979844227898"
  ],
  "hashes": [
   "181c181818183c30",
@@ -717,7 +718,8 @@
   "ce8e83b373572d9c",
   "185a1b0f5b5f5e18",
   "d858dede5faec6e2",
-  "c49eb6ce6664793b"
+  "c49eb6ce6664793b",
+  "8ceade6dedd4682a"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -3100,15 +3102,21 @@
    "media_id": "18188274520437401",
    "link": "https://www.instagram.com/reel/DhnJzzpTXZy/",
    "time": "2026-12-31 12:41"
+  },
+  {
+   "post": "ig/kazinak2026/18115986455579460",
+   "media_id": "17893201203625911",
+   "link": "https://www.instagram.com/reel/DhnQkLZBJaT/",
+   "time": "2026-12-31 13:41"
   }
  ],
- "runs": 378,
+ "runs": 379,
  "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009829511840354",
-  "post": "ig/kazinak2026/18115986455579460",
-  "caption": "POV: когда шутишь с батей",
-  "at": 1798721168.7871907
+  "cid": "18009844508840354",
+  "post": "ig/kazinak2026/17965979844227898",
+  "caption": "POV: оценка школы",
+  "at": 1798725072.7421002
  },
  "frames": [
   {
@@ -12924,6 +12932,37 @@
     "a6a70b1b7f7e60e0"
    ],
    "a": "yiLadiROKNHbIe2m4tRfXzlONhGQqETMKxescFZipH2bLdSGS9oNWdata2ZNU6W2SunWYa2aKh9Kz6WILL9bEMTjlRxKopPpzctrNKJslVK86daKKoPl9hNbrF2tqFNvhVaoMmTc2rHnaVtDUsLlBhJZaN3tJazmlK9q2KxgywFqGJxz1yy44lE3T12UUkmuFt2p+LsCVGKlHarkVKmpE5piT9y3uch2F4qmo+HVsywYxfUQQm46uc1nxYhSsio3q2WyzKlyyuyRXy0r2lUnuQ=="
+  },
+  {
+   "post": "ig/kazinak2026/17965979844227898",
+   "h": [
+    "f3fff8f0fcfefc69",
+    "a7cfd2a57b9af67c",
+    "fd9bbb37edeedcf0",
+    "cf333cead8dd9d87",
+    "cf4f5d1d1d3f1b9c",
+    "7f5b5f733737874f",
+    "6f6f2f3ff7d3e37b",
+    "4d2dcdc9c97f3732",
+    "696de1b23813170e",
+    "462cb79786278e87",
+    "8383b99b89878303",
+    "260e6e35278a8702",
+    "66e7e3296fd31d1b",
+    "ccc7c55159318d17",
+    "e3c35b481899471b",
+    "7171a5a60ecdc10f",
+    "b4a5ad87f7cf8396",
+    "dacf6c8d06884707",
+    "8d871e43279f81aa",
+    "461e87475d470a2e",
+    "454bc5877199a1e8",
+    "ccccccec787ceec6",
+    "d05030b0d8ec7030",
+    "c6c6e2c2c1c30706",
+    "a6a78b1b5f7e60e0"
+   ],
+   "a": "rZAxKWOL3RZGXrXxWvW0jiv2XWmJCKalNabKWpzbiXxj066OYwfSUrXpWnCmFmyrpW2skrYwW2WtmIJOaacWW9EGKFFpjNJ6pS6FSlahS51Ue5JxVlmsZqkuW82nFlKya+uW1JgpTV21NITaSQe16aZ2U9tEUmpV660pZ5QV86pOynH1rHI3jkpHWHtsnbdQyBOpuaRmZu1S2csGTkWoynSytZXTansbY21ni96qODXFYejcIS+VUmYlTLjbl3Vb"
   }
  ],
  "short": [

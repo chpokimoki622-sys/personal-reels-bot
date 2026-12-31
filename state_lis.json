@@ -36,7 +36,8 @@
   "ig/krugooc/18159447484531020",
   "ig/vikunyamil/18043849916833977",
   "ig/kazinak2026/18141617908623815",
-  "ig/kazinak2026/18427832344159489"
+  "ig/kazinak2026/18427832344159489",
+  "ig/kazinak2026/17939180520124971"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -75,7 +76,8 @@
   "98b3072bcb4f5684",
   "f6a63e72d6e7cedc",
   "c6c2068686a23107",
-  "04ae2a7868e61e16"
+  "04ae2a7868e61e16",
+  "a0831383dc7872e8"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -322,9 +324,15 @@
    "media_id": "18119993444162750",
    "link": "https://www.instagram.com/reel/DhnDFlMJKnh/",
    "time": "2026-12-31 11:41"
+  },
+  {
+   "post": "ig/kazinak2026/18427832344159489",
+   "media_id": "18117227198221673",
+   "link": "https://www.instagram.com/reel/DhnJ8zGzbv0/",
+   "time": "2026-12-31 13:41"
   }
  ],
- "runs": 36,
+ "runs": 37,
  "token_checked": "2026-12-31",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -1739,12 +1747,43 @@
     "f4f6f2f5791133b2"
    ],
    "a": "zMRpc7pvl72Uc3mOJVxarR3fmrbK6HbhyG+TFV2L61pQbjdb1aGqDvBSJymzuMjHKdfWrUa/OXrb0E1Hsrxl38KqGyNnY12y4hhEK9dGnMUnKomtLMeTPtOZ4lbNNLRJPfyVm2pD83KemLlUXMRqzoczXBohbZ/o5dGqJBVL15jrF/QoBnLOi+FEbds8cqKxkUw7pWVSUsm9JoqYQvN9ZVec5u7pVpNRNWniwaw9ty5YmrbFY4mmMxt0Vsul3Cgn"
+  },
+  {
+   "post": "ig/kazinak2026/17939180520124971",
+   "h": [
+    "079bb276f9d0c141",
+    "2021efbebef4f161",
+    "00211121e7bcb971",
+    "01232123aebcf971",
+    "0f8e9cb8f2c790c6",
+    "6c78366476e6c6c7",
+    "303881448ca6a687",
+    "7ce0f99d1c0c8404",
+    "8001010303078ffa",
+    "6e6672636b5fffef",
+    "191c1c181f131f1b",
+    "333c18191f171b3b",
+    "f7cbb068f0e1c3c7",
+    "0f87c78707c7cf9c",
+    "7876333339311f1f",
+    "61c1c181c1e3c71e",
+    "96146cc0e0c1878f",
+    "9991295bd8300183",
+    "7cec9387261e1a86",
+    "9ebed6d39333260a",
+    "39918384cc410307",
+    "c1c2426220018706",
+    "c1c246602103c706",
+    "c1c044400103070f",
+    "86669931c0c006cf"
+   ],
+   "a": "bqSSmutvVJgptZZvK7L1uEtH2piMI7awomJsbG15UtPl7pqTR+WpO9PSbCzFsKvS1ElqL5Tla5hKYpk/Md2N0lrLbaHJGHWGFEUquSs1ltnNSjK32em1dCwX1jxbhnFLIsft6FszquYVNpNeu5pNNULTbTKmYrOMTm6MdDHhUmaJGGnLqbyT11W+xnh9gjWsylOWuy1D2sk6R044lIFppsp0FeO1Q9HZckaOLSq2raxViZVVyjm3MkVCmNgAAAAA"
   }
  ],
  "ready": {
-  "cid": "18144685045584923",
-  "post": "ig/kazinak2026/18427832344159489",
-  "caption": "Папа, не пей без сухариков",
-  "at": 1798717702.0492399
+  "cid": "18144710473584923",
+  "post": "ig/kazinak2026/17939180520124971",
+  "caption": "Когда путаешь собаку с девушкой",
+  "at": 1798725150.1060815
  }
 }

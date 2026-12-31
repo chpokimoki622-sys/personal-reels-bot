@@ -440,7 +440,8 @@
   "ig/tein.444k/18123003653000074",
   "ig/playr.ok/17952666138069848",
   "ig/reel_flux/18118202105464424",
-  "ig/bersokrug/17985309747130155"
+  "ig/bersokrug/17985309747130155",
+  "ig/cool_kryg/17969023164239375"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -883,7 +884,8 @@
   "8808131d1e16169c",
   "ca6263baba3ad6e4",
   "39290c1632350517",
-  "f0ec6cf9f0ecb2e8"
+  "f0ec6cf9f0ecb2e8",
+  "c8a8296160a486c8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3733,19 +3735,25 @@
    "media_id": "18135978919830339",
    "link": "https://www.instagram.com/reel/DhnJpXyzrpV/",
    "time": "2026-12-31 12:41"
+  },
+  {
+   "post": "ig/bersokrug/17985309747130155",
+   "media_id": "18103375418690242",
+   "link": "https://www.instagram.com/reel/DhnQRpiBWgr/",
+   "time": "2026-12-31 13:41"
   }
  ],
- "runs": 409,
+ "runs": 410,
  "token_checked": "2026-12-31",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122663833946617",
-  "post": "ig/bersokrug/17985309747130155",
-  "caption": "Плюс быть женатым",
-  "at": 1798721026.8889518
+  "cid": "18122681542946617",
+  "post": "ig/cool_kryg/17969023164239375",
+  "caption": "Когда не смог дойти до туалета",
+  "at": 1798724958.9370296
  },
  "frames": [
   {
@@ -13266,6 +13274,52 @@
     "b0b0f1c1f8b2f073"
    ],
    "a": "KdbbMaHu1lkc43ZOupErboSrdZTYcXYpiYWy8knO9jQuO+hXEuNtsbB8E07NBRUhaNluJJbIiAdV3PKwFgtvMYXMMtJtp7CZYt4JRJ2ipllRG2aJNkZOa44y9bxhjpvptfNeI6pq7dVarpVaJS1KWBWOBifGsJLOrcgtGcYiPWfKeFrYNVRSrGmfl4JqWbGlRkmtGtBcC6OVkm7aqlBlrflqspIOZ1ENsrCR2s+nbVpWXKWyKaGaz2leLjFUTKOTHTDq+eVF7Oi1UyNPXpCq53SkaV6FRq7RF6NzasReKqNW+altKfbcEzGjkpBPSSXemS92EGL5Tab1WuJtHT2pJF5bkudturEVbmeT73Wg0hEh/prH8liugtu6sl1NJ6pclvYVq2tZamzWYqS0tOUzOsrdLRV2q+ZKM5vYdEzBWQmzJmb1XJqTGm4tNenc1jg9x5JzK7NYXIcsnZNSaA02vleziawiwg=="
+  },
+  {
+   "post": "ig/cool_kryg/17969023164239375",
+   "h": [
+    "363662e944640639",
+    "642426e2d08e7687",
+    "919199c08094b4c4",
+    "31313364c3933111",
+    "8d8d8d8d011d1e8d",
+    "c4c4c4c690cfcdc6",
+    "6263806666632380",
+    "33646423233380a0",
+    "3144333131c0c08c",
+    "3232313111c080cc",
+    "3233b1b199c045ca",
+    "6233b1b199c044ca",
+    "c2b3919199c014ca",
+    "c2b3919998c054ca",
+    "c2b3b19199c0d4ca",
+    "c233313191c084ca",
+    "8433333111c08cdc",
+    "8423333182809814",
+    "8433333180809c56",
+    "42b1b199c162c4ab",
+    "62999898e0e86655",
+    "21d9d8cc60f86254",
+    "21cc4c4c60f063b2",
+    "114c4c4c7054332a",
+    "504c4c4c7054332a",
+    "544c6c4c7074332a",
+    "504c4c4c7054332a",
+    "11cc4c4cf0743332",
+    "21c8cc4ce0f062b0",
+    "25d9d89860f06a55",
+    "d9c8cc4cf074b222",
+    "99989848f07533aa",
+    "99989840d8301859",
+    "98dc0c32ec540e55",
+    "cccc085256a40385",
+    "cc0c04ad3fdb4051",
+    "632243a817178bac",
+    "1808281530223029",
+    "d998c8a094e5b428",
+    "200c0c27cd0a0c0d"
+   ],
+   "a": "taZKM7V0vJlpr9KWVU6qyRWmUvOt+ZYCqWGWXkOGtWEdNWuZDkbWV2E4uSxUT9uiahWrepikxYkSErWsElvMorRlW5+qqK1C2fIoHVd8xqJJXUVAsyOcGsY9cvCpnOyrZF2bBrSxi4apZ0IaJa0zWjykyHI7iURPnTG1B4U2+tgy1c1DtYxqtrLwzWtdzro6NmBamKxWkUoqulZBUR3qD23gobwdSmJFd7gmiVZN1UYlccuubMysF1IyMI/MTutUaTOWTJPtRFSlc65mGcmTlsSl1XpKxbsuWDF0TTJUjZwth6InadLWwcqdNey2UVAmzblbfK5acbWUpKVcm7kcZ8tURYPEchqpJXe2FdmK5dSUdorKJx3cJtQjlYWryIVLOqdScE25jVQj71ti5E2JMjb7MrnNZLfWWSg="
   }
  ],
  "short": [
@@ -13390,7 +13444,9 @@
   "ig/moatdipamir/18225656746346480",
   "ig/crugomem/18121947293117616",
   "ig/moatdipamir/18135581731835448",
-  "ig/bersokrug/18123627817769642"
+  "ig/bersokrug/18123627817769642",
+  "ig/vikushii66/18123642286769131",
+  "ig/bersokrug/18510269005098747"
  ],
  "short_s": {
   "ig/kinodavalko/17956930686036296": 13.46,
@@ -13424,6 +13480,8 @@
   "ig/moatdipamir/18225656746346480": 11.49,
   "ig/crugomem/18121947293117616": 12.12,
   "ig/moatdipamir/18135581731835448": 11.58,
-  "ig/bersokrug/18123627817769642": 13.46
+  "ig/bersokrug/18123627817769642": 13.46,
+  "ig/vikushii66/18123642286769131": 10.12,
+  "ig/bersokrug/18510269005098747": 10.79
  }
 }

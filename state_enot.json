@@ -72,7 +72,8 @@
   "ig/moatdipamir/18421761481080610",
   "ig/gabrielriley590/17892340149619524",
   "ig/kazinak2026/18119921626785951",
-  "ig/vikunyamil/17965537329228013"
+  "ig/vikunyamil/17965537329228013",
+  "ig/kazinak2026/18009305657969300"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -147,7 +148,8 @@
   "2ee7f3aba6666543",
   "263e6c34670c6707",
   "cec48c066733bacc",
-  "ecec8c5bc5ca68ec"
+  "ecec8c5bc5ca68ec",
+  "8496062222cada0f"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -657,9 +659,15 @@
    "media_id": "18187974892441640",
    "link": "https://www.instagram.com/reel/DhnDAD4uppu/",
    "time": "2026-12-31 11:41"
+  },
+  {
+   "post": "ig/vikunyamil/17965537329228013",
+   "media_id": "18041513543912446",
+   "link": "https://www.instagram.com/reel/DhnJ38-zjJK/",
+   "time": "2026-12-31 13:41"
   }
  ],
- "runs": 73,
+ "runs": 74,
  "token_checked": "2026-12-31",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3626,13 +3634,45 @@
     "8d3616c6c6e6686c"
    ],
    "a": "tdqqJhVd5qpdETbWjWlT7qI0W5OcKi7n2u6zsGVTWyBf3Knqs51WYasXVCRGGlbXreDaoik5HUSYIlSwBqdxTmp7lczd0D5BMrnhXhY59Sxb0tWjaoyNU5Kv6pg9Z9Jo2SOcGXWsaMaKYc0TIk5VkzZsq+RkmC1n1tMx6OtWHA5Vd8u5u2Y0jVdz6JzyWDiTSSmm/ZVkxtbSqmnVqVYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+  },
+  {
+   "post": "ig/kazinak2026/18009305657969300",
+   "h": [
+    "23231733c9a270c0",
+    "1337d1c522e8c499",
+    "33d9c460629b991a",
+    "856231b49913129f",
+    "6520361d1aacec63",
+    "24b2991d1f9ef46d",
+    "2d6839390ace303c",
+    "6564293f5aceb835",
+    "4d6c69a722de3834",
+    "4d68793b6266901c",
+    "6170e32d0d76f219",
+    "e1c1c11e0e7af93d",
+    "4968298e1a7ee00c",
+    "c178391e7abea814",
+    "4178391e0afef00c",
+    "45c0393a1afee00c",
+    "437c19decafe702c",
+    "6324399e6a6e5858",
+    "3332311eaa6e781c",
+    "c43272111572b26c",
+    "3791c136360f1d1a",
+    "23173791c960343c",
+    "58382c7078f2b3f3",
+    "58382c7078f2b3f3",
+    "5838247078f2b3f3",
+    "5838247078f2b3f3"
+   ],
+   "a": "rXJ4R5NUY6uWy2QHmXRqmlbKKS+9adbDQhSp1VVa0sWtqpXUbPM2KVpficYPfvWzynnwNKeaSU8Toq1NYkOmlskhU0qn8hJSrC1LkVi5l2asyVaxS0+ScoYqLZWTRnbFjbqyBFjKR52wYtJydNaNpadKdc2VlVorrecsZ1udpgqzepWiDxnGXHS5nTmy1tSFUuOtDlkxtsoId1Oc2yys44tecGJlmq3a0jxSLZPFsqKy1m1eZ5pazUotzK6zOZw1neQkS2wrJVVoaXvK"
   }
  ],
  "ready": {
-  "cid": "17932579233241188",
-  "post": "ig/vikunyamil/17965537329228013",
-  "caption": "Когда ждешь конец рекламы",
-  "at": 1798717662.0475838
+  "cid": "17932621893241188",
+  "post": "ig/kazinak2026/18009305657969300",
+  "caption": "POV: та самая последняя бутылка",
+  "at": 1798725112.1914446
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
