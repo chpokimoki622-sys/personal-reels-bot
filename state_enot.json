@@ -70,7 +70,8 @@
   "ig/bambucorne/18111154805006040",
   "ig/moatdipamir/18353575036256448",
   "ig/moatdipamir/18421761481080610",
-  "ig/gabrielriley590/17892340149619524"
+  "ig/gabrielriley590/17892340149619524",
+  "ig/kazinak2026/18119921626785951"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -143,7 +144,8 @@
   "53c7862636162612",
   "9384031130383c1c",
   "2ee7f3aba6666543",
-  "263e6c34670c6707"
+  "263e6c34670c6707",
+  "cec48c066733bacc"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -216,7 +218,10 @@
   "ig/crugomem/17979179909948311",
   "ig/krugooc/18115237603908603",
   "ig/krugooc/18097911707695010",
-  "ig/moatdipamir/18115119326190276"
+  "ig/moatdipamir/18115119326190276",
+  "ig/kazinak2026/17925245106225289",
+  "ig/vikunyamil/18473421172186625",
+  "ig/vikunyamil/18000499874826208"
  ],
  "posted": [
   {
@@ -638,9 +643,15 @@
    "media_id": "18126907552973942",
    "link": "https://www.instagram.com/reel/Dhmuj1oBHaK/",
    "time": "2026-12-31 08:41"
+  },
+  {
+   "post": "ig/gabrielriley590/17892340149619524",
+   "media_id": "18122876096007062",
+   "link": "https://www.instagram.com/reel/Dhm1QNJhmh3/",
+   "time": "2026-12-31 10:41"
   }
  ],
- "runs": 71,
+ "runs": 72,
  "token_checked": "2026-12-31",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3544,13 +3555,45 @@
     "6c6075b33132c68e"
    ],
    "a": "lcjasCslJctaJhW3psxVY2mtlF/WOLneQjZN8ZaOaY0u5tJ48rItZTXcmjhbQSSymhlFbkV1u+qzkl1VjaoiV9qzZUySOVTnjolnWmLOObWOwNO8btFWxclqprTT3qeRsq1NasZyY5a2bbExmlRvq0xZpjaSZWWdLAO6IlHRSnKkmhPNyrRs1akpl9JkjlmdqmcfclKtqJJ1S5q1rvHh5l4ZMe3SnmpRLWtmPAtHzqTtUhFSpI50TqqzzUwamSXRjqRhddPijBpzRnO31Pg="
+  },
+  {
+   "post": "ig/kazinak2026/18119921626785951",
+   "h": [
+    "8244189b3b874cf3",
+    "874e08490787e3fb",
+    "8307060b23b0dc66",
+    "858102010d263e1f",
+    "830604934c416965",
+    "0c0c0813330dcfe7",
+    "0c0c1813330d8be3",
+    "0c0c1813710d8be2",
+    "1c1c1c333b1b8bc6",
+    "1c1c1c33311b8bc3",
+    "1c1c1c32351b8bc3",
+    "1c1c1c32351b8bc3",
+    "1c181c32771b8bc2",
+    "18181c36631b8bca",
+    "70707278cccf7e2e",
+    "70707268ccc7762e",
+    "70307268cac77626",
+    "30307268cecf6525",
+    "18387878ccce6f27",
+    "0c2c5868ceee2535",
+    "062e3430e6e73517",
+    "0e2c303046e63d15",
+    "0e2c303166e62535",
+    "4c2c383066e6351d",
+    "39303260eeef2d15",
+    "70707268cec77d39"
+   ],
+   "a": "slistFYr1JpbxaP6XCkp1rN2pByyYFsjk1rYpCfJWZNMPOa6VumpeA66OVf34qQn1ko2HVLWjHvJrHKCsyQsd6lA66WSulVxZGnZiFZsWpsSdatORNStzymx1iZTyhyprHZSxW2NynqxxdRGWZqR1T0qpnS0ylstpfKugVmNclOkKlyD0k2pPEPzpdXcKlP+y+Jp1ZRqRZWsEunEtsZSO3PFrRio6lJnqaBlJ1L6EpwshZlkbgvTuKt3VMisjta5M3ebzqnUZIHLZJSccVI="
   }
  ],
  "ready": {
-  "cid": "17932533237241188",
-  "post": "ig/gabrielriley590/17892340149619524",
-  "caption": "Когда решила всё сама",
-  "at": 1798706851.024199
+  "cid": "17932563402241188",
+  "post": "ig/kazinak2026/18119921626785951",
+  "caption": "Когда перешла на сок вместо кофе",
+  "at": 1798714058.961831
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

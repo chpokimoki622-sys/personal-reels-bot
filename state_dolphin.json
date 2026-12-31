@@ -437,7 +437,8 @@
   "ig/tein.444k/18121874965824858",
   "ig/funasta02/18111154831980811",
   "ig/crugomem/18115012841191396",
-  "ig/tein.444k/18123003653000074"
+  "ig/tein.444k/18123003653000074",
+  "ig/playr.ok/17952666138069848"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -877,7 +878,8 @@
   "d29071beaabefcf8",
   "5cbc3c2cae3f6676",
   "e89c3a39382a33b8",
-  "8808131d1e16169c"
+  "8808131d1e16169c",
+  "ca6263baba3ad6e4"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3706,19 +3708,25 @@
    "media_id": "18095346116305895",
    "link": "https://www.instagram.com/reel/Dhm0_n1Be7f/",
    "time": "2026-12-31 09:41"
+  },
+  {
+   "post": "ig/tein.444k/18123003653000074",
+   "media_id": "18205338145383454",
+   "link": "https://www.instagram.com/reel/Dhm74ERyOJN/",
+   "time": "2026-12-31 10:41"
   }
  ],
- "runs": 406,
+ "runs": 407,
  "token_checked": "2026-12-31",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122621638946617",
-  "post": "ig/tein.444k/18123003653000074",
-  "caption": "POV: застрял на кассе самообслуживания",
-  "at": 1798710326.3178778
+  "cid": "18122631394946617",
+  "post": "ig/playr.ok/17952666138069848",
+  "caption": "Когда задал слишком тупой вопрос",
+  "at": 1798713945.776843
  },
  "frames": [
   {
@@ -13111,6 +13119,47 @@
     "333139090e2a1c1e"
    ],
    "a": "q9LGQkHlcUYai2RVq5BHU8yqw3EYZ2PNsrWwckidpAscLWvl1hrQSprUlblKbSmORpMx3DqrzVZpSpbFgqSVVEOreqMIKzmp9xayVgkpjc3S1oxENFXbKmvLTEo1VbaKr3ZWz+yQsXnq1TYhSySVFDXNjFRzqzBpWtpnp4x919bkMmrKYmW5qvaYcPk7k2xGWt+rmBWj0pSpTk6TF2cSkVYMLYprwqQ97JR2a1MrY/VOkrQdrYWI5tK5fSwpoZySSkyBtozhczfYuaUO9chLNappVIUi6tVySpStplJd9VxRMaqyhmYxTQ=="
+  },
+  {
+   "post": "ig/playr.ok/17952666138069848",
+   "h": [
+    "c89c1697f6f0f4f5",
+    "d2c392da5b6a7a37",
+    "c9e8494d2d3cb99b",
+    "8880703153d6f1a5",
+    "c24a4c9838b818f2",
+    "a7a6cf1b23ba8e6e",
+    "e7cb1a4662385c5a",
+    "666d7c7bc2d0dcc3",
+    "b1ccccd8c8f2f2c4",
+    "38c666ec753d3070",
+    "319bb2598e8e5c1a",
+    "2232a0809019b9b8",
+    "e8e05c0cdc9c148d",
+    "44404068e1e5a6e2",
+    "85a8e44ce0e40606",
+    "f155954c58594968",
+    "6362abb33079c98d",
+    "e886667839314165",
+    "0ad901c990e4e60e",
+    "c0e12b2b262c8f06",
+    "3c38380c1051dbaa",
+    "8585a0c4556626a6",
+    "c989e5e5c40c5cb4",
+    "b9b1181862723373",
+    "c85363e163393886",
+    "8e2fb3278e3acb4d",
+    "782101919d2c0d3e",
+    "83ced050687000c0",
+    "2686ce5b1b1a3ccd",
+    "5824a531711f9cde",
+    "26243818971e37ef",
+    "844968301d878e1d",
+    "7823012927c7ce72",
+    "999bc3c90d0d1d3c",
+    "c923b584c4ccfee5"
+   ],
+   "a": "rHIphpNqtKpqHNTiLRVX6muUHErip5IXLVU9tkekKghNWJalgyMV5TmXNonKdvGJatnFRzq010UP4x0aKcmYXhgrUkVtrZHWVynq+h4FRIqjZjG5P57cpPFYgqstLmZHnTHrynXMlngsUajUkzFjp1lZlDzCKi21Y4mxfYxxaVu+NXmrvcDOuIV1l1iPzWvHVq2peNAKpbm5lkxVw7QojdVyhjUZi2fMnKQ7M5VWYqpbXJiSUmaHWaW2jLRLqxxZx7aWdCPVzGpSapiSsZO0ZWkM46uz0lhCXNm80k41IyMeCaGUJdYcpMZqOaVGXLPUo6lZm6xvEndUnqUoU1qyqWnFJRfYbCOilNJrzKuQ0vUsZicz"
   }
  ],
  "short": [

@@ -354,7 +354,8 @@
   "ig/krugooc/18158560873548373",
   "ig/moatdipamir/18155145745566842",
   "ig/gabrielriley590/18353750503270956",
-  "ig/krugooc/18075247316787945"
+  "ig/krugooc/18075247316787945",
+  "ig/reel_flux/18027783812868582"
  ],
  "hashes": [
   "181c181818183c30",
@@ -711,7 +712,8 @@
   "e8b9b8b899b3e3f3",
   "0709bb9bafb53303",
   "e7a4c25331333332",
-  "ce8e83b373572d9c"
+  "ce8e83b373572d9c",
+  "185a1b0f5b5f5e18"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -3075,15 +3077,21 @@
    "media_id": "18046029401645684",
    "link": "https://www.instagram.com/reel/Dhm1KM7hFvW/",
    "time": "2026-12-31 09:41"
+  },
+  {
+   "post": "ig/krugooc/18075247316787945",
+   "media_id": "18113809160334956",
+   "link": "https://www.instagram.com/reel/Dhm8OhhSpXt/",
+   "time": "2026-12-31 10:41"
   }
  ],
- "runs": 375,
+ "runs": 376,
  "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009790442840354",
-  "post": "ig/krugooc/18075247316787945",
-  "caption": "Когда телефон вкуснее еды",
-  "at": 1798710508.944505
+  "cid": "18009800036840354",
+  "post": "ig/reel_flux/18027783812868582",
+  "caption": "POV: курьер приехал в Амстердам",
+  "at": 1798713997.2759793
  },
  "frames": [
   {
@@ -12804,6 +12812,37 @@
     "0f17717131b13246"
    ],
    "a": "t3VKrazaE8ejylhtp1TYx06pt51Xp61yWpsjwqRk2WwcNSemtoqNVHYruqrb3uasK3VZNYzKaWyatVRnU12ylmXLqLLaqmhF87TVyGlhmt5RtbZVThosU5esTKuoRDQf26XdpFt7k9lsUtYuM6UYR7ZqaP6NKhOVUhamiVjZIW+cQVgpc+qnFJ37joVJ5WlrxpbTBlfDlfZqqfWFWujjneX2kGOmlqlMkafbSrV1Sm2s2rmns9pYaGcF"
+  },
+  {
+   "post": "ig/reel_flux/18027783812868582",
+   "h": [
+    "1d5d1f9f99dfdf5f",
+    "595d5edfd9dbdf5f",
+    "5b5b5d1fb5d7d69e",
+    "1c1f2f191b1d9f97",
+    "1d1f5b3b3a3b3b13",
+    "271f5f1e981d9d9d",
+    "71b1b9199e9fb3b1",
+    "71b9999cbd9fb3b1",
+    "78d99d8c9b9fb3b1",
+    "78dd9c8cac9f93b5",
+    "4e4b113272323038",
+    "17b372f6b0f27272",
+    "4f6939f2e8727272",
+    "4b4b333273737372",
+    "17933272b1f37179",
+    "f8dfddd91a0f1d1e",
+    "f8dfcdc9180f585e",
+    "373331f2d2c0c878",
+    "8d8c3030901c3c3e",
+    "d8cf8de91a0f595e",
+    "dccd8d8e0b89ce4e",
+    "f29adbdf1b1a9e9a",
+    "e5343e3e30383cb4",
+    "de4e4f6d484c4c4e",
+    "584bc5c8c8c8c8c8"
+   ],
+   "a": "U8LQvjxt6cK3slNarD62RHKjqb2tHj1FjJfijnlaquDUMWtbJZxKY9bQrVmU7rVWDitjMapupF0rvVRSm4pENNDit+RFn3pzq6k0RkI/LuGe2NMcrfllAmpKlahi1yVnWoxFkqlnruBZWfOxYN5Xg51ybOG3loRdYu6VmXpi0btqHirNO9TVSyo4JDSa0WvLWSWUjtzBax+1eJacVTPaaukWYuk0hqlyGp3bjCRDaTlFX5qmVDEnSpicK2aG2iOF3HblsA=="
   }
  ],
  "short": [

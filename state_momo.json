@@ -464,7 +464,8 @@
   "ig/moatdipamir/17912393187603457",
   "ig/moatdipamir/18134086354889260",
   "ig/crugomem/18113913932254658",
-  "ig/cool_kryg/18000850452101723"
+  "ig/cool_kryg/18000850452101723",
+  "ig/playr.ok/17915090865667090"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -932,7 +933,8 @@
   "cd0e6743070ebc70",
   "1b3b93333131b917",
   "b899393e3e6e8cd8",
-  "86a6fe534381c2e0"
+  "86a6fe534381c2e0",
+  "ac9ccb48a59dce62"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1455,7 +1457,8 @@
   "ig/crugomem/18027189623974145",
   "ig/krugooc/18039970217916789",
   "ig/wedmydblya/18122123492101857",
-  "ig/crugomem/18008747685032210"
+  "ig/crugomem/18008747685032210",
+  "ig/krugooc/18115344671218225"
  ],
  "posted": [
   {
@@ -3928,15 +3931,21 @@
    "media_id": "17932941168441173",
    "link": "https://www.instagram.com/reel/Dhm0ysMBugm/",
    "time": "2026-12-31 09:40"
+  },
+  {
+   "post": "ig/cool_kryg/18000850452101723",
+   "media_id": "18444334909196771",
+   "link": "https://www.instagram.com/reel/Dhm7rl-SNYB/",
+   "time": "2026-12-31 10:41"
   }
  ],
  "token_checked": "2026-12-31",
- "runs": 407,
+ "runs": 408,
  "ready": {
-  "cid": "17963373819055818",
-  "post": "ig/cool_kryg/18000850452101723",
-  "caption": "POV: едешь по делам",
-  "at": 1798710222.591314
+  "cid": "17963391396055818",
+  "post": "ig/playr.ok/17915090865667090",
+  "caption": "Когда решил помочь с лодкой",
+  "at": 1798713890.57383
  },
  "frames": [
   {
@@ -12940,6 +12949,60 @@
     "535141494454c444"
    ],
    "a": "a25c1bkuJitriJxNX6aiNZ1JY5Ra02k1RMnHxhpL47hZs05FsaY00+0oW9OkPcXCOSlLqRtWzli1zWqK+VweJkbJpdMbKlZ5pYbNp3JajqWp1lssVlarSK0tZqKSFY1jUZH4zGeWRyuQ9uddeQKUqpnETV0mTy05tLZak6VakOZvOUxlSYm2Arc+JW/a8mlRtazKjCVplbI0SUguidRnt8qYTGusljiXymQpS84155oxyRtMxbjpRSzbESrHNNRec6OtlTFxUcq6q1ZKuLXijB23Y17nQBxjU6ymlCVjOVqNnTyrc1IZV4mLZ6wirUa1uVrDpNipbtus4Q=="
+  },
+  {
+   "post": "ig/playr.ok/17915090865667090",
+   "h": [
+    "d0c06002e2c3c5e7",
+    "0989c92436469f8f",
+    "3b133328cc4e3e0f",
+    "3ac92964c6663f8f",
+    "16129b11931f8781",
+    "161a9911919f0781",
+    "8a8ec999198f8380",
+    "cdc6cc8cce63c0d8",
+    "f3f1b9b993931090",
+    "e39398888b17cfcc",
+    "a484c98d6f3e9b17",
+    "b3b3ce89cb6fe998",
+    "1828234767eb8160",
+    "59fcfc1435f60701",
+    "33d7ccbc79f62e06",
+    "7e3e2fce5ae698e0",
+    "fefcfcfe7c7cf4b8",
+    "4fcfefaf2be7ddd7",
+    "2727f3d78f7865eb",
+    "139bf92944b53577",
+    "094d343562941c75",
+    "33d3d38db1735b5f",
+    "e9696ee4cd1737b7",
+    "33524b9b6ace1b3b",
+    "4f67a5379fbe3343",
+    "9fcf5b4f6f7c7607",
+    "9fcf4b4fe7a63672",
+    "3f3f9f979f4f6ce4",
+    "fdfd79f0d89e266e",
+    "979f4f5e73f5091d",
+    "33e94badf5e64e20",
+    "2f9f979f7eaf39f0",
+    "3fbfb79fdeae39b1",
+    "7e6e7efc9cbb39f3",
+    "7e4e7eb6b4b97353",
+    "fefe7e5ebdbdbe39",
+    "fcfc7c5dbdbbaa3a",
+    "fcfcfcfdfd7ebc73",
+    "9efcfcfeff7f78ee",
+    "fefe7d7f3c7c674b",
+    "fc5d7dbaba754d0f",
+    "fcbcf87aeae91b3b",
+    "eee9a13666eec70c",
+    "9493d3e8d89a9e1f",
+    "8f4e643171687239",
+    "1f2f27b1b1be333f",
+    "e9e3f2d2dc1b7bf3",
+    "f0b0e2a2e2c6f474"
+   ],
+   "a": "kkyGM06sUZam+5mkclmlqlsWVKmsY2OE3EhTWYSzKWyplnNuRhjb5a2GeguU0KmRUpHjbQ5vUaLSEzKyT8y0le24U+ukNEtysM1aDY5TMzVOqqHCnk5RE6CeedG3q0hTLkzZmTn1JPLCTA9GzWtyrGnNlG5ik54bLfTXbL7VMaJO1Yu40csodFKlbcrVlSJ525JVdWuWlC2TWqisVWurpNZbuaSM1eYqcNPFiMwnG7nkS6Q2U1VGWKnX1Ct6zrEZnLHnDmaOmTMwtmfGGEnvKtdaujXokFpZTImlDlI5Prb0QjFWzO05i9bUMavGVHGrl1ble1zpSGmEFiGr2ogwUs+lMFpDV8ytUxOvbVhTjV6WpDEbcDapiXNSx+2nICkUnEphx5yUcA4M5Unp50YYIXHrh5QYw2IqjB1x0u/25uWcWVdKWrLsJZHMPTHW8fMMMLNxZI4pKEVj2xiK5/SMLXNSjpQxpVFqIlWOiSkkeZvO5a1VhU4Qk2WkogimpA7ZUyxjctSRrN6sTRljpoZjM1DrtJSIyXMtsZa88M9prBUabXGSy+qHZXBW3JGv7RCypF5HZAypWarnVCxNU6ucdFcmqNnTJlJVKavmZsRSOdXWkA1lQ6qWkbFu"
   }
  ],
  "short": [
