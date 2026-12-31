@@ -31,7 +31,8 @@
   "ig/bambucorne/17924226444523901",
   "ig/bambucorne/18112310981642408",
   "ig/krugooc/18144794428729287",
-  "ig/krugooc/17958588144342300"
+  "ig/krugooc/17958588144342300",
+  "ig/reelvaultru/18108713285542207"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -65,7 +66,8 @@
   "d88cae3818593216",
   "ea3a7136ac4a181c",
   "c0818181816161e5",
-  "ece42531326684e0"
+  "ece42531326684e0",
+  "612db86ccba5b9b9"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -280,10 +282,16 @@
    "media_id": "18120270683026817",
    "link": "https://www.instagram.com/reel/DhlOdz-IKyg/",
    "time": "2026-12-30 19:41"
+  },
+  {
+   "post": "ig/krugooc/17958588144342300",
+   "media_id": "17982680568139245",
+   "link": "https://www.instagram.com/reel/DhlcpR_hKCY/",
+   "time": "2026-12-31 05:41"
   }
  ],
- "runs": 31,
- "token_checked": "2026-12-30",
+ "runs": 32,
+ "token_checked": "2026-12-31",
  "short": [
   "ig/kazinak2026/18115986455579460",
   "ig/kazinak2026/18009305657969300",
@@ -1544,12 +1552,43 @@
     "f27373799f9f9e9e"
    ],
    "a": "ZhlOJiVVmeqQFrIqSpWkYEx4W7bLLSzKthyTwyOtWFJIQ7e0rDS7DVVCrbZoyeR+li1JxVNEW7mtJ6aSI4Y0bTOXtvvrIEuO2DZsRpO4pW1Lyb1Qtj6sVnuh5GQ226y4usdbcbbHW6IbTbeSWXUmTCm/xKISy5mdbOMnWtDzJj6mCoiVZGmvliNp3LA3SpOOTHGYb26w88YpvIqSZ2UNMsKLRvaslHNqsBWJqne1pVXYati9Wfi2BqoKNsUteqmq"
+  },
+  {
+   "post": "ig/reelvaultru/18108713285542207",
+   "h": [
+    "6c6a69ce99c36470",
+    "6c6a69ce994b6470",
+    "6c6a69ce99476470",
+    "6c7e69ee99477470",
+    "4c7a4aae19c76c70",
+    "484ad2dc31876871",
+    "584ed2dc3197ccf1",
+    "d8ced29c3197ccf1",
+    "83b19c96b479338e",
+    "3c0ec7756e6dcdfb",
+    "00788ecd6d39391f",
+    "474636541c8f6e3c",
+    "4736b65e0e8f6e1c",
+    "c7a6b41c1dcf7c1d",
+    "cd6dad3c1d9ffc79",
+    "c7a6a63c1c9fee30",
+    "5fc6a6b61c1fcf78",
+    "fc8dedac2c3d9ef8",
+    "fc1f4d4d593b9ef8",
+    "3e8b4d49793f9cf0",
+    "7c9bdb59793ebcf0",
+    "fc1b5b59593f9cf0",
+    "7c1b5959793f9cf0",
+    "8fcd6cac3c1fce78",
+    "4fc636161c8fef78"
+   ],
+   "a": "tdgstdfJKzaUXMKWaKzbKnWVm+ZUyOwat2VjtdhKL4qerNxCYdUpOK3UkAdbrqxxVtlSO5u0rwd44ubaKQWrfkTzyXyyWbUVRSop1fayUWutlXIO3NPqqjU1WtrZUUYsrfQoK0PclIyipHQJuUOT+lBtvbBshbbkE1vWFnNJybao7lKSlWkpZ+uyGRVW6qpmRbVSV5mpbmNnxahc0zjOmpy0JctzClgJLPanMNkOZWq7lVVpwpZ149U8NSONuJZW6wpJJQ=="
   }
  ],
  "ready": {
-  "cid": "18144518188584923",
-  "post": "ig/krugooc/17958588144342300",
-  "caption": "Когда удалил зуб мудрости",
-  "at": 1798660394.5903163
+  "cid": "18144616138584923",
+  "post": "ig/reelvaultru/18108713285542207",
+  "caption": "POV: ты включил дворники, потому что снег",
+  "at": 1798696156.6549788
  }
 }

@@ -457,7 +457,8 @@
   "ig/moatdipamir/17896227162454910",
   "ig/funasta02/18103925546682885",
   "ig/reel_flux/18653187631042798",
-  "ig/cool_kryg/18115323899265391"
+  "ig/cool_kryg/18115323899265391",
+  "ig/sedonaboise/18145185358724852"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -918,7 +919,8 @@
   "0301b59001f03103",
   "3ca5bcb8cce4ccdc",
   "49c66f1f8fa51d0f",
-  "989e1e3379597238"
+  "989e1e3379597238",
+  "f0c1e4f46eaec660"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -3871,15 +3873,21 @@
    "media_id": "17962045644295938",
    "link": "https://www.instagram.com/reel/DhlUjqkRJ1V/",
    "time": "2026-12-30 19:41"
+  },
+  {
+   "post": "ig/cool_kryg/18115323899265391",
+   "media_id": "18001077695843970",
+   "link": "https://www.instagram.com/reel/DhlcCn6hTgy/",
+   "time": "2026-12-31 05:40"
   }
  ],
- "token_checked": "2026-12-30",
- "runs": 402,
+ "token_checked": "2026-12-31",
+ "runs": 403,
  "ready": {
-  "cid": "17963183814055818",
-  "post": "ig/cool_kryg/18115323899265391",
-  "caption": "Когда шарик сейчас лопнет",
-  "at": 1798660085.168896
+  "cid": "17963315001055818",
+  "post": "ig/sedonaboise/18145185358724852",
+  "caption": "POV: пожар, а ты спасаешь самогонку",
+  "at": 1798695758.1587434
  },
  "frames": [
   {
@@ -12567,6 +12575,44 @@
     "e8e2cfc9cc5b9131"
    ],
    "a": "QF1mn73MqqoVtR1evBkGJ33IVR6xFka9zUNuRpUw8iUans3HJikzgchJyTxKSjYjmZUkVUUWpagyFdxo67E0wkyCqmRVWsUsMtb9bVist1NK1EpBlZ5qKapT8ZQ9XfIqzVIrOFNl8YpZz7Yxm8xlNUTFUxsu7FYac6ft6pEmqcgurNQq15UrWb22qa7ebGdzNdGqibNeGudqK80wMC7iCVL5QWpmkiihsnbNaD2dRqMpTBax4CYzUj7ojJBhLlE9plNKKXRaiqUkmcrYU1ys9rIgVZHqaoop5cwyUpW2SpuWabxlSZeTNqQM89JKzC1XW+Nnb0valbQ6I7SUhiRXVis5sk6O4XAOceNHeT6dqlCVBMWovt43jbFzaiKtDFozF+sxhKyYKk1b1KVGKqtVo8xUVyvK1mZtltZLMuTtlhKTqWmu7VINRRarumFV2OlSUqq6bVc2YxqR1ZSrfISNbsSwKkvKGzLklpjGamlPltypqTey3Wel+XlWagfStL2dbUmTHRLPmghligwxtBQZR4LtebtkXkmVu3qxNhaqQxWG5D1jgvw4B2Tak2bWyzb2kqptqU1TrammjaFUdjNS2u3KklcllGxPliEmjA=="
+  },
+  {
+   "post": "ig/sedonaboise/18145185358724852",
+   "h": [
+    "23024d6084845f93",
+    "646059b9fbd39b5b",
+    "a0c066f4ef6e6e0d",
+    "a00092de3cb93b73",
+    "4686c8d0e3c7eafa",
+    "307007813e56d6e3",
+    "70120721a8ecece0",
+    "b0c81f86b0b0b0b8",
+    "90f33e4960606030",
+    "30380f013456f4d7",
+    "35b80f033454e6b6",
+    "327a83903656d5f3",
+    "1e0c41881b2bebe9",
+    "c4c8f1e5e5fdafa3",
+    "c0c8f1e5e5fd2fb3",
+    "6468f1f4f7ffb779",
+    "30b2f038797b7f71",
+    "8180c6cad6fad614",
+    "831c5656db5111d0",
+    "7882c1c1e0713082",
+    "f6084161427428d4",
+    "3383883a6b7bfb78",
+    "333783882a2a7a6b",
+    "075cd85f06b2b0a9",
+    "c208581a0272f0e8",
+    "0040781c62f2c0e0",
+    "0064380e32f2e8e8",
+    "0468781c60f050e0",
+    "05893119c5e591d1",
+    "80c0100ce4e4d1e8",
+    "c89892c0ccdafb14",
+    "c64cc3e0ccfa691c"
+   ],
+   "a": "G0tuT7mI6qVUCKNyTEWYxGcqYzmrlVpKlMpzsRzejGFCJqTMtj9T9KtBTE21t0pHtbFDS43cOcb0pta1abmSXs0mLFm2CWHnWNCSrKVJexRu2RQujfZb0KTpV2auy0O0MkO8vJV1lubOVnspNMlbI8+0xJRhklNarLmMZXqrDCuO1NvU5lYwq3E25UaMaZs5xNXzlqciHzh6KRLcrN1Tu1NiUo6rcalGbb3Sqwdjp47NHCoymMVPLBLbrcLjVFTbqk4wsWRqsbVOraNi77SrblSNbqGR2EhPbbCVZFKL1TRrMpTrtN1pLbK4VUOoWFKyGs9xDqZxq8I="
   }
  ],
  "short": [

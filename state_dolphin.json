@@ -431,7 +431,9 @@
   "ig/bersokrug/18085937486361184",
   "ig/tein.444k/18361557319168768",
   "ig/bersokrug/18142959865640394",
-  "ig/bersokrug/18225117604358659"
+  "ig/bersokrug/18225117604358659",
+  "ig/sedonaboise/17904671955611875",
+  "ig/bersokrug/17921171412508363"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -865,7 +867,9 @@
   "e4c4868767e4c4f8",
   "32726160cccc9485",
   "f8f0ae163c9cc0c0",
-  "87c9b2f2e393c2e0"
+  "87c9b2f2e393c2e0",
+  "f3c1913860706670",
+  "e0c6cf173f3dd172"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1315,7 +1319,9 @@
   "ig/cool_kryg/18060487868589295",
   "ig/krugooc/18128963507058212",
   "ig/playr.ok/17903135946397755",
-  "ig/krugooc/18580292824078939"
+  "ig/krugooc/18580292824078939",
+  "ig/sedonaboise/18656809297054883",
+  "ig/sedonaboise/17904671955611875"
  ],
  "posted": [
   {
@@ -3657,19 +3663,25 @@
    "media_id": "17996381706083816",
    "link": "https://www.instagram.com/reel/DhlUrBixGuv/",
    "time": "2026-12-30 19:41"
+  },
+  {
+   "post": "ig/bersokrug/18225117604358659",
+   "media_id": "18393511957235494",
+   "link": "https://www.instagram.com/reel/DhlcTL9BSUA/",
+   "time": "2026-12-31 05:41"
   }
  ],
- "runs": 401,
- "token_checked": "2026-12-30",
+ "runs": 402,
+ "token_checked": "2026-12-31",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122477683946617",
-  "post": "ig/bersokrug/18225117604358659",
-  "caption": "POV: поскользнулся и решил оформить дтп",
-  "at": 1798660216.2704053
+  "cid": "18122583637946617",
+  "post": "ig/bersokrug/17921171412508363",
+  "caption": "POV: едешь в маршрутке с сумасшедшим водителем",
+  "at": 1798696026.887085
  },
  "frames": [
   {
@@ -12779,6 +12791,100 @@
     "afcfef4000000800"
    ],
    "a": "t0YMqV3NrjvAGGjvs+Za2ZWhZQUs75vbzWCUoUvHsbhSWK4OmNhGIyklsltUghuub3GpPlrDphIRZY6ZxmKy3G3ryVoya4xsPLfTpCRbuCoTxSzpkzNsVJJdNbZJItFNJLoXIkGRrVZd6wiY8i0dWqRlUNusrBNDbcyUkUtzkaQrn9YqVBTpHZHDNidVoqumVZOW+WpWlQ5VnbGqKpFLY5VybhG7jk5VPZJFZjRB64664RpOufLUGa8kcQbdzBWP6mijeMohKL5Vx5SraryjM6uITtn6oTVeabsq94TafRXSomuVNE6WvVsirdpWZUtWlKxMU6uqqZxUMaulrUrWtlZZKy+s2KNmLVMmsd7NsVtaoA=="
+  },
+  {
+   "post": "ig/sedonaboise/17904671955611875",
+   "h": [
+    "c09c3b39667642d3",
+    "e0387c64f1b1b3f1",
+    "c0e0e08c363279d9",
+    "88e0981c7672f2b9",
+    "f0f0f0c7cf9c9c96",
+    "f8f0cc963f39786c",
+    "f0f0385c76f2f291",
+    "c0f018fce4e4b2b2",
+    "bf7bf10c7e7273f1",
+    "cc86b3f1fbfbbadc",
+    "e7e7c7d7d8fafafb",
+    "dc5cc60e2727393a",
+    "8f8f89891a1390b2",
+    "3c9ecec37574f8b6",
+    "9fcbc3cb3775b8b2",
+    "3c3c3c3c3c3c3c3c",
+    "f2f3f3fbfbfbfbfb",
+    "66ce4f1f9f0e27f9",
+    "0d1d3e3f3e6c2bbb",
+    "69b9debeb0f8dcff",
+    "72dbdbdbdefaedee",
+    "18686cecec7e37f7",
+    "9c3e3636363fdbdb",
+    "64e4e6e668283849",
+    "99991931dccecc2f",
+    "49c9637666cee6d8",
+    "44fcf0e7e7f3f1b2",
+    "a8ee1e2e2e3f7767",
+    "ed7d263179737479",
+    "fbfdcfcecdcdc5c7",
+    "efef69e86868f8e9",
+    "8f5eda321e191e2e",
+    "9333f6fcdc9c787c",
+    "b1b1a1c68c2cf59c",
+    "d4d46498f17171e1",
+    "59587979e3e3e3e1",
+    "21242493e3c3a399",
+    "122a6f2f2f3f7ef7",
+    "9a363636367fff7f",
+    "cd1b9b9b1b37ffbf",
+    "307878f8f0f83cbe",
+    "b0387878787ef7df",
+    "b033e3e3438b3f5c",
+    "e16193c3c79f9d9d",
+    "e767c7153f7e7bdb",
+    "c1c3c3833c7ededb",
+    "c4c083c3853c76bb",
+    "8187cf8f1dbfb6b7"
+   ],
+   "a": "VlCks9NsKWasaNKyU5mtbRNOqfCrmSuTXErSySvNrRhUYxIzeaJZs6cpklRnWaNNyJRzZlzKEm/kTNp+OZXVlLub7CVW9u2BWnMaDGVsSSemgFJQbWHaqe+ipVyUtEqybWulLnJVl6gqGZx0pbVaa2nLVLeiXas1TMqraharZXJalZw10qdbWLTSSy3M4DOlnErONIptZdoQuxpm57VNyrhFmCVfWGa7W6dtScdURYe6aIXWSqrJKSXVnqY50zaZ0yhKQrJqZZ3YYpyKy+pn2pKofVGvlVtJtTlKbM66M0epjDRn0ZztZSeaWp21YLSnq1pqQZG0S0/QnGyxg1ZxuprNhrKz4mxVsdpMVSWVU5ucJketO7m8slNIrmYTqtmqLm+VlG1ZirQ1yTWG26M0R0tdL9WkNNq6Sko6YVKv7MORNEWOatW7alizlj3tVbxWU+snpe5cUaMtr1pSWEnBpqYbUq8qkuNijqw1XZi1bEoSvdYeK00Pk3MlrppOrjGVDiVLzLRWutJNLXTSaqOdGpJtJNbBKZqxWUlNT+a4tdaRtUpKZbNJXbZGt6xswYwUUWWaqsOe"
+  },
+  {
+   "post": "ig/bersokrug/17921171412508363",
+   "h": [
+    "d5133335377731f9",
+    "4e1b0d9597776c39",
+    "ccc30b293d1b0b1a",
+    "02830566602f4e48",
+    "73b3900a92b3b3f6",
+    "c80c366262e1c181",
+    "c818326061e1c191",
+    "c41a326030e14081",
+    "4408303070604490",
+    "620d993131600801",
+    "468a93313160c013",
+    "03cbd19030000919",
+    "078b913130004119",
+    "078b913130200919",
+    "07c9991830004189",
+    "07c9d91030200819",
+    "07c9d99830004089",
+    "07c9991830204019",
+    "07cb913130200919",
+    "03c9d990380c0089",
+    "469b93313121091b",
+    "4416b62271419103",
+    "039b93313120811b",
+    "440e922331210113",
+    "c10c366662c30303",
+    "469a933131618113",
+    "628d999118304019",
+    "03cdd9981830400d",
+    "23cdd9981830608d",
+    "23c4c8980890208c",
+    "3103cdd898200420",
+    "638dd99018300009",
+    "03cdd99838104009",
+    "6207999130304408"
+   ],
+   "a": "pUZeudZlKl9np9m4I3cu0ZhKSDIlTaKk5pJbi5OVq0ZYbSeys6MrT1i9LD63xSzDrSyXdbYWW2K62c0UNsXLyjmpWusjqbaU1lS0UilihSlKqZeUhOyjqkhbbq3aCpRFKQlbtJKTYiqRVm2N6taM47UqM5ZKbVJSKassKbRUx9QpqYVF5pQZK2qyW6u01Emt01as66ZW1yZuHpSVKWlzq5RWeynDsNVHtFZpq8pNpVak1XoKUzYKq6SNqVRLZRaqqzVhVmqplFInVJYqs8a2lihJWapGVJQSm6lIcwsqpNQaq7VNylbVrKeTVGYjpZjJaam4mjIrZdy35iurrVZpqdYsn0K1Vqot"
   }
  ],
  "short": [

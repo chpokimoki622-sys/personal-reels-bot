@@ -349,7 +349,8 @@
   "ig/gabrielriley590/17901987888417672",
   "ig/reel_flux/18062400728804730",
   "ig/moatdipamir/18158365534552994",
-  "ig/wedmydblya/17948595147091854"
+  "ig/wedmydblya/17948595147091854",
+  "ig/crugomem/18119012366614786"
  ],
  "hashes": [
   "181c181818183c30",
@@ -701,7 +702,8 @@
   "96d6e7e7f3b3f373",
   "595913d3f91c0f1c",
   "e9ed253517252746",
-  "2d1aaae3120b2b1f"
+  "2d1aaae3120b2b1f",
+  "86878dccc8c1c7e5"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1022,7 +1024,9 @@
   "ig/crugomem/18354656908252093",
   "ig/crugomem/17925984720530219",
   "ig/crugomem/18107618996534450",
-  "ig/crugomem/18006919350016829"
+  "ig/crugomem/18006919350016829",
+  "ig/krugooc/18100733795156511",
+  "ig/crugomem/17963385621290217"
  ],
  "posted": [
   {
@@ -3028,15 +3032,21 @@
    "media_id": "18142308475670305",
    "link": "https://www.instagram.com/reel/DhlU3e8x-4r/",
    "time": "2026-12-30 19:41"
+  },
+  {
+   "post": "ig/wedmydblya/17948595147091854",
+   "media_id": "17964609987273900",
+   "link": "https://www.instagram.com/reel/DhlceLIBXci/",
+   "time": "2026-12-31 05:41"
   }
  ],
- "runs": 370,
- "token_checked": "2026-12-30",
+ "runs": 371,
+ "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009664274840354",
-  "post": "ig/wedmydblya/17948595147091854",
-  "caption": "POV: пришли на корпоратив",
-  "at": 1798660298.2017722
+  "cid": "18009750659840354",
+  "post": "ig/crugomem/18119012366614786",
+  "caption": "Когда включили твой любимый трек",
+  "at": 1798696081.0441048
  },
  "frames": [
   {
@@ -12603,6 +12613,36 @@
     "c7e7c7c783131f95"
    ],
    "a": "KCee0lW1qHKeqFVzrE/ayE6rEY2mlUk5tM5KWmWNmnaEaUvWXaumVTuotSv6kmewZk8pla0otlJcpNQuYlmZlRNjOoplVZWaanPTTFSWqclSNY3NlFJrJZypZdyNaZLUxboz4UXfKjWZTlZRUnWVrKtKpFlSpVVFjrBVTquLE6fWxek5JpVSKi2TVmzTs0pMrTRWb1kbJufbk0YstZIu7JlTU+5EFprJqbo2Y820OYtTLYdVJvkaLqlSSSynhWIYym6lpJ5ZInpZz/A0DtnlNw=="
+  },
+  {
+   "post": "ig/crugomem/18119012366614786",
+   "h": [
+    "38f8f833c9998ba9",
+    "626262f2b232b2f2",
+    "361e069690060600",
+    "292d312121313191",
+    "21c9cccce0684004",
+    "c8c0c8c9c9c90949",
+    "9991999191909090",
+    "2d25113331313131",
+    "4363737323634bcb",
+    "4b63636323232323",
+    "4b6363636343434b",
+    "6323233333232303",
+    "270b232323632b0b",
+    "36132345313130b8",
+    "32279783858532b1",
+    "39313124303031b0",
+    "39313124203030b0",
+    "3a333323230d22c2",
+    "3a333333333006a3",
+    "3a3127c389852290",
+    "39313321c4c23199",
+    "4c58796991193bf2",
+    "cccccccce06860e4",
+    "537736363e989888"
+   ],
+   "a": "E5qm0dQ8a89IVrm5xiJRaVb1ldysiiW7ZEqbtJSKiHZhQ7q93BAjqigxnd3S26Uk5pZtZ5pBVaplZmKlm5hZusBSYay6m+SQEc1kcqkd1mllHU5ilGwqh52USkMzqSWV1FYqydMaUi6tpQ5rbZWVa+IGDJJrybek0l1Npi5pk7hlS9KWL0lctfYWoSoszWm1ljutxlo7le2q1WkNTOOzrSdN6hpWZrmdpMRNUjeRFj0pFUZuOTSWikFW"
   }
  ],
  "short": [

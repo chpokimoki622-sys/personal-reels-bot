@@ -67,7 +67,8 @@
   "ig/cool_kryg/18032297309923343",
   "ig/bambucorne/18397272451230354",
   "ig/crugomem/18096893225238100",
-  "ig/bambucorne/18111154805006040"
+  "ig/bambucorne/18111154805006040",
+  "ig/moatdipamir/18353575036256448"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -137,7 +138,8 @@
   "c082a1458584c1e0",
   "e4c4cec7a733461a",
   "e0e1c9e4e0a198f0",
-  "53c7862636162612"
+  "53c7862636162612",
+  "9384031130383c1c"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -613,10 +615,16 @@
    "media_id": "18148702717524940",
    "link": "https://www.instagram.com/reel/DhlOYF-IZ2f/",
    "time": "2026-12-30 19:41"
+  },
+  {
+   "post": "ig/bambucorne/18111154805006040",
+   "media_id": "18006847569014238",
+   "link": "https://www.instagram.com/reel/DhlcjnhBZPI/",
+   "time": "2026-12-31 05:41"
   }
  ],
- "runs": 68,
- "token_checked": "2026-12-30",
+ "runs": 69,
+ "token_checked": "2026-12-31",
  "short": [
   "ig/funasta02/17925660774241034",
   "ig/moatdipamir/17950787100383332",
@@ -3423,13 +3431,44 @@
     "67a7b1b37363f3f3"
    ],
    "a": "YuOVXGrDUC4zWKaAtNxLH9W4qjWPZ2pKXVVMi8JkVJuUNmtJTOM28as7FyVmtJVcWQ0lMyaSSkySmmQlq012U3mxqk5VSqkR1NprpUVctjxtq7EGWj6MWbFeR7MpGVTl6YpJurZGUtQrK7QFXeloisonlfbOLlI4KaHUTpY1aWu60lWMSVumxivMULa0VWoiuVUAAAAAAAAAAAAAAAAAAAAAAACWbbW1aEoqMsWMJ1xaNbltxtpWlYZyLfk4xcPkMrsNSA=="
+  },
+  {
+   "post": "ig/moatdipamir/18353575036256448",
+   "h": [
+    "68d2bdb6f4c4cef9",
+    "0f409b183838184c",
+    "0542193832380c1f",
+    "c986214c0c991e0e",
+    "9184214c1c991c2e",
+    "9309481818323c3c",
+    "97084998183a3c3c",
+    "1060608b0f2e763e",
+    "c980840d0767ef73",
+    "02030f3f4edfcff6",
+    "03092d1f9e9c9b1f",
+    "061b5b1f3e3c3e33",
+    "33c9c8f8b3e0fb9e",
+    "a80d061400c00000",
+    "e8fbcdf24fcf9324",
+    "fedecfc5c6d3d1c9",
+    "f3f3f96933319909",
+    "e7e3d36763339383",
+    "1c9e9b9b8ece4f0d",
+    "9cdf9b9dce4f4f8d",
+    "f3736b331189c991",
+    "e6e7f36367339393",
+    "e6e7f76666331393",
+    "cecea7c546272706",
+    "dccecfcd4e2607c5"
+   ],
+   "a": "ZWFKDS6ll7Kpmlpme0hSs6mikkXUWCWnJmVW2qmpVVIxLepkhFt82cMmqaxUsatuOptWUK3IejZra1fhdB2rVlyqu4Br4xSbindZNpWMLrlpSixsUtSnOSaZXeaM2TO+QWeUyWualW+i82VVTauacmLWscP2uC2lJklSpvLQiW9aZuXULBXSkClL2GJtXbciYqQSWdVbSa+qpdZcdFPlxp1qM9RqKZlwJKfizpNdSts0tKlfKOtXV0lEeaKln9rYpmWmHljb"
   }
  ],
  "ready": {
-  "cid": "17932387416241188",
-  "post": "ig/bambucorne/18111154805006040",
-  "caption": "Когда оценила пацана",
-  "at": 1798660339.278181
+  "cid": "17932499703241188",
+  "post": "ig/moatdipamir/18353575036256448",
+  "caption": "Когда вокруг одни голуби",
+  "at": 1798696116.2999606
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
