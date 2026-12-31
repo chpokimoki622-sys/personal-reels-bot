@@ -361,7 +361,8 @@
   "ig/kazinak2026/17965979844227898",
   "ig/vikunyamil/17991200835096766",
   "ig/kazinak2026/17951602758321893",
-  "ig/kazinak2026/17929406841225376"
+  "ig/kazinak2026/17929406841225376",
+  "ig/kazinak2026/18000108930013401"
  ],
  "hashes": [
   "181c181818183c30",
@@ -725,7 +726,8 @@
   "8ceade6dedd4682a",
   "c69e9f6c66d8ccf0",
   "18d8c8833282c660",
-  "5e4a4eb636722634"
+  "5e4a4eb636722634",
+  "703e3637cfc8885c"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1056,7 +1058,10 @@
   "ig/tapoch_kaa/18065541932799298",
   "ig/reelvaultru/18114265631135066",
   "ig/vikunyamil/18361228222222829",
-  "ig/kazinak2026/17951602758321893"
+  "ig/kazinak2026/17951602758321893",
+  "ig/kazinak2026/18073566041591714",
+  "ig/kazinak2026/18157071115518906",
+  "ig/kazinak2026/18343923670258348"
  ],
  "posted": [
   {
@@ -3128,15 +3133,21 @@
    "media_id": "18022454946005713",
    "link": "https://www.instagram.com/reel/DhneM9cOVMk/",
    "time": "2026-12-31 15:41"
+  },
+  {
+   "post": "ig/kazinak2026/17929406841225376",
+   "media_id": "17975231196203223",
+   "link": "https://www.instagram.com/reel/Dhnl9UKKLYu/",
+   "time": "2026-12-31 16:41"
   }
  ],
- "runs": 381,
+ "runs": 382,
  "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009876335840354",
-  "post": "ig/kazinak2026/17929406841225376",
-  "caption": "POV: ты попыталась манипулировать мужем",
-  "at": 1798732383.7795696
+  "cid": "18009892163840354",
+  "post": "ig/kazinak2026/18000108930013401",
+  "caption": "POV: решил навести порядок в гараже",
+  "at": 1798735653.83491
  },
  "frames": [
   {
@@ -13077,6 +13088,37 @@
     "03a7471b93577fe8"
    ],
    "a": "Wb9NDbNypmLMjWO0rYoGeVLz0Y7SQSgvlruPtLdBRoOYcRmeo0Nkvdjmt5pYO+b1bKul+ltFp6b0QdoG9+0kf0sqtxTGCjHxsapMpZJikk5KrWyHs5VReuexicYmOVNapIXJokNqlKZ73QRzdoYpbdeKeteyikUzpX1b2jU8rux2s1ZLr03Fuitt25VmUllvpnCbhGxppnKYAmqCvPXLfwW7s3GxWm7F5ZCWOjmHXGzuI7adUs6posklZ9K5ktJF"
+  },
+  {
+   "post": "ig/kazinak2026/18000108930013401",
+   "h": [
+    "777677676e259a9a",
+    "df6726a7ce8ec818",
+    "6f6f63e7cb8f440d",
+    "6d3472f4c49e9e0b",
+    "ad36323262ce8e21",
+    "85161b9babe6ce31",
+    "169e1989a7e6c6b9",
+    "561b0949d7eacad8",
+    "4a131353c5eccaf8",
+    "5b0b27e7d9e8caf8",
+    "1a0bc74799f8f2f8",
+    "160ec6ceb1f8f1d9",
+    "35264e4eb2f0f0f1",
+    "3f2c6d2d31b0e2b3",
+    "1f0dad2d15b5a2f2",
+    "4f4d2d4d49b1e0c2",
+    "4f4d6549499160c6",
+    "65706d6dc1e0f383",
+    "f87abf195260e264",
+    "2137171999898199",
+    "7978b8b8b9f9d9f9",
+    "31355a5f5f4e2c2c",
+    "697367743e34387c",
+    "32c24260203739d8",
+    "a7e70b1b577ee8e1"
+   ],
+   "a": "1JolT5xRUqepWsVOPVjQt6tO5ewUOYqBT9B8MrKsSkOVbGmbLd2WpNp3a5wVYgEBsob1SV6uil3b4iXVRjx5SqWseVH8Ww/psyZKkfKSNzRW44kvvchi2TMjzlZL7IyXolLVTZjNa3QmUxmu5nZ8A8/qOyaqtWGp1lIUpcxLr5TbczQvtddriEpb00x1si5PTKmDZFSbK6yXUkpt8e0oq1pWtMoOKWmOC3e3SlmxhxeoRuq6nbFsTOHiZyUemzh6"
   }
  ],
  "short": [
