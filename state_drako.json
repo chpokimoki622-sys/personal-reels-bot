@@ -350,7 +350,8 @@
   "ig/reel_flux/18062400728804730",
   "ig/moatdipamir/18158365534552994",
   "ig/wedmydblya/17948595147091854",
-  "ig/crugomem/18119012366614786"
+  "ig/crugomem/18119012366614786",
+  "ig/krugooc/18158560873548373"
  ],
  "hashes": [
   "181c181818183c30",
@@ -703,7 +704,8 @@
   "595913d3f91c0f1c",
   "e9ed253517252746",
   "2d1aaae3120b2b1f",
-  "86878dccc8c1c7e5"
+  "86878dccc8c1c7e5",
+  "e8b9b8b899b3e3f3"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1026,7 +1028,10 @@
   "ig/crugomem/18107618996534450",
   "ig/crugomem/18006919350016829",
   "ig/krugooc/18100733795156511",
-  "ig/crugomem/17963385621290217"
+  "ig/crugomem/17963385621290217",
+  "ig/moatdipamir/17950787100383332",
+  "ig/playr.ok/18072076583795811",
+  "ig/boriscinov/18111665138201346"
  ],
  "posted": [
   {
@@ -3038,15 +3043,21 @@
    "media_id": "17964609987273900",
    "link": "https://www.instagram.com/reel/DhlceLIBXci/",
    "time": "2026-12-31 05:41"
+  },
+  {
+   "post": "ig/crugomem/18119012366614786",
+   "media_id": "18137173679491548",
+   "link": "https://www.instagram.com/reel/Dhmgupfli13/",
+   "time": "2026-12-31 06:41"
   }
  ],
- "runs": 371,
+ "runs": 372,
  "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009750659840354",
-  "post": "ig/crugomem/18119012366614786",
-  "caption": "Когда включили твой любимый трек",
-  "at": 1798696081.0441048
+  "cid": "18009759788840354",
+  "post": "ig/krugooc/18158560873548373",
+  "caption": "Когда увлекся музыкой",
+  "at": 1798699829.498111
  },
  "frames": [
   {
@@ -12643,6 +12654,36 @@
     "537736363e989888"
    ],
    "a": "E5qm0dQ8a89IVrm5xiJRaVb1ldysiiW7ZEqbtJSKiHZhQ7q93BAjqigxnd3S26Uk5pZtZ5pBVaplZmKlm5hZusBSYay6m+SQEc1kcqkd1mllHU5ilGwqh52USkMzqSWV1FYqydMaUi6tpQ5rbZWVa+IGDJJrybek0l1Npi5pk7hlS9KWL0lctfYWoSoszWm1ljutxlo7le2q1WkNTOOzrSdN6hpWZrmdpMRNUjeRFj0pFUZuOTSWikFW"
+  },
+  {
+   "post": "ig/krugooc/18158560873548373",
+   "h": [
+    "76dcf0703cb56544",
+    "64485c58707939f0",
+    "6cd8d870717970e1",
+    "88d8d85870385830",
+    "58585878185838f1",
+    "98b8b0b0f0387071",
+    "8898b898f8785830",
+    "78b8f8785878e0c1",
+    "b0b0b0f0707161c1",
+    "b0306060e030f061",
+    "d8b8b0f0783870f1",
+    "787870387878f0e9",
+    "103078f090f0f0c0",
+    "3070702020f01051",
+    "18b8b8b0b0f01871",
+    "d8c6dcdcd8d87079",
+    "a32ba1c8c0e34004",
+    "707848323038d0c0",
+    "5d75750cf0101860",
+    "2e7e1d350df81018",
+    "b985910188048000",
+    "644c5c58784c78f0",
+    "64585878387970e1",
+    "c898b8b071707061"
+   ],
+   "a": "6V0x5Fh5o3L+Sly1sXBjzuqlpZtcokg4pMVWj1vSqVxVI281C5yUtGors85coaeCrFAcmxKWtrPxqsUkL1VcC24NTSe5ULLImTJUZW2dbzrOpBG3bCqj4LowLmlhFNHSKj1ltZiKrHNDrab8VsPT9Jqd+TIsR2yUDE0ZoRrry2z3XL2UxlZxullBjKRqU4somqVOKmXWscnaKrA1aVtavbPONJPrWXH0WH2jcu5CXbWxcKPOTsW1m3Wi"
   }
  ],
  "short": [

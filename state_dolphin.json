@@ -433,7 +433,8 @@
   "ig/bersokrug/18142959865640394",
   "ig/bersokrug/18225117604358659",
   "ig/sedonaboise/17904671955611875",
-  "ig/bersokrug/17921171412508363"
+  "ig/bersokrug/17921171412508363",
+  "ig/tein.444k/18121874965824858"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -869,7 +870,8 @@
   "f8f0ae163c9cc0c0",
   "87c9b2f2e393c2e0",
   "f3c1913860706670",
-  "e0c6cf173f3dd172"
+  "e0c6cf173f3dd172",
+  "d29071beaabefcf8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1321,7 +1323,8 @@
   "ig/playr.ok/17903135946397755",
   "ig/krugooc/18580292824078939",
   "ig/sedonaboise/18656809297054883",
-  "ig/sedonaboise/17904671955611875"
+  "ig/sedonaboise/17904671955611875",
+  "ig/krugooc/17991917022106586"
  ],
  "posted": [
   {
@@ -3669,19 +3672,25 @@
    "media_id": "18393511957235494",
    "link": "https://www.instagram.com/reel/DhlcTL9BSUA/",
    "time": "2026-12-31 05:41"
+  },
+  {
+   "post": "ig/bersokrug/17921171412508363",
+   "media_id": "18424779280086346",
+   "link": "https://www.instagram.com/reel/DhmglzdFIlu/",
+   "time": "2026-12-31 06:41"
   }
  ],
- "runs": 402,
+ "runs": 403,
  "token_checked": "2026-12-31",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122583637946617",
-  "post": "ig/bersokrug/17921171412508363",
-  "caption": "POV: едешь в маршрутке с сумасшедшим водителем",
-  "at": 1798696026.887085
+  "cid": "18122594203946617",
+  "post": "ig/tein.444k/18121874965824858",
+  "caption": "POV: не хочешь отпускать парня",
+  "at": 1798699773.9853914
  },
  "frames": [
   {
@@ -12885,6 +12894,60 @@
     "6207999130304408"
    ],
    "a": "pUZeudZlKl9np9m4I3cu0ZhKSDIlTaKk5pJbi5OVq0ZYbSeys6MrT1i9LD63xSzDrSyXdbYWW2K62c0UNsXLyjmpWusjqbaU1lS0UilihSlKqZeUhOyjqkhbbq3aCpRFKQlbtJKTYiqRVm2N6taM47UqM5ZKbVJSKassKbRUx9QpqYVF5pQZK2qyW6u01Emt01as66ZW1yZuHpSVKWlzq5RWeynDsNVHtFZpq8pNpVak1XoKUzYKq6SNqVRLZRaqqzVhVmqplFInVJYqs8a2lihJWapGVJQSm6lIcwsqpNQaq7VNylbVrKeTVGYjpZjJaam4mjIrZdy35iurrVZpqdYsn0K1Vqot"
+  },
+  {
+   "post": "ig/tein.444k/18121874965824858",
+   "h": [
+    "6662636058546879",
+    "2aa5676a5bbb6c6c",
+    "3237362e5c7f77f6",
+    "9696c98dab2e9ecd",
+    "96b2337ada8caecc",
+    "ecccf7e7c3db3397",
+    "7b6273d9f175dd49",
+    "4e4e4e8e9c951b1c",
+    "036747c7c6879b09",
+    "4c5c1c9e9c9e9e1c",
+    "31393d393a3eb89d",
+    "edf6e3cb6bb3f7d3",
+    "727273797975cd71",
+    "4c0ccc8c8e9c959b",
+    "985ad89c9e9cad93",
+    "37e7c6c68f9e9699",
+    "47e6e7c5c6cac9cc",
+    "474ec78fae361b19",
+    "97963f0f0f1e66b1",
+    "1e9f9d0e1e1c2432",
+    "c7e6e4e7e6e6c376",
+    "7cfedab9fec8c4c6",
+    "e7e7e4e5e6e6c35b",
+    "cc5c9c9c9c9c186b",
+    "0e8f8f8f8e96931c",
+    "393c3819262b4fcf",
+    "7c3c3979663c3ed3",
+    "f3f37c3c397b36b4",
+    "e27379783a5a22be",
+    "8fceafc6f3e3ed39",
+    "667739383226321f",
+    "9d9beeeacbd3837b",
+    "9f8facc6e7f3e3c9",
+    "148babaccccff7e3",
+    "191919bd3d1d3c38",
+    "53534767c747cd96",
+    "d296072746ce8d9c",
+    "c95b8393a36763ed",
+    "6c6c0c4c8ece9c93",
+    "a76676363b71756d",
+    "a36672323b31756d",
+    "67647476737371dd",
+    "33b2b839b59c1e9c",
+    "0676c6f2e16c1796",
+    "281e3e2427133329",
+    "3a1e2e2c17372b29",
+    "8a3e2e2c2d77273b",
+    "123e3e4e49276777"
+   ],
+   "a": "bXarZdS0M0VWu4toKFPWtq3FpJpKJlTLpaXaSk0TTG61kEop1JYWamk1ytqldJtlJJoTM8nKllzJtHNaxUU6spEuZtOqjFUp9bjK0mRnCZoUK7JeVb2tUKqh7SpD0dRnKYyWIyqPSnORmyQPlVhOJ7LcbVFWoypOmydVuGW1qVoOaorUF51EUi6zUmpGzdli9JQOSeKZvXdWnFtDriUpn1RkyoosYdJs6Wopli4t1lVxqdJOvbBKtfTMnmtrtaraJTRrcZSOLbHRNtbaKo0VdkqhJU27cnXSgq1l+L/mzDlijIOaPEQfIcqSlWwlO8LJaRWWxtXbCnHjkxWryhaTVk2j36yi3HRx2yYon4Vwo9zd626zusgVz4omTXE039OmLWExtmJJVW+aklftrUQZm2JE37rlIXqRxkyxsw3cUlWkqCuVTVGyLtn2p1pbjezS7SGVnVrK6tCUI1XXYqwNMa5rASn2ltziYlWNqGPW2CRKMrM5NNXO6ituULWJ0uPptCZImdJmqRaNLdKjVailXKryDWdLmYql1avVVEGz6qYtWR5M"
   }
  ],
  "short": [
