@@ -465,7 +465,8 @@
   "ig/moatdipamir/18134086354889260",
   "ig/crugomem/18113913932254658",
   "ig/cool_kryg/18000850452101723",
-  "ig/playr.ok/17915090865667090"
+  "ig/playr.ok/17915090865667090",
+  "ig/bersokrug/18130111429905547"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -934,7 +935,8 @@
   "1b3b93333131b917",
   "b899393e3e6e8cd8",
   "86a6fe534381c2e0",
-  "ac9ccb48a59dce62"
+  "ac9ccb48a59dce62",
+  "cccc8e0eccecf078"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1458,7 +1460,8 @@
   "ig/krugooc/18039970217916789",
   "ig/wedmydblya/18122123492101857",
   "ig/crugomem/18008747685032210",
-  "ig/krugooc/18115344671218225"
+  "ig/krugooc/18115344671218225",
+  "ig/bersokrug/17917673325481150"
  ],
  "posted": [
   {
@@ -3937,15 +3940,21 @@
    "media_id": "18444334909196771",
    "link": "https://www.instagram.com/reel/Dhm7rl-SNYB/",
    "time": "2026-12-31 10:41"
+  },
+  {
+   "post": "ig/playr.ok/17915090865667090",
+   "media_id": "17910914370676656",
+   "link": "https://www.instagram.com/reel/DhnCrgJwXyq/",
+   "time": "2026-12-31 11:41"
   }
  ],
  "token_checked": "2026-12-31",
- "runs": 408,
+ "runs": 409,
  "ready": {
-  "cid": "17963391396055818",
-  "post": "ig/playr.ok/17915090865667090",
-  "caption": "Когда решил помочь с лодкой",
-  "at": 1798713890.57383
+  "cid": "17963406648055818",
+  "post": "ig/bersokrug/18130111429905547",
+  "caption": "Когда пошел раздавать подарки в парк",
+  "at": 1798717407.979493
  },
  "frames": [
   {
@@ -13003,6 +13012,39 @@
     "f0b0e2a2e2c6f474"
    ],
    "a": "kkyGM06sUZam+5mkclmlqlsWVKmsY2OE3EhTWYSzKWyplnNuRhjb5a2GeguU0KmRUpHjbQ5vUaLSEzKyT8y0le24U+ukNEtysM1aDY5TMzVOqqHCnk5RE6CeedG3q0hTLkzZmTn1JPLCTA9GzWtyrGnNlG5ik54bLfTXbL7VMaJO1Yu40csodFKlbcrVlSJ525JVdWuWlC2TWqisVWurpNZbuaSM1eYqcNPFiMwnG7nkS6Q2U1VGWKnX1Ct6zrEZnLHnDmaOmTMwtmfGGEnvKtdaujXokFpZTImlDlI5Prb0QjFWzO05i9bUMavGVHGrl1ble1zpSGmEFiGr2ogwUs+lMFpDV8ytUxOvbVhTjV6WpDEbcDapiXNSx+2nICkUnEphx5yUcA4M5Unp50YYIXHrh5QYw2IqjB1x0u/25uWcWVdKWrLsJZHMPTHW8fMMMLNxZI4pKEVj2xiK5/SMLXNSjpQxpVFqIlWOiSkkeZvO5a1VhU4Qk2WkogimpA7ZUyxjctSRrN6sTRljpoZjM1DrtJSIyXMtsZa88M9prBUabXGSy+qHZXBW3JGv7RCypF5HZAypWarnVCxNU6ucdFcmqNnTJlJVKavmZsRSOdXWkA1lQ6qWkbFu"
+  },
+  {
+   "post": "ig/bersokrug/18130111429905547",
+   "h": [
+    "7c3c363736a4b0f4",
+    "8e0f4f4f1ee5ccf4",
+    "4e4f4f0f0fa4cce4",
+    "4c4e1e0c8c641011",
+    "0c2ececc986c2c34",
+    "5258989bb3e65efe",
+    "7770d0d387079d3b",
+    "b776ee69e9e9e1c6",
+    "cb6765e7a2f1f3e2",
+    "d77df8f4e4cce4c9",
+    "fff5f4fdf9f5ecf2",
+    "3d3f7d7b7bfbfbf7",
+    "3b3afbfbfbf3edfd",
+    "d6597978f3f3f2fb",
+    "8b4d7f77e3eaf5c7",
+    "8fafb9b9b0f3f3f1",
+    "5f777763c2e5e2e6",
+    "37ffecc5c7cbc7cf",
+    "5f6f69e1cfe7e5ed",
+    "5f6fe9f1e7e7e5f6",
+    "dedbcdf3d7ddb4f0",
+    "7eefedf9fbecfcf9",
+    "3c7a6379fd7efeb7",
+    "ecfffef9ffb6fe4d",
+    "8b9feffdfddfcbef",
+    "f41f7b7af9f9f2e4",
+    "2001055993e7c3c1"
+   ],
+   "a": "VC2t0sa0laEojuMiOkte+KS0yqQTtUpKYduxDQp21ayLUmaXRUuiiNhdZauatG1UBrpr2XpHyYTSmDWi8yRa1Qz76U4txy261nBljWWdqnDtu1TGqyw0U54Ww0w8o3Bew4yEYPa0216pQe2udJ+eY+WimgVG3DlTdz4KtU9pgWhEm6SeW+lW0axOqV91VK6yDUtTMo3cJJ9LsqeoeFOehHFLwQYarUjZtmazZM3KDJlYLafHkbayKWnB3BJq9Sf/2GK1rm4pbJQ3GZZkcJZtsZJdSKclMw=="
   }
  ],
  "short": [
@@ -13189,7 +13231,9 @@
   "ig/moatdipamir/18115119326190276",
   "ig/krugooc/18075247316787945",
   "ig/crugomem/18083387309442550",
-  "ig/krugooc/18120577337614696"
+  "ig/krugooc/18120577337614696",
+  "ig/menbomz67/18139764691833648",
+  "ig/menbomz67/18122111975113839"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -13257,6 +13301,8 @@
   "ig/moatdipamir/18115119326190276": 12.65,
   "ig/krugooc/18075247316787945": 12.12,
   "ig/crugomem/18083387309442550": 12.12,
-  "ig/krugooc/18120577337614696": 12.12
+  "ig/krugooc/18120577337614696": 12.12,
+  "ig/menbomz67/18139764691833648": 11.24,
+  "ig/menbomz67/18122111975113839": 11.26
  }
 }

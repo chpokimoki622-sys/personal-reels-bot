@@ -71,7 +71,8 @@
   "ig/moatdipamir/18353575036256448",
   "ig/moatdipamir/18421761481080610",
   "ig/gabrielriley590/17892340149619524",
-  "ig/kazinak2026/18119921626785951"
+  "ig/kazinak2026/18119921626785951",
+  "ig/vikunyamil/17965537329228013"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -145,7 +146,8 @@
   "9384031130383c1c",
   "2ee7f3aba6666543",
   "263e6c34670c6707",
-  "cec48c066733bacc"
+  "cec48c066733bacc",
+  "ecec8c5bc5ca68ec"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -649,9 +651,15 @@
    "media_id": "18122876096007062",
    "link": "https://www.instagram.com/reel/Dhm1QNJhmh3/",
    "time": "2026-12-31 10:41"
+  },
+  {
+   "post": "ig/kazinak2026/18119921626785951",
+   "media_id": "18187974892441640",
+   "link": "https://www.instagram.com/reel/DhnDAD4uppu/",
+   "time": "2026-12-31 11:41"
   }
  ],
- "runs": 72,
+ "runs": 73,
  "token_checked": "2026-12-31",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3587,13 +3595,44 @@
     "70707268cec77d39"
    ],
    "a": "slistFYr1JpbxaP6XCkp1rN2pByyYFsjk1rYpCfJWZNMPOa6VumpeA66OVf34qQn1ko2HVLWjHvJrHKCsyQsd6lA66WSulVxZGnZiFZsWpsSdatORNStzymx1iZTyhyprHZSxW2NynqxxdRGWZqR1T0qpnS0ylstpfKugVmNclOkKlyD0k2pPEPzpdXcKlP+y+Jp1ZRqRZWsEunEtsZSO3PFrRio6lJnqaBlJ1L6EpwshZlkbgvTuKt3VMisjta5M3ebzqnUZIHLZJSccVI="
+  },
+  {
+   "post": "ig/vikunyamil/17965537329228013",
+   "h": [
+    "c745831161c09845",
+    "ee70860e2a49cd6c",
+    "9e1e179ec6c2f86c",
+    "3a366666cec66868",
+    "b178f0f3c941c183",
+    "7178d2f3c941c183",
+    "b178d2f3c941c183",
+    "3a343684e4c67868",
+    "3a343684e6e67868",
+    "7158d2f3c941c183",
+    "7158d2d3c9418183",
+    "3a361686f6e67868",
+    "9e161686e6e27868",
+    "dd161686c6e27868",
+    "dd1616c6cee2686c",
+    "7158d2cbc9d18181",
+    "3158d2cbc9d18181",
+    "e3d2a32f0630e26f",
+    "e2c2a2272732e6e7",
+    "e3c2a2272732c6e7",
+    "8d3616c6c6e6686c",
+    "8d3616c6c6e6686c",
+    "8d3616c6c6e6686c",
+    "8d3616c6c6e6686c",
+    "8d3616c6c6e6686c"
+   ],
+   "a": "tdqqJhVd5qpdETbWjWlT7qI0W5OcKi7n2u6zsGVTWyBf3Knqs51WYasXVCRGGlbXreDaoik5HUSYIlSwBqdxTmp7lczd0D5BMrnhXhY59Sxb0tWjaoyNU5Kv6pg9Z9Jo2SOcGXWsaMaKYc0TIk5VkzZsq+RkmC1n1tMx6OtWHA5Vd8u5u2Y0jVdz6JzyWDiTSSmm/ZVkxtbSqmnVqVYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
   }
  ],
  "ready": {
-  "cid": "17932563402241188",
-  "post": "ig/kazinak2026/18119921626785951",
-  "caption": "Когда перешла на сок вместо кофе",
-  "at": 1798714058.961831
+  "cid": "17932579233241188",
+  "post": "ig/vikunyamil/17965537329228013",
+  "caption": "Когда ждешь конец рекламы",
+  "at": 1798717662.0475838
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

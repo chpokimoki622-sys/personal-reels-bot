@@ -355,7 +355,8 @@
   "ig/moatdipamir/18155145745566842",
   "ig/gabrielriley590/18353750503270956",
   "ig/krugooc/18075247316787945",
-  "ig/reel_flux/18027783812868582"
+  "ig/reel_flux/18027783812868582",
+  "ig/kazinak2026/17873744619645084"
  ],
  "hashes": [
   "181c181818183c30",
@@ -713,7 +714,8 @@
   "0709bb9bafb53303",
   "e7a4c25331333332",
   "ce8e83b373572d9c",
-  "185a1b0f5b5f5e18"
+  "185a1b0f5b5f5e18",
+  "d858dede5faec6e2"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -3083,15 +3085,21 @@
    "media_id": "18113809160334956",
    "link": "https://www.instagram.com/reel/Dhm8OhhSpXt/",
    "time": "2026-12-31 10:41"
+  },
+  {
+   "post": "ig/reel_flux/18027783812868582",
+   "media_id": "18089562584336453",
+   "link": "https://www.instagram.com/reel/DhnC37UQq_w/",
+   "time": "2026-12-31 11:41"
   }
  ],
- "runs": 376,
+ "runs": 377,
  "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009800036840354",
-  "post": "ig/reel_flux/18027783812868582",
-  "caption": "POV: курьер приехал в Амстердам",
-  "at": 1798713997.2759793
+  "cid": "18009812993840354",
+  "post": "ig/kazinak2026/17873744619645084",
+  "caption": "Когда тебя слишком сильно любят",
+  "at": 1798717626.0564988
  },
  "frames": [
   {
@@ -12843,6 +12851,37 @@
     "584bc5c8c8c8c8c8"
    ],
    "a": "U8LQvjxt6cK3slNarD62RHKjqb2tHj1FjJfijnlaquDUMWtbJZxKY9bQrVmU7rVWDitjMapupF0rvVRSm4pENNDit+RFn3pzq6k0RkI/LuGe2NMcrfllAmpKlahi1yVnWoxFkqlnruBZWfOxYN5Xg51ybOG3loRdYu6VmXpi0btqHirNO9TVSyo4JDSa0WvLWSWUjtzBax+1eJacVTPaaukWYuk0hqlyGp3bjCRDaTlFX5qmVDEnSpicK2aG2iOF3HblsA=="
+  },
+  {
+   "post": "ig/kazinak2026/17873744619645084",
+   "h": [
+    "808041c1c3616161",
+    "ed6c7e7bd99cbe8e",
+    "f36e3801073efc7c",
+    "b3a638238ebcfaf0",
+    "9b8ecccc999ff72f",
+    "c880c08080848087",
+    "85c0603b37173e2c",
+    "060e0c8180f0c0c0",
+    "181939130ce0c040",
+    "71313972320c4000",
+    "6461793919313000",
+    "1dccce868e8cc3d0",
+    "8c8988c878707060",
+    "868684ccecf0c0c0",
+    "1131312122810100",
+    "f6e6276663438743",
+    "bcec4e46c6c6870a",
+    "f666074362438707",
+    "6727436343878703",
+    "cc8c8ccc86060e0c",
+    "cc8c8c8c8e060e8c",
+    "8c9ccc8e060e8c00",
+    "cc9ccc8c060e8c00",
+    "9c9ccc8c0e0c8980",
+    "c3c4d1e3e3e4cc00"
+   ],
+   "a": "ucWMiifdThqxZZnK5mpa2k4iIVWZvlxLt7pnM05CMeWQmkx9rsKyJVpaBW2ii8SkWVbYmzNSjG1pre4EM1IK6eaNaxhdxZaqNXbMXdK2uZF6V+ayTUkqTkWTmlrnpGFLXoXnqtLQKh09X2uttloZtxxN9OArWWY2jZrRLErG/dFNTnAojKVRaqISGulXwmA8qdOermlDZtKT1WIqPemYeO/dAifduDZRusxDxekzFSIqHNT2D02naYeWOnDC1ws4"
   }
  ],
  "short": [
