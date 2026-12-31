@@ -436,7 +436,8 @@
   "ig/bersokrug/17921171412508363",
   "ig/tein.444k/18121874965824858",
   "ig/funasta02/18111154831980811",
-  "ig/crugomem/18115012841191396"
+  "ig/crugomem/18115012841191396",
+  "ig/tein.444k/18123003653000074"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -875,7 +876,8 @@
   "e0c6cf173f3dd172",
   "d29071beaabefcf8",
   "5cbc3c2cae3f6676",
-  "e89c3a39382a33b8"
+  "e89c3a39382a33b8",
+  "8808131d1e16169c"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1331,7 +1333,8 @@
   "ig/krugooc/17991917022106586",
   "ig/tein.444k/18066697970532738",
   "ig/playr.ok/17894725875688533",
-  "ig/krugooc/17955305925056417"
+  "ig/krugooc/17955305925056417",
+  "ig/bersokrug/17916787332476062"
  ],
  "posted": [
   {
@@ -3697,19 +3700,25 @@
    "media_id": "18002646000051540",
    "link": "https://www.instagram.com/reel/DhmuaC_BWFw/",
    "time": "2026-12-31 08:41"
+  },
+  {
+   "post": "ig/crugomem/18115012841191396",
+   "media_id": "18095346116305895",
+   "link": "https://www.instagram.com/reel/Dhm0_n1Be7f/",
+   "time": "2026-12-31 09:41"
   }
  ],
- "runs": 405,
+ "runs": 406,
  "token_checked": "2026-12-31",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122612149946617",
-  "post": "ig/crugomem/18115012841191396",
-  "caption": "POV: вышел в ринг против бати",
-  "at": 1798706711.997293
+  "cid": "18122621638946617",
+  "post": "ig/tein.444k/18123003653000074",
+  "caption": "POV: застрял на кассе самообслуживания",
+  "at": 1798710326.3178778
  },
  "frames": [
   {
@@ -13067,6 +13076,41 @@
     "26430383298a8383"
    ],
    "a": "pzGSSlpttIoodydludrZW0aqpIo1VWyd0qqrk1RuSmatWSZtqbK1dFKpqdZSZFXarbdWmatmpGVzuoWEaVPavCe1mWp3bY2z1AwqkmXp6tKzDVC6dZLLZTpWRamuVhy7wQYq9HFjmqlnzr1p1rROXCDWAytf6TSV0jyyUE2dDWtTlszqKhUVleYqSXlrxVcJVNQtX1sqjVFTJuQZi93WZNKrKbPlyAsvXFdK05GvbAUnqrHQSLg2jN1TJsXbIyRGqap1JprbRUx0GSdvjNYXKTM37EmbxjAqpZGGIkudKUe2Mbwra/WWSO7SUS2xKrOcTMeuu3M6msO3glmlpYppdU1JShymkrdqq+ekHtJZFSESLOv0Wr06Q7lmVr1Wxa4iqZhVQ1uVLAoWV1ZXuavFcDPsiealDatipDZj0dhKLtGUil9zGytp5EI2rNUBNsrFNXCzyU0vyrK2NlalnYljvOjSVdo+N0+17cJtjab52aLoNHYN1UoZ5a5b"
+  },
+  {
+   "post": "ig/tein.444k/18123003653000074",
+   "h": [
+    "8a9c9c7dcddcd86c",
+    "69737b3b9b1b9737",
+    "2c2c1d191d1f1f1b",
+    "0e343515150f0f0e",
+    "8e1e16110e0f0f0e",
+    "8e1e14111d0f0f8e",
+    "1c2c010e1e0f0f89",
+    "1c280b331a1e1989",
+    "1c2c03121e1e1d99",
+    "1c2c23131a1e1d99",
+    "0c3c011b1a1e1c9d",
+    "8c3c35191b1e0c1d",
+    "8c3c3d191d1f0f1f",
+    "46ce0e34151c1d1d",
+    "9c1c3c2d2b391616",
+    "9d9c3c29232b3616",
+    "1c9c3c292b1d1e0e",
+    "991c396b233b1e1e",
+    "9919386b333bde96",
+    "9d1c382b3b1b1f1f",
+    "9d1d382b3b1a1f1d",
+    "9b397957363e3f1b",
+    "99195357373c3d19",
+    "ce8c1d19191dcfc6",
+    "5d9d193a3e377f1d",
+    "cc4e8c1d15161f0f",
+    "33e3c3870c0c1831",
+    "72d2372303064763",
+    "333139090e2a1c1e"
+   ],
+   "a": "q9LGQkHlcUYai2RVq5BHU8yqw3EYZ2PNsrWwckidpAscLWvl1hrQSprUlblKbSmORpMx3DqrzVZpSpbFgqSVVEOreqMIKzmp9xayVgkpjc3S1oxENFXbKmvLTEo1VbaKr3ZWz+yQsXnq1TYhSySVFDXNjFRzqzBpWtpnp4x919bkMmrKYmW5qvaYcPk7k2xGWt+rmBWj0pSpTk6TF2cSkVYMLYprwqQ97JR2a1MrY/VOkrQdrYWI5tK5fSwpoZySSkyBtozhczfYuaUO9chLNappVIUi6tVySpStplJd9VxRMaqyhmYxTQ=="
   }
  ],
  "short": [

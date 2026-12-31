@@ -353,7 +353,8 @@
   "ig/crugomem/18119012366614786",
   "ig/krugooc/18158560873548373",
   "ig/moatdipamir/18155145745566842",
-  "ig/gabrielriley590/18353750503270956"
+  "ig/gabrielriley590/18353750503270956",
+  "ig/krugooc/18075247316787945"
  ],
  "hashes": [
   "181c181818183c30",
@@ -709,7 +710,8 @@
   "86878dccc8c1c7e5",
   "e8b9b8b899b3e3f3",
   "0709bb9bafb53303",
-  "e7a4c25331333332"
+  "e7a4c25331333332",
+  "ce8e83b373572d9c"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -3067,15 +3069,21 @@
    "media_id": "17971963614234330",
    "link": "https://www.instagram.com/reel/DhmuffJhahm/",
    "time": "2026-12-31 08:41"
+  },
+  {
+   "post": "ig/gabrielriley590/18353750503270956",
+   "media_id": "18046029401645684",
+   "link": "https://www.instagram.com/reel/Dhm1KM7hFvW/",
+   "time": "2026-12-31 09:41"
   }
  ],
- "runs": 374,
+ "runs": 375,
  "token_checked": "2026-12-31",
  "ready": {
-  "cid": "18009780719840354",
-  "post": "ig/gabrielriley590/18353750503270956",
-  "caption": "Когда вежливость вышла из чата",
-  "at": 1798706808.9825673
+  "cid": "18009790442840354",
+  "post": "ig/krugooc/18075247316787945",
+  "caption": "Когда телефон вкуснее еды",
+  "at": 1798710508.944505
  },
  "frames": [
   {
@@ -12766,6 +12774,36 @@
     "64e0f0727476b2b0"
    ],
    "a": "stxZiZzUrc5kMVPpqy6VmmpDV9V5OUixtka3KrdGWL0uzZkQZmtMtaNaNv3fBls7pMq0Zms1ttyV6qaUaQtZY5C8p4JOxbF4WK0sxbdK3dQyKV7epY1L2qQik5qxemcFbcWUuli8g1ZZz0wls6KOSdQas0psEZFqSsXs9kk5k6ZqnadSJVOWskiFpvQ0a/OWbEmeIcZWak51rCvX2Qyn8qYN21gpI1V1hmY8CY+2Vse1aogVqlg5okxLsxarlFO6nukpbVzap6ZVcQ=="
+  },
+  {
+   "post": "ig/krugooc/18075247316787945",
+   "h": [
+    "16dcf17138b17444",
+    "0f17717131b13246",
+    "0f0361716172520e",
+    "0f0f617171325246",
+    "0f1b717171120a06",
+    "0f1b11b1f1521ac6",
+    "470f19199998fae6",
+    "47072c0cdc98ef67",
+    "47072c0cdcd8ef67",
+    "07072c8cccd8ee67",
+    "07072c0cccd8ec66",
+    "070f5c1818903246",
+    "05607051606062b6",
+    "13918183434392c6",
+    "0746a78786465282",
+    "0719717071303347",
+    "0706060626e6c2e2",
+    "0746460610706068",
+    "0746460686c6c6c6",
+    "0746063662f26226",
+    "0746461632e26232",
+    "0746460616626262",
+    "0f13317131313246",
+    "0f17717131b13246"
+   ],
+   "a": "t3VKrazaE8ejylhtp1TYx06pt51Xp61yWpsjwqRk2WwcNSemtoqNVHYruqrb3uasK3VZNYzKaWyatVRnU12ylmXLqLLaqmhF87TVyGlhmt5RtbZVThosU5esTKuoRDQf26XdpFt7k9lsUtYuM6UYR7ZqaP6NKhOVUhamiVjZIW+cQVgpc+qnFJ37joVJ5WlrxpbTBlfDlfZqqfWFWujjneX2kGOmlqlMkafbSrV1Sm2s2rmns9pYaGcF"
   }
  ],
  "short": [
