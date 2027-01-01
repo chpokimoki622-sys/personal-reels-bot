@@ -138,7 +138,7 @@ def _pages_needed(cfg, username, got, taken, own, now):
     Deep reading is once a day at most and comes last: on 30.12–01.01 six sources with one or two unreachable old memes
     each ate the whole limit every hour, and the new memes of the others were not seen for two days."""
     import time as _t
-    if not got:
+    if not got or got.get("partial"):  # partial — only the newest posts were loaded by hand when the source was added
         return 0, 6
     if now - got.get("err_t", 0) < 12 * 3600:  # Instagram has just refused this account
         return None

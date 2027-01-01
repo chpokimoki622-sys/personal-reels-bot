@@ -70,6 +70,14 @@ ig_accounts:           # Instagram-аккаунты с мемами в круж�
   # 28.12 не добавлены: memesvinste (мемы не в круге, а в размытом прямоугольнике); novoe_zdorovie (1 подходящий ролик из 80);
   # angel_brokeheat, talalayurb7, krisstarritt, hamskrug, platypus.3083422 (Instagram не отдаёт видео);
   # varenichooook, homia4kov, memoland777 (аккаунт не виден через API)
+  # 01.01 от владельца (15 каналов; koalanaklala, krugooc, bambucorne, gorilla.memas уже стояли): круг режется чисто,
+  # баннеры выше круга; цифры — ролики длиной 12–36 с от 20 тыс. просмотров
+  - gerbik_krujok      # 24 из 54
+  - leopard.3486948    # 15 из первых 92
+  - bulka.kryg         # 11 из 52; ролики в прямоугольнике бот отсеет сам
+  - krugolego          # 9 из 29; своё цветное кольцо вокруг мема отрезается полностью
+  - nutskrug           # 2 из 21, канал новый (34 ролика)
+  # 01.01 не добавлены: lolwave7, nikavrug, zaprix.lol, showzastavki, jellyfishedbrain, angel_brokeheat (Instagram не отдаёт видео)
 ig_check_banner: []    # в Playerok.Клипах перезалив роликов других участников не запрещён
 ig_priority:           # 17.12 по просьбе владельца: сначала мемы этих источников, пока они не кончатся
   - kloperisos
