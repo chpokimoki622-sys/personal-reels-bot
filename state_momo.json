@@ -482,7 +482,8 @@
   "ig/gabrielriley590/18180771514446833",
   "ig/kazinak2026/18079877453723783",
   "ig/kazinak2026/18055316933598496",
-  "ig/kazinak2026/18116494547115233"
+  "ig/kazinak2026/18116494547115233",
+  "ig/vikunyamil/18119980019048303"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -968,7 +969,8 @@
   "d07a311e1c931038",
   "7965643460627c70",
   "f0c2a656e6e26598",
-  "f2339130b32131b9"
+  "f2339130b32131b9",
+  "e6626386d6acbc6c"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1513,7 +1515,10 @@
   "ig/cool_kryg/18121410260517742",
   "ig/menbomz67/17942064150404264",
   "ig/vikunyamil/17976996252161102",
-  "ig/krugooc/18095032913703529"
+  "ig/krugooc/18095032913703529",
+  "ig/crugomem/18129990980472944",
+  "ig/krugooc/18188109334446208",
+  "ig/crugomem/17915649852598617"
  ],
  "posted": [
   {
@@ -4088,15 +4093,21 @@
    "media_id": "18160755919544629",
    "link": "https://www.instagram.com/reel/DhpnM6BtSMf/",
    "time": "2027-01-01 11:40"
+  },
+  {
+   "post": "ig/kazinak2026/18116494547115233",
+   "media_id": "18144906310648790",
+   "link": "https://www.instagram.com/reel/DhpuFmhh7D6/",
+   "time": "2027-01-01 12:41"
   }
  ],
  "token_checked": "2027-01-01",
- "runs": 424,
+ "runs": 425,
  "ready": {
-  "cid": "17963823765055818",
-  "post": "ig/kazinak2026/18116494547115233",
-  "caption": "POV: друг слишком подозрительный",
-  "at": 1798803765.6248913
+  "cid": "17963838639055818",
+  "post": "ig/vikunyamil/18119980019048303",
+  "caption": "POV: заказал пирог в странном ресторане",
+  "at": 1798807441.3874784
  },
  "frames": [
   {
@@ -13887,6 +13898,49 @@
     "1c3262274d472143"
    ],
    "a": "xEetQvTslvkvJxoORZnpVMXsumohs4XEmliWYGqnMa6nksy7mk0zIaypS+BUG+I8RicWVHSN25KpcFIvrJhb468VlWpLrbZeWxFloapcUUaEn1KupDMZ3Wq1U2iNl1popU3KUlWl62pp1/IuDtm1JEbPwKEtM5jsNpjXSejKm3U1tUZNWpqoJ2ucqnBZWKTj2ZpWZXayOuNQS+0UytqzLCzVj1N5rlaaDVW1LGj3zMKxdGKN1VspJWpwtKjNRiudsrD1Uo1s0pNitA1s0ZMMTw5k8ZsMZs2k8pIMbdoxdZCOPvLB62IacKShSU2n3rND3iM2ZbGaTLU2uVtEJP3aoylXpbwly/FkDtRzrSlrkqtamLXqUaVMXafysnIeVS2qSbGjzFgxrnu1Fq7lVOtLUJq2JV+STlXJekVNaQzzsxY="
+  },
+  {
+   "post": "ig/vikunyamil/18119980019048303",
+   "h": [
+    "7068686c9ccae03a",
+    "61e8288899c16178",
+    "e9e9699b93d75776",
+    "c9c943d33796cfee",
+    "c9d9d3d336a68eee",
+    "d1d99b2323a7c6f8",
+    "c1d9dd3121a1e1de",
+    "cad29834b1a1ec8e",
+    "5c5ccc3ca4a6ec90",
+    "585cd818988d74f0",
+    "c141496124b43273",
+    "c9c5e1a1d0d0c866",
+    "999099c9cca4a4de",
+    "080a191c94909094",
+    "4c40181c3430b0b4",
+    "dec85cdc303040ec",
+    "9a889cec3430206c",
+    "ba88ccdc549090a4",
+    "969050f4246448c4",
+    "dcd8d85830b064e4",
+    "9ec6dedc3cb8b1f0",
+    "9bc3d3df37ae9cf4",
+    "d9c753db339686f1",
+    "59c74bcb13975771",
+    "59c461391c0c5272",
+    "d940491185711005",
+    "88101991890180d8",
+    "217131d37302c298",
+    "e163071662f2810d",
+    "62f2f270c0800c76",
+    "72f2f0d0c0c0c7c9",
+    "66e2c0c1c3e0c387",
+    "23e0607161f0f041",
+    "a53070706430f0f0",
+    "a7b73b767460f0f0",
+    "54c898d8417121a9",
+    "a0e1646021a898d0"
+   ],
+   "a": "tLbZlFrqI3PJG5ytMvdlCq4x26pujTFNnbKXtGpJJbYgAdpSNW1Z1vK4ikMVKiullkzZtTtJJNbUumFlWi2lZOpHYinWypkVY+y+OSyrlFTXUmuH1NnGujtlaYJUcCO8W7LGdTXxWG+7wsZrFptzJY1qGtlllLBIqzJtWUenipo5ZFcf9XJlvZpaSSUy8kVpotbVKyydWNQDy/RSj21ysiEjnkxyOpbnybSPzUWGa1PT1CwrJD202slca0ukpbMztlXV7mJlrqS1Ws1aWpGvQ6ZaraRUm+5mWclkKZecaXeMnFSta2qTlilVVKpUczZty85sGbalw7oaxyxXxLpZ2i0tkqWVWWEq2rQk9FZbJY17UqmqllJstFtZuVJmpFRJGEuRFg=="
   }
  ],
  "short": [

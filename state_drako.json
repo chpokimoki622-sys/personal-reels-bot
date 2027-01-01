@@ -373,7 +373,9 @@
   "ig/moatdipamir/18113789471624672",
   "ig/kazinak2026/18029593403908142",
   "ig/kazinak2026/18091056689258921",
-  "ig/kazinak2026/18195818407410420"
+  "ig/kazinak2026/18195818407410420",
+  "ig/kazinak2026/18124418491922646",
+  "ig/yavkruge/17912039427473709"
  ],
  "hashes": [
   "181c181818183c30",
@@ -749,7 +751,9 @@
   "1763b21b5bde4d03",
   "060120e060000113",
   "e0aca9b9b1a189c3",
-  "ac9ca80c4c8c0e0e"
+  "ac9ca80c4c8c0e0e",
+  "1e3b3b3b3b333333",
+  "6ec1c0c0805c7439"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1092,7 +1096,10 @@
   "ig/krugooc/18097889798703312",
   "ig/moatdipamir/18148670812611208",
   "ig/bino.reels/18047565020834006",
-  "ig/funasta02/17918228391555641"
+  "ig/funasta02/17918228391555641",
+  "ig/kazinak2026/18370993009209097",
+  "ig/kazinak2026/18124418491922646",
+  "ig/kazinak2026/18120761963513319"
  ],
  "posted": [
   {
@@ -3230,15 +3237,21 @@
    "media_id": "18008568564035032",
    "link": "https://www.instagram.com/reel/Dhpnu8FNSXC/",
    "time": "2027-01-01 11:41"
+  },
+  {
+   "post": "ig/kazinak2026/18195818407410420",
+   "media_id": "18002314017100440",
+   "link": "https://www.instagram.com/reel/DhpuZFChgx3/",
+   "time": "2027-01-01 12:41"
   }
  ],
- "runs": 392,
+ "runs": 393,
  "token_checked": "2027-01-01",
  "ready": {
-  "cid": "18010141523840354",
-  "post": "ig/kazinak2026/18195818407410420",
-  "caption": "POV: отец-инженер решил улучшить детский транспорт",
-  "at": 1798803915.8094418
+  "cid": "18010152449840354",
+  "post": "ig/yavkruge/17912039427473709",
+  "caption": "Когда навел порядок в сосудах",
+  "at": 1798808050.057169
  },
  "frames": [
   {
@@ -13581,6 +13594,83 @@
     "12dc5ce6d8a58ce1"
    ],
    "a": "pRVSKhBPjLEBjWVGbjrLxFJqZag5FdVqUq+/VZbaeaONLbjZXyfiuJ1bD6QSQRKrqlysxWM4mMJNyxYkQk6pWtSpyuPdt3JrqTxNtuKwFVno1NIvL/I11koxohKH/ZCuamuFkGjFz5wUNerUuSQB1uayo61xU5U8a1W5cmSITrnySqFESru3KW/WsCRYrv/hb5GY2gwtx8aFFGPqLVWQ6G87GOlzqoSUKWm1lMaWY2pzK5mozpN1VupXW6lkh7FQJ+dJldw81uopk8w6vPXLahgRS8swpmuLZFjO1PQKkzIjRd6yXuytdTtLaY3WGo628+hSw6m0mF4nL7GZTmKdSptmTiY5eVKKsZU5aYjQljSbWtU9JCVR0VIpJ2dOSpycu9OGNCVnedtYOVlpi5OmpdWWJ8zcMo5YcgutrWxlt1I9tvVUqu1Kmypl1UoxlTBJNWxRVpmYp7OUdGpLjpw1dRsj1dakPJqqalvu6ZW06VonbQ=="
+  },
+  {
+   "post": "ig/kazinak2026/18124418491922646",
+   "h": [
+    "1d1915111b1b2b3b",
+    "0a0a0a0a1a1c1c1d",
+    "4f4f4f6f4f4f4f4f",
+    "34346428686c6b69",
+    "1a1a9a9c9c141435",
+    "6b6b637373535673",
+    "277f73b733737333",
+    "0020020024581864",
+    "0101010501030303",
+    "e0e7e786888aa29f",
+    "c07e0f04c7dededc",
+    "243505283c243505",
+    "364c7396506a62b6",
+    "1b3bb93f3b7d1979",
+    "ba1a7efefefe989a",
+    "85a5e6e6e6e7e7a5",
+    "c6c7774b83c76787",
+    "87e44d441d0adcdc",
+    "dfdfd756962626fe",
+    "2222220808446064",
+    "7e7ffffd7d7c7cbc",
+    "080980881ad2c4ca",
+    "cb93121e66f6e61e",
+    "70ef3ec07e074073",
+    "cc5794cff73f0781",
+    "274d62f2d91213d3",
+    "695090c648594927",
+    "7a0f5a92e4b49226",
+    "77646a606f6848dd",
+    "0103030b030b0303",
+    "010909191b1b1b0b",
+    "a7ab0b577e60e0e0"
+   ],
+   "a": "lF4m3bChUkqsIduMUuaEk+u4q45UMatOSTGk0VuOTWNaqc6StmZOu7VjtNlNpC5Oq6NEXpcnynEuNxzNtaCqMjrf3UziaLWXS3E52C6wSUe1K9xizHhWTxKyZHgS+aajW4478atiVE0pR3a8bSOSbJa4rVJXoecOy9xRJzrc1SPVZkvpqZwU2VUsRqkqG6nCSmxVFZ4qKbWpqupVHU7WMLewCt9bDGDmFGMpcWaYw0WVmsdkSiVCk7SoUXna1SnNFm7bEK1DQ59Ud+p2U8g3jqlR3HBJ6baybi1VbSsWlZoYVkxFMpyhc1ajG0dhGi5xmmy009qWdUxTp0x2WMm1nLMhU2qFLew2K8tW1YrfK0rlJBW3RjEbbKUQXJqhZA=="
+  },
+  {
+   "post": "ig/yavkruge/17912039427473709",
+   "h": [
+    "9080c894aa613ef2",
+    "9080808028b9fef6",
+    "9080808028391ee6",
+    "9080808828391ee6",
+    "9080808828391ee6",
+    "9080808828397e76",
+    "9080808829b9be76",
+    "9080808829b9fef6",
+    "9080808829b9fef6",
+    "70e0e0e06878cd81",
+    "70e0e0e078cc8d81",
+    "701888c4e4ac8989",
+    "3c7cfee2e686c799",
+    "7064063ebaa0e1a9",
+    "f058187ce444c581",
+    "70e060181c2c4d41",
+    "70f0e0e060f03131",
+    "70e0e018382c4dc9",
+    "70f0e0e070dc9c9a",
+    "70f0e0e062f21b11",
+    "70f0e0e074b41c15",
+    "70f0e0e0e0203929",
+    "70f0e0e0e060f131",
+    "70f0e0e0e0e03131",
+    "70f0e0e0e0e03919",
+    "70e0e0e0e06071b1",
+    "70e0e0e0e0307999",
+    "70e0e0e0e060f999",
+    "70e0e0e0e060f959",
+    "70e0e0e0e070f999",
+    "70e0e0e0e0307989",
+    "7862aab6d83bbb6c",
+    "78664eb6d831b34c"
+   ],
+   "a": "uW2eaG2NaSw208npU3CFfVoKEratYSPeyI41dULMq6mrc9YSdLwql45iO40kS62cUja9qYtDFQspjrb0Uauv45QZy7CDR1R4bSurV0bvaYftFpaJe2byvFmqo1BCyRmE7eKsrHJxUxkpXtZqpCRd1lorszZs2dJj2+qtDyzKTZVrodYapTwqAySj0vSpWrsiTRXS2qxzHgrT1KU3milIlZZiqtVkxGQoW7lBdqtxlqyUYmuOVDWe483Y8VJivStPnINieYSmHUPmKHGYz3NKVlYiMc+djdZgwzqvtkxXrWlSiXaaiyePYmlQIolQzJyYtbFr5842z5KFabhNV0gotQAA"
   }
  ],
  "short": [
