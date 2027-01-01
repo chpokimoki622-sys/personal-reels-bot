@@ -370,7 +370,8 @@
   "ig/krugooc/17984003111921189",
   "ig/moatdipamir/18042864353909667",
   "ig/bersokrug/18437191300150131",
-  "ig/moatdipamir/18113789471624672"
+  "ig/moatdipamir/18113789471624672",
+  "ig/kazinak2026/18029593403908142"
  ],
  "hashes": [
   "181c181818183c30",
@@ -743,7 +744,8 @@
   "e0808001014c6ee4",
   "dc7333313786f64e",
   "e888a82e4ebefcf0",
-  "1763b21b5bde4d03"
+  "1763b21b5bde4d03",
+  "060120e060000113"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1084,7 +1086,9 @@
   "ig/crugomem/17996386179093334",
   "ig/crugomem/18162811660525783",
   "ig/krugooc/18097889798703312",
-  "ig/moatdipamir/18148670812611208"
+  "ig/moatdipamir/18148670812611208",
+  "ig/bino.reels/18047565020834006",
+  "ig/funasta02/17918228391555641"
  ],
  "posted": [
   {
@@ -3204,15 +3208,21 @@
    "media_id": "18661495237034157",
    "link": "https://www.instagram.com/reel/DhpTLdTSpir/",
    "time": "2027-01-01 08:41"
+  },
+  {
+   "post": "ig/moatdipamir/18113789471624672",
+   "media_id": "17920205550657284",
+   "link": "https://www.instagram.com/reel/DhpZqvfFsaq/",
+   "time": "2027-01-01 09:41"
   }
  ],
- "runs": 389,
+ "runs": 390,
  "token_checked": "2027-01-01",
  "ready": {
-  "cid": "18010103894840354",
-  "post": "ig/moatdipamir/18113789471624672",
-  "caption": "Когда отец зашел в комнату",
-  "at": 1798793052.6991673
+  "cid": "18010118732840354",
+  "post": "ig/kazinak2026/18029593403908142",
+  "caption": "POV: приехали",
+  "at": 1798796900.8752835
  },
  "frames": [
   {
@@ -13424,6 +13434,33 @@
     "b3a3a9999a960684"
    ],
    "a": "DqJZlbEpcefpxlMdlVbsLazcW0ObkmxBtiYbsVRZrWY45qZcqbA2u9NVxOaqLFOTSsnVSKmeVbka8616Hce2HimV1sBzqeUujBRTUzur6FwpYNUppu1qUtmRXo4SU6ksbYzS1PCbD2k6xJqS5V1VzpoT+XCTzixlbbjKpRdj4ZjtolQ3OV6a68zBMFZePo7ps2zNnuqIXXsy562aapwyI/RQQ27cWbSmHZpcFmpb9bGLZpKTTqq5XlaVrVpSkg=="
+  },
+  {
+   "post": "ig/kazinak2026/18029593403908142",
+   "h": [
+    "e127268c4b5b0609",
+    "c44c581636d40803",
+    "83c60c9e4e4c8c03",
+    "904c0629080c8c04",
+    "10f37130b1600000",
+    "0132322164800424",
+    "00112e2e06060600",
+    "01fec5c1c5c18000",
+    "7c38181919100040",
+    "881500a24884c418",
+    "9b1f1af6367fdb11",
+    "961e1efee6ffd323",
+    "941c1efcec7e97c7",
+    "b43c3afcecefbf86",
+    "3c3c3cfccccfbf96",
+    "2c3c3cbccccfbf8e",
+    "103010c850446485",
+    "30322110c1c39307",
+    "b020206040889008",
+    "9090212000804088",
+    "a7230b135fece0e0"
+   ],
+   "a": "1t02OTGg7JCpZRKRJHqWJVMlpVptiJprZIVZUJW6st2OWsmmJk2spK1aW/MT57aRsipV1V3UuyxOiGvf6CbSUD2pn8bUUqQ1U9/RUhUtttWK2jYqxwwtqbJyXodpLIpoU1m15VRSq6yVSWaWjk7NonpXTa3UUWLPUahp07uk1AerjVRLtnZMrVJb5Y61NcpLNDhrw1FxkmRuickxK7XUTlbUqUvNtEmLt9wVU6k+UqlWR6u2LN6WrBRJqxhpJIkx"
   }
  ],
  "short": [
