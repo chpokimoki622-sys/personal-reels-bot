@@ -381,7 +381,8 @@
   "ig/koalanaklala/18138787627823026",
   "ig/bulka.kryg/18115092188316271",
   "ig/krugolego/17984262825174451",
-  "ig/gerbik_krujok/17949217236090765"
+  "ig/gerbik_krujok/17949217236090765",
+  "ig/gerbik_krujok/18676346017050639"
  ],
  "hashes": [
   "181c181818183c30",
@@ -765,7 +766,8 @@
   "cc8cc9cc288898c8",
   "e0e2e4e4e1f3e0c8",
   "70ec64727a7a3c38",
-  "e1e2e6260ecc4d07"
+  "e1e2e6260ecc4d07",
+  "388c8b9d991b3307"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -3294,15 +3296,21 @@
    "media_id": "17986962885125559",
    "link": "https://www.instagram.com/reel/DhqQ1ulR4ff/",
    "time": "2027-01-01 17:41"
+  },
+  {
+   "post": "ig/gerbik_krujok/17949217236090765",
+   "media_id": "17993404508886626",
+   "link": "https://www.instagram.com/reel/DhqXetnttkk/",
+   "time": "2027-01-01 18:41"
   }
  ],
- "runs": 398,
+ "runs": 399,
  "token_checked": "2027-01-01",
  "ready": {
-  "cid": "18010216970840354",
-  "post": "ig/gerbik_krujok/17949217236090765",
-  "caption": "POV: доверил собаке вести машину в пробке",
-  "at": 1798825465.3468993
+  "cid": "18010227923840354",
+  "post": "ig/gerbik_krujok/18676346017050639",
+  "caption": "POV: учишь стих на ночь",
+  "at": 1798829330.576096
  },
  "frames": [
   {
@@ -13944,6 +13952,38 @@
     "ac8dcd05243c34f0"
    ],
    "a": "gFJ0p+ZyK061rU5WZSWbU6Va0zmIouY2iZFV7mpylgmbtCnddEgJc9TG8riNQnk14rJHTR0sWtOkVI5p5VQb36beea2WlJUoaVZGMZubykYsstVYSivjK3u0LWgYp/aUnFNrK9dcqqnl01DHlrgtVbjoTZWEKmuTl3XqupSSyUx5N5bZY7YWRcvKZiy50wUbeKHGTDunhXaXDbZUXlKpWhWtZK1uI7tyZdIzFmKdVCppza4pvpRHRmiW1julqdNQLFpnJbZlWG2mkukFVXhDppnxrOqSDmmlt5ZIY0+17Iq3Ug=="
+  },
+  {
+   "post": "ig/gerbik_krujok/18676346017050639",
+   "h": [
+    "1c9c0d2c3c3d2f7c",
+    "1c9c0d2c3c1d3372",
+    "1c9c1d3c3c3d7979",
+    "1c9c3d3c3c397b78",
+    "1d3d195d78396b79",
+    "393b7b79797b9ffd",
+    "3a7332bbb1379df7",
+    "7372b6b2b137f9f9",
+    "77767572633fbbfb",
+    "77666576636fb3f3",
+    "77647472633ff9f9",
+    "6764646463fff7f7",
+    "edece63533777737",
+    "edec64051b333337",
+    "edea7043cbcb438f",
+    "ceece847c7971397",
+    "ccece847c7971797",
+    "ecec64c7cfc34796",
+    "ecec24c3cfcb5392",
+    "ecec24c3cf4b058c",
+    "64742043cfcb0f86",
+    "64742363c7cb4fce",
+    "74742363c78b8fcf",
+    "f4746363c78b8fcf",
+    "e4746163cf4b0f96",
+    "f4742163cf4b0f96"
+   ],
+   "a": "aoTZdqZxxzozzpAyScVItaaqTCHbrBH8KomXA4h3I5bcTClhdLqKlFU4pep2lwmiwnVxa7yMMZvOZibbV1lpObOK3GxqhczEtIOTOmp3bkuYQBtlRFmrnBWn8xoOUXWMpViqKhIpT5+a18f6lqRjWim5kWSxkJDCTDWqEeXKFUr4leZIWySQ2ia7SXlYZ6fakbJN3W6hN0IbD0acnCPaVDGDV3nGtnJKJNWrXJ/m5LFJypYyq9k2Mq39U9NWor0VOaD3JMmsodO0JElVLBY="
   }
  ],
  "short": [

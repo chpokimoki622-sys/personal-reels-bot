@@ -489,7 +489,8 @@
   "ig/leopard.3486948/17900337261616208",
   "ig/bambucorne/18114480512356642",
   "ig/krugolego/18435553552157904",
-  "ig/bulka.kryg/18091487261710382"
+  "ig/bulka.kryg/18091487261710382",
+  "ig/gerbik_krujok/18134205142650634"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -982,7 +983,8 @@
   "69293386961f1ed8",
   "f0e04b536955548e",
   "e8dce6c70f1f5f1d",
-  "e8b83994c60e2c0c"
+  "e8b83994c60e2c0c",
+  "d096b36969e16107"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1539,7 +1541,8 @@
   "ig/bambucorne/18104317520106738",
   "ig/leopard.3486948/18402958669163839",
   "ig/krugolego/18112311794360187",
-  "ig/gerbik_krujok/18118637156336834"
+  "ig/gerbik_krujok/18118637156336834",
+  "ig/bulka.kryg/18083195444770335"
  ],
  "posted": [
   {
@@ -4150,15 +4153,21 @@
    "media_id": "18147276070618340",
    "link": "https://www.instagram.com/reel/DhqQc21xW9S/",
    "time": "2027-01-01 17:40"
+  },
+  {
+   "post": "ig/bulka.kryg/18091487261710382",
+   "media_id": "17920963227560733",
+   "link": "https://www.instagram.com/reel/DhqXRC0td4N/",
+   "time": "2027-01-01 18:40"
   }
  ],
  "token_checked": "2027-01-01",
- "runs": 430,
+ "runs": 431,
  "ready": {
-  "cid": "17963922378055818",
-  "post": "ig/bulka.kryg/18091487261710382",
-  "caption": "POV: твой кореш после улицы",
-  "at": 1798825354.5002892
+  "cid": "17963934132055818",
+  "post": "ig/gerbik_krujok/18134205142650634",
+  "caption": "Когда повезло, что я по жизни улох",
+  "at": 1798828953.8230116
  },
  "frames": [
   {
@@ -14261,6 +14270,60 @@
     "1ebe1f3ff7bf9ebf"
    ],
    "a": "+9BVFyNpTLzck6nP1nBbLqmwXoNXTU48KcpKOraUmcPUoSPXHBxSI2vMVGapOUijlcQpbVecVWmcBjrxqsNJhhW8q1mMMXskRAqqJZvVsjzd8kVlsixZkqK1W1o4z/VkG01Uove4ol1tdRWSkaumq9NUW9mpssiTFU0uampNU560mQ83wWedR26dFpK69tRCozViQhSiKn2RWDXKzqVtQhrtZJWzLKUyzEt5xmW3lpTSKarjSl+WcG0CW+ms/rKWVWWqujZplVCqtkxraZBWHz1jCKXa0qVpmcakepqZwSLkC5V2a411NbKrTURKzDqrFRuqVFWmgj1WrC7DUiPlGVvWtIuE/FtBIqbVHA=="
+  },
+  {
+   "post": "ig/gerbik_krujok/18134205142650634",
+   "h": [
+    "5919d2c7870f0777",
+    "4e1e98b9397d3eb4",
+    "9fef8e842646cbcb",
+    "e7670d0c1c1cbd26",
+    "fe7f1acd8f8d3cc4",
+    "060c9c393b1a7c78",
+    "1b33716cec68f0f1",
+    "0d01287064a4f0e4",
+    "038d04207878f0f8",
+    "9b1938367634f878",
+    "e692b2c3c38be9f8",
+    "c99e1c3c5cdcba78",
+    "f0b0ccd48ca4c8e1",
+    "a6e3e0c8889888e0",
+    "1731706c6cf0e0d8",
+    "6fe3e39191d1c1a1",
+    "72f0c0ccccc8e0e8",
+    "c99c94383873b232",
+    "1c3436363870f0e1",
+    "1a3eb93979599ef4",
+    "3978ececec68f0ec",
+    "377168c8e870e0eb",
+    "1b9934347c3870d0",
+    "8b8938362674386c",
+    "638783a0e1e0d8d0",
+    "3938787666e6b4f8",
+    "b9686c6cf8f0f069",
+    "e7674e4e1c2eaf3c",
+    "373150e4ec7070ec",
+    "6f63e1d991e1c0d8",
+    "2f6351d9f1e1f1fd",
+    "c7cd9c1cac3c7de3",
+    "99387676b4b8f4f4",
+    "333160ec6870e0f1",
+    "9b39787464b8e070",
+    "3371606ce870e0f1",
+    "9b386464a4b8f470",
+    "3f3f170f8fe1e8e4",
+    "7f7f1f3171619243",
+    "fefffd5e27b381a0",
+    "3e3f3f1f171b69c0",
+    "ff7d7efe0f37b381",
+    "3f07131b63d19018",
+    "286832eefe78fd8e",
+    "81a1a1c4f8f9b9a3",
+    "5b647bf2f278e848",
+    "cd969a39fcd7fee3",
+    "cd969a39fcd7fea7"
+   ],
+   "a": "aS4TVVSOU3NkjelirRubcFJmeZvUVHetpMybU0ipp04zt95OrKNb2NnSrWHFnVlvSJqTLlpV5tiTbq2GWiGfspnOontEh5irF1RzcmRtqNjMWZemLGne00ldl7ZOizPm1OSmE1PIUVW30sotXYKsdHPj0x5Z26aknWh2MyjIVnXKxYmebrIbIXRdaa/pcJaPmEdk2KwfqbBbZxNf2aJmUbFeWO2uozcdbaysjSFyU2Hc3FOXqlB2NKE9maMkm4JQXG3DnlMzrOSsolOdU1ppfir3JmCksFtfxnAWoySlaU7DuPm3MiEkwttYldFJvCYCJE2p4lOviluuyjGsUk2UsinOwxzSZKZjeZmpXKSgSx4bw5I656EYXqfB2JTOYafOZiFRSyednGpZVYKvq7D0Wk9dWY2melbjqCDjnKRqM9HMNqzKSTOkTFvNNFaloFZ8aLG/DiI2La1dYTH0W42nEyTxnIjDOlpyvOVqW1kcxqG3RmM+jHlaw+dsZxo1NZjEpUpT51sSrH5aObbBUuRtm6l0m4LnT7W5rxbVSkqVEGUoqdaDK21U3qylbbKGT1uOW1a0Pm7Ft+upNqybWl2nMrSigm5Xi9lxpUapwix+zHnXnZLBWXJpjpZX"
   }
  ],
  "short": [
@@ -14473,7 +14536,8 @@
   "ig/reel_flux/18249611908316637",
   "ig/kazinak2026/18210070552371723",
   "ig/bulka.kryg/18150699964612635",
-  "ig/moatdipamir/18142806713496604"
+  "ig/moatdipamir/18142806713496604",
+  "ig/gerbik_krujok/18676346017050639"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -14567,6 +14631,7 @@
   "ig/reel_flux/18249611908316637": 9.66,
   "ig/kazinak2026/18210070552371723": 11.89,
   "ig/bulka.kryg/18150699964612635": 10.4,
-  "ig/moatdipamir/18142806713496604": 11.79
+  "ig/moatdipamir/18142806713496604": 11.79,
+  "ig/gerbik_krujok/18676346017050639": 13.31
  }
 }
