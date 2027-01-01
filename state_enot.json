@@ -80,7 +80,8 @@
   "ig/crugomem/18123417256974454",
   "ig/menbomz67/18121421275840849",
   "ig/reelvaultru/18083352281420152",
-  "ig/gus_krug/17885400648627495"
+  "ig/gus_krug/17885400648627495",
+  "ig/reelvaultru/18104179721172688"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -163,7 +164,8 @@
   "e4c4ccec6969f9f6",
   "90a6e7677f4e2626",
   "2f78facbc858193a",
-  "d4aa2e6fe58dbeec"
+  "d4aa2e6fe58dbeec",
+  "073b2335332bbb1c"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -728,9 +730,15 @@
    "media_id": "18124686493977984",
    "link": "https://www.instagram.com/reel/DhpTQVzSmwC/",
    "time": "2027-01-01 08:41"
+  },
+  {
+   "post": "ig/gus_krug/17885400648627495",
+   "media_id": "17918103558582905",
+   "link": "https://www.instagram.com/reel/DhpZwaygm4C/",
+   "time": "2027-01-01 10:41"
   }
  ],
- "runs": 81,
+ "runs": 82,
  "token_checked": "2027-01-01",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3945,13 +3953,49 @@
     "9b09b0b43080f864"
    ],
    "a": "14o5lcxbWus5d9Q1t0arllgtt2JIqWwdTGmltrZSeKveTJB2e4gnaYw11lbSumXLMeUpH1ZpKdwjlZ5uZ5ucQpw1a6sj7ZEq3BAj/SeF3iKccrxVGamWlEIqORWx1Zg6bmVLGrqM3DrMrraq0lUrZWm4thSrHFTjU4WpWlSqKo3yUG2aiMxaU9amfb2pTGK71TQYQSuilnjZrn2LUkqlFCxFWK6VOdLKrZW41FZmqQpU9bu0zUsyNFHJXOqm1G0li7VK07Z2"
+  },
+  {
+   "post": "ig/reelvaultru/18104179721172688",
+   "h": [
+    "cccecfcececec6e6",
+    "76333b3b3d36373c",
+    "f991e0e6f4d3d8cc",
+    "f133c0cde4b49888",
+    "e2269393c9693010",
+    "c445233393c26430",
+    "84c567271393c164",
+    "84c567271393c164",
+    "84c567271393c164",
+    "c54d262792d26421",
+    "8081232793d26431",
+    "87820bc0f2b2383c",
+    "969909ea72393c56",
+    "959b59e2b2393c56",
+    "455b1ae3b2393c46",
+    "c5139ae3f2333844",
+    "61531ac3f23259cc",
+    "11331ad3f23259cc",
+    "19190c89d17270c8",
+    "19181c19313263c0",
+    "1b191c49313343c0",
+    "1b191819313243e0",
+    "19191c49313343e0",
+    "94872737e6f7d8ce",
+    "0824e4898d0d1db9",
+    "11d3c2ce8e0e9cd9",
+    "01997366c6c6cecc",
+    "3232f48c8c8d9df9",
+    "72ec8c0e1c9cf161",
+    "8fcee01c601c8c9d"
+   ],
+   "a": "nWbuNnUVi5om5XVHkjpKDaXgOa1rstJKaU1Z0bcq1rbY9cqObblsQ6c2s56L+kykyoXVMZbaaM2UTjBLrrLVuEu2qE6Wu9OkO1tsZG6ltVKVmS2rmGjO1HaVm+ZSX1MPqZAsIhJr3NA1p1NOy5jftLlFLMtLRKY5lv5lC0mldnIX21W5uzeOqSro9EZEBZ2zqbo7mpRh3W1W2rICXfZI4aGWmqp1bUWdh5eaeEpuvuvi1GmGZNXTKMXGrpEZaVXGZKGbOYmmpBkquKFU1Kc6mVtqhZM6rENSxKYqXVHVhKdaKaP4VZdaLq3S"
   }
  ],
  "ready": {
-  "cid": "17932929960241188",
-  "post": "ig/gus_krug/17885400648627495",
-  "caption": "POV: разрешил другу понажимать кнопки в машине",
-  "at": 1798793097.9887772
+  "cid": "17932954854241188",
+  "post": "ig/reelvaultru/18104179721172688",
+  "caption": "POV: ты перепутал стиралку с игровым автоматом",
+  "at": 1798800468.1161442
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

@@ -480,7 +480,8 @@
   "ig/reelvaultru/18004398836823403",
   "ig/reelvaultru/18220929898353018",
   "ig/gabrielriley590/18180771514446833",
-  "ig/kazinak2026/18079877453723783"
+  "ig/kazinak2026/18079877453723783",
+  "ig/kazinak2026/18055316933598496"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -964,7 +965,8 @@
   "0721e7cb0b8386e0",
   "31d18f3397460e8c",
   "d07a311e1c931038",
-  "7965643460627c70"
+  "7965643460627c70",
+  "f0c2a656e6e26598"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1508,7 +1510,8 @@
   "ig/reelvaultru/17874350058647587",
   "ig/cool_kryg/18121410260517742",
   "ig/menbomz67/17942064150404264",
-  "ig/vikunyamil/17976996252161102"
+  "ig/vikunyamil/17976996252161102",
+  "ig/krugooc/18095032913703529"
  ],
  "posted": [
   {
@@ -4071,15 +4074,21 @@
    "media_id": "18165474052513234",
    "link": "https://www.instagram.com/reel/DhpZgMTFx12/",
    "time": "2027-01-01 09:40"
+  },
+  {
+   "post": "ig/kazinak2026/18079877453723783",
+   "media_id": "18028882529707055",
+   "link": "https://www.instagram.com/reel/DhpgdlXxeoF/",
+   "time": "2027-01-01 10:40"
   }
  ],
  "token_checked": "2027-01-01",
- "runs": 422,
+ "runs": 423,
  "ready": {
-  "cid": "17963796624055818",
-  "post": "ig/kazinak2026/18079877453723783",
-  "caption": "POV: когда затроллил ламу в зоопарке",
-  "at": 1798796622.7307837
+  "cid": "17963810919055818",
+  "post": "ig/kazinak2026/18055316933598496",
+  "caption": "POV: заставили чистить рыбу",
+  "at": 1798800141.373764
  },
  "frames": [
   {
@@ -13787,6 +13796,42 @@
     "3221c2c2d2938a9a"
    ],
    "a": "a4udVDImqWpWMVT2sVAKpVVauQVurVla3s0zkr0wOp6aYeYldaJaRdoWJY2TJ61q9d1ij6IiWlINqk5as0bOsd2deHq1Q2q3jIoqx1Uxq1CRVZKSZgtdSkvljBb2fWmqmuWkV7KKccVoaE5RshIcs2kstPLSeCzN88SMe4u+dUXLSIakeD+6WYpwFYfGjblZ5KRJY9IeYdERqkpzpceqOmFJytG1GlOaZnDYzTO+uVpItVvbpOImXchrKpaXOiyVXe0vAnXWahnVvZx2UXLbzSbysy01v1TryDjWlW2UpkOZfGTZ4uZZu3MfVOQqHR3X82pa1bUbzVQyqmiqn7VjxVLOqROtjypZhDL5LVZzsN5jL86zo261xZ6yad+kojGcmy5mQrVxYyJudsiZWhxlG5FlTp4zTM+hXLRqS54ccTGl1chc2Ww6a4mmexyUpmf2q1wJaZSWQ3kYFpZqW2fUkWNM0lotp3Hkp1qwckudZgOMVg=="
+  },
+  {
+   "post": "ig/kazinak2026/18055316933598496",
+   "h": [
+    "0923b95333c1e165",
+    "09633b9367c1c1e5",
+    "1b433393a7c1c1e5",
+    "d091f43126e4a298",
+    "4563e1e75bdf9bdb",
+    "4d6068ecdc604dcd",
+    "cc54c1e9ec98c5dd",
+    "b13038c66c73a7e7",
+    "466cb83450e63167",
+    "b48cb9e4d4569cc3",
+    "43c8d0d1c919a70f",
+    "336067646525f337",
+    "3330e0676666e6e6",
+    "60223676440d1c5c",
+    "e7af56d4c6874fcf",
+    "b3b5b56376c5cddd",
+    "a6b419b5264c4c1d",
+    "640d3b3a9a58b9e9",
+    "2121636664656367",
+    "1818c1c3577ec0c3",
+    "9634651f3b73c30a",
+    "1b3366678d9871c0",
+    "6bce4d891f3a33c3",
+    "2767cf8d97193963",
+    "1b1e0e849c99d8c8",
+    "cbcccc446162e460",
+    "0c30332527276f4f",
+    "2d2d4d8f99312327",
+    "1c24e5c7cc889193",
+    "0b37199933331313"
+   ],
+   "a": "Ce/lpVrDXK7GcTgtRUjkE5texKf3xXWQjrkSHGUoI+feRnpy9Gysj1OaoZ/GMFVrfisxxZFlbdpsSsOZsLbcMWctzMmz1hhzx455iatDWI3mRMJCprBhJLiRzVuemjFnY6gMXs6PGVtrcZ4xZ+w3pbRyMqKpoTdWmlpcm9xlIWLGamOZXoclX5Eu09hrrbTyTkxMNSEpzFSso5ZSZ2oK1faU8rJnarNUCWgyiY3VahJyjLewvEM7p53aWmfFIYsy8cxmtcxSJrVjrbI2O1tZy8TkYyxd85wt06lZlyPWxiS2ntlbeG9Zp2YhlVo="
   }
  ],
  "short": [

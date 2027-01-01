@@ -455,7 +455,8 @@
   "ig/yavkruge/18093868487245762",
   "ig/gabrielriley590/18112503515229400",
   "ig/kazinak2026/18126311410910859",
-  "ig/gabrielriley590/18643261030000232"
+  "ig/gabrielriley590/18643261030000232",
+  "ig/kazinak2026/18115580777179708"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -913,7 +914,8 @@
   "a1e0e1d818fe761e",
   "27e0f6f2f1f87871",
   "07031d1c3c053333",
-  "137170f4b0bcbe4e"
+  "137170f4b0bcbe4e",
+  "c3cdcd302c3d2d0f"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3856,19 +3858,25 @@
    "media_id": "18143539705730745",
    "link": "https://www.instagram.com/reel/DhpZlucloSx/",
    "time": "2027-01-01 09:41"
+  },
+  {
+   "post": "ig/gabrielriley590/18643261030000232",
+   "media_id": "18482083798185391",
+   "link": "https://www.instagram.com/reel/DhpgwD6xAVW/",
+   "time": "2027-01-01 10:41"
   }
  ],
- "runs": 421,
+ "runs": 422,
  "token_checked": "2027-01-01",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122984563946617",
-  "post": "ig/gabrielriley590/18643261030000232",
-  "caption": "POV: ты делишься сыром с питомцем",
-  "at": 1798796766.6157663
+  "cid": "18122995435946617",
+  "post": "ig/kazinak2026/18115580777179708",
+  "caption": "POV: когда не подошел по возрасту",
+  "at": 1798800327.1448617
  },
  "frames": [
   {
@@ -14075,6 +14083,43 @@
     "cdccd0e6e363cee9"
    ],
    "a": "pnlDxlwmErS5R68rWFxsUi+F3J7SdY3zYmc5jYp6mWS0ynOzdFaU5CmLShJNrbnt37axWEY1rUher6vCsWXFakh7dIuq55WESllKSx23s7GJdDcbVZemThgxc+LlzUrimSMWTDmT5pzNS1u7q+iyZeUWhswZOXZktcLaMckrrNQ241viSrVN27EcmHlsu7YkW8q73E01LGWsjkvzOYW4RbXRyZ/CQkIvFK2ylEpq49tsLikltZ1eTSkWU7KrbdgeJ6tcdWyytIbazrb1BTVr6FY2SnL3mE1PWx2usnNkVWlqXTdlFZrKZChl6djWGj1vqrS2HKwiThXbyG5zkK61um9lTO2kIjLDTPHJHLaWC+uJYfbWY5lUWz6FjYrzOVsnyXykoraM62jbFUKbFntzsupELeXDNrKZO2vGjcVGelOYtLQW17pNteYYGNUTVOE4Z+WZ4pQ6akQRWcePeia+Wg=="
+  },
+  {
+   "post": "ig/kazinak2026/18115580777179708",
+   "h": [
+    "a6fa6a0c0d9d9c86",
+    "b191b62c2c6d6d78",
+    "385aeac9d87eeecc",
+    "9a280832706c6eb6",
+    "e4de9f8eba3e345c",
+    "e0dbdac2d2d4ccd1",
+    "78fc7f5f0f5df7fd",
+    "ba3d7273f3972fb3",
+    "9ab673660fafe342",
+    "b26662ec3ecec4cd",
+    "b6b576666fbfe766",
+    "34396466671fe7e2",
+    "9ae667ebcf9fe566",
+    "ede3e5cfcf3de6e6",
+    "ede7e4efcfbf66e6",
+    "ebe3e5cdcf3fe5e6",
+    "ba666367dfb7e366",
+    "b56566679fa7e66e",
+    "5ac8ccde3e4eccd8",
+    "b498b9b9f9999bf1",
+    "2830727af9bb96b3",
+    "b5cdc6989e5ecacd",
+    "d5ccc2989e7e4ac9",
+    "fa9a80303ddcd59b",
+    "ca9a89943cfc9999",
+    "c8a43034fcdc1d1b",
+    "6030f4ececbcb5b1",
+    "cbe2eef7cf6b3333",
+    "4949b9b8ceded994",
+    "651b0a58cd2518be",
+    "4969219c19686e4e"
+   ],
+   "a": "Tay2Q6lMW6cVu8iAJlZ5ugjBtGxTQ6k2Vp2kKFtnu7l0bq0QU8eHLVI3LZO2ZNliRpmpJE7bmGyxLEzXSrOzbsbgWKM/JhVI6LapmQnWVCbWou5Ni7VWHKpLKeNMV1Qs1NCq8hIvbYFU+IpFFURIzwxHtLp2MaquWT234m7Ek5K1sEunbFnblVwrp9ZZSkg1pbfMAldNNpatw5tEKDq2/FNB/bGzfiNd2Cxqyy638T6oQ5asUjlZCazGpfRLa5aGpWPmuMtUs6ejUCcl0yJS3q1KSVFENLOqTN2TriRRpDJNy1o0hTrb3FbgLRuzxqld0rY="
   }
  ],
  "short": [
@@ -14219,7 +14264,8 @@
   "ig/reelvaultru/18036125462856680",
   "ig/yavkruge/17954331249342541",
   "ig/reelvaultru/18199075963404423",
-  "ig/vikunyamil/18011792877002724"
+  "ig/vikunyamil/18011792877002724",
+  "ig/vikunyamil/18087334181330216"
  ],
  "short_s": {
   "ig/kinodavalko/17956930686036296": 13.46,
@@ -14273,6 +14319,7 @@
   "ig/reelvaultru/18036125462856680": 8.66,
   "ig/yavkruge/17954331249342541": 9.39,
   "ig/reelvaultru/18199075963404423": 9.66,
-  "ig/vikunyamil/18011792877002724": 10.84
+  "ig/vikunyamil/18011792877002724": 10.84,
+  "ig/vikunyamil/18087334181330216": 6.08
  }
 }
