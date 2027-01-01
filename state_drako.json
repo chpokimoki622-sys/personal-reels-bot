@@ -380,7 +380,8 @@
   "ig/dojiaaaaan/17888094609528614",
   "ig/koalanaklala/18138787627823026",
   "ig/bulka.kryg/18115092188316271",
-  "ig/krugolego/17984262825174451"
+  "ig/krugolego/17984262825174451",
+  "ig/gerbik_krujok/17949217236090765"
  ],
  "hashes": [
   "181c181818183c30",
@@ -763,7 +764,8 @@
   "84c8cc86868d0a98",
   "cc8cc9cc288898c8",
   "e0e2e4e4e1f3e0c8",
-  "70ec64727a7a3c38"
+  "70ec64727a7a3c38",
+  "e1e2e6260ecc4d07"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -3286,15 +3288,21 @@
    "media_id": "18159888058535837",
    "link": "https://www.instagram.com/reel/DhqKWGjNGl7/",
    "time": "2027-01-01 16:41"
+  },
+  {
+   "post": "ig/krugolego/17984262825174451",
+   "media_id": "17986962885125559",
+   "link": "https://www.instagram.com/reel/DhqQ1ulR4ff/",
+   "time": "2027-01-01 17:41"
   }
  ],
- "runs": 397,
+ "runs": 398,
  "token_checked": "2027-01-01",
  "ready": {
-  "cid": "18010204244840354",
-  "post": "ig/krugolego/17984262825174451",
-  "caption": "POV: купил самый быстрый аппарат на нете",
-  "at": 1798821981.0468855
+  "cid": "18010216970840354",
+  "post": "ig/gerbik_krujok/17949217236090765",
+  "caption": "POV: доверил собаке вести машину в пробке",
+  "at": 1798825465.3468993
  },
  "frames": [
   {
@@ -13901,6 +13909,41 @@
     "3131393430313183"
    ],
    "a": "kz5r06a2SWmm0tKcCKmtxXMeVmfSDFZKrdfGKmrypd1SI1Wmq1lKZzaRSTusZlNZpq435pIeFAPLrapxlUWV12taQi1cJrPgrM5TGUKqauG1TZRSrqMrTZ0lctjOyZQ2CaVqepS8oubLu1kjldZ2TqJpU+2tsoxRQqss7Vkrtl4pWFYjSkGXqiippVykM1phUppS563VqRn6nA1nkuopz+2hVKim2XS24F7LeBuDWiXdUZDWbymlDqRMC3NUTq2TVmglnVvMrjl5YtWqKlPSxHGRDW2mRts0HUJaiWV0TqlbTs0ROW9iJr0q"
+  },
+  {
+   "post": "ig/gerbik_krujok/17949217236090765",
+   "h": [
+    "d183864e3e4e4e86",
+    "c193371e2f0f0747",
+    "c1c347278e8c8c8e",
+    "c1c3612305c7c6c6",
+    "c3c3656181336363",
+    "c2c1464f06565cf0",
+    "8b8f8d1f6dcc8e86",
+    "e8f8f1e3e4e0e186",
+    "d8b0a0e0c0c28408",
+    "d8b2c2c0c0818204",
+    "17404cce4f8d0e66",
+    "0c9ecf0f0ecececf",
+    "236767c78d1cb6d3",
+    "5b6967c349c7ef3f",
+    "1317465e4cef3f83",
+    "3b38381bf0f89fe1",
+    "8d878393c9bde73c",
+    "f9f9d8dfff3cb3e3",
+    "90989a1838383c39",
+    "8f8f0f07cfcf8783",
+    "7efe9f9fb5e18181",
+    "f9f1f3e7c7c76ad0",
+    "27674f3b387c51e7",
+    "0b01850161624362",
+    "7c7d3c782c1c8e8f",
+    "7cfe0e9e8e8ac988",
+    "f2f81959f8716d4c",
+    "f0f0f07130347e38",
+    "ac8dcd05243c34f0"
+   ],
+   "a": "gFJ0p+ZyK061rU5WZSWbU6Va0zmIouY2iZFV7mpylgmbtCnddEgJc9TG8riNQnk14rJHTR0sWtOkVI5p5VQb36beea2WlJUoaVZGMZubykYsstVYSivjK3u0LWgYp/aUnFNrK9dcqqnl01DHlrgtVbjoTZWEKmuTl3XqupSSyUx5N5bZY7YWRcvKZiy50wUbeKHGTDunhXaXDbZUXlKpWhWtZK1uI7tyZdIzFmKdVCppza4pvpRHRmiW1julqdNQLFpnJbZlWG2mkukFVXhDppnxrOqSDmmlt5ZIY0+17Iq3Ug=="
   }
  ],
  "short": [
