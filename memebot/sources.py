@@ -244,13 +244,15 @@ def candidates(cfg, state=None):
     # sources the owner wants used up first (ig_priority, in that order); the rest follow when they run out
     prio = {u: i for i, u in enumerate(cfg.ig_priority or [])}
     ig.sort(key=lambda p: prio.get(p["post"].split("/")[1], len(prio)))
-    # real hits first; memes between min_views and prefer_views fill in only when the hits have run out
-    prefer = int(cfg.prefer_views or 0)
-    ig.sort(key=lambda p: p["views"] < prefer)
+    # the biggest hits first, step by step (view_tiers); the next step is touched only when the one above has run out
+    tiers = [int(t) for t in cfg.view_tiers or []]
+    for p in ig:
+        p["tier"] = sum(p["views"] < t for t in tiers)
+    ig.sort(key=lambda p: p["tier"])
     # save_long: this channel leaves the longer memes to the channels that cannot do without them (2koda: from 20 s)
     # and takes one only when there is nothing shorter left
     if cfg.save_long:
-        ig.sort(key=lambda p: (link_seconds(p["video"]) or 0) >= float(cfg.save_long))
+        ig.sort(key=lambda p: (p["tier"], (link_seconds(p["video"]) or 0) >= float(cfg.save_long)))
     for p in ig:
         p["score"] = p["views"] / max(1, min_views)
     allp = []

@@ -290,10 +290,11 @@ def make_memes(cfg, state, want, cache_state=None, own=False):
         cands = sources.candidates(cfg, cache_state or state)
         other_used, other_hashes, other_frames = taken_elsewhere(state)
         rejected = state.data["rejected"]
-        if cfg.short_first:  # first the memes too short for every other channel's banner: the common ones last longer
+        # short_first: among equally big hits, first the memes too short for every other channel's banner
+        if cfg.short_first:
             known_secs = {**other_short(state)[1], **state.data.get("short_s", {})}
-            cands.sort(key=lambda c: not shorter_than(c, float(cfg.short_first), known_secs)
-                       or shorter_than(c, float(cfg.min_seconds or 0), known_secs))
+            cands.sort(key=lambda c: (c.get("tier", 0), not shorter_than(c, float(cfg.short_first), known_secs)
+                                      or shorter_than(c, float(cfg.min_seconds or 0), known_secs)))
     short = state.data.setdefault("short", [])  # shorter than THIS channel's min_seconds: still fine for the others
     # the «too short» list only matters while this channel is long-only (2koda); otherwise those memes are fine again
     done = set(state.data["used"]) | set(rejected) | other_used
