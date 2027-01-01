@@ -3243,16 +3243,17 @@
    "media_id": "18002314017100440",
    "link": "https://www.instagram.com/reel/DhpuZFChgx3/",
    "time": "2027-01-01 12:41"
+  },
+  {
+   "post": "ig/yavkruge/17912039427473709",
+   "media_id": "18365292490222041",
+   "link": "https://www.instagram.com/reel/Dhp2RYtn39a/",
+   "time": "2027-01-01 13:41"
   }
  ],
- "runs": 393,
+ "runs": 394,
  "token_checked": "2027-01-01",
- "ready": {
-  "cid": "18010152449840354",
-  "post": "ig/yavkruge/17912039427473709",
-  "caption": "Когда навел порядок в сосудах",
-  "at": 1798808050.057169
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/kloperisos/18083433266425974",

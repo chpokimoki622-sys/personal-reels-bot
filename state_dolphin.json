@@ -3885,20 +3885,21 @@
    "media_id": "17991888683891937",
    "link": "https://www.instagram.com/reel/DhpuSMbhv2q/",
    "time": "2027-01-01 12:41"
+  },
+  {
+   "post": "ig/kazinak2026/17907229020598621",
+   "media_id": "18065237915805044",
+   "link": "https://www.instagram.com/reel/Dhp1wnKn5mk/",
+   "time": "2027-01-01 13:41"
   }
  ],
- "runs": 424,
+ "runs": 425,
  "token_checked": "2027-01-01",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
- "ready": {
-  "cid": "18123016297946617",
-  "post": "ig/kazinak2026/17907229020598621",
-  "caption": "POV: уговариваешь остаться на чаёк",
-  "at": 1798807782.5011115
- },
+ "ready": null,
  "frames": [
   {
    "post": "ig/bersokrug/18153242023610886",

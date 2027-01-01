@@ -1518,7 +1518,8 @@
   "ig/krugooc/18095032913703529",
   "ig/crugomem/18129990980472944",
   "ig/krugooc/18188109334446208",
-  "ig/crugomem/17915649852598617"
+  "ig/crugomem/17915649852598617",
+  "ig/kazinak2026/17891563209456005"
  ],
  "posted": [
   {
@@ -4099,16 +4100,17 @@
    "media_id": "18144906310648790",
    "link": "https://www.instagram.com/reel/DhpuFmhh7D6/",
    "time": "2027-01-01 12:41"
+  },
+  {
+   "post": "ig/vikunyamil/18119980019048303",
+   "media_id": "18519057247097404",
+   "link": "https://www.instagram.com/reel/Dhp1GPMgyWe/",
+   "time": "2027-01-01 13:40"
   }
  ],
  "token_checked": "2027-01-01",
- "runs": 425,
- "ready": {
-  "cid": "17963838639055818",
-  "post": "ig/vikunyamil/18119980019048303",
-  "caption": "POV: заказал пирог в странном ресторане",
-  "at": 1798807441.3874784
- },
+ "runs": 426,
+ "ready": null,
  "frames": [
   {
    "post": "ig/tapoch_kaa/18116504450635258",
@@ -14150,7 +14152,8 @@
   "ig/vikunyamil/18238310497325595",
   "ig/vikunyamil/18150080755723457",
   "ig/reel_flux/18092257409262932",
-  "ig/reel_flux/18249611908316637"
+  "ig/reel_flux/18249611908316637",
+  "ig/kazinak2026/18210070552371723"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -14241,6 +14244,7 @@
   "ig/vikunyamil/18238310497325595": 9.42,
   "ig/vikunyamil/18150080755723457": 6.59,
   "ig/reel_flux/18092257409262932": 11.67,
-  "ig/reel_flux/18249611908316637": 9.66
+  "ig/reel_flux/18249611908316637": 9.66,
+  "ig/kazinak2026/18210070552371723": 11.89
  }
 }
