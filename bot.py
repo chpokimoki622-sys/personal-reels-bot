@@ -794,15 +794,28 @@ def run_all(cfg, state):
         except Exception as e:
             note(f"списки через {who}", e)
             log.error(traceback.format_exc())
-    left = sum(sources._link_left(m.get("media_url"), time.time()) > 2
-               for u in cfg.ig_accounts or [] for m in ((state.data.get("ig_cache") or {}).get(u) or {}).get("media", []))
-    if left < 300 and state.data.get("lists_told") != time.strftime("%Y-%m-%d"):  # normally several thousand
-        state.data["lists_told"] = time.strftime("%Y-%m-%d")
-        tg(cfg, f"⚠️ Списки мемов не обновляются, в запасе ссылок: {left}. Скажи Claude, чтобы проверил.")
+    have = {who: stock(c, st, cache) for name, c, st, cache, who in live if c.platform != "youtube"}
+    state.data["stock"] = {**have, "time": time.strftime("%Y-%m-%d %H:%M")}
+    if have and min(have.values()) < 60 and state.data.get("stock_told") != time.strftime("%Y-%m-%d"):
+        state.data["stock_told"] = time.strftime("%Y-%m-%d")
+        tg(cfg, "⚠️ Мемы заканчиваются, осталось подходящих: " + ", ".join(f"{w.split('(')[-1].strip(')')} {n}" for w, n in have.items())
+           + ". Запас общий на все каналы. Нужны новые источники или порог просмотров ниже.")
     state.data["meta_usage"] = ((state.data.get("meta_usage") or []) + [
         [time.strftime("%Y-%m-%d %H:%M"), round(before), round(insta.USAGE), sources._list_calls]])[-40:]
     state.data["errors"] = ((state.data.get("errors") or []) + ERRORS)[-40:]
     state.save()
+
+
+def stock(c, st, cache):
+    """How many memes this channel can still take: liked enough, of a fitting length, not used by any channel."""
+    listed, secs = other_short(st)
+    listed, secs = listed | set(st.data.get("short", [])), {**secs, **st.data.get("short_s", {})}
+    done = set(st.data["used"]) | set(st.data["rejected"]) | taken_elsewhere(st)[0]
+    n = 0
+    for x in sources.candidates(c, cache):
+        d = secs.get(x["post"]) or sources.link_seconds(x.get("video"))
+        n += x["post"] not in done and not known_short(x, c, listed, secs) and (d is None or c.min_seconds <= d + .99 and d <= c.max_seconds)
+    return n
 
 
 def wanted_memes(cfg, state):

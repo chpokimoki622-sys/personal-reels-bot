@@ -129,24 +129,37 @@ def _link_left(url, now):
     return (int(m.group(1), 16) - now) / 3600 if m else 99
 
 
+DEPTH = 300  # how deep (in videos) a listing can be read: 6 pages of 50
+
+
 def _pages_needed(cfg, username, got, taken, own, now):
-    """How many pages of the account are worth reading now: 0 — nothing, 1 — only the newest 50, more — older memes
-    that are still wanted (nobody has used them, or our own hit is made of them) have links about to die."""
+    """What is worth reading from the account now: (kind, pages). kind 0 — a new source, whole; 1 — its newest 50;
+    2 — deep: older memes that are still wanted (nobody has used them) have download links about to die. None — nothing.
+    Deep reading is once a day at most and comes last: on 30.12–01.01 six sources with one or two unreachable old memes
+    each ate the whole limit every hour, and the new memes of the others were not seen for two days."""
+    import time as _t
     if not got:
-        return 6  # a new source: read it whole
-    age = (now - got.get("t", 0)) / 3600
+        return 0, 6
+    if now - got.get("err_t", 0) < 12 * 3600:  # Instagram has just refused this account
+        return None
+    media = got.get("media", [])
+    last_post = max([m.get("timestamp") or "" for m in media] or [""])[:10]
+    day = lambda d: _t.strftime("%Y-%m-%d", _t.gmtime(now - d * 86400))
+    every = 8 if last_post >= day(4) else 16 if last_post >= day(14) else 48  # hours; silent accounts — rarely
+    if (now - got.get("t", 0)) / 3600 > every:
+        return 1, 1
     need = int((cfg.ig_min_views or {}).get(username, int(cfg.min_views or 0)))
     last = -1
-    for n, m in enumerate(got.get("media", [])):
+    for n, m in enumerate(media[:DEPTH]):
         post = f"ig/{username}/{m['id']}"
         d = link_seconds(m.get("media_url"))
-        fits = d is None or 13 <= d <= float(cfg.max_seconds or 60)
-        if ((m.get("view_count") or 0) >= need and post not in taken and fits) or post in own:
-            if _link_left(m.get("media_url"), now) < 14:
-                last = n
-    if last >= 50:
-        return min(6, (last + 10) // 50 + 1)
-    return 1 if age > 12 or (last >= 0 and age > 3) else 0
+        fits = d is None or 12 <= d <= float(cfg.max_seconds or 60)
+        if (((m.get("view_count") or 0) >= need and post not in taken and fits) or post in own) \
+                and _link_left(m.get("media_url"), now) < 10:
+            last = n
+    if last >= 0 and (now - max(got.get("full_t", 0), got.get("deep_t", 0))) / 3600 > 24:
+        return 2, min(6, (last + 10) // 50 + 1)
+    return None
 
 
 def refresh(cfg, state, taken=(), own=(), reader=None):
@@ -166,9 +179,9 @@ def refresh(cfg, state, taken=(), own=(), reader=None):
         got = cache.get(u)
         n = _pages_needed(cfg, u, got, taken, own, now)
         if n:
-            todo.append((0 if not got else 1 if n > 1 else 2, (got or {}).get("t", 0), u, n))
+            todo.append((n[0], (got or {}).get("t" if n[0] < 2 else "deep_t", 0), u, n[1]))
     done, fails, errors = 0, 0, []
-    for _, _, u, pages in sorted(todo):
+    for kind, _, u, pages in sorted(todo):
         if not _may_list():
             break
         got, fresh, after, err = cache.get(u), [], None, None
@@ -190,6 +203,8 @@ def refresh(cfg, state, taken=(), own=(), reader=None):
             errors.append(f"{u}: {str(err)[:200]}")
             if not transient and not (got or {}).get("media"):  # a source Instagram has never shown
                 cache[u] = {"t": now, "full_t": now, "media": []}
+            elif not transient:
+                got["err_t"] = now
             # a listing we have is never dropped because of an error; the same error again and again is not the
             # source's fault — stop and try in the next run
             fails += 1
@@ -198,6 +213,7 @@ def refresh(cfg, state, taken=(), own=(), reader=None):
         elif fresh or err is None:
             ids = {m["id"] for m in fresh}  # what was read replaces the old records, older videos stay known
             cache[u] = {"t": now, "full_t": now if pages > 1 and err is None else (got or {}).get("full_t", 0),
+                        "deep_t": now if kind == 2 else (got or {}).get("deep_t", 0),
                         "media": (fresh + [m for m in (got or {}).get("media", []) if m["id"] not in ids])[:400]}
             fails = 0
             done += 1
