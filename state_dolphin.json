@@ -462,7 +462,8 @@
   "ig/kazinak2026/17907229020598621",
   "ig/koalanaklala/17943728565124587",
   "ig/gerbik_krujok/18124384535321146",
-  "ig/koalanaklala/18022718874002957"
+  "ig/koalanaklala/18022718874002957",
+  "ig/gerbik_krujok/18173789209470755"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -927,7 +928,8 @@
   "4e4e0781c1434307",
   "ccc6dee7eeeb7232",
   "c4c6ca7367a7ee6f",
-  "ccae4cc8daca8ee0"
+  "ccae4cc8daca8ee0",
+  "e4a4395979d97317"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3912,19 +3914,25 @@
    "media_id": "18112263935568421",
    "link": "https://www.instagram.com/reel/DhqD4p_g4NJ/",
    "time": "2027-01-01 15:41"
+  },
+  {
+   "post": "ig/koalanaklala/18022718874002957",
+   "media_id": "18119938331204441",
+   "link": "https://www.instagram.com/reel/DhqJnZnNab7/",
+   "time": "2027-01-01 16:41"
   }
  ],
- "runs": 427,
+ "runs": 428,
  "token_checked": "2027-01-01",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18123055744946617",
-  "post": "ig/koalanaklala/18022718874002957",
-  "caption": "Когда позвонил куда не надо",
-  "at": 1798818195.1377895
+  "cid": "18123068848946617",
+  "post": "ig/gerbik_krujok/18173789209470755",
+  "caption": "Когда техподдержка не помогла",
+  "at": 1798821882.5891068
  },
  "frames": [
   {
@@ -14458,6 +14466,46 @@
     "468a9cb6bc90181c"
    ],
    "a": "qcKmmBYuqEVTO0lE1VJWtiml1F4V47ae6hRra8Pp2qQ1My4+Y9GRR16YNZ/GLH2qp9VKLqR5SZOktrZJUuutZVbMW5qpoV1LlsyR6i4Rai43Y6ZcW6KZXc46ovKRwm8dtqVo5SzSZrGVSItq0rZSDq6zq02tclSB6riUZZ32S4kmI7dWayqqVKSd6bpTW6T1lkqlLFLWKYFttcj412wKg1qeLeXS2i0tW+O3NqzNphZS8VIqicy3uWhyVETqzwo42aW22iWRSKTdOGbXualrFtJUlaarithkSGk2E6fVdtDRLCtugzu7aUyd1IZ0k9tQSnW0rqxIy5YrFWloUzuW9qVKNQ1LzFp2vAlzg47WrblxQ9Ym0cmzkFnjJZycKUZikThKTBViKvGpWNUxdaSw6211mh5YwzM6JeXOutsasYWYYljCdhkZpS1Txh2mYlXKWnGlcatWqYtWdVSFpOqoInNbVp5JB5N6ZqRpRDVr24FMd7ay00yknFVJabKUeqr9SpuKJNVqM9E0V2VLU1KZrIXVNGpLLamMYnNSlbfUjVgSqm5LqVuRsGlnZm0="
+  },
+  {
+   "post": "ig/gerbik_krujok/18173789209470755",
+   "h": [
+    "6a78d958fcfca5b1",
+    "6a78d958fcfca4b1",
+    "6a78d958fcfca4b0",
+    "6a7819d8fcfca4b1",
+    "6a781958fcfca4b1",
+    "6a785958fcfca4b1",
+    "6a7859d8fcfcacb0",
+    "6a789998fcfca4b0",
+    "6a781958fcfca4b0",
+    "8ae86978fcfcacb0",
+    "9a98e958fcfca4b1",
+    "9a98e9d8fcfca4b1",
+    "9a98a998fcfca4b1",
+    "1a9829b8fcfca4b1",
+    "1a982938fcfca4b1",
+    "5a981938fcfcc4b1",
+    "5a789998fcbca4b1",
+    "7a585918fcfcc4f1",
+    "3a585918fcbc84b1",
+    "3a585918fcdcc4d0",
+    "e2385918fcbc84b0",
+    "e2185918fcfca4b0",
+    "3a385938fcfca4b1",
+    "1a181918fcfca4b1",
+    "1a181918fcfca4b1",
+    "1a181918fcfca4b1",
+    "0a088938fcfca4b1",
+    "1a981998fcfca4b1",
+    "1a181898fcfca4b1",
+    "9a181898fcfca4b1",
+    "9a981898fcfcacb0",
+    "1a981998fcfca4b1",
+    "1a981898fcfca4b1",
+    "9a981898fcfca4b1"
+   ],
+   "a": "q7LcYm3bqlV1uLGwAodujKcxWmqxS7U0Ssupq1kF5la2qGkcqGbUqm/auYVWa9qcpVPOIlPTZJypb5VQUo4pY/QwUk2tskTpaTOS5CWPYyeYqnqZ1WY7k9aI4DOzR1MsDDFJVri4wpMzRLJMJWZRyWtXlKKPnAxtupLNPHaRjGwjEVxn4bkTzq1lWkVFu7ZWraVSTK0y1YwwU28vyx1sMpeUuWqsL1CcU1Hs0jNtHi3RmiRVpqVaWptxQb+sqtNFvGxGVBO5rEYsjrawUsM7P9bwrZ5zDMRnemP0Yg4Y8eaIokZJldbrPlRCG50MvaNQVr6kQ5T0Sq+NDLFELJNESCMpjlJF6SiWFWs="
   }
  ],
  "short": [
@@ -14603,7 +14651,8 @@
   "ig/yavkruge/17954331249342541",
   "ig/reelvaultru/18199075963404423",
   "ig/vikunyamil/18011792877002724",
-  "ig/vikunyamil/18087334181330216"
+  "ig/vikunyamil/18087334181330216",
+  "ig/krugolego/17981451399154794"
  ],
  "short_s": {
   "ig/kinodavalko/17956930686036296": 13.46,
@@ -14658,6 +14707,7 @@
   "ig/yavkruge/17954331249342541": 9.39,
   "ig/reelvaultru/18199075963404423": 9.66,
   "ig/vikunyamil/18011792877002724": 10.84,
-  "ig/vikunyamil/18087334181330216": 6.08
+  "ig/vikunyamil/18087334181330216": 6.08,
+  "ig/krugolego/17981451399154794": 9.89
  }
 }

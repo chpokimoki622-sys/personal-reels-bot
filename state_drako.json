@@ -379,7 +379,8 @@
   "ig/vr.zver/18115929601901007",
   "ig/dojiaaaaan/17888094609528614",
   "ig/koalanaklala/18138787627823026",
-  "ig/bulka.kryg/18115092188316271"
+  "ig/bulka.kryg/18115092188316271",
+  "ig/krugolego/17984262825174451"
  ],
  "hashes": [
   "181c181818183c30",
@@ -761,7 +762,8 @@
   "e6a6234f65eda6e6",
   "84c8cc86868d0a98",
   "cc8cc9cc288898c8",
-  "e0e2e4e4e1f3e0c8"
+  "e0e2e4e4e1f3e0c8",
+  "70ec64727a7a3c38"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1115,7 +1117,8 @@
   "ig/koalanaklala/18122263064015730",
   "ig/koalanaklala/18106645253077037",
   "ig/koalanaklala/18048240338664133",
-  "ig/nutskrug/17973313257246504"
+  "ig/nutskrug/17973313257246504",
+  "ig/drakon_v_drakone/18140016739663334"
  ],
  "posted": [
   {
@@ -3277,15 +3280,21 @@
    "media_id": "17919216156597251",
    "link": "https://www.instagram.com/reel/DhqEPaQAZDH/",
    "time": "2027-01-01 15:41"
+  },
+  {
+   "post": "ig/bulka.kryg/18115092188316271",
+   "media_id": "18159888058535837",
+   "link": "https://www.instagram.com/reel/DhqKWGjNGl7/",
+   "time": "2027-01-01 16:41"
   }
  ],
- "runs": 396,
+ "runs": 397,
  "token_checked": "2027-01-01",
  "ready": {
-  "cid": "18010191863840354",
-  "post": "ig/bulka.kryg/18115092188316271",
-  "caption": "POV: Поговорил с голосовым помощником",
-  "at": 1798818581.2075849
+  "cid": "18010204244840354",
+  "post": "ig/krugolego/17984262825174451",
+  "caption": "POV: купил самый быстрый аппарат на нете",
+  "at": 1798821981.0468855
  },
  "frames": [
   {
@@ -13856,6 +13865,42 @@
     "f070707070d0b0de"
    ],
    "a": "Dghf5sxFsFjrG7aEXa96UqkMUrbERxoXcXjExmnaqjXWKlrqMbW52MxzXs7KGmRlSEmRN62k2Thyy2XVukqUpbIqa1ZMFZbgDZ+mDiq480BUphwXy6jCw+UPHeGQspLWeRqmVYzPfbjWcXYPrKZS6qkQtHhxFy/FHvvInzG84kRt26m0cmKUfJM1b+JpFUZasKRaXUyJp2bmMLMelVx2+08tYdmeJVAN8pI1Ugys6VoSJabBif2R3VoWpeHkWUk4tkai2d284otuPZXmKIdrfFRoxpZRkzzj0lVLTIrKtKpJMVwd5cDLUJQPMm+s8UZek6daIITZqVzkvHNOlAFN4CufVJTrMFOHrOJon1V182TsyxUbM5KKRMg0SaunZsRIYxpzOU6+nFRTw3JJSzXlOpjDlUqzUuWW2VxMNWYqVdgpFBFerYsnIUqytBkO5rGZ6EtUJKu+QivZWTp3VWa5pJOZlThqZYWMYmwNU9uSpXSarFZbaus="
+  },
+  {
+   "post": "ig/krugolego/17984262825174451",
+   "h": [
+    "3a3dacbc323373f3",
+    "f4f6b3296cececdd",
+    "6ce4b239f9d9fb3f",
+    "cce4327bdaf2ba32",
+    "64617674f4b4b474",
+    "ece3e9e8e9b83838",
+    "b7b4a4e46478b43d",
+    "b2bdfdedf97f5999",
+    "999eb6f67e3f2e2c",
+    "8ccfdbfb7f3f1e96",
+    "8ccbd9db7b3f1f96",
+    "f4cbb3b3b3a0a1a5",
+    "7c7bf3f3f3626565",
+    "f87bfff3f7e26161",
+    "fdffbfe7f7e7e1e9",
+    "eded6fefe7e7f1f1",
+    "e6c646c6a4ccdc7e",
+    "f3e3ebe3f3f3f73f",
+    "f3eb69e1f1f3f3f7",
+    "0ee0f2dacdcdd8dd",
+    "e0f5b3b3bcbcedec",
+    "787a7bb9b6b2f6f6",
+    "787afbb9b6b2f276",
+    "387abb9996b2727e",
+    "c17658d8cbcb5b7f",
+    "3c6c6666656d3d3f",
+    "6e7676676665671f",
+    "7373737373361f1f",
+    "393838303939130f",
+    "3131393430313183"
+   ],
+   "a": "kz5r06a2SWmm0tKcCKmtxXMeVmfSDFZKrdfGKmrypd1SI1Wmq1lKZzaRSTusZlNZpq435pIeFAPLrapxlUWV12taQi1cJrPgrM5TGUKqauG1TZRSrqMrTZ0lctjOyZQ2CaVqepS8oubLu1kjldZ2TqJpU+2tsoxRQqss7Vkrtl4pWFYjSkGXqiippVykM1phUppS563VqRn6nA1nkuopz+2hVKim2XS24F7LeBuDWiXdUZDWbymlDqRMC3NUTq2TVmglnVvMrjl5YtWqKlPSxHGRDW2mRts0HUJaiWV0TqlbTs0ROW9iJr0q"
   }
  ],
  "short": [
