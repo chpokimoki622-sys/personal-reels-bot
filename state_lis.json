@@ -42,7 +42,8 @@
   "ig/kazinak2026/18156051493518479",
   "ig/krugooc/18120577337614696",
   "ig/tapoch_kaa/18187877818426129",
-  "ig/moatdipamir/18092959403512176"
+  "ig/moatdipamir/18092959403512176",
+  "ig/bersokrug/18123627817769642"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -87,7 +88,8 @@
   "72c2c6d7cdcc4662",
   "e488034fd8e4f8f8",
   "9f83a1cccc061c1c",
-  "cfd4c499d9c18e68"
+  "cfd4c499d9c18e68",
+  "879918101a1fb634"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -118,7 +120,8 @@
   "ig/krugooc/17956666644057608",
   "ig/kazinak2026/18118006624821282",
   "ig/wedmydblya/18136575733876767",
-  "ig/playr.ok/18099556628155289"
+  "ig/playr.ok/18099556628155289",
+  "ig/crugomem/18121947293117616"
  ],
  "posted": [
   {
@@ -372,9 +375,15 @@
    "media_id": "18123262481013498",
    "link": "https://www.instagram.com/reel/DhoBcv8uxcG/",
    "time": "2027-01-01 05:41"
+  },
+  {
+   "post": "ig/moatdipamir/18092959403512176",
+   "media_id": "17924341572553511",
+   "link": "https://www.instagram.com/reel/DhpFugvhBXG/",
+   "time": "2027-01-01 07:41"
   }
  ],
- "runs": 42,
+ "runs": 43,
  "token_checked": "2027-01-01",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -1970,12 +1979,45 @@
     "59fbc0f4707afc9c"
    ],
    "a": "TIayX1lF5aqKmFbjmypIn7Tsz3EyE7W4aum2Rkm/ZVKqmmXl0lFKCHVlslaTuWbF6UaZshVzyh4u4JWVquZXYcietaxVWg0ToWQaWhPtzRZi2OmqdHaeLrWWWnHhvFxPlceaOGiT7TSXxinI0lklnnrgObmqVEw7wzaVyA6jSUpqlAqndZldeZYHab5TT6SjE+FoWLW23Is1ocrTOU66IFURBcvJtsboZ1NKhtPKPLW1XM49lTJLqqrlOQtiy5hlxjBnkg=="
+  },
+  {
+   "post": "ig/bersokrug/18123627817769642",
+   "h": [
+    "3331383232b1b383",
+    "0d08383230313161",
+    "9918d89a99991b1b",
+    "4646075b62686860",
+    "0303b793c2c0e1c1",
+    "0303b3938efdc1c1",
+    "030397938ed9c1c1",
+    "99094e5c3e18192d",
+    "990b4c5c3e181929",
+    "99034c5c7e181929",
+    "89074c5c3e181929",
+    "89074c5c3e181929",
+    "89074e4c3e18182d",
+    "89074c4c3e181829",
+    "89074c4c3e181829",
+    "89074c4c7e1a1829",
+    "89074c4c7e5a1829",
+    "99034e4c7c5a182b",
+    "9b0b4edc7c58182b",
+    "9b0b4edc7c58182b",
+    "9b0b4e5c7c58182b",
+    "990b4edc5c58183b",
+    "990b4e5c5c5a183b",
+    "99034e4c7c7a182b",
+    "89074e4c7e7a182b",
+    "89074c4c7e5a1829",
+    "c9074c4c7e7a1829"
+   ],
+   "a": "mGJzlKyylyl7VmCe3lqv7VVSJzX5UmZtmZpPtZBaTKVjCo5qMRW1olNO0jkOf7XLWyZHwRgRRr7VrKQZ22KkeVSHKhjF0mqG7fGmI1RcU56pcVamK58tZVbg1L5pXinr1hyZ8eVuStfVD9o7Unap7CnJ1bLWnLLQ1CH6lENvmhVtqK1GUpn11dRmKqtpi7ZgkFtqrZdSLYbeYHJaTa3cw7NFrIpSPamPq/DSwy0fVvmrWdSKCjeqRjbDy+FlfLSTay9CeBTgK55LbU2bkiPUrA=="
   }
  ],
  "ready": {
-  "cid": "18144937864584923",
-  "post": "ig/moatdipamir/18092959403512176",
-  "caption": "POV: решил проверить выключатель",
-  "at": 1798782597.3440547
+  "cid": "18144964438584923",
+  "post": "ig/bersokrug/18123627817769642",
+  "caption": "POV: взрослая жизнь",
+  "at": 1798789733.9029276
  }
 }
