@@ -486,7 +486,8 @@
   "ig/vikunyamil/18119980019048303",
   "ig/leopard.3486948/18402958669163839",
   "ig/leopard.3486948/18122834150274182",
-  "ig/leopard.3486948/17900337261616208"
+  "ig/leopard.3486948/17900337261616208",
+  "ig/bambucorne/18114480512356642"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -976,7 +977,8 @@
   "e6626386d6acbc6c",
   "d89c5c5a5a58bef8",
   "e8e080919392ce44",
-  "69293386961f1ed8"
+  "69293386961f1ed8",
+  "f0e04b536955548e"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -4124,15 +4126,21 @@
    "media_id": "18152178295595636",
    "link": "https://www.instagram.com/reel/DhqDIAxA1so/",
    "time": "2027-01-01 14:46"
+  },
+  {
+   "post": "ig/leopard.3486948/17900337261616208",
+   "media_id": "17940172143146367",
+   "link": "https://www.instagram.com/reel/DhqDPB6AHg7/",
+   "time": "2027-01-01 15:41"
   }
  ],
  "token_checked": "2027-01-01",
- "runs": 427,
+ "runs": 428,
  "ready": {
-  "cid": "17963874516055818",
-  "post": "ig/leopard.3486948/17900337261616208",
-  "caption": "Когда меня позвали бухать",
-  "at": 1798814853.797036
+  "cid": "17963888853055818",
+  "post": "ig/bambucorne/18114480512356642",
+  "caption": "Когда мама надела похожую шапку",
+  "at": 1798818129.2394388
  },
  "frames": [
   {
@@ -14102,6 +14110,45 @@
     "68e8397c7e662767"
    ],
    "a": "LYa2WdVpqdZVK2nUiqltMpTFxUGqqlXmarjVoYq8AUNydao1ZERlipo4Uzzv0juJ7fbd0SQlITuecnMNkSKG3GlukxPRWEo2qgtlcOTecqEML9Ucc+K6QW3KMbbCubolTR+z5tTYlmUrnoJZVab+xTD/4bBaZSWaw2258TAUxKutYVpapp8zZfnmVbtJlrhIKrfnSuJtWpOV0mY1mWhylihdt1pFuilkp1FaLWmS1Y6cNbXoWnIOQ0G8rTk+5/JIVZLKsR4uhWOzXFTTmW1qkrVZaqw0r2lypFjLrB6VNUhLtkmOvGBbt6pZQkJMpltJoL1alY0kdtuZqGVGpD1bu/nADDa729ROs7FNu3SKj5TWfyqSGQT1+klJ7rYTOtzVaymxVKYqE8fMlbOKS1k90iytYVIaKSRda6K0VdJIzDWx9WiqVa2LuvpEZpU7N2rKRbWm4tMtRJlruMZZJy9ZZw5GszlMUOrvUpi+oRUeRXvDdDMBqPLExCN7tV3evA=="
+  },
+  {
+   "post": "ig/bambucorne/18114480512356642",
+   "h": [
+    "f8cc8f1332704c28",
+    "e08d953448480a72",
+    "e0cd9590e8e8a206",
+    "e0cd8d95b0682a32",
+    "e0e0cd95b0686832",
+    "e0cc8d9530686832",
+    "e8e48d91b06c2832",
+    "e0cd8d9530684832",
+    "e8e48d95b0686832",
+    "e0c88d95b0686832",
+    "e8e08d9530686832",
+    "e8e08d9530684c22",
+    "e2c98d3531484832",
+    "e2c98d3531484832",
+    "e2c98d1531484832",
+    "c2c18d3531485872",
+    "c2c08d3531484c62",
+    "c2c08d3531485c62",
+    "c2c089357158144a",
+    "c2c99d35595c5c72",
+    "d0cd95b1c8144a72",
+    "c0cd95b1d8145a72",
+    "d0cd95b1d8141a72",
+    "d08db531d8341672",
+    "e3e2cc94b0ccb48a",
+    "c4c4e34accca8e1e",
+    "c8c4e2ebceda8e1e",
+    "e4d2d99c163c5e3e",
+    "e3e0d1cd8e92b4f4",
+    "d3e0991d2560e876",
+    "c3c29c31c9cccc68",
+    "e7d28cb5c8ccdc68",
+    "e5829c25d99cbc58"
+   ],
+   "a": "Qxwr8akgVlzIs9JFJaoeVHVJsSNOikq16TKTij2rTlajbdXaJjOVjGakTVukJVISU0Gp2pGsbDPp0j+lTWqWzLQ1t5JpZqoxUrXNdaqLNd7KJTfKVaTqcUrZlE5z3nQ5muNVsuHUymy1omx72iLJ6VKGuES2qbXWrJJWbVuRbe62QpK+1JguZWsF2riUbA3MtFPjlVQo2PR36siQqxVsqEp51MSkq9uksllLNmn7lGRzxalflKTVWlK165qebXI6jKOSUmvEBcnKdKUsWdMrq1RT90OlDtiULE05ssKcOiMh0/BE1rWxCkqTB0s4668txhSlnWwslFNnrDWqW1LmiYqp5pQ="
   }
  ],
  "short": [
