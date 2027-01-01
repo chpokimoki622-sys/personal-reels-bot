@@ -372,7 +372,8 @@
   "ig/bersokrug/18437191300150131",
   "ig/moatdipamir/18113789471624672",
   "ig/kazinak2026/18029593403908142",
-  "ig/kazinak2026/18091056689258921"
+  "ig/kazinak2026/18091056689258921",
+  "ig/kazinak2026/18195818407410420"
  ],
  "hashes": [
   "181c181818183c30",
@@ -747,7 +748,8 @@
   "e888a82e4ebefcf0",
   "1763b21b5bde4d03",
   "060120e060000113",
-  "e0aca9b9b1a189c3"
+  "e0aca9b9b1a189c3",
+  "ac9ca80c4c8c0e0e"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -3222,15 +3224,21 @@
    "media_id": "17999084346028103",
    "link": "https://www.instagram.com/reel/Dhpg_vYx7Jo/",
    "time": "2027-01-01 10:41"
+  },
+  {
+   "post": "ig/kazinak2026/18091056689258921",
+   "media_id": "18008568564035032",
+   "link": "https://www.instagram.com/reel/Dhpnu8FNSXC/",
+   "time": "2027-01-01 11:41"
   }
  ],
- "runs": 391,
+ "runs": 392,
  "token_checked": "2027-01-01",
  "ready": {
-  "cid": "18010132304840354",
-  "post": "ig/kazinak2026/18091056689258921",
-  "caption": "POV: испугалась бабочки",
-  "at": 1798800427.5106945
+  "cid": "18010141523840354",
+  "post": "ig/kazinak2026/18195818407410420",
+  "caption": "POV: отец-инженер решил улучшить детский транспорт",
+  "at": 1798803915.8094418
  },
  "frames": [
   {
@@ -13520,6 +13528,59 @@
     "c7f3f3d6dbcb4333"
    ],
    "a": "rWKkd7Y850xaJ1npKTtbo9wFsVZjckaMmVMOqVFyLM3jzI5UjLS9VUa+Q+J5S4bmIbkpzZMmbJWnT2m4cLjUNEMqY5Haql1VoyUxlanOfQWEsvAYJJd60dvjpVTduWBegnNOw2E9uZVfCngr0tZLphmJjkYlM2XVyrqTTluljFrGczWMasZnNYzKYwtzdc6KW+POZSqpFYylWDiF3DqNFWPqc0UIxpk2LoJidfSq5CioV5Ksc8xvVtO1mYvGaql6UgUtZ2lb1JVLWpyZUrKnzcbFjDoxy2oVyO6YxCVyTD2iPBxJUtKzckMVDOutjc7Ix4pjLdLyVqqpQzUVsJJGZWl4Gg31cqjFJ4ncVthopmVJnVy11noobYyFV3kpPlPbsaXKagpyLZWWbOLaEXl9x6YqJqftkvJFFzNZSnEWrI3HvFOSjDVMW6KQFlXzZBmJLW7jw0xlXLie9KxVdUu2rKRDnbw="
+  },
+  {
+   "post": "ig/kazinak2026/18195818407410420",
+   "h": [
+    "989f871787878b4f",
+    "2fec460e868e0f0f",
+    "f82c4e8e8e1e0f4f",
+    "30668687960e4f0f",
+    "206686968e0f6f0f",
+    "47470f96b6262746",
+    "ce8c8c8e1696a60f",
+    "e7ce8c8c0e1e9a3b",
+    "73f1030307cb4b1a",
+    "69e1c9010323d333",
+    "cfe3e3a383033357",
+    "c7e7e9e1838393b3",
+    "734769f1e1018193",
+    "436779718185c519",
+    "476379f001848509",
+    "c7c3ebf901850509",
+    "c78fd7f3c3030303",
+    "9f1f87a3d3838323",
+    "8f8fd5f1b0200418",
+    "a35ebc3030300070",
+    "0dfe981898901118",
+    "1e36d9989899114a",
+    "37323edcd8100400",
+    "cfe5ec9c98100404",
+    "911c98d818100200",
+    "e684c8c0c0801000",
+    "e3787d2f0b496082",
+    "26262fa3a3a787ce",
+    "71666466664e8e8e",
+    "362626a7a78ecf8d",
+    "0e0f0d0706c67667",
+    "94909084e03e0c08",
+    "39f6fa3a0e070141",
+    "240cc20101030c24",
+    "2382181804051ebc",
+    "1b073232071ce0e4",
+    "ed3c3d317b3d6080",
+    "39393a763960c000",
+    "9d1d0d1b390d8d8b",
+    "3ac8f5a6f830a2f0",
+    "18c45af7ecb486c0",
+    "19565af7ec9686d2",
+    "18d45ae7fcb686d0",
+    "0aec77b6b030e0f0",
+    "18d456e6f8b68ef1",
+    "1ac4d4e6f8a58ee5",
+    "12dc5ce6d8a58ce1"
+   ],
+   "a": "pRVSKhBPjLEBjWVGbjrLxFJqZag5FdVqUq+/VZbaeaONLbjZXyfiuJ1bD6QSQRKrqlysxWM4mMJNyxYkQk6pWtSpyuPdt3JrqTxNtuKwFVno1NIvL/I11koxohKH/ZCuamuFkGjFz5wUNerUuSQB1uayo61xU5U8a1W5cmSITrnySqFESru3KW/WsCRYrv/hb5GY2gwtx8aFFGPqLVWQ6G87GOlzqoSUKWm1lMaWY2pzK5mozpN1VupXW6lkh7FQJ+dJldw81uopk8w6vPXLahgRS8swpmuLZFjO1PQKkzIjRd6yXuytdTtLaY3WGo628+hSw6m0mF4nL7GZTmKdSptmTiY5eVKKsZU5aYjQljSbWtU9JCVR0VIpJ2dOSpycu9OGNCVnedtYOVlpi5OmpdWWJ8zcMo5YcgutrWxlt1I9tvVUqu1Kmypl1UoxlTBJNWxRVpmYp7OUdGpLjpw1dRsj1dakPJqqalvu6ZW06VonbQ=="
   }
  ],
  "short": [
