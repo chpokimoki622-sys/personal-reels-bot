@@ -382,7 +382,8 @@
   "ig/bulka.kryg/18115092188316271",
   "ig/krugolego/17984262825174451",
   "ig/gerbik_krujok/17949217236090765",
-  "ig/gerbik_krujok/18676346017050639"
+  "ig/gerbik_krujok/18676346017050639",
+  "ig/moatdipamir/18133108276876459"
  ],
  "hashes": [
   "181c181818183c30",
@@ -767,7 +768,8 @@
   "e0e2e4e4e1f3e0c8",
   "70ec64727a7a3c38",
   "e1e2e6260ecc4d07",
-  "388c8b9d991b3307"
+  "388c8b9d991b3307",
+  "e7b1e0a82367673a"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -3302,15 +3304,21 @@
    "media_id": "17993404508886626",
    "link": "https://www.instagram.com/reel/DhqXetnttkk/",
    "time": "2027-01-01 18:41"
+  },
+  {
+   "post": "ig/gerbik_krujok/18676346017050639",
+   "media_id": "18126375967948669",
+   "link": "https://www.instagram.com/reel/Dhqe38TFp18/",
+   "time": "2027-01-01 19:41"
   }
  ],
- "runs": 399,
+ "runs": 400,
  "token_checked": "2027-01-01",
  "ready": {
-  "cid": "18010227923840354",
-  "post": "ig/gerbik_krujok/18676346017050639",
-  "caption": "POV: учишь стих на ночь",
-  "at": 1798829330.576096
+  "cid": "18010240973840354",
+  "post": "ig/moatdipamir/18133108276876459",
+  "caption": "POV: боишься ездить в лифтах",
+  "at": 1798832817.8973892
  },
  "frames": [
   {
@@ -13984,6 +13992,38 @@
     "f4742163cf4b0f96"
    ],
    "a": "aoTZdqZxxzozzpAyScVItaaqTCHbrBH8KomXA4h3I5bcTClhdLqKlFU4pep2lwmiwnVxa7yMMZvOZibbV1lpObOK3GxqhczEtIOTOmp3bkuYQBtlRFmrnBWn8xoOUXWMpViqKhIpT5+a18f6lqRjWim5kWSxkJDCTDWqEeXKFUr4leZIWySQ2ia7SXlYZ6fakbJN3W6hN0IbD0acnCPaVDGDV3nGtnJKJNWrXJ/m5LFJypYyq9k2Mq39U9NWor0VOaD3JMmsodO0JElVLBY="
+  },
+  {
+   "post": "ig/moatdipamir/18133108276876459",
+   "h": [
+    "49d6d8e6e6cecec9",
+    "c0a48c043053c3a3",
+    "726061496162c474",
+    "3ab6a28af2e3d797",
+    "b1e3cbc9cf8f2f1f",
+    "87860f2e7a7ce67c",
+    "a7c6dc38a078e8a3",
+    "4e8c7979d9d04243",
+    "8e86869cb8b03864",
+    "4083c1a1a7eeccce",
+    "1ae343dd4d4d373e",
+    "24f697f6f6c6cece",
+    "636cc9697eb99999",
+    "ecececed6f3bf9f9",
+    "99d2da9fece6e0e1",
+    "9abade12bb386a76",
+    "55cdcd99f567e64e",
+    "6549c999f7e8f818",
+    "5e6e141899d83879",
+    "ca6e161c88d87c3c",
+    "a4a460444667e3a3",
+    "a5e1e0414ee6c703",
+    "c5b162816e66c743",
+    "8be34953271dcf4b",
+    "8be398f2a61c4f4b",
+    "8be398f2a61c4f4b"
+   ],
+   "a": "VW7p8pQlVdarSZacqUzV3Gqjy6i1UCTcWU2kuWlS69KVbiqVUcmtZiK2tkbWWW3KlbWqqkoFlm1l1EgxpHWrjlNbl4bRsixMqmlblOoLbfa0Na0KalRaUUe5pUa2rEnbXK2edjCS2k1Bg7isNlLp7Dq7NXJGjqZk1dNo3VMoag7UkqpZ0uQtRykqVWGGlHl5RuxLK6zUEytoR7eR3mSpIFqdVbOWTK4hZludhCnb1jZbabF2rLZTy11OtvOrpExaAAAAAAAAAAAAAA=="
   }
  ],
  "short": [
