@@ -451,7 +451,8 @@
   "ig/menbomz67/17906175372673552",
   "ig/gus_krug/17928373641443771",
   "ig/bino.reels/17995757961082613",
-  "ig/gus_krug/18111871199251373"
+  "ig/gus_krug/18111871199251373",
+  "ig/yavkruge/18093868487245762"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -905,7 +906,8 @@
   "da5e2e2e0c3cb2ad",
   "b03c1c181eb6b2e8",
   "e884f233c0b8d2e8",
-  "f472dbd3f8c8fce8"
+  "f472dbd3f8c8fce8",
+  "a1e0e1d818fe761e"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1385,7 +1387,8 @@
   "ig/reel_flux/18128184337910091",
   "ig/playr.ok/18117705848141078",
   "ig/playr.ok/18190298317420895",
-  "ig/menbomz67/18134548678754503"
+  "ig/menbomz67/18134548678754503",
+  "ig/playr.ok/18651285142054040"
  ],
  "posted": [
   {
@@ -3823,19 +3826,25 @@
    "media_id": "18140513531499947",
    "link": "https://www.instagram.com/reel/DhoAobNF0Yj/",
    "time": "2027-01-01 05:41"
+  },
+  {
+   "post": "ig/gus_krug/18111871199251373",
+   "media_id": "18101191115253901",
+   "link": "https://www.instagram.com/reel/DhpFW7xhFQJ/",
+   "time": "2027-01-01 06:41"
   }
  ],
- "runs": 417,
+ "runs": 418,
  "token_checked": "2027-01-01",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122937184946617",
-  "post": "ig/gus_krug/18111871199251373",
-  "caption": "Когда собрался на прогулку",
-  "at": 1798782408.186482
+  "cid": "18122950021946617",
+  "post": "ig/yavkruge/18093868487245762",
+  "caption": "POV: купил машину в 2026",
+  "at": 1798785966.087516
  },
  "frames": [
   {
@@ -13858,6 +13867,57 @@
     "6e378d0fb6e7e575"
    ],
    "a": "xkhnR7+uqprdbDyzQaw1bkbTUjkpULakQK7mQjC1kXpoeVUUiseWdE2aOaS20atqFb30XUuLrFRSzrUTCrG5+4YsaZPclyullYrKJLz4Um5NAZKsqmpcsz1dAoKBWoJ99m4ZTHeTxeQZDzLAkz6sZFeBr1uS09UwKDltlFPmVFGqnVVGHeuswUkw4o6m00WpaVKqDJW2G21lFVbumoBtI4imU9ksJ6tcmiIl3he/fh2pY9ZcLW3Lml6xrWZpkdQGpijJaWyWKuvDRbSYS9aefECJJcMhKhu9ffGKC+WwaSdW37n9WuuytK1EsbLXampdjBpnrlvatFUwsa1tUtJJKrat9sRpMmoZFWaVrmSVCkedbGNT0prGSqI0acl6rU/f1TkqKiPGO6WFsfqRVWw1y1u/Tl6ujHVWjCHKGvWdqsd7I2VkSze13N58pvMZCWkahDRjajOJnZpF7XWWtLKdPUpSs6NhPZ7SvN1KrMHDlDMTC0rrOmUtKZJa14w658U8aBrd1ZMip8tJtnZZpKdZmpslTFPhXlpNCTM5mZZ0Z2mWopnHtuSykmUvjS1umLZWkCxK6Q=="
+  },
+  {
+   "post": "ig/yavkruge/18093868487245762",
+   "h": [
+    "e0e4cc9e9c187bf3",
+    "a0e0e49a98dedbf3",
+    "e0e0e49a18dcd273",
+    "40c0c0b438bdb6f7",
+    "80819268707268cc",
+    "03020ce1c1c8a0b8",
+    "5c1d0286010880e0",
+    "7179a083dc2c8e81",
+    "7773b2fe9c0c6c9c",
+    "77f3a43e1e8aee2c",
+    "3159d09fcf457706",
+    "4d0cb4d263b13d85",
+    "260648c99d93b7a6",
+    "130a6489cccccec8",
+    "0303a4cdcccccec8",
+    "030326cccecccefa",
+    "130322eccececbfb",
+    "130321e6c6c6ccf9",
+    "130320e6d3d7ded8",
+    "130320a9dbd7e5f0",
+    "17030969d1e1ce94",
+    "0606285fd78eaeaf",
+    "2606043cb9d9d9b3",
+    "4c0d069c33624d11",
+    "b93b4b9d929c4cc6",
+    "717760e4d69cdccc",
+    "e26bb04cc8ccf4d6",
+    "cee6d0e8b088ac94",
+    "cece30f068602434",
+    "ee6638343064e4d8",
+    "37b3e165c416948d",
+    "9b092377f3eeb7f3",
+    "0d0c91cd31379c1c",
+    "06064dddb992998d",
+    "130a4c66ddd3d99c",
+    "130b66e6ddd3dddc",
+    "030664ddc6c7c6cf",
+    "03024adbd7cefbd9",
+    "070c4d968befa5d1",
+    "1709dab48b9b77e6",
+    "1f0183ce4fb3f764",
+    "392426cc8e96678c",
+    "370866e7ccf4cf98",
+    "6e09eeefcce48b18",
+    "6e18ceced8e48c31"
+   ],
+   "a": "TdmjIk67ls5SO6WiXDtazezQtCRgXKyyUxUXA5vm5JiSb61WW6kreNzXVEQuuZVn2tkLrisvVMlUJakUX42+slZ2qc1a+qU4ixROZyVmY1XcKtjCbFulPDYmVpFbY3Rdk4adrevcwnqWkmVrWBVyKqW5VJNRzCpvqyaScm+dYCmHVaQmSHPXRNlIU6OupibVitY5PWykdgusYJ5RrZpJpVpjs9RQlq5opBraIGnHqQ9bkTb16wQUusVmhNh7OZ2HRUu+rBoT6nCkntETbZaadCoMquqVlXY5NdPHzTA50g7MqZE26lNJobNOpdikylYla5etZkaju8ytm1S8q1RVa7ay67NpipaFlmJ+flVnpoHraKbWyhvZlSamVn+p2D2liVgWj3z0ZU1FtvQxquVZ+hZfqtFZJmrys6kmTWpa0aCpX3ZMk5OKu1RoLddUTLOxhRWajjY45TyER2qLmrUlK04pipY1ag=="
   }
  ],
  "short": [
@@ -14000,7 +14060,8 @@
   "ig/bino.reels/18108947882627623",
   "ig/funasta02/17918228391555641",
   "ig/reelvaultru/18036125462856680",
-  "ig/yavkruge/17954331249342541"
+  "ig/yavkruge/17954331249342541",
+  "ig/reelvaultru/18199075963404423"
  ],
  "short_s": {
   "ig/kinodavalko/17956930686036296": 13.46,
@@ -14052,6 +14113,7 @@
   "ig/bino.reels/18108947882627623": 6.22,
   "ig/funasta02/17918228391555641": 12.0,
   "ig/reelvaultru/18036125462856680": 8.66,
-  "ig/yavkruge/17954331249342541": 9.39
+  "ig/yavkruge/17954331249342541": 9.39,
+  "ig/reelvaultru/18199075963404423": 9.66
  }
 }
