@@ -450,7 +450,8 @@
   "ig/playr.ok/17981070764930950",
   "ig/menbomz67/17906175372673552",
   "ig/gus_krug/17928373641443771",
-  "ig/bino.reels/17995757961082613"
+  "ig/bino.reels/17995757961082613",
+  "ig/gus_krug/18111871199251373"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -903,7 +904,8 @@
   "f1f1a1c00d4c90e8",
   "da5e2e2e0c3cb2ad",
   "b03c1c181eb6b2e8",
-  "e884f233c0b8d2e8"
+  "e884f233c0b8d2e8",
+  "f472dbd3f8c8fce8"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1381,7 +1383,9 @@
   "ig/cool_kryg/17999909181102825",
   "ig/menbomz67/17906175372673552",
   "ig/reel_flux/18128184337910091",
-  "ig/playr.ok/18117705848141078"
+  "ig/playr.ok/18117705848141078",
+  "ig/playr.ok/18190298317420895",
+  "ig/menbomz67/18134548678754503"
  ],
  "posted": [
   {
@@ -3813,19 +3817,25 @@
    "media_id": "18135953125698880",
    "link": "https://www.instagram.com/reel/Dhn58k0uOMv/",
    "time": "2026-12-31 19:41"
+  },
+  {
+   "post": "ig/bino.reels/17995757961082613",
+   "media_id": "18140513531499947",
+   "link": "https://www.instagram.com/reel/DhoAobNF0Yj/",
+   "time": "2027-01-01 05:41"
   }
  ],
- "runs": 416,
- "token_checked": "2026-12-31",
+ "runs": 417,
+ "token_checked": "2027-01-01",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18122795797946617",
-  "post": "ig/bino.reels/17995757961082613",
-  "caption": "POV: решил приблизить дорогу в 15х",
-  "at": 1798746368.0977743
+  "cid": "18122937184946617",
+  "post": "ig/gus_krug/18111871199251373",
+  "caption": "Когда собрался на прогулку",
+  "at": 1798782408.186482
  },
  "frames": [
   {
@@ -13794,6 +13804,60 @@
     "7b87c099191b073c"
    ],
    "a": "G42kAqT6ttZrCW1HSjTzw6cYhptKZZEiWW2n0kQxWiyzGtmFamGMstpcpsK5bQy8c21JGrFDL7fZ2ubYXGW2DpO2JUlIIUPbpnLMlFFqrMVTsVsy2EUnqwS9tCJsY1vJ48ent9yyV50pbJyd8qo4ZkF5s9YspLfEZ7NMe3lakrWthlN5rGhaN1bnpebbcDKtbdCapFUum63FyhYSutxL+ZUqNk3uUhKlLVmmVFi5FCLJ3TprrdWxLlaWTSmy2Eb2SQ26WviZmwYnzcTy+XEzFkbJueDRsG5Wm5ZlqfbGLSKY2ykt5hb0uGtdRZWMejNOkYpOfUiltySzQmaNz/IZPJGMbn0PPbHYtiJdOqhDT51sWb8kQsKU9dg8"
+  },
+  {
+   "post": "ig/gus_krug/18111871199251373",
+   "h": [
+    "f2d3e7f2f0f1a981",
+    "e66ab766e291f1e9",
+    "1ccc8938fcce6be9",
+    "ce9e7bf2da7bedec",
+    "7cf625bdd65b496f",
+    "ec5a79b492d96e66",
+    "6822d9d0d26c6676",
+    "b0605ad9d07a6c74",
+    "d8b8325ad9d4d6ca",
+    "3c1c3c1f1d1d38fb",
+    "3878cc6239d9d6d3",
+    "1170f0de33fbe9a6",
+    "9339785a9bd93576",
+    "b79930686efbe9d6",
+    "6f8b3978eefaf9e5",
+    "63c3f8785adfcdcc",
+    "39938c2c6ccf3b3e",
+    "c9cc1e72ea9e7ae5",
+    "c9e68e1c9e323e1d",
+    "61e2cececfdfdfdf",
+    "21e080b3e88e8d34",
+    "3e3f1938b4f4e4e4",
+    "d44d98b06d64efae",
+    "b6eeeccc8c0d8ca0",
+    "34f4f2be3e3e545a",
+    "d9c86c7c7cf869e8",
+    "2731f1f1f1f0e6b1",
+    "4262e263e3844d23",
+    "1f1b1a090917765c",
+    "f29f9f9f9fc9e0a6",
+    "68eb7333c28b9dcc",
+    "751d2f2f071575f2",
+    "0256657555757572",
+    "eec75747c7b771f6",
+    "1efbafcdcfa7ebe5",
+    "dc066fd9ffffe7c3",
+    "1edec70e2d7ffbeb",
+    "ed92f2f650c9c6c3",
+    "cb25a4ece5d28c97",
+    "88d9ce2818096746",
+    "2846408527676e6e",
+    "b0c191333333e3c7",
+    "3132781c1a9c9c95",
+    "6365b5b13439397b",
+    "269f8d0ff6e77574",
+    "6e369d0f96e6e571",
+    "4e369d0f96f6e751",
+    "6e378d0fb6e7e575"
+   ],
+   "a": "xkhnR7+uqprdbDyzQaw1bkbTUjkpULakQK7mQjC1kXpoeVUUiseWdE2aOaS20atqFb30XUuLrFRSzrUTCrG5+4YsaZPclyullYrKJLz4Um5NAZKsqmpcsz1dAoKBWoJ99m4ZTHeTxeQZDzLAkz6sZFeBr1uS09UwKDltlFPmVFGqnVVGHeuswUkw4o6m00WpaVKqDJW2G21lFVbumoBtI4imU9ksJ6tcmiIl3he/fh2pY9ZcLW3Lml6xrWZpkdQGpijJaWyWKuvDRbSYS9aefECJJcMhKhu9ffGKC+WwaSdW37n9WuuytK1EsbLXampdjBpnrlvatFUwsa1tUtJJKrat9sRpMmoZFWaVrmSVCkedbGNT0prGSqI0acl6rU/f1TkqKiPGO6WFsfqRVWw1y1u/Tl6ujHVWjCHKGvWdqsd7I2VkSze13N58pvMZCWkahDRjajOJnZpF7XWWtLKdPUpSs6NhPZ7SvN1KrMHDlDMTC0rrOmUtKZJa14w658U8aBrd1ZMip8tJtnZZpKdZmpslTFPhXlpNCTM5mZZ0Z2mWopnHtuSykmUvjS1umLZWkCxK6Q=="
   }
  ],
  "short": [
@@ -13934,7 +13998,9 @@
   "ig/bino.reels/18122455720957519",
   "ig/cool_kryg/18040366478907636",
   "ig/bino.reels/18108947882627623",
-  "ig/funasta02/17918228391555641"
+  "ig/funasta02/17918228391555641",
+  "ig/reelvaultru/18036125462856680",
+  "ig/yavkruge/17954331249342541"
  ],
  "short_s": {
   "ig/kinodavalko/17956930686036296": 13.46,
@@ -13984,6 +14050,8 @@
   "ig/bino.reels/18122455720957519": 7.06,
   "ig/cool_kryg/18040366478907636": 8.19,
   "ig/bino.reels/18108947882627623": 6.22,
-  "ig/funasta02/17918228391555641": 12.0
+  "ig/funasta02/17918228391555641": 12.0,
+  "ig/reelvaultru/18036125462856680": 8.66,
+  "ig/yavkruge/17954331249342541": 9.39
  }
 }

@@ -77,7 +77,8 @@
   "ig/vikunyamil/18026402873919377",
   "ig/kazinak2026/18117085066817099",
   "ig/moatdipamir/18034242788831734",
-  "ig/crugomem/18123417256974454"
+  "ig/crugomem/18123417256974454",
+  "ig/menbomz67/18121421275840849"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -157,7 +158,8 @@
   "460b200880c04101",
   "8705090909c7c7c3",
   "64670f32f0042c48",
-  "e4c4ccec6969f9f6"
+  "e4c4ccec6969f9f6",
+  "90a6e7677f4e2626"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -703,10 +705,16 @@
    "media_id": "18163657597512997",
    "link": "https://www.instagram.com/reel/DhnzqSsBuV_/",
    "time": "2026-12-31 19:41"
+  },
+  {
+   "post": "ig/crugomem/18123417256974454",
+   "media_id": "18121540691156028",
+   "link": "https://www.instagram.com/reel/DhoBSOaPrDP/",
+   "time": "2027-01-01 05:41"
   }
  ],
- "runs": 78,
- "token_checked": "2026-12-31",
+ "runs": 79,
+ "token_checked": "2027-01-01",
  "short": [
   "ig/funasta02/17925660774241034",
   "ig/moatdipamir/17950787100383332",
@@ -3825,13 +3833,45 @@
     "c8c9e9696973a3a7"
    ],
    "a": "ybNYTbfOVeMuh6WeVG5rixKdqbL5EZpMJYfeZFaMOVNWTsmqrC1nUUtSKadUqVaVaTKzb9ImLLWpcFVLNiuTsJjebjm1UlopY9bULEjbpbaZzGpRMm2dklIZlXOtohoeY+xlNRoLm0i0cpo8ac1mtRhbvMtWO+mGSeRWn3uShSmpxG4xFU/Kgal6mFQHqUTmtSq6XCVT0qbtKjedqWvL5pTZtgprRWsiVp2ptJ1sVF67q1YYs2xJM1LN"
+  },
+  {
+   "post": "ig/menbomz67/18121421275840849",
+   "h": [
+    "578fd3e9b1bfc71b",
+    "63c7e765b71fcf47",
+    "4347c7eb775fcf47",
+    "cfcfcfcbffbf8fc7",
+    "c7cfef6b6fff9fc7",
+    "c7efef6b6b7f7f2f",
+    "e7e7afb3333f7f2f",
+    "e7e7af33373f3f2f",
+    "e7e7af33373f3f2f",
+    "e7efaf37373f3f2f",
+    "9777df9eb7bfbfaf",
+    "9f3fdf9e9fbebeaf",
+    "9e3f5e9ebebebe0e",
+    "9e3f4e9ebede9e8e",
+    "869736b6decede56",
+    "79391d0c43433bb3",
+    "79391d4c278399b9",
+    "f9391d9cb3f36193",
+    "61e18d8c6fe33993",
+    "73735b3b3bb3cb4b",
+    "73735b7b3b631bdb",
+    "3373eb3b334b5bdb",
+    "735b5b3b334b1bdb",
+    "73db6b3b1b23a39a",
+    "f3dbcb2b2b3bdb5a",
+    "b3db6b2b7b5bdb4b"
+   ],
+   "a": "FbFa5qleVqupIqyOUZGmRslsU9eUhmvDmVuSJE2nVmpLoI3R1UbWuCZTas8bfHWwxNxxq+qkaxET0pxMqhIL54pNVbgya25C67FSJaRaJVybL53IaP0X0g38UylacnmrrMbjHNb3Osb4OFUNq1OpsixI1aV03KqyVU4rrtZweyxM20vltSwSf2Qd0biKdKVDepujKzZWSqjGe+riNUU1TFSiq7AqT2K0dUmVQ+r4RuaVk+pZFb+pcCvOVPNULLYMRVraqSJV7HYl1ReK5nc="
   }
  ],
  "ready": {
-  "cid": "17932744191241188",
-  "post": "ig/crugomem/18123417256974454",
-  "caption": "POV: когда сын подрос",
-  "at": 1798746713.6587052
+  "cid": "17932887045241188",
+  "post": "ig/menbomz67/18121421275840849",
+  "caption": "POV: нашел лут в реальной жизни",
+  "at": 1798782550.5424426
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

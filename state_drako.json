@@ -366,7 +366,8 @@
   "ig/kazinak2026/18496703113108420",
   "ig/crugomem/17934066063263095",
   "ig/krugooc/18097889798703312",
-  "ig/tapoch_kaa/18500109049129188"
+  "ig/tapoch_kaa/18500109049129188",
+  "ig/krugooc/17984003111921189"
  ],
  "hashes": [
   "181c181818183c30",
@@ -735,7 +736,8 @@
   "e3f2f2f1e1e1c1e6",
   "863ebcff7c6969d5",
   "d2c28434a62c6dcd",
-  "277be27cf9f4e4f0"
+  "277be27cf9f4e4f0",
+  "e0808001014c6ee4"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -3171,15 +3173,21 @@
    "media_id": "18101715086669877",
    "link": "https://www.instagram.com/reel/Dhn6DP0ONMg/",
    "time": "2026-12-31 19:41"
+  },
+  {
+   "post": "ig/tapoch_kaa/18500109049129188",
+   "media_id": "18586909114079720",
+   "link": "https://www.instagram.com/reel/DhoBNkZlRC7/",
+   "time": "2027-01-01 05:41"
   }
  ],
- "runs": 385,
- "token_checked": "2026-12-31",
+ "runs": 386,
+ "token_checked": "2027-01-01",
  "ready": {
-  "cid": "18009944408840354",
-  "post": "ig/tapoch_kaa/18500109049129188",
-  "caption": "Когда он сказал, что любит футбол:",
-  "at": 1798746674.5948606
+  "cid": "18010066124840354",
+  "post": "ig/krugooc/17984003111921189",
+  "caption": "Когда мама прислала мем",
+  "at": 1798782505.8096843
  },
  "frames": [
   {
@@ -13273,6 +13281,32 @@
     "32e48c79fefeebf1"
    ],
    "a": "16Eq1ttoSDars+4pMzEVn+vKNlwYtMVJzjU76u0oVrAi1x0nxbT63G9qNcfaLDgi59wrqYaWcm0tD1hz05DupJNpDEbqkZV4ljZISR3Hm7rSigwxOlUpRdWoIbKekqlJ3JZSa+VrqxQwqclaV6040iqT0dJCSs2MKNur8FWTzqylLZx0iZX2lC2n28rXla2dYmuvKlVRyphNOnVHQmrImDZLtSxKWaUuXJVXm7JsKSfmylCbVVPpLKZUa2Na1Q=="
+  },
+  {
+   "post": "ig/krugooc/17984003111921189",
+   "h": [
+    "36dcf1703cb56c4c",
+    "000000000000cee7",
+    "3070dfdfdfdfbf3f",
+    "3f3f7f7fdfcfff3f",
+    "dfcfdfdf9fd7dfdf",
+    "1bff677f9b3f3fbf",
+    "3c3e3ef898d6c6c6",
+    "2734676163636939",
+    "383893921c5e4ece",
+    "32383833321e1ede",
+    "383332321e9fde9e",
+    "e6f8e0616574783c",
+    "e6e0e0e1e1e97178",
+    "e5f1e16369697c2c",
+    "75712325393c9c9c",
+    "12181819588c8eae",
+    "63332321391d9d99",
+    "ac637363233b3999",
+    "7c47e9f3e34b6979",
+    "000000000088cfc7"
+   ],
+   "a": "tTKS/mzF2vJOLWrDliyluF9WW7UYD1zrzKn31ZxhpqTHtmvJekuYpSMToZ117yYdaVKUilKDmX7WpWl6Kj+U1DmBY4pMxa0XF8OzqrlUTimnpC3b09BGtpVtcsD8Jg9L0iq8ODa+TseRKeVgOZhmR4tmErpuHK3iDcc2NfVJSOe+xmM61WltAcZ0O5HFHiv5La7WQAk7Q1mx5p1NZquzWNjGbLub1myhJ6NTXJNdLZpiPaUxkrpJf27F"
   }
  ],
  "short": [

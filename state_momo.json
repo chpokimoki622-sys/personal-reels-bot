@@ -475,7 +475,8 @@
   "ig/menbomz67/18507418180096453",
   "ig/nu.eto.mem/18121023077116135",
   "ig/reel_flux/18174005365504419",
-  "ig/crugomem/17971451115226841"
+  "ig/crugomem/17971451115226841",
+  "ig/playr.ok/18057989699810159"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -954,7 +955,8 @@
   "c7c1c5474dd3c2ee",
   "f8ae0e5a1231f1f1",
   "0080800807818060",
-  "c6c198906cecf0e0"
+  "c6c198906cecf0e0",
+  "a636131371515317"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1487,7 +1489,11 @@
   "ig/krugooc/17900086452684713",
   "ig/krugooc/18097638881700646",
   "ig/krugooc/18086480690734347",
-  "ig/crugomem/18124414244102651"
+  "ig/crugomem/18124414244102651",
+  "ig/cool_kryg/17929185381205820",
+  "ig/playr.ok/18151072567560998",
+  "ig/nu.eto.mem/17872036305661909",
+  "ig/cool_kryg/17928782442203875"
  ],
  "posted": [
   {
@@ -4020,15 +4026,21 @@
    "media_id": "18122103965028190",
    "link": "https://www.instagram.com/reel/Dhn5aJKOqor/",
    "time": "2026-12-31 19:41"
+  },
+  {
+   "post": "ig/crugomem/17971451115226841",
+   "media_id": "17912388492607722",
+   "link": "https://www.instagram.com/reel/DhoAUtHFkb2/",
+   "time": "2027-01-01 05:41"
   }
  ],
- "token_checked": "2026-12-31",
- "runs": 417,
+ "token_checked": "2027-01-01",
+ "runs": 418,
  "ready": {
-  "cid": "17963565660055818",
-  "post": "ig/crugomem/17971451115226841",
-  "caption": "POV: едешь с автопилотом",
-  "at": 1798746214.2085655
+  "cid": "17963716869055818",
+  "post": "ig/playr.ok/18057989699810159",
+  "caption": "Когда приехал забирать бампер",
+  "at": 1798782193.0330412
  },
  "frames": [
   {
@@ -13480,6 +13492,47 @@
     "189c9838d6cd4d6c"
    ],
    "a": "s4GGakxZSZ7UwSuqlrWJRVZ8mSVK26TeaXGzSJWqfJ44Vpsi5J1NcZOFtiyZQmy0E5sts9JsZYrSTB4XNh4bIablVN7tNJPpdgsphLODlGJMGVOWU1asaT2ZrKRT2jeejFVyqonNT3PC6LS3vtrGUlWRKS+XtLYlabFVyuFttlbIknZHKYyzwtRibl0hjdxGZnwKybamSUyWM6a6ybFSBySuvfhqwyRSkwxRqRk7lKTukMnMalqtN1mEs/LMbk6ZyZWbRGQliVaqmXcrWtAU00aisuVmWtuFxaY8XIn+Sp+16BeZxmaFtFtSZY84Tbe2R6o7XYSOOSNX3KZkIIXdliSBUjupZMtR7TMW25JNhLppPdBENFOLnWXFG6rlzKQxHQ1ldJmydsmwEiXlW4mWiyr1Xa+Ueinc13AzDqZk1XZZoeVsqZo2UWmqL5VSpekbkWSW2mVMa6lqTpSltWIKFnLKk6xtWXErMpU="
+  },
+  {
+   "post": "ig/playr.ok/18057989699810159",
+   "h": [
+    "e1cb41416be4e0f2",
+    "73173722b5b1b195",
+    "633b191332b0b095",
+    "e767333523e4e823",
+    "9c1939391b990909",
+    "9c1939391bb13105",
+    "9c1939391b797905",
+    "478fcf9f8f93b38d",
+    "270b8f9f8bd3e387",
+    "999919333b33b305",
+    "999919393b33b34d",
+    "999939393b707801",
+    "989939393b13914d",
+    "989939393b746c01",
+    "989839393931b945",
+    "9c98393939696903",
+    "9498393d3939b946",
+    "9c9c393d3933b144",
+    "9c9c393d39796802",
+    "45090d9fbb1f1ba5",
+    "43030b9f9f636323",
+    "23030b9f9fbbaba3",
+    "272727878793d2c7",
+    "95938fc9c1c1c145",
+    "6360203030303032",
+    "fbfb7fff9999b9b9",
+    "3b353f7feefddc18",
+    "dfefefbf9aba3272",
+    "ecec2c6cecc7c7cf",
+    "ccccc4c64e406060",
+    "080a1c2426212127",
+    "d8aedadad2f2b2b2",
+    "fd7ecc4ccc1c9898",
+    "257766a6b6b4f4cc",
+    "f090904180c0f0f0"
+   ],
+   "a": "K2OQOlLfLaTVWKrxywqTdHDOajGlEl+vmlglMohZVq4w5U1ZFRZCZ8k8Vgwth5KRqSyGUeWgXE670sYuKvVZsSUeZEKsjHI2W2lV9QqX1eKre1bI9dDOLpIdpbL3oUrRilzYutZOVu1rVLTXLiwqq7QsS2sRF9aMp9Hdk9OmDBWk+UZmtOlKWxUspaqEHksnJaDSWpVTtZRKmWmtruR0E6tSVXwezU2kmxtQmkZsqyU9zUsjTMeZajU8atVFXL650pKUW7W2SklKZSq1auY11rUt1RAa3eVsVbbqQlbNqDpNV5XpJmzTzGIyS0s8d2mryVha7aYml5Jp4zDOd3GkQUqtWy2VVqXaUrWqsYlZVjg="
   }
  ],
  "short": [
@@ -13681,7 +13734,11 @@
   "ig/menbomz67/17914646280596132",
   "ig/playr.ok/17980033565936199",
   "ig/bino.reels/18397601626204960",
-  "ig/bino.reels/18047565020834006"
+  "ig/bino.reels/18047565020834006",
+  "ig/cool_kryg/18109210181195043",
+  "ig/menbomz67/18118088686841443",
+  "ig/menbomz67/17958638496294175",
+  "ig/funasta02/18399414451165230"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -13764,6 +13821,10 @@
   "ig/menbomz67/17914646280596132": 11.33,
   "ig/playr.ok/17980033565936199": 13.33,
   "ig/bino.reels/18397601626204960": 6.96,
-  "ig/bino.reels/18047565020834006": 13.28
+  "ig/bino.reels/18047565020834006": 13.28,
+  "ig/cool_kryg/18109210181195043": 5.67,
+  "ig/menbomz67/18118088686841443": 7.61,
+  "ig/menbomz67/17958638496294175": 11.47,
+  "ig/funasta02/18399414451165230": 11.28
  }
 }
