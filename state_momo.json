@@ -478,7 +478,8 @@
   "ig/crugomem/17971451115226841",
   "ig/playr.ok/18057989699810159",
   "ig/reelvaultru/18004398836823403",
-  "ig/reelvaultru/18220929898353018"
+  "ig/reelvaultru/18220929898353018",
+  "ig/gabrielriley590/18180771514446833"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -960,7 +961,8 @@
   "c6c198906cecf0e0",
   "a636131371515317",
   "0721e7cb0b8386e0",
-  "31d18f3397460e8c"
+  "31d18f3397460e8c",
+  "d07a311e1c931038"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1503,7 +1505,8 @@
   "ig/crugomem/18104545739396184",
   "ig/reelvaultru/17874350058647587",
   "ig/cool_kryg/18121410260517742",
-  "ig/menbomz67/17942064150404264"
+  "ig/menbomz67/17942064150404264",
+  "ig/vikunyamil/17976996252161102"
  ],
  "posted": [
   {
@@ -4054,15 +4057,21 @@
    "media_id": "17896452945690386",
    "link": "https://www.instagram.com/reel/DhpL319zmQl/",
    "time": "2027-01-01 07:40"
+  },
+  {
+   "post": "ig/reelvaultru/18220929898353018",
+   "media_id": "18142205648499186",
+   "link": "https://www.instagram.com/reel/DhpS913yEgM/",
+   "time": "2027-01-01 08:40"
   }
  ],
  "token_checked": "2027-01-01",
- "runs": 420,
+ "runs": 421,
  "ready": {
-  "cid": "17963764311055818",
-  "post": "ig/reelvaultru/18220929898353018",
-  "caption": "POV: скинулся с пацанами",
-  "at": 1798789544.154778
+  "cid": "17963779815055818",
+  "post": "ig/gabrielriley590/18180771514446833",
+  "caption": "POV: ты играешь с другом",
+  "at": 1798792961.7996705
  },
  "frames": [
   {
@@ -13663,6 +13672,60 @@
     "4da9395c8e4e5a98"
    ],
    "a": "VoUoj7rM1XCrrdKObcUkT1WY6+MkjtY4Krede2oGW0a1WaqmyqRsWYpYEaWrHEkWM2utUbjW1KozLWxVTdWNtrRcq7NCTb4zYd5Sj6QxKWx08UkqNlQfDSCj03A+VZRJdppqxU1yNW6TgqYxkxRZ6aRKLVlmcsrsb0msInyWtVyIpWtSQ5oUIbLOStRll2yuqVWyqknpvVxGZbFqnpXoVLOqPF9MFkvLFTWmFUuqtGhKHrcATWlbVay2sqKl3Y7ba6gVA6pkNE5etsOxPVNoa1JapYGZzKw6SqXSHFYaqSG5pNbyLWOrLVLbqZxWc9tSKelknl1Htjle06vOyQy6Ya0b1LhSQ63MobKSY7BYWaGSmqUiNjlbE4ZMKdtaY4tRkrytRmRMHLPaONYzJYXa6NWeSmaV26pm3fDKmz3lSzfmkNPSFDW4KVKvbVOsbEveXqOWbEwTacuWsqkldsW1uq2VmtyiJki9tnLWiqVlGprbpHSfifWtjitZu4hW88ouVVEdpbXaKk1dZ1SWmSlmritBVVWV+krRGmm2cm2NWQQN+aZ0sgpkhZi7bWezSWm+kvFIKabSJTVTBkhZhfp7jtTnozlBde1OVr4a+ZNybhpN9eIEu+qceWop"
+  },
+  {
+   "post": "ig/gabrielriley590/18180771514446833",
+   "h": [
+    "646871c12162629a",
+    "1099e4c6da8e829b",
+    "9f9d9c959b9b9b99",
+    "c4a6e6a209192969",
+    "919b9b0f0e9b9b87",
+    "21b39b1e1e979787",
+    "66061b7116179797",
+    "4e8c1633d555548f",
+    "468e1273911796b6",
+    "cc1437519297de8c",
+    "4e9d1773b7b69f0d",
+    "6336360e1f171f8c",
+    "293333160e96168e",
+    "0c8c1e3769b63636",
+    "978e3231923aba12",
+    "036b21b1988d1b73",
+    "331232bb1a517386",
+    "c51a18190939bb9a",
+    "05c51c18d949399b",
+    "8bcb1931dbc9395b",
+    "2c2662e1bcdfd6ca",
+    "cecd4d7d3c6c3c1c",
+    "392b33161e1c1737",
+    "9095bd33161e3d2d",
+    "2125292b33363e3d",
+    "7373731f161e3737",
+    "6274f8d9494b592d",
+    "7adccdcc4c4d4948",
+    "c6e6fc70a7f53535",
+    "ef34128fc7f93d7d",
+    "1eaff63e36763626",
+    "e1e6d8e473f7ccce",
+    "80e0703ddd4d666e",
+    "761b8f67b35bcf0b",
+    "38389ccdcd6f0ec6",
+    "e269e0d0e6e5f633",
+    "e76460c49c4f038b",
+    "24a4c6141d387172",
+    "f1f131d84c8e36ce",
+    "3838393d7e7c7972",
+    "e1e3c1c383828020",
+    "76b3d35919dc4cfd",
+    "b1b2b03858583999",
+    "581c2cacacae96d6",
+    "1c2cb7676626765e",
+    "e79797332fe76929",
+    "65616929383d2f2f",
+    "606025b13124ae8e"
+   ],
+   "a": "0mZMF2Btm4uaGdX8eKfkGFldbje3qsLIL0fKsFVNltp7YEiDplxTJzHe1qvkXJRSVY0ryhlhpnBKCLfWzSZ5bY4qptU1XCnhhgessq2yUp2rZmxBpN5TddujaRkpMTTCmIyjO0xPTdWNNJaoOSpmFoyaNJCpZCa5VlFTSmHepJlvNltUqbNWz1ZkqbKpTFZntaWWzEt6NJfJiDACb1VO2+kntptb6GZ4MZWLpGtXgTw86bsj15ZMuc/OaXuzXEUplapGNTlLklVo7zOSvC4VrWtQNE8Ur+t4adGVL8tQaa2qG+a6VeFcYam2No6t2Ks83HOyYladlDZewbUwSi+h0FJFFG9l3BojyQkLPJlJ9Ql2pmmZtl2Bp+NYUWrK5hbhPh2KQnU+S8m0aialWjDqyt1WrAtg2RMjyNilllcmFDVr6sVZxep4pRxVtOQrvqucVY9eQttoKDGV2stMvaFK2zF3SlQSE7KaRz7nYFHStIi8pU2bykq60Fq6azcFT5qlRXmWMql0F6lhTY3MahtKJbJQXa1MyrGhrbpIXrZcUpkNY9m8EoujUmSlSVuVcw=="
   }
  ],
  "short": [
@@ -13871,7 +13934,8 @@
   "ig/funasta02/18399414451165230",
   "ig/vikunyamil/18238310497325595",
   "ig/vikunyamil/18150080755723457",
-  "ig/reel_flux/18092257409262932"
+  "ig/reel_flux/18092257409262932",
+  "ig/reel_flux/18249611908316637"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -13961,6 +14025,7 @@
   "ig/funasta02/18399414451165230": 11.28,
   "ig/vikunyamil/18238310497325595": 9.42,
   "ig/vikunyamil/18150080755723457": 6.59,
-  "ig/reel_flux/18092257409262932": 11.67
+  "ig/reel_flux/18092257409262932": 11.67,
+  "ig/reel_flux/18249611908316637": 9.66
  }
 }

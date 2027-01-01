@@ -79,7 +79,8 @@
   "ig/moatdipamir/18034242788831734",
   "ig/crugomem/18123417256974454",
   "ig/menbomz67/18121421275840849",
-  "ig/reelvaultru/18083352281420152"
+  "ig/reelvaultru/18083352281420152",
+  "ig/gus_krug/17885400648627495"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -161,7 +162,8 @@
   "64670f32f0042c48",
   "e4c4ccec6969f9f6",
   "90a6e7677f4e2626",
-  "2f78facbc858193a"
+  "2f78facbc858193a",
+  "d4aa2e6fe58dbeec"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -243,7 +245,8 @@
   "ig/reelvaultru/18035233052859243",
   "ig/crugomem/18083387309442550",
   "ig/krugooc/18146956378611631",
-  "ig/krugooc/18498323050113389"
+  "ig/krugooc/18498323050113389",
+  "ig/playr.ok/18136195234827077"
  ],
  "posted": [
   {
@@ -719,9 +722,15 @@
    "media_id": "18173173339419596",
    "link": "https://www.instagram.com/reel/DhpFo3ctKJs/",
    "time": "2027-01-01 07:41"
+  },
+  {
+   "post": "ig/reelvaultru/18083352281420152",
+   "media_id": "18124686493977984",
+   "link": "https://www.instagram.com/reel/DhpTQVzSmwC/",
+   "time": "2027-01-01 08:41"
   }
  ],
- "runs": 80,
+ "runs": 81,
  "token_checked": "2027-01-01",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -3904,13 +3913,45 @@
     "c3c3939c2f76c4c0"
    ],
    "a": "jZwxLW7GOp7VxMxpxZM4YzWMirNF4RhebIir4dCaZS26mZZnZXKOCS2/ddPWzpGkbVJqjpIzjUPKnLVqXNOiEcWyOXIsrbNR1NLa2iVlWMvHOWX0s6oIUTap5Fubpjl6NknCJU2xNzy4yhoyZJmVjFtTaqxa+MVHLVcxmlpKtUxlmdLwLS0QtuNYSdaaaSUWyrl185WsA0/qkDJhRyahRl6zdZkqTVEmjUcq2pLwVaftVDqnzatk6rlVcb2LSXRL2rU="
+  },
+  {
+   "post": "ig/gus_krug/17885400648627495",
+   "h": [
+    "5b4fc3a32220a60e",
+    "6f4fcf8f26387a57",
+    "6b4fcfcfc6900f7f",
+    "694f4f4dc2cc9b93",
+    "494b4f49c4985be7",
+    "494b4f49e7dc9a2f",
+    "494b4fd99880e9a9",
+    "494b4f4d582c5da9",
+    "594b4f4dccf07949",
+    "252727676ceccfcf",
+    "131313133336e6ef",
+    "0b1b13139312f6e7",
+    "373727272626cfcb",
+    "6d6f6f6f6c6c6ee7",
+    "6d6f6f6f6c6c6e6f",
+    "696f6f6f6c6c6e6f",
+    "e0e061d9c961ca87",
+    "86c6d3d544406a02",
+    "abc9cd0584c4cccd",
+    "585cc94364256d6d",
+    "90e1a5677351d1d9",
+    "edc9c0c2cb4bc109",
+    "c353b5e464661393",
+    "1ad0e2250d0dccce",
+    "0904a4b486c6c464",
+    "9b09b0b43080f864"
+   ],
+   "a": "14o5lcxbWus5d9Q1t0arllgtt2JIqWwdTGmltrZSeKveTJB2e4gnaYw11lbSumXLMeUpH1ZpKdwjlZ5uZ5ucQpw1a6sj7ZEq3BAj/SeF3iKccrxVGamWlEIqORWx1Zg6bmVLGrqM3DrMrraq0lUrZWm4thSrHFTjU4WpWlSqKo3yUG2aiMxaU9amfb2pTGK71TQYQSuilnjZrn2LUkqlFCxFWK6VOdLKrZW41FZmqQpU9bu0zUsyNFHJXOqm1G0li7VK07Z2"
   }
  ],
  "ready": {
-  "cid": "17932917564241188",
-  "post": "ig/reelvaultru/18083352281420152",
-  "caption": "POV: пришел в тюрьму к корешам",
-  "at": 1798789689.8479207
+  "cid": "17932929960241188",
+  "post": "ig/gus_krug/17885400648627495",
+  "caption": "POV: разрешил другу понажимать кнопки в машине",
+  "at": 1798793097.9887772
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

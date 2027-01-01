@@ -369,7 +369,8 @@
   "ig/tapoch_kaa/18500109049129188",
   "ig/krugooc/17984003111921189",
   "ig/moatdipamir/18042864353909667",
-  "ig/bersokrug/18437191300150131"
+  "ig/bersokrug/18437191300150131",
+  "ig/moatdipamir/18113789471624672"
  ],
  "hashes": [
   "181c181818183c30",
@@ -741,7 +742,8 @@
   "277be27cf9f4e4f0",
   "e0808001014c6ee4",
   "dc7333313786f64e",
-  "e888a82e4ebefcf0"
+  "e888a82e4ebefcf0",
+  "1763b21b5bde4d03"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -3196,15 +3198,21 @@
    "media_id": "18101396777681318",
    "link": "https://www.instagram.com/reel/DhpMOm2z3fA/",
    "time": "2027-01-01 07:41"
+  },
+  {
+   "post": "ig/bersokrug/18437191300150131",
+   "media_id": "18661495237034157",
+   "link": "https://www.instagram.com/reel/DhpTLdTSpir/",
+   "time": "2027-01-01 08:41"
   }
  ],
- "runs": 388,
+ "runs": 389,
  "token_checked": "2027-01-01",
  "ready": {
-  "cid": "18010091225840354",
-  "post": "ig/bersokrug/18437191300150131",
-  "caption": "POV: показываешь бате прикол",
-  "at": 1798789645.174754
+  "cid": "18010103894840354",
+  "post": "ig/moatdipamir/18113789471624672",
+  "caption": "Когда отец зашел в комнату",
+  "at": 1798793052.6991673
  },
  "frames": [
   {
@@ -13386,6 +13394,36 @@
     "3d9e0c1d17262637"
    ],
    "a": "m6M0UU5tM77GSjG1poprVVOxIi6dFKmKYvE1xso6JaUySZ1qpZE7RMqsUS+m1HZsyWWmkjUYWtyZ4aYiR164qVW2BImqamxaia0VuVvSbkS0sGXGWmla142boSU1mrstwaOUWVtNDrZ3arGUil1KojVN2nTpIndZmiScmFUwp8aavGRlT8uy5u2ZEmO13IuEeKPF6nrQogzfp1ipp15WsqVOWjkULKdyMalu3dkUsmtHkrFWGsmeKGmrw9asJoZZ"
+  },
+  {
+   "post": "ig/moatdipamir/18113789471624672",
+   "h": [
+    "3f7369dcdabcbfcc",
+    "b36331b9d81b9f8f",
+    "93233129b81b9f8d",
+    "93633169f81b9f8f",
+    "93a33179783b9f8d",
+    "93c3a139383b8f8f",
+    "93a3b199b83baf8f",
+    "9ba3b189d81f9f97",
+    "93a3b189d81f9f97",
+    "93a3b189d81f9f9f",
+    "9ba3b189d81f9f9f",
+    "93a3b189d81f9f9f",
+    "9ba3b189c81f9f9f",
+    "9ba3b189c8179f9f",
+    "9ba3b589ca1b8f8f",
+    "9ba3b58dc91b8b8f",
+    "9ba3a58dcb13878d",
+    "9ba3ad99da97070c",
+    "93a3a999da970784",
+    "93a3a999db960684",
+    "93a3a999db860686",
+    "93a3ad99db960684",
+    "b3a3a9999b960684",
+    "b3a3a9999a960684"
+   ],
+   "a": "DqJZlbEpcefpxlMdlVbsLazcW0ObkmxBtiYbsVRZrWY45qZcqbA2u9NVxOaqLFOTSsnVSKmeVbka8616Hce2HimV1sBzqeUujBRTUzur6FwpYNUppu1qUtmRXo4SU6ksbYzS1PCbD2k6xJqS5V1VzpoT+XCTzixlbbjKpRdj4ZjtolQ3OV6a68zBMFZePo7ps2zNnuqIXXsy562aapwyI/RQQ27cWbSmHZpcFmpb9bGLZpKTTqq5XlaVrVpSkg=="
   }
  ],
  "short": [
