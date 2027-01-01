@@ -375,7 +375,9 @@
   "ig/kazinak2026/18091056689258921",
   "ig/kazinak2026/18195818407410420",
   "ig/kazinak2026/18124418491922646",
-  "ig/yavkruge/17912039427473709"
+  "ig/yavkruge/17912039427473709",
+  "ig/vr.zver/18115929601901007",
+  "ig/dojiaaaaan/17888094609528614"
  ],
  "hashes": [
   "181c181818183c30",
@@ -753,7 +755,9 @@
   "e0aca9b9b1a189c3",
   "ac9ca80c4c8c0e0e",
   "1e3b3b3b3b333333",
-  "6ec1c0c0805c7439"
+  "6ec1c0c0805c7439",
+  "e6a6234f65eda6e6",
+  "84c8cc86868d0a98"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1099,7 +1103,9 @@
   "ig/funasta02/17918228391555641",
   "ig/kazinak2026/18370993009209097",
   "ig/kazinak2026/18124418491922646",
-  "ig/kazinak2026/18120761963513319"
+  "ig/kazinak2026/18120761963513319",
+  "ig/chamel1x/18109074869533466",
+  "ig/chamel1x/17960414742333981"
  ],
  "posted": [
   {
@@ -3249,11 +3255,22 @@
    "media_id": "18365292490222041",
    "link": "https://www.instagram.com/reel/Dhp2RYtn39a/",
    "time": "2027-01-01 13:41"
+  },
+  {
+   "post": "ig/vr.zver/18115929601901007",
+   "media_id": "17965662234269338",
+   "link": "https://www.instagram.com/reel/DhqEC8TgUmO/",
+   "time": "2027-01-01 14:54"
   }
  ],
- "runs": 394,
+ "runs": 395,
  "token_checked": "2027-01-01",
- "ready": null,
+ "ready": {
+  "cid": "18010178975840354",
+  "post": "ig/dojiaaaaan/17888094609528614",
+  "caption": "Когда пытаешься угадать птицу",
+  "at": 1798815377.476854
+ },
  "frames": [
   {
    "post": "ig/kloperisos/18083433266425974",
@@ -13672,6 +13689,67 @@
     "78664eb6d831b34c"
    ],
    "a": "uW2eaG2NaSw208npU3CFfVoKEratYSPeyI41dULMq6mrc9YSdLwql45iO40kS62cUja9qYtDFQspjrb0Uauv45QZy7CDR1R4bSurV0bvaYftFpaJe2byvFmqo1BCyRmE7eKsrHJxUxkpXtZqpCRd1lorszZs2dJj2+qtDyzKTZVrodYapTwqAySj0vSpWrsiTRXS2qxzHgrT1KU3milIlZZiqtVkxGQoW7lBdqtxlqyUYmuOVDWe483Y8VJivStPnINieYSmHUPmKHGYz3NKVlYiMc+djdZgwzqvtkxXrWlSiXaaiyePYmlQIolQzJyYtbFr5842z5KFabhNV0gotQAA"
+  },
+  {
+   "post": "ig/vr.zver/18115929601901007",
+   "h": [
+    "323121c9c16747c8",
+    "636545c7e3666662",
+    "e3cd4dc7c2c6ceee",
+    "e3cdcd879387cec6",
+    "e3cdcdc78587cece",
+    "e3cdcdc793838ece",
+    "e3cd8a85c5c7c6c6",
+    "e3cbc9c9998bcece",
+    "e3c9c9cd998bcece",
+    "e3c9c9859587c6ce",
+    "e3c9c9859587cec6",
+    "e3c9c9859597cec6",
+    "e3c9898d9197cec6",
+    "e3cb898d93978ece",
+    "e3cb898d93979e8e",
+    "e3cb898f97979c8c",
+    "e3c9c987969e9d8d",
+    "e3c9898e969e9d9d",
+    "e3898b8e969c9d8d",
+    "e389898891999393",
+    "cc5cb163d319999b",
+    "b16343d979026606",
+    "990b767d673779e1",
+    "323d39e9edfda182"
+   ],
+   "a": "Gwf0la2KU2TOmXfduapIBWzdpOpWcVsepAg08Vu6aVRWzlomqUGsw1Opmx6pT23VbqmUp6RGpb5TWUr6mEQpE548RtJL6md1ORWxdSmFkkqYalk2Jt1G6dzCo5W1G0oVs3WYKtnabmex9ZgKZ7W52pgab2Gxp9xqNiRJmvY5WW+TRi0tTTFmBZy8c9kz45Aa2LRuwVtRrvJTpHXahLEmWuMlLeBqHLYbFU3V2qukZw+biizm5j9bwdQo"
+  },
+  {
+   "post": "ig/dojiaaaaan/17888094609528614",
+   "h": [
+    "417173774eceef6f",
+    "99998f2e0e2e32b9",
+    "839b9b3b13139b8a",
+    "8091ae381c1c9c99",
+    "80b33c392929199b",
+    "82b6323202561c1d",
+    "b7a3d311326262e4",
+    "9e6a7a391938188d",
+    "07dbdb9e93191d8d",
+    "1f16b6b4ab333919",
+    "3f1e3e2d3233331a",
+    "1d3e6e7457636376",
+    "1d6aea7a57637332",
+    "5c4612b3333362e7",
+    "c6839b33b323321f",
+    "93336b6969637336",
+    "0eaebe3a6373331b",
+    "3ebabababb32321a",
+    "83b121692921e383",
+    "97b36b6b6363e3c7",
+    "9db2a36363c3879d",
+    "9ebf9db999303919",
+    "17b121696961e193",
+    "917362082c34b091",
+    "937762182824b091"
+   ],
+   "a": "quntNLTWSZ22apWXqktyLG3tY9ZaKHRVrjTrijgTxyxKU1MgJF1I2bTyuy0SZmmbad6yacWcLjGUWkotVUu07iqzrDSrGjOFqTAWX1IMqdEhedTCShNVL7HlPYEpH6Zg6twWM05nqYWrwlScoGG38labrWSt3HJhWz4kCVJaTbXiulX80hOl3IuVViONTCVbHp6sAtNhTL1pbFXTpiSVkboSdUlpR3awSW4ZH6bYWqOB50hbl4aM1HN7MubPRa2AVAmWP+vL"
   }
  ],
  "short": [
