@@ -491,7 +491,8 @@
   "ig/krugolego/18435553552157904",
   "ig/bulka.kryg/18091487261710382",
   "ig/gerbik_krujok/18134205142650634",
-  "ig/gerbik_krujok/18243416134317307"
+  "ig/gerbik_krujok/18243416134317307",
+  "ig/bulka.kryg/17996313735120344"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -986,7 +987,8 @@
   "e8dce6c70f1f5f1d",
   "e8b83994c60e2c0c",
   "d096b36969e16107",
-  "c2c2a2838b038549"
+  "c2c2a2838b038549",
+  "8301490345447163"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1544,7 +1546,12 @@
   "ig/leopard.3486948/18402958669163839",
   "ig/krugolego/18112311794360187",
   "ig/gerbik_krujok/18118637156336834",
-  "ig/bulka.kryg/18083195444770335"
+  "ig/bulka.kryg/18083195444770335",
+  "ig/bambucorne/17917921032574525",
+  "ig/leopard.3486948/18114564968254414",
+  "ig/koalanaklala/18085059284417002",
+  "ig/gorilla.memas/17963352954289064",
+  "ig/gerbik_krujok/18458060857130456"
  ],
  "posted": [
   {
@@ -4167,15 +4174,21 @@
    "media_id": "18141101929664305",
    "link": "https://www.instagram.com/reel/DhqeJHql-9j/",
    "time": "2027-01-01 19:40"
+  },
+  {
+   "post": "ig/gerbik_krujok/18243416134317307",
+   "media_id": "17961409923316344",
+   "link": "https://www.instagram.com/reel/DhqlCBztj6s/",
+   "time": "2027-01-02 05:40"
   }
  ],
- "token_checked": "2027-01-01",
- "runs": 432,
+ "token_checked": "2027-01-02",
+ "runs": 433,
  "ready": {
-  "cid": "17963946333055818",
-  "post": "ig/gerbik_krujok/18243416134317307",
-  "caption": "Когда очень хочется пить",
-  "at": 1798832560.6052868
+  "cid": "17964060414055818",
+  "post": "ig/bulka.kryg/17996313735120344",
+  "caption": "Когда объясняешь законы буддизма",
+  "at": 1798868579.2179585
  },
  "frames": [
   {
@@ -14369,6 +14382,57 @@
     "f9e6261ec2e2969b"
    ],
    "a": "0VwurW+VklotE+os1LJImZc2k5gnR1g5r8a0OjPLSCVYHbNWbKtv8JKcZVtmZc6qWrljSblFNLPajTVT5CwXw8qinq5jV5gvaEwaLbeaZ/HZtbosbOlrUibGzFQju3FL3KqTeiWRTlWKpiXmkpVSqWJhjGbNlPbaDOXZJGedZ1PaLDFLa2zewrHby7JtJbSty5Ar4956IxWcKN7anJbGOlNmY7uUVGvNuJIzXbKiSQ2qYuT005wpI2xrhdUaPqvrbBudZWpaNqnBsiZFe4481hYpqcpC6bRWTbVUT6mY4vUpS56YZC2RVLdCLS3cs0YYqaYt5g=="
+  },
+  {
+   "post": "ig/bulka.kryg/17996313735120344",
+   "h": [
+    "290c1f0d810262a4",
+    "a9881b2b810e46e4",
+    "32060e40c1d95940",
+    "596178d8d27a5cdc",
+    "3367f2f034767038",
+    "d8b8f8a024643173",
+    "c9b0b0f264603033",
+    "646c6e7b6c6c7c32",
+    "36747e6b7b6cfc32",
+    "78e8ccf1787838f4",
+    "e0b0f1e3e2f2d854",
+    "e2c291e3e2e4e4b4",
+    "9cbc70769cbc7cf4",
+    "2e2edcddce6ebeae",
+    "f43c5cd8f0f89894",
+    "646c7e767dfcf876",
+    "62c2e3f3e2e43434",
+    "70fac9f9706070d4",
+    "f8cc7c78f8383c14",
+    "c2f2b3f3b2e4dcd4",
+    "1cfe2eabea9a9edc",
+    "8b87ec3cb8e3b3d4",
+    "465c9cd9b3d2d474",
+    "c43cb8e1b3d4d465",
+    "8d8d3cb9e3b6d4d4",
+    "8b8dbd38b3e7b4c4",
+    "862c59f2d2c8cce0",
+    "8deeba717060c183",
+    "85ac626140484123",
+    "8d8ca24940484163",
+    "8d2c629090908161",
+    "8dae22c0c0c8c183",
+    "85671393c3939383",
+    "8ae6323626464626",
+    "04a5b5306085b524",
+    "03531b1101495951",
+    "209206c6c4c092d0",
+    "1ccca6a6f0446ce0",
+    "ce62e6e048e0e0e0",
+    "a225d9e0e6c8d8c8",
+    "8c5aa2c088a4a080",
+    "8c7082d000242188",
+    "0631e1e1b1c585c1",
+    "043361f1b1c585c1",
+    "092563e1a1a189a1"
+   ],
+   "a": "iYFKCElNtOLq8CW9Uw5OaplVeA6G8qkHY4WW2ityqf5GZ0mptlrVLinVVpXTSik31NiioklNETykI9ecKEPTkm3jvCwyLYl9huKxZX6ZxGVJcajaVZu2ZDOhXmzYOlgdk8ZsiUbgU9g1eFqerB9T4auulEdDmrRlUkV5jO2erGlDOpLyTGVOy7sOhPIRtfRmap6cCFtlgnKyum2LTTc7PSQLrcQS+6uaVGyTsU5Dmk7q2RQhQly5JuuhLdtXadmUdiRneYxmO5Ry5JQaI2icW8mHTbwy007DsohtdZ65q65UXTpBbZKj9lFZukxWrolSFWk6HMaEsVOs9lOx9kUrd4gqXZU3zptt6ShWlonp3aDOURfMZyPJkLwypsWNZ3saxppDrtdrmTyo5lKSq+Gp2tRxWD43Jc/KU6VaW62hVlKxJGTaSpq7rUWUsOmp1KhoVGBVHhoXKpmulRVJhTYip9hYVdc="
   }
  ],
  "short": [

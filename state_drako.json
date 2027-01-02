@@ -383,7 +383,8 @@
   "ig/krugolego/17984262825174451",
   "ig/gerbik_krujok/17949217236090765",
   "ig/gerbik_krujok/18676346017050639",
-  "ig/moatdipamir/18133108276876459"
+  "ig/moatdipamir/18133108276876459",
+  "ig/gerbik_krujok/18126106787279782"
  ],
  "hashes": [
   "181c181818183c30",
@@ -769,7 +770,8 @@
   "70ec64727a7a3c38",
   "e1e2e6260ecc4d07",
   "388c8b9d991b3307",
-  "e7b1e0a82367673a"
+  "e7b1e0a82367673a",
+  "ccac830f1f33b2f2"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -1124,7 +1126,9 @@
   "ig/koalanaklala/18106645253077037",
   "ig/koalanaklala/18048240338664133",
   "ig/nutskrug/17973313257246504",
-  "ig/drakon_v_drakone/18140016739663334"
+  "ig/drakon_v_drakone/18140016739663334",
+  "ig/gerbik_krujok/18190261861372926",
+  "ig/bulka.kryg/18122774776825269"
  ],
  "posted": [
   {
@@ -3310,15 +3314,21 @@
    "media_id": "18126375967948669",
    "link": "https://www.instagram.com/reel/Dhqe38TFp18/",
    "time": "2027-01-01 19:41"
+  },
+  {
+   "post": "ig/moatdipamir/18133108276876459",
+   "media_id": "18388400815243323",
+   "link": "https://www.instagram.com/reel/DhqlgtwNNZZ/",
+   "time": "2027-01-02 05:41"
   }
  ],
- "runs": 400,
- "token_checked": "2027-01-01",
+ "runs": 401,
+ "token_checked": "2027-01-02",
  "ready": {
-  "cid": "18010240973840354",
-  "post": "ig/moatdipamir/18133108276876459",
-  "caption": "POV: боишься ездить в лифтах",
-  "at": 1798832817.8973892
+  "cid": "18010336784840354",
+  "post": "ig/gerbik_krujok/18126106787279782",
+  "caption": "POV: Дед Мороз прислал подарок",
+  "at": 1798868874.8984797
  },
  "frames": [
   {
@@ -14024,6 +14034,60 @@
     "8be398f2a61c4f4b"
    ],
    "a": "VW7p8pQlVdarSZacqUzV3Gqjy6i1UCTcWU2kuWlS69KVbiqVUcmtZiK2tkbWWW3KlbWqqkoFlm1l1EgxpHWrjlNbl4bRsixMqmlblOoLbfa0Na0KalRaUUe5pUa2rEnbXK2edjCS2k1Bg7isNlLp7Dq7NXJGjqZk1dNo3VMoag7UkqpZ0uQtRykqVWGGlHl5RuxLK6zUEytoR7eR3mSpIFqdVbOWTK4hZludhCnb1jZbabF2rLZTy11OtvOrpExaAAAAAAAAAAAAAA=="
+  },
+  {
+   "post": "ig/gerbik_krujok/18126106787279782",
+   "h": [
+    "0f1507222280a050",
+    "9b3b4f3f7efff4d0",
+    "260f078f0f8d3d7c",
+    "f6f9614311321907",
+    "c65973c133720907",
+    "fef9e7e0c1076917",
+    "bdfffd7bdf196e7f",
+    "4f141b5be66fcd59",
+    "fc64f07036c8eabb",
+    "878fc7d3d9cccee3",
+    "444743138383938a",
+    "224440060188c783",
+    "4c9cfd797db69b87",
+    "693498e2f2e2a6b4",
+    "c3f2b6e3651f3397",
+    "65210133b2fc7e7c",
+    "2261636168381796",
+    "c68d091a1018cc4f",
+    "31131361ec7cce9e",
+    "ec9c329bd9915130",
+    "1f7be20c3c343418",
+    "cb0fed79f383030c",
+    "4664241d3b2262ba",
+    "64acb993e0848861",
+    "71b2babcad266869",
+    "5faf6f67170f6ae1",
+    "5f0fc8c76cc3ab9f",
+    "e74b092ce6c34b86",
+    "e657672258ccc69b",
+    "7871713908816c56",
+    "6f6d1c3cb8880269",
+    "5d193d3c1c1c3218",
+    "2d19193d3c1c3918",
+    "cb3d1c1cdd4c10c9",
+    "c9d75603c9840a5e",
+    "6c06c9cc9c5a1239",
+    "dd5641c8841e5a72",
+    "066c444e4411c88c",
+    "4353d3c37a33fc04",
+    "93c33383c37661bb",
+    "4b0e4e4e0e6ccc9c",
+    "be9e1c1e1c18d0e9",
+    "5c1e3cbc1c399223",
+    "b6961c9e1c189989",
+    "a62e1c1e1c999909",
+    "97179e1e0c1c0919",
+    "470f0b0b2b1b6369",
+    "0b0b0e138e8f276b"
+   ],
+   "a": "J1WlahJzWExn0c6msS1QWyxXv67TjKQRpltYHuJS0qWRRI252yk7lCmv0HDYrSeDp1q13VohWE8sy+3y0WW1n6ZcXiVayqVd7JRTp6ZXtXJbLq3dzXZyCClX1Yoskdat86aUVErbIifmmMlY5+568zUuCQ2kMnhUMq2sllepadlsDzJy5SQK6wnzY4yWsklVMlWV6izVpahythMNHltTFln1psxZ6rNrLvXVqCnG7lpVeUamrFnpVFcxPKNYh1LdpU7SMauWlNHExCipj0IVXXOq61SMcc4VcUlzEkirjm2W1GNrShqxhGtysYO1LbrosfBe0h0thSQzf2NxmCJKmazWtkhOE1KjTbNqVpZCLTdYyceOJkuZNUgzleoja1wlTpe06KZSUzLp1C2OMjHGillRzCmkB1vUc0BOYjG9aBmncU5GmI6s+tMhLl2siqVYWXNihdyuv4ez+pAabGVL2KM2bY20LIkSUoll5ozO83hbtZMyTkRpVpW5tvbDWStncCONyaVU1rZaa2OSHIWhqhxFpRRCq1xK66TdIqVVrNVXqkoqO91tF+MwlBCcRs7Kd5JrsZRsvbGY1StpUrLz1pJJCqs="
   }
  ],
  "short": [

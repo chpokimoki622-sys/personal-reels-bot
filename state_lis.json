@@ -51,7 +51,8 @@
   "ig/leopard.3486948/18133065505999366",
   "ig/krugolego/17913618510329453",
   "ig/gerbik_krujok/17953316184069862",
-  "ig/bulka.kryg/17883526413566897"
+  "ig/bulka.kryg/17883526413566897",
+  "ig/bambucorne/18006856092044831"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -105,7 +106,8 @@
   "f494d5489a9e96f0",
   "1cdcd8d3830e5933",
   "f0fcfebfdfb63019",
-  "a4d2d9dc30323230"
+  "a4d2d9dc30323230",
+  "f1ba3c0c3a641230"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -147,7 +149,11 @@
   "ig/krugolego/18141011353799249",
   "ig/leopard.3486948/18218661922368515",
   "ig/krugolego/18122497481020710",
-  "ig/tapoch_kaa/17925973791469078"
+  "ig/tapoch_kaa/17925973791469078",
+  "ig/koalanaklala/18034907471876692",
+  "ig/kloperisos/18121388717269655",
+  "ig/bulka.kryg/17948662545400019",
+  "ig/bulka.kryg/17923670085500305"
  ],
  "posted": [
   {
@@ -455,10 +461,16 @@
    "media_id": "18345685999302880",
    "link": "https://www.instagram.com/reel/DhqXw59tQ5G/",
    "time": "2027-01-01 19:42"
+  },
+  {
+   "post": "ig/bulka.kryg/17883526413566897",
+   "media_id": "18110638190376892",
+   "link": "https://www.instagram.com/reel/DhqlxUHt02W/",
+   "time": "2027-01-02 05:41"
   }
  ],
- "runs": 51,
- "token_checked": "2027-01-01",
+ "runs": 52,
+ "token_checked": "2027-01-02",
  "short": [
   "ig/kazinak2026/18115986455579460",
   "ig/kazinak2026/18009305657969300",
@@ -2439,12 +2451,48 @@
     "f3cdcd8ddf5a3c3c"
    ],
    "a": "JybdmnXVuqsxJcaW5XmbejqbOJQzUaysteiqT10nd1DKZvWM9KOqpFiS1UnFXGrF1qFk22mLigy2srk4TEfSpKNedHhSsRSGbsSrMSarWRuXzKXlUpoJZ6ImS3lMV5UtdpStrBZSjlvJytmgMneGkWFMraSUmFIWKl2U3+uleoNJWBYlzc4tp9dUaiuV1GlpkbKikS902txKqZxWqvJUsVMmaUaTWTRytrbZrJRZrKVSoptyKa204lqrWRWW62w1Wp79xizmmZURZmQ8w0m8Myu6lo3FZruXVGtymkXloVI2nNUcKpWWakTZqyatNqjAc3lWHhWn6Fwr41zgZ3DLjA=="
+  },
+  {
+   "post": "ig/bambucorne/18006856092044831",
+   "h": [
+    "3d3707155b8b0c08",
+    "797f0e2bb8f31a19",
+    "3bfa661e497ae636",
+    "5372f6ee1693d076",
+    "90b6d425986c6c26",
+    "408893d9729aca2e",
+    "1840881bc99bd238",
+    "67003987c2f3e7e4",
+    "84f04f40707e7870",
+    "3807c9303e193f3c",
+    "0e849c1e0d1e9f9e",
+    "c1520c0f0e4fcf4f",
+    "c24c8f86074f4f8f",
+    "d2668783272767a7",
+    "a46c319198181c29",
+    "2760a83030383c3e",
+    "5a4383cc9021a854",
+    "68b5314c502169aa",
+    "2f3d3ae97161616b",
+    "e0b2fe906161434b",
+    "175cc10e0c868fbe",
+    "bee30e26c2c3c34f",
+    "e83262921e0c2db6",
+    "01c58d191b1bbc96",
+    "097163c6622f3535",
+    "c29870b119cb8908",
+    "f8e38a2c063860e2",
+    "b8e38b2196183848",
+    "c11e3b043c789191",
+    "965c2629f0f02125"
+   ],
+   "a": "8yKYWNJmNc3OMhTUyytLNS1viJQtmxqcoWxSs9RMq8zNMlbnqexV0SAuWweblKt5dJfmplNjlVMUmeukW2GI0qOZ8mZWq1dHqJGNOqfZmK4ltZlgGLRyG7bqmbToWl4lsNLXqUREK+0K4anSo0hap6iY07OoTkhnnazWMSluKefVUXNRpA4r+dQy1I4rn63HUUw+KlEj1DLU3CsxKe1Utu4rp42cNk5RUc7IUCe3lmtrlK7KmKxUFtXULGslHVtqG7QrmKae4mgdU9SdqYZWMC2sKnO5tpUtVq+r3ixnkqtszNYzPdOUTWui"
   }
  ],
  "ready": {
-  "cid": "18145146322584923",
-  "post": "ig/bulka.kryg/17883526413566897",
-  "caption": "POV: перепутал маму невесты с подружкой",
-  "at": 1798832951.065363
+  "cid": "18145255270584923",
+  "post": "ig/bambucorne/18006856092044831",
+  "caption": "Когда потерял все ориентиры",
+  "at": 1798868966.612371
  }
 }

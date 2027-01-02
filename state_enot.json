@@ -87,7 +87,8 @@
   "ig/leopard.3486948/18107450189561842",
   "ig/leopard.3486948/18119572997615940",
   "ig/leopard.3486948/18145484770645325",
-  "ig/moatdipamir/18175155298480129"
+  "ig/moatdipamir/18175155298480129",
+  "ig/gerbik_krujok/18141171760803623"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -177,7 +178,8 @@
   "e0a266735266e2e3",
   "e8a4a072b28692d6",
   "7247b130f0e8b2e0",
-  "d3f2f869e676b666"
+  "d3f2f869e676b666",
+  "d6c64f4787868a43"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -266,7 +268,8 @@
   "ig/bulka.kryg/18656276623007981",
   "ig/krugolego/18032822315873665",
   "ig/vr.zver/18122549126046144",
-  "ig/chamel1x/18138636493800885"
+  "ig/chamel1x/18138636493800885",
+  "ig/gerbik_krujok/18092288003319087"
  ],
  "posted": [
   {
@@ -790,10 +793,16 @@
    "media_id": "18151037293678009",
    "link": "https://www.instagram.com/reel/DhqXod5texc/",
    "time": "2027-01-01 19:41"
+  },
+  {
+   "post": "ig/moatdipamir/18175155298480129",
+   "media_id": "18139594699761088",
+   "link": "https://www.instagram.com/reel/DhqlnvqNWs5/",
+   "time": "2027-01-02 05:41"
   }
  ],
- "runs": 88,
- "token_checked": "2027-01-01",
+ "runs": 89,
+ "token_checked": "2027-01-02",
  "short": [
   "ig/funasta02/17925660774241034",
   "ig/moatdipamir/17950787100383332",
@@ -4334,13 +4343,50 @@
     "c9e3e4f4f6b21ac3"
    ],
    "a": "bl1piGmVlioqRcuCW1KUvTLPyiEznPWiZUmVTDm2alVK0ZdicGk6Fp2gd0XoeWm7JkzUrJ26t+RTVaqy1WraOVQNK+WNoqpVORGmStXSaQ0ypJaTpafsnFNDzI+0NbNKSJVWWyolFNXOKPmyVc2qGRVGdalulpzY0sNaxq2illwqE6pqVZ8RTm2xmrVpTdW2Cl+qUFUjNVPqnsftUXKuFhBpmvotLVzO6zDVpCra0SNlnNoqpcUirvjmUmXpO6XGa9uehSEdZcWWYtk0SJ9niXxQqjhPd6OPdr+t5mMdYuWYOmLPmOMXHrPCWaVJaS75pRLXUeiMl/KrNVCLZ1PcToq5XatrxKY2XUyq8/R0sc5GJoxUY8sp1SM13Aq5cliupnfb0FWsK0Y0umtVZQiWtWyDd6XKyqpNJRuUTWryK2RVWRUCqnYgX1NMiTXKMDWP8J7K4dUp6mZVQ2wbUWRKu6fatJKVpRpb"
+  },
+  {
+   "post": "ig/gerbik_krujok/18141171760803623",
+   "h": [
+    "8787cdc703270701",
+    "8787cfc703270701",
+    "8387c7c723230701",
+    "8787c7cf2b3b1f0e",
+    "8987d3c262263323",
+    "1183a79246462342",
+    "270f4f05cd8d4650",
+    "670f8f09c98fced4",
+    "672f8f09c98fc6a4",
+    "672f8f0dcd8fc68c",
+    "476f9f0bc98f8e8d",
+    "474f8f0dcd8f8e4c",
+    "5f4f8d0dcd978e68",
+    "c34f8f25cd17860c",
+    "c75f8f0d4d1f86dc",
+    "c75f8f0d8d1d862c",
+    "c75f8f0d8d1d9e2c",
+    "c75f8f0d8d1d8e2c",
+    "c75f8f0d8d1e8e0c",
+    "c75f8d0d8d1f8e0c",
+    "c75f8d0d8d1f1e0c",
+    "c75f8f0d8d1f9e0c",
+    "c75f8f0d8d1d9e0c",
+    "c75f8f0d4d1d9e9c",
+    "c34f8f2d4d9d869c",
+    "c34f8f0dcd9d968c",
+    "c34f8f0dcd97868c",
+    "c34f8f25cd9787ac",
+    "c34f8725c597878e",
+    "c74f8f25cd97878e",
+    "c74f8f0dcd9d878c"
+   ],
+   "a": "1l1I/ZMYs7ItRq5VVYnUsQZDqSaqWUiat7NMTimplhPghkvdPWIlK9bkJFlZq8pCtVhYPdqAvUIm6dbyNoHbLNQWjXSpk2OMqutaVtWEpWnaciTFWNSzKUa6g0w5BUmNrHCmdpKwKYtFRl6QXqWkqpHaShVpK2z1tiFTbWyRtqpOekneXLOzbZHWptqTrLKkKd5VRS7TjCnTspK1rEJzSmfN2BQjplVXlKopTXT10unNstLMrAJZXaTKUjVRvbaxqU7cKqoUSvk11kZsm1LSkqT1XEntiSgzUdazdEjLFs6rN1ZITgq1UZy2Y31bQaUpXJo="
   }
  ],
  "ready": {
-  "cid": "17933093544241188",
-  "post": "ig/moatdipamir/18175155298480129",
-  "caption": "POV: решил учить английский с бабушкой",
-  "at": 1798832873.1214995
+  "cid": "17933216760241188",
+  "post": "ig/gerbik_krujok/18141171760803623",
+  "caption": "POV: делаешь домашку с батей",
+  "at": 1798868917.8782027
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,
