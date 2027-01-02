@@ -469,7 +469,8 @@
   "ig/bulka.kryg/17963594424306065",
   "ig/bulka.kryg/18429094297083073",
   "ig/lampkrug/18093324959686182",
-  "ig/nutskrug/18147167512727021"
+  "ig/nutskrug/18147167512727021",
+  "ig/wedmydblya/18360198250267027"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -941,7 +942,8 @@
   "033168686c2421b3",
   "797571792913f3e1",
   "f0f2ce273d98e0e0",
-  "ce1d7e5b6b73560c"
+  "ce1d7e5b6b73560c",
+  "0b1986d69c3c3d1f"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3977,19 +3979,25 @@
    "media_id": "18401116678227912",
    "link": "https://www.instagram.com/reel/DhrwuCzph6W/",
    "time": "2027-01-02 07:40"
+  },
+  {
+   "post": "ig/nutskrug/18147167512727021",
+   "media_id": "18121103642177562",
+   "link": "https://www.instagram.com/reel/Dhr31OLp-QM/",
+   "time": "2027-01-02 08:40"
   }
  ],
- "runs": 434,
+ "runs": 435,
  "token_checked": "2027-01-02",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18123216721946617",
-  "post": "ig/nutskrug/18147167512727021",
-  "caption": "POV: Ищешь друга во дворе по телефону",
-  "at": 1798875978.769968
+  "cid": "18123224200946617",
+  "post": "ig/wedmydblya/18360198250267027",
+  "caption": "Когда принёс дрова в Мафии 2",
+  "at": 1798879594.109557
  },
  "frames": [
   {
@@ -14854,6 +14862,60 @@
     "ec4737f1f3e6fe9a"
    ],
    "a": "aauyxlNYpPMsC1tltornNim2pE9ayBQ3i/4tqZaHJNNqz+IwlalNQlhxp2xFvtfoI5/EYRbXqYlJWJ0krBozja5mVJoJYbblKt3Veu4j2A4SnbEbGXRmy5tgmpZ1oWMpLJ+LvPUzpFlZL1NxJdqO1TOt66JtS8PibsSZI5iw5YaTPKh5LkM088muY1qqTbNakaWZQhK9balUBGs6c16z3k0yaK4RHSSJ21MqmVxCUyWmStu0rWoyPUxF6aIW36soybHWUikY1OSROitfUq6tUVMJvOJb08bcpKJqDFJ7NScJmuVkSW2yXjakYpzCOORBlwU2I5LSoStZ3RLXFj2iqs6iY3KMtFEdE9PorMvMMSOs3pMhjZRqy1ZrXlqq37SsS2LrtBRtUpqppu1YlaYWQ7pklZltq0jGulqmNc1mccKV3DyxPS1FlapjCqhq0VJqhpFJW7d0Wqoq7lWVbS1ZyhKjuzSUTqUybc1uzVJwtqhqRqlaLbCjPEVpqlWkcimCUqctZdq2TVHmSg=="
+  },
+  {
+   "post": "ig/wedmydblya/18360198250267027",
+   "h": [
+    "5868281e1ee0c183",
+    "301e8eaf3f3df97e",
+    "184e13979e3eb877",
+    "581c07373f7ed87e",
+    "d2d2e2e0e28b8df2",
+    "c2d3e2e0e08b8df2",
+    "192f3f2f2f2d1f8f",
+    "192f3d2f2f2d1f8f",
+    "192f3f2f2f2d1b0f",
+    "192f3d2f2f2d1b0f",
+    "192f3d2f2f3d358f",
+    "70d0d0f48d678736",
+    "192f3f2f2f2d298f",
+    "192f3f2f2f2d298f",
+    "192f3f2f2f2d0b8f",
+    "192f3f2f2f2d1f8f",
+    "c6c89c48cc888890",
+    "e6e4ae08c0809090",
+    "ce824258980c242e",
+    "9e8ac2d090082c2c",
+    "c18181a0869f1c31",
+    "818381c0861d9131",
+    "3899b973e4b9b7b3",
+    "3899797be4313353",
+    "e1b29cac8c6fb7b6",
+    "f19e969713672f9e",
+    "7bf3fcd657169fd8",
+    "fce0d85e597661c9",
+    "2d8ee3616263abc6",
+    "299b3938b273a9cc",
+    "26c7e7ab4e6cb1e1",
+    "213195821429b3d3",
+    "319199cb9233d3d2",
+    "238f861270b1b2b4",
+    "8b86b69f8be6fd8f",
+    "8387b69f8beeed8f",
+    "c3869e8f8f5e1d8f",
+    "c3c69e8c8c8c8d8f",
+    "6111bded091929f8",
+    "b115b9e5e0f939d9",
+    "c687e5a4b1782127",
+    "634b72d0316226a4",
+    "e647741623436566",
+    "2f0b4b537e6c6072",
+    "93918191c9ca1c1c",
+    "f4fafd76be9fff9f",
+    "9c5e8f97a6cac6cd",
+    "4722464353646565"
+   ],
+   "a": "dnGLkUxPs8QWQ+uaNHGFJmqR0WEh/1wcabqGRmW11OOqX2tQnatTD6S8hFs65pNRzTKV2+LPanglmtp1yTkNnya2GManBGlStsxSO6ySjO1TgVVMq/m0ZuGRS1+caE27srLxZMzUW7E1O6bGTn+bGKTlm5pbT5LaRCfcuqJ81dO6jS1M1Llr66xGlZFqp6tL1LDCuj0M0r0+YmlIJTHYo6MalmxtrMYzYRKeyMslMaOYZVzMuwbzQExZkyIkstg0klSn0uWoSl1Mb7M82aG3YyQt25KUZoufJGkVodqSSuXOXZFXt01ts8islTMkw1r+t2fEmVk3LxvVfDUSysg5ToyyS422GBO6o03cVVqjskGtvtPYDUMsKaq8pDtTtO1O0pS9ISNNmaIdFyO92HJsTaY8W8eYkLUVS1VSKi2KM+FnXZm6VibImqzQVhPb6C1jkr5s2wkFpmxb1ay6pk4SIXnSUI6mmO2Gk3FZba0VZtlZIUaOi3Ia1WTIszJYVSvN1bIm3dgwk05MsaPO1XHlRjGczspJMcZ6MZWYLYaebem5kxIvtNZDTJk7rMfX2D4hG3aMKpJE7PVTmbGn1l62zs4WM7HYjpvcZmhIDbORWA+n2NQmInVLkcZq"
   }
  ],
  "short": [

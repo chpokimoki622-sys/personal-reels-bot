@@ -89,7 +89,8 @@
   "ig/leopard.3486948/18145484770645325",
   "ig/moatdipamir/18175155298480129",
   "ig/gerbik_krujok/18141171760803623",
-  "ig/bulka.kryg/18123342530590877"
+  "ig/bulka.kryg/18123342530590877",
+  "ig/wedmydblya/18037088837683325"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -181,7 +182,8 @@
   "7247b130f0e8b2e0",
   "d3f2f869e676b666",
   "d6c64f4787868a43",
-  "1be0e4cc8a4ada88"
+  "1be0e4cc8a4ada88",
+  "1b59996b303a3117"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -272,7 +274,10 @@
   "ig/vr.zver/18122549126046144",
   "ig/chamel1x/18138636493800885",
   "ig/gerbik_krujok/18092288003319087",
-  "ig/lampkrug/18110452502373176"
+  "ig/lampkrug/18110452502373176",
+  "ig/wedmydblya/18150785674581559",
+  "ig/krugooc/18024386618767159",
+  "ig/krugooc/18476077183191273"
  ],
  "posted": [
   {
@@ -808,9 +813,15 @@
    "media_id": "18077737934790624",
    "link": "https://www.instagram.com/reel/DhrqXzOM7OM/",
    "time": "2027-01-02 07:41"
+  },
+  {
+   "post": "ig/bulka.kryg/18123342530590877",
+   "media_id": "17967721680258301",
+   "link": "https://www.instagram.com/reel/Dhr4MN_Jjv_/",
+   "time": "2027-01-02 08:41"
   }
  ],
- "runs": 90,
+ "runs": 91,
  "token_checked": "2027-01-02",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -4443,13 +4454,54 @@
     "9030f1e030090c8c"
    ],
    "a": "k5QhHmdJ2AImdEnNpr7XilZWjSNp2itlqZFUI2ZvFLDR1Wwukkxj0kithWIabG0aq822xlSlpcqqk0ghtzerpdVMmgKpvGtuXZNSyOVzItSZIqnbRtyVSq5FS7Etq5VUWEzSWnU1piUZW1LdLTLky9usrFPU8n/X0mxVVayrKq9UlNtwZklSpwnTqciUDmPVjC5LR5a2q7c52JVOYhgWd62snZtzxKyqUz2v0mxpcoyJQ1gpJN+naNLoKet0O6VXUrVcxa0arFlTJpbJaW1tFJ5b2KJNyba0qEqW2MtnXJKr8lQtTIuWYdPYcmaptj1V58iUk9k2NElqR1I4Naeo6FtNsaamK2fETFmTKhqiWVhsn5nMpniWsqVE1phZcaKuKWWxbkyVrHBbm1KFpwa2uIgeUVvs7KxGW+ElC7Y2cfGMWRoMVVNiw+S8kyZvUbip2lQnq9yWpDRbW6lO0aRseTUeWoekNFtLbLWTas06tqYrndLmIRnZ4YpjbU62kUlKssVZaS++kcRa6aeikBZf2XBtkmFZlKu2ZEvaFC3j1pq7FuOsHENI0bOuJ+XRWoyuiNNSEbfbM23ctlbZi8xuISwWDvN0HqyDS0mnlpVcKC1b8632Nloqb1ux"
+  },
+  {
+   "post": "ig/wedmydblya/18037088837683325",
+   "h": [
+    "5848281616e08183",
+    "b9399b7072737532",
+    "bb2bb2ce74391a7a",
+    "43494dcc8cc1f3be",
+    "32a2464ecee2f95c",
+    "3409496df8611195",
+    "3409496df8611195",
+    "7564a6368eca797f",
+    "6ac23636360ecef1",
+    "923206068ea60e1d",
+    "dbd1a5e666464e4f",
+    "dbd3abed6545cdcf",
+    "b52189cd8c8c9c1f",
+    "72726626464e0e6e",
+    "5993f2e6769e1ece",
+    "89bbf363e79e1ece",
+    "cd59f173734e8e6f",
+    "dc697933734b8f3f",
+    "946cd9715b478727",
+    "c82149296b4b6383",
+    "61c96dbd6d253183",
+    "6959353d8ddbe1f1",
+    "340cb23e0fdee161",
+    "30382a2e9ecec3e1",
+    "d191928ec666c68e",
+    "48481b8fc5cccdc8",
+    "9699cd5ec793729b",
+    "91b1b89099191910",
+    "464683c223273363",
+    "202000413848d091",
+    "300840793848d090",
+    "104860391848d080",
+    "104860391848d088",
+    "98c0603918489098",
+    "5de8ef04042eacb9"
+   ],
+   "a": "mKpFlFNZVputTiWnW5am2VQxHecGW8Nse5BFXuJJHTu14kJ3pAzYCMdMOCkw0s60JW0T0s4SsWXso6YcUnqp11KkEUuEmVLkqXZpm9EuJHKkbFKxo41aQvihCUvDW01YtbQqpaoiNzQu0tLXuYZZ3eUqAluddtOaWwe0WtqSKlHupKG1bKWmrleTsXCUjVMFnqlDuplaC1OkYeUKI7ncllZlqYxSYxleJLtWTdL2qW0rycomVVm2ZlORLcr1tNpiy3s0DdyCSTuTvCZ2LFo25cm4JGO5jludTceTZrUybuXWmj0JKVuTtGTLPVJKZTKZkaqkbF5TS5XEerJSSa21vUpS0us1lZmydlgpbbYaWXVMVQ=="
   }
  ],
  "ready": {
-  "cid": "17933246781241188",
-  "post": "ig/bulka.kryg/18123342530590877",
-  "caption": "POV: твои планы на жизнь",
-  "at": 1798876163.00025
+  "cid": "17933256786241188",
+  "post": "ig/wedmydblya/18037088837683325",
+  "caption": "Когда есть оригинал",
+  "at": 1798879743.1523082
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

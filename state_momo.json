@@ -494,7 +494,8 @@
   "ig/gerbik_krujok/18243416134317307",
   "ig/bulka.kryg/17996313735120344",
   "ig/bambucorne/17969768643252399",
-  "ig/bambucorne/18219917779368510"
+  "ig/bambucorne/18219917779368510",
+  "ig/krugooc/18444127189147521"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -992,7 +993,8 @@
   "c2c2a2838b038549",
   "8301490345447163",
   "f0c2c119584a3f34",
-  "87061838747a5236"
+  "87061838747a5236",
+  "f8bc7a6ace0e9c9c"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1556,7 +1558,9 @@
   "ig/koalanaklala/18085059284417002",
   "ig/gorilla.memas/17963352954289064",
   "ig/gerbik_krujok/18458060857130456",
-  "ig/moatdipamir/18123261515324612"
+  "ig/moatdipamir/18123261515324612",
+  "ig/kloperisos/17883413274696371",
+  "ig/moatdipamir/17902547115416817"
  ],
  "posted": [
   {
@@ -4197,15 +4201,21 @@
    "media_id": "18043634813897540",
    "link": "https://www.instagram.com/reel/DhrwoRfJS03/",
    "time": "2027-01-02 07:40"
+  },
+  {
+   "post": "ig/bambucorne/18219917779368510",
+   "media_id": "18120893702174675",
+   "link": "https://www.instagram.com/reel/Dhr3sK8JriZ/",
+   "time": "2027-01-02 08:40"
   }
  ],
  "token_checked": "2027-01-02",
- "runs": 435,
+ "runs": 436,
  "ready": {
-  "cid": "17964085488055818",
-  "post": "ig/bambucorne/18219917779368510",
-  "caption": "Когда не послушался",
-  "at": 1798875907.8045056
+  "cid": "17964097410055818",
+  "post": "ig/krugooc/18444127189147521",
+  "caption": "POV: Батя делает вид что ему не смешно",
+  "at": 1798879373.6127763
  },
  "frames": [
   {
@@ -14543,6 +14553,60 @@
     "e4d0d0f1c0e37b78"
    ],
    "a": "WqnaXLPMKRppldpjlnx8sNSaEibFlaVpq9BF8XLJqZfWLFRNM56tKfWgRd9KG7Q3StS18UpuUl2tmdEypizJJjDTmMbmOlWdKmu5kNOidonVJiMhDd7WRO75JbSrQlqtIpvWaKlHNHncsxNPtDTUVykNUm1Iu2uNl+L2cHTTjY0rZ8XYKiybNhnVdUnSQQq1U0wuRqcxXNIJjZHVq2pVp3YZN7PCLejscyY1Q0rhqXRWrdTY5IwjVVViKq2rF9ExcNe1LidJknJIHSTm2+ySFWZatspLqA1HGcanOFTJq3aILRInyay+mFHNLGZpWdYylpZRYourbWU22M0kmtg2RyW1Xir1NFvD2Fils6ovtGwhn1vZqmSzVFXpq5NULLRSWwWK2HVnaeKrjdZebXJltUpsmlqFsXle1aOlSKk035uypGm3Bk7SHm1lJs+VuKasUFZNqWt1VqqMykO1tp4NhZVSQkvujKu42hJlrYdkKzPU7UgVdoOxcs5uuYlVj1qdlvqjkchKToqbWZZ+LaVGVKuCFV3qTPFySqOVLjXeklottU6pc1npgjYtCf4="
+  },
+  {
+   "post": "ig/krugooc/18444127189147521",
+   "h": [
+    "76def1323e357d4c",
+    "7f7df9cd8f0f2f3c",
+    "7f7df9cd8f0f2f2c",
+    "7f7df9cd8f0faf3e",
+    "7b53db978f1f9e1f",
+    "7f7dcdcf9f1f1f3d",
+    "7961cfcf8f971d0c",
+    "3afc78383868f8f9",
+    "18ccece4e0e0c0e0",
+    "585050901141c1c4",
+    "41406021a1808818",
+    "3071e1c1c9c1e021",
+    "81830213a381a1c0",
+    "eaeae2e1e9707861",
+    "7d79e94f4fc77616",
+    "7f7cf4664fc7d61e",
+    "7973e7c787c36b0e",
+    "1f9f0e273f0f0f0e",
+    "7f7fd71e0e5f5f5b",
+    "7f77c78f178f8e2e",
+    "7343cf9109cbcf4b",
+    "6767cf99198bcb49",
+    "7163cfcd4cc3cb49",
+    "7347cfcd45c7c949",
+    "7f7fffdf5fc3cb4b",
+    "7f7fffdf5fdfc1cb",
+    "7f7fffdf5f21c3cb",
+    "e0e1b3fbfae21637",
+    "d6663e383f1e454d",
+    "83c60cfccbda5a9c",
+    "7b73e1e663a3c2c3",
+    "7f7ffefe9fdf5372",
+    "7e7ededefe6f3630",
+    "7773f3da5834b030",
+    "7373f35150b03030",
+    "7979f9f058703111",
+    "7c7cf8f353713131",
+    "7bf36361676271d3",
+    "7c78f0e3c242d3d3",
+    "7f7df9e1e5c34664",
+    "7f7f7e7f43430715",
+    "7f7f1f0f2e3f1f5f",
+    "7ff36773f7776747",
+    "7343933b39313339",
+    "7343c9978d0c0d8d",
+    "67438b95990d058d",
+    "67438d99998d8f0b",
+    "7347cfcdcd4f4909"
+   ],
+   "a": "yhi89Vgpp8TWNimtpkT2UiyVOavfCsZ2PV06a8fMzIRzmnDKjrRvW2FSp1xlrVpDla6H9VpbFGIwJJrJz7vMiarM0bM/Tc2qUpdIO65gk5gpl2XtR3eYHvom7ZD6tGtOFUn98q5OWmdV3SG7/Ib6MI28okXAqrlRqbIU2YKpnA1hOsJym4M4q+U0zspFnZjTK+vS4m65t1TGVI3hYzwyZtk6F1fOW9mWYqmmYuk8UW1MHROzOQsG7dXVqrL+KuaQjtZQre5trZnTjVpSMYeaW0yFpvJusfduiJ/GKVN3Cv1F3fwCnczhlXIq7aT0Kg9TGTWOYykrQFqVoqetkoZs9sItN0ycmDETiqdtclj5t6bqjLWEnltJaWpJ9cqPNTG3Khyc6898nJEYzfO2UjqvdAVLIanyWl6OyTUmc8Mq2YQyx61OrlDDuIyneNWvMSZPGb1DcqK1/IK8RpxlZp1xC5+w2WfE1FKzIF3mTtdUOaWQWXGSziorEU9OeCqG1FlxI6vrhBydVxqIdnlKwylMsbamK0diJJjZtKRbW5eWS204bOya5AZjpbNa21LFGRliMRY="
   }
  ],
  "short": [
@@ -14756,7 +14820,8 @@
   "ig/kazinak2026/18210070552371723",
   "ig/bulka.kryg/18150699964612635",
   "ig/moatdipamir/18142806713496604",
-  "ig/gerbik_krujok/18676346017050639"
+  "ig/gerbik_krujok/18676346017050639",
+  "ig/moatdipamir/18134728540916610"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -14851,6 +14916,7 @@
   "ig/kazinak2026/18210070552371723": 11.89,
   "ig/bulka.kryg/18150699964612635": 10.4,
   "ig/moatdipamir/18142806713496604": 11.79,
-  "ig/gerbik_krujok/18676346017050639": 13.31
+  "ig/gerbik_krujok/18676346017050639": 13.31,
+  "ig/moatdipamir/18134728540916610": 10.17
  }
 }
