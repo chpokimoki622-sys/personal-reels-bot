@@ -498,7 +498,8 @@
   "ig/krugooc/18444127189147521",
   "ig/gerbik_krujok/18103605170104618",
   "ig/leopard.3486948/18081824903782409",
-  "ig/bulka.kryg/18463656367192134"
+  "ig/bulka.kryg/18463656367192134",
+  "ig/krugooc/18141716965758850"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -1000,7 +1001,8 @@
   "f8bc7a6ace0e9c9c",
   "68d8c8dc949c1c35",
   "868663eda5c78383",
-  "c196cc0f078383e3"
+  "c196cc0f078383e3",
+  "c89ed8c6cfe373f1"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1570,7 +1572,8 @@
   "ig/drakon_v_drakone/17980802795984009",
   "ig/krugolego/18092356436324848",
   "ig/leopard.3486948/18081824903782409",
-  "ig/gerbik_krujok/18175057348477511"
+  "ig/gerbik_krujok/18175057348477511",
+  "ig/krugooc/18007859033796772"
  ],
  "posted": [
   {
@@ -4229,15 +4232,21 @@
    "media_id": "18125271568992862",
    "link": "https://www.instagram.com/reel/DhsFE0_P3dF/",
    "time": "2027-01-02 10:40"
+  },
+  {
+   "post": "ig/bulka.kryg/18463656367192134",
+   "media_id": "18018937085768113",
+   "link": "https://www.instagram.com/reel/DhsMgYdFTdx/",
+   "time": "2027-01-02 11:40"
   }
  ],
  "token_checked": "2027-01-02",
- "runs": 438,
+ "runs": 439,
  "ready": {
-  "cid": "17964127209055818",
-  "post": "ig/bulka.kryg/18463656367192134",
-  "caption": "POV: решил искупаться в проруби",
-  "at": 1798886823.7951424
+  "cid": "17964142407055818",
+  "post": "ig/krugooc/18141716965758850",
+  "caption": "POV: участвуешь в турнире по арбузам",
+  "at": 1798890177.6609085
  },
  "frames": [
   {
@@ -14759,6 +14768,60 @@
     "044c080a02880002"
    ],
    "a": "5fqLSeySPq1hJJ4K1TRoRZtRpEg+OXHnRgo9laoim01h2F825KKPpg5ddNrrcTlVSWnGrghbUxucdKWEtGFbxWZojlhUrSNL1tJErWNTqhtUpulMdFOzjkyr5FZTNbuTU8Gtcs4LELUllk6FpdBSWLGqK9/Kur11dln3QMaoZWOoK7OELnyVU1ivpTix0ErjbJm3Rku9t0O0OkrUEcvbEpaSS04kJZOa0NBKZWdZlcEqKdR+NTSKBUibaaqM3dAiLFW3vKbIUpYzI5GtXtIjacsUck85w7UspphCDqTWWWGuGvMkylo1B4acabEnMzNs1CtmdqpuKpX9SkmpC8VWOpCR83qsmcy4J+dTJezLuTg2VxKnznSJzrFRWlwnFZjrdUgutGm7uYCkYlscFVHSimzhpFaTmG1FTO2iOsNJnCRplJiVa2uF1COcziM71ZhKtsRPRpgxazYmT9O/J9XWsrHNb2rchio/1vFZLjSNyVWqIkuvVlrm4ZHdaLkkgdlmbKmTVudEU4trxZMCTE2tqmqdt4qnVpIyp6xc2xE1sPjqxm01M8vIPt2kJRqK2Wg1l4oWRUqSFUr6jfZrrdZbqyb0pFJTDjndtKBbS2ze9rALuUVncIy1crad"
+  },
+  {
+   "post": "ig/krugooc/18141716965758850",
+   "h": [
+    "36fcf172beb56544",
+    "97b6b843cfcfc9f9",
+    "363a80639b8dc9f0",
+    "26bbb2c3979fd3b0",
+    "6e9a9296971bc383",
+    "6c8cce96191b13b3",
+    "6ccece9f1d1393a3",
+    "a6e6c68f064393e0",
+    "b6e7c7a72381e9d0",
+    "f1f363c7a56668e8",
+    "7363c9927469617f",
+    "f3d381a261785a2f",
+    "73e7eb85e571717f",
+    "73e3c6978151725f",
+    "9e56fa3363c2c6df",
+    "9098776745871c49",
+    "9b6c988c103839f0",
+    "6e74e4e428b96323",
+    "47193978ec743931",
+    "6626cccf858cf0f0",
+    "ac47879b1919c1c1",
+    "cece173233b38286",
+    "38385d6b4e4d3333",
+    "6070be969d393333",
+    "c0e030c49c3a3333",
+    "6070746c18323333",
+    "640c3c323e4ccde0",
+    "39d8f478189b6006",
+    "a87830595be10646",
+    "1a13c3c2a61f9012",
+    "686153381832b387",
+    "81e26246c382c78e",
+    "727033e78f6f3824",
+    "3ccac0ce8e1e5d1d",
+    "96973f1383c0cc36",
+    "e6a7455b43e3c2f6",
+    "9813971d9981908e",
+    "6263c98d4c4ce0e0",
+    "7498786161d13838",
+    "6418f86063c27230",
+    "6323c4d9948e6260",
+    "33f1c9c2ca3c7472",
+    "f5e7c3cb3c583884",
+    "3133f0f0fadbaf5f",
+    "e1e1e14909c8db61",
+    "f1b3332429e0c4df",
+    "71931b0d8c41e1fb",
+    "71c3870fc9a9e1ee"
+   ],
+   "a": "G60iqctVl1aGlp9kZGmSl7KWmbJrbWXtNHHZtppa2ci1MWuBaTWSyJQyS4tJNDZVJBHFL7VlYKqjlIRuTs0wKXXckrJlZYySUkoKm9VoqmJUlNpcKzlWytRaaaopNWstZZWqtS1N2agpa5XV+bSbqy7TtsqWljUjstSV0ktr1LQ1pWNTkPIlXUqp0vSuPZTqtW4tdTIUpKxNT/VIqosTe67W0RFKY7XSVDmqqlJZSl2OyvLSlbUpt02nUhWnpEnquxmsFZUVytqrZFUxaqocTTVaTaYYKTOD7WjaFpmbYluUNEvjm9pupFpqsdJtPdfESkp2WlurnlRlU7WkaBUjqdbGutpFVaLIZaWpVZ1laSun1KmTEl0ttKhSlKIi3YsSUtUta1ppVEt7dFbaViqTzVoShdm67lZBixpZpbdSKPclLXZlp6e9xCi5pdJZVbTPumplyZIMR5a5klvNxVai6WqqWlpabUJbqTHzjHRyhdW8pCN3SnW1k0S8O5HdpGJLVC2pUk4rqlY="
   }
  ],
  "short": [
