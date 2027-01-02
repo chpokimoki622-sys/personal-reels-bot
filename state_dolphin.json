@@ -474,7 +474,8 @@
   "ig/leopard.3486948/18127031872949905",
   "ig/leopard.3486948/18136258396884251",
   "ig/krugooc/17955988932362271",
-  "ig/nutskrug/18139739998755429"
+  "ig/nutskrug/18139739998755429",
+  "ig/krugooc/17902701075615884"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -951,7 +952,8 @@
   "4685a7e5f1a0d2e0",
   "e854000000000001",
   "eccccecdc9f1d1f1",
-  "c8cb37379d9d9ccc"
+  "c8cb37379d9d9ccc",
+  "e0de3544e6c781c9"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -1449,7 +1451,8 @@
   "ig/crugomem/18126187979062818",
   "ig/moatdipamir/18202582555398766",
   "ig/gerbik_krujok/18112651484250100",
-  "ig/kloperisos/18111584120561634"
+  "ig/kloperisos/18111584120561634",
+  "ig/krugooc/18068639381543449"
  ],
  "posted": [
   {
@@ -4019,19 +4022,25 @@
    "media_id": "18136610860692299",
    "link": "https://www.instagram.com/reel/DhsTBT5BXBq/",
    "time": "2027-01-02 12:41"
+  },
+  {
+   "post": "ig/nutskrug/18139739998755429",
+   "media_id": "18154853689559918",
+   "link": "https://www.instagram.com/reel/DhsaFk_BcmC/",
+   "time": "2027-01-02 13:41"
   }
  ],
- "runs": 439,
+ "runs": 440,
  "token_checked": "2027-01-02",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18123270925946617",
-  "post": "ig/nutskrug/18139739998755429",
-  "caption": "POV: познакомился с дядей",
-  "at": 1798893938.0069644
+  "cid": "18123282712946617",
+  "post": "ig/krugooc/17902701075615884",
+  "caption": "POV: ты заказал карлика-рэпера на концерт",
+  "at": 1798897610.0147464
  },
  "frames": [
   {
@@ -15129,6 +15138,60 @@
     "cf979d99f1e592d6"
    ],
    "a": "S5lPjWFYqVqcj1k1p2qkllthlEpv2YqVVpoJ9Vzoyyswp5NWbHWmylJ9oyPLspWcpk1kWRuntFa6jmS61uyZVVspQo8sjki7NmeJWC2n0thbQS0v4qQ3rVwySNW3WrNiVM9g7bqynFenufAqaU2sPZQGrLZSZdGa28skJ2le27HJSkTItg0ytSSVUspdZakh01I09ZrUjfFySlYq2potZTstJIzZ2XbRSA6kYjctiXGTVmuNS0tWppQ2aayzmFxLk+VIa7UcZnS0llvVyGsl2ZK2UpepaBRGWzGlrIZLlDUrt8VKlKlMSTlG1loopSaVV1OpUmKsLa3SUavGTE00s1O5zmRjVNuT1YqpYXReqrU1K6SlUs3LSpmSNh+rYVXrihpKitIqpPN7SzuVu0dWtCGUVotT5Ywc"
+  },
+  {
+   "post": "ig/krugooc/17902701075615884",
+   "h": [
+    "12dcf1723cb5654c",
+    "fb76c687870e0008",
+    "60b491e1c080204c",
+    "74c9b3e3c0800ccc",
+    "c77070ef7f3e71bc",
+    "fe70311f3f3c7f77",
+    "0303060e0c0c0707",
+    "808086878f8e8c8c",
+    "03032e2c24280524",
+    "879e9e1040044949",
+    "4347175e4a424040",
+    "4321414100000011",
+    "3022440933a69c3f",
+    "a8b8906260032c18",
+    "808381182c1f0f0f",
+    "3d1f3f07b3a3b389",
+    "59f3b97e3e3e1a3b",
+    "0101c0e030048004",
+    "9091b043860c7cf0",
+    "0024040c38f8f8f5",
+    "93a719387474727a",
+    "b79392e0b90a5c38",
+    "e3f59c9cbc6c6ecc",
+    "8f9f1f3b390c64c0",
+    "5bd2a4a8f9fb3f67",
+    "313061c080981919",
+    "90a1e0e0a0914142",
+    "61e363636363870f",
+    "448585052c62830d",
+    "42c383410123070d",
+    "4052d19191912987",
+    "002563632327278e",
+    "63898b032313278d",
+    "2141c3838111050d",
+    "fffffffef37e529b",
+    "fffffffef6d8ecb6",
+    "fffffefaf4f8e826",
+    "01048c88090c8e91",
+    "0b0f8c88089d89a8",
+    "2f2126062e59424e",
+    "292b25094d4d694e",
+    "11150b161e322527",
+    "36360e262222260c",
+    "87341c0c26262656",
+    "3c2b7160353fbaba",
+    "2292cec7c7dee8e2",
+    "93a320b0f9f1a143",
+    "6060c0d213656071"
+   ],
+   "a": "Up/jfIbTKS/bdg5pqeDQPCSVW07Lsj1FTFlW/DvCqxMtoeTcl0+rqd1SFL6qOePMa2kMo7Q2rpq2cmnBFzdUGbTqS0fppNRIqn9qWI/jNL3coCsMxuUZM6pcW42MQjk81sPTp2RZKlHTri1mZFmwtgi+x1wqsx7lpZJWfUlLSNW2KpvPKWjvsJQOztFSGi3GlqFboqlR7RxW6dtDrUpVhdSuKjnbklbubdgtbesgKs9VPrarqZmSJ1XwVsUr0kxVtrhTJa3OKD3FJ1WWqglatq3uFsFVPuWxKk4JwxQpVN2iQjW11WBr05G8at/V4PIzQ1+UkCRj29tSuazPkaISlm5dvWBbS+y11EpHk2k1vGwzt20jkNhsxZnyI7HcimtLzESkOlpVbIFTr6naVBZJXbaqs0GJjtS5plp5JUa7u5pKxeTktYfLMHSzq0zCNGoMHbOk3lIgrHpbH9TwVL8rZM8Qy8c1imq9NaHKUlVdgroGa/GPUue0ZK2RRyUqnkxrt6CSwGkya02tZK6clEFSuC1OsCvMNlbLmyjSoVlrI9XUs8QYKhLDzQ6ysZJabyWV0XSsSqy4U1Hop0hjt40TBYlSyCbGuSSVnKZbDrZRe6HaHCUX2EBus9Pt"
   }
  ],
  "short": [
