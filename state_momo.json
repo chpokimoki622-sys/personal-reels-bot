@@ -495,7 +495,8 @@
   "ig/bulka.kryg/17996313735120344",
   "ig/bambucorne/17969768643252399",
   "ig/bambucorne/18219917779368510",
-  "ig/krugooc/18444127189147521"
+  "ig/krugooc/18444127189147521",
+  "ig/gerbik_krujok/18103605170104618"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -994,7 +995,8 @@
   "8301490345447163",
   "f0c2c119584a3f34",
   "87061838747a5236",
-  "f8bc7a6ace0e9c9c"
+  "f8bc7a6ace0e9c9c",
+  "68d8c8dc949c1c35"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1560,7 +1562,8 @@
   "ig/gerbik_krujok/18458060857130456",
   "ig/moatdipamir/18123261515324612",
   "ig/kloperisos/17883413274696371",
-  "ig/moatdipamir/17902547115416817"
+  "ig/moatdipamir/17902547115416817",
+  "ig/drakon_v_drakone/17980802795984009"
  ],
  "posted": [
   {
@@ -4207,15 +4210,21 @@
    "media_id": "18120893702174675",
    "link": "https://www.instagram.com/reel/Dhr3sK8JriZ/",
    "time": "2027-01-02 08:40"
+  },
+  {
+   "post": "ig/krugooc/18444127189147521",
+   "media_id": "18048328826840648",
+   "link": "https://www.instagram.com/reel/Dhr-TbiBsFF/",
+   "time": "2027-01-02 09:40"
   }
  ],
  "token_checked": "2027-01-02",
- "runs": 436,
+ "runs": 437,
  "ready": {
-  "cid": "17964097410055818",
-  "post": "ig/krugooc/18444127189147521",
-  "caption": "POV: Батя делает вид что ему не смешно",
-  "at": 1798879373.6127763
+  "cid": "17964113673055818",
+  "post": "ig/gerbik_krujok/18103605170104618",
+  "caption": "POV: вы с пацанами в пятницу вечером",
+  "at": 1798882910.7584994
  },
  "frames": [
   {
@@ -14607,6 +14616,43 @@
     "7347cfcdcd4f4909"
    ],
    "a": "yhi89Vgpp8TWNimtpkT2UiyVOavfCsZ2PV06a8fMzIRzmnDKjrRvW2FSp1xlrVpDla6H9VpbFGIwJJrJz7vMiarM0bM/Tc2qUpdIO65gk5gpl2XtR3eYHvom7ZD6tGtOFUn98q5OWmdV3SG7/Ib6MI28okXAqrlRqbIU2YKpnA1hOsJym4M4q+U0zspFnZjTK+vS4m65t1TGVI3hYzwyZtk6F1fOW9mWYqmmYuk8UW1MHROzOQsG7dXVqrL+KuaQjtZQre5trZnTjVpSMYeaW0yFpvJusfduiJ/GKVN3Cv1F3fwCnczhlXIq7aT0Kg9TGTWOYykrQFqVoqetkoZs9sItN0ycmDETiqdtclj5t6bqjLWEnltJaWpJ9cqPNTG3Khyc6898nJEYzfO2UjqvdAVLIanyWl6OyTUmc8Mq2YQyx61OrlDDuIyneNWvMSZPGb1DcqK1/IK8RpxlZp1xC5+w2WfE1FKzIF3mTtdUOaWQWXGSziorEU9OeCqG1FlxI6vrhBydVxqIdnlKwylMsbamK0diJJjZtKRbW5eWS204bOya5AZjpbNa21LFGRliMRY="
+  },
+  {
+   "post": "ig/gerbik_krujok/18103605170104618",
+   "h": [
+    "989038383632be3e",
+    "d8d8ac9c56163ebe",
+    "98981c949e3e2f3e",
+    "a834343e3e2e2e2e",
+    "b8b05c563a3e5e3e",
+    "f8f8f8f8f0242428",
+    "f0f0f8f0f0626060",
+    "f8f8b0b0b093b377",
+    "e6672c2600516346",
+    "e8d013130f869059",
+    "f8e89b9b07849059",
+    "1e06090409016264",
+    "084d2d0d0c0d0d29",
+    "c80d4dcd8ccc8d89",
+    "88ccb0bcb8b5b529",
+    "486c486acdcc4ccc",
+    "786cede96e666eac",
+    "ec9dd959b4cecf6e",
+    "f6e2e6e5d3f9d812",
+    "6cfdddbcb46d6da7",
+    "a96d7eecfd1d25a9",
+    "1c1c3c7d7c02f0d8",
+    "1dcc7f363c363400",
+    "8cc96b2b3b334069",
+    "8eec2c2c3d370001",
+    "0f8f777537373701",
+    "399bd77733332701",
+    "bd9d5c3b393d1331",
+    "c102c0f4fcfcfefe",
+    "58cc5c188cc4e471",
+    "7878f83012c949e1"
+   ],
+   "a": "kQbKfNmqIheFqlzUjivplF1V6qtS1GW1o2vMUlHJpcouk8lkpK1bQRa1abHZXqCPSSxsxNOyWlq4sKdJRK1z8TzGWqesqk9L1mSrtalLLSWo1FuHoDqUTUqKsK1pkh1jVJ6pOSmjltqiuWllHV9z4Iw0rgvL0KSdW2kxE0spoiQ0Wy2sqWOW0Uee2VGRucJevuG2Og1je10hnoI1eejNJnPPCo+cN+d5s6JhXexni0UbWUCycu2bZAy6pokYYxHXY5zOuLN3jJ1UVt5iI9exuFR1zi5rRbUiaHtb5q2UtopSU1ujrE+hcDKPwaq6YLKf"
   }
  ],
  "short": [
@@ -14821,7 +14867,8 @@
   "ig/bulka.kryg/18150699964612635",
   "ig/moatdipamir/18142806713496604",
   "ig/gerbik_krujok/18676346017050639",
-  "ig/moatdipamir/18134728540916610"
+  "ig/moatdipamir/18134728540916610",
+  "ig/bambucorne/17893330902625512"
  ],
  "short_s": {
   "ig/gabrielriley590/18353750503270956": 13.12,
@@ -14917,6 +14964,7 @@
   "ig/bulka.kryg/18150699964612635": 10.4,
   "ig/moatdipamir/18142806713496604": 11.79,
   "ig/gerbik_krujok/18676346017050639": 13.31,
-  "ig/moatdipamir/18134728540916610": 10.17
+  "ig/moatdipamir/18134728540916610": 10.17,
+  "ig/bambucorne/17893330902625512": 11.49
  }
 }
