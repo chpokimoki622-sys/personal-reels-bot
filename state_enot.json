@@ -88,7 +88,8 @@
   "ig/leopard.3486948/18119572997615940",
   "ig/leopard.3486948/18145484770645325",
   "ig/moatdipamir/18175155298480129",
-  "ig/gerbik_krujok/18141171760803623"
+  "ig/gerbik_krujok/18141171760803623",
+  "ig/bulka.kryg/18123342530590877"
  ],
  "hashes": [
   "fbcba96f63e0cc60",
@@ -179,7 +180,8 @@
   "e8a4a072b28692d6",
   "7247b130f0e8b2e0",
   "d3f2f869e676b666",
-  "d6c64f4787868a43"
+  "d6c64f4787868a43",
+  "1be0e4cc8a4ada88"
  ],
  "rejected": [
   "ig/reelvaultru/18125747215987047",
@@ -269,7 +271,8 @@
   "ig/krugolego/18032822315873665",
   "ig/vr.zver/18122549126046144",
   "ig/chamel1x/18138636493800885",
-  "ig/gerbik_krujok/18092288003319087"
+  "ig/gerbik_krujok/18092288003319087",
+  "ig/lampkrug/18110452502373176"
  ],
  "posted": [
   {
@@ -799,9 +802,15 @@
    "media_id": "18139594699761088",
    "link": "https://www.instagram.com/reel/DhqlnvqNWs5/",
    "time": "2027-01-02 05:41"
+  },
+  {
+   "post": "ig/gerbik_krujok/18141171760803623",
+   "media_id": "18077737934790624",
+   "link": "https://www.instagram.com/reel/DhrqXzOM7OM/",
+   "time": "2027-01-02 07:41"
   }
  ],
- "runs": 89,
+ "runs": 90,
  "token_checked": "2027-01-02",
  "short": [
   "ig/funasta02/17925660774241034",
@@ -4380,13 +4389,67 @@
     "c74f8f0dcd9d878c"
    ],
    "a": "1l1I/ZMYs7ItRq5VVYnUsQZDqSaqWUiat7NMTimplhPghkvdPWIlK9bkJFlZq8pCtVhYPdqAvUIm6dbyNoHbLNQWjXSpk2OMqutaVtWEpWnaciTFWNSzKUa6g0w5BUmNrHCmdpKwKYtFRl6QXqWkqpHaShVpK2z1tiFTbWyRtqpOekneXLOzbZHWptqTrLKkKd5VRS7TjCnTspK1rEJzSmfN2BQjplVXlKopTXT10unNstLMrAJZXaTKUjVRvbaxqU7cKqoUSvk11kZsm1LSkqT1XEntiSgzUdazdEjLFs6rN1ZITgq1UZy2Y31bQaUpXJo="
+  },
+  {
+   "post": "ig/bulka.kryg/18123342530590877",
+   "h": [
+    "8c989bb3ba929bbb",
+    "e2a2a72d2d4dcd0c",
+    "64e4c2c61719316d",
+    "58b07167868c1bb2",
+    "6060c6c61a296dcc",
+    "3148c4dcb34a488d",
+    "35c0c8882c5c149c",
+    "35c0c8882c5c9490",
+    "7f8080985c6cac29",
+    "7e80801c4ce42e69",
+    "7e200868dc8e4e4c",
+    "7f101818e4c6a6e4",
+    "5f00103064ccd4e1",
+    "7f0018b074ccced1",
+    "2001163c98d13539",
+    "0c3070a8c5c4e414",
+    "0a3230c8c4e4e456",
+    "5024e0d08ac9c988",
+    "182060589aa9ca49",
+    "48306068daa8a9cc",
+    "2460c1d090294848",
+    "6460d0d098b52d4c",
+    "54e091d218392948",
+    "c880414070719930",
+    "e0e1a1c010312948",
+    "1979e9e4844d0812",
+    "48c1c12030715990",
+    "4080c5427071d9b0",
+    "1870f1c2889d1924",
+    "1860f1e8889d1524",
+    "1060e1d010192948",
+    "1060e1d018192948",
+    "3164e1d010192948",
+    "20e0a18030111918",
+    "20c0e1a030311928",
+    "0838f1e8284d0586",
+    "0c28f1e8284d1416",
+    "20c0c1a030315998",
+    "ca80c908b0717950",
+    "60c0c948607151d0",
+    "60c0c90820717150",
+    "60e0e18030393968",
+    "6050e18050193928",
+    "c480418870317950",
+    "c1c0c18870313130",
+    "40c0c18050393968",
+    "b030f1e0a88d0d14",
+    "9030f1e030090c8c"
+   ],
+   "a": "k5QhHmdJ2AImdEnNpr7XilZWjSNp2itlqZFUI2ZvFLDR1Wwukkxj0kithWIabG0aq822xlSlpcqqk0ghtzerpdVMmgKpvGtuXZNSyOVzItSZIqnbRtyVSq5FS7Etq5VUWEzSWnU1piUZW1LdLTLky9usrFPU8n/X0mxVVayrKq9UlNtwZklSpwnTqciUDmPVjC5LR5a2q7c52JVOYhgWd62snZtzxKyqUz2v0mxpcoyJQ1gpJN+naNLoKet0O6VXUrVcxa0arFlTJpbJaW1tFJ5b2KJNyba0qEqW2MtnXJKr8lQtTIuWYdPYcmaptj1V58iUk9k2NElqR1I4Naeo6FtNsaamK2fETFmTKhqiWVhsn5nMpniWsqVE1phZcaKuKWWxbkyVrHBbm1KFpwa2uIgeUVvs7KxGW+ElC7Y2cfGMWRoMVVNiw+S8kyZvUbip2lQnq9yWpDRbW6lO0aRseTUeWoekNFtLbLWTas06tqYrndLmIRnZ4YpjbU62kUlKssVZaS++kcRa6aeikBZf2XBtkmFZlKu2ZEvaFC3j1pq7FuOsHENI0bOuJ+XRWoyuiNNSEbfbM23ctlbZi8xuISwWDvN0HqyDS0mnlpVcKC1b8632Nloqb1ux"
   }
  ],
  "ready": {
-  "cid": "17933216760241188",
-  "post": "ig/gerbik_krujok/18141171760803623",
-  "caption": "POV: делаешь домашку с батей",
-  "at": 1798868917.8782027
+  "cid": "17933246781241188",
+  "post": "ig/bulka.kryg/18123342530590877",
+  "caption": "POV: твои планы на жизнь",
+  "at": 1798876163.00025
  },
  "short_s": {
   "ig/chamel1x/18138636493800885": 12.63,

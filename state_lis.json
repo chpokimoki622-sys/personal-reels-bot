@@ -52,7 +52,8 @@
   "ig/krugolego/17913618510329453",
   "ig/gerbik_krujok/17953316184069862",
   "ig/bulka.kryg/17883526413566897",
-  "ig/bambucorne/18006856092044831"
+  "ig/bambucorne/18006856092044831",
+  "ig/bambucorne/18183909319384819"
  ],
  "hashes": [
   "646ada69652b7b36",
@@ -107,7 +108,8 @@
   "1cdcd8d3830e5933",
   "f0fcfebfdfb63019",
   "a4d2d9dc30323230",
-  "f1ba3c0c3a641230"
+  "f1ba3c0c3a641230",
+  "f3f3e979b0307131"
  ],
  "rejected": [
   "ig/vikunyamil/17909485008664028",
@@ -153,7 +155,10 @@
   "ig/koalanaklala/18034907471876692",
   "ig/kloperisos/18121388717269655",
   "ig/bulka.kryg/17948662545400019",
-  "ig/bulka.kryg/17923670085500305"
+  "ig/bulka.kryg/17923670085500305",
+  "ig/krugooc/17931668223205325",
+  "ig/crugomem/18664915018058388",
+  "ig/bambucorne/18218647582369563"
  ],
  "posted": [
   {
@@ -467,9 +472,15 @@
    "media_id": "18110638190376892",
    "link": "https://www.instagram.com/reel/DhqlxUHt02W/",
    "time": "2027-01-02 05:41"
+  },
+  {
+   "post": "ig/bambucorne/18006856092044831",
+   "media_id": "18151017484594157",
+   "link": "https://www.instagram.com/reel/DhrqdnvRmn8/",
+   "time": "2027-01-02 07:41"
   }
  ],
- "runs": 52,
+ "runs": 53,
  "token_checked": "2027-01-02",
  "short": [
   "ig/kazinak2026/18115986455579460",
@@ -2487,12 +2498,58 @@
     "965c2629f0f02125"
    ],
    "a": "8yKYWNJmNc3OMhTUyytLNS1viJQtmxqcoWxSs9RMq8zNMlbnqexV0SAuWweblKt5dJfmplNjlVMUmeukW2GI0qOZ8mZWq1dHqJGNOqfZmK4ltZlgGLRyG7bqmbToWl4lsNLXqUREK+0K4anSo0hap6iY07OoTkhnnazWMSluKefVUXNRpA4r+dQy1I4rn63HUUw+KlEj1DLU3CsxKe1Utu4rp42cNk5RUc7IUCe3lmtrlK7KmKxUFtXULGslHVtqG7QrmKae4mgdU9SdqYZWMC2sKnO5tpUtVq+r3ixnkqtszNYzPdOUTWui"
+  },
+  {
+   "post": "ig/bambucorne/18183909319384819",
+   "h": [
+    "d3da7c9c88d0e19e",
+    "69a86d6971796870",
+    "69a96d6971797870",
+    "f9e16d6971696c68",
+    "e06c789b99efb7e0",
+    "e06c78939be9f1e2",
+    "e068799393efb7e0",
+    "e868799317cff7f0",
+    "f0347cd999aea8f1",
+    "e9e9d1c3f2f2e0d0",
+    "b9f1c1d1f2f2e2d0",
+    "b1b1c9d9f0f2e2e0",
+    "d9f26460e4fc6018",
+    "6448c4cc9cbca251",
+    "a1c1d9f0e060a2e1",
+    "98d1c1e9e0606861",
+    "a1a1c95372706060",
+    "b991c9c9f0f0f2e1",
+    "f1e9da6860c4d0f1",
+    "a9e1c94172727060",
+    "60c4c48c9cfce418",
+    "60c4c48c9cfc5278",
+    "6044e48c9cf87958",
+    "39a1c9c96168f0f0",
+    "2991c9e9f8f0f468",
+    "516191b2e0c0d0c2",
+    "d1e191b3e0c0e0c1",
+    "da787d9cccc0ed1f",
+    "daf87d9cccc0f65f",
+    "da787d9cccc0fc5f",
+    "76d6d2c1f2d6e0c0",
+    "5c0c3cfcd7160c4c",
+    "686a6a6acab3b868",
+    "6a6e6e6a68367961",
+    "6a6e6e6a34367961",
+    "6a6e6e6a34367961",
+    "72d2c7a6e349c9d9",
+    "3672540e9616f3f3",
+    "337372510707870f",
+    "e765676b5e4e4f3d"
+   ],
+   "a": "0k4ps5hIL7nqRBW9YbdqVHVYlS7CmYXNr3Z0x5O0rlGqWk2Wm2hZ5mq5ZbKaRyMNl5KtRZVrypREqzU4SWyC13szpuhTLVaTW6SlTipZWjOktVtJSa23vtRSalz9clYpq0+lhk0qOkbTtOb6tqVNU7nWiq690J55K3/muNO1kdpJTWRjuYR1aK5DpZ7a5Kw8UiOjnJrME2NOWK3VUqilslwNaDmXTqtkrVWVqlaVqaIVRnJzpdNaKWg6GYyxwpYhS020liu56zQWZlDeNKlJuZZmLQ1Wtqtk0Np1cQ7PKZ7jOTfNVjObrSirlFbUICvZrlzaTNWwaqcUH6gkpU5ZW6OlxluyMalaVaUmVstY5e26U5e2eota2aRFSSqnla1GtW1Cklq6T7KmBHVT0+rOSrV1OUVKsCUlWsqumg=="
   }
  ],
  "ready": {
-  "cid": "18145255270584923",
-  "post": "ig/bambucorne/18006856092044831",
-  "caption": "Когда потерял все ориентиры",
-  "at": 1798868966.612371
+  "cid": "18145279738584923",
+  "post": "ig/bambucorne/18183909319384819",
+  "caption": "Когда у вас разное количество детей",
+  "at": 1798876239.0304754
  }
 }

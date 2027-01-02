@@ -493,7 +493,8 @@
   "ig/gerbik_krujok/18134205142650634",
   "ig/gerbik_krujok/18243416134317307",
   "ig/bulka.kryg/17996313735120344",
-  "ig/bambucorne/17969768643252399"
+  "ig/bambucorne/17969768643252399",
+  "ig/bambucorne/18219917779368510"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -990,7 +991,8 @@
   "d096b36969e16107",
   "c2c2a2838b038549",
   "8301490345447163",
-  "f0c2c119584a3f34"
+  "f0c2c119584a3f34",
+  "87061838747a5236"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -1553,7 +1555,8 @@
   "ig/leopard.3486948/18114564968254414",
   "ig/koalanaklala/18085059284417002",
   "ig/gorilla.memas/17963352954289064",
-  "ig/gerbik_krujok/18458060857130456"
+  "ig/gerbik_krujok/18458060857130456",
+  "ig/moatdipamir/18123261515324612"
  ],
  "posted": [
   {
@@ -4188,15 +4191,21 @@
    "media_id": "18141625432679519",
    "link": "https://www.instagram.com/reel/DhrptnXwCdc/",
    "time": "2027-01-02 06:40"
+  },
+  {
+   "post": "ig/bambucorne/17969768643252399",
+   "media_id": "18043634813897540",
+   "link": "https://www.instagram.com/reel/DhrwoRfJS03/",
+   "time": "2027-01-02 07:40"
   }
  ],
  "token_checked": "2027-01-02",
- "runs": 434,
+ "runs": 435,
  "ready": {
-  "cid": "17964071484055818",
-  "post": "ig/bambucorne/17969768643252399",
-  "caption": "POV: ты зашел в гараж к бате",
-  "at": 1798872206.4885771
+  "cid": "17964085488055818",
+  "post": "ig/bambucorne/18219917779368510",
+  "caption": "Когда не послушался",
+  "at": 1798875907.8045056
  },
  "frames": [
   {
@@ -14480,6 +14489,60 @@
     "d74706c69e1b9b1d"
    ],
    "a": "n7VLLpOSNXuHZFTbvCVXKWuUmVVmos5sdZeJZbsqdE87ZeebxEKZWLQIyqIqXdQRoellZlGGM4neKC11UFUirVeqahGLxU1Ttq4ZVGap2XQJn5KrsnJlXZxkHIsypVt1JtuVLqq61Wq1l2pVzWK1jJ6jJpvRJXUzrEqPlGZr6+hF26pknNqxtc3Ka2QtHZTisgZY5SO6jJSt1ZNtSqZSKmvLZvIpvdJuwQQ1i9lqe1p0VFd1iq0W6spqJxXJ0VOprnaxdVWpaku17ZW2arrIRWNLlSU9ByrBlrTPyjOxHMMzpeus1NJNbaqWOl/1mMaOSXWyJiWp2hplSopUNiU+bQ=="
+  },
+  {
+   "post": "ig/bambucorne/18219917779368510",
+   "h": [
+    "4ea2469693317026",
+    "9c32e9d8d49aba2d",
+    "e7c6de38386eeaf3",
+    "9898b139fc64ebc9",
+    "b0b0b0f16cee5851",
+    "60e0e4e4e4e0d8a8",
+    "000808081c484044",
+    "38b8b9b931333534",
+    "18203034353331a1",
+    "3030363673b1b424",
+    "393939fc303663cd",
+    "d8d95272b16169c4",
+    "a480909cc4243060",
+    "24200383c5cd9999",
+    "79f170586c0b4cce",
+    "3234b0a341686c4e",
+    "960ccca4a01c6462",
+    "b0c0d8f0b346cc11",
+    "c0c8d0983078f8b0",
+    "c0c1d1903070f0e4",
+    "c08289903040c0c0",
+    "c082898918309880",
+    "e1b0e4e4f0e0c181",
+    "58581f1e1c1cd999",
+    "dede5c9919396969",
+    "898c869cb6eccce2",
+    "0109090101010103",
+    "8080c6c280a0c0c0",
+    "00030f6c60090212",
+    "d3370f2e8c90f9fc",
+    "d08a9090189fcf6c",
+    "c9c888f860e0d1da",
+    "a4b5f46590018087",
+    "e1eca0e161c181c5",
+    "e5e5256565c1c4c3",
+    "4bcbcfde9cd3d8c8",
+    "f8dcf87879f9e8fd",
+    "f6f7fefe679e7cf8",
+    "fefef3ff7efdbdb7",
+    "7bb9b49ccedfd7d4",
+    "c14165e36b6868e0",
+    "849181c7c3df98c8",
+    "580883313f388c48",
+    "8c84d1989e9ec680",
+    "34c48c84c8ce9ede",
+    "b868888880909ebc",
+    "72f0683820313d3c",
+    "e4d0d0f1c0e37b78"
+   ],
+   "a": "WqnaXLPMKRppldpjlnx8sNSaEibFlaVpq9BF8XLJqZfWLFRNM56tKfWgRd9KG7Q3StS18UpuUl2tmdEypizJJjDTmMbmOlWdKmu5kNOidonVJiMhDd7WRO75JbSrQlqtIpvWaKlHNHncsxNPtDTUVykNUm1Iu2uNl+L2cHTTjY0rZ8XYKiybNhnVdUnSQQq1U0wuRqcxXNIJjZHVq2pVp3YZN7PCLejscyY1Q0rhqXRWrdTY5IwjVVViKq2rF9ExcNe1LidJknJIHSTm2+ySFWZatspLqA1HGcanOFTJq3aILRInyay+mFHNLGZpWdYylpZRYourbWU22M0kmtg2RyW1Xir1NFvD2Fils6ovtGwhn1vZqmSzVFXpq5NULLRSWwWK2HVnaeKrjdZebXJltUpsmlqFsXle1aOlSKk035uypGm3Bk7SHm1lJs+VuKasUFZNqWt1VqqMykO1tp4NhZVSQkvujKu42hJlrYdkKzPU7UgVdoOxcs5uuYlVj1qdlvqjkchKToqbWZZ+LaVGVKuCFV3qTPFySqOVLjXeklottU6pc1npgjYtCf4="
   }
  ],
  "short": [
