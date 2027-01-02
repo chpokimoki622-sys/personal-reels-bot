@@ -384,7 +384,8 @@
   "ig/gerbik_krujok/17949217236090765",
   "ig/gerbik_krujok/18676346017050639",
   "ig/moatdipamir/18133108276876459",
-  "ig/gerbik_krujok/18126106787279782"
+  "ig/gerbik_krujok/18126106787279782",
+  "ig/wedmydblya/18040741004665936"
  ],
  "hashes": [
   "181c181818183c30",
@@ -771,7 +772,8 @@
   "e1e2e6260ecc4d07",
   "388c8b9d991b3307",
   "e7b1e0a82367673a",
-  "ccac830f1f33b2f2"
+  "ccac830f1f33b2f2",
+  "034388cce4b13117"
  ],
  "rejected": [
   "ig/smeh.ko/18392373118238320",
@@ -3320,15 +3322,21 @@
    "media_id": "18388400815243323",
    "link": "https://www.instagram.com/reel/DhqlgtwNNZZ/",
    "time": "2027-01-02 05:41"
+  },
+  {
+   "post": "ig/gerbik_krujok/18126106787279782",
+   "media_id": "18028504919959599",
+   "link": "https://www.instagram.com/reel/DhrqTJdQ1M8/",
+   "time": "2027-01-02 06:41"
   }
  ],
- "runs": 401,
+ "runs": 402,
  "token_checked": "2027-01-02",
  "ready": {
-  "cid": "18010336784840354",
-  "post": "ig/gerbik_krujok/18126106787279782",
-  "caption": "POV: Дед Мороз прислал подарок",
-  "at": 1798868874.8984797
+  "cid": "18010346516840354",
+  "post": "ig/wedmydblya/18040741004665936",
+  "caption": "Когда переборщил с водой в бане",
+  "at": 1798872288.7546043
  },
  "frames": [
   {
@@ -14088,6 +14096,46 @@
     "0b0b0e138e8f276b"
    ],
    "a": "J1WlahJzWExn0c6msS1QWyxXv67TjKQRpltYHuJS0qWRRI252yk7lCmv0HDYrSeDp1q13VohWE8sy+3y0WW1n6ZcXiVayqVd7JRTp6ZXtXJbLq3dzXZyCClX1Yoskdat86aUVErbIifmmMlY5+568zUuCQ2kMnhUMq2sllepadlsDzJy5SQK6wnzY4yWsklVMlWV6izVpahythMNHltTFln1psxZ6rNrLvXVqCnG7lpVeUamrFnpVFcxPKNYh1LdpU7SMauWlNHExCipj0IVXXOq61SMcc4VcUlzEkirjm2W1GNrShqxhGtysYO1LbrosfBe0h0thSQzf2NxmCJKmazWtkhOE1KjTbNqVpZCLTdYyceOJkuZNUgzleoja1wlTpe06KZSUzLp1C2OMjHGillRzCmkB1vUc0BOYjG9aBmncU5GmI6s+tMhLl2siqVYWXNihdyuv4ez+pAabGVL2KM2bY20LIkSUoll5ozO83hbtZMyTkRpVpW5tvbDWStncCONyaVU1rZaa2OSHIWhqhxFpRRCq1xK66TdIqVVrNVXqkoqO91tF+MwlBCcRs7Kd5JrsZRsvbGY1StpUrLz1pJJCqs="
+  },
+  {
+   "post": "ig/wedmydblya/18040741004665936",
+   "h": [
+    "4868281a42608183",
+    "4140889a4a60b414",
+    "0140889a4a60a60e",
+    "01488c8a9a986de4",
+    "09408c8a9ab03436",
+    "0140889a2ae03474",
+    "414c989a3a707776",
+    "a1b0281a2a607574",
+    "2120680a2a603574",
+    "6160684a6ae07174",
+    "6160484acae0f0f4",
+    "d1c2c68ec6cce9bc",
+    "99373236261c3c1c",
+    "cc4889dcca998b2e",
+    "71b4704bcae07474",
+    "8144848bcae0e1e4",
+    "c144829acae0e1c4",
+    "c184829acae0e5c4",
+    "4104829a8ae0e5c4",
+    "0104829b8ae0e5e4",
+    "0104829b8aa0e5c4",
+    "0104809b8ae0e5c4",
+    "8144829b8aa0e5c4",
+    "c144809b8ae0e1c4",
+    "8104809b8ae0e5c4",
+    "8144809b8aa0e5c4",
+    "c144809b8aa0e1c4",
+    "81c4c29b8ae0e1c4",
+    "81c442dbcae0f1e4",
+    "81c4c29b8ae0e1e4",
+    "81c4c0db8ae0e1e4",
+    "c1e460dbcae061e4",
+    "61e4a45acae071f4",
+    "81c8cc9e8ae0f5f4"
+   ],
+   "a": "TVH10toqSqW1dCrfZKk7Tama1kZTjZMlUHepSCmbqrznIVHeXKmpIhBPa6XWUG3dlnLYqbS2y3VNSp1UNDI1lNKJVHkrDr6mrLrSBkTJWEM2pbJca7OmZq1XTDcwi3fVzYwEcVJiWqqyzJk2KdukVZWlplBrqlJLqBX1hNdpqc5LlnQ5tmLazCW9pdWqJjbLWZ0yS8fsqSyea3GTctstuZy26VZTa/QqW9ZtihpKprXFTVudhmqSJlXJK7unNN0sRtrsFKlLRl09pRh3WnqkzZmAhqQ7YcI+Z95LWtXZGq+ZEGRoylP6lTUryo3BWmVWE2s2I3qWodxNJUyb0mIwRczEYzqus5WNwViirQ=="
   }
  ],
  "short": [

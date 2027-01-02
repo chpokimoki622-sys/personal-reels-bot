@@ -467,7 +467,8 @@
   "ig/nutskrug/18667798108005838",
   "ig/gerbik_krujok/17980127970172832",
   "ig/bulka.kryg/17963594424306065",
-  "ig/bulka.kryg/18429094297083073"
+  "ig/bulka.kryg/18429094297083073",
+  "ig/lampkrug/18093324959686182"
  ],
  "hashes": [
   "c8969607272c2d06",
@@ -937,7 +938,8 @@
   "1f1f0e8e040d191b",
   "9084303071993517",
   "033168686c2421b3",
-  "797571792913f3e1"
+  "797571792913f3e1",
+  "f0f2ce273d98e0e0"
  ],
  "rejected": [
   "ig/cool_kryg/17937979545143664",
@@ -3959,19 +3961,25 @@
    "media_id": "17963988423339547",
    "link": "https://www.instagram.com/reel/DhqlWf4tBxd/",
    "time": "2027-01-02 05:40"
+  },
+  {
+   "post": "ig/bulka.kryg/18429094297083073",
+   "media_id": "17917401159668732",
+   "link": "https://www.instagram.com/reel/Dhrp5AqQUcF/",
+   "time": "2027-01-02 06:41"
   }
  ],
- "runs": 432,
+ "runs": 433,
  "token_checked": "2027-01-02",
  "cover": {
   "url": "https://iili.io/oBnYH8J.jpg",
   "stamp": "373764"
  },
  "ready": {
-  "cid": "18123199093946617",
-  "post": "ig/bulka.kryg/18429094297083073",
-  "caption": "POV: встретили знакомого на улице",
-  "at": 1798868669.6760426
+  "cid": "18123206833946617",
+  "post": "ig/lampkrug/18093324959686182",
+  "caption": "Когда решил показать трюк на площадке",
+  "at": 1798872241.3569312
  },
  "frames": [
   {
@@ -14742,6 +14750,46 @@
     "f1f83819e1e4e4cd"
    ],
    "a": "SXJYL7LEpSNqzLeanQPY/FxHJC3QGnPiLlWzs06GsU2xqi9tzDpWKanKesZt20TUtyyW6/uUtoq122sX0G5snbppp8MoQ0doq7ZoZtaZP860IHMZymjN1qw4UdVa5s7qtBVrS9qqIZWxUrmmrJCmqFNb0C5NU7TVk75nmw1l2NAtpFO5DsKa2iU5XLXWKjTHKiVllai1lEpZW1Kdt6KsDZXxpF9puNKJG0X+YjNBsWNvddGYLDastVpItUZTi2lEUlOEvGlhbWK6s1tHyZbHShI5qqJ9KtSMS3NqTpJjpzWa4lXOirI0TTLL2ESxIqWdpLZSQeiZU6g="
+  },
+  {
+   "post": "ig/lampkrug/18093324959686182",
+   "h": [
+    "3b1b0d2d2a7ef242",
+    "98e0e33c7e3cb0e0",
+    "258dc767679c1c70",
+    "9b0387c7cf467c5c",
+    "77262707279cb87c",
+    "23c2a256dfa7bd97",
+    "424606867e78d8f4",
+    "92a32434f5f1b9e9",
+    "266d6de1e3b323ab",
+    "560e0d1a9efc3cad",
+    "4353179bbbfaba92",
+    "484a42999cf8f869",
+    "86860f99b35cf9cb",
+    "1f3f363632b9f9f1",
+    "292529233173f9e1",
+    "2b292929347270e0",
+    "2a2a0f6e5a76f1e1",
+    "343325272666a1e3",
+    "128d090f0b4fb1e3",
+    "8e989b1b999df9e3",
+    "57468f0c8d4d994b",
+    "b182262707c60747",
+    "99bae2f6c6470664",
+    "7879dcdcadcac1e1",
+    "4cc5c3e1c10303e9",
+    "70704cc5c4e1c3c3",
+    "e0f19b89c58383d0",
+    "0e88934f765819d8",
+    "8586c98f212c8cdc",
+    "2529b02c3cfcc0e2",
+    "d1615871f39291e4",
+    "cc4c4968961f3f1f",
+    "6593979f1f2b230f",
+    "251b1e9f0e2e276f"
+   ],
+   "a": "75O3URuppFS1JlJrWbZqWQ5rjLWkdEnFSzKTDCX3ZpPbdEsqJ1WVtqxnxoq2aFu9x2ecPznppdRnWdoKP6aRSrNgTsWNiEpWkDtnRbMtmFZvqUcaMTUma89SkpRNarhXc9aGVXKtjVBMT+MUTGuatpFclWpvpW6XLYlzZbFK2DRuxS8MLNGzeReGcsXdcjYt7cSctNJ8Oe8162tbwhKd9CNNcyuU5s8IkrxZx1lhs4S1iEx7lhZazWf3jHDWOmkptoRT2mNt1bWuSn+Va7kt1dOK2GIsRMfKMTG3nViqqWRkWSeFmMqadiWqSF6NjJBrRi5M6jf13IqYlCF5zglvhqFd1LJhfpntuJX6/wAA"
   }
  ],
  "short": [

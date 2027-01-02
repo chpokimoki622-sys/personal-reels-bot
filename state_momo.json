@@ -492,7 +492,8 @@
   "ig/bulka.kryg/18091487261710382",
   "ig/gerbik_krujok/18134205142650634",
   "ig/gerbik_krujok/18243416134317307",
-  "ig/bulka.kryg/17996313735120344"
+  "ig/bulka.kryg/17996313735120344",
+  "ig/bambucorne/17969768643252399"
  ],
  "hashes": [
   "cc96969b8c2e6a68",
@@ -988,7 +989,8 @@
   "e8b83994c60e2c0c",
   "d096b36969e16107",
   "c2c2a2838b038549",
-  "8301490345447163"
+  "8301490345447163",
+  "f0c2c119584a3f34"
  ],
  "rejected": [
   "ig/kloperisos/17896885344433887",
@@ -4180,15 +4182,21 @@
    "media_id": "17961409923316344",
    "link": "https://www.instagram.com/reel/DhqlCBztj6s/",
    "time": "2027-01-02 05:40"
+  },
+  {
+   "post": "ig/bulka.kryg/17996313735120344",
+   "media_id": "18141625432679519",
+   "link": "https://www.instagram.com/reel/DhrptnXwCdc/",
+   "time": "2027-01-02 06:40"
   }
  ],
  "token_checked": "2027-01-02",
- "runs": 433,
+ "runs": 434,
  "ready": {
-  "cid": "17964060414055818",
-  "post": "ig/bulka.kryg/17996313735120344",
-  "caption": "Когда объясняешь законы буддизма",
-  "at": 1798868579.2179585
+  "cid": "17964071484055818",
+  "post": "ig/bambucorne/17969768643252399",
+  "caption": "POV: ты зашел в гараж к бате",
+  "at": 1798872206.4885771
  },
  "frames": [
   {
@@ -14433,6 +14441,45 @@
     "092563e1a1a189a1"
    ],
    "a": "iYFKCElNtOLq8CW9Uw5OaplVeA6G8qkHY4WW2ityqf5GZ0mptlrVLinVVpXTSik31NiioklNETykI9ecKEPTkm3jvCwyLYl9huKxZX6ZxGVJcajaVZu2ZDOhXmzYOlgdk8ZsiUbgU9g1eFqerB9T4auulEdDmrRlUkV5jO2erGlDOpLyTGVOy7sOhPIRtfRmap6cCFtlgnKyum2LTTc7PSQLrcQS+6uaVGyTsU5Dmk7q2RQhQly5JuuhLdtXadmUdiRneYxmO5Ry5JQaI2icW8mHTbwy007DsohtdZ65q65UXTpBbZKj9lFZukxWrolSFWk6HMaEsVOs9lOx9kUrd4gqXZU3zptt6ShWlonp3aDOURfMZyPJkLwypsWNZ3saxppDrtdrmTyo5lKSq+Gp2tRxWD43Jc/KU6VaW62hVlKxJGTaSpq7rUWUsOmp1KhoVGBVHhoXKpmulRVJhTYip9hYVdc="
+  },
+  {
+   "post": "ig/bambucorne/17969768643252399",
+   "h": [
+    "d9a6c713a3c0c022",
+    "c398993c2642482c",
+    "c386c058d81ca0b1",
+    "dbc2c0684c153136",
+    "8ccf1838ca441d1f",
+    "9fcf988faf1e381b",
+    "39131898583b7c34",
+    "2a9a991b1b23333b",
+    "4ccd07271d333d3d",
+    "9e871f535f276673",
+    "c32727a586965c3c",
+    "f1870bb3430d3972",
+    "71710f7841c1a9b5",
+    "74464f7951c1c0b0",
+    "e0654d9a23236111",
+    "f03485b381c4450b",
+    "bd794b248044c0b2",
+    "6d712a6400819b5a",
+    "f2e603c163361997",
+    "dae329b369131d93",
+    "dacb098d0b1b1bbd",
+    "8eaf2f8fa764739c",
+    "c6ef5f674f464fdd",
+    "e6e70f2bbb9653dd",
+    "8ccf4e8e0e3c684d",
+    "66797272716155c6",
+    "cf677f36706c6a9c",
+    "787dec3e8ba7ecee",
+    "787de9382aa6ecec",
+    "3fd9f8ea82b2b266",
+    "139981844149c125",
+    "676667676d6d44c6",
+    "d74706c69e1b9b1d"
+   ],
+   "a": "n7VLLpOSNXuHZFTbvCVXKWuUmVVmos5sdZeJZbsqdE87ZeebxEKZWLQIyqIqXdQRoellZlGGM4neKC11UFUirVeqahGLxU1Ttq4ZVGap2XQJn5KrsnJlXZxkHIsypVt1JtuVLqq61Wq1l2pVzWK1jJ6jJpvRJXUzrEqPlGZr6+hF26pknNqxtc3Ka2QtHZTisgZY5SO6jJSt1ZNtSqZSKmvLZvIpvdJuwQQ1i9lqe1p0VFd1iq0W6spqJxXJ0VOprnaxdVWpaku17ZW2arrIRWNLlSU9ByrBlrTPyjOxHMMzpeus1NJNbaqWOl/1mMaOSXWyJiWp2hplSopUNiU+bQ=="
   }
  ],
  "short": [
